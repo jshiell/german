@@ -147,3 +147,6 @@ None existing. This module has no learner-facing text. The new tests pin error w
 
 ## Deviations
 
+- Cycle 7b (`56e8c8f`): the within-file duplicate id test was red, not a guard, because the cross-file pass did not exist yet.
+- Cycle 9: `validateContent` treats a missing `levels.json` as `released: []`, so earlier tests stay unchanged. The "missing `levels.json` errors" rule moves to `loadContentDir` (cycle 11).
+

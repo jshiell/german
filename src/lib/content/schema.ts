@@ -64,12 +64,15 @@ export const GrammarPointSchema = z.strictObject({
 	items: z.array(GrammarItemSchema).min(1)
 });
 
+export const LevelsFileSchema = z.strictObject({ released: z.array(LevelSchema) });
+
+export type Level = z.infer<typeof LevelSchema>;
 export type Word = z.infer<typeof WordSchema>;
 export type GrammarItem = z.infer<typeof GrammarItemSchema>;
 export type GrammarPoint = z.infer<typeof GrammarPointSchema>;
 
-export type Deck = { level: z.infer<typeof LevelSchema>; topic: string; words: Word[] };
+export type Deck = { level: Level; topic: string; words: Word[] };
 
-export type Content = { decks: Deck[]; grammar: GrammarPoint[] };
+export type Content = { decks: Deck[]; grammar: GrammarPoint[]; released: Level[] };
 
 export type ContentError = { file: string; path: string; message: string };

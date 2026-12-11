@@ -79,6 +79,75 @@ describe('id format', () => {
 	});
 });
 
+describe('released levels', () => {
+	const reviewedFood = {
+		...food,
+		words: [{ ...food.words[0], reviewed: true }]
+	};
+	const reviewedPoint = {
+		...seinPoint,
+		reviewed: true,
+		items: [{ ...seinPoint.items[0], reviewed: true }]
+	};
+	const released = { path: 'levels.json', data: { released: ['A1'] } };
+
+	it('carries the released levels into content', () => {
+		const { errors, content } = validateContent([released]);
+
+		expect(errors).toEqual([]);
+		expect(content.released).toEqual(['A1']);
+	});
+
+	it('defaults to no released levels without a levels file', () => {
+		expect(validateContent([]).content.released).toEqual([]);
+	});
+
+	it('rejects an unknown released level', () => {
+		const { errors } = validateContent([{ path: 'levels.json', data: { released: ['C1'] } }]);
+
+		expect(errors).toHaveLength(1);
+		expect(errors[0]).toMatchObject({ file: 'levels.json', path: 'released.0' });
+	});
+
+	it('rejects an unreviewed word in a released level', () => {
+		const { errors } = validateContent([released, { path: 'a1/words/food.json', data: food }]);
+
+		expect(errors).toHaveLength(1);
+		expect(errors[0]).toMatchObject({ file: 'a1/words/food.json', path: 'words.0.reviewed' });
+	});
+
+	it('rejects an unreviewed grammar item in a released level', () => {
+		const point = { ...reviewedPoint, items: [seinPoint.items[0]] };
+
+		const { errors } = validateContent([
+			released,
+			{ path: 'a1/grammar/sein-present.json', data: point }
+		]);
+
+		expect(errors).toHaveLength(1);
+		expect(errors[0]).toMatchObject({ path: 'items.0.reviewed' });
+	});
+
+	it('accepts a released level whose content is all reviewed', () => {
+		const { errors } = validateContent([
+			released,
+			{ path: 'a1/words/food.json', data: reviewedFood },
+			{ path: 'a1/grammar/sein-present.json', data: reviewedPoint }
+		]);
+
+		expect(errors).toEqual([]);
+	});
+
+	it('allows unreviewed content in a level that is not released', () => {
+		const { errors } = validateContent([
+			{ path: 'levels.json', data: { released: ['A2'] } },
+			{ path: 'a1/words/food.json', data: food }
+		]);
+
+		expect(errors).toEqual([]);
+	});
+});
+
 describe('file paths', () => {
 	it.each([
 		['a directory that disagrees with the level', 'a2/words/food.json', food, 'level'],

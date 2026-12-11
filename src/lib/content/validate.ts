@@ -1,5 +1,5 @@
-import type { Content, ContentError, Deck, GrammarPoint } from '#lib/content/schema.ts';
-import { GrammarPointSchema, WordFileSchema } from '#lib/content/schema.ts';
+import type { Content, ContentError, Deck, GrammarPoint, Level } from '#lib/content/schema.ts';
+import { GrammarPointSchema, LevelsFileSchema, WordFileSchema } from '#lib/content/schema.ts';
 
 export type ContentFile = { path: string; data: unknown };
 
@@ -13,14 +13,25 @@ export function validateContent(files: ContentFile[]): {
 } {
 	const errors: ContentError[] = [];
 	const parsedFiles: ParsedFile[] = [];
+	const released: Level[] = [];
 
 	for (const file of files) {
+		if (file.path === LEVELS_PATH) {
+			const parsed = LevelsFileSchema.safeParse(file.data);
+			if (parsed.success) released.push(...parsed.data.released);
+			else errors.push(...toContentErrors(file.path, parsed.error.issues));
+			continue;
+		}
 		const parsed = parseFile(file);
 		if (parsed.ok) parsedFiles.push(parsed.file);
 		else errors.push(...parsed.errors);
 	}
 
-	const content: Content = { decks: [], grammar: [] };
+	for (const file of parsedFiles) {
+		if (released.includes(levelOf(file))) errors.push(...unreviewedIn(file));
+	}
+
+	const content: Content = { decks: [], grammar: [], released };
 	const firstFileById = new Map<string, string>();
 
 	for (const file of parsedFiles) {
@@ -41,6 +52,30 @@ export function validateContent(files: ContentFile[]): {
 	return { errors, content };
 }
 
+function levelOf(file: ParsedFile): Level {
+	return file.kind === 'words' ? file.deck.level : file.point.level;
+}
+
+function unreviewedIn(file: ParsedFile): ContentError[] {
+	const unreviewed = (path: string): ContentError => ({
+		file: file.path,
+		path,
+		message: `${levelOf(file)} is released but this is not reviewed`
+	});
+	if (file.kind === 'words') {
+		return file.deck.words.flatMap((word, i) =>
+			word.reviewed ? [] : [unreviewed(`words.${i}.reviewed`)]
+		);
+	}
+	return [
+		...(file.point.reviewed ? [] : [unreviewed('reviewed')]),
+		...file.point.items.flatMap((item, i) =>
+			item.reviewed ? [] : [unreviewed(`items.${i}.reviewed`)]
+		)
+	];
+}
+
+const LEVELS_PATH = 'levels.json';
 const CONTENT_PATH = /^([a-z0-9]+)\/(words|grammar)\/([^/]+)\.json$/;
 
 type ParseResult = { ok: true; file: ParsedFile } | { ok: false; errors: ContentError[] };
