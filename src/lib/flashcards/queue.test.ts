@@ -79,6 +79,21 @@ describe('buildQueue', () => {
 		expect(keys(queue)[0]).toBe('card:w0:de-en');
 	});
 
+	it('skips suspended cards, due or new', () => {
+		const records = [
+			{ ...dueAt('card:w0:de-en', now - HOUR), suspended: true },
+			record('card:w0:en-de', { suspended: true })
+		];
+		const queue = buildQueue({ cards: deckCards(1), records, log: [], now, timeZone });
+		expect(keys(queue)).toEqual([]);
+	});
+
+	it('queues a card with an unparseable schedule as new', () => {
+		const records = [record('card:w0:de-en', { schedule: { due: '2026-01-02T00:00:00.000Z' } })];
+		const queue = buildQueue({ cards: deckCards(1), records, log: [], now, timeZone });
+		expect(keys(queue)).toEqual(['card:w0:de-en', 'card:w0:en-de']);
+	});
+
 	describe('the daily new-card limit', () => {
 		const entry = (key: string, at: number): ReviewLogEntry => ({ key, at, grade: 'good' });
 		const queued = (log: ReviewLogEntry[]) =>

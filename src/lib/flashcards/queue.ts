@@ -33,7 +33,9 @@ export function buildQueue({ cards, records, log, now, timeZone }: QueueInput): 
 	const due: { card: FlashCard; dueAt: number }[] = [];
 	const fresh: FlashCard[] = [];
 	for (const card of cards) {
-		const schedule = parseSchedule(byKey.get(card.key)?.schedule);
+		const record = byKey.get(card.key);
+		if (record?.suspended) continue;
+		const schedule = parseSchedule(record?.schedule);
 		if (schedule === null || schedule.state === NEW_STATE) fresh.push(card);
 		else if (schedule.dueAt.getTime() <= now) due.push({ card, dueAt: schedule.dueAt.getTime() });
 	}
