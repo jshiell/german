@@ -9,6 +9,8 @@ export interface ProgressStore {
 	listReviewLog(): Promise<ReviewLogEntry[]>;
 	exportData(exportedAt: string): Promise<ProgressExport>;
 	replaceAll(data: ProgressExport): Promise<void>;
+	getLastExportAt(): Promise<number | null>;
+	setLastExportAt(at: number): Promise<void>;
 	hasProgress(): Promise<boolean>;
 	getLevel(): Promise<Level | null>;
 	setLevel(level: Level): Promise<void>;

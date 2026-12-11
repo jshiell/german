@@ -167,6 +167,33 @@ export function runProgressStoreContract(name: string, makeHandle: () => StoreHa
 			});
 		});
 
+		describe('last export time', () => {
+			it('is null by default and kept after reopen', async () => {
+				const handle = makeHandle();
+				const first = await handle.open();
+				expect(await first.getLastExportAt()).toBeNull();
+				await first.setLastExportAt(123);
+				first.close();
+
+				const second = await handle.open();
+
+				expect(await second.getLastExportAt()).toBe(123);
+				second.close();
+			});
+
+			it('is not part of the export and survives a replace', async () => {
+				const store = await makeHandle().open();
+				await store.setLastExportAt(123);
+				const data = await store.exportData('2026-01-01T00:00:00.000Z');
+
+				await store.replaceAll(data);
+
+				expect(JSON.stringify(data)).not.toContain('123');
+				expect(await store.getLastExportAt()).toBe(123);
+				store.close();
+			});
+		});
+
 		describe('hasProgress', () => {
 			it('is false for a new store, even with a level', async () => {
 				const store = await makeHandle().open();

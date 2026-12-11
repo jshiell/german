@@ -83,6 +83,13 @@ export async function openProgressStore({ name }: { name: string }): Promise<Pro
 				);
 			});
 		},
+		async getLastExportAt() {
+			const at = await db.get('settings', 'lastExportAt');
+			return typeof at === 'number' ? at : null;
+		},
+		async setLastExportAt(at) {
+			await db.put('settings', at, 'lastExportAt');
+		},
 		async hasProgress() {
 			const [records, log] = await Promise.all([db.count('records'), db.count('reviewLog')]);
 			return records + log > 0;
