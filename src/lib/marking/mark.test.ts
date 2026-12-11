@@ -35,6 +35,22 @@ describe('mark', () => {
 		expect(mark('Essen', [decomposed]).expected).toBe(composed);
 	});
 
+	it('accepts ae for ä with a note', () => {
+		expect(mark('Maedchen', ['Mädchen'])).toEqual({
+			outcome: 'accepted-with-note',
+			rules: ['ae-for-ä'],
+			expected: 'Mädchen'
+		});
+	});
+
+	it('prefers an exact variant over a rule', () => {
+		expect(mark('Maedchen', ['Mädchen', 'Maedchen'])).toEqual({
+			outcome: 'correct',
+			rules: [],
+			expected: 'Maedchen'
+		});
+	});
+
 	it('throws for an empty list of accepted answers', () => {
 		expect(() => mark('Essen', [])).toThrow();
 	});
