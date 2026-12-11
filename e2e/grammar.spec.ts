@@ -33,3 +33,22 @@ test('the grammar browser asks for a level when none is chosen', async ({ page }
 
 	await expect(page.getByRole('heading', { level: 1, name: 'Settings' })).toBeVisible();
 });
+
+test('a point page shows its title and explanation, and offers practice', async ({ page }) => {
+	await page.goto('/grammar/e2e-sein');
+
+	await expect(
+		page.getByRole('heading', { level: 1, name: 'sein in the present tense' })
+	).toBeVisible();
+	await expect(page.getByText('sein is irregular: ich bin, du bist.')).toBeVisible();
+	await expect(page.getByRole('link', { name: 'Practise this point' })).toHaveAttribute(
+		'href',
+		'/grammar/e2e-sein/practice'
+	);
+});
+
+test('an unknown grammar point is not found', async ({ page }) => {
+	await page.goto('/grammar/zz-nope');
+
+	await expect(page.getByText('Page not found')).toBeVisible();
+});
