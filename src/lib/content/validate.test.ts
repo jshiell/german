@@ -58,6 +58,27 @@ describe('grammar files', () => {
 	});
 });
 
+describe('id format', () => {
+	const word = food.words[0];
+	const item = seinPoint.items[0];
+
+	it.each([
+		['a word', 'a1/words/food.json', { ...food, words: [{ ...word, id: 'Brot' }] }, 'words.0.id'],
+		['a point', 'a1/grammar/sein-present.json', { ...seinPoint, id: 'Sein_Present' }, 'id'],
+		[
+			'an item',
+			'a1/grammar/sein-present.json',
+			{ ...seinPoint, items: [{ ...item, id: 'ich bin' }] },
+			'items.0.id'
+		]
+	])('rejects a malformed id on %s', (_name, path, data, errorPath) => {
+		const { errors } = validateContent([{ path, data }]);
+
+		expect(errors).toHaveLength(1);
+		expect(errors[0]).toMatchObject({ path: errorPath });
+	});
+});
+
 describe('choice items', () => {
 	const choiceItem = { ...seinPoint.items[0], type: 'choice', distractors: ['ist', 'seid'] };
 

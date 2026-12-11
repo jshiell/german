@@ -5,7 +5,9 @@ export const LevelSchema = z.enum(LEVELS);
 
 export const GAP_MARKER = '___';
 
-const id = z.string().min(1);
+const id = z
+	.string()
+	.regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'an id is lowercase words joined by hyphens');
 
 export const WordSchema = z
 	.strictObject({
