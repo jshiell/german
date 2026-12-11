@@ -6,7 +6,7 @@ import { createContentPlugin } from './src/lib/content/vite-plugin.ts';
 export default defineConfig({
 	plugins: [
 		sveltekit({ adapter: adapter({ fallback: '200.html' }) }),
-		createContentPlugin({ dir: 'content' })
+		createContentPlugin({ dir: process.env.CONTENT_DIR ?? 'content' })
 	],
 	test: {
 		include: ['src/**/*.test.ts'],

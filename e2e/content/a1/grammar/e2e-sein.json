@@ -1,0 +1,17 @@
+{
+	"id": "e2e-sein",
+	"level": "A1",
+	"title": "sein in the present tense",
+	"explanation": "sein is irregular: ich bin, du bist.",
+	"reviewed": true,
+	"items": [
+		{
+			"id": "e2e-sein-ich",
+			"type": "typed",
+			"sentence": "Ich ___ müde.",
+			"translation": "I am tired.",
+			"accepted": ["bin"],
+			"reviewed": true
+		}
+	]
+}

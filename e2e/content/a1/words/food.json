@@ -1,0 +1,15 @@
+{
+	"level": "A1",
+	"topic": "food",
+	"words": [
+		{
+			"id": "e2e-brot",
+			"lemma": "Brot",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "bread",
+			"example": { "de": "Ich esse Brot.", "en": "I eat bread." },
+			"reviewed": true
+		}
+	]
+}

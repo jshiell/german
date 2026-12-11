@@ -1,4 +1,6 @@
+import path from 'node:path';
 import { describe, expect, it } from 'vitest';
+import { loadContentDir } from '#lib/content/load.ts';
 import type { Content, ContentError } from '#lib/content/schema.ts';
 import { contentFor } from '#lib/content/vite-plugin.ts';
 
@@ -22,6 +24,19 @@ const content: Content = {
 	grammar: [],
 	released: []
 };
+
+describe('e2e content tree', () => {
+	const dir = path.join(import.meta.dirname, '..', '..', '..', 'e2e', 'content');
+
+	it('validates and survives a build, because all of it is reviewed', () => {
+		const loaded = loadContentDir(dir);
+		const built = contentFor('build', loaded);
+
+		expect(loaded.errors).toEqual([]);
+		expect(built.decks).toHaveLength(1);
+		expect(built.grammar).toHaveLength(1);
+	});
+});
 
 describe('contentFor', () => {
 	it('drops unreviewed content for a build', () => {
