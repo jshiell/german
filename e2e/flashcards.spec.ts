@@ -60,6 +60,20 @@ test('grading every card easy ends the session with a summary', async ({ page })
 	await expect(page.getByTestId('reviewed')).toHaveText('6 reviewed');
 });
 
+test('after a finished session there is nothing to study', async ({ page }) => {
+	await page.goto('/flashcards/a1-food/study');
+	for (let i = 0; i < 6; i++) {
+		await page.getByRole('button', { name: 'Reveal' }).click();
+		await page.getByRole('button', { name: 'Easy' }).click();
+	}
+
+	await expect(page.getByTestId('reviewed')).toHaveText('6 reviewed');
+
+	await page.reload();
+
+	await expect(page.getByText('Nothing to study')).toBeVisible();
+});
+
 test('a new card graded good twice leaves the session', async ({ page }) => {
 	await page.goto('/flashcards/a1-food/study');
 

@@ -64,8 +64,12 @@
 	<p role="alert">Progress storage is unavailable: {storeError}</p>
 {:else if session && !card}
 	{@const result = summary(session)}
-	<h2>Session complete</h2>
-	<p data-testid="reviewed">{result.reviewed} reviewed</p>
+	{#if result.reviewed === 0}
+		<p>Nothing to study</p>
+	{:else}
+		<h2>Session complete</h2>
+		<p data-testid="reviewed">{result.reviewed} reviewed</p>
+	{/if}
 {:else if card}
 	<p data-testid="front">{card.front}</p>
 	{#if revealed}
