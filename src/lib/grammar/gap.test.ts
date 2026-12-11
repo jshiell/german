@@ -1,0 +1,68 @@
+import { describe, expect, it } from 'vitest';
+import type { GrammarItem } from '#lib/content/schema.ts';
+import { fillGap, gapGrade, markGap } from '#lib/grammar/gap.ts';
+
+const typed: GrammarItem = {
+	id: 'ich',
+	type: 'typed',
+	sentence: 'Ich ___ müde.',
+	translation: 'I am tired.',
+	accepted: ['bin'],
+	reviewed: true
+};
+
+const umlaut: GrammarItem = {
+	id: 'tuer',
+	type: 'typed',
+	sentence: 'Mach die ___ zu.',
+	translation: 'Close the door.',
+	accepted: ['Tür'],
+	reviewed: true
+};
+
+const choice: GrammarItem = {
+	id: 'du',
+	type: 'choice',
+	sentence: 'Du ___ mein Freund.',
+	translation: 'You are my friend.',
+	accepted: ['bist'],
+	distractors: ['bin', 'ist'],
+	reviewed: true
+};
+
+describe('markGap', () => {
+	it.each([
+		['typed right', typed, 'bin', 'correct', 'bin'],
+		['typed is case-sensitive', typed, 'Bin', 'wrong', 'bin'],
+		['typed with spaces trimmed', typed, ' bin ', 'correct', 'bin'],
+		['typed ue for ü', umlaut, 'Tuer', 'accepted-with-note', 'Tür'],
+		['choice right', choice, 'bist', 'correct', 'bist'],
+		['choice distractor', choice, 'bin', 'wrong', 'bist']
+	] as const)('%s', (_label, item, answer, outcome, expected) => {
+		expect(markGap(item, answer)).toMatchObject({ outcome, expected });
+	});
+
+	it('names the rule used for an accepted-with-note answer', () => {
+		expect(markGap(umlaut, 'Tuer').rules).toEqual(['ue-for-ü']);
+	});
+
+	it('gives a choice result no rules', () => {
+		expect(markGap(choice, 'bist').rules).toEqual([]);
+	});
+});
+
+describe('gapGrade', () => {
+	it.each([
+		['correct', 'good'],
+		['accepted-with-note', 'good'],
+		['wrong', 'again']
+	] as const)('%s is %s', (outcome, grade) => {
+		expect(gapGrade({ outcome, rules: [], expected: 'x' })).toBe(grade);
+	});
+});
+
+describe('fillGap', () => {
+	it('puts the expected answer in the gap', () => {
+		expect(fillGap(typed, 'bin')).toBe('Ich bin müde.');
+	});
+});
