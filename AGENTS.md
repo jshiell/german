@@ -37,7 +37,7 @@ Text-only German review site (A1–B2): flashcards and grammar gap exercises. Ro
 
 - Progress lives in IndexedDB (`src/lib/progress/idb-store.ts`) behind the `ProgressStore` interface. The store opens only from `onMount` (via `#lib/progress/browser.ts`); never at module load.
 - Tests: `idb` has no injectable factory, so store tests `import 'fake-indexeddb/auto'` and use a unique database name per test. The shared contract is `store.contract.ts`.
-- Two version numbers, bumped separately: the export's `schemaVersion` (`CURRENT_SCHEMA_VERSION`, with a migration step per old version in `export.ts`) and the IndexedDB version passed to `openDB` (with an `upgrade` step). A change to the export shape bumps the first; a change to the stored structure bumps the second; a change to both bumps both.
+- Two version numbers, bumped separately: the export's `schemaVersion` (`CURRENT_SCHEMA_VERSION`, with a migration step per old version in `export.ts`) and the IndexedDB version passed to `openDB` (with an `upgrade` step). A change to the stored record shape (including the shape of `schedule`) is also an export change, so it bumps both: the IndexedDB version with an `upgrade` step that rewrites rows, and `schemaVersion` with a migration step. Bump only the IndexedDB version for a change the export does not see (for example a new index).
 - `schedule` on a record holds JSON values only (`z.json()`): no `Date`, no functions. Store dates as ISO strings or numbers.
 - The export file is the only backup path; there is no server. `lastExportAt` is device state: it is not exported and survives an import.
 - Dev databases can go stale after a structure change: delete the `german-progress` database in the browser's devtools.
