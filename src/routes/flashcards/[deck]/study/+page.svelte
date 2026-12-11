@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
+	import SessionDone from '#lib/SessionDone.svelte';
 	import { cardsForDeck, type FlashCard } from '#lib/flashcards/cards.ts';
 	import { buildQueue } from '#lib/flashcards/queue.ts';
 	import { reviewCard, setSuspended } from '#lib/flashcards/review.ts';
@@ -101,17 +102,7 @@
 {#if storeError}
 	<p role="alert">Progress storage is unavailable: {storeError}</p>
 {:else if session && !card}
-	{@const result = summary(session)}
-	{#if result.reviewed === 0}
-		<p>Nothing to study</p>
-	{:else}
-		<h2>Session complete</h2>
-		<p data-testid="reviewed">{result.reviewed} reviewed</p>
-		<p data-testid="grade-counts">
-			Again {result.counts.again}, Hard {result.counts.hard}, Good {result.counts.good}, Easy {result
-				.counts.easy}
-		</p>
-	{/if}
+	<SessionDone result={summary(session)} emptyText="Nothing to study" />
 {:else if card}
 	<p data-testid="front">{card.front}</p>
 	{#if feedback}
