@@ -6,7 +6,9 @@ export interface MarkResult {
 	expected: string;
 }
 
-export function mark(answer: string, accepted: string[]): MarkResult {
+export function mark(rawAnswer: string, rawAccepted: string[]): MarkResult {
+	const answer = rawAnswer.trim().normalize('NFC');
+	const accepted = rawAccepted.map((variant) => variant.normalize('NFC'));
 	const [first] = accepted;
 	if (first === undefined) throw new Error('mark needs at least one accepted answer');
 	const exact = accepted.find((variant) => variant === answer);

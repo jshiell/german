@@ -20,6 +20,21 @@ describe('mark', () => {
 		});
 	});
 
+	const composed = 'Mädchen';
+	const decomposed = composed.normalize('NFD');
+
+	it.each([
+		['surrounding whitespace', ' Essen\n', ['Essen'], 'Essen'],
+		['a decomposed answer', decomposed, [composed], composed],
+		['a decomposed variant', composed, [decomposed], composed]
+	])('trims and normalises: %s', (_label, answer, accepted, expected) => {
+		expect(mark(answer, accepted)).toEqual({ outcome: 'correct', rules: [], expected });
+	});
+
+	it('reports the normalised first variant when wrong', () => {
+		expect(mark('Essen', [decomposed]).expected).toBe(composed);
+	});
+
 	it('throws for an empty list of accepted answers', () => {
 		expect(() => mark('Essen', [])).toThrow();
 	});
