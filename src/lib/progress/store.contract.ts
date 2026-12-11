@@ -134,6 +134,25 @@ export function runProgressStoreContract(name: string, makeHandle: () => StoreHa
 				target.close();
 			});
 
+			it('keeps the old data when the replace fails part-way', async () => {
+				const store = await makeHandle().open();
+				const old = cardRecord('trinken');
+				await store.saveReview({ record: old, entry: { key: old.key, at: 2, grade: 'again' } });
+				const before = await store.exportData(exportedAt);
+				const broken = {
+					...before,
+					records: [cardRecord('essen')],
+					reviewLog: [
+						{ key: 'card:essen:de-en', at: (() => 0) as unknown as number, grade: 'good' as const }
+					]
+				};
+
+				await expect(store.replaceAll(broken)).rejects.toThrow();
+
+				expect(await store.exportData(exportedAt)).toEqual(before);
+				store.close();
+			});
+
 			it('clears the level when the import has none', async () => {
 				const empty = await makeHandle().open();
 				const data = await empty.exportData(exportedAt);
