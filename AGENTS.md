@@ -49,13 +49,23 @@ Text-only German review site (A1–B2): flashcards and grammar gap exercises. Ro
 - Code that needs the time takes a `Clock` (`src/lib/time/clock.ts`) or a plain `now` number: `systemClock` in the app, `fixedClock(at)` in unit tests. Library code never reads the wall clock itself, and app code does not call `Date.now()` or `new Date()` for scheduling or reminders. In e2e, drive time with `page.clock`. Unit tests pass an explicit time zone to the day functions, so results do not depend on the machine.
 - `src/lib/time/day.ts` owns day arithmetic. `dayKey(at, timeZone?)` is the local `YYYY-MM-DD`. `nextDayKey` and `daysBetween` are calendar arithmetic on those keys. `startOfNextDay(at, timeZone?)` is the next local midnight instant. Do not compute days as `24 * 3600 * 1000`: local days are 23 to 26 hours long. `nextDayKey(dayKey(at))` can differ from `dayKey(startOfNextDay(at))` when a zone skips a whole date (for example `Pacific/Apia`, 2011-12-30).
 
+## Flashcards and scheduling
+
+- Scheduling is `ts-fsrs` in FSRS-6 mode, wrapped in `src/lib/scheduling/scheduler.ts`. `createScheduler()` is async; create it in `onMount`, not at module load. `grade(scheduler, schedule | null, gradeName, now)` returns the next `Schedule`. The library's exported `Card` type is the legacy shape, so the wrapper casts at the `review` boundary; keep the casts there.
+- A stored `schedule` is the JSON from `serialiseSchedule` (ISO strings for `dueAt` and `lastReviewAt`). `parseSchedule` revives the dates and returns `null` for anything it cannot read; a card with a `null` schedule or `state` 0 is new. The schema ignores unknown keys, so a library upgrade can add fields without a version bump.
+- The queue (`src/lib/flashcards/queue.ts`) is due cards by due time, then new cards in deck order, up to `NEW_CARDS_PER_DAY` (10) minus the cards first reviewed today. "Today" is counted from `card:` log keys only. Suspended cards are skipped. Card order is every `de-en` card in deck order, then every `en-de` card.
+- A session (`session.ts`) puts a graded card back at the end when it is due within 20 minutes, so a new card needs two Goods or one Easy to leave it. Repeats show immediately, with no timer.
+- Typed mode is offered on `en-de` cards only. A noun accepts `der Tisch` or `Tisch`. Grading is automatic: correct or accepted-with-note is Good, wrong is Again.
+- Routes: `/flashcards` (decks for the stored level), `/flashcards/[deck]` (overview, suspended list), `/flashcards/[deck]/study`, `/flashcards/[deck]/gender`. The slug is `<level>-<topic>` from `deckSlug`, raw: Kit encodes and decodes it. An unknown slug is a 404; the `released` list is not consulted.
+- The gender drill is unscheduled: it takes no store and writes no progress.
+
 ## SvelteKit 3 names
 
 SvelteKit 3 differs from 2. Use `#lib`, not `$lib`; `$app/env`, not `$app/environment`; Kit and adapter options live in `vite.config.ts`, there is no `svelte.config.js`; `tsconfig.json` extends `$app/tsconfig`.
 
 ## Pins
 
-- Node 26 (`mise.toml`, `engines.node`). `ts-fsrs` v6 needs Node 24 or later.
+- Node 26 (`mise.toml`, `engines.node`). `ts-fsrs` is pinned exactly (6.0.1) and needs Node 24 or later; its scheduling output is pinned by the tests, so review a bump deliberately.
 - `typescript@~6.0`: 7.0.x is outside the peer ranges of SvelteKit 3.5, typescript-eslint 8.75 and svelte-check 4.7.
 - `@playwright/test` 1.66.0 needs Chromium build 1259. Install it with `npx playwright install chromium` outside the sandbox.
 
