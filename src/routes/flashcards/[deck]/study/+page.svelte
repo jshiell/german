@@ -12,7 +12,7 @@
 		type Session
 	} from '#lib/flashcards/session.ts';
 	import { markTyped, autoGrade, typedAvailable } from '#lib/flashcards/typed.ts';
-	import { ruleText } from '#lib/flashcards/rule-text.ts';
+	import { ruleText } from '#lib/marking/rule-text.ts';
 	import type { MarkResult } from '#lib/marking/mark.ts';
 	import { getProgressStore } from '#lib/progress/browser.ts';
 	import type { ProgressStore } from '#lib/progress/store.ts';

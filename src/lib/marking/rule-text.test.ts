@@ -1,6 +1,6 @@
 import { expect, it } from 'vitest';
 import type { MarkingRule } from '#lib/marking/mark.ts';
-import { ruleText } from '#lib/flashcards/rule-text.ts';
+import { ruleText } from '#lib/marking/rule-text.ts';
 
 it.each([
 	['ae-for-ä', 'ae for ä'],

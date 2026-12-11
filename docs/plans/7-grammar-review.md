@@ -163,3 +163,4 @@ Run `npm run format`, then `npm run lint && npm run check && npm test` before ev
 ## Deviations
 
 - Cycle 1: `src/lib/content/vite-plugin.test.ts:37` pins the e2e fixture's grammar point count (1). The Problem section's grep missed it (wrong claim: "no test pins the e2e grammar fixture's item count"). The count is now 2 for the new `e2e-haben` point; the test edit is part of the fixture commit.
+- Cycle 4a (faff5d0): `makeRecord` takes the record fields (`suspended`, `schedule`, `updatedAt`) rather than `(schedule, now)`, because `reviewItem` must keep the existing record's `suspended` flag. The returned `reps` has no test until Cycle 10 (`reviewPoint`).
