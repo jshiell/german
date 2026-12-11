@@ -9,7 +9,8 @@ Text-only German review site (A1–B2): flashcards and grammar gap exercises. Ro
 1. `npm run lint` — ESLint and Prettier check
 2. `npm run check` — `svelte-kit sync` then `svelte-check`
 3. `npm test` — Vitest unit tests
-4. `npm run test:e2e` — builds once, then Playwright against the built `build/` served by `sirv-cli` with `200.html` as the single-page fallback
+4. `npm run validate-content` — validates `content/` and `e2e/content/`
+5. `npm run test:e2e` — builds once with `CONTENT_DIR=e2e/content`, then Playwright against the built `build/` served by `sirv-cli` with `200.html` as the single-page fallback
 
 `npm run format` rewrites formatting.
 
@@ -19,6 +20,18 @@ Text-only German review site (A1–B2): flashcards and grammar gap exercises. Ro
 - End-to-end tests: `e2e/*.spec.ts`, Playwright, Chromium only.
 - Shared code lives in `src/lib` and is imported as `#lib/<file>.ts` (extension required). `src/lib/levels.ts` owns the CEFR level list; import it, never redefine it.
 - The app is an SPA (`ssr = false` in `src/routes/+layout.ts`). The host must serve `200.html` for unknown paths.
+
+## Content
+
+- Files: `content/levels.json` (`{ "released": [...] }`, required), `content/<level>/words/<topic>.json`, `content/<level>/grammar/<point-id>.json`. `<level>` is lowercase (`a1`) and must match the file's `level`; the filename must equal the topic or point id.
+- Schema and rules live in `src/lib/content/schema.ts` and `validate.ts`. Every object is strict: unknown keys are errors.
+- A gap sentence has exactly one `___`. Ids match `^[a-z0-9]+(-[a-z0-9]+)*$` and are unique across words, points and items. Never reuse an id once it has shipped: the validator cannot see history, so this is a process rule.
+- Every word, point and item has `reviewed`. A level listed in `released` may contain no unreviewed content (validation fails). Dev (`serve`) shows unreviewed content; `build` drops it.
+- App code reads content only through `import content from 'virtual:content'` (typed by `src/content.d.ts`) and imports types from `schema.ts`; it never imports `load.ts` or reads files.
+- `CONTENT_DIR` (default `content`) picks the directory the build uses. e2e builds use `e2e/content`, a fully reviewed fixture tree.
+- `npm run validate-content` checks the trees; `npm run content-report` prints counts per level.
+- Prettier checks JSON outside `docs/`: run `npm run format` after editing content.
+- `@types/node` is installed and `tsconfig.json` sets `types` to `["$app/types", "node"]`; keep `$app/types` or Kit warns. `scripts/*.ts` run on Node directly, so use only erasable TypeScript syntax.
 
 ## SvelteKit 3 names
 

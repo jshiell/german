@@ -19,8 +19,8 @@
 		"lint": "eslint . && prettier --check .",
 		"format": "prettier --write .",
 		"content-report": "node scripts/content-report.ts content",
-		"validate-content": "node scripts/validate-content.ts content",
-		"verify": "npm run lint && npm run check && npm test && npm run test:e2e"
+		"validate-content": "node scripts/validate-content.ts content e2e/content",
+		"verify": "npm run lint && npm run check && npm test && npm run validate-content && npm run test:e2e"
 	},
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
