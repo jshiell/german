@@ -43,6 +43,14 @@ describe('mark', () => {
 		});
 	});
 
+	it('accepts oe for ö with a note', () => {
+		expect(mark('schoen', ['schön'])).toEqual({
+			outcome: 'accepted-with-note',
+			rules: ['oe-for-ö'],
+			expected: 'schön'
+		});
+	});
+
 	it('prefers an exact variant over a rule', () => {
 		expect(mark('Maedchen', ['Mädchen', 'Maedchen'])).toEqual({
 			outcome: 'correct',

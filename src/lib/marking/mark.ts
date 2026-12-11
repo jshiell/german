@@ -6,10 +6,11 @@ export interface MarkResult {
 	expected: string;
 }
 
-const RULE_ORDER: MarkingRule[] = ['ae-for-ä'];
+const RULE_ORDER: MarkingRule[] = ['ae-for-ä', 'oe-for-ö'];
 
 const REPLACEMENTS: Record<string, { rule: MarkingRule; text: string }> = {
-	ä: { rule: 'ae-for-ä', text: 'ae' }
+	ä: { rule: 'ae-for-ä', text: 'ae' },
+	ö: { rule: 'oe-for-ö', text: 'oe' }
 };
 
 // Returns the rules used to read `answer` as `variant`, or null when it cannot be read as it.
