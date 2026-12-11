@@ -2,12 +2,14 @@
 	import { onMount } from 'svelte';
 	import { LEVELS, type Level } from '#lib/levels.ts';
 	import { getProgressStore } from '#lib/progress/browser.ts';
+	import { parseExport } from '#lib/progress/export.ts';
 	import { requestPersistence, type PersistenceStatus } from '#lib/progress/persistence.ts';
 
 	let level = $state<Level | null>(null);
 	let levelSaved = $state(false);
 	let persistence = $state<PersistenceStatus | null>(null);
 	let storeError = $state<string | null>(null);
+	let imported = $state(false);
 
 	const persistenceText: Record<PersistenceStatus, string> = {
 		granted: 'Storage is persistent.',
@@ -32,6 +34,18 @@
 		await store.setLevel(chosen);
 		level = chosen;
 		levelSaved = true;
+	}
+
+	async function importProgress(event: Event & { currentTarget: HTMLInputElement }) {
+		const file = event.currentTarget.files?.[0];
+		if (!file) return;
+		const result = parseExport(await file.text());
+		if (!result.ok) return;
+		const store = await getProgressStore();
+		await store.replaceAll(result.data);
+		level = result.data.settings.level;
+		levelSaved = false;
+		imported = true;
 	}
 </script>
 
@@ -59,6 +73,15 @@
 
 {#if levelSaved}
 	<p>Level saved</p>
+{/if}
+
+<label>
+	Import progress
+	<input type="file" accept="application/json,.json" onchange={importProgress} />
+</label>
+
+{#if imported}
+	<p>Progress imported</p>
 {/if}
 
 <p data-testid="persistence-status">{persistence ? persistenceText[persistence] : ''}</p>
