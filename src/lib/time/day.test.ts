@@ -1,5 +1,18 @@
 import { describe, expect, it } from 'vitest';
-import { dayKey, nextDayKey } from '#lib/time/day.ts';
+import { daysBetween, dayKey, nextDayKey } from '#lib/time/day.ts';
+
+describe('daysBetween', () => {
+	it.each([
+		['2026-03-29', '2026-03-29', 0],
+		['2026-03-29', '2026-03-30', 1],
+		['2026-03-30', '2026-03-29', -1],
+		['2026-03-01', '2026-04-01', 31],
+		['2026-12-25', '2027-01-05', 11],
+		['2028-02-28', '2028-03-01', 2]
+	])('from %s to %s is %i days', (from, to, expected) => {
+		expect(daysBetween(from, to)).toBe(expected);
+	});
+});
 
 describe('nextDayKey', () => {
 	it.each([

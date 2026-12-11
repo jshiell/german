@@ -30,6 +30,11 @@ export function nextDayKey(key: string): string {
 	return new Date(utcMidnight(key) + MS_PER_DAY).toISOString().slice(0, 10);
 }
 
+// Whole calendar days from `from` to `to`; negative when `to` is earlier.
+export function daysBetween(from: string, to: string): number {
+	return Math.round((utcMidnight(to) - utcMidnight(from)) / MS_PER_DAY);
+}
+
 // The local calendar date (YYYY-MM-DD) of an instant in a time zone.
 export function dayKey(at: number, timeZone: string = runtimeTimeZone()): string {
 	const parts = formatterFor(timeZone).formatToParts(at);
