@@ -98,6 +98,42 @@ test('a wrong typed answer is shown and the point comes round again', async ({ p
 	await expect(page.getByRole('group', { name: 'Options' })).toBeVisible();
 });
 
+async function answerTyped(page: Page, sentence: string, answer: string) {
+	await expect(page.getByTestId('sentence')).toHaveText(sentence);
+	await page.getByLabel('Answer').fill(answer);
+	await page.getByRole('button', { name: 'Check' }).click();
+	await expect(page.getByTestId('feedback')).toHaveText('Correct');
+	await page.getByRole('button', { name: 'Next' }).click();
+}
+
+test('level practice asks for a level when none is chosen', async ({ page }) => {
+	await page.goto('/grammar/practice');
+
+	await page.getByRole('link', { name: 'Settings' }).click();
+
+	await expect(page.getByRole('heading', { level: 1, name: 'Settings' })).toBeVisible();
+});
+
+test('level practice runs the due points to a summary, then has nothing left', async ({ page }) => {
+	await chooseLevel(page, 'A1');
+	await page.goto('/grammar/practice');
+
+	await expect(page.getByRole('heading', { level: 1, name: 'Grammar practice' })).toBeVisible();
+	await answerTyped(page, 'Ich ___ Hunger.', 'habe');
+	await answerTyped(page, 'Ich ___ müde.', 'bin');
+	await answerTyped(page, 'Ich ___ Hunger.', 'habe');
+	await expect(page.getByTestId('sentence')).toHaveText('Du ___ mein Freund.');
+	await page.getByRole('group', { name: 'Options' }).getByRole('button', { name: 'bist' }).click();
+	await expect(page.getByTestId('feedback')).toHaveText('Correct');
+	await page.getByRole('button', { name: 'Next' }).click();
+
+	await expect(page.getByTestId('reviewed')).toHaveText('4 reviewed');
+
+	await page.reload();
+
+	await expect(page.getByText('Nothing to practise')).toBeVisible();
+});
+
 test('an unknown grammar point is not found', async ({ page }) => {
 	await page.goto('/grammar/zz-nope');
 
