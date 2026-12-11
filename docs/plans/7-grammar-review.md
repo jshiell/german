@@ -162,10 +162,12 @@ Run `npm run format`, then `npm run lint && npm run check && npm test` before ev
 
 ## Deviations
 
-- Cycle 1: `src/lib/content/vite-plugin.test.ts:37` pins the e2e fixture's grammar point count (1). The Problem section's grep missed it (wrong claim: "no test pins the e2e grammar fixture's item count"). The count is now 2 for the new `e2e-haben` point; the test edit is part of the fixture commit.
+- Cycle 1 (6414d1b): `src/lib/content/vite-plugin.test.ts:37` pins the e2e fixture's grammar point count (1). The Problem section's grep missed it (wrong claim: "no test pins the e2e grammar fixture's item count"). The count is now 2 for the new `e2e-haben` point; the test edit is part of the fixture commit.
 - Cycle 4a (faff5d0): `makeRecord` takes the record fields (`suspended`, `schedule`, `updatedAt`) rather than `(schedule, now)`, because `reviewItem` must keep the existing record's `suspended` flag. The returned `reps` has no test until Cycle 10 (`reviewPoint`).
-- Cycle 11: a placeholder `src/routes/grammar/practice/+page.svelte` lands here, not in Cycle 17, because `resolve('/grammar/practice')` in the browser page fails `svelte-check` until the route exists. Cycle 17 replaces it.
+- Cycle 11 (c32bcda): a placeholder `src/routes/grammar/practice/+page.svelte` lands here, not in Cycle 17, because `resolve('/grammar/practice')` in the browser page fails `svelte-check` until the route exists. Cycle 17 replaces it.
 - Cycle 8 (ae06736): `gapGrade` is `autoGrade` re-exported from `flashcards/typed.ts`, not a new function.
 - Cycle 12 (e08870f): a placeholder `[point]/practice/+page.svelte` landed so `resolve('/grammar/[point]/practice')` type-checks; Cycle 15 replaced it.
 - Cycle 15 (433b76a): the practice component takes a `queueFor` prop so Cycles 15 and 17 share it; the no-level check lives in the `/grammar/practice` page.
 - Cycle 16 (3ff7651): the first version re-read the derived item after the save, so a wrong answer showed the next sentence; fixed by capturing the answered item before the save, in the same commit.
+- Cycle 3 (2f6547b): the keyed queue parameter is named `newPerDay`, not `limit`.
+- Cycles 20 and 21: no commit. Grammar, scheduling and flashcards unit tests passed 10 times in a row (101 each); the full e2e suite passed 10 times over (390); `npm run verify` exited 0.
