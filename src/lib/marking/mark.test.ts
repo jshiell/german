@@ -59,6 +59,14 @@ describe('mark', () => {
 		});
 	});
 
+	it('accepts ss for ß with a note', () => {
+		expect(mark('Strasse', ['Straße'])).toEqual({
+			outcome: 'accepted-with-note',
+			rules: ['ss-for-ß'],
+			expected: 'Straße'
+		});
+	});
+
 	it('prefers an exact variant over a rule', () => {
 		expect(mark('Maedchen', ['Mädchen', 'Maedchen'])).toEqual({
 			outcome: 'correct',
