@@ -19,6 +19,17 @@ function runtimeTimeZone(): string {
 	return Intl.DateTimeFormat().resolvedOptions().timeZone;
 }
 
+const MS_PER_DAY = 86_400_000;
+
+function utcMidnight(key: string): number {
+	return Date.parse(`${key}T00:00:00Z`);
+}
+
+// The calendar date after `key`. Pure calendar arithmetic, so no time zone is involved.
+export function nextDayKey(key: string): string {
+	return new Date(utcMidnight(key) + MS_PER_DAY).toISOString().slice(0, 10);
+}
+
 // The local calendar date (YYYY-MM-DD) of an instant in a time zone.
 export function dayKey(at: number, timeZone: string = runtimeTimeZone()): string {
 	const parts = formatterFor(timeZone).formatToParts(at);
