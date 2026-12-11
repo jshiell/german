@@ -58,6 +58,35 @@ describe('grammar files', () => {
 	});
 });
 
+describe('choice items', () => {
+	const choiceItem = { ...seinPoint.items[0], type: 'choice', distractors: ['ist', 'seid'] };
+
+	function validateItem(item: unknown) {
+		return validateContent([
+			{ path: 'a1/grammar/sein-present.json', data: { ...seinPoint, items: [item] } }
+		]);
+	}
+
+	it('accepts a choice item with distractors', () => {
+		expect(validateItem(choiceItem).errors).toEqual([]);
+	});
+
+	it('rejects a choice item with no distractors', () => {
+		const { errors } = validateItem({ ...seinPoint.items[0], type: 'choice' });
+
+		expect(errors).toHaveLength(1);
+		expect(errors[0]).toMatchObject({ path: 'items.0.distractors' });
+	});
+
+	it('rejects distractors on a typed item', () => {
+		const { errors } = validateItem({ ...seinPoint.items[0], distractors: ['ist'] });
+
+		expect(errors).toHaveLength(1);
+		expect(errors[0]?.path).toBe('items.0');
+		expect(errors[0]?.message).toContain('distractors');
+	});
+});
+
 describe('gap marker', () => {
 	it.each([
 		['no gap', 'Ich bin müde.'],

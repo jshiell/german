@@ -29,16 +29,24 @@ export const WordFileSchema = z.strictObject({
 	words: z.array(WordSchema).min(1)
 });
 
-export const GrammarItemSchema = z.strictObject({
+const itemFields = {
 	id,
-	type: z.literal('typed'),
 	sentence: z.string().refine((s) => s.split(GAP_MARKER).length === 2, {
 		message: `a sentence needs exactly one ${GAP_MARKER}`
 	}),
 	translation: z.string().min(1),
 	accepted: z.array(z.string().min(1)).min(1),
 	reviewed: z.boolean()
-});
+};
+
+export const GrammarItemSchema = z.discriminatedUnion('type', [
+	z.strictObject({ ...itemFields, type: z.literal('typed') }),
+	z.strictObject({
+		...itemFields,
+		type: z.literal('choice'),
+		distractors: z.array(z.string().min(1)).min(1)
+	})
+]);
 
 export const GrammarPointSchema = z.strictObject({
 	id,
