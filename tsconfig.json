@@ -1,0 +1,9 @@
+{
+	"extends": "$app/tsconfig",
+	"compilerOptions": {
+		"strict": true,
+		"noUncheckedIndexedAccess": true
+	},
+	"include": ["src/**/*", "e2e/**/*", "*.config.ts", "*.config.js"],
+	"exclude": ["node_modules", "build", ".svelte-kit"]
+}
