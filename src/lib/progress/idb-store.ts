@@ -83,6 +83,10 @@ export async function openProgressStore({ name }: { name: string }): Promise<Pro
 				);
 			});
 		},
+		async hasProgress() {
+			const [records, log] = await Promise.all([db.count('records'), db.count('reviewLog')]);
+			return records + log > 0;
+		},
 		async getLevel() {
 			return toLevel(await db.get('settings', 'level'));
 		},

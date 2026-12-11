@@ -167,6 +167,35 @@ export function runProgressStoreContract(name: string, makeHandle: () => StoreHa
 			});
 		});
 
+		describe('hasProgress', () => {
+			it('is false for a new store, even with a level', async () => {
+				const store = await makeHandle().open();
+				expect(await store.hasProgress()).toBe(false);
+
+				await store.setLevel('A1');
+
+				expect(await store.hasProgress()).toBe(false);
+				store.close();
+			});
+
+			it('is true after a record is put', async () => {
+				const store = await makeHandle().open();
+				await store.putRecord(cardRecord('essen'));
+
+				expect(await store.hasProgress()).toBe(true);
+				store.close();
+			});
+
+			it('is true after a review is saved', async () => {
+				const store = await makeHandle().open();
+				const record = cardRecord('essen');
+				await store.saveReview({ record, entry: { key: record.key, at: 1, grade: 'good' } });
+
+				expect(await store.hasProgress()).toBe(true);
+				store.close();
+			});
+		});
+
 		it.each([
 			['a key that does not match its fields', cardRecord('essen', { key: 'card:trinken:de-en' })],
 			[
