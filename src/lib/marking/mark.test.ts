@@ -79,6 +79,28 @@ describe('mark', () => {
 		});
 	});
 
+	it.each([
+		['Gruesse', ['Grüße'], ['ue-for-ü', 'ss-for-ß'] as const, 'Grüße'],
+		['Grüsse', ['Grüße'], ['ss-for-ß'] as const, 'Grüße'],
+		['fuer Brueder', ['für Brüder'], ['ue-for-ü'] as const, 'für Brüder'],
+		['fuer Brüder', ['für Brüder'], ['ue-for-ü'] as const, 'für Brüder'],
+		['Fussgaenger', ['Fußgänger'], ['ae-for-ä', 'ss-for-ß'] as const, 'Fußgänger']
+	])('guard: combines rules per occurrence: %s', (answer, accepted, rules, expected) => {
+		expect(mark(answer, accepted)).toEqual({
+			outcome: 'accepted-with-note',
+			rules,
+			expected
+		});
+	});
+
+	it('guard: rules never apply to the learner answer', () => {
+		expect(mark('Mädchen', ['Maedchen'])).toEqual({
+			outcome: 'wrong',
+			rules: [],
+			expected: 'Maedchen'
+		});
+	});
+
 	it('prefers an exact variant over a rule', () => {
 		expect(mark('Maedchen', ['Mädchen', 'Maedchen'])).toEqual({
 			outcome: 'correct',
