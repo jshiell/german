@@ -3,7 +3,13 @@
 	import { cardsForDeck } from '#lib/flashcards/cards.ts';
 	import { buildQueue } from '#lib/flashcards/queue.ts';
 	import { reviewCard } from '#lib/flashcards/review.ts';
-	import { answer, currentCard, startSession, type Session } from '#lib/flashcards/session.ts';
+	import {
+		answer,
+		currentCard,
+		startSession,
+		summary,
+		type Session
+	} from '#lib/flashcards/session.ts';
 	import { getProgressStore } from '#lib/progress/browser.ts';
 	import type { ProgressStore } from '#lib/progress/store.ts';
 	import { createScheduler, type GradeName, type Scheduler } from '#lib/scheduling/scheduler.ts';
@@ -56,6 +62,10 @@
 
 {#if storeError}
 	<p role="alert">Progress storage is unavailable: {storeError}</p>
+{:else if session && !card}
+	{@const result = summary(session)}
+	<h2>Session complete</h2>
+	<p data-testid="reviewed">{result.reviewed} reviewed</p>
 {:else if card}
 	<p data-testid="front">{card.front}</p>
 	{#if revealed}
