@@ -71,6 +71,33 @@ test('exporting downloads the progress and clears the reminder', async ({ page }
 	await expect(page.getByTestId('export-reminder')).toHaveCount(0);
 });
 
+test.describe('importing a bad file', () => {
+	const badFiles = [
+		['an unknown key', exportFile({ ...validExport, extra: true })],
+		[
+			'text that is not JSON',
+			{ name: 'notes.json', mimeType: 'application/json', buffer: Buffer.from('nope') }
+		]
+	] as const;
+
+	for (const [label, file] of badFiles) {
+		test(`shows an error and keeps the existing data for ${label}`, async ({ page }) => {
+			await page.goto('/settings');
+			await page.getByLabel('Import progress').setInputFiles(exportFile(validExport));
+			await expect(page.getByText('Progress imported')).toBeVisible();
+
+			await page.getByLabel('Import progress').setInputFiles(file);
+
+			await expect(page.getByRole('alert')).toContainText('Import failed');
+			await expect(page.getByText('Progress imported')).toHaveCount(0);
+			await page.reload();
+			await expect(
+				page.getByRole('group', { name: 'Level' }).getByRole('radio', { name: 'A2' })
+			).toBeChecked();
+		});
+	}
+});
+
 test('importing a valid export confirms it and selects the imported level', async ({ page }) => {
 	await page.goto('/settings');
 

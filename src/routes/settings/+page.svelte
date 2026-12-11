@@ -11,6 +11,7 @@
 	let persistence = $state<PersistenceStatus | null>(null);
 	let storeError = $state<string | null>(null);
 	let imported = $state(false);
+	let importError = $state<string | null>(null);
 	let reminderDue = $state(false);
 
 	const persistenceText: Record<PersistenceStatus, string> = {
@@ -42,8 +43,13 @@
 	async function importProgress(event: Event & { currentTarget: HTMLInputElement }) {
 		const file = event.currentTarget.files?.[0];
 		if (!file) return;
+		imported = false;
+		importError = null;
 		const result = parseExport(await file.text());
-		if (!result.ok) return;
+		if (!result.ok) {
+			importError = result.error;
+			return;
+		}
 		const store = await getProgressStore();
 		await store.replaceAll(result.data);
 		level = result.data.settings.level;
@@ -115,6 +121,10 @@
 	<p data-testid="export-reminder">
 		Your progress has not been exported in the last 14 days. Export a backup.
 	</p>
+{/if}
+
+{#if importError}
+	<p role="alert">Import failed: {importError}. Your existing progress is unchanged.</p>
 {/if}
 
 {#if imported}
