@@ -11,4 +11,5 @@
 	{/each}
 </ul>
 
+<p><a href={resolve('/flashcards')}>Flashcards</a></p>
 <p><a href={resolve('/settings')}>Settings</a></p>
