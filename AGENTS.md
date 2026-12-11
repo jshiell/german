@@ -42,6 +42,13 @@ Text-only German review site (A1–B2): flashcards and grammar gap exercises. Ro
 - The export file is the only backup path; there is no server. `lastExportAt` is device state: it is not exported and survives an import.
 - Dev databases can go stale after a structure change: delete the `german-progress` database in the browser's devtools.
 
+## Marking and time
+
+- Typed answers go through `mark(answer, accepted)` in `src/lib/marking/mark.ts`. It trims, NFC-normalises, and is case- and whitespace-sensitive inside the answer. It returns `correct` (exact match on any variant, checked first), `accepted-with-note` (the answer wrote `ä ö ü ß` out as `ae oe ue ss`, with the `rules` used) or `wrong`. Rules apply only to the accepted variant, never to the learner's answer. Articles and punctuation are the caller's concern. An empty `accepted` throws.
+- Picking from fixed options goes through `markChoice(chosen, accepted)`: exact NFC membership, no trim, no rules.
+- Code that needs the time takes a `Clock` (`src/lib/time/clock.ts`): `systemClock` in the app, `fixedClock(at)` in unit tests. Do not call `Date.now()` or `new Date()` in app code for scheduling or reminders. In e2e, drive time with `page.clock`.
+- `src/lib/time/day.ts` owns day arithmetic. `dayKey(at, timeZone?)` is the local `YYYY-MM-DD`. `nextDayKey` and `daysBetween` are calendar arithmetic on those keys. `startOfNextDay(at, timeZone?)` is the next local midnight instant. Do not compute days as `24 * 3600 * 1000`: local days are 23 to 26 hours long. `nextDayKey(dayKey(at))` can differ from `dayKey(startOfNextDay(at))` when a zone skips a whole date (for example `Pacific/Apia`, 2011-12-30).
+
 ## SvelteKit 3 names
 
 SvelteKit 3 differs from 2. Use `#lib`, not `$lib`; `$app/env`, not `$app/environment`; Kit and adapter options live in `vite.config.ts`, there is no `svelte.config.js`; `tsconfig.json` extends `$app/tsconfig`.
