@@ -37,3 +37,9 @@ export const ProgressRecordSchema = z
 	});
 
 export type ProgressRecord = z.infer<typeof ProgressRecordSchema>;
+
+export interface ReviewLogEntry {
+	key: string;
+	at: number;
+	grade: 'again' | 'hard' | 'good' | 'easy';
+}

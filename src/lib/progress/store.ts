@@ -1,8 +1,10 @@
-import type { ProgressRecord } from '#lib/progress/schema.ts';
+import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
 
 export interface ProgressStore {
 	getRecord(key: string): Promise<ProgressRecord | undefined>;
 	putRecord(record: ProgressRecord): Promise<void>;
 	listRecords(): Promise<ProgressRecord[]>;
+	saveReview(review: { record: ProgressRecord; entry: ReviewLogEntry }): Promise<void>;
+	listReviewLog(): Promise<ReviewLogEntry[]>;
 	close(): void;
 }

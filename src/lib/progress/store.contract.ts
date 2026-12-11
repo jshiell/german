@@ -50,6 +50,21 @@ export function runProgressStoreContract(name: string, makeHandle: () => StoreHa
 			store.close();
 		});
 
+		it('saves a review: the record and one log entry, kept after reopen', async () => {
+			const handle = makeHandle();
+			const record = cardRecord('essen');
+			const entry = { key: record.key, at: 5000, grade: 'good' } as const;
+			const first = await handle.open();
+			await first.saveReview({ record, entry });
+			first.close();
+
+			const second = await handle.open();
+
+			expect(await second.getRecord(record.key)).toEqual(record);
+			expect(await second.listReviewLog()).toEqual([entry]);
+			second.close();
+		});
+
 		it.each([
 			['a key that does not match its fields', cardRecord('essen', { key: 'card:trinken:de-en' })],
 			[
