@@ -114,3 +114,6 @@ None existing. New tests that pin user-visible text, all added in this plan:
 
 ## Deviations
 
+- Commit `b068276` (cycle 5): added `docs` to `.prettierignore`, which the plan did not list, so Prettier does not rewrite plan markdown.
+- Commit `3f4342d` (cycle 1): `check` keeps `svelte-kit sync` before `svelte-check`; whether it is strictly needed was not tested.
+
