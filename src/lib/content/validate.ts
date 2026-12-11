@@ -41,19 +41,44 @@ export function validateContent(files: ContentFile[]): {
 	return { errors, content };
 }
 
-function parseFile(
-	file: ContentFile
-): { ok: true; file: ParsedFile } | { ok: false; errors: ContentError[] } {
-	if (file.path.includes('/grammar/')) {
-		const parsed = GrammarPointSchema.safeParse(file.data);
-		return parsed.success
-			? { ok: true, file: { path: file.path, kind: 'grammar', point: parsed.data } }
-			: { ok: false, errors: toContentErrors(file.path, parsed.error.issues) };
+const CONTENT_PATH = /^([a-z0-9]+)\/(words|grammar)\/([^/]+)\.json$/;
+
+type ParseResult = { ok: true; file: ParsedFile } | { ok: false; errors: ContentError[] };
+
+function parseFile(file: ContentFile): ParseResult {
+	const match = CONTENT_PATH.exec(file.path);
+	if (!match) {
+		return fail(file.path, '', 'expected <level>/words|grammar/<name>.json');
 	}
+	const [, directory = '', kind = '', name = ''] = match;
+
+	if (kind === 'grammar') {
+		const parsed = GrammarPointSchema.safeParse(file.data);
+		if (!parsed.success)
+			return { ok: false, errors: toContentErrors(file.path, parsed.error.issues) };
+		const point = parsed.data;
+		if (point.level.toLowerCase() !== directory) {
+			return fail(file.path, 'level', `level ${point.level} does not match directory ${directory}`);
+		}
+		if (point.id !== name) return fail(file.path, 'id', `id "${point.id}" does not match filename`);
+		return { ok: true, file: { path: file.path, kind: 'grammar', point } };
+	}
+
 	const parsed = WordFileSchema.safeParse(file.data);
-	return parsed.success
-		? { ok: true, file: { path: file.path, kind: 'words', deck: parsed.data } }
-		: { ok: false, errors: toContentErrors(file.path, parsed.error.issues) };
+	if (!parsed.success)
+		return { ok: false, errors: toContentErrors(file.path, parsed.error.issues) };
+	const deck = parsed.data;
+	if (deck.level.toLowerCase() !== directory) {
+		return fail(file.path, 'level', `level ${deck.level} does not match directory ${directory}`);
+	}
+	if (deck.topic !== name) {
+		return fail(file.path, 'topic', `topic "${deck.topic}" does not match filename`);
+	}
+	return { ok: true, file: { path: file.path, kind: 'words', deck } };
+}
+
+function fail(file: string, path: string, message: string): ParseResult {
+	return { ok: false, errors: [{ file, path, message }] };
 }
 
 function idsIn(file: ParsedFile): { id: string; path: string }[] {

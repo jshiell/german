@@ -79,6 +79,21 @@ describe('id format', () => {
 	});
 });
 
+describe('file paths', () => {
+	it.each([
+		['a directory that disagrees with the level', 'a2/words/food.json', food, 'level'],
+		['a filename that is not the topic', 'a1/words/drinks.json', food, 'topic'],
+		['a filename that is not the point id', 'a1/grammar/sein.json', seinPoint, 'id'],
+		['an unknown kind', 'a1/verbs/food.json', food, ''],
+		['a path with no kind directory', 'food.json', food, '']
+	])('rejects %s', (_name, path, data, errorPath) => {
+		const { errors } = validateContent([{ path, data }]);
+
+		expect(errors).toHaveLength(1);
+		expect(errors[0]).toMatchObject({ file: path, path: errorPath });
+	});
+});
+
 describe('duplicate ids', () => {
 	it('rejects an id shared by files, naming the first file', () => {
 		const point = { ...seinPoint, items: [{ ...seinPoint.items[0], id: 'brot' }] };
