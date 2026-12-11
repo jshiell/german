@@ -149,4 +149,5 @@ None existing. This module has no learner-facing text. The new tests pin error w
 
 - Cycle 7b (`56e8c8f`): the within-file duplicate id test was red, not a guard, because the cross-file pass did not exist yet.
 - Cycle 9: `validateContent` treats a missing `levels.json` as `released: []`, so earlier tests stay unchanged. The "missing `levels.json` errors" rule moves to `loadContentDir` (cycle 11).
+- Cycle 16b: `vite.config.ts` imports the plugin by relative path (`./src/lib/content/vite-plugin.ts`), not `#lib`; I did not test `#lib` in the config. Vitest runs the plugin with command `serve`, so the seed's unreviewed items reach the test. `createContentPlugin({ dir })` takes `dir` from 16b, so the `dir` part of the 16c test is a guard.
 
