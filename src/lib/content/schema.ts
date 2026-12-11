@@ -3,6 +3,8 @@ import { LEVELS } from '#lib/levels.ts';
 
 export const LevelSchema = z.enum(LEVELS);
 
+export const GAP_MARKER = '___';
+
 const id = z.string().min(1);
 
 export const WordSchema = z
@@ -30,7 +32,9 @@ export const WordFileSchema = z.strictObject({
 export const GrammarItemSchema = z.strictObject({
 	id,
 	type: z.literal('typed'),
-	sentence: z.string().min(1),
+	sentence: z.string().refine((s) => s.split(GAP_MARKER).length === 2, {
+		message: `a sentence needs exactly one ${GAP_MARKER}`
+	}),
 	translation: z.string().min(1),
 	accepted: z.array(z.string().min(1)).min(1),
 	reviewed: z.boolean()

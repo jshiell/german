@@ -58,6 +58,22 @@ describe('grammar files', () => {
 	});
 });
 
+describe('gap marker', () => {
+	it.each([
+		['no gap', 'Ich bin müde.'],
+		['two gaps', 'Ich ___ ___ müde.']
+	])('rejects a sentence with %s', (_name, sentence) => {
+		const item = { ...seinPoint.items[0], sentence };
+
+		const { errors } = validateContent([
+			{ path: 'a1/grammar/sein-present.json', data: { ...seinPoint, items: [item] } }
+		]);
+
+		expect(errors).toHaveLength(1);
+		expect(errors[0]).toMatchObject({ path: 'items.0.sentence' });
+	});
+});
+
 describe('word files', () => {
 	it('accepts a good word file', () => {
 		const { errors, content } = validateContent([{ path: 'a1/words/food.json', data: food }]);
