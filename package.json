@@ -14,12 +14,15 @@
 		"build": "vite build",
 		"preview": "vite preview",
 		"check": "svelte-kit sync && svelte-check",
-		"test": "vitest run"
+		"test": "vitest run",
+		"test:e2e": "npm run build && playwright test"
 	},
 	"devDependencies": {
+		"@playwright/test": "^1.66.0",
 		"@sveltejs/adapter-static": "^4.0.1",
 		"@sveltejs/kit": "^3.5.2",
 		"@sveltejs/vite-plugin-svelte": "^7.3.3",
+		"sirv-cli": "^3.0.1",
 		"svelte": "^5.60.2",
 		"svelte-check": "^4.7.9",
 		"typescript": "~6.0",
