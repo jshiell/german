@@ -67,6 +67,18 @@ describe('mark', () => {
 		});
 	});
 
+	it.each([
+		['Ä', 'Aepfel', 'Äpfel', 'ae-for-ä'],
+		['Ö', 'Oel', 'Öl', 'oe-for-ö'],
+		['Ü', 'Uebung', 'Übung', 'ue-for-ü']
+	])('accepts a capital umlaut written out: %s', (_capital, answer, variant, rule) => {
+		expect(mark(answer, [variant])).toEqual({
+			outcome: 'accepted-with-note',
+			rules: [rule],
+			expected: variant
+		});
+	});
+
 	it('prefers an exact variant over a rule', () => {
 		expect(mark('Maedchen', ['Mädchen', 'Maedchen'])).toEqual({
 			outcome: 'correct',

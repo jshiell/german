@@ -12,6 +12,9 @@ const REPLACEMENTS: Record<string, { rule: MarkingRule; text: string }> = {
 	ä: { rule: 'ae-for-ä', text: 'ae' },
 	ö: { rule: 'oe-for-ö', text: 'oe' },
 	ü: { rule: 'ue-for-ü', text: 'ue' },
+	Ä: { rule: 'ae-for-ä', text: 'Ae' },
+	Ö: { rule: 'oe-for-ö', text: 'Oe' },
+	Ü: { rule: 'ue-for-ü', text: 'Ue' },
 	ß: { rule: 'ss-for-ß', text: 'ss' }
 };
 
