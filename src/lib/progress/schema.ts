@@ -49,12 +49,26 @@ export type ReviewLogEntry = z.infer<typeof ReviewLogEntrySchema>;
 
 export const CURRENT_SCHEMA_VERSION = 1;
 
-export const ProgressExportSchema = z.strictObject({
-	schemaVersion: z.literal(CURRENT_SCHEMA_VERSION),
-	exportedAt: z.string().min(1),
-	settings: z.strictObject({ level: z.enum(LEVELS).nullable() }),
-	records: z.array(ProgressRecordSchema),
-	reviewLog: z.array(ReviewLogEntrySchema)
-});
+export const ProgressExportSchema = z
+	.strictObject({
+		schemaVersion: z.literal(CURRENT_SCHEMA_VERSION),
+		exportedAt: z.string().min(1),
+		settings: z.strictObject({ level: z.enum(LEVELS).nullable() }),
+		records: z.array(ProgressRecordSchema),
+		reviewLog: z.array(ReviewLogEntrySchema)
+	})
+	.superRefine((data, ctx) => {
+		const seen = new Set<string>();
+		data.records.forEach((record, index) => {
+			if (seen.has(record.key)) {
+				ctx.addIssue({
+					code: 'custom',
+					path: ['records', index, 'key'],
+					message: `duplicate record key ${record.key}`
+				});
+			}
+			seen.add(record.key);
+		});
+	});
 
 export type ProgressExport = z.infer<typeof ProgressExportSchema>;
