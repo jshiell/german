@@ -90,6 +90,19 @@ test('a new card graded good twice leaves the session', async ({ page }) => {
 	await expect(page.getByTestId('reviewed')).toHaveText('7 reviewed');
 });
 
+test('a card graded again comes round again in the session', async ({ page }) => {
+	await page.goto('/flashcards/a1-food/study');
+
+	await page.getByRole('button', { name: 'Reveal' }).click();
+	await page.getByRole('button', { name: 'Again' }).click();
+	for (let i = 0; i < 5; i++) {
+		await page.getByRole('button', { name: 'Reveal' }).click();
+		await page.getByRole('button', { name: 'Easy' }).click();
+	}
+
+	await expect(page.getByTestId('front')).toHaveText('das Brot');
+});
+
 test('without a level the deck browser points to settings', async ({ page }) => {
 	await page.goto('/flashcards');
 
