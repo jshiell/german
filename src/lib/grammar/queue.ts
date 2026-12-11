@@ -1,0 +1,33 @@
+import type { GrammarPoint } from '#lib/content/schema.ts';
+import { pointEntry, type PointEntry } from '#lib/grammar/points.ts';
+import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
+import { buildKeyedQueue } from '#lib/scheduling/queue.ts';
+
+export const NEW_POINTS_PER_DAY = 5;
+
+export interface PointQueueInput {
+	points: GrammarPoint[];
+	records: ProgressRecord[];
+	log: ReviewLogEntry[];
+	now: number;
+	timeZone?: string;
+}
+
+/** Due points by due time, then new points in content order up to the day's allowance (`point:` log keys only). */
+export function buildPointQueue({
+	points,
+	records,
+	log,
+	now,
+	timeZone
+}: PointQueueInput): PointEntry[] {
+	return buildKeyedQueue({
+		entries: points.map(pointEntry),
+		records,
+		log,
+		now,
+		keyPrefix: 'point:',
+		newPerDay: NEW_POINTS_PER_DAY,
+		timeZone
+	});
+}
