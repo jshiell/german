@@ -47,6 +47,30 @@ test('a point page shows its title and explanation, and offers practice', async 
 	);
 });
 
+test('a typed gap is checked and explained', async ({ page }) => {
+	await page.goto('/grammar/e2e-haben/practice');
+
+	await expect(page.getByText('Ich ___ Hunger.')).toBeVisible();
+	await page.getByLabel('Answer').fill('habe');
+	await page.getByRole('button', { name: 'Check' }).click();
+
+	await expect(page.getByTestId('feedback')).toHaveText('Correct');
+	await expect(page.getByText('Ich habe Hunger.')).toBeVisible();
+	await expect(page.getByText('I am hungry.')).toBeVisible();
+	await expect(page.getByText('haben: ich habe, du hast.')).toBeVisible();
+});
+
+test('the next review of a point moves on to its next sentence', async ({ page }) => {
+	await page.goto('/grammar/e2e-sein/practice');
+
+	await expect(page.getByText('Ich ___ müde.')).toBeVisible();
+	await page.getByLabel('Answer').fill('bin');
+	await page.getByRole('button', { name: 'Check' }).click();
+	await page.getByRole('button', { name: 'Next' }).click();
+
+	await expect(page.getByText('Du ___ mein Freund.')).toBeVisible();
+});
+
 test('an unknown grammar point is not found', async ({ page }) => {
 	await page.goto('/grammar/zz-nope');
 

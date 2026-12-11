@@ -1,0 +1,132 @@
+<script lang="ts">
+	import { onMount } from 'svelte';
+	import type { GrammarItem } from '#lib/content/schema.ts';
+	import {
+		answer,
+		currentCard,
+		startSession,
+		summary,
+		type Session
+	} from '#lib/flashcards/session.ts';
+	import { fillGap, gapGrade, markGap } from '#lib/grammar/gap.ts';
+	import { itemFor, type PointEntry } from '#lib/grammar/points.ts';
+	import { reviewPoint } from '#lib/grammar/review.ts';
+	import { ruleText } from '#lib/marking/rule-text.ts';
+	import type { MarkResult } from '#lib/marking/mark.ts';
+	import { getProgressStore } from '#lib/progress/browser.ts';
+	import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
+	import type { ProgressStore } from '#lib/progress/store.ts';
+	import { parseSchedule } from '#lib/scheduling/schedule.ts';
+	import { createScheduler, type Scheduler } from '#lib/scheduling/scheduler.ts';
+	import { systemClock } from '#lib/time/clock.ts';
+	import SessionDone from '#lib/SessionDone.svelte';
+
+	let {
+		queueFor,
+		emptyText
+	}: {
+		queueFor: (input: {
+			records: ProgressRecord[];
+			log: ReviewLogEntry[];
+			now: number;
+		}) => PointEntry[];
+		emptyText: string;
+	} = $props();
+
+	interface Feedback {
+		result: MarkResult;
+		item: GrammarItem;
+		next: Session<PointEntry>;
+	}
+
+	let session = $state<Session<PointEntry> | null>(null);
+	let reps = $state<Record<string, number>>({});
+	let typedAnswer = $state('');
+	let feedback = $state<Feedback | null>(null);
+	let storeError = $state<string | null>(null);
+	let store: ProgressStore | undefined;
+	let scheduler: Scheduler | undefined;
+
+	const entry = $derived(session ? currentCard(session) : undefined);
+	const item = $derived(entry ? itemFor(entry.point, reps[entry.key] ?? 0) : undefined);
+
+	onMount(async () => {
+		try {
+			store = await getProgressStore();
+			scheduler = await createScheduler();
+			const [records, log] = await Promise.all([store.listRecords(), store.listReviewLog()]);
+			reps = Object.fromEntries(
+				records.map((record) => [record.key, parseSchedule(record.schedule)?.reps ?? 0])
+			);
+			session = startSession(queueFor({ records, log, now: systemClock.now() }));
+		} catch (error) {
+			storeError = error instanceof Error ? error.message : String(error);
+		}
+	});
+
+	async function check(given: string) {
+		if (!session || !entry || !item || !store || !scheduler) return;
+		const result = markGap(item, given);
+		const now = systemClock.now();
+		try {
+			const saved = await reviewPoint({
+				scheduler,
+				store,
+				point: entry.point,
+				grade: gapGrade(result),
+				now
+			});
+			reps[entry.key] = saved.reps;
+			feedback = {
+				result,
+				item,
+				next: answer(session, gapGrade(result), saved.dueAt, now)
+			};
+		} catch (error) {
+			storeError = error instanceof Error ? error.message : String(error);
+		}
+	}
+
+	function checkTyped(event: SubmitEvent) {
+		event.preventDefault();
+		void check(typedAnswer);
+	}
+
+	function advance() {
+		if (!feedback) return;
+		session = feedback.next;
+		typedAnswer = '';
+		feedback = null;
+	}
+</script>
+
+{#if storeError}
+	<p role="alert">Progress storage is unavailable: {storeError}</p>
+{:else if session && !entry}
+	<SessionDone result={summary(session)} {emptyText} />
+{:else if entry && item}
+	{#if feedback}
+		<p data-testid="feedback">
+			{#if feedback.result.outcome === 'wrong'}
+				Wrong. Expected {feedback.result.expected}
+			{:else if feedback.result.outcome === 'accepted-with-note'}
+				Correct, written with {feedback.result.rules.map(ruleText).join(', ')}. Expected {feedback
+					.result.expected}
+			{:else}
+				Correct
+			{/if}
+		</p>
+		<p data-testid="filled">{fillGap(feedback.item, feedback.result.expected)}</p>
+		<p data-testid="translation">{feedback.item.translation}</p>
+		<p data-testid="explanation">{entry.point.explanation}</p>
+		<button type="button" onclick={advance}>Next</button>
+	{:else}
+		<p data-testid="sentence">{item.sentence}</p>
+		{#if item.type === 'typed'}
+			<form onsubmit={checkTyped}>
+				<label>Answer <input bind:value={typedAnswer} autocomplete="off" /></label>
+				<button type="submit">Check</button>
+			</form>
+		{/if}
+	{/if}
+{/if}
