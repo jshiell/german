@@ -15,6 +15,23 @@ function run(script: string, ...args: string[]) {
 	return { status: result.status, out: result.stdout + result.stderr };
 }
 
+describe('content-report', () => {
+	it('prints a line for every level', () => {
+		const { status, out } = run('content-report.ts', 'content');
+
+		expect(status).toBe(0);
+		for (const level of ['A1', 'A2', 'B1', 'B2'])
+			expect(out).toMatch(new RegExp(`^${level}\\b`, 'm'));
+	});
+
+	it('exits 1 when the content does not validate', () => {
+		const { status, out } = run('content-report.ts', bad);
+
+		expect(status).toBe(1);
+		expect(out).toContain('words.0.article');
+	});
+});
+
 describe('validate-content', () => {
 	it('exits 0 for good content', () => {
 		expect(run('validate-content.ts', good).status).toBe(0);
