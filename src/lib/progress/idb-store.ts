@@ -70,6 +70,19 @@ export async function openProgressStore({ name }: { name: string }): Promise<Pro
 			});
 		},
 		listReviewLog: () => db.getAll('reviewLog') as Promise<ReviewLogEntry[]>,
+		async replaceAll(data) {
+			await writeAtomically(db, ['records', 'reviewLog', 'settings'], (tx, track) => {
+				track(tx.objectStore('records').clear());
+				track(tx.objectStore('reviewLog').clear());
+				for (const record of data.records) track(tx.objectStore('records').put(record));
+				for (const entry of data.reviewLog) track(tx.objectStore('reviewLog').add(entry));
+				track(
+					data.settings.level === null
+						? tx.objectStore('settings').delete('level')
+						: tx.objectStore('settings').put(data.settings.level, 'level')
+				);
+			});
+		},
 		async getLevel() {
 			return toLevel(await db.get('settings', 'level'));
 		},

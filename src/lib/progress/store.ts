@@ -8,6 +8,7 @@ export interface ProgressStore {
 	saveReview(review: { record: ProgressRecord; entry: ReviewLogEntry }): Promise<void>;
 	listReviewLog(): Promise<ReviewLogEntry[]>;
 	exportData(exportedAt: string): Promise<ProgressExport>;
+	replaceAll(data: ProgressExport): Promise<void>;
 	getLevel(): Promise<Level | null>;
 	setLevel(level: Level): Promise<void>;
 	close(): void;

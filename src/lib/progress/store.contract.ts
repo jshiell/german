@@ -112,6 +112,42 @@ export function runProgressStoreContract(name: string, makeHandle: () => StoreHa
 			store.close();
 		});
 
+		describe('replaceAll', () => {
+			const exportedAt = '2026-01-01T00:00:00.000Z';
+
+			it('makes the store equal to the imported data and drops what was there', async () => {
+				const source = await makeHandle().open();
+				const record = cardRecord('essen');
+				await source.saveReview({ record, entry: { key: record.key, at: 1, grade: 'good' } });
+				await source.setLevel('A2');
+				const data = await source.exportData(exportedAt);
+				source.close();
+
+				const target = await makeHandle().open();
+				const old = cardRecord('trinken');
+				await target.saveReview({ record: old, entry: { key: old.key, at: 2, grade: 'again' } });
+				await target.setLevel('B2');
+				await target.replaceAll(data);
+
+				expect(await target.exportData(exportedAt)).toEqual(data);
+				expect(await target.getRecord(old.key)).toBeUndefined();
+				target.close();
+			});
+
+			it('clears the level when the import has none', async () => {
+				const empty = await makeHandle().open();
+				const data = await empty.exportData(exportedAt);
+				empty.close();
+
+				const target = await makeHandle().open();
+				await target.setLevel('B2');
+				await target.replaceAll(data);
+
+				expect(await target.getLevel()).toBeNull();
+				target.close();
+			});
+		});
+
 		it.each([
 			['a key that does not match its fields', cardRecord('essen', { key: 'card:trinken:de-en' })],
 			[
