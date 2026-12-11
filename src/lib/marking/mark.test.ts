@@ -8,4 +8,19 @@ describe('mark', () => {
 	])('an exact answer is correct: %s', (_label, answer, accepted, expected) => {
 		expect(mark(answer, accepted)).toEqual({ outcome: 'correct', rules: [], expected });
 	});
+
+	it.each([
+		['a different case', 'essen', ['Essen']],
+		['a different word', 'Trinken', ['Essen', 'Speise']]
+	])('anything else is wrong: %s', (_label, answer, accepted) => {
+		expect(mark(answer, accepted)).toEqual({
+			outcome: 'wrong',
+			rules: [],
+			expected: accepted[0]
+		});
+	});
+
+	it('throws for an empty list of accepted answers', () => {
+		expect(() => mark('Essen', [])).toThrow();
+	});
 });

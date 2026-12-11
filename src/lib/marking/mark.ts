@@ -7,6 +7,9 @@ export interface MarkResult {
 }
 
 export function mark(answer: string, accepted: string[]): MarkResult {
+	const [first] = accepted;
+	if (first === undefined) throw new Error('mark needs at least one accepted answer');
 	const exact = accepted.find((variant) => variant === answer);
-	return { outcome: 'correct', rules: [], expected: exact ?? answer };
+	if (exact !== undefined) return { outcome: 'correct', rules: [], expected: exact };
+	return { outcome: 'wrong', rules: [], expected: first };
 }
