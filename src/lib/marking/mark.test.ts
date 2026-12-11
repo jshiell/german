@@ -13,6 +13,17 @@ describe('markChoice', () => {
 		expect(markChoice('die', ['der', 'das'])).toEqual({ outcome: 'wrong', expected: 'der' });
 	});
 
+	it.each([
+		['ss for ß', 'Masse', ['Maße']],
+		['a different case', 'maße', ['Maße']]
+	])('guard: a chosen option is wrong for %s', (_label, chosen, accepted) => {
+		expect(markChoice(chosen, accepted)).toEqual({ outcome: 'wrong', expected: 'Maße' });
+	});
+
+	it('guard: an exact option with ß is correct', () => {
+		expect(markChoice('Maße', ['Maße'])).toEqual({ outcome: 'correct', expected: 'Maße' });
+	});
+
 	it('does not trim or apply rules', () => {
 		expect(markChoice(' Mädchen', ['Mädchen']).outcome).toBe('wrong');
 		expect(markChoice('Maedchen', ['Mädchen']).outcome).toBe('wrong');
@@ -117,6 +128,17 @@ describe('mark', () => {
 			outcome: 'accepted-with-note',
 			rules,
 			expected
+		});
+	});
+
+	it.each([
+		['a dropped umlaut', 'Madchen', ['Mädchen']],
+		['a lower-case capital umlaut', 'aepfel', ['Äpfel']]
+	])('guard: stays wrong for %s', (_label, answer, accepted) => {
+		expect(mark(answer, accepted)).toEqual({
+			outcome: 'wrong',
+			rules: [],
+			expected: accepted[0]
 		});
 	});
 
