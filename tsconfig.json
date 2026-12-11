@@ -3,8 +3,9 @@
 	"compilerOptions": {
 		"types": ["$app/types", "node"],
 		"strict": true,
+		"erasableSyntaxOnly": true,
 		"noUncheckedIndexedAccess": true
 	},
-	"include": ["src/**/*", "e2e/**/*", "*.config.ts", "*.config.js"],
+	"include": ["src/**/*", "e2e/**/*", "scripts/**/*", "*.config.ts", "*.config.js"],
 	"exclude": ["node_modules", "build", ".svelte-kit"]
 }
