@@ -1,5 +1,32 @@
 import { describe, expect, it } from 'vitest';
-import { mark } from '#lib/marking/mark.ts';
+import { mark, markChoice } from '#lib/marking/mark.ts';
+
+describe('markChoice', () => {
+	it.each([
+		['the only variant', 'der', ['der'], 'der'],
+		['a later variant', 'das', ['der', 'das'], 'das']
+	])('a chosen option that is accepted is correct: %s', (_label, chosen, accepted, expected) => {
+		expect(markChoice(chosen, accepted)).toEqual({ outcome: 'correct', expected });
+	});
+
+	it('a chosen option that is not accepted is wrong and reports the first variant', () => {
+		expect(markChoice('die', ['der', 'das'])).toEqual({ outcome: 'wrong', expected: 'der' });
+	});
+
+	it('does not trim or apply rules', () => {
+		expect(markChoice(' Mädchen', ['Mädchen']).outcome).toBe('wrong');
+		expect(markChoice('Maedchen', ['Mädchen']).outcome).toBe('wrong');
+	});
+
+	it('matches across Unicode normalisation forms', () => {
+		const composed = 'Mädchen';
+		expect(markChoice(composed.normalize('NFD'), [composed]).outcome).toBe('correct');
+	});
+
+	it('throws for an empty list of accepted answers', () => {
+		expect(() => markChoice('der', [])).toThrow();
+	});
+});
 
 describe('mark', () => {
 	it.each([

@@ -49,3 +49,20 @@ export function mark(rawAnswer: string, rawAccepted: string[]): MarkResult {
 	}
 	return { outcome: 'wrong', rules: [], expected: first };
 }
+
+export interface ChoiceResult {
+	outcome: 'correct' | 'wrong';
+	expected: string;
+}
+
+// For picking from fixed options: exact membership only, with no trimming and no rules.
+export function markChoice(chosen: string, rawAccepted: string[]): ChoiceResult {
+	const accepted = rawAccepted.map((variant) => variant.normalize('NFC'));
+	const [first] = accepted;
+	if (first === undefined) throw new Error('markChoice needs at least one accepted answer');
+	const normalisedChoice = chosen.normalize('NFC');
+	const match = accepted.find((variant) => variant === normalisedChoice);
+	return match === undefined
+		? { outcome: 'wrong', expected: first }
+		: { outcome: 'correct', expected: match };
+}
