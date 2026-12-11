@@ -79,6 +79,33 @@ describe('id format', () => {
 	});
 });
 
+describe('duplicate ids', () => {
+	it('rejects an id shared by files, naming the first file', () => {
+		const point = { ...seinPoint, items: [{ ...seinPoint.items[0], id: 'brot' }] };
+
+		const { errors, content } = validateContent([
+			{ path: 'a1/words/food.json', data: food },
+			{ path: 'a1/grammar/sein-present.json', data: point }
+		]);
+
+		expect(errors).toHaveLength(1);
+		expect(errors[0]).toMatchObject({ file: 'a1/grammar/sein-present.json', path: 'items.0.id' });
+		expect(errors[0]?.message).toContain('a1/words/food.json');
+		expect(content.grammar).toEqual([]);
+	});
+
+	it('rejects an id repeated inside one file', () => {
+		const twin = { ...seinPoint.items[0], id: 'sein-present' };
+
+		const { errors } = validateContent([
+			{ path: 'a1/grammar/sein-present.json', data: { ...seinPoint, items: [twin] } }
+		]);
+
+		expect(errors).toHaveLength(1);
+		expect(errors[0]).toMatchObject({ path: 'items.0.id' });
+	});
+});
+
 describe('choice items', () => {
 	const choiceItem = { ...seinPoint.items[0], type: 'choice', distractors: ['ist', 'seid'] };
 
