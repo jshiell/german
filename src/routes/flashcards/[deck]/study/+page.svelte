@@ -10,6 +10,9 @@
 		summary,
 		type Session
 	} from '#lib/flashcards/session.ts';
+	import { markTyped, autoGrade, typedAvailable } from '#lib/flashcards/typed.ts';
+	import { ruleText } from '#lib/flashcards/rule-text.ts';
+	import type { MarkResult } from '#lib/marking/mark.ts';
 	import { getProgressStore } from '#lib/progress/browser.ts';
 	import type { ProgressStore } from '#lib/progress/store.ts';
 	import { createScheduler, type GradeName, type Scheduler } from '#lib/scheduling/scheduler.ts';
@@ -19,6 +22,9 @@
 
 	let session = $state<Session | null>(null);
 	let revealed = $state(false);
+	let typed = $state(false);
+	let typedAnswer = $state('');
+	let feedback = $state<{ result: MarkResult; next: Session } | null>(null);
 	let storeError = $state<string | null>(null);
 	let store: ProgressStore | undefined;
 	let scheduler: Scheduler | undefined;
@@ -45,16 +51,37 @@
 		{ grade: 'easy', label: 'Easy' }
 	];
 
-	async function grade(chosen: GradeName) {
-		if (!session || !card || !store || !scheduler) return;
+	/** Saves the review and returns the session after it, or undefined if saving failed. */
+	async function save(chosen: GradeName): Promise<Session | undefined> {
+		if (!session || !card || !store || !scheduler) return undefined;
 		const now = systemClock.now();
 		try {
 			const { dueAt } = await reviewCard({ scheduler, store, card, grade: chosen, now });
-			session = answer(session, chosen, dueAt, now);
-			revealed = false;
+			return answer(session, chosen, dueAt, now);
 		} catch (error) {
 			storeError = error instanceof Error ? error.message : String(error);
+			return undefined;
 		}
+	}
+
+	function advance(next: Session) {
+		session = next;
+		revealed = false;
+		typedAnswer = '';
+		feedback = null;
+	}
+
+	async function grade(chosen: GradeName) {
+		const next = await save(chosen);
+		if (next) advance(next);
+	}
+
+	async function checkTyped(event: SubmitEvent) {
+		event.preventDefault();
+		if (!card) return;
+		const result = markTyped(card, typedAnswer);
+		const next = await save(autoGrade(result));
+		if (next) feedback = { result, next };
 	}
 </script>
 
@@ -72,7 +99,24 @@
 	{/if}
 {:else if card}
 	<p data-testid="front">{card.front}</p>
-	{#if revealed}
+	{#if feedback}
+		<p data-testid="feedback">
+			{#if feedback.result.outcome === 'wrong'}
+				Wrong. Expected {feedback.result.expected}
+			{:else if feedback.result.outcome === 'accepted-with-note'}
+				Correct, written with {feedback.result.rules.map(ruleText).join(', ')}. Expected {feedback
+					.result.expected}
+			{:else}
+				Correct
+			{/if}
+		</p>
+		<button type="button" onclick={() => feedback && advance(feedback.next)}>Next</button>
+	{:else if typed && typedAvailable(card)}
+		<form onsubmit={checkTyped}>
+			<label>Answer <input bind:value={typedAnswer} autocomplete="off" /></label>
+			<button type="submit">Check</button>
+		</form>
+	{:else if revealed}
 		<p data-testid="back">{card.back}</p>
 		<div role="group" aria-label="Grade">
 			{#each GRADES as { grade: name, label } (name)}
@@ -81,5 +125,8 @@
 		</div>
 	{:else}
 		<button type="button" onclick={() => (revealed = true)}>Reveal</button>
+	{/if}
+	{#if typedAvailable(card) && !feedback && !revealed}
+		<label><input type="checkbox" bind:checked={typed} /> Typed</label>
 	{/if}
 {/if}

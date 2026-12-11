@@ -103,6 +103,46 @@ test('a card graded again comes round again in the session', async ({ page }) =>
 	await expect(page.getByTestId('front')).toHaveText('das Brot');
 });
 
+async function reachEnglishCards(page: Page) {
+	await page.goto('/flashcards/a1-food/study');
+	await expect(page.getByRole('checkbox', { name: 'Typed' })).toHaveCount(0);
+	for (let i = 0; i < 3; i++) {
+		await page.getByRole('button', { name: 'Reveal' }).click();
+		await page.getByRole('button', { name: 'Easy' }).click();
+	}
+	await expect(page.getByTestId('front')).toHaveText('bread');
+}
+
+test('typing the German for an English card is marked correct', async ({ page }) => {
+	await reachEnglishCards(page);
+	await page.getByRole('checkbox', { name: 'Typed' }).check();
+
+	await page.getByLabel('Answer').fill('Brot');
+	await page.getByRole('button', { name: 'Check' }).click();
+
+	await expect(page.getByTestId('feedback')).toHaveText('Correct');
+	await page.getByRole('button', { name: 'Next' }).click();
+	await expect(page.getByTestId('front')).toHaveText('milk');
+});
+
+test('a wrong typed answer shows the expected form and repeats the card', async ({ page }) => {
+	await reachEnglishCards(page);
+	await page.getByRole('checkbox', { name: 'Typed' }).check();
+
+	await page.getByLabel('Answer').fill('Käse');
+	await page.getByRole('button', { name: 'Check' }).click();
+
+	await expect(page.getByTestId('feedback')).toContainText('Expected das Brot');
+	await page.getByRole('button', { name: 'Next' }).click();
+	await expect(page.getByTestId('front')).toHaveText('milk');
+	await page.getByRole('checkbox', { name: 'Typed' }).uncheck();
+	for (let i = 0; i < 2; i++) {
+		await page.getByRole('button', { name: 'Reveal' }).click();
+		await page.getByRole('button', { name: 'Easy' }).click();
+	}
+	await expect(page.getByTestId('front')).toHaveText('bread');
+});
+
 test('without a level the deck browser points to settings', async ({ page }) => {
 	await page.goto('/flashcards');
 
