@@ -12,6 +12,15 @@
 			"translation": "I am tired.",
 			"accepted": ["bin"],
 			"reviewed": true
+		},
+		{
+			"id": "e2e-sein-du",
+			"type": "choice",
+			"sentence": "Du ___ mein Freund.",
+			"translation": "You are my friend.",
+			"accepted": ["bist"],
+			"distractors": ["bin", "ist", "seid"],
+			"reviewed": true
 		}
 	]
 }

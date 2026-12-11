@@ -161,3 +161,5 @@ Run `npm run format`, then `npm run lint && npm run check && npm test` before ev
 - Unit tests refactored in Cycles 2-4 (`session.test.ts`, `queue.test.ts`, `review.test.ts`) pass unchanged; `rule-text.test.ts` moves with its module (import path only).
 
 ## Deviations
+
+- Cycle 1: `src/lib/content/vite-plugin.test.ts:37` pins the e2e fixture's grammar point count (1). The Problem section's grep missed it (wrong claim: "no test pins the e2e grammar fixture's item count"). The count is now 2 for the new `e2e-haben` point; the test edit is part of the fixture commit.

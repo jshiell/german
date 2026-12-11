@@ -1,0 +1,17 @@
+{
+	"id": "e2e-haben",
+	"level": "A1",
+	"title": "haben in the present tense",
+	"explanation": "haben: ich habe, du hast.",
+	"reviewed": true,
+	"items": [
+		{
+			"id": "e2e-haben-ich",
+			"type": "typed",
+			"sentence": "Ich ___ Hunger.",
+			"translation": "I am hungry.",
+			"accepted": ["habe"],
+			"reviewed": true
+		}
+	]
+}
