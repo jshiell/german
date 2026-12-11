@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { resolve } from '$app/paths';
 	import { LEVELS } from '#lib/levels.ts';
 </script>
 
@@ -9,3 +10,5 @@
 		<li>{level}</li>
 	{/each}
 </ul>
+
+<p><a href={resolve('/settings')}>Settings</a></p>

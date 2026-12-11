@@ -33,6 +33,15 @@ Text-only German review site (A1–B2): flashcards and grammar gap exercises. Ro
 - Prettier checks JSON outside `docs/`: run `npm run format` after editing content.
 - `@types/node` is installed and `tsconfig.json` sets `types` to `["$app/types", "node"]`; keep `$app/types` or Kit warns. `scripts/*.ts` run on Node directly, so use only erasable TypeScript syntax.
 
+## Progress
+
+- Progress lives in IndexedDB (`src/lib/progress/idb-store.ts`) behind the `ProgressStore` interface. The store opens only from `onMount` (via `#lib/progress/browser.ts`); never at module load.
+- Tests: `idb` has no injectable factory, so store tests `import 'fake-indexeddb/auto'` and use a unique database name per test. The shared contract is `store.contract.ts`.
+- Two version numbers, bumped separately: the export's `schemaVersion` (`CURRENT_SCHEMA_VERSION`, with a migration step per old version in `export.ts`) and the IndexedDB version passed to `openDB` (with an `upgrade` step). A change to the export shape bumps the first; a change to the stored structure bumps the second; a change to both bumps both.
+- `schedule` on a record holds JSON values only (`z.json()`): no `Date`, no functions. Store dates as ISO strings or numbers.
+- The export file is the only backup path; there is no server. `lastExportAt` is device state: it is not exported and survives an import.
+- Dev databases can go stale after a structure change: delete the `german-progress` database in the browser's devtools.
+
 ## SvelteKit 3 names
 
 SvelteKit 3 differs from 2. Use `#lib`, not `$lib`; `$app/env`, not `$app/environment`; Kit and adapter options live in `vite.config.ts`, there is no `svelte.config.js`; `tsconfig.json` extends `$app/tsconfig`.
