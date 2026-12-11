@@ -69,7 +69,7 @@ describe('dayKey', () => {
 	});
 
 	it('changes at local midnight', () => {
-		expect(dayKey(Date.parse('2026-03-29T21:59:59Z'), 'Europe/Berlin')).toBe('2026-03-29');
+		expect(dayKey(Date.parse('2026-03-29T21:59:59.999Z'), 'Europe/Berlin')).toBe('2026-03-29');
 		expect(dayKey(Date.parse('2026-03-29T22:00:00Z'), 'Europe/Berlin')).toBe('2026-03-30');
 	});
 
