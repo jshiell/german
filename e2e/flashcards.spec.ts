@@ -38,6 +38,17 @@ test('the study page shows a card front and reveals its back', async ({ page }) 
 	await expect(page.getByTestId('back')).toHaveText('bread');
 });
 
+test('grading a card saves it and shows the next one', async ({ page }) => {
+	await page.goto('/flashcards/a1-food/study');
+	await page.getByRole('button', { name: 'Reveal' }).click();
+
+	await page.getByRole('button', { name: 'Easy' }).click();
+	await expect(page.getByTestId('front')).toHaveText('die Milch');
+
+	await page.reload();
+	await expect(page.getByTestId('front')).toHaveText('die Milch');
+});
+
 test('without a level the deck browser points to settings', async ({ page }) => {
 	await page.goto('/flashcards');
 
