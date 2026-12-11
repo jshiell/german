@@ -38,5 +38,28 @@ export function runProgressStoreContract(name: string, makeHandle: () => StoreHa
 			expect(await second.getRecord('card:missing:de-en')).toBeUndefined();
 			second.close();
 		});
+
+		it.each([
+			['a key that does not match its fields', cardRecord('essen', { key: 'card:trinken:de-en' })],
+			[
+				'a card without a direction',
+				cardRecord('essen', { key: 'card:essen:undefined', direction: undefined })
+			],
+			[
+				'a point with a direction',
+				cardRecord('dativ', { key: 'point:dativ', kind: 'point', direction: 'de-en' })
+			],
+			[
+				'a schedule containing a Date',
+				cardRecord('essen', { schedule: { due: new Date() } as never })
+			]
+		])('rejects %s', async (_label, record) => {
+			const store = await makeHandle().open();
+
+			await expect(store.putRecord(record)).rejects.toThrow();
+
+			expect(await store.getRecord(record.key)).toBeUndefined();
+			store.close();
+		});
 	});
 }

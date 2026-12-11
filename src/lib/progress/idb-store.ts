@@ -1,5 +1,5 @@
 import { openDB } from 'idb';
-import type { ProgressRecord } from '#lib/progress/schema.ts';
+import { type ProgressRecord, ProgressRecordSchema } from '#lib/progress/schema.ts';
 import type { ProgressStore } from '#lib/progress/store.ts';
 
 export async function openProgressStore({ name }: { name: string }): Promise<ProgressStore> {
@@ -19,7 +19,7 @@ export async function openProgressStore({ name }: { name: string }): Promise<Pro
 	return {
 		getRecord: (key) => db.get('records', key) as Promise<ProgressRecord | undefined>,
 		async putRecord(record) {
-			await db.put('records', record);
+			await db.put('records', ProgressRecordSchema.parse(record));
 		},
 		close: () => db.close()
 	};
