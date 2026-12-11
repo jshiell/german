@@ -143,6 +143,25 @@ test('a wrong typed answer shows the expected form and repeats the card', async 
 	await expect(page.getByTestId('front')).toHaveText('bread');
 });
 
+test('a suspended card leaves the queue and can be unsuspended', async ({ page }) => {
+	await page.goto('/flashcards/a1-food/study');
+	await page.getByRole('button', { name: 'Suspend' }).click();
+	await expect(page.getByTestId('front')).toHaveText('die Milch');
+
+	await page.reload();
+	await expect(page.getByTestId('front')).toHaveText('die Milch');
+
+	await page.goto('/flashcards/a1-food');
+	await expect(page.getByRole('heading', { name: 'Suspended' })).toBeVisible();
+	await expect(page.getByRole('listitem')).toHaveText(/das Brot/);
+
+	await page.getByRole('button', { name: 'Unsuspend' }).click();
+	await expect(page.getByRole('heading', { name: 'Suspended' })).toHaveCount(0);
+
+	await page.getByRole('link', { name: 'Study' }).click();
+	await expect(page.getByTestId('front')).toHaveText('das Brot');
+});
+
 test('without a level the deck browser points to settings', async ({ page }) => {
 	await page.goto('/flashcards');
 

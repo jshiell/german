@@ -212,3 +212,4 @@ Accepted-with-note feedback is covered by unit tests (Cycles 11 and 12) only; th
 - Cycle 14: `deckSlug` returns the raw slug and the test pins a topic with a space unencoded, instead of an encoded slug. Kit's `resolve('/flashcards/[deck]', { deck })` encodes the parameter and `params.deck` arrives decoded, so encoding in `deckSlug` would double-encode.
 
 - Cycle 19: the deck lookup and 404 moved from `[deck]/+page.ts` to `[deck]/+layout.ts` so the overview, study and gender pages share one load. Behaviour is unchanged.
+- Cycle 25: added `removeCurrent(session)` to `session.ts` (with a unit test) to drop a suspended card from the live session without counting a grade. The plan listed no function for this.

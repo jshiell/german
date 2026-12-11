@@ -2,10 +2,11 @@
 	import { onMount } from 'svelte';
 	import { cardsForDeck } from '#lib/flashcards/cards.ts';
 	import { buildQueue } from '#lib/flashcards/queue.ts';
-	import { reviewCard } from '#lib/flashcards/review.ts';
+	import { reviewCard, setSuspended } from '#lib/flashcards/review.ts';
 	import {
 		answer,
 		currentCard,
+		removeCurrent,
 		startSession,
 		summary,
 		type Session
@@ -76,6 +77,16 @@
 		if (next) advance(next);
 	}
 
+	async function suspend() {
+		if (!session || !card || !store) return;
+		try {
+			await setSuspended({ store, card, suspended: true, now: systemClock.now() });
+			advance(removeCurrent(session));
+		} catch (error) {
+			storeError = error instanceof Error ? error.message : String(error);
+		}
+	}
+
 	async function checkTyped(event: SubmitEvent) {
 		event.preventDefault();
 		if (!card) return;
@@ -125,6 +136,9 @@
 		</div>
 	{:else}
 		<button type="button" onclick={() => (revealed = true)}>Reveal</button>
+	{/if}
+	{#if !feedback}
+		<button type="button" onclick={suspend}>Suspend</button>
 	{/if}
 	{#if typedAvailable(card) && !feedback && !revealed}
 		<label><input type="checkbox" bind:checked={typed} /> Typed</label>

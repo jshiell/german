@@ -41,6 +41,11 @@ export function answer(
 	};
 }
 
+/** Drops the current card without grading it, for a card that was suspended. */
+export function removeCurrent(session: Session): Session {
+	return { ...session, queue: session.queue.slice(1) };
+}
+
 export function summary(session: Session): SessionSummary {
 	const { counts } = session;
 	return {

@@ -4,6 +4,7 @@ import {
 	SESSION_REPEAT_WINDOW_MS,
 	answer,
 	currentCard,
+	removeCurrent,
 	startSession,
 	summary
 } from '#lib/flashcards/session.ts';
@@ -65,5 +66,12 @@ describe('session', () => {
 	it('ends with no current card', () => {
 		const session = startSession([card('a')]);
 		expect(currentCard(answer(session, 'easy', now + 8 * 24 * 60 * MINUTE, now))).toBeUndefined();
+	});
+
+	it('removes the current card without counting a grade', () => {
+		const after = removeCurrent(start());
+
+		expect(keys(after)).toEqual(['card:b:de-en', 'card:c:de-en']);
+		expect(summary(after).reviewed).toBe(0);
 	});
 });
