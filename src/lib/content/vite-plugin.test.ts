@@ -2,7 +2,7 @@ import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { loadContentDir } from '#lib/content/load.ts';
 import type { Content, ContentError } from '#lib/content/schema.ts';
-import { contentFor } from '#lib/content/vite-plugin.ts';
+import { contentFor, createContentPlugin } from '#lib/content/vite-plugin.ts';
 
 const content: Content = {
 	decks: [
@@ -35,6 +35,18 @@ describe('e2e content tree', () => {
 		expect(loaded.errors).toEqual([]);
 		expect(built.decks).toHaveLength(1);
 		expect(built.grammar).toHaveLength(1);
+	});
+});
+
+describe('createContentPlugin', () => {
+	it('serves the content of the directory it is given', () => {
+		const dir = path.join(import.meta.dirname, 'fixtures', 'good');
+		const plugin = createContentPlugin({ dir });
+		const load = plugin.load as (this: unknown, id: string) => string;
+
+		const source = load.call({ addWatchFile: () => {} }, '\0virtual:content');
+
+		expect(source).toContain('"topic":"food"');
 	});
 });
 

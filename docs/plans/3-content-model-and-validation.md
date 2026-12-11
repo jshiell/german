@@ -151,4 +151,7 @@ None existing. This module has no learner-facing text. The new tests pin error w
 - Cycle 9: `validateContent` treats a missing `levels.json` as `released: []`, so earlier tests stay unchanged. The "missing `levels.json` errors" rule moves to `loadContentDir` (cycle 11).
 - Cycle 16b: `vite.config.ts` imports the plugin by relative path (`./src/lib/content/vite-plugin.ts`), not `#lib`; I did not test `#lib` in the config. Vitest runs the plugin with command `serve`, so the seed's unreviewed items reach the test. `createContentPlugin({ dir })` takes `dir` from 16b, so the `dir` part of the 16c test is a guard.
 - Cycle 17: the one-off two-gap check made `verify` exit 1 at `npm test` (`seed.test.ts`), not at `validate-content`, because the seed test runs first. `validate-content` also reported the error when run alone.
+- Cycle 16c: the one-off build check ran. With the default `content` dir, none of the seed sentences appear in `build/`; with `CONTENT_DIR=e2e/content`, the e2e sentence appears and the seed sentences do not. The `createContentPlugin({ dir })` guard test was missing from `2e33267` and was added afterwards.
+- Decision 20: the plugin calls `addWatchFile` once on the content directory, not per file. Unverified: whether editing a file inside reloads the dev server.
+- Decision 11: a file that fails only the released-level check still appears in `content`. The plugin throws on any error, so this has no effect.
 
