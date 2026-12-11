@@ -39,6 +39,17 @@ export function runProgressStoreContract(name: string, makeHandle: () => StoreHa
 			second.close();
 		});
 
+		it('lists all records', async () => {
+			const store = await makeHandle().open();
+			await store.putRecord(cardRecord('essen'));
+			await store.putRecord(cardRecord('trinken'));
+
+			const records = await store.listRecords();
+
+			expect(records.map((r) => r.itemId).sort()).toEqual(['essen', 'trinken']);
+			store.close();
+		});
+
 		it.each([
 			['a key that does not match its fields', cardRecord('essen', { key: 'card:trinken:de-en' })],
 			[

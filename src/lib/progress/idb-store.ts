@@ -21,6 +21,7 @@ export async function openProgressStore({ name }: { name: string }): Promise<Pro
 		async putRecord(record) {
 			await db.put('records', ProgressRecordSchema.parse(record));
 		},
+		listRecords: () => db.getAll('records') as Promise<ProgressRecord[]>,
 		close: () => db.close()
 	};
 }
