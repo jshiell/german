@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import type { Level } from '#lib/levels.ts';
 import type { ProgressRecord } from '#lib/progress/schema.ts';
 import { recordKey } from '#lib/progress/schema.ts';
 import type { ProgressStore } from '#lib/progress/store.ts';
@@ -75,6 +76,21 @@ export function runProgressStoreContract(name: string, makeHandle: () => StoreHa
 			expect(await store.getRecord(record.key)).toBeUndefined();
 			expect(await store.listReviewLog()).toEqual([]);
 			store.close();
+		});
+
+		it('keeps the chosen level and rejects an unknown one', async () => {
+			const handle = makeHandle();
+			const first = await handle.open();
+			expect(await first.getLevel()).toBeNull();
+			await first.setLevel('B1');
+			first.close();
+
+			const second = await handle.open();
+
+			expect(await second.getLevel()).toBe('B1');
+			await expect(second.setLevel('C1' as Level)).rejects.toThrow();
+			expect(await second.getLevel()).toBe('B1');
+			second.close();
 		});
 
 		it.each([

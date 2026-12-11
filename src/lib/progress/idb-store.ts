@@ -1,3 +1,4 @@
+import { isLevel } from '#lib/levels.ts';
 import { type IDBPDatabase, type IDBPTransaction, openDB } from 'idb';
 import {
 	type ProgressRecord,
@@ -64,6 +65,14 @@ export async function openProgressStore({ name }: { name: string }): Promise<Pro
 			});
 		},
 		listReviewLog: () => db.getAll('reviewLog') as Promise<ReviewLogEntry[]>,
+		async getLevel() {
+			const level = await db.get('settings', 'level');
+			return typeof level === 'string' && isLevel(level) ? level : null;
+		},
+		async setLevel(level) {
+			if (!isLevel(level)) throw new Error(`Unknown level: ${level}`);
+			await db.put('settings', level, 'level');
+		},
 		close: () => db.close()
 	};
 }
