@@ -58,6 +58,16 @@ Text-only German review site (A1–B2): flashcards and grammar gap exercises. Ro
 - Typed mode is offered on `en-de` cards only. A noun accepts `der Tisch` or `Tisch`. Grading is automatic: correct or accepted-with-note is Good, wrong is Again.
 - Routes: `/flashcards` (decks for the stored level), `/flashcards/[deck]` (overview, suspended list), `/flashcards/[deck]/study`, `/flashcards/[deck]/gender`. The slug is `<level>-<topic>` from `deckSlug`, raw: Kit encodes and decodes it. An unknown slug is a 404; the `released` list is not consulted.
 - The gender drill is unscheduled: it takes no store and writes no progress.
+- Shared by flashcards and grammar: `scheduling/queue.ts` (`buildKeyedQueue`), `scheduling/review.ts` (`reviewItem`, which returns `{ dueAt, reps }`), the generic `Session<T>` in `flashcards/session.ts`, `marking/rule-text.ts` and `SessionDone.svelte`.
+
+## Grammar
+
+- A point is scheduled as one unit, keyed `point:<id>` (no `direction`). Each review moves to the next item: the sentence shown is `items[reps % items.length]`, with `reps` from the stored schedule (`itemFor`). `reps` counts one per grade.
+- Choice options are `[accepted[0], ...distractors]` rotated left by `reps % length` (`choiceOptions`): no randomness.
+- Gaps are marked with `markGap` (typed through `mark`, choice through `markChoice`). Right is Good, wrong is Again (`gapGrade`); there is no self-grade.
+- The queue (`grammar/queue.ts`) is due points, then new points in content order, up to `NEW_POINTS_PER_DAY` (5) minus the points first reviewed today (`point:` log keys only). A new point needs two Goods to leave a session.
+- Routes: `/grammar` (points of the stored level), `/grammar/practice` (the level queue), `/grammar/[point]` (explanation), `/grammar/[point]/practice` (one point). An unknown point is a 404. A point with id `practice` would be shadowed by the static route; the validator does not forbid it.
+- `GrammarPractice.svelte` takes a `queueFor` function, so the level queue and the one-point page share it.
 
 ## SvelteKit 3 names
 
