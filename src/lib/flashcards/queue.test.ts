@@ -2,7 +2,7 @@ import { beforeAll, describe, expect, it } from 'vitest';
 import type { Word } from '#lib/content/schema.ts';
 import { cardsForDeck } from '#lib/flashcards/cards.ts';
 import { buildQueue } from '#lib/flashcards/queue.ts';
-import type { ProgressRecord } from '#lib/progress/schema.ts';
+import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
 import { serialiseSchedule } from '#lib/scheduling/schedule.ts';
 import { createScheduler, grade } from '#lib/scheduling/scheduler.ts';
 
@@ -77,5 +77,42 @@ describe('buildQueue', () => {
 		const records = [dueAt('card:w0:de-en', now)];
 		const queue = buildQueue({ cards: deckCards(1), records, log: [], now, timeZone });
 		expect(keys(queue)[0]).toBe('card:w0:de-en');
+	});
+
+	describe('the daily new-card limit', () => {
+		const entry = (key: string, at: number): ReviewLogEntry => ({ key, at, grade: 'good' });
+		const queued = (log: ReviewLogEntry[]) =>
+			buildQueue({ cards: deckCards(6), records: [], log, now, timeZone }).length;
+
+		it('queues at most ten new cards', () => {
+			expect(queued([])).toBe(10);
+		});
+
+		it('counts cards first reviewed today', () => {
+			const log = ['a', 'b', 'c', 'd'].map((id) => entry(`card:${id}:de-en`, now - HOUR));
+			expect(queued(log)).toBe(6);
+		});
+
+		it('does not count a first review from yesterday', () => {
+			expect(queued([entry('card:a:de-en', now - 25 * HOUR)])).toBe(10);
+		});
+
+		it('does not count a card first seen yesterday and reviewed again today', () => {
+			const log = [entry('card:a:de-en', now - 25 * HOUR), entry('card:a:de-en', now - HOUR)];
+			expect(queued(log)).toBe(10);
+		});
+
+		it('does not count grammar points', () => {
+			expect(queued([entry('point:sein-present', now - HOUR)])).toBe(10);
+		});
+
+		it('queues no new cards once the limit is used, but still queues due ones', () => {
+			const log = Array.from({ length: 10 }, (_, index) =>
+				entry(`card:o${index}:de-en`, now - HOUR)
+			);
+			const records = [dueAt('card:w0:de-en', now - HOUR)];
+			const queue = buildQueue({ cards: deckCards(6), records, log, now, timeZone });
+			expect(keys(queue)).toEqual(['card:w0:de-en']);
+		});
 	});
 });
