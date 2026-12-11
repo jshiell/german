@@ -16,6 +16,14 @@ test('home page links to the flashcards', async ({ page }) => {
 	await expect(page.getByRole('heading', { level: 1, name: 'Flashcards' })).toBeVisible();
 });
 
+test('home page links to the grammar browser', async ({ page }) => {
+	await page.goto('/');
+
+	await page.getByRole('link', { name: 'Grammar' }).click();
+
+	await expect(page.getByRole('heading', { level: 1, name: 'Grammar' })).toBeVisible();
+});
+
 test('home page shows the title and the four levels', async ({ page }) => {
 	await page.goto('/');
 
