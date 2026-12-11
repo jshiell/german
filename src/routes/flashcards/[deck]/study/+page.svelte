@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { cardsForDeck } from '#lib/flashcards/cards.ts';
+	import { cardsForDeck, type FlashCard } from '#lib/flashcards/cards.ts';
 	import { buildQueue } from '#lib/flashcards/queue.ts';
 	import { reviewCard, setSuspended } from '#lib/flashcards/review.ts';
 	import {
@@ -21,11 +21,11 @@
 
 	let { data } = $props();
 
-	let session = $state<Session | null>(null);
+	let session = $state<Session<FlashCard> | null>(null);
 	let revealed = $state(false);
 	let typed = $state(false);
 	let typedAnswer = $state('');
-	let feedback = $state<{ result: MarkResult; next: Session } | null>(null);
+	let feedback = $state<{ result: MarkResult; next: Session<FlashCard> } | null>(null);
 	let storeError = $state<string | null>(null);
 	let store: ProgressStore | undefined;
 	let scheduler: Scheduler | undefined;
@@ -53,7 +53,7 @@
 	];
 
 	/** Saves the review and returns the session after it, or undefined if saving failed. */
-	async function save(chosen: GradeName): Promise<Session | undefined> {
+	async function save(chosen: GradeName): Promise<Session<FlashCard> | undefined> {
 		if (!session || !card || !store || !scheduler) return undefined;
 		const now = systemClock.now();
 		try {
@@ -65,7 +65,7 @@
 		}
 	}
 
-	function advance(next: Session) {
+	function advance(next: Session<FlashCard>) {
 		session = next;
 		revealed = false;
 		typedAnswer = '';
