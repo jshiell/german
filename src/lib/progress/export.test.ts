@@ -11,6 +11,36 @@ const valid: ProgressExport = {
 	reviewLog: [{ key: 'card:essen:de-en', at: 1, grade: 'good' }]
 };
 
+describe('parseExport migrations', () => {
+	// A synthetic version 0 shape: the level lived at the top, not under settings.
+	const old = {
+		schemaVersion: 0,
+		exportedAt: valid.exportedAt,
+		level: 'A2',
+		records: valid.records,
+		reviewLog: valid.reviewLog
+	};
+	const migrations = {
+		0: (data: unknown) => {
+			const { level, ...others } = data as { level: string };
+			return { ...others, settings: { level } };
+		}
+	};
+
+	it('migrates an older export to the current version', () => {
+		expect(parseExport(JSON.stringify(old), migrations)).toEqual({ ok: true, data: valid });
+	});
+
+	it.each([
+		['a version above the current one', { ...valid, schemaVersion: 2 }, migrations],
+		['a missing version', { ...valid, schemaVersion: undefined }, migrations],
+		['a non-integer version', { ...valid, schemaVersion: 0.5 }, migrations],
+		['an older version with no migration step', old, {}]
+	])('rejects %s', (_label, file, steps) => {
+		expect(parseExport(JSON.stringify(file), steps).ok).toBe(false);
+	});
+});
+
 describe('parseExport', () => {
 	it('accepts a valid export', () => {
 		expect(parseExport(JSON.stringify(valid))).toEqual({ ok: true, data: valid });

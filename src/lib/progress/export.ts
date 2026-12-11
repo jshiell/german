@@ -1,8 +1,31 @@
-import { type ProgressExport, ProgressExportSchema } from '#lib/progress/schema.ts';
+import {
+	CURRENT_SCHEMA_VERSION,
+	type ProgressExport,
+	ProgressExportSchema
+} from '#lib/progress/schema.ts';
 
 export type ParseResult = { ok: true; data: ProgressExport } | { ok: false; error: string };
 
-export function parseExport(text: string): ParseResult {
+/** Entry `n` upgrades an export of version `n` to version `n + 1`. */
+export type Migrations = Record<number, (data: unknown) => unknown>;
+
+function migrate(json: unknown, migrations: Migrations): unknown {
+	if (typeof json !== 'object' || json === null) return json;
+	let data = json as Record<string, unknown>;
+	while (
+		typeof data.schemaVersion === 'number' &&
+		Number.isInteger(data.schemaVersion) &&
+		data.schemaVersion < CURRENT_SCHEMA_VERSION
+	) {
+		const version = data.schemaVersion;
+		const step = migrations[version];
+		if (!step) return data;
+		data = { ...(step(data) as Record<string, unknown>), schemaVersion: version + 1 };
+	}
+	return data;
+}
+
+export function parseExport(text: string, migrations: Migrations = {}): ParseResult {
 	let json: unknown;
 	try {
 		json = JSON.parse(text);
@@ -10,7 +33,7 @@ export function parseExport(text: string): ParseResult {
 		return { ok: false, error: 'The file is not valid JSON.' };
 	}
 
-	const parsed = ProgressExportSchema.safeParse(json);
+	const parsed = ProgressExportSchema.safeParse(migrate(json, migrations));
 	if (!parsed.success) {
 		const [issue] = parsed.error.issues;
 		return { ok: false, error: `${issue?.path.join('.') || 'file'}: ${issue?.message}` };
