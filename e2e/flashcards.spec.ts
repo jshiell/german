@@ -162,6 +162,23 @@ test('a suspended card leaves the queue and can be unsuspended', async ({ page }
 	await expect(page.getByTestId('front')).toHaveText('das Brot');
 });
 
+test('the gender drill marks the article and writes no progress', async ({ page }) => {
+	await page.goto('/flashcards/a1-food');
+	await page.getByRole('link', { name: 'Gender drill' }).click();
+
+	await expect(page.getByTestId('lemma')).toHaveText('Brot');
+	await page.getByRole('button', { name: 'das', exact: true }).click();
+	await expect(page.getByTestId('feedback')).toHaveText('Correct');
+	await page.getByRole('button', { name: 'Next' }).click();
+
+	await expect(page.getByTestId('lemma')).toHaveText('Milch');
+	await page.getByRole('button', { name: 'der', exact: true }).click();
+	await expect(page.getByTestId('feedback')).toHaveText('Wrong. Expected die');
+
+	await page.goto('/settings');
+	await expect(page.getByTestId('export-reminder')).toHaveCount(0);
+});
+
 test('without a level the deck browser points to settings', async ({ page }) => {
 	await page.goto('/flashcards');
 
