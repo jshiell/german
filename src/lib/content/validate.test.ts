@@ -78,6 +78,13 @@ describe('choice items', () => {
 		expect(errors[0]).toMatchObject({ path: 'items.0.distractors' });
 	});
 
+	it('rejects a distractor that is an accepted answer', () => {
+		const { errors } = validateItem({ ...choiceItem, distractors: ['ist', 'bin'] });
+
+		expect(errors).toHaveLength(1);
+		expect(errors[0]).toMatchObject({ path: 'items.0.distractors' });
+	});
+
 	it('rejects distractors on a typed item', () => {
 		const { errors } = validateItem({ ...seinPoint.items[0], distractors: ['ist'] });
 

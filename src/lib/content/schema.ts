@@ -41,11 +41,16 @@ const itemFields = {
 
 export const GrammarItemSchema = z.discriminatedUnion('type', [
 	z.strictObject({ ...itemFields, type: z.literal('typed') }),
-	z.strictObject({
-		...itemFields,
-		type: z.literal('choice'),
-		distractors: z.array(z.string().min(1)).min(1)
-	})
+	z
+		.strictObject({
+			...itemFields,
+			type: z.literal('choice'),
+			distractors: z.array(z.string().min(1)).min(1)
+		})
+		.refine((item) => !item.distractors.some((d) => item.accepted.includes(d)), {
+			path: ['distractors'],
+			message: 'a distractor may not be an accepted answer'
+		})
 ]);
 
 export const GrammarPointSchema = z.strictObject({
