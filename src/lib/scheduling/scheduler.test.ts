@@ -32,4 +32,20 @@ describe('scheduler', () => {
 		const second = await grade(scheduler, first, 'good', now + 5_000);
 		expect(second.dueAt.getTime() - (now + 5_000)).toBe(2 * DAY);
 	});
+
+	it.each([
+		['no grade', [], 0],
+		['Good', ['good'], 1],
+		['Good, Good', ['good', 'good'], 2],
+		['Again, Good', ['again', 'good'], 2],
+		['Good, Good, Again (a lapse)', ['good', 'good', 'again'], 3]
+	] as const)('counts one rep per grade: %s', async (_label, names, reps) => {
+		let schedule = null;
+		let at = now;
+		for (const name of names) {
+			schedule = await grade(scheduler, schedule, name, at);
+			at = Math.max(at, schedule.dueAt.getTime());
+		}
+		expect(schedule?.reps ?? 0).toBe(reps);
+	});
 });
