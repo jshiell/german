@@ -10,6 +10,23 @@
 			"gloss": "bread",
 			"example": { "de": "Ich esse Brot.", "en": "I eat bread." },
 			"reviewed": true
+		},
+		{
+			"id": "e2e-milch",
+			"lemma": "Milch",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "milk",
+			"example": { "de": "Ich trinke Milch.", "en": "I drink milk." },
+			"reviewed": true
+		},
+		{
+			"id": "e2e-trinken",
+			"lemma": "trinken",
+			"pos": "verb",
+			"gloss": "to drink",
+			"example": { "de": "Wir trinken Wasser.", "en": "We drink water." },
+			"reviewed": true
 		}
 	]
 }
