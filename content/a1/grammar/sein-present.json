@@ -1,0 +1,34 @@
+{
+	"id": "sein-present",
+	"level": "A1",
+	"title": "sein in the present tense",
+	"explanation": "sein (to be) is irregular: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "sein-present-ich",
+			"type": "typed",
+			"sentence": "Ich ___ müde.",
+			"translation": "I am tired.",
+			"accepted": ["bin"],
+			"reviewed": false
+		},
+		{
+			"id": "sein-present-wir",
+			"type": "typed",
+			"sentence": "Wir ___ zu Hause.",
+			"translation": "We are at home.",
+			"accepted": ["sind"],
+			"reviewed": false
+		},
+		{
+			"id": "sein-present-du",
+			"type": "choice",
+			"sentence": "Du ___ mein Freund.",
+			"translation": "You are my friend.",
+			"accepted": ["bist"],
+			"distractors": ["bin", "ist", "seid"],
+			"reviewed": false
+		}
+	]
+}

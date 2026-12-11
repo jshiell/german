@@ -1,0 +1,61 @@
+{
+	"level": "A1",
+	"topic": "food",
+	"words": [
+		{
+			"id": "apfel",
+			"lemma": "Apfel",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Äpfel",
+			"gloss": "apple",
+			"example": { "de": "Der Apfel ist rot.", "en": "The apple is red." },
+			"reviewed": false
+		},
+		{
+			"id": "brot",
+			"lemma": "Brot",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Brote",
+			"gloss": "bread",
+			"example": { "de": "Ich esse Brot.", "en": "I eat bread." },
+			"reviewed": false
+		},
+		{
+			"id": "kaffee",
+			"lemma": "Kaffee",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "coffee",
+			"example": { "de": "Ich trinke Kaffee.", "en": "I drink coffee." },
+			"reviewed": false
+		},
+		{
+			"id": "suppe",
+			"lemma": "Suppe",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Suppen",
+			"gloss": "soup",
+			"example": { "de": "Die Suppe ist heiß.", "en": "The soup is hot." },
+			"reviewed": false
+		},
+		{
+			"id": "essen",
+			"lemma": "essen",
+			"pos": "verb",
+			"gloss": "to eat",
+			"example": { "de": "Wir essen zusammen.", "en": "We eat together." },
+			"reviewed": false
+		},
+		{
+			"id": "trinken",
+			"lemma": "trinken",
+			"pos": "verb",
+			"gloss": "to drink",
+			"example": { "de": "Sie trinken Wasser.", "en": "They drink water." },
+			"reviewed": false
+		}
+	]
+}
