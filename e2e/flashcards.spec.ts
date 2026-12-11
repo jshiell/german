@@ -29,6 +29,15 @@ test('an unknown deck is not found', async ({ page }) => {
 	await expect(page.getByText('Page not found')).toBeVisible();
 });
 
+test('the study page shows a card front and reveals its back', async ({ page }) => {
+	await page.goto('/flashcards/a1-food/study');
+
+	await expect(page.getByTestId('front')).toHaveText('das Brot');
+	await page.getByRole('button', { name: 'Reveal' }).click();
+
+	await expect(page.getByTestId('back')).toHaveText('bread');
+});
+
 test('without a level the deck browser points to settings', async ({ page }) => {
 	await page.goto('/flashcards');
 
