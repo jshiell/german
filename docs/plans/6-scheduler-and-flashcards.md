@@ -209,3 +209,5 @@ Accepted-with-note feedback is covered by unit tests (Cycles 11 and 12) only; th
 
 ## Deviations
 
+- Cycle 14: `deckSlug` returns the raw slug and the test pins a topic with a space unencoded, instead of an encoded slug. Kit's `resolve('/flashcards/[deck]', { deck })` encodes the parameter and `params.deck` arrives decoded, so encoding in `deckSlug` would double-encode.
+
