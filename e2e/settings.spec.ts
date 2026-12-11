@@ -71,6 +71,26 @@ test('exporting downloads the progress and clears the reminder', async ({ page }
 	await expect(page.getByTestId('export-reminder')).toHaveCount(0);
 });
 
+test('the export reminder returns once the last export is more than 14 days old', async ({
+	page
+}) => {
+	const fifteenDays = 15 * 24 * 60 * 60 * 1000;
+	await page.clock.install({ time: new Date('2026-06-01T10:00:00Z') });
+	await page.goto('/settings');
+	await page.getByLabel('Import progress').setInputFiles(exportFile(validExport));
+	await expect(page.getByTestId('export-reminder')).toBeVisible();
+
+	const downloadPromise = page.waitForEvent('download');
+	await page.getByRole('button', { name: 'Export progress' }).click();
+	await downloadPromise;
+	await expect(page.getByTestId('export-reminder')).toHaveCount(0);
+
+	await page.clock.fastForward(fifteenDays);
+	await page.reload();
+
+	await expect(page.getByTestId('export-reminder')).toBeVisible();
+});
+
 test.describe('importing a bad file', () => {
 	const badFiles = [
 		['an unknown key', exportFile({ ...validExport, extra: true })],
