@@ -38,6 +38,21 @@ function exportFile(data: unknown) {
 	};
 }
 
+test('shows no export reminder before there is any progress', async ({ page }) => {
+	await page.goto('/settings');
+
+	await expect(page.getByRole('heading', { name: 'Settings' })).toBeVisible();
+	await expect(page.getByTestId('export-reminder')).toHaveCount(0);
+});
+
+test('reminds the user to export once progress exists and was never exported', async ({ page }) => {
+	await page.goto('/settings');
+
+	await page.getByLabel('Import progress').setInputFiles(exportFile(validExport));
+
+	await expect(page.getByTestId('export-reminder')).toBeVisible();
+});
+
 test('importing a valid export confirms it and selects the imported level', async ({ page }) => {
 	await page.goto('/settings');
 

@@ -3,6 +3,7 @@
 	import { LEVELS, type Level } from '#lib/levels.ts';
 	import { getProgressStore } from '#lib/progress/browser.ts';
 	import { parseExport } from '#lib/progress/export.ts';
+	import { exportReminderDue } from '#lib/progress/reminder.ts';
 	import { requestPersistence, type PersistenceStatus } from '#lib/progress/persistence.ts';
 
 	let level = $state<Level | null>(null);
@@ -10,6 +11,7 @@
 	let persistence = $state<PersistenceStatus | null>(null);
 	let storeError = $state<string | null>(null);
 	let imported = $state(false);
+	let reminderDue = $state(false);
 
 	const persistenceText: Record<PersistenceStatus, string> = {
 		granted: 'Storage is persistent.',
@@ -22,6 +24,7 @@
 		try {
 			const store = await getProgressStore();
 			level = await store.getLevel();
+			await refreshReminder();
 		} catch (error) {
 			storeError = error instanceof Error ? error.message : String(error);
 		}
@@ -46,6 +49,16 @@
 		level = result.data.settings.level;
 		levelSaved = false;
 		imported = true;
+		await refreshReminder();
+	}
+
+	async function refreshReminder() {
+		const store = await getProgressStore();
+		const [hasProgress, lastExportAt] = await Promise.all([
+			store.hasProgress(),
+			store.getLastExportAt()
+		]);
+		reminderDue = exportReminderDue({ now: Date.now(), lastExportAt, hasProgress });
 	}
 </script>
 
@@ -79,6 +92,12 @@
 	Import progress
 	<input type="file" accept="application/json,.json" onchange={importProgress} />
 </label>
+
+{#if reminderDue}
+	<p data-testid="export-reminder">
+		Your progress has not been exported in the last 14 days. Export a backup.
+	</p>
+{/if}
 
 {#if imported}
 	<p>Progress imported</p>
