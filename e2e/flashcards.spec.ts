@@ -58,6 +58,7 @@ test('grading every card easy ends the session with a summary', async ({ page })
 	}
 
 	await expect(page.getByTestId('reviewed')).toHaveText('6 reviewed');
+	await expect(page.getByTestId('grade-counts')).toContainText('Again 0, Hard 0, Good 0, Easy 6');
 });
 
 test('after a finished session there is nothing to study', async ({ page }) => {
@@ -176,6 +177,7 @@ test('the gender drill marks the article and writes no progress', async ({ page 
 	await expect(page.getByTestId('feedback')).toHaveText('Wrong. Expected die');
 
 	await page.goto('/settings');
+	await expect(page.getByLabel('Import progress')).toBeVisible();
 	await expect(page.getByTestId('export-reminder')).toHaveCount(0);
 });
 

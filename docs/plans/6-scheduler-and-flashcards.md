@@ -213,3 +213,7 @@ Accepted-with-note feedback is covered by unit tests (Cycles 11 and 12) only; th
 
 - Cycle 19: the deck lookup and 404 moved from `[deck]/+page.ts` to `[deck]/+layout.ts` so the overview, study and gender pages share one load. Behaviour is unchanged.
 - Cycle 25: added `removeCurrent(session)` to `session.ts` (with a unit test) to drop a suspended card from the live session without counting a grade. The plan listed no function for this.
+- Cycle 19: the test expects the front `das Brot`, not `Brot`, because the German side carries the article (cycle 3, Decision 7).
+- Cycle 21: the per-grade counts of Decision 15 were missing from the summary; added after the audit (see the follow-up commit).
+- Cycle 27: 10 reruns of the full e2e suite (26 tests) and of the flashcards and scheduling unit tests (63 tests) all passed.
+- Cycle 29: final `npm run verify` exit 0, 222 unit tests and 26 e2e tests.

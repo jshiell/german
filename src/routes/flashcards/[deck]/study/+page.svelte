@@ -107,6 +107,10 @@
 	{:else}
 		<h2>Session complete</h2>
 		<p data-testid="reviewed">{result.reviewed} reviewed</p>
+		<p data-testid="grade-counts">
+			Again {result.counts.again}, Hard {result.counts.hard}, Good {result.counts.good}, Easy {result
+				.counts.easy}
+		</p>
 	{/if}
 {:else if card}
 	<p data-testid="front">{card.front}</p>
