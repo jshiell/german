@@ -35,6 +35,20 @@ export function daysBetween(from: string, to: string): number {
 	return Math.round((utcMidnight(to) - utcMidnight(from)) / MS_PER_DAY);
 }
 
+// The first instant of the next local day after `at`. A local day is never 48 hours long, so
+// the answer lies in (at, at + 48h]; the date only moves forward, so a binary search finds it.
+export function startOfNextDay(at: number, timeZone: string = runtimeTimeZone()): number {
+	const today = dayKey(at, timeZone);
+	let sameDay = at;
+	let laterDay = at + 2 * MS_PER_DAY;
+	while (laterDay - sameDay > 1) {
+		const middle = sameDay + Math.floor((laterDay - sameDay) / 2);
+		if (dayKey(middle, timeZone) === today) sameDay = middle;
+		else laterDay = middle;
+	}
+	return laterDay;
+}
+
 // The local calendar date (YYYY-MM-DD) of an instant in a time zone.
 export function dayKey(at: number, timeZone: string = runtimeTimeZone()): string {
 	const parts = formatterFor(timeZone).formatToParts(at);

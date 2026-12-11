@@ -1,5 +1,35 @@
 import { describe, expect, it } from 'vitest';
-import { daysBetween, dayKey, nextDayKey } from '#lib/time/day.ts';
+import { daysBetween, dayKey, nextDayKey, startOfNextDay } from '#lib/time/day.ts';
+
+describe('startOfNextDay', () => {
+	it.each([
+		['a 23 hour day', 'Europe/Berlin', '2026-03-29T10:00:00Z', '2026-03-29T22:00:00.000Z'],
+		['a 25 hour day', 'Europe/Berlin', '2026-10-25T10:00:00Z', '2026-10-25T23:00:00.000Z'],
+		['an ordinary day', 'Europe/Berlin', '2026-06-10T10:00:00Z', '2026-06-10T22:00:00.000Z'],
+		['UTC', 'UTC', '2026-06-10T10:00:00Z', '2026-06-11T00:00:00.000Z']
+	])('finds the next local midnight: %s', (_label, timeZone, at, expected) => {
+		expect(new Date(startOfNextDay(Date.parse(at), timeZone)).toISOString()).toBe(expected);
+	});
+
+	// Days that are not 24 hours long, including a 26 hour day and a day whose midnight is skipped.
+	it.each([
+		['Antarctica/Troll', '2026-10-25'],
+		['Antarctica/Troll', '2026-03-29'],
+		['America/Santiago', '2026-09-05'],
+		['America/Santiago', '2026-09-06'],
+		['Pacific/Apia', '2011-12-29'],
+		['Europe/Berlin', '2026-03-29']
+	])('is the first instant of a later day in %s around %s', (timeZone, date) => {
+		const hour = 3_600_000;
+		const start = Date.parse(`${date}T00:00:00Z`) - 24 * hour;
+		for (let at = start; at < start + 72 * hour; at += hour) {
+			const next = startOfNextDay(at, timeZone);
+			expect(next).toBeGreaterThan(at);
+			expect(dayKey(next, timeZone)).not.toBe(dayKey(at, timeZone));
+			expect(dayKey(next - 1, timeZone)).toBe(dayKey(at, timeZone));
+		}
+	});
+});
 
 describe('daysBetween', () => {
 	it.each([
