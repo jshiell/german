@@ -51,6 +51,14 @@ describe('mark', () => {
 		});
 	});
 
+	it('accepts ue for ü with a note', () => {
+		expect(mark('fuer', ['für'])).toEqual({
+			outcome: 'accepted-with-note',
+			rules: ['ue-for-ü'],
+			expected: 'für'
+		});
+	});
+
 	it('prefers an exact variant over a rule', () => {
 		expect(mark('Maedchen', ['Mädchen', 'Maedchen'])).toEqual({
 			outcome: 'correct',
