@@ -1,3 +1,4 @@
+import { readFile } from 'node:fs/promises';
 import { expect, test } from '@playwright/test';
 
 test('choosing a level saves it and keeps it after a reload', async ({ page }) => {
@@ -51,6 +52,23 @@ test('reminds the user to export once progress exists and was never exported', a
 	await page.getByLabel('Import progress').setInputFiles(exportFile(validExport));
 
 	await expect(page.getByTestId('export-reminder')).toBeVisible();
+});
+
+test('exporting downloads the progress and clears the reminder', async ({ page }) => {
+	await page.goto('/settings');
+	await page.getByLabel('Import progress').setInputFiles(exportFile(validExport));
+	await expect(page.getByTestId('export-reminder')).toBeVisible();
+
+	const downloadPromise = page.waitForEvent('download');
+	await page.getByRole('button', { name: 'Export progress' }).click();
+	const download = await downloadPromise;
+
+	const text = await readFile((await download.path()) as string, 'utf8');
+	const exported = JSON.parse(text);
+	expect(exported.schemaVersion).toBe(1);
+	expect(exported.settings.level).toBe('A2');
+	expect(exported.records.map((r: { key: string }) => r.key)).toEqual(['card:essen:de-en']);
+	await expect(page.getByTestId('export-reminder')).toHaveCount(0);
 });
 
 test('importing a valid export confirms it and selects the imported level', async ({ page }) => {

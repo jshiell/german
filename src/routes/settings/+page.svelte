@@ -52,6 +52,22 @@
 		await refreshReminder();
 	}
 
+	async function exportProgress() {
+		const store = await getProgressStore();
+		const now = new Date();
+		const data = await store.exportData(now.toISOString());
+		const url = URL.createObjectURL(
+			new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' })
+		);
+		const link = document.createElement('a');
+		link.href = url;
+		link.download = `german-progress-${now.toISOString().slice(0, 10)}.json`;
+		link.click();
+		setTimeout(() => URL.revokeObjectURL(url), 0);
+		await store.setLastExportAt(now.getTime());
+		await refreshReminder();
+	}
+
 	async function refreshReminder() {
 		const store = await getProgressStore();
 		const [hasProgress, lastExportAt] = await Promise.all([
@@ -87,6 +103,8 @@
 {#if levelSaved}
 	<p>Level saved</p>
 {/if}
+
+<button type="button" onclick={exportProgress}>Export progress</button>
 
 <label>
 	Import progress
