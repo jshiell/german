@@ -15,6 +15,20 @@ test('the deck browser lists the decks of the chosen level', async ({ page }) =>
 	await expect(page).toHaveURL('/flashcards/a1-food');
 });
 
+test('a deck overview offers study and the gender drill', async ({ page }) => {
+	await page.goto('/flashcards/a1-food');
+
+	await expect(page.getByRole('heading', { level: 1, name: 'food' })).toBeVisible();
+	await expect(page.getByRole('link', { name: 'Study' })).toBeVisible();
+	await expect(page.getByRole('link', { name: 'Gender drill' })).toBeVisible();
+});
+
+test('an unknown deck is not found', async ({ page }) => {
+	await page.goto('/flashcards/zz-nope');
+
+	await expect(page.getByText('Page not found')).toBeVisible();
+});
+
 test('without a level the deck browser points to settings', async ({ page }) => {
 	await page.goto('/flashcards');
 
