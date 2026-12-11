@@ -4,7 +4,8 @@ import {
 	SESSION_REPEAT_WINDOW_MS,
 	answer,
 	currentCard,
-	startSession
+	startSession,
+	summary
 } from '#lib/flashcards/session.ts';
 
 const now = 1_000_000;
@@ -41,6 +42,24 @@ describe('session', () => {
 	it('drops a card due beyond the window', () => {
 		const next = answer(start(), 'easy', now + SESSION_REPEAT_WINDOW_MS + 1, now);
 		expect(keys(next)).toEqual(['card:b:de-en', 'card:c:de-en']);
+	});
+
+	it('summarises a mixed run', () => {
+		const far = now + 8 * 24 * 60 * MINUTE;
+		let session = startSession([card('a'), card('b')]);
+		expect(summary(session)).toEqual({
+			reviewed: 0,
+			counts: { again: 0, hard: 0, good: 0, easy: 0 },
+			done: false
+		});
+		session = answer(session, 'again', now + MINUTE, now);
+		session = answer(session, 'easy', far, now);
+		session = answer(session, 'good', far, now);
+		expect(summary(session)).toEqual({
+			reviewed: 3,
+			counts: { again: 1, hard: 0, good: 1, easy: 1 },
+			done: true
+		});
 	});
 
 	it('ends with no current card', () => {
