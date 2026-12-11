@@ -35,4 +35,32 @@ describe('word files', () => {
 		expect(errors).toHaveLength(1);
 		expect(errors[0]).toMatchObject({ file: 'a1/words/food.json', path: 'level' });
 	});
+
+	it('rejects a noun without an article', () => {
+		const noun = { ...food.words[0], article: undefined };
+
+		const { errors } = validateContent([
+			{ path: 'a1/words/food.json', data: { ...food, words: [noun] } }
+		]);
+
+		expect(errors).toHaveLength(1);
+		expect(errors[0]).toMatchObject({ path: 'words.0.article' });
+	});
+
+	it('accepts a verb without an article', () => {
+		const verb = {
+			id: 'essen',
+			lemma: 'essen',
+			pos: 'verb',
+			gloss: 'to eat',
+			example: { de: 'Wir essen Brot.', en: 'We eat bread.' },
+			reviewed: false
+		};
+
+		const { errors } = validateContent([
+			{ path: 'a1/words/food.json', data: { ...food, words: [verb] } }
+		]);
+
+		expect(errors).toEqual([]);
+	});
 });

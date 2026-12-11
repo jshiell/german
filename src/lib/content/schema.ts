@@ -5,16 +5,21 @@ export const LevelSchema = z.enum(LEVELS);
 
 const id = z.string().min(1);
 
-export const WordSchema = z.strictObject({
-	id,
-	lemma: z.string().min(1),
-	pos: z.enum(['noun', 'verb', 'adjective', 'adverb', 'phrase', 'other']),
-	article: z.enum(['der', 'die', 'das']).optional(),
-	plural: z.string().min(1).optional(),
-	gloss: z.string().min(1),
-	example: z.strictObject({ de: z.string().min(1), en: z.string().min(1) }),
-	reviewed: z.boolean()
-});
+export const WordSchema = z
+	.strictObject({
+		id,
+		lemma: z.string().min(1),
+		pos: z.enum(['noun', 'verb', 'adjective', 'adverb', 'phrase', 'other']),
+		article: z.enum(['der', 'die', 'das']).optional(),
+		plural: z.string().min(1).optional(),
+		gloss: z.string().min(1),
+		example: z.strictObject({ de: z.string().min(1), en: z.string().min(1) }),
+		reviewed: z.boolean()
+	})
+	.refine((word) => word.pos !== 'noun' || word.article !== undefined, {
+		path: ['article'],
+		message: 'a noun needs an article'
+	});
 
 export const WordFileSchema = z.strictObject({
 	level: LevelSchema,
