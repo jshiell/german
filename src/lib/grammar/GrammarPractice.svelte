@@ -9,6 +9,7 @@
 		type Session
 	} from '#lib/flashcards/session.ts';
 	import { fillGap, gapGrade, markGap } from '#lib/grammar/gap.ts';
+	import { choiceOptions } from '#lib/grammar/options.ts';
 	import { itemFor, type PointEntry } from '#lib/grammar/points.ts';
 	import { reviewPoint } from '#lib/grammar/review.ts';
 	import { ruleText } from '#lib/marking/rule-text.ts';
@@ -66,7 +67,8 @@
 
 	async function check(given: string) {
 		if (!session || !entry || !item || !store || !scheduler) return;
-		const result = markGap(item, given);
+		const answered = item;
+		const result = markGap(answered, given);
 		const now = systemClock.now();
 		try {
 			const saved = await reviewPoint({
@@ -79,7 +81,7 @@
 			reps[entry.key] = saved.reps;
 			feedback = {
 				result,
-				item,
+				item: answered,
 				next: answer(session, gapGrade(result), saved.dueAt, now)
 			};
 		} catch (error) {
@@ -127,6 +129,12 @@
 				<label>Answer <input bind:value={typedAnswer} autocomplete="off" /></label>
 				<button type="submit">Check</button>
 			</form>
+		{:else}
+			<div role="group" aria-label="Options">
+				{#each choiceOptions(item, reps[entry.key] ?? 0) as option (option)}
+					<button type="button" onclick={() => check(option)}>{option}</button>
+				{/each}
+			</div>
 		{/if}
 	{/if}
 {/if}

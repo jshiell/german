@@ -71,6 +71,33 @@ test('the next review of a point moves on to its next sentence', async ({ page }
 	await expect(page.getByText('Du ___ mein Freund.')).toBeVisible();
 });
 
+test('a choice gap offers rotated options and explains a wrong pick', async ({ page }) => {
+	await page.goto('/grammar/e2e-sein/practice');
+	await page.getByLabel('Answer').fill('bin');
+	await page.getByRole('button', { name: 'Check' }).click();
+	await page.getByRole('button', { name: 'Next' }).click();
+
+	const options = page.getByRole('group', { name: 'Options' }).getByRole('button');
+	await expect(options).toHaveText(['bin', 'ist', 'seid', 'bist']);
+	await options.filter({ hasText: 'bin' }).click();
+
+	await expect(page.getByTestId('feedback')).toHaveText('Wrong. Expected bist');
+	await expect(page.getByText('Du bist mein Freund.')).toBeVisible();
+	await expect(page.getByText('sein is irregular: ich bin, du bist.')).toBeVisible();
+});
+
+test('a wrong typed answer is shown and the point comes round again', async ({ page }) => {
+	await page.goto('/grammar/e2e-sein/practice');
+	await page.getByLabel('Answer').fill('bist');
+	await page.getByRole('button', { name: 'Check' }).click();
+
+	await expect(page.getByTestId('feedback')).toHaveText('Wrong. Expected bin');
+	await page.getByRole('button', { name: 'Next' }).click();
+
+	await expect(page.getByText('Du ___ mein Freund.')).toBeVisible();
+	await expect(page.getByRole('group', { name: 'Options' })).toBeVisible();
+});
+
 test('an unknown grammar point is not found', async ({ page }) => {
 	await page.goto('/grammar/zz-nope');
 
