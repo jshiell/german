@@ -3,7 +3,7 @@ import { randomUUID } from 'node:crypto';
 import { beforeAll, describe, expect, it } from 'vitest';
 import type { Word } from '#lib/content/schema.ts';
 import type { FlashCard } from '#lib/flashcards/cards.ts';
-import { reviewCard } from '#lib/flashcards/review.ts';
+import { listSuspended, reviewCard, setSuspended } from '#lib/flashcards/review.ts';
 import { openProgressStore } from '#lib/progress/idb-store.ts';
 import { parseSchedule } from '#lib/scheduling/schedule.ts';
 import { createScheduler, type Scheduler } from '#lib/scheduling/scheduler.ts';
@@ -60,6 +60,49 @@ describe('reviewCard', () => {
 		await store.putRecord({ ...record, suspended: true });
 		await reviewCard({ scheduler, store, card, grade: 'good', now: now + 5_000 });
 		expect((await store.getRecord(card.key))?.suspended).toBe(true);
+		store.close();
+	});
+});
+
+describe('suspending', () => {
+	let scheduler: Scheduler;
+
+	beforeAll(async () => {
+		scheduler = await createScheduler();
+	});
+
+	const openStore = () => openProgressStore({ name: `progress-${randomUUID()}` });
+
+	it('creates a new-card record when the card has none', async () => {
+		const store = await openStore();
+		await setSuspended({ store, card, suspended: true, now });
+		expect(await store.getRecord(card.key)).toMatchObject({
+			suspended: true,
+			schedule: {},
+			itemId: 'brot',
+			direction: 'de-en',
+			updatedAt: now
+		});
+		store.close();
+	});
+
+	it('keeps the schedule when unsuspending', async () => {
+		const store = await openStore();
+		await reviewCard({ scheduler, store, card, grade: 'good', now });
+		const before = (await store.getRecord(card.key))!;
+		await setSuspended({ store, card, suspended: true, now: now + 1 });
+		await setSuspended({ store, card, suspended: false, now: now + 2 });
+		const after = (await store.getRecord(card.key))!;
+		expect(after.suspended).toBe(false);
+		expect(after.schedule).toEqual(before.schedule);
+		store.close();
+	});
+
+	it('lists the suspended cards', async () => {
+		const store = await openStore();
+		await setSuspended({ store, card, suspended: true, now });
+		const other = { ...card, key: 'card:brot:en-de', direction: 'en-de' as const };
+		expect(listSuspended(await store.listRecords(), [card, other])).toEqual([card]);
 		store.close();
 	});
 });
