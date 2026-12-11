@@ -1,6 +1,7 @@
-import { isLevel } from '#lib/levels.ts';
+import { isLevel, type Level } from '#lib/levels.ts';
 import { type IDBPDatabase, type IDBPTransaction, openDB } from 'idb';
 import {
+	CURRENT_SCHEMA_VERSION,
 	type ProgressRecord,
 	ProgressRecordSchema,
 	type ReviewLogEntry
@@ -37,6 +38,10 @@ async function writeAtomically(
 	}
 }
 
+function toLevel(value: unknown): Level | null {
+	return typeof value === 'string' && isLevel(value) ? value : null;
+}
+
 export async function openProgressStore({ name }: { name: string }): Promise<ProgressStore> {
 	const db = await openDB(name, 1, {
 		upgrade(database, oldVersion) {
@@ -66,8 +71,22 @@ export async function openProgressStore({ name }: { name: string }): Promise<Pro
 		},
 		listReviewLog: () => db.getAll('reviewLog') as Promise<ReviewLogEntry[]>,
 		async getLevel() {
-			const level = await db.get('settings', 'level');
-			return typeof level === 'string' && isLevel(level) ? level : null;
+			return toLevel(await db.get('settings', 'level'));
+		},
+		async exportData(exportedAt) {
+			const tx = db.transaction(['records', 'reviewLog', 'settings'], 'readonly');
+			const [records, reviewLog, level] = await Promise.all([
+				tx.objectStore('records').getAll(),
+				tx.objectStore('reviewLog').getAll(),
+				tx.objectStore('settings').get('level').then(toLevel)
+			]);
+			return {
+				schemaVersion: CURRENT_SCHEMA_VERSION,
+				exportedAt,
+				settings: { level },
+				records,
+				reviewLog
+			};
 		},
 		async setLevel(level) {
 			if (!isLevel(level)) throw new Error(`Unknown level: ${level}`);

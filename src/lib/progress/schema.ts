@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { LEVELS } from '#lib/levels.ts';
 
 const DirectionSchema = z.enum(['de-en', 'en-de']);
 
@@ -38,8 +39,22 @@ export const ProgressRecordSchema = z
 
 export type ProgressRecord = z.infer<typeof ProgressRecordSchema>;
 
-export interface ReviewLogEntry {
-	key: string;
-	at: number;
-	grade: 'again' | 'hard' | 'good' | 'easy';
-}
+export const ReviewLogEntrySchema = z.strictObject({
+	key: z.string().min(1),
+	at: z.number(),
+	grade: z.enum(['again', 'hard', 'good', 'easy'])
+});
+
+export type ReviewLogEntry = z.infer<typeof ReviewLogEntrySchema>;
+
+export const CURRENT_SCHEMA_VERSION = 1;
+
+export const ProgressExportSchema = z.strictObject({
+	schemaVersion: z.literal(CURRENT_SCHEMA_VERSION),
+	exportedAt: z.string().min(1),
+	settings: z.strictObject({ level: z.enum(LEVELS).nullable() }),
+	records: z.array(ProgressRecordSchema),
+	reviewLog: z.array(ReviewLogEntrySchema)
+});
+
+export type ProgressExport = z.infer<typeof ProgressExportSchema>;

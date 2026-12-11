@@ -93,6 +93,25 @@ export function runProgressStoreContract(name: string, makeHandle: () => StoreHa
 			second.close();
 		});
 
+		it('exports the level, records and log without ids', async () => {
+			const store = await makeHandle().open();
+			const record = cardRecord('essen');
+			const entry = { key: record.key, at: 5000, grade: 'good' } as const;
+			await store.saveReview({ record, entry });
+			await store.setLevel('A2');
+
+			const data = await store.exportData('2026-01-01T00:00:00.000Z');
+
+			expect(data).toEqual({
+				schemaVersion: 1,
+				exportedAt: '2026-01-01T00:00:00.000Z',
+				settings: { level: 'A2' },
+				records: [record],
+				reviewLog: [entry]
+			});
+			store.close();
+		});
+
 		it.each([
 			['a key that does not match its fields', cardRecord('essen', { key: 'card:trinken:de-en' })],
 			[
