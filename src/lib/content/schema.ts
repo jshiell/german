@@ -27,10 +27,30 @@ export const WordFileSchema = z.strictObject({
 	words: z.array(WordSchema).min(1)
 });
 
+export const GrammarItemSchema = z.strictObject({
+	id,
+	type: z.literal('typed'),
+	sentence: z.string().min(1),
+	translation: z.string().min(1),
+	accepted: z.array(z.string().min(1)).min(1),
+	reviewed: z.boolean()
+});
+
+export const GrammarPointSchema = z.strictObject({
+	id,
+	level: LevelSchema,
+	title: z.string().min(1),
+	explanation: z.string().min(1),
+	reviewed: z.boolean(),
+	items: z.array(GrammarItemSchema).min(1)
+});
+
 export type Word = z.infer<typeof WordSchema>;
+export type GrammarItem = z.infer<typeof GrammarItemSchema>;
+export type GrammarPoint = z.infer<typeof GrammarPointSchema>;
 
 export type Deck = { level: z.infer<typeof LevelSchema>; topic: string; words: Word[] };
 
-export type Content = { decks: Deck[] };
+export type Content = { decks: Deck[]; grammar: GrammarPoint[] };
 
 export type ContentError = { file: string; path: string; message: string };

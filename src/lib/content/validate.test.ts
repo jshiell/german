@@ -18,6 +18,46 @@ const food = {
 	]
 };
 
+const seinPoint = {
+	id: 'sein-present',
+	level: 'A1',
+	title: 'sein in the present tense',
+	explanation: 'sein is irregular: ich bin, du bist, er ist, wir sind.',
+	reviewed: false,
+	items: [
+		{
+			id: 'sein-present-ich',
+			type: 'typed',
+			sentence: 'Ich ___ müde.',
+			translation: 'I am tired.',
+			accepted: ['bin'],
+			reviewed: false
+		}
+	]
+};
+
+describe('grammar files', () => {
+	it('accepts a good grammar file', () => {
+		const { errors, content } = validateContent([
+			{ path: 'a1/grammar/sein-present.json', data: seinPoint }
+		]);
+
+		expect(errors).toEqual([]);
+		expect(content.grammar).toHaveLength(1);
+	});
+
+	it('rejects an item with no accepted answers', () => {
+		const item = { ...seinPoint.items[0], accepted: [] };
+
+		const { errors } = validateContent([
+			{ path: 'a1/grammar/sein-present.json', data: { ...seinPoint, items: [item] } }
+		]);
+
+		expect(errors).toHaveLength(1);
+		expect(errors[0]).toMatchObject({ path: 'items.0.accepted' });
+	});
+});
+
 describe('word files', () => {
 	it('accepts a good word file', () => {
 		const { errors, content } = validateContent([{ path: 'a1/words/food.json', data: food }]);
