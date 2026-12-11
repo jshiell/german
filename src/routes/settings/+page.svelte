@@ -5,6 +5,7 @@
 	import { parseExport } from '#lib/progress/export.ts';
 	import { exportReminderDue } from '#lib/progress/reminder.ts';
 	import { requestPersistence, type PersistenceStatus } from '#lib/progress/persistence.ts';
+	import { systemClock } from '#lib/time/clock.ts';
 
 	let level = $state<Level | null>(null);
 	let levelSaved = $state(false);
@@ -60,7 +61,7 @@
 
 	async function exportProgress() {
 		const store = await getProgressStore();
-		const now = new Date();
+		const now = new Date(systemClock.now());
 		const data = await store.exportData(now.toISOString());
 		const url = URL.createObjectURL(
 			new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' })
@@ -80,7 +81,7 @@
 			store.hasProgress(),
 			store.getLastExportAt()
 		]);
-		reminderDue = exportReminderDue({ now: Date.now(), lastExportAt, hasProgress });
+		reminderDue = exportReminderDue({ now: systemClock.now(), lastExportAt, hasProgress });
 	}
 </script>
 
