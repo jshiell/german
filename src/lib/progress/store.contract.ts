@@ -65,6 +65,18 @@ export function runProgressStoreContract(name: string, makeHandle: () => StoreHa
 			second.close();
 		});
 
+		it('leaves nothing behind when saving a review fails', async () => {
+			const store = await makeHandle().open();
+			const record = cardRecord('essen');
+			const entry = { key: record.key, at: (() => 0) as unknown as number, grade: 'good' } as const;
+
+			await expect(store.saveReview({ record, entry })).rejects.toThrow();
+
+			expect(await store.getRecord(record.key)).toBeUndefined();
+			expect(await store.listReviewLog()).toEqual([]);
+			store.close();
+		});
+
 		it.each([
 			['a key that does not match its fields', cardRecord('essen', { key: 'card:trinken:de-en' })],
 			[
