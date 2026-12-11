@@ -134,6 +134,18 @@ test('level practice runs the due points to a summary, then has nothing left', a
 	await expect(page.getByText('Nothing to practise')).toBeVisible();
 });
 
+test('level practice queues only the points not yet answered', async ({ page }) => {
+	await chooseLevel(page, 'A1');
+	await page.goto('/grammar/e2e-haben/practice');
+	await answerTyped(page, 'Ich ___ Hunger.', 'habe');
+	await answerTyped(page, 'Ich ___ Hunger.', 'habe');
+	await expect(page.getByTestId('reviewed')).toHaveText('2 reviewed');
+
+	await page.goto('/grammar/practice');
+
+	await expect(page.getByTestId('sentence')).toHaveText('Ich ___ müde.');
+});
+
 test('an unknown grammar point is not found', async ({ page }) => {
 	await page.goto('/grammar/zz-nope');
 
