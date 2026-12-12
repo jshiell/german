@@ -56,6 +56,43 @@
 			"gloss": "to drink",
 			"example": { "de": "Sie trinken Wasser.", "en": "They drink water." },
 			"reviewed": false
+		},
+		{
+			"id": "wasser",
+			"lemma": "Wasser",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "water",
+			"example": { "de": "Das Wasser ist kalt.", "en": "The water is cold." },
+			"reviewed": false
+		},
+		{
+			"id": "milch",
+			"lemma": "Milch",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "milk",
+			"example": { "de": "Die Milch ist frisch.", "en": "The milk is fresh." },
+			"reviewed": false
+		},
+		{
+			"id": "kaese",
+			"lemma": "Käse",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "cheese",
+			"example": { "de": "Der Käse ist lecker.", "en": "The cheese is tasty." },
+			"reviewed": false
+		},
+		{
+			"id": "ei",
+			"lemma": "Ei",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Eier",
+			"gloss": "egg",
+			"example": { "de": "Ich esse ein Ei.", "en": "I eat an egg." },
+			"reviewed": false
 		}
 	]
 }
