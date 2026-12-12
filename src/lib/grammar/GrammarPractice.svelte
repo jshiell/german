@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
+	import { focusOnMount } from '#lib/focus.ts';
 	import type { GrammarItem } from '#lib/content/schema.ts';
 	import {
 		answer,
@@ -121,16 +122,23 @@
 		<p data-testid="filled">{fillGap(feedback.item, feedback.result.expected)}</p>
 		<p data-testid="translation">{feedback.item.translation}</p>
 		<p data-testid="explanation">{entry.point.explanation}</p>
-		<button type="button" onclick={advance}>Next</button>
+		<button type="button" use:focusOnMount onclick={advance}>Next</button>
 	{:else}
-		<p data-testid="sentence">{item.sentence}</p>
+		<p id="gap-sentence" data-testid="sentence">{item.sentence}</p>
 		{#if item.type === 'typed'}
 			<form onsubmit={checkTyped}>
-				<label>Answer <input bind:value={typedAnswer} autocomplete="off" /></label>
+				<label>
+					Answer <input
+						bind:value={typedAnswer}
+						autocomplete="off"
+						aria-describedby="gap-sentence"
+						use:focusOnMount
+					/>
+				</label>
 				<button type="submit">Check</button>
 			</form>
 		{:else}
-			<div role="group" aria-label="Options">
+			<div role="group" aria-label="Options" aria-describedby="gap-sentence">
 				{#each choiceOptions(item, reps[entry.key] ?? 0) as option (option)}
 					<button type="button" onclick={() => check(option)}>{option}</button>
 				{/each}

@@ -21,3 +21,34 @@ test('a flashcard session can be completed with the keyboard alone', async ({ pa
 
 	await expect(page.getByTestId('reviewed')).toHaveText('12 reviewed');
 });
+
+test('a grammar session can be completed with the keyboard alone', async ({ page }) => {
+	await page.goto('/grammar/e2e-sein/practice');
+	const input = page.getByLabel('Answer');
+	const next = page.getByRole('button', { name: 'Next' });
+
+	await expect(input).toBeFocused();
+	await expect(input).toHaveAccessibleDescription('Ich ___ müde.');
+	await page.keyboard.type('bin');
+	await page.keyboard.press('Enter');
+	await expect(next).toBeFocused();
+	await page.keyboard.press('Enter');
+
+	const options = page.getByRole('group', { name: 'Options' }).getByRole('button');
+	await expect(options).toHaveText(['bin', 'ist', 'seid', 'bist']);
+	await expect(page.getByRole('group', { name: 'Options' })).toHaveAccessibleDescription(
+		'Du ___ mein Freund.'
+	);
+	await page.keyboard.press('Tab');
+	await expect(options.nth(0)).toBeFocused();
+	for (const index of [1, 2, 3]) {
+		await page.keyboard.press('Tab');
+		await expect(options.nth(index)).toBeFocused();
+	}
+	await page.keyboard.press('Enter');
+
+	await expect(page.getByTestId('feedback')).toHaveText('Correct');
+	await expect(next).toBeFocused();
+	await page.keyboard.press('Enter');
+	await expect(page.getByTestId('reviewed')).toHaveText('2 reviewed');
+});
