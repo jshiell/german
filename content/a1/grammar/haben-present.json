@@ -3,7 +3,7 @@
 	"level": "A1",
 	"title": "haben in the present tense",
 	"explanation": "haben (to have) changes its stem in the du and er/sie/es forms: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "haben-present-ich",
@@ -11,7 +11,7 @@
 			"sentence": "Ich ___ einen Bruder. (haben)",
 			"translation": "I have a brother.",
 			"accepted": ["habe"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "haben-present-du",
@@ -20,7 +20,7 @@
 			"translation": "You have a sister.",
 			"accepted": ["hast"],
 			"distractors": ["habe", "hat", "habt"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "haben-present-anna",
@@ -28,7 +28,7 @@
 			"sentence": "Anna ___ einen Apfel. (haben)",
 			"translation": "Anna has an apple.",
 			"accepted": ["hat"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "haben-present-wir",
@@ -37,7 +37,7 @@
 			"translation": "We have time.",
 			"accepted": ["haben"],
 			"distractors": ["habe", "hat", "habt"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "haben-present-kinder",
@@ -45,7 +45,7 @@
 			"sentence": "Die Kinder ___ Hunger. (haben)",
 			"translation": "The children are hungry.",
 			"accepted": ["haben"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
