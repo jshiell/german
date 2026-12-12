@@ -1,0 +1,89 @@
+{
+	"level": "A1",
+	"topic": "greetings",
+	"words": [
+		{
+			"id": "hallo",
+			"lemma": "Hallo",
+			"pos": "phrase",
+			"gloss": "hello (informal)",
+			"example": { "de": "Hallo, wie geht es dir?", "en": "Hello, how are you?" },
+			"reviewed": false
+		},
+		{
+			"id": "guten-morgen",
+			"lemma": "Guten Morgen",
+			"pos": "phrase",
+			"gloss": "good morning",
+			"example": { "de": "Guten Morgen, Anna!", "en": "Good morning, Anna!" },
+			"reviewed": false
+		},
+		{
+			"id": "guten-tag",
+			"lemma": "Guten Tag",
+			"pos": "phrase",
+			"gloss": "good day (formal greeting)",
+			"example": { "de": "Guten Tag, Herr Müller.", "en": "Good day, Mr Müller." },
+			"reviewed": false
+		},
+		{
+			"id": "guten-abend",
+			"lemma": "Guten Abend",
+			"pos": "phrase",
+			"gloss": "good evening",
+			"example": { "de": "Guten Abend, Frau Weber.", "en": "Good evening, Mrs Weber." },
+			"reviewed": false
+		},
+		{
+			"id": "gute-nacht",
+			"lemma": "Gute Nacht",
+			"pos": "phrase",
+			"gloss": "good night",
+			"example": { "de": "Gute Nacht, Mama!", "en": "Good night, Mum!" },
+			"reviewed": false
+		},
+		{
+			"id": "tschuess",
+			"lemma": "Tschüss",
+			"pos": "phrase",
+			"gloss": "bye (informal)",
+			"example": { "de": "Tschüss, bis morgen!", "en": "Bye, see you tomorrow!" },
+			"reviewed": false
+		},
+		{
+			"id": "auf-wiedersehen",
+			"lemma": "Auf Wiedersehen",
+			"pos": "phrase",
+			"gloss": "goodbye (formal)",
+			"example": { "de": "Auf Wiedersehen, Frau Weber.", "en": "Goodbye, Mrs Weber." },
+			"reviewed": false
+		},
+		{
+			"id": "bitte",
+			"lemma": "bitte",
+			"pos": "phrase",
+			"gloss": "please",
+			"example": { "de": "Einen Kaffee, bitte.", "en": "A coffee, please." },
+			"reviewed": false
+		},
+		{
+			"id": "danke",
+			"lemma": "danke",
+			"pos": "phrase",
+			"gloss": "thank you",
+			"example": { "de": "Danke für das Brot.", "en": "Thank you for the bread." },
+			"reviewed": false
+		},
+		{
+			"id": "entschuldigung",
+			"lemma": "Entschuldigung",
+			"pos": "phrase",
+			"gloss": "sorry, excuse me",
+			"example": {
+				"de": "Entschuldigung, wo ist der Bahnhof?",
+				"en": "Excuse me, where is the station?"
+			},
+			"reviewed": false
+		}
+	]
+}
