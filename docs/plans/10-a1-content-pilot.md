@@ -66,3 +66,5 @@ Implements the first batch of module 8 of `docs/plans/1-german-review-site.md`: 
 None. `src/lib/content/seed.test.ts` and `src/lib/content/cli.test.ts` check validity and a line per level, not text or counts. The e2e build uses `e2e/content`, which this plan does not touch.
 
 ## Deviations
+
+- `14457b4` (outside the content-only scope): `npm run dev` failed with "Failed to resolve import .../content from virtual:content", because the plugin called `addWatchFile` on the content directory and Vite 8 resolves a watched path as an import. The plugin now watches each `.json` file. Reproduced on a second dev server before the fix; the e2e tests build, so they could not catch it. Files added after the dev server starts need a restart.
