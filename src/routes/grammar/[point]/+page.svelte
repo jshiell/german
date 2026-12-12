@@ -4,6 +4,10 @@
 	let { data } = $props();
 </script>
 
+<svelte:head>
+	<title>{data.point.title} – German Review</title>
+</svelte:head>
+
 <h1>{data.point.title}</h1>
 
 <p>{data.point.explanation}</p>

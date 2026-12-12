@@ -24,6 +24,10 @@
 	});
 </script>
 
+<svelte:head>
+	<title>Flashcards – German Review</title>
+</svelte:head>
+
 <h1>Flashcards</h1>
 
 {#if storeError}

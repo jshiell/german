@@ -11,6 +11,10 @@
 	const prompt = $derived(prompts[position]);
 </script>
 
+<svelte:head>
+	<title>Gender drill {data.deck.topic} – German Review</title>
+</svelte:head>
+
 <h1>Gender drill {data.deck.topic}</h1>
 
 {#if prompts.length === 0}

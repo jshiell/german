@@ -24,6 +24,10 @@
 	});
 </script>
 
+<svelte:head>
+	<title>Grammar – German Review</title>
+</svelte:head>
+
 <h1>Grammar</h1>
 
 {#if storeError}

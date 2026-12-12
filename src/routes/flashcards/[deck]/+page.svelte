@@ -40,6 +40,10 @@
 	}
 </script>
 
+<svelte:head>
+	<title>{data.deck.topic} – German Review</title>
+</svelte:head>
+
 <h1>{data.deck.topic}</h1>
 <p>Level {data.deck.level}</p>
 

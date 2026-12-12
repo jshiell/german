@@ -49,6 +49,10 @@
 	}
 </script>
 
+<svelte:head>
+	<title>German Review</title>
+</svelte:head>
+
 <h1>German Review</h1>
 
 <ul>

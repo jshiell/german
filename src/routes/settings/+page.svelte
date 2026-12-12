@@ -85,6 +85,10 @@
 	}
 </script>
 
+<svelte:head>
+	<title>Settings – German Review</title>
+</svelte:head>
+
 <h1>Settings</h1>
 
 {#if storeError}

@@ -97,6 +97,10 @@
 	}
 </script>
 
+<svelte:head>
+	<title>Study {data.deck.topic} – German Review</title>
+</svelte:head>
+
 <h1>Study {data.deck.topic}</h1>
 
 {#if storeError}
