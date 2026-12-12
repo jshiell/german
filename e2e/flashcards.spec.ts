@@ -195,6 +195,19 @@ test('the gender drill marks the article and writes no progress', async ({ page 
 	await expect(page.getByTestId('export-reminder')).toHaveCount(0);
 });
 
+test('the gender outcome is announced through a status region that is there before it', async ({
+	page
+}) => {
+	await page.goto('/flashcards/a1-food/gender');
+	const status = page.getByRole('status');
+	await expect(page.getByTestId('lemma')).toHaveText('Brot');
+	await expect(status).toHaveText('');
+
+	await page.getByRole('button', { name: 'das', exact: true }).click();
+
+	await expect(status).toHaveText('Correct');
+});
+
 test('without a level the deck browser points to settings', async ({ page }) => {
 	await page.goto('/flashcards');
 

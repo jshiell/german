@@ -22,10 +22,14 @@
 	<p>No nouns in this deck.</p>
 {:else if prompt}
 	<p id="gender-lemma" data-testid="lemma">{prompt.lemma}</p>
+	<div role="status">
+		{#if result}
+			<p data-testid="feedback">
+				{result.outcome === 'correct' ? 'Correct' : `Wrong. Expected ${result.expected}`}
+			</p>
+		{/if}
+	</div>
 	{#if result}
-		<p data-testid="feedback">
-			{result.outcome === 'correct' ? 'Correct' : `Wrong. Expected ${result.expected}`}
-		</p>
 		<button
 			type="button"
 			use:focusOnMount
