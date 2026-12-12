@@ -26,7 +26,7 @@ Text-only German review site (A1–B2): flashcards and grammar gap exercises. Ro
 - Files: `content/levels.json` (`{ "released": [...] }`, required), `content/<level>/words/<topic>.json`, `content/<level>/grammar/<point-id>.json`. `<level>` is lowercase (`a1`) and must match the file's `level`; the filename must equal the topic or point id.
 - Schema and rules live in `src/lib/content/schema.ts` and `validate.ts`. Every object is strict: unknown keys are errors.
 - A gap sentence has exactly one `___`. Ids match `^[a-z0-9]+(-[a-z0-9]+)*$` and are unique across words, points and items. Never reuse an id once it has shipped: the validator cannot see history, so this is a process rule.
-- Every word, point and item has `reviewed`. A level listed in `released` may contain no unreviewed content (validation fails). Dev (`serve`) shows unreviewed content; `build` drops it.
+- Every word, point and item has `reviewed`. A level listed in `released` may contain no unreviewed content (validation fails). Dev (`serve`) shows unreviewed content; `build` drops it. The dev plugin watches each `.json` file that existed when the server started (watching the directory breaks `npm run dev` on Vite 8), so restart the dev server after adding a content file.
 - App code reads content only through `import content from 'virtual:content'` (typed by `src/content.d.ts`) and imports types from `schema.ts`; it never imports `load.ts` or reads files.
 - `CONTENT_DIR` (default `content`) picks the directory the build uses. e2e builds use `e2e/content`, a fully reviewed fixture tree.
 - `npm run validate-content` checks the trees; `npm run content-report` prints counts per level.
