@@ -8,7 +8,7 @@
 		{
 			"id": "sein-present-ich",
 			"type": "typed",
-			"sentence": "Ich ___ müde.",
+			"sentence": "Ich ___ müde. (sein)",
 			"translation": "I am tired.",
 			"accepted": ["bin"],
 			"reviewed": false
@@ -16,7 +16,7 @@
 		{
 			"id": "sein-present-wir",
 			"type": "typed",
-			"sentence": "Wir ___ zu Hause.",
+			"sentence": "Wir ___ zu Hause. (sein)",
 			"translation": "We are at home.",
 			"accepted": ["sind"],
 			"reviewed": false
@@ -24,7 +24,7 @@
 		{
 			"id": "sein-present-du",
 			"type": "choice",
-			"sentence": "Du ___ mein Freund.",
+			"sentence": "Du ___ mein Freund. (sein)",
 			"translation": "You are my friend.",
 			"accepted": ["bist"],
 			"distractors": ["bin", "ist", "seid"],
@@ -33,7 +33,7 @@
 		{
 			"id": "sein-present-er",
 			"type": "typed",
-			"sentence": "Anna ___ Lehrerin.",
+			"sentence": "Anna ___ Lehrerin. (sein)",
 			"translation": "Anna is a teacher.",
 			"accepted": ["ist"],
 			"reviewed": false
@@ -41,7 +41,7 @@
 		{
 			"id": "sein-present-ihr",
 			"type": "choice",
-			"sentence": "Ihr ___ nett.",
+			"sentence": "Ihr ___ nett. (sein)",
 			"translation": "You (all) are nice.",
 			"accepted": ["seid"],
 			"distractors": ["bist", "sind", "ist"],

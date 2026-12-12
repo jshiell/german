@@ -8,7 +8,7 @@
 		{
 			"id": "haben-present-ich",
 			"type": "typed",
-			"sentence": "Ich ___ einen Bruder.",
+			"sentence": "Ich ___ einen Bruder. (haben)",
 			"translation": "I have a brother.",
 			"accepted": ["habe"],
 			"reviewed": false
@@ -16,7 +16,7 @@
 		{
 			"id": "haben-present-du",
 			"type": "choice",
-			"sentence": "Du ___ eine Schwester.",
+			"sentence": "Du ___ eine Schwester. (haben)",
 			"translation": "You have a sister.",
 			"accepted": ["hast"],
 			"distractors": ["habe", "hat", "habt"],
@@ -25,7 +25,7 @@
 		{
 			"id": "haben-present-anna",
 			"type": "typed",
-			"sentence": "Anna ___ einen Apfel.",
+			"sentence": "Anna ___ einen Apfel. (haben)",
 			"translation": "Anna has an apple.",
 			"accepted": ["hat"],
 			"reviewed": false
@@ -33,7 +33,7 @@
 		{
 			"id": "haben-present-wir",
 			"type": "choice",
-			"sentence": "Wir ___ Zeit.",
+			"sentence": "Wir ___ Zeit. (haben)",
 			"translation": "We have time.",
 			"accepted": ["haben"],
 			"distractors": ["habe", "hat", "habt"],
@@ -42,7 +42,7 @@
 		{
 			"id": "haben-present-kinder",
 			"type": "typed",
-			"sentence": "Die Kinder ___ Hunger.",
+			"sentence": "Die Kinder ___ Hunger. (haben)",
 			"translation": "The children are hungry.",
 			"accepted": ["haben"],
 			"reviewed": false
