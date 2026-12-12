@@ -1,0 +1,51 @@
+{
+	"id": "haben-present",
+	"level": "A1",
+	"title": "haben in the present tense",
+	"explanation": "haben (to have) changes its stem in the du and er/sie/es forms: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "haben-present-ich",
+			"type": "typed",
+			"sentence": "Ich ___ einen Bruder.",
+			"translation": "I have a brother.",
+			"accepted": ["habe"],
+			"reviewed": false
+		},
+		{
+			"id": "haben-present-du",
+			"type": "choice",
+			"sentence": "Du ___ eine Schwester.",
+			"translation": "You have a sister.",
+			"accepted": ["hast"],
+			"distractors": ["habe", "hat", "habt"],
+			"reviewed": false
+		},
+		{
+			"id": "haben-present-anna",
+			"type": "typed",
+			"sentence": "Anna ___ einen Apfel.",
+			"translation": "Anna has an apple.",
+			"accepted": ["hat"],
+			"reviewed": false
+		},
+		{
+			"id": "haben-present-wir",
+			"type": "choice",
+			"sentence": "Wir ___ Zeit.",
+			"translation": "We have time.",
+			"accepted": ["haben"],
+			"distractors": ["habe", "hat", "habt"],
+			"reviewed": false
+		},
+		{
+			"id": "haben-present-kinder",
+			"type": "typed",
+			"sentence": "Die Kinder ___ Hunger.",
+			"translation": "The children are hungry.",
+			"accepted": ["haben"],
+			"reviewed": false
+		}
+	]
+}
