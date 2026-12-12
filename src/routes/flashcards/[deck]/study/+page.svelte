@@ -14,6 +14,7 @@
 		type Session
 	} from '#lib/flashcards/session.ts';
 	import { markTyped, autoGrade, typedAvailable } from '#lib/flashcards/typed.ts';
+	import { plural } from '#lib/plural.ts';
 	import { ruleText } from '#lib/marking/rule-text.ts';
 	import type { MarkResult } from '#lib/marking/mark.ts';
 	import { getProgressStore } from '#lib/progress/browser.ts';
@@ -43,6 +44,7 @@
 	let scheduler: Scheduler | undefined;
 
 	const card = $derived(session ? currentCard(session) : undefined);
+	const cardsLeft = $derived(session?.queue.length ?? 0);
 
 	onMount(async () => {
 		try {
@@ -152,6 +154,7 @@
 			: undefined}
 	/>
 {:else if card}
+	<p data-testid="progress">{plural(cardsLeft, 'card')} left</p>
 	<p id="card-front" data-testid="front">{card.front}</p>
 	<div role="status">
 		{#if feedback}

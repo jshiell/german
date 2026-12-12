@@ -79,6 +79,45 @@ test('grading every card easy ends the session with a summary', async ({ page })
 	await expect(page.getByTestId('grade-counts')).toContainText('Again 0, Hard 0, Good 0, Easy 6');
 });
 
+test('the study page counts the cards left, and a repeated card does not lower it', async ({
+	page
+}) => {
+	await page.goto('/flashcards/a1-food/study');
+	const front = page.getByTestId('front');
+	const progress = page.getByTestId('progress');
+	const gradeAs = async (name: string) => {
+		await page.getByRole('button', { name: 'Reveal' }).click();
+		await page.getByRole('button', { name: name, exact: true }).click();
+	};
+	await expect(progress).toHaveText('6 cards left');
+
+	await gradeAs('Good');
+	await expect(front).toHaveText('die Milch');
+	await expect(progress).toHaveText('6 cards left');
+
+	const steps: [next: string, left: string][] = [
+		['trinken', '5 cards left'],
+		['bread', '4 cards left'],
+		['milk', '3 cards left'],
+		['to drink', '2 cards left'],
+		['das Brot', '1 card left']
+	];
+	for (const [next, left] of steps) {
+		await gradeAs('Easy');
+		await expect(front).toHaveText(next);
+		await expect(progress).toHaveText(left);
+	}
+
+	await gradeAs('Good');
+	await expect(page.getByTestId('reviewed')).toHaveText('7 reviewed');
+	await expect(progress).toHaveCount(0);
+
+	await page.reload();
+
+	await expect(page.getByText('Nothing to study')).toBeVisible();
+	await expect(progress).toHaveCount(0);
+});
+
 test('after a finished session there is nothing to study', async ({ page }) => {
 	await page.goto('/flashcards/a1-food/study');
 	for (let i = 0; i < 6; i++) {
