@@ -194,6 +194,35 @@ export function runProgressStoreContract(name: string, makeHandle: () => StoreHa
 			});
 		});
 
+		describe('allowance', () => {
+			const granted = { day: '2099-01-01', cards: 777, points: 5 };
+
+			it('is null by default and kept after reopen', async () => {
+				const handle = makeHandle();
+				const first = await handle.open();
+				expect(await first.getAllowance()).toBeNull();
+				await first.setAllowance(granted);
+				first.close();
+
+				const second = await handle.open();
+
+				expect(await second.getAllowance()).toEqual(granted);
+				second.close();
+			});
+
+			it('is not part of the export and survives a replace', async () => {
+				const store = await makeHandle().open();
+				await store.setAllowance(granted);
+				const data = await store.exportData('2026-01-01T00:00:00.000Z');
+
+				await store.replaceAll(data);
+
+				expect(JSON.stringify(data)).not.toContain('777');
+				expect(await store.getAllowance()).toEqual(granted);
+				store.close();
+			});
+		});
+
 		describe('hasProgress', () => {
 			it('is false for a new store, even with a level', async () => {
 				const store = await makeHandle().open();

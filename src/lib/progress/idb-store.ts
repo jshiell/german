@@ -1,4 +1,5 @@
 import { isLevel, type Level } from '#lib/levels.ts';
+import { parseAllowance } from '#lib/scheduling/allowance.ts';
 import { type IDBPDatabase, type IDBPTransaction, openDB } from 'idb';
 import {
 	CURRENT_SCHEMA_VERSION,
@@ -89,6 +90,12 @@ export async function openProgressStore({ name }: { name: string }): Promise<Pro
 		},
 		async setLastExportAt(at) {
 			await db.put('settings', at, 'lastExportAt');
+		},
+		async getAllowance() {
+			return parseAllowance(await db.get('settings', 'allowance'));
+		},
+		async setAllowance(allowance) {
+			await db.put('settings', allowance, 'allowance');
 		},
 		async hasProgress() {
 			const [records, log] = await Promise.all([db.count('records'), db.count('reviewLog')]);

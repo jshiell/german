@@ -1,5 +1,6 @@
 import 'fake-indexeddb/auto';
 import { randomUUID } from 'node:crypto';
+import { openDB } from 'idb';
 import { describe, expect, it } from 'vitest';
 import { parseExport } from '#lib/progress/export.ts';
 import { openProgressStore } from '#lib/progress/idb-store.ts';
@@ -31,5 +32,21 @@ describe('export as text', () => {
 		expect(parsed.ok).toBe(true);
 		expect(await target.exportData(exportedAt)).toEqual(original);
 		target.close();
+	});
+});
+
+describe('a malformed stored allowance', () => {
+	it('reads as nothing granted', async () => {
+		const name = newName();
+		const first = await openProgressStore({ name });
+		first.close();
+		const raw = await openDB(name, 1);
+		await raw.put('settings', { day: 5, cards: 'many' }, 'allowance');
+		raw.close();
+
+		const store = await openProgressStore({ name });
+
+		expect(await store.getAllowance()).toBeNull();
+		store.close();
 	});
 });

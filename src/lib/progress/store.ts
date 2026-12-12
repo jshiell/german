@@ -1,4 +1,5 @@
 import type { Level } from '#lib/levels.ts';
+import type { Allowance } from '#lib/scheduling/allowance.ts';
 import type { ProgressExport, ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
 
 export interface ProgressStore {
@@ -11,6 +12,8 @@ export interface ProgressStore {
 	replaceAll(data: ProgressExport): Promise<void>;
 	getLastExportAt(): Promise<number | null>;
 	setLastExportAt(at: number): Promise<void>;
+	getAllowance(): Promise<Allowance | null>;
+	setAllowance(allowance: Allowance): Promise<void>;
 	hasProgress(): Promise<boolean>;
 	getLevel(): Promise<Level | null>;
 	setLevel(level: Level): Promise<void>;
