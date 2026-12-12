@@ -1,5 +1,6 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Locator, type Page } from '@playwright/test';
+import { useUpAllowance } from './seed.ts';
 
 /** Each page is scanned only once content that loads in `onMount` is on screen. */
 const pages: [path: string, title: string, loaded: (page: Page) => Locator][] = [
@@ -103,6 +104,18 @@ test.describe('interactive states have no axe violations', () => {
 
 		await expect(page.getByTestId('reviewed')).toHaveText('6 reviewed');
 		await expectNoViolations(page);
+	});
+
+	test.describe('with the day’s allowance used up', () => {
+		test.use({ timezoneId: 'UTC' });
+
+		test('the empty study screen with its more button', async ({ page }) => {
+			await useUpAllowance(page, { kind: 'card', count: 10 });
+			await page.goto('/flashcards/a1-food/study');
+
+			await expect(page.getByRole('button', { name: 'Study more (up to 10)' })).toBeVisible();
+			await expectNoViolations(page);
+		});
 	});
 
 	test('gender drill feedback', async ({ page }) => {
