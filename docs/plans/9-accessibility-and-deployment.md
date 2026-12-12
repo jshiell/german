@@ -121,3 +121,10 @@ Unverified assumptions:
 - `e2e/settings.spec.ts`: "Level saved" and import-error flows are reused by Cycle 4; unchanged.
 
 ## Deviations
+
+- Cycle 1 (`3f72305`): the `/grammar/practice` anchor in `e2e/a11y.spec.ts` is `getByText('Choose your level')`, not the sentence. No level is stored in that test, so the page shows the prompt to choose one.
+- Cycle 2 (`5c8546e`): the title test was written together with the titles and not run red first. Without titles it fails by construction.
+- Cycle 4 (`2bdb233`): axe found no violations in any interactive state, so the cycle is a guard, as planned.
+- Cycles 5 to 11: each red test was confirmed red against the unchanged `src` before the change. Cycles 5 to 9 reran 10 times with no failure. Cycles 10 and 11 reran the flashcards, a11y and keyboard specs 10 times with no failure (380 and 390 runs).
+- Cycle 13: `npm run test:e2e -- --repeat-each=10` over the five specs passed 540 of 540.
+- Cycle 14: `npm run verify` exited 0 (298 unit tests, 71 e2e tests).
