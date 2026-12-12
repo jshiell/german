@@ -1,0 +1,92 @@
+{
+	"level": "A1",
+	"topic": "numbers",
+	"words": [
+		{
+			"id": "eins",
+			"lemma": "eins",
+			"pos": "other",
+			"gloss": "one",
+			"example": { "de": "Eins plus eins ist zwei.", "en": "One plus one is two." },
+			"reviewed": false
+		},
+		{
+			"id": "zwei",
+			"lemma": "zwei",
+			"pos": "other",
+			"gloss": "two",
+			"example": { "de": "Ich habe zwei Brüder.", "en": "I have two brothers." },
+			"reviewed": false
+		},
+		{
+			"id": "drei",
+			"lemma": "drei",
+			"pos": "other",
+			"gloss": "three",
+			"example": { "de": "Wir essen drei Eier.", "en": "We eat three eggs." },
+			"reviewed": false
+		},
+		{
+			"id": "vier",
+			"lemma": "vier",
+			"pos": "other",
+			"gloss": "four",
+			"example": { "de": "Das Kind ist vier Jahre alt.", "en": "The child is four years old." },
+			"reviewed": false
+		},
+		{
+			"id": "fuenf",
+			"lemma": "fünf",
+			"pos": "other",
+			"gloss": "five",
+			"example": { "de": "Es ist fünf Uhr.", "en": "It is five o'clock." },
+			"reviewed": false
+		},
+		{
+			"id": "sechs",
+			"lemma": "sechs",
+			"pos": "other",
+			"gloss": "six",
+			"example": { "de": "Die Familie hat sechs Kinder.", "en": "The family has six children." },
+			"reviewed": false
+		},
+		{
+			"id": "sieben",
+			"lemma": "sieben",
+			"pos": "other",
+			"gloss": "seven",
+			"example": { "de": "Die Woche hat sieben Tage.", "en": "The week has seven days." },
+			"reviewed": false
+		},
+		{
+			"id": "acht",
+			"lemma": "acht",
+			"pos": "other",
+			"gloss": "eight",
+			"example": {
+				"de": "Mein Bruder ist acht Jahre alt.",
+				"en": "My brother is eight years old."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "neun",
+			"lemma": "neun",
+			"pos": "other",
+			"gloss": "nine",
+			"example": {
+				"de": "Neun Kinder spielen im Garten.",
+				"en": "Nine children play in the garden."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zehn",
+			"lemma": "zehn",
+			"pos": "other",
+			"gloss": "ten",
+			"example": { "de": "Ich kaufe zehn Äpfel.", "en": "I buy ten apples." },
+			"reviewed": false
+		}
+	]
+}
