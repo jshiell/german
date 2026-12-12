@@ -1,3 +1,4 @@
+import fs from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { loadContentDir } from '#lib/content/load.ts';
@@ -47,6 +48,20 @@ describe('createContentPlugin', () => {
 		const source = load.call({ addWatchFile: () => {} }, '\0virtual:content');
 
 		expect(source).toContain('"topic":"food"');
+	});
+});
+
+describe('createContentPlugin watching', () => {
+	it('watches content files, never a directory, which Vite would try to resolve as an import', () => {
+		const dir = path.join(import.meta.dirname, 'fixtures', 'good');
+		const plugin = createContentPlugin({ dir });
+		const load = plugin.load as (this: unknown, id: string) => string;
+		const watched: string[] = [];
+
+		load.call({ addWatchFile: (file: string) => watched.push(file) }, '\0virtual:content');
+
+		expect(watched.length).toBeGreaterThan(0);
+		expect(watched.every((file) => fs.statSync(file).isFile())).toBe(true);
 	});
 });
 
