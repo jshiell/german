@@ -80,6 +80,20 @@ test.describe('progress and what to study', () => {
 	});
 });
 
+test('without a chosen level the home page shows the streak and asks for a level', async ({
+	page
+}) => {
+	await page.goto('/');
+
+	await expect(page.getByTestId('dashboard')).toBeVisible();
+	await expect(page.getByTestId('streak')).toHaveText('Streak: 0 days');
+	await expect(page.getByText('Choose a level to see your progress')).toBeVisible();
+	await expect(page.getByTestId('flashcards-progress')).toHaveCount(0);
+	await expect(page.getByTestId('grammar-progress')).toHaveCount(0);
+	await expect(page.getByRole('link', { name: /^(Study|Practise)/ })).toHaveCount(0);
+	await expect(page.getByRole('link', { name: 'Settings' })).toHaveCount(1);
+});
+
 test('offers no grammar practice once every point has graduated', async ({ page }) => {
 	await chooseLevel(page, 'A1');
 	await page.goto('/grammar/practice');

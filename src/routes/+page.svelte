@@ -86,6 +86,8 @@
 			{:else}
 				<p>Nothing to practise</p>
 			{/if}
+		{:else}
+			<p>Choose a level to see your progress</p>
 		{/if}
 	</div>
 {/if}
