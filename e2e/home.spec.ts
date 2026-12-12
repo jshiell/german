@@ -40,6 +40,46 @@ async function reviewHaben(page: Page) {
 	await expect(page.getByTestId('feedback')).toHaveText('Correct');
 }
 
+async function chooseLevel(page: Page, level: string) {
+	await page.goto('/settings');
+	await page.getByRole('group', { name: 'Level' }).getByRole('radio', { name: level }).check();
+	await expect(page.getByText('Level saved')).toBeVisible();
+}
+
+test.describe('progress and what to study', () => {
+	test('shows started against total and links to the next study', async ({ page }) => {
+		await chooseLevel(page, 'A1');
+		await page.goto('/');
+
+		await expect(page.getByTestId('dashboard')).toBeVisible();
+		await expect(page.getByTestId('flashcards-progress')).toHaveText(
+			'Flashcards: 0 of 6 cards started, 6 to study'
+		);
+		await expect(page.getByTestId('grammar-progress')).toHaveText(
+			'Grammar: 0 of 2 points started, 2 to study'
+		);
+		await expect(page.getByRole('link', { name: 'Study 6 cards' })).toHaveAttribute(
+			'href',
+			'/flashcards/a1-food/study'
+		);
+		await expect(page.getByRole('link', { name: 'Practise 2 points' })).toHaveAttribute(
+			'href',
+			'/grammar/practice'
+		);
+	});
+
+	test('a point answered right leaves the count and counts as started', async ({ page }) => {
+		await chooseLevel(page, 'A1');
+		await reviewHaben(page);
+		await page.goto('/');
+
+		await expect(page.getByTestId('grammar-progress')).toHaveText(
+			'Grammar: 1 of 2 points started, 1 to study'
+		);
+		await expect(page.getByRole('link', { name: 'Practise 1 point' })).toBeVisible();
+	});
+});
+
 test.describe('the streak', () => {
 	test.use({ timezoneId: 'Europe/Berlin' });
 

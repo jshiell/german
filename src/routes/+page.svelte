@@ -1,19 +1,41 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { resolve } from '$app/paths';
+	import content from 'virtual:content';
+	import { deckSlug } from '#lib/flashcards/decks.ts';
 	import { LEVELS } from '#lib/levels.ts';
 	import { getProgressStore } from '#lib/progress/browser.ts';
+	import { studyCounts, type StudyCounts } from '#lib/stats/due.ts';
+	import { levelProgress, type LevelProgress } from '#lib/stats/progress.ts';
 	import { currentStreak } from '#lib/stats/streak.ts';
 	import { systemClock } from '#lib/time/clock.ts';
 
+	interface Summary {
+		progress: LevelProgress;
+		counts: StudyCounts;
+	}
+
 	let loaded = $state(false);
 	let streak = $state(0);
+	let summary = $state<Summary | null>(null);
 	let storeError = $state<string | null>(null);
 
 	onMount(async () => {
 		try {
 			const store = await getProgressStore();
-			streak = currentStreak(await store.listReviewLog(), systemClock.now());
+			const [level, records, log] = await Promise.all([
+				store.getLevel(),
+				store.listRecords(),
+				store.listReviewLog()
+			]);
+			const now = systemClock.now();
+			streak = currentStreak(log, now);
+			if (level !== null) {
+				summary = {
+					progress: levelProgress({ content, level, records }),
+					counts: studyCounts({ content, level, records, log, now })
+				};
+			}
 		} catch (error) {
 			storeError = error instanceof Error ? error.message : String(error);
 		}
@@ -21,6 +43,10 @@
 	});
 
 	const streakText = $derived(`Streak: ${streak} ${streak === 1 ? 'day' : 'days'}`);
+
+	function plural(count: number, noun: string): string {
+		return `${count} ${noun}${count === 1 ? '' : 's'}`;
+	}
 </script>
 
 <h1>German Review</h1>
@@ -36,6 +62,31 @@
 {:else if loaded}
 	<div data-testid="dashboard">
 		<p data-testid="streak">{streakText}</p>
+		{#if summary}
+			{@const { progress, counts } = summary}
+			<p data-testid="flashcards-progress">
+				Flashcards: {progress.cards.started} of {plural(progress.cards.total, 'card')} started, {counts.cards}
+				to study
+			</p>
+			{#if counts.firstDeck}
+				<p>
+					<a href={resolve('/flashcards/[deck]/study', { deck: deckSlug(counts.firstDeck.deck) })}>
+						Study {plural(counts.firstDeck.cards, 'card')}
+					</a>
+				</p>
+			{:else}
+				<p>Nothing to study</p>
+			{/if}
+			<p data-testid="grammar-progress">
+				Grammar: {progress.points.started} of {plural(progress.points.total, 'point')} started, {counts.points}
+				to study
+			</p>
+			{#if counts.points > 0}
+				<p><a href={resolve('/grammar/practice')}>Practise {plural(counts.points, 'point')}</a></p>
+			{:else}
+				<p>Nothing to practise</p>
+			{/if}
+		{/if}
 	</div>
 {/if}
 
