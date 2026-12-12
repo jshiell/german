@@ -1,0 +1,109 @@
+{
+	"level": "A1",
+	"topic": "family",
+	"words": [
+		{
+			"id": "familie",
+			"lemma": "Familie",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Familien",
+			"gloss": "family",
+			"example": { "de": "Meine Familie ist groß.", "en": "My family is big." },
+			"reviewed": false
+		},
+		{
+			"id": "mutter",
+			"lemma": "Mutter",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Mütter",
+			"gloss": "mother",
+			"example": { "de": "Meine Mutter kocht Suppe.", "en": "My mother cooks soup." },
+			"reviewed": false
+		},
+		{
+			"id": "vater",
+			"lemma": "Vater",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Väter",
+			"gloss": "father",
+			"example": { "de": "Mein Vater trinkt Kaffee.", "en": "My father drinks coffee." },
+			"reviewed": false
+		},
+		{
+			"id": "bruder",
+			"lemma": "Bruder",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Brüder",
+			"gloss": "brother",
+			"example": { "de": "Mein Bruder ist zehn Jahre alt.", "en": "My brother is ten years old." },
+			"reviewed": false
+		},
+		{
+			"id": "schwester",
+			"lemma": "Schwester",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Schwestern",
+			"gloss": "sister",
+			"example": { "de": "Meine Schwester wohnt in Berlin.", "en": "My sister lives in Berlin." },
+			"reviewed": false
+		},
+		{
+			"id": "kind",
+			"lemma": "Kind",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Kinder",
+			"gloss": "child",
+			"example": { "de": "Das Kind spielt im Garten.", "en": "The child plays in the garden." },
+			"reviewed": false
+		},
+		{
+			"id": "sohn",
+			"lemma": "Sohn",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Söhne",
+			"gloss": "son",
+			"example": { "de": "Ihr Sohn lernt Deutsch.", "en": "Her son is learning German." },
+			"reviewed": false
+		},
+		{
+			"id": "tochter",
+			"lemma": "Tochter",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Töchter",
+			"gloss": "daughter",
+			"example": { "de": "Seine Tochter ist müde.", "en": "His daughter is tired." },
+			"reviewed": false
+		},
+		{
+			"id": "grossmutter",
+			"lemma": "Großmutter",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Großmütter",
+			"gloss": "grandmother",
+			"example": { "de": "Meine Großmutter backt Brot.", "en": "My grandmother bakes bread." },
+			"reviewed": false
+		},
+		{
+			"id": "grossvater",
+			"lemma": "Großvater",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Großväter",
+			"gloss": "grandfather",
+			"example": {
+				"de": "Mein Großvater liest die Zeitung.",
+				"en": "My grandfather reads the newspaper."
+			},
+			"reviewed": false
+		}
+	]
+}
