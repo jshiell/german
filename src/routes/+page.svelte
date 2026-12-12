@@ -3,6 +3,7 @@
 	import { resolve } from '$app/paths';
 	import content from 'virtual:content';
 	import { deckSlug } from '#lib/flashcards/decks.ts';
+	import { plural } from '#lib/plural.ts';
 	import { LEVELS } from '#lib/levels.ts';
 	import { getProgressStore } from '#lib/progress/browser.ts';
 	import { extraToday } from '#lib/scheduling/allowance.ts';
@@ -52,10 +53,6 @@
 	});
 
 	const streakText = $derived(`Streak: ${streak} ${streak === 1 ? 'day' : 'days'}`);
-
-	function plural(count: number, noun: string): string {
-		return `${count} ${noun}${count === 1 ? '' : 's'}`;
-	}
 </script>
 
 <svelte:head>
