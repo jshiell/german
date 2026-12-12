@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
+import { useUpAllowance } from './seed.ts';
 
 test('home page links to the settings page', async ({ page }) => {
 	await page.goto('/');
@@ -149,5 +150,26 @@ test.describe('the streak', () => {
 		await page.reload();
 		await expect(page.getByTestId('dashboard')).toBeVisible();
 		await expect(page.getByTestId('streak')).toHaveText('Streak: 0 days');
+	});
+});
+
+test.describe('after asking for more cards', () => {
+	test.use({ timezoneId: 'UTC' });
+
+	test('the home counts include the extra allowance', async ({ page }) => {
+		await useUpAllowance(page, { kind: 'card', count: 10 });
+		await page.goto('/');
+		await expect(page.getByTestId('flashcards-progress')).toHaveText(
+			'Flashcards: 0 of 6 cards started, 0 to study'
+		);
+		await page.goto('/flashcards/a1-food/study');
+		await page.getByRole('button', { name: 'Study more (up to 10)' }).click();
+		await expect(page.getByTestId('front')).toBeVisible();
+
+		await page.goto('/');
+
+		await expect(page.getByTestId('flashcards-progress')).toHaveText(
+			'Flashcards: 0 of 6 cards started, 6 to study'
+		);
 	});
 });

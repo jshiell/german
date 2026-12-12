@@ -5,6 +5,7 @@
 	import { deckSlug } from '#lib/flashcards/decks.ts';
 	import { LEVELS } from '#lib/levels.ts';
 	import { getProgressStore } from '#lib/progress/browser.ts';
+	import { extraToday } from '#lib/scheduling/allowance.ts';
 	import { studyCounts, type StudyCounts } from '#lib/stats/due.ts';
 	import { levelProgress, type LevelProgress } from '#lib/stats/progress.ts';
 	import { currentStreak } from '#lib/stats/streak.ts';
@@ -23,17 +24,25 @@
 	onMount(async () => {
 		try {
 			const store = await getProgressStore();
-			const [level, records, log] = await Promise.all([
+			const [level, records, log, allowance] = await Promise.all([
 				store.getLevel(),
 				store.listRecords(),
-				store.listReviewLog()
+				store.listReviewLog(),
+				store.getAllowance()
 			]);
 			const now = systemClock.now();
 			streak = currentStreak(log, now);
 			if (level !== null) {
 				summary = {
 					progress: levelProgress({ content, level, records }),
-					counts: studyCounts({ content, level, records, log, now })
+					counts: studyCounts({
+						content,
+						level,
+						records,
+						log,
+						now,
+						extra: extraToday(allowance, now)
+					})
 				};
 			}
 		} catch (error) {
