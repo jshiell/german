@@ -2,7 +2,7 @@ import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
 import { parseSchedule } from '#lib/scheduling/schedule.ts';
 import { dayKey } from '#lib/time/day.ts';
 
-const NEW_STATE = 0;
+export const NEW_STATE = 0;
 
 export interface KeyedQueueInput<T extends { key: string }> {
 	entries: T[];
