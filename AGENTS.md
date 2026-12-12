@@ -78,6 +78,16 @@ Text-only German review site (A1–B2): flashcards and grammar gap exercises. Ro
 - Study counts equal the queue lengths (due plus the new items still allowed today). The flashcards count spans all the level's decks, but the "Study N cards" link goes to the first deck with a non-empty queue and carries that deck's own count. The grammar link goes to `/grammar/practice`.
 - The home page adds no `<li>` (`home.spec.ts` asserts the level list), and the link names "Study N cards" / "Practise N points" must not contain "Flashcards", "Grammar" or "Settings", which that spec finds by substring. With no level the page shows a plain sentence, not a second Settings link.
 
+## Accessibility and hosting
+
+- `src/routes/+layout.svelte` wraps every page in one `<main>`; pages do not add their own. There is no site nav and no skip link: `home.spec.ts` finds links by substring, so a nav would break it.
+- Every page and `+error.svelte` sets `<title>` as `<Page> – German Review` (home is "German Review"). `e2e/a11y.spec.ts` pins each title and scans each page with axe (`@axe-core/playwright`, no rules disabled), plus the interactive states. A new route needs a row in its table.
+- Focus: controls swap in place, so the focused one is removed. `focusOnMount` (`src/lib/focus.ts`) is a Svelte action that focuses the control that replaces it. Study: Reveal, then Good after Reveal (the typed input instead in typed mode), Next after typed feedback. Grammar: the typed input, then Next. Gender drill: Next. Choice gaps and the gender articles are not auto-focused. An auto-focused control or group carries `aria-describedby` to the content it skips.
+- Feedback sits in an always-present `<div role="status">` outside the `{#if}`, so the change is announced. The DOM is pinned; that screen readers announce it is unverified.
+- Keyboard specs (`e2e/keyboard.spec.ts`) `await expect(target).toBeFocused()` before each key press: saves are async and a key sent early lands on the body.
+- `trailingSlash = 'never'` is set in `src/routes/+layout.ts` and pinned by `deep-link.spec.ts`.
+- Hosting, caching and the PWA decision (none in v1) are in `docs/deploy.md`.
+
 ## SvelteKit 3 names
 
 SvelteKit 3 differs from 2. Use `#lib`, not `$lib`; `$app/env`, not `$app/environment`; Kit and adapter options live in `vite.config.ts`, there is no `svelte.config.js`; `tsconfig.json` extends `$app/tsconfig`.
