@@ -123,7 +123,17 @@ describe('studyCounts', () => {
 		expect(firstDeck?.cards).toBe(4);
 	});
 
-	it('gives a deck count that differs from the level total when the first deck has nothing', () => {
+	it('counts the first deck on its own, below the level total', () => {
+		const content = contentOf([deck('food', 1), deck('home', 1)]);
+		const records = [cardRecord('home0', now - HOUR)];
+
+		const counts = studyCounts(input(content, records));
+
+		expect(counts.firstDeck?.deck.topic).toBe('food');
+		expect([counts.cards, counts.firstDeck?.cards]).toEqual([4, 2]);
+	});
+
+	it('skips a first deck with nothing to study', () => {
 		const content = contentOf([deck('food', 1), deck('home', 1)]);
 		const records = [
 			cardRecord('food0', now + HOUR),

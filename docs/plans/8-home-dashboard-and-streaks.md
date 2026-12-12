@@ -100,3 +100,5 @@ Unverified assumptions:
 - Cycle 6a (d538d76): a guard as planned (cycle 5 already renders the zero branch). Its first commit (7686628) went in with a type error in the e2e file because the gate pipe hid the failure; amended before any further work, so no broken commit remains.
 - Cycle 8: `src/lib/stats` unit tests 10 of 10 runs (33 tests each); `e2e/home.spec.ts` 90 of 90 (9 tests x 10).
 - Cycle 9: `npm run verify` exits 0 (297 unit tests, 44 e2e).
+- Cycle 3 (audit follow-up): the planned case where the first deck differs from the level total was not pinned. Added a test for it and renamed the misnamed test to say it skips an empty first deck. Test-only, in the commit after 609300d.
+- Cycle 9: `npm run verify` re-run green after that commit (298 unit tests, 44 e2e).
