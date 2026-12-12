@@ -109,7 +109,7 @@
 {:else if session && !card}
 	<SessionDone result={summary(session)} emptyText="Nothing to study" />
 {:else if card}
-	<p data-testid="front">{card.front}</p>
+	<p id="card-front" data-testid="front">{card.front}</p>
 	{#if feedback}
 		<p data-testid="feedback">
 			{#if feedback.result.outcome === 'wrong'}
@@ -121,10 +121,20 @@
 				Correct
 			{/if}
 		</p>
-		<button type="button" onclick={() => feedback && advance(feedback.next)}>Next</button>
+		<button type="button" use:focusOnMount onclick={() => feedback && advance(feedback.next)}>
+			Next
+		</button>
 	{:else if typed && typedAvailable(card)}
 		<form onsubmit={checkTyped}>
-			<label>Answer <input bind:value={typedAnswer} autocomplete="off" /></label>
+			<label>
+				Answer
+				<input
+					bind:value={typedAnswer}
+					autocomplete="off"
+					aria-describedby="card-front"
+					use:focusOnMount
+				/>
+			</label>
 			<button type="submit">Check</button>
 		</form>
 	{:else if revealed}

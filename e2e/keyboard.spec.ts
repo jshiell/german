@@ -52,3 +52,36 @@ test('a grammar session can be completed with the keyboard alone', async ({ page
 	await page.keyboard.press('Enter');
 	await expect(page.getByTestId('reviewed')).toHaveText('2 reviewed');
 });
+
+test('typed answers to English cards can be given with the keyboard alone', async ({ page }) => {
+	await page.goto('/flashcards/a1-food/study');
+	const reveal = page.getByRole('button', { name: 'Reveal' });
+	for (let card = 0; card < 3; card++) {
+		await expect(reveal).toBeFocused();
+		await page.keyboard.press('Enter');
+		await expect(page.getByRole('button', { name: 'Good' })).toBeFocused();
+		await page.keyboard.press('Tab');
+		await expect(page.getByRole('button', { name: 'Easy' })).toBeFocused();
+		await page.keyboard.press('Enter');
+	}
+	await expect(page.getByTestId('front')).toHaveText('bread');
+
+	await expect(reveal).toBeFocused();
+	await page.keyboard.press('Tab');
+	await expect(page.getByRole('button', { name: 'Suspend' })).toBeFocused();
+	await page.keyboard.press('Tab');
+	await expect(page.getByRole('checkbox', { name: 'Typed' })).toBeFocused();
+	await page.keyboard.press('Space');
+
+	const input = page.getByLabel('Answer');
+	await expect(input).toBeFocused();
+	await expect(input).toHaveAccessibleDescription('bread');
+	await page.keyboard.type('Brot');
+	await page.keyboard.press('Enter');
+	await expect(page.getByTestId('feedback')).toHaveText('Correct');
+	await expect(page.getByRole('button', { name: 'Next' })).toBeFocused();
+	await page.keyboard.press('Enter');
+
+	await expect(page.getByTestId('front')).toHaveText('milk');
+	await expect(input).toBeFocused();
+});
