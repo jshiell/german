@@ -53,3 +53,13 @@ What step 1 found:
 
 ## Deviations
 
+- Cycle 5 (6b0102d): `SessionDone` takes one optional `more` object (`{ label, pending, onclick }`) instead of three props `moreLabel`, `onMore`, `pending`. Same behaviour.
+- Cycle 7 (0b96c80): the home spec asserts the flashcards progress line ("… 0 to study", then "… 6 to study") rather than the "Study 6 cards" link. Both come from `studyCounts`; the fixture has one deck.
+- Cycle 6 (27dd901): "the one-point page never offers more" is a smoke check, not a real guard: that page's `queueFor` ignores `extra`, so the code, not the test, enforces Decision 11.
+
+## Final results
+
+- `npm run verify` exit 0 after every cycle; last run 320 unit tests, 78 e2e tests.
+- The new e2e tests in `flashcards`, `keyboard`, `grammar`, `home` and `a11y` specs were rerun 10x (`--repeat-each=10`) with no failures.
+- Commit audit (Opus): all 8 cycles done, no unplanned changes.
+
