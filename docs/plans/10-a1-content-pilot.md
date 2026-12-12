@@ -67,4 +67,9 @@ None. `src/lib/content/seed.test.ts` and `src/lib/content/cli.test.ts` check val
 
 ## Deviations
 
-- `14457b4` (outside the content-only scope): `npm run dev` failed with "Failed to resolve import .../content from virtual:content", because the plugin called `addWatchFile` on the content directory and Vite 8 resolves a watched path as an import. The plugin now watches each `.json` file. Reproduced on a second dev server before the fix; the e2e tests build, so they could not catch it. Files added after the dev server starts need a restart.
+- `bc0cf7b` (outside the content-only scope): `npm run dev` failed with "Failed to resolve import .../content from virtual:content", because the plugin called `addWatchFile` on the content directory and Vite 8 resolves a watched path as an import. The plugin now watches each `.json` file. Reproduced on a second dev server before the fix; the e2e tests build, so they could not catch it. Files added after the dev server starts need a restart.
+
+### Final results
+
+- `npm run verify` exits 0 (323 unit tests, 86 e2e tests).
+- `npm run content-report`: A1 words 40/40 reviewed, points 3, items 15/15 reviewed, not released. A2, B1 and B2 are empty.
