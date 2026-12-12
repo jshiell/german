@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
+import { useUpAllowance } from './seed.ts';
 
 async function chooseLevel(page: Page, level: string) {
 	await page.goto('/settings');
@@ -164,4 +165,32 @@ test('the outcome is announced through a status region that is there before the 
 	await page.getByRole('button', { name: 'Check' }).click();
 
 	await expect(status).toHaveText('Correct');
+});
+
+test.describe('asking for more points', () => {
+	test.use({ timezoneId: 'UTC' });
+
+	test('level practice offers more once the day’s limit is used, and keeps them after a reload', async ({
+		page
+	}) => {
+		await useUpAllowance(page, { kind: 'point', count: 5 });
+		await page.goto('/grammar/practice');
+		await expect(page.getByText('Nothing to practise')).toBeVisible();
+
+		await page.getByRole('button', { name: 'Practise more (up to 5)' }).click();
+
+		await expect(page.getByTestId('sentence')).toBeVisible();
+		await page.reload();
+		await expect(page.getByTestId('sentence')).toBeVisible();
+	});
+
+	test('the one-point page never offers more', async ({ page }) => {
+		await page.clock.install({ time: new Date('2026-06-01T12:00:00Z') });
+		await page.goto('/grammar/e2e-haben/practice');
+		await answerTyped(page, 'Ich ___ Hunger.', 'habe');
+		await answerTyped(page, 'Ich ___ Hunger.', 'habe');
+		await expect(page.getByText('Session complete')).toBeVisible();
+
+		await expect(page.getByRole('button', { name: /more/ })).toHaveCount(0);
+	});
 });

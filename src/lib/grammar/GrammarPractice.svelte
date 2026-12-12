@@ -18,6 +18,12 @@
 	import { getProgressStore } from '#lib/progress/browser.ts';
 	import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
 	import type { ProgressStore } from '#lib/progress/store.ts';
+	import {
+		extraToday,
+		grantMore,
+		moreAvailable,
+		type Allowance
+	} from '#lib/scheduling/allowance.ts';
 	import { parseSchedule } from '#lib/scheduling/schedule.ts';
 	import { createScheduler, type Scheduler } from '#lib/scheduling/scheduler.ts';
 	import { systemClock } from '#lib/time/clock.ts';
@@ -25,14 +31,18 @@
 
 	let {
 		queueFor,
-		emptyText
+		emptyText,
+		moreStep
 	}: {
 		queueFor: (input: {
 			records: ProgressRecord[];
 			log: ReviewLogEntry[];
 			now: number;
+			extra: number;
 		}) => PointEntry[];
 		emptyText: string;
+		/** Points added per "more" request; leave out where asking for more makes no sense. */
+		moreStep?: number;
 	} = $props();
 
 	interface Feedback {
@@ -45,6 +55,9 @@
 	let reps = $state<Record<string, number>>({});
 	let typedAnswer = $state('');
 	let feedback = $state<Feedback | null>(null);
+	let allowance: Allowance | null = null;
+	let moreAvailableNow = $state(false);
+	let moreIsPending = $state(false);
 	let storeError = $state<string | null>(null);
 	let store: ProgressStore | undefined;
 	let scheduler: Scheduler | undefined;
@@ -56,15 +69,43 @@
 		try {
 			store = await getProgressStore();
 			scheduler = await createScheduler();
-			const [records, log] = await Promise.all([store.listRecords(), store.listReviewLog()]);
-			reps = Object.fromEntries(
-				records.map((record) => [record.key, parseSchedule(record.schedule)?.reps ?? 0])
-			);
-			session = startSession(queueFor({ records, log, now: systemClock.now() }));
+			await load();
 		} catch (error) {
 			storeError = error instanceof Error ? error.message : String(error);
 		}
 	});
+
+	/** Builds a fresh session from what is stored, including today's extra allowance. */
+	async function load() {
+		if (!store) return;
+		const [records, log, stored] = await Promise.all([
+			store.listRecords(),
+			store.listReviewLog(),
+			store.getAllowance()
+		]);
+		const now = systemClock.now();
+		const queueWith = (extra: number) => queueFor({ records, log, now, extra });
+		const extra = moreStep === undefined ? 0 : extraToday(stored, now).points;
+		allowance = stored;
+		moreAvailableNow = moreStep !== undefined && moreAvailable(queueWith, extra, moreStep);
+		reps = Object.fromEntries(
+			records.map((record) => [record.key, parseSchedule(record.schedule)?.reps ?? 0])
+		);
+		session = startSession(queueWith(extra));
+	}
+
+	async function practiseMore() {
+		if (!store || moreStep === undefined || moreIsPending) return;
+		moreIsPending = true;
+		try {
+			await store.setAllowance(grantMore(allowance, 'points', moreStep, systemClock.now()));
+			await load();
+		} catch (error) {
+			storeError = error instanceof Error ? error.message : String(error);
+		} finally {
+			moreIsPending = false;
+		}
+	}
 
 	async function check(given: string) {
 		if (!session || !entry || !item || !store || !scheduler) return;
@@ -106,7 +147,17 @@
 {#if storeError}
 	<p role="alert">Progress storage is unavailable: {storeError}</p>
 {:else if session && !entry}
-	<SessionDone result={summary(session)} {emptyText} />
+	<SessionDone
+		result={summary(session)}
+		{emptyText}
+		more={moreAvailableNow && moreStep !== undefined
+			? {
+					label: `Practise more (up to ${moreStep})`,
+					pending: moreIsPending,
+					onclick: practiseMore
+				}
+			: undefined}
+	/>
 {:else if entry && item}
 	<div role="status">
 		{#if feedback}

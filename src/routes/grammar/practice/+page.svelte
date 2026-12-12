@@ -6,6 +6,7 @@
 	import { pointsForLevel } from '#lib/grammar/points.ts';
 	import { buildPointQueue } from '#lib/grammar/queue.ts';
 	import type { Level } from '#lib/levels.ts';
+	import { POINTS_STEP } from '#lib/scheduling/allowance.ts';
 	import { getProgressStore } from '#lib/progress/browser.ts';
 
 	let loaded = $state(false);
@@ -34,8 +35,9 @@
 	<p>Choose your level in <a href={resolve('/settings')}>Settings</a> to practise grammar.</p>
 {:else if level !== null}
 	<GrammarPractice
-		queueFor={({ records, log, now }) =>
-			buildPointQueue({ points: pointsForLevel(content, level!), records, log, now })}
+		queueFor={({ records, log, now, extra }) =>
+			buildPointQueue({ points: pointsForLevel(content, level!), records, log, now, extra })}
 		emptyText="Nothing to practise"
+		moreStep={POINTS_STEP}
 	/>
 {/if}
