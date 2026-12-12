@@ -108,17 +108,21 @@
 {:else if session && !entry}
 	<SessionDone result={summary(session)} {emptyText} />
 {:else if entry && item}
+	<div role="status">
+		{#if feedback}
+			<p data-testid="feedback">
+				{#if feedback.result.outcome === 'wrong'}
+					Wrong. Expected {feedback.result.expected}
+				{:else if feedback.result.outcome === 'accepted-with-note'}
+					Correct, written with {feedback.result.rules.map(ruleText).join(', ')}. Expected {feedback
+						.result.expected}
+				{:else}
+					Correct
+				{/if}
+			</p>
+		{/if}
+	</div>
 	{#if feedback}
-		<p data-testid="feedback">
-			{#if feedback.result.outcome === 'wrong'}
-				Wrong. Expected {feedback.result.expected}
-			{:else if feedback.result.outcome === 'accepted-with-note'}
-				Correct, written with {feedback.result.rules.map(ruleText).join(', ')}. Expected {feedback
-					.result.expected}
-			{:else}
-				Correct
-			{/if}
-		</p>
 		<p data-testid="filled">{fillGap(feedback.item, feedback.result.expected)}</p>
 		<p data-testid="translation">{feedback.item.translation}</p>
 		<p data-testid="explanation">{entry.point.explanation}</p>

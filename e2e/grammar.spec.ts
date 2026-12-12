@@ -151,3 +151,17 @@ test('an unknown grammar point is not found', async ({ page }) => {
 
 	await expect(page.getByText('Page not found')).toBeVisible();
 });
+
+test('the outcome is announced through a status region that is there before the answer', async ({
+	page
+}) => {
+	await page.goto('/grammar/e2e-sein/practice');
+	const status = page.getByRole('status');
+	await expect(page.getByTestId('sentence')).toBeVisible();
+	await expect(status).toHaveText('');
+
+	await page.getByLabel('Answer').fill('bin');
+	await page.getByRole('button', { name: 'Check' }).click();
+
+	await expect(status).toHaveText('Correct');
+});
