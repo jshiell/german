@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import SessionDone from '#lib/SessionDone.svelte';
+	import { focusOnMount } from '#lib/focus.ts';
 	import { cardsForDeck, type FlashCard } from '#lib/flashcards/cards.ts';
 	import { buildQueue } from '#lib/flashcards/queue.ts';
 	import { reviewCard, setSuspended } from '#lib/flashcards/review.ts';
@@ -127,14 +128,21 @@
 			<button type="submit">Check</button>
 		</form>
 	{:else if revealed}
-		<p data-testid="back">{card.back}</p>
+		<p id="card-back" data-testid="back">{card.back}</p>
 		<div role="group" aria-label="Grade">
 			{#each GRADES as { grade: name, label } (name)}
-				<button type="button" onclick={() => grade(name)}>{label}</button>
+				<button
+					type="button"
+					aria-describedby="card-back"
+					use:focusOnMount={name === 'good'}
+					onclick={() => grade(name)}
+				>
+					{label}
+				</button>
 			{/each}
 		</div>
 	{:else}
-		<button type="button" onclick={() => (revealed = true)}>Reveal</button>
+		<button type="button" use:focusOnMount onclick={() => (revealed = true)}>Reveal</button>
 	{/if}
 	{#if !feedback}
 		<button type="button" onclick={suspend}>Suspend</button>
