@@ -93,6 +93,32 @@ describe('studyCounts', () => {
 		expect([counts.cards, counts.points]).toEqual([10, 5]);
 	});
 
+	it('adds the extra allowance to the counts once the day’s limit is used', () => {
+		const content = contentOf(
+			[deck('food', 8)],
+			Array.from({ length: 7 }, (_, i) => point(`p${i}`))
+		);
+		const used = [
+			...Array.from({ length: 10 }, (_, i) => ({
+				key: `card:o${i}:de-en`,
+				at: now - HOUR,
+				grade: 'good' as const
+			})),
+			...Array.from({ length: 5 }, (_, i) => ({
+				key: `point:o${i}`,
+				at: now - HOUR,
+				grade: 'good' as const
+			}))
+		];
+
+		const without = studyCounts(input(content, [], used));
+		const counts = studyCounts({ ...input(content, [], used), extra: { cards: 4, points: 2 } });
+
+		expect([without.cards, without.points]).toEqual([0, 0]);
+		expect([counts.cards, counts.points]).toEqual([4, 2]);
+		expect(counts.firstDeck?.cards).toBe(4);
+	});
+
 	it('counts a due card and leaves a not-yet-due one out', () => {
 		const content = contentOf([deck('food', 1)]);
 		const records = [cardRecord('food0', now - HOUR)];

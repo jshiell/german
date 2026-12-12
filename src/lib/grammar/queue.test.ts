@@ -58,6 +58,12 @@ describe('buildPointQueue', () => {
 		expect(ids(queue)).toEqual(['p0', 'p1', 'p2', 'p3', 'p4']);
 	});
 
+	it('allows extra new points on top of the used allowance', () => {
+		const log = Array.from({ length: 5 }, (_, i) => review(`point:o${i}`, now - HOUR));
+		const queue = buildPointQueue({ points: points(7), records: [], log, now, extra: 3, timeZone });
+		expect(ids(queue)).toEqual(['p0', 'p1', 'p2']);
+	});
+
 	it('keys each entry as point:<id>', () => {
 		const [first] = buildPointQueue({ points: points(1), records: [], log: [], now, timeZone });
 		expect(first?.key).toBe('point:p0');

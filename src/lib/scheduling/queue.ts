@@ -12,6 +12,8 @@ export interface KeyedQueueInput<T extends { key: string }> {
 	/** Log keys with this prefix count against the day's new-item allowance. */
 	keyPrefix: string;
 	newPerDay: number;
+	/** New items granted on top of `newPerDay` for today. */
+	extra?: number;
 	timeZone?: string;
 }
 
@@ -40,6 +42,7 @@ export function buildKeyedQueue<T extends { key: string }>({
 	now,
 	keyPrefix,
 	newPerDay,
+	extra = 0,
 	timeZone
 }: KeyedQueueInput<T>): T[] {
 	const byKey = new Map(records.map((record) => [record.key, record]));
@@ -53,6 +56,6 @@ export function buildKeyedQueue<T extends { key: string }>({
 		else if (schedule.dueAt.getTime() <= now) due.push({ entry, dueAt: schedule.dueAt.getTime() });
 	}
 	due.sort((a, b) => a.dueAt - b.dueAt);
-	const allowance = Math.max(0, newPerDay - newItemsToday(log, keyPrefix, now, timeZone));
+	const allowance = Math.max(0, newPerDay + extra - newItemsToday(log, keyPrefix, now, timeZone));
 	return [...due.map(({ entry }) => entry), ...fresh.slice(0, allowance)];
 }

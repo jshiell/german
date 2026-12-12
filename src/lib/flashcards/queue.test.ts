@@ -121,6 +121,14 @@ describe('buildQueue', () => {
 			expect(queued([entry('point:sein-present', now - HOUR)])).toBe(10);
 		});
 
+		it('queues extra new cards on top of the used limit', () => {
+			const log = Array.from({ length: 10 }, (_, index) =>
+				entry(`card:o${index}:de-en`, now - HOUR)
+			);
+			const queue = buildQueue({ cards: deckCards(6), records: [], log, now, extra: 4, timeZone });
+			expect(keys(queue)).toHaveLength(4);
+		});
+
 		it('queues no new cards once the limit is used, but still queues due ones', () => {
 			const log = Array.from({ length: 10 }, (_, index) =>
 				entry(`card:o${index}:de-en`, now - HOUR)

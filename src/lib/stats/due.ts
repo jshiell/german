@@ -5,6 +5,7 @@ import { buildQueue } from '#lib/flashcards/queue.ts';
 import { pointsForLevel } from '#lib/grammar/points.ts';
 import { buildPointQueue } from '#lib/grammar/queue.ts';
 import type { Level } from '#lib/levels.ts';
+import type { Extra } from '#lib/scheduling/allowance.ts';
 import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
 
 export interface StudyCounts {
@@ -22,6 +23,8 @@ export interface StudyCountsInput {
 	records: ProgressRecord[];
 	log: ReviewLogEntry[];
 	now: number;
+	/** Extra new cards and points the learner asked for today. */
+	extra?: Extra;
 	timeZone?: string;
 }
 
@@ -31,14 +34,15 @@ export function studyCounts({
 	records,
 	log,
 	now,
+	extra,
 	timeZone
 }: StudyCountsInput): StudyCounts {
-	const queueOptions = { records, log, now, timeZone };
+	const base = { records, log, now, timeZone };
 	const decks = decksForLevel(content, level);
 
 	let firstDeck: StudyCounts['firstDeck'];
 	for (const deck of decks) {
-		const cards = buildQueue({ cards: cardsForDeck(deck), ...queueOptions }).length;
+		const cards = buildQueue({ cards: cardsForDeck(deck), ...base, extra: extra?.cards }).length;
 		if (cards > 0) {
 			firstDeck = { deck, cards };
 			break;
@@ -46,8 +50,12 @@ export function studyCounts({
 	}
 
 	return {
-		cards: buildQueue({ cards: decks.flatMap(cardsForDeck), ...queueOptions }).length,
-		points: buildPointQueue({ points: pointsForLevel(content, level), ...queueOptions }).length,
+		cards: buildQueue({ cards: decks.flatMap(cardsForDeck), ...base, extra: extra?.cards }).length,
+		points: buildPointQueue({
+			points: pointsForLevel(content, level),
+			...base,
+			extra: extra?.points
+		}).length,
 		firstDeck
 	};
 }

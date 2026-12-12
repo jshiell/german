@@ -10,6 +10,7 @@ export interface PointQueueInput {
 	records: ProgressRecord[];
 	log: ReviewLogEntry[];
 	now: number;
+	extra?: number;
 	timeZone?: string;
 }
 
@@ -19,6 +20,7 @@ export function buildPointQueue({
 	records,
 	log,
 	now,
+	extra,
 	timeZone
 }: PointQueueInput): PointEntry[] {
 	return buildKeyedQueue({
@@ -28,6 +30,7 @@ export function buildPointQueue({
 		now,
 		keyPrefix: 'point:',
 		newPerDay: NEW_POINTS_PER_DAY,
+		extra,
 		timeZone
 	});
 }

@@ -9,11 +9,12 @@ export interface QueueInput {
 	records: ProgressRecord[];
 	log: ReviewLogEntry[];
 	now: number;
+	extra?: number;
 	timeZone?: string;
 }
 
 /** Due cards by due time, then new cards in deck order up to the day's allowance (`card:` log keys only). */
-export function buildQueue({ cards, records, log, now, timeZone }: QueueInput): FlashCard[] {
+export function buildQueue({ cards, records, log, now, extra, timeZone }: QueueInput): FlashCard[] {
 	return buildKeyedQueue({
 		entries: cards,
 		records,
@@ -21,6 +22,7 @@ export function buildQueue({ cards, records, log, now, timeZone }: QueueInput): 
 		now,
 		keyPrefix: 'card:',
 		newPerDay: NEW_CARDS_PER_DAY,
+		extra,
 		timeZone
 	});
 }
