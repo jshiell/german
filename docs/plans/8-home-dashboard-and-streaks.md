@@ -94,3 +94,9 @@ Unverified assumptions:
 
 ## Deviations
 
+- Cycle 1 (d0ee961): two test dates were wrong as first written (LA entries fell on one local day; an Apia instant crossed into 2012). Fixed in the same commit before it landed; the rule in the plan is unchanged.
+- Cycle 2 (775c884): `NEW_STATE` is now exported from `scheduling/queue.ts` so `stats/progress.ts` reuses it instead of redefining it.
+- Cycle 4 (584b59c): the unverified assumption that `page.clock` persists across `page.goto` held: the streak e2e passes 10 of 10 with navigations after `install`.
+- Cycle 6a (d538d76): a guard as planned (cycle 5 already renders the zero branch). Its first commit (7686628) went in with a type error in the e2e file because the gate pipe hid the failure; amended before any further work, so no broken commit remains.
+- Cycle 8: `src/lib/stats` unit tests 10 of 10 runs (33 tests each); `e2e/home.spec.ts` 90 of 90 (9 tests x 10).
+- Cycle 9: `npm run verify` exits 0 (297 unit tests, 44 e2e).
