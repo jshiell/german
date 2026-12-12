@@ -10,7 +10,7 @@
 			"plural": "Familien",
 			"gloss": "family",
 			"example": { "de": "Meine Familie ist groß.", "en": "My family is big." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "mutter",
@@ -20,7 +20,7 @@
 			"plural": "Mütter",
 			"gloss": "mother",
 			"example": { "de": "Meine Mutter kocht Suppe.", "en": "My mother cooks soup." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vater",
@@ -30,7 +30,7 @@
 			"plural": "Väter",
 			"gloss": "father",
 			"example": { "de": "Mein Vater trinkt Kaffee.", "en": "My father drinks coffee." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bruder",
@@ -40,7 +40,7 @@
 			"plural": "Brüder",
 			"gloss": "brother",
 			"example": { "de": "Mein Bruder ist zehn Jahre alt.", "en": "My brother is ten years old." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schwester",
@@ -50,7 +50,7 @@
 			"plural": "Schwestern",
 			"gloss": "sister",
 			"example": { "de": "Meine Schwester wohnt in Berlin.", "en": "My sister lives in Berlin." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kind",
@@ -60,7 +60,7 @@
 			"plural": "Kinder",
 			"gloss": "child",
 			"example": { "de": "Das Kind spielt im Garten.", "en": "The child plays in the garden." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sohn",
@@ -70,7 +70,7 @@
 			"plural": "Söhne",
 			"gloss": "son",
 			"example": { "de": "Ihr Sohn lernt Deutsch.", "en": "Her son is learning German." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "tochter",
@@ -80,7 +80,7 @@
 			"plural": "Töchter",
 			"gloss": "daughter",
 			"example": { "de": "Seine Tochter ist müde.", "en": "His daughter is tired." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "grossmutter",
@@ -90,7 +90,7 @@
 			"plural": "Großmütter",
 			"gloss": "grandmother",
 			"example": { "de": "Meine Großmutter backt Brot.", "en": "My grandmother bakes bread." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "grossvater",
@@ -103,7 +103,7 @@
 				"de": "Mein Großvater liest die Zeitung.",
 				"en": "My grandfather reads the newspaper."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
