@@ -127,4 +127,5 @@ Unverified assumptions:
 - Cycle 4 (`2bdb233`): axe found no violations in any interactive state, so the cycle is a guard, as planned.
 - Cycles 5 to 11: each red test was confirmed red against the unchanged `src` before the change. Cycles 5 to 9 reran 10 times with no failure. Cycles 10 and 11 reran the flashcards, a11y and keyboard specs 10 times with no failure (380 and 390 runs).
 - Cycle 13: `npm run test:e2e -- --repeat-each=10` over the five specs passed 540 of 540.
+- Audit follow-up (the commit after `14f1aae`): Reveal gained `aria-describedby="card-front"`, test-first in `e2e/keyboard.spec.ts`. The Next buttons deliberately have no description, since the status region announces their feedback; grammar's Next skips the filled sentence, translation and explanation, which is accepted. The AGENTS.md focus bullet was corrected to match. Not tested: a typed grammar gap reached after Next (the `e2e-sein` fixture goes typed, then choice). Cycle 10's status check is a new test, not an addition to the existing typed flashcard test.
 - Cycle 14: `npm run verify` exited 0 (298 unit tests, 71 e2e tests).

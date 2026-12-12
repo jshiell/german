@@ -10,6 +10,9 @@ test('a flashcard session can be completed with the keyboard alone', async ({ pa
 
 	for (let grades = 0; grades < 12; grades++) {
 		await expect(reveal).toBeFocused();
+		await expect(reveal).toHaveAccessibleDescription(
+			(await page.getByTestId('front').textContent()) ?? ''
+		);
 		await page.keyboard.press('Enter');
 
 		await expect(good).toBeFocused();

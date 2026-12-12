@@ -156,7 +156,14 @@
 			{/each}
 		</div>
 	{:else}
-		<button type="button" use:focusOnMount onclick={() => (revealed = true)}>Reveal</button>
+		<button
+			type="button"
+			aria-describedby="card-front"
+			use:focusOnMount
+			onclick={() => (revealed = true)}
+		>
+			Reveal
+		</button>
 	{/if}
 	{#if !feedback}
 		<button type="button" onclick={suspend}>Suspend</button>
