@@ -110,17 +110,21 @@
 	<SessionDone result={summary(session)} emptyText="Nothing to study" />
 {:else if card}
 	<p id="card-front" data-testid="front">{card.front}</p>
+	<div role="status">
+		{#if feedback}
+			<p data-testid="feedback">
+				{#if feedback.result.outcome === 'wrong'}
+					Wrong. Expected {feedback.result.expected}
+				{:else if feedback.result.outcome === 'accepted-with-note'}
+					Correct, written with {feedback.result.rules.map(ruleText).join(', ')}. Expected {feedback
+						.result.expected}
+				{:else}
+					Correct
+				{/if}
+			</p>
+		{/if}
+	</div>
 	{#if feedback}
-		<p data-testid="feedback">
-			{#if feedback.result.outcome === 'wrong'}
-				Wrong. Expected {feedback.result.expected}
-			{:else if feedback.result.outcome === 'accepted-with-note'}
-				Correct, written with {feedback.result.rules.map(ruleText).join(', ')}. Expected {feedback
-					.result.expected}
-			{:else}
-				Correct
-			{/if}
-		</p>
 		<button type="button" use:focusOnMount onclick={() => feedback && advance(feedback.next)}>
 			Next
 		</button>
