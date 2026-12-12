@@ -1,4 +1,5 @@
 import { expect, test } from '@playwright/test';
+import { useUpAllowance } from './seed.ts';
 
 // Every key press follows an `await expect(...).toBeFocused()`: saves are async, and a key sent
 // before the controls swap lands on the body.
@@ -105,4 +106,30 @@ test('the gender drill can be answered with the keyboard alone', async ({ page }
 	await expect(page.getByRole('button', { name: 'Next' })).toBeFocused();
 	await page.keyboard.press('Enter');
 	await expect(page.getByTestId('lemma')).toHaveText('Milch');
+});
+
+test.describe('asking for more cards', () => {
+	test.use({ timezoneId: 'UTC' });
+
+	test('the more button takes focus when a session ends, and Enter starts the next', async ({
+		page
+	}) => {
+		await useUpAllowance(page, { kind: 'card', count: 8 });
+		await page.goto('/flashcards/a1-food/study');
+		const reveal = page.getByRole('button', { name: 'Reveal' });
+		const good = page.getByRole('button', { name: 'Good' });
+		for (let grades = 0; grades < 4; grades++) {
+			await expect(reveal).toBeFocused();
+			await page.keyboard.press('Enter');
+			await expect(good).toBeFocused();
+			await page.keyboard.press('Enter');
+		}
+		await expect(page.getByTestId('reviewed')).toHaveText('4 reviewed');
+		const more = page.getByRole('button', { name: 'Study more (up to 10)' });
+
+		await expect(more).toBeFocused();
+		await page.keyboard.press('Enter');
+
+		await expect(reveal).toBeFocused();
+	});
 });

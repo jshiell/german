@@ -18,6 +18,13 @@
 	import type { MarkResult } from '#lib/marking/mark.ts';
 	import { getProgressStore } from '#lib/progress/browser.ts';
 	import type { ProgressStore } from '#lib/progress/store.ts';
+	import {
+		CARDS_STEP,
+		extraToday,
+		grantMore,
+		moreAvailable,
+		type Allowance
+	} from '#lib/scheduling/allowance.ts';
 	import { createScheduler, type GradeName, type Scheduler } from '#lib/scheduling/scheduler.ts';
 	import { systemClock } from '#lib/time/clock.ts';
 
@@ -28,6 +35,9 @@
 	let typed = $state(false);
 	let typedAnswer = $state('');
 	let feedback = $state<{ result: MarkResult; next: Session<FlashCard> } | null>(null);
+	let allowance: Allowance | null = null;
+	let moreAvailableNow = $state(false);
+	let moreIsPending = $state(false);
 	let storeError = $state<string | null>(null);
 	let store: ProgressStore | undefined;
 	let scheduler: Scheduler | undefined;
@@ -38,14 +48,41 @@
 		try {
 			store = await getProgressStore();
 			scheduler = await createScheduler();
-			const [records, log] = await Promise.all([store.listRecords(), store.listReviewLog()]);
-			session = startSession(
-				buildQueue({ cards: cardsForDeck(data.deck), records, log, now: systemClock.now() })
-			);
+			await load();
 		} catch (error) {
 			storeError = error instanceof Error ? error.message : String(error);
 		}
 	});
+
+	/** Builds a fresh session from what is stored, including today's extra allowance. */
+	async function load() {
+		if (!store) return;
+		const [records, log, stored] = await Promise.all([
+			store.listRecords(),
+			store.listReviewLog(),
+			store.getAllowance()
+		]);
+		const now = systemClock.now();
+		const cards = cardsForDeck(data.deck);
+		const queueWith = (extra: number) => buildQueue({ cards, records, log, now, extra });
+		const extra = extraToday(stored, now).cards;
+		allowance = stored;
+		moreAvailableNow = moreAvailable(queueWith, extra, CARDS_STEP);
+		session = startSession(queueWith(extra));
+	}
+
+	async function studyMore() {
+		if (!store || moreIsPending) return;
+		moreIsPending = true;
+		try {
+			await store.setAllowance(grantMore(allowance, 'cards', CARDS_STEP, systemClock.now()));
+			await load();
+		} catch (error) {
+			storeError = error instanceof Error ? error.message : String(error);
+		} finally {
+			moreIsPending = false;
+		}
+	}
 
 	const GRADES: { grade: GradeName; label: string }[] = [
 		{ grade: 'again', label: 'Again' },
@@ -107,7 +144,13 @@
 {#if storeError}
 	<p role="alert">Progress storage is unavailable: {storeError}</p>
 {:else if session && !card}
-	<SessionDone result={summary(session)} emptyText="Nothing to study" />
+	<SessionDone
+		result={summary(session)}
+		emptyText="Nothing to study"
+		more={moreAvailableNow
+			? { label: `Study more (up to ${CARDS_STEP})`, pending: moreIsPending, onclick: studyMore }
+			: undefined}
+	/>
 {:else if card}
 	<p id="card-front" data-testid="front">{card.front}</p>
 	<div role="status">

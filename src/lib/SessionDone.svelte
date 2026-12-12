@@ -1,11 +1,23 @@
 <script lang="ts">
+	import { focusOnMount } from '#lib/focus.ts';
 	import type { SessionSummary } from '#lib/flashcards/session.ts';
 
-	let { result, emptyText }: { result: SessionSummary; emptyText: string } = $props();
+	/** Offers the next day's-worth step; absent when there is nothing more to offer. */
+	export interface More {
+		label: string;
+		pending: boolean;
+		onclick: () => void;
+	}
+
+	let { result, emptyText, more }: { result: SessionSummary; emptyText: string; more?: More } =
+		$props();
 </script>
 
 {#if result.reviewed === 0}
 	<p>{emptyText}</p>
+	{#if more}
+		<button type="button" disabled={more.pending} onclick={more.onclick}>{more.label}</button>
+	{/if}
 {:else}
 	<h2>Session complete</h2>
 	<p data-testid="reviewed">{result.reviewed} reviewed</p>
@@ -13,4 +25,9 @@
 		Again {result.counts.again}, Hard {result.counts.hard}, Good {result.counts.good}, Easy {result
 			.counts.easy}
 	</p>
+	{#if more}
+		<button type="button" use:focusOnMount disabled={more.pending} onclick={more.onclick}>
+			{more.label}
+		</button>
+	{/if}
 {/if}

@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
+import { useUpAllowance } from './seed.ts';
 
 async function chooseLevel(page: Page, level: string) {
 	await page.goto('/settings');
@@ -214,4 +215,36 @@ test('without a level the deck browser points to settings', async ({ page }) => 
 	await page.getByRole('link', { name: 'Settings' }).click();
 
 	await expect(page.getByRole('heading', { level: 1, name: 'Settings' })).toBeVisible();
+});
+
+test.describe('asking for more cards', () => {
+	test.use({ timezoneId: 'UTC' });
+
+	test('offers more once the day’s limit is used, and keeps them after a reload', async ({
+		page
+	}) => {
+		await useUpAllowance(page, { kind: 'card', count: 10 });
+		await page.goto('/flashcards/a1-food/study');
+		await expect(page.getByText('Nothing to study')).toBeVisible();
+
+		await page.getByRole('button', { name: 'Study more (up to 10)' }).click();
+
+		await expect(page.getByTestId('front')).toBeVisible();
+		await page.reload();
+		await expect(page.getByTestId('front')).toBeVisible();
+	});
+
+	test('the button goes once every card has been offered', async ({ page }) => {
+		await useUpAllowance(page, { kind: 'card', count: 10 });
+		await page.goto('/flashcards/a1-food/study');
+		await page.getByRole('button', { name: 'Study more (up to 10)' }).click();
+
+		for (let i = 0; i < 6; i++) {
+			await page.getByRole('button', { name: 'Reveal' }).click();
+			await page.getByRole('button', { name: 'Easy' }).click();
+		}
+
+		await expect(page.getByTestId('reviewed')).toHaveText('6 reviewed');
+		await expect(page.getByRole('button', { name: /more/ })).toHaveCount(0);
+	});
 });
