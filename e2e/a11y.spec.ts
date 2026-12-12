@@ -27,6 +27,11 @@ const pages: [path: string, title: string, loaded: (page: Page) => Locator][] = 
 		(page) => page.getByTestId('lemma')
 	],
 	[
+		'/flashcards/zz-nope',
+		'Page not found – German Review',
+		(page) => page.getByRole('heading', { level: 1, name: 'Page not found' })
+	],
+	[
 		'/grammar',
 		'Grammar – German Review',
 		(page) => page.getByRole('heading', { level: 1, name: 'Grammar' })

@@ -96,6 +96,8 @@ test('the gender drill can be answered with the keyboard alone', async ({ page }
 	await expect(page.getByTestId('lemma')).toHaveText('Brot');
 	await expect(articles).toHaveAccessibleDescription('Brot');
 
+	await page.keyboard.press('Tab');
+	await expect(page.getByRole('link', { name: 'Back to home' })).toBeFocused();
 	for (const article of ['der', 'die', 'das']) {
 		await page.keyboard.press('Tab');
 		await expect(articles.getByRole('button', { name: article, exact: true })).toBeFocused();

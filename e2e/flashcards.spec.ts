@@ -24,6 +24,23 @@ test('a deck overview offers study and the gender drill', async ({ page }) => {
 	await expect(page.getByRole('link', { name: 'Gender drill' })).toBeVisible();
 });
 
+for (const path of [
+	'/flashcards',
+	'/flashcards/a1-food',
+	'/flashcards/a1-food/study',
+	'/flashcards/a1-food/gender',
+	'/flashcards/zz-nope'
+]) {
+	test(`${path} links back to the home page`, async ({ page }) => {
+		await page.goto(path);
+
+		await page.getByRole('link', { name: 'Back to home' }).click();
+
+		await expect(page).toHaveURL('/');
+		await expect(page.getByTestId('dashboard')).toBeVisible();
+	});
+}
+
 test('an unknown deck is not found', async ({ page }) => {
 	await page.goto('/flashcards/zz-nope');
 
