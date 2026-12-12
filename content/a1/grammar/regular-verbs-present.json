@@ -1,0 +1,51 @@
+{
+	"id": "regular-verbs-present",
+	"level": "A1",
+	"title": "Regular verbs in the present tense",
+	"explanation": "Take the infinitive, drop -en, and add an ending: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en. For example wohnen: ich wohne, du wohnst, er wohnt, wir wohnen, ihr wohnt, sie wohnen.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "regular-verbs-present-wohnen-ich",
+			"type": "typed",
+			"sentence": "Ich ___ in Berlin. (wohnen)",
+			"translation": "I live in Berlin.",
+			"accepted": ["wohne"],
+			"reviewed": false
+		},
+		{
+			"id": "regular-verbs-present-machen-du",
+			"type": "choice",
+			"sentence": "Du ___ die Hausaufgaben. (machen)",
+			"translation": "You do the homework.",
+			"accepted": ["machst"],
+			"distractors": ["mache", "macht", "machen"],
+			"reviewed": false
+		},
+		{
+			"id": "regular-verbs-present-lernen-anna",
+			"type": "typed",
+			"sentence": "Anna ___ Deutsch. (lernen)",
+			"translation": "Anna is learning German.",
+			"accepted": ["lernt"],
+			"reviewed": false
+		},
+		{
+			"id": "regular-verbs-present-spielen-wir",
+			"type": "choice",
+			"sentence": "Wir ___ im Garten. (spielen)",
+			"translation": "We play in the garden.",
+			"accepted": ["spielen"],
+			"distractors": ["spiele", "spielst", "spielt"],
+			"reviewed": false
+		},
+		{
+			"id": "regular-verbs-present-kommen-kinder",
+			"type": "typed",
+			"sentence": "Die Kinder ___ aus Berlin. (kommen)",
+			"translation": "The children come from Berlin.",
+			"accepted": ["kommen"],
+			"reviewed": false
+		}
+	]
+}
