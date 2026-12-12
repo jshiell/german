@@ -80,6 +80,36 @@ test.describe('progress and what to study', () => {
 	});
 });
 
+test('offers no grammar practice once every point has graduated', async ({ page }) => {
+	await chooseLevel(page, 'A1');
+	await page.goto('/grammar/practice');
+	const typedAnswers: [sentence: string, answer: string][] = [
+		['Ich ___ Hunger.', 'habe'],
+		['Ich ___ müde.', 'bin'],
+		['Ich ___ Hunger.', 'habe']
+	];
+	for (const [sentence, answer] of typedAnswers) {
+		await expect(page.getByTestId('sentence')).toHaveText(sentence);
+		await page.getByLabel('Answer').fill(answer);
+		await page.getByRole('button', { name: 'Check' }).click();
+		await expect(page.getByTestId('feedback')).toHaveText('Correct');
+		await page.getByRole('button', { name: 'Next' }).click();
+	}
+	await page.getByRole('group', { name: 'Options' }).getByRole('button', { name: 'bist' }).click();
+	await expect(page.getByTestId('feedback')).toHaveText('Correct');
+	await page.getByRole('button', { name: 'Next' }).click();
+	await expect(page.getByTestId('reviewed')).toHaveText('4 reviewed');
+
+	await page.goto('/');
+
+	await expect(page.getByRole('link', { name: 'Study 6 cards' })).toBeVisible();
+	await expect(page.getByTestId('grammar-progress')).toHaveText(
+		'Grammar: 2 of 2 points started, 0 to study'
+	);
+	await expect(page.getByText('Nothing to practise')).toBeVisible();
+	await expect(page.getByRole('link', { name: /Practise/ })).toHaveCount(0);
+});
+
 test.describe('the streak', () => {
 	test.use({ timezoneId: 'Europe/Berlin' });
 
