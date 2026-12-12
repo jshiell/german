@@ -29,6 +29,23 @@
 			"accepted": ["bist"],
 			"distractors": ["bin", "ist", "seid"],
 			"reviewed": false
+		},
+		{
+			"id": "sein-present-er",
+			"type": "typed",
+			"sentence": "Anna ___ Lehrerin.",
+			"translation": "Anna is a teacher.",
+			"accepted": ["ist"],
+			"reviewed": false
+		},
+		{
+			"id": "sein-present-ihr",
+			"type": "choice",
+			"sentence": "Ihr ___ nett.",
+			"translation": "You (all) are nice.",
+			"accepted": ["seid"],
+			"distractors": ["bist", "sind", "ist"],
+			"reviewed": false
 		}
 	]
 }
