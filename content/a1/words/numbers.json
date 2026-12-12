@@ -8,7 +8,7 @@
 			"pos": "other",
 			"gloss": "one",
 			"example": { "de": "Eins plus eins ist zwei.", "en": "One plus one is two." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zwei",
@@ -16,7 +16,7 @@
 			"pos": "other",
 			"gloss": "two",
 			"example": { "de": "Ich habe zwei Brüder.", "en": "I have two brothers." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "drei",
@@ -24,7 +24,7 @@
 			"pos": "other",
 			"gloss": "three",
 			"example": { "de": "Wir essen drei Eier.", "en": "We eat three eggs." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vier",
@@ -32,7 +32,7 @@
 			"pos": "other",
 			"gloss": "four",
 			"example": { "de": "Das Kind ist vier Jahre alt.", "en": "The child is four years old." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fuenf",
@@ -40,7 +40,7 @@
 			"pos": "other",
 			"gloss": "five",
 			"example": { "de": "Es ist fünf Uhr.", "en": "It is five o'clock." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sechs",
@@ -48,7 +48,7 @@
 			"pos": "other",
 			"gloss": "six",
 			"example": { "de": "Die Familie hat sechs Kinder.", "en": "The family has six children." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sieben",
@@ -56,7 +56,7 @@
 			"pos": "other",
 			"gloss": "seven",
 			"example": { "de": "Die Woche hat sieben Tage.", "en": "The week has seven days." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "acht",
@@ -67,7 +67,7 @@
 				"de": "Mein Bruder ist acht Jahre alt.",
 				"en": "My brother is eight years old."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "neun",
@@ -78,7 +78,7 @@
 				"de": "Neun Kinder spielen im Garten.",
 				"en": "Nine children play in the garden."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zehn",
@@ -86,7 +86,7 @@
 			"pos": "other",
 			"gloss": "ten",
 			"example": { "de": "Ich kaufe zehn Äpfel.", "en": "I buy ten apples." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
