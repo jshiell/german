@@ -10,7 +10,7 @@
 			"plural": "Äpfel",
 			"gloss": "apple",
 			"example": { "de": "Der Apfel ist rot.", "en": "The apple is red." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "brot",
@@ -20,7 +20,7 @@
 			"plural": "Brote",
 			"gloss": "bread",
 			"example": { "de": "Ich esse Brot.", "en": "I eat bread." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kaffee",
@@ -29,7 +29,7 @@
 			"article": "der",
 			"gloss": "coffee",
 			"example": { "de": "Ich trinke Kaffee.", "en": "I drink coffee." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "suppe",
@@ -39,7 +39,7 @@
 			"plural": "Suppen",
 			"gloss": "soup",
 			"example": { "de": "Die Suppe ist heiß.", "en": "The soup is hot." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "essen",
@@ -47,7 +47,7 @@
 			"pos": "verb",
 			"gloss": "to eat",
 			"example": { "de": "Wir essen zusammen.", "en": "We eat together." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "trinken",
@@ -55,7 +55,7 @@
 			"pos": "verb",
 			"gloss": "to drink",
 			"example": { "de": "Sie trinken Wasser.", "en": "They drink water." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wasser",
@@ -64,7 +64,7 @@
 			"article": "das",
 			"gloss": "water",
 			"example": { "de": "Das Wasser ist kalt.", "en": "The water is cold." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "milch",
@@ -73,7 +73,7 @@
 			"article": "die",
 			"gloss": "milk",
 			"example": { "de": "Die Milch ist frisch.", "en": "The milk is fresh." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kaese",
@@ -82,7 +82,7 @@
 			"article": "der",
 			"gloss": "cheese",
 			"example": { "de": "Der Käse ist lecker.", "en": "The cheese is tasty." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ei",
@@ -92,7 +92,7 @@
 			"plural": "Eier",
 			"gloss": "egg",
 			"example": { "de": "Ich esse ein Ei.", "en": "I eat an egg." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
