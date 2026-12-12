@@ -69,6 +69,15 @@ Text-only German review site (A1–B2): flashcards and grammar gap exercises. Ro
 - Routes: `/grammar` (points of the stored level), `/grammar/practice` (the level queue), `/grammar/[point]` (explanation), `/grammar/[point]/practice` (one point). An unknown point is a 404. A point with id `practice` would be shadowed by the static route; the validator does not forbid it.
 - `GrammarPractice.svelte` takes a `queueFor` function, so the level queue and the one-point page share it.
 
+## Dashboard
+
+- The home page (`src/routes/+page.svelte`) shows the streak, progress and what to study. The pure logic is in `src/lib/stats/`: `streak.ts`, `progress.ts`, `due.ts`. The page reads the store only in `onMount` and renders the dashboard (`data-testid="dashboard"`) only once loaded. In e2e, assert a positive "loaded" state before any zero or absence check.
+- The streak is global (all levels): consecutive local days with at least one `ReviewLogEntry`, counted back from today, or from yesterday if today has none yet. Days are stepped with `dayKey(startOfNextDay(...))`, not `nextDayKey`, so a zone that skips a date (`Pacific/Apia`) does not break it. Entries on a later local day than today are ignored. The gender drill writes no log, so it does not extend the streak.
+- Days follow the device's current time zone, so travel can merge or split days. This is documented, not handled.
+- Progress is for the stored level only. Cards total is two per word, points total is the level's points, and started means a readable schedule with `state !== 0` (suspended cards still count).
+- Study counts equal the queue lengths (due plus the new items still allowed today). The flashcards count spans all the level's decks, but the "Study N cards" link goes to the first deck with a non-empty queue and carries that deck's own count. The grammar link goes to `/grammar/practice`.
+- The home page adds no `<li>` (`home.spec.ts` asserts the level list), and the link names "Study N cards" / "Practise N points" must not contain "Flashcards", "Grammar" or "Settings", which that spec finds by substring. With no level the page shows a plain sentence, not a second Settings link.
+
 ## SvelteKit 3 names
 
 SvelteKit 3 differs from 2. Use `#lib`, not `$lib`; `$app/env`, not `$app/environment`; Kit and adapter options live in `vite.config.ts`, there is no `svelte.config.js`; `tsconfig.json` extends `$app/tsconfig`.
