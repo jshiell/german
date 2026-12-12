@@ -1,0 +1,182 @@
+import { describe, expect, it } from 'vitest';
+import type { Content, Deck, GrammarPoint, Word } from '#lib/content/schema.ts';
+import { buildPointQueue } from '#lib/grammar/queue.ts';
+import { pointsForLevel } from '#lib/grammar/points.ts';
+import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
+import { studyCounts } from '#lib/stats/due.ts';
+
+const now = Date.parse('2026-06-01T12:00:00Z');
+const timeZone = 'UTC';
+const HOUR = 3_600_000;
+
+const word = (id: string): Word => ({
+	id,
+	lemma: id,
+	pos: 'other',
+	gloss: id,
+	example: { de: 'x', en: 'x' },
+	reviewed: true
+});
+
+const deck = (topic: string, wordCount: number, level: Deck['level'] = 'A1'): Deck => ({
+	level,
+	topic,
+	words: Array.from({ length: wordCount }, (_, i) => word(`${topic}${i}`))
+});
+
+const point = (id: string, level: GrammarPoint['level'] = 'A1'): GrammarPoint => ({
+	id,
+	level,
+	title: id,
+	explanation: 'x',
+	reviewed: true,
+	items: [
+		{
+			id: `${id}-1`,
+			type: 'typed',
+			sentence: 'Ich ___ müde.',
+			translation: 'I am tired.',
+			accepted: ['bin'],
+			reviewed: true
+		}
+	]
+});
+
+const contentOf = (decks: Deck[], grammar: GrammarPoint[] = []): Content => ({
+	decks,
+	grammar,
+	released: []
+});
+
+const stored = (dueAt: number) => ({
+	cardId: 'x',
+	stability: 1,
+	difficulty: 1,
+	state: 2,
+	scheduleStatus: 'review',
+	dueAt: new Date(dueAt).toISOString(),
+	lastReviewAt: new Date(now - 48 * HOUR).toISOString(),
+	reps: 1,
+	lapses: 0,
+	scheduledDays: 1,
+	learningStep: 0
+});
+
+const cardRecord = (id: string, dueAt: number): ProgressRecord => ({
+	key: `card:${id}:de-en`,
+	kind: 'card',
+	itemId: id,
+	direction: 'de-en',
+	suspended: false,
+	schedule: stored(dueAt),
+	updatedAt: 0
+});
+
+const input = (content: Content, records: ProgressRecord[] = [], log: ReviewLogEntry[] = []) => ({
+	content,
+	level: 'A1' as const,
+	records,
+	log,
+	now,
+	timeZone
+});
+
+describe('studyCounts', () => {
+	it('offers the day’s allowance of new cards and points when nothing is stored', () => {
+		const content = contentOf(
+			[deck('food', 8)],
+			Array.from({ length: 7 }, (_, i) => point(`p${i}`))
+		);
+
+		const counts = studyCounts(input(content));
+
+		expect([counts.cards, counts.points]).toEqual([10, 5]);
+	});
+
+	it('counts a due card and leaves a not-yet-due one out', () => {
+		const content = contentOf([deck('food', 1)]);
+		const records = [cardRecord('food0', now - HOUR)];
+		const notDue = [cardRecord('food0', now + HOUR)];
+
+		// de-en is stored, so only the new en-de card is left when it is not due.
+		expect(studyCounts(input(content, records)).cards).toBe(2);
+		expect(studyCounts(input(content, notDue)).cards).toBe(1);
+	});
+
+	it('takes cards first reviewed today off the new allowance', () => {
+		const content = contentOf([deck('food', 8)]);
+		const log: ReviewLogEntry[] = [0, 1, 2].map((i) => ({
+			key: `card:gone${i}:de-en`,
+			at: now - HOUR,
+			grade: 'good'
+		}));
+
+		expect(studyCounts(input(content, [], log)).cards).toBe(7);
+	});
+
+	it('names the first deck with something to study, with its own count', () => {
+		const content = contentOf([deck('empty', 0), deck('food', 2), deck('home', 3)]);
+
+		const { firstDeck } = studyCounts(input(content));
+
+		expect(firstDeck?.deck.topic).toBe('food');
+		expect(firstDeck?.cards).toBe(4);
+	});
+
+	it('gives a deck count that differs from the level total when the first deck has nothing', () => {
+		const content = contentOf([deck('food', 1), deck('home', 1)]);
+		const records = [
+			cardRecord('food0', now + HOUR),
+			{ ...cardRecord('food0', now + HOUR), key: 'card:food0:en-de', direction: 'en-de' as const },
+			cardRecord('home0', now - HOUR)
+		];
+
+		const counts = studyCounts(input(content, records));
+
+		expect(counts.firstDeck?.deck.topic).toBe('home');
+		expect([counts.cards, counts.firstDeck?.cards]).toEqual([2, 2]);
+	});
+
+	it('has no first deck when nothing is due or new', () => {
+		const content = contentOf([deck('food', 1)]);
+		const records = [
+			cardRecord('food0', now + HOUR),
+			{ ...cardRecord('food0', now + HOUR), key: 'card:food0:en-de', direction: 'en-de' as const }
+		];
+
+		const counts = studyCounts(input(content, records));
+
+		expect([counts.cards, counts.firstDeck]).toEqual([0, undefined]);
+	});
+
+	it('counts points as the point queue does', () => {
+		const content = contentOf([], [point('sein'), point('haben'), point('perfekt', 'A2')]);
+		const records: ProgressRecord[] = [
+			{
+				key: 'point:sein',
+				kind: 'point',
+				itemId: 'sein',
+				suspended: false,
+				schedule: stored(now - HOUR),
+				updatedAt: 0
+			}
+		];
+
+		const expected = buildPointQueue({
+			points: pointsForLevel(content, 'A1'),
+			records,
+			log: [],
+			now,
+			timeZone
+		}).length;
+
+		expect(studyCounts(input(content, records)).points).toBe(expected);
+		expect(expected).toBe(2);
+	});
+
+	it('reports zero and no deck for a level with no content', () => {
+		const counts = studyCounts({ ...input(contentOf([])), level: 'B2' });
+
+		expect(counts).toEqual({ cards: 0, points: 0, firstDeck: undefined });
+	});
+});
