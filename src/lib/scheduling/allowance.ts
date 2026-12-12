@@ -40,3 +40,12 @@ export function grantMore(
 	const today = extraToday(stored, now, timeZone);
 	return { day: dayKey(now, timeZone), ...today, [kind]: today[kind] + step };
 }
+
+/** Whether asking for one more step would put anything new in the queue. */
+export function moreAvailable(
+	queueWith: (extra: number) => readonly unknown[],
+	extra: number,
+	step: number
+): boolean {
+	return queueWith(extra + step).length > queueWith(extra).length;
+}

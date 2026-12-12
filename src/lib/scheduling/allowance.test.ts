@@ -4,6 +4,7 @@ import {
 	POINTS_STEP,
 	extraToday,
 	grantMore,
+	moreAvailable,
 	parseAllowance
 } from '#lib/scheduling/allowance.ts';
 
@@ -78,5 +79,22 @@ describe('parseAllowance', () => {
 		['an unknown key', { day: '2026-12-12', cards: 10, points: 0, extra: 1 }]
 	])('reads %s as nothing granted', (_name, value) => {
 		expect(parseAllowance(value)).toBeNull();
+	});
+});
+
+describe('moreAvailable', () => {
+	const queueOf = (available: number, used: number) => (extra: number) =>
+		Array.from({ length: Math.max(0, Math.min(available, used + extra) - used) });
+
+	it('is true when one more step lengthens the queue', () => {
+		expect(moreAvailable(queueOf(6, 0), 0, 3)).toBe(true);
+	});
+
+	it('is false when the limit leaves nothing new to add', () => {
+		expect(moreAvailable(queueOf(0, 0), 0, CARDS_STEP)).toBe(false);
+	});
+
+	it('is false once every item is already queued', () => {
+		expect(moreAvailable(queueOf(6, 0), 6, CARDS_STEP)).toBe(false);
 	});
 });
