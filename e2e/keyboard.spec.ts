@@ -85,3 +85,21 @@ test('typed answers to English cards can be given with the keyboard alone', asyn
 	await expect(page.getByTestId('front')).toHaveText('milk');
 	await expect(input).toBeFocused();
 });
+
+test('the gender drill can be answered with the keyboard alone', async ({ page }) => {
+	await page.goto('/flashcards/a1-food/gender');
+	const articles = page.getByRole('group', { name: 'Article' });
+	await expect(page.getByTestId('lemma')).toHaveText('Brot');
+	await expect(articles).toHaveAccessibleDescription('Brot');
+
+	for (const article of ['der', 'die', 'das']) {
+		await page.keyboard.press('Tab');
+		await expect(articles.getByRole('button', { name: article, exact: true })).toBeFocused();
+	}
+	await page.keyboard.press('Enter');
+
+	await expect(page.getByTestId('feedback')).toHaveText('Correct');
+	await expect(page.getByRole('button', { name: 'Next' })).toBeFocused();
+	await page.keyboard.press('Enter');
+	await expect(page.getByTestId('lemma')).toHaveText('Milch');
+});

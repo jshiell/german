@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { focusOnMount } from '#lib/focus.ts';
 	import { ARTICLES, checkGender, genderPrompts } from '#lib/flashcards/gender.ts';
 	import type { ChoiceResult } from '#lib/marking/mark.ts';
 
@@ -20,13 +21,14 @@
 {#if prompts.length === 0}
 	<p>No nouns in this deck.</p>
 {:else if prompt}
-	<p data-testid="lemma">{prompt.lemma}</p>
+	<p id="gender-lemma" data-testid="lemma">{prompt.lemma}</p>
 	{#if result}
 		<p data-testid="feedback">
 			{result.outcome === 'correct' ? 'Correct' : `Wrong. Expected ${result.expected}`}
 		</p>
 		<button
 			type="button"
+			use:focusOnMount
 			onclick={() => {
 				position += 1;
 				result = null;
@@ -35,7 +37,7 @@
 			Next
 		</button>
 	{:else}
-		<div role="group" aria-label="Article">
+		<div role="group" aria-label="Article" aria-describedby="gender-lemma">
 			{#each ARTICLES as article (article)}
 				<button type="button" onclick={() => (result = checkGender(prompt, article))}>
 					{article}
