@@ -3,7 +3,7 @@
 	"level": "A1",
 	"title": "sein in the present tense",
 	"explanation": "sein (to be) is irregular: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "sein-present-ich",
@@ -11,7 +11,7 @@
 			"sentence": "Ich ___ müde. (sein)",
 			"translation": "I am tired.",
 			"accepted": ["bin"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sein-present-wir",
@@ -19,7 +19,7 @@
 			"sentence": "Wir ___ zu Hause. (sein)",
 			"translation": "We are at home.",
 			"accepted": ["sind"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sein-present-du",
@@ -28,7 +28,7 @@
 			"translation": "You are my friend.",
 			"accepted": ["bist"],
 			"distractors": ["bin", "ist", "seid"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sein-present-er",
@@ -36,7 +36,7 @@
 			"sentence": "Anna ___ Lehrerin. (sein)",
 			"translation": "Anna is a teacher.",
 			"accepted": ["ist"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sein-present-ihr",
@@ -45,7 +45,7 @@
 			"translation": "You (all) are nice.",
 			"accepted": ["seid"],
 			"distractors": ["bist", "sind", "ist"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
