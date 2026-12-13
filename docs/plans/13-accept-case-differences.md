@@ -52,4 +52,4 @@ What step 1 and the review found:
 ## Deviations
 
 - `dc10c70` (cycle 3): `reviewed` and `grade-counts` count grade events, not distinct cards, so the plan's "`Good 1` and `Again 0`" over a finished session could not be asserted as written. The test types `brot` (the only Good), unchecks Typed, grades the remaining three showings Easy, and asserts `7 reviewed` and `Again 0, Hard 0, Good 1, Easy 6`. Verified to fail against the pre-plan `mark.ts` and to pass 10×.
-- `270a1aa` (cycle 1): the `aepfel` row stayed wrong until cycle 2 as planned; no other change.
+- `be9b2b2` (cycle 4): no deviation. The guard failed against the pre-plan `mark.ts` and passed 10×, as cycle 3 did.
