@@ -1,4 +1,4 @@
-export type MarkingRule = 'ae-for-ä' | 'oe-for-ö' | 'ue-for-ü' | 'ss-for-ß';
+export type MarkingRule = 'ae-for-ä' | 'oe-for-ö' | 'ue-for-ü' | 'ss-for-ß' | 'case';
 
 export interface MarkResult {
 	outcome: 'correct' | 'accepted-with-note' | 'wrong';
@@ -6,7 +6,7 @@ export interface MarkResult {
 	expected: string;
 }
 
-const RULE_ORDER: MarkingRule[] = ['ae-for-ä', 'oe-for-ö', 'ue-for-ü', 'ss-for-ß'];
+const RULE_ORDER: MarkingRule[] = ['ae-for-ä', 'oe-for-ö', 'ue-for-ü', 'ss-for-ß', 'case'];
 
 const REPLACEMENTS: Record<string, { rule: MarkingRule; text: string }> = {
 	ä: { rule: 'ae-for-ä', text: 'ae' },
@@ -23,7 +23,13 @@ function matchWithRules(answer: string, variant: string): MarkingRule[] | null {
 	const used = new Set<MarkingRule>();
 	let position = 0;
 	for (const character of variant) {
-		if (answer.startsWith(character, position)) {
+		const written = answer.slice(position, position + character.length);
+		if (written === character) {
+			position += character.length;
+			continue;
+		}
+		if (written.toLowerCase() === character.toLowerCase()) {
+			used.add('case');
 			position += character.length;
 			continue;
 		}

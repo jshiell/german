@@ -2,7 +2,7 @@ import { autoGrade } from '#lib/flashcards/typed.ts';
 import { GAP_MARKER, type GrammarItem } from '#lib/content/schema.ts';
 import { mark, markChoice, type MarkResult } from '#lib/marking/mark.ts';
 
-/** Right (exactly or with an umlaut note) is Good, wrong is Again; grammar has no self-grade. */
+/** Right (exactly or with a note) is Good, wrong is Again; grammar has no self-grade. */
 export const gapGrade = autoGrade;
 
 /** A typed item is marked as text, a choice by exact membership; both give a `MarkResult`. */

@@ -47,14 +47,35 @@ describe('mark', () => {
 		expect(mark(answer, accepted)).toEqual({ outcome: 'correct', rules: [], expected });
 	});
 
+	it.each([['a different word', 'Trinken', ['Essen', 'Speise']]])(
+		'anything else is wrong: %s',
+		(_label, answer, accepted) => {
+			expect(mark(answer, accepted)).toEqual({
+				outcome: 'wrong',
+				rules: [],
+				expected: accepted[0]
+			});
+		}
+	);
+
 	it.each([
-		['a different case', 'essen', ['Essen']],
-		['a different word', 'Trinken', ['Essen', 'Speise']]
-	])('anything else is wrong: %s', (_label, answer, accepted) => {
+		['a lower-case first letter', 'essen', ['Essen'], 'Essen'],
+		['a lower-case lemma', 'danke', ['Danke'], 'Danke'],
+		['all capitals', 'ESSEN', ['Essen'], 'Essen'],
+		['a multi-word variant', 'guten morgen', ['Guten Morgen'], 'Guten Morgen']
+	])('accepts a case-only difference with a note: %s', (_label, answer, accepted, expected) => {
 		expect(mark(answer, accepted)).toEqual({
+			outcome: 'accepted-with-note',
+			rules: ['case'],
+			expected
+		});
+	});
+
+	it('guard: whitespace inside the answer still counts', () => {
+		expect(mark('Guten  Morgen', ['Guten Morgen'])).toEqual({
 			outcome: 'wrong',
 			rules: [],
-			expected: accepted[0]
+			expected: 'Guten Morgen'
 		});
 	});
 

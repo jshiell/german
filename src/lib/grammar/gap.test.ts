@@ -33,7 +33,7 @@ const choice: GrammarItem = {
 describe('markGap', () => {
 	it.each([
 		['typed right', typed, 'bin', 'correct', 'bin'],
-		['typed is case-sensitive', typed, 'Bin', 'wrong', 'bin'],
+		['typed case-only difference', typed, 'Bin', 'accepted-with-note', 'bin'],
 		['typed with spaces trimmed', typed, ' bin ', 'correct', 'bin'],
 		['typed ue for ü', umlaut, 'Tuer', 'accepted-with-note', 'Tür'],
 		['choice right', choice, 'bist', 'correct', 'bist'],

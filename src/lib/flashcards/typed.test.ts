@@ -29,11 +29,21 @@ describe('markTyped', () => {
 	it.each([
 		['der Tisch', 'correct'],
 		['Tisch', 'correct'],
-		['die Tisch', 'wrong'],
-		['tisch', 'wrong'],
-		['der tisch', 'wrong']
+		['die Tisch', 'wrong']
 	])('noun answer %j is %s', (answer, outcome) => {
 		expect(markTyped(tisch, answer).outcome).toBe(outcome);
+	});
+
+	it.each([
+		['tisch', 'Tisch'],
+		['der tisch', 'der Tisch'],
+		['Der Tisch', 'der Tisch']
+	])('noun answer %j differs only in case: accepted with a note', (answer, expected) => {
+		expect(markTyped(tisch, answer)).toEqual({
+			outcome: 'accepted-with-note',
+			rules: ['case'],
+			expected
+		});
 	});
 
 	it('accepts the lemma only for a verb', () => {
