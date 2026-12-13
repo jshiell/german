@@ -34,8 +34,11 @@ function matchWithRules(answer: string, variant: string): MarkingRule[] | null {
 			continue;
 		}
 		const replacement = REPLACEMENTS[character];
-		if (!replacement || !answer.startsWith(replacement.text, position)) return null;
+		if (!replacement) return null;
+		const writtenOut = answer.slice(position, position + replacement.text.length);
+		if (writtenOut.toLowerCase() !== replacement.text.toLowerCase()) return null;
 		used.add(replacement.rule);
+		if (writtenOut !== replacement.text) used.add('case');
 		position += replacement.text.length;
 	}
 	if (position !== answer.length) return null;

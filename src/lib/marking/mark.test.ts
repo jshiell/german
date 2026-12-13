@@ -152,15 +152,28 @@ describe('mark', () => {
 		});
 	});
 
+	it.each([['a dropped umlaut', 'Madchen', ['Mädchen']]])(
+		'guard: stays wrong for %s',
+		(_label, answer, accepted) => {
+			expect(mark(answer, accepted)).toEqual({
+				outcome: 'wrong',
+				rules: [],
+				expected: accepted[0]
+			});
+		}
+	);
+
 	it.each([
-		['a dropped umlaut', 'Madchen', ['Mädchen']],
-		['a lower-case capital umlaut', 'aepfel', ['Äpfel']]
-	])('guard: stays wrong for %s', (_label, answer, accepted) => {
-		expect(mark(answer, accepted)).toEqual({
-			outcome: 'wrong',
-			rules: [],
-			expected: accepted[0]
-		});
+		['aepfel', ['Äpfel'], ['ae-for-ä', 'case'] as const, 'Äpfel'],
+		['GRUESSE', ['Grüße'], ['ue-for-ü', 'ss-for-ß', 'case'] as const, 'Grüße'],
+		['STRASSE', ['Straße'], ['ss-for-ß', 'case'] as const, 'Straße'],
+		['STRAẞE', ['Straße'], ['case'] as const, 'Straße']
+	])('combines case with the written-out rules: %s', (answer, accepted, rules, expected) => {
+		expect(mark(answer, accepted)).toEqual({ outcome: 'accepted-with-note', rules, expected });
+	});
+
+	it('guard: no case rule when only the written-out rules are used', () => {
+		expect(mark('Gruesse', ['Grüße']).rules).toEqual(['ue-for-ü', 'ss-for-ß']);
 	});
 
 	it('guard: rules never apply to the learner answer', () => {
