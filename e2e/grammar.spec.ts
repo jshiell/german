@@ -87,6 +87,16 @@ test('a choice gap offers rotated options and explains a wrong pick', async ({ p
 	await expect(page.getByText('sein is irregular: ich bin, du bist.')).toBeVisible();
 });
 
+test('a typed answer that differs only in case is accepted with a note', async ({ page }) => {
+	await page.goto('/grammar/e2e-sein/practice');
+	await page.getByLabel('Answer').fill('Bin');
+	await page.getByRole('button', { name: 'Check' }).click();
+
+	await expect(page.getByTestId('feedback')).toHaveText(
+		'Correct, written with different capitalisation. Expected bin'
+	);
+});
+
 test('a wrong typed answer is shown and the point comes round again', async ({ page }) => {
 	await page.goto('/grammar/e2e-sein/practice');
 	await page.getByLabel('Answer').fill('bist');
