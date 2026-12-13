@@ -197,6 +197,30 @@ test('a typed answer is announced through a status region that is there before i
 	await expect(status).toHaveText('Correct');
 });
 
+test('a typed answer that differs only in case is accepted with a note and graded good', async ({
+	page
+}) => {
+	await reachEnglishCards(page);
+	await page.getByRole('checkbox', { name: 'Typed' }).check();
+
+	await page.getByLabel('Answer').fill('brot');
+	await page.getByRole('button', { name: 'Check' }).click();
+
+	await expect(page.getByTestId('feedback')).toHaveText(
+		'Correct, written with different capitalisation. Expected Brot'
+	);
+	await page.getByRole('button', { name: 'Next' }).click();
+
+	await page.getByRole('checkbox', { name: 'Typed' }).uncheck();
+	for (let i = 0; i < 3; i++) {
+		await page.getByRole('button', { name: 'Reveal' }).click();
+		await page.getByRole('button', { name: 'Easy' }).click();
+	}
+
+	await expect(page.getByTestId('reviewed')).toHaveText('7 reviewed');
+	await expect(page.getByTestId('grade-counts')).toContainText('Again 0, Hard 0, Good 1, Easy 6');
+});
+
 test('a wrong typed answer shows the expected form and repeats the card', async ({ page }) => {
 	await reachEnglishCards(page);
 	await page.getByRole('checkbox', { name: 'Typed' }).check();
