@@ -1,0 +1,55 @@
+# Plan 14: Modern, responsive styling
+
+## Problem
+
+The user asked for a tidy, modern, clean look and feel that scales across device types. The site has no styling at all, so every page renders in browser defaults, full width, with small default controls.
+
+What step 1 and the review found:
+
+- There is no CSS: no `<style>` block in any `.svelte` file and no stylesheet. `src/app.html:1-11` has the viewport meta tag and nothing else. `src/routes/+layout.svelte:1-9` wraps every page in one bare `<main>`.
+- Markup is plain: `<p><a>` links for navigation (`src/routes/+page.svelte:105-107`, `src/routes/flashcards/[deck]/+page.svelte`, `src/routes/flashcards/+layout.svelte:8`), `<ul>` for the home level list and the deck and point lists, bare `<button>`s for Reveal, the grade buttons, Next, Check, Suspend and the grammar and gender options, and a `<fieldset>` of radios on `src/routes/settings/+page.svelte`.
+- Constraints from AGENTS.md the work must keep: one `<main>` in the root layout and no site nav or skip link; the home page adds no `<li>` (`e2e/home.spec.ts:39` asserts the level list); link names "Study N cards" and "Practise N points" must not contain "Flashcards", "Grammar" or "Settings"; the deck page's single `listitem` assertion (`e2e/flashcards.spec.ts:252`); `role="status"` regions and focus behaviour unchanged; "Back to home" stays a bare `<p><a>` first on flashcards pages; `e2e/a11y.spec.ts` scans every page with axe, no rules disabled.
+- Many links and controls only render in some state. The home Study and Practise links, the deck links on `/flashcards` and the point links on `/grammar` need a chosen level (as `chooseLevel` in `e2e/home.spec.ts:51-55`). Choice options exist only in `e2e/content/a1/grammar/e2e-sein.json` (item 2, after answering `bin`; as in `e2e/keyboard.spec.ts:30-42`), not in `e2e-haben`, which has one typed item. "Study more" needs `useUpAllowance` (`e2e/seed.ts`). Unsuspend needs a suspended card.
+- The test tooling has no viewport or colour-scheme variation: `playwright.config.ts:8` has one Chromium project on `Desktop Chrome` (`isMobile` false, no touch). Narrow-width runs therefore check layout width only, not phone emulation or touch behaviour.
+- Unverified assumptions: Playwright `test.use({ viewport })` and `test.use({ colorScheme })` (documented, not run against 1.66.0); whether axe's `target-size` rule runs by default (not relied on); Chromium's default outline already draws on focus, so a bare "outline > 0" check would not be red.
+- CSS import and `npm run check`: TypeScript 6 defaults `noUncheckedSideEffectImports` on, so a bare `import '../app.css'` can raise TS2882 unless `*.css` is declared. The installed `node_modules/@sveltejs/kit/types/index.d.ts` references `vite/client`, which declares `*.css`, so it is probably fine. Unverified until cycle 1 runs `npm run check`; the fallback is `declare module '*.css';` in `src/app.d.ts`.
+- No existing assertion on text changes; the risk is to layout-sensitive tests and axe contrast.
+
+## Decisions
+
+1. **One global stylesheet, `src/app.css`, imported once in `src/routes/+layout.svelte`** (user's answer). No dependency; tokens are CSS custom properties.
+2. **Light and dark, following the device through `prefers-color-scheme`** (user's answer). Both palettes pass axe contrast. No toggle and no stored preference, so no new device state.
+3. **CSS and light markup only, no site nav** (user's answer). Markup changes are class names, `role="list"` and wrapper elements that add no `<li>`, no heading and no link text, and keep DOM order.
+4. **Playwright layout checks plus axe, not screenshots** (user's answer).
+5. **Mobile-first, one breakpoint.** Base styles are for a phone; one `min-width: 40rem` query widens spacing and lays out the grade buttons in a row. Content sits in a centred column.
+6. **System font stack, no web fonts, images or icons** (local-first, nothing fetched). Base text is `1rem`; buttons and inputs use `font: inherit` so they are at least 16px (stops iOS zooming into inputs).
+7. **44px minimum for buttons, inputs, checkbox and radio labels and the block-style navigation links.** WCAG 2.5.8 asks only 24px; 44px is the bar for multiple device types. Inline links inside sentences are exempt.
+8. **Visible focus strengthened:** `:focus-visible` outline of 2px solid with a positive offset, in both schemes. No `outline: none`.
+9. **No animation**, so no `prefers-reduced-motion` handling. Revisit if one is added.
+10. **The `pages` table moves to `e2e/pages.ts`**, exported and imported by `e2e/a11y.spec.ts` and the new layout spec. A helper module, not a spec import, so tests are not registered twice. `e2e/pages.ts` does not match Playwright's spec pattern.
+11. **Plain, few class names** (`.actions`, `.card`, `.grades`). `data-testid`s stay for tests only.
+12. **Widths tested: 375, 768 and 1280 px, plus 320 px for the tightest reflow** (WCAG 1.4.10), set per `describe` with `test.use({ viewport })`.
+13. **The `main` column is `box-sizing: border-box` with `max-width: 40rem`**, padding inside, centred. The test compares its bounding box to `documentElement.clientWidth` with 1px tolerance.
+14. **No `overflow-x: hidden` on `html`, `body` or `main`**, which would fake the no-overflow check. The check also asserts that no checked control's right edge passes `clientWidth`.
+15. **The background is on `body`** and tokens are hex or rgb, so `getComputedStyle` returns `rgb()` for the dark-background test.
+16. **A `<ul>` that loses its bullets gets `role="list"`**, because WebKit and VoiceOver drop list semantics from `list-style: none`.
+17. **The home level list stays a plain inline list, not chips** (user's answer): the entries are not interactive and must not look it.
+18. **Real-device behaviour is unverified.** The docs cycle says so: tests run in desktop Chromium at narrow widths.
+
+## Cycles (one commit each, suite green at every commit)
+
+1. **Page column and base typography.** New `e2e/pages.ts` holds the page table (moved out of `e2e/a11y.spec.ts`, no behaviour change). Failing e2e `e2e/layout.spec.ts`, over the table: at 1280 the `main` box is at most 640px wide and centred (1px tolerance on `clientWidth`; unstyled it is about 1264px). Guard (passes now, kept for later cycles): at 375, 768 and 1280 `scrollWidth <= clientWidth`. Change: `src/app.css` with tokens, reset, base typography, the `main` column (Decisions 13 to 15), imported in `src/routes/+layout.svelte`. Also run `npm run check`; if TS2882 appears, add `declare module '*.css';` in `src/app.d.ts`. Files: `src/app.css`, `src/routes/+layout.svelte`, `e2e/pages.ts`, `e2e/a11y.spec.ts`, `e2e/layout.spec.ts`, possibly `src/app.d.ts`. Run the new spec 10×.
+2. **Buttons, inputs, labels and focus.** Failing e2e at 375 px, each target at least 44px high: on the study page Reveal, the grade buttons, Suspend, the Typed checkbox through its label, Next, Check and the typed input (computed `font-size` at least 16px); on `/grammar/e2e-sein/practice` the typed input, Check, Next and the choice options (answer `bin`, then Next); on the gender drill the article buttons and Next; on `/settings` the radios through their labels, Export and the Import file input through its label; Unsuspend on the deck page after suspending a card; the "Study more" button on the empty screen via `useUpAllowance`. Focus: after `Tab` onto a button, outline width is at least 2px, style `solid`, offset above 0. Change: button, input, label and focus styles in `app.css` (primary and secondary look, disabled). Files: `app.css`, `e2e/layout.spec.ts`.
+3. **Home page and "Back to home".** Failing e2e at 375 px with A1 chosen first: the home links "Flashcards", "Grammar", "Settings", "Study N cards", "Practise N points" and "Back to home" on a flashcards page are each at least 44px high. Change: `class="actions"` on those wrapping `<p>`s (links as block tiles), the level list as a plain inline list (Decision 17); no `<li>` added. Files: `src/routes/+page.svelte`, `src/routes/flashcards/+layout.svelte`, `app.css`, `e2e/layout.spec.ts`. Re-run `home.spec.ts` and `flashcards.spec.ts`.
+4. **Lists, deck page and point pages.** Failing e2e at 375 px with A1 chosen: the deck links on `/flashcards`, the point links and "Practise due" on `/grammar`, "Study" and "Gender drill" on a deck page, and "Practise this point" on a point page are each at least 44px high. Change: list styling with `role="list"` on any `<ul>` whose markers go (Decision 16), `class="actions"` on the page-level link paragraphs. Files: `src/routes/flashcards/+page.svelte`, `src/routes/flashcards/[deck]/+page.svelte`, `src/routes/grammar/+page.svelte`, `src/routes/grammar/[point]/+page.svelte`, `app.css`, `e2e/layout.spec.ts`. Re-run the home and flashcards specs.
+5. **Study, grammar and gender screens.** Failing e2e: the card `front`, the gap `sentence` and the gender `lemma` render at 24px or larger. Guards (already hold with inline buttons): at 320 px the grade buttons and the `e2e-sein` choice options lie inside the viewport; at 1280 px the four grade buttons share one row. Change: a `.card` panel for the prompt, `.grades` as a wrapping grid, feedback, progress and `SessionDone` styled. Wrapper elements only; no change to focus targets or roles. Files: `study/+page.svelte`, `gender/+page.svelte`, `GrammarPractice.svelte`, `SessionDone.svelte`, `app.css`, `e2e/layout.spec.ts`. Re-run `keyboard.spec.ts` and `a11y.spec.ts`.
+6. **Dark scheme.** Failing e2e (`test.use({ colorScheme: 'dark' })`): `body`'s computed background is dark (luminance below one half) and differs from the light scheme's. Guard (green before and after, since unstyled pages stay light under dark emulation): the page table and the `interactive states` block of `e2e/a11y.spec.ts` (revealed card, typed feedback, finished session, empty-with-more, failed import alert) run with no axe violations in dark as well as light. Change: the `prefers-color-scheme: dark` token set and `color-scheme: light dark`. Files: `app.css`, `e2e/layout.spec.ts`, `e2e/a11y.spec.ts`.
+7. **Docs.** AGENTS.md: `app.css` and its tokens, no framework, what `e2e/layout.spec.ts` asserts (widths, 44px, 24px text, 16px inputs, outline, dark), the markup rules (no `<li>`, no nav, `role="list"`, no `overflow-x: hidden`, background on `body`), and that real-device behaviour is unverified (desktop Chromium at narrow widths, no touch emulation). Update `docs/plans/1-german-review-site.md` only if it lists styling. Files: `AGENTS.md`.
+
+## Tests touched by user-visible text
+
+- None change text. Layout-sensitive tests to re-run each cycle: `e2e/home.spec.ts` (link substrings, `listitem` count at `:39`, no "Back to home" at `:32`), `e2e/flashcards.spec.ts` (`listitem` at `:252`, links `food`, `Study`, `Gender drill`, `Settings`), `e2e/keyboard.spec.ts` (focus order, Tab from the body), `e2e/a11y.spec.ts` (every page and state, titles pinned), `e2e/settings.spec.ts`, `e2e/deep-link.spec.ts`.
+- Class and wrapper additions must not alter accessible names, roles or DOM order.
+
+## Deviations
+
