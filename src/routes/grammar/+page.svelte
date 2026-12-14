@@ -39,8 +39,8 @@
 	{#if points.length === 0}
 		<p>No grammar points at this level yet.</p>
 	{:else}
-		<p><a href={resolve('/grammar/practice')}>Practise due</a></p>
-		<ul>
+		<p class="actions"><a href={resolve('/grammar/practice')}>Practise due</a></p>
+		<ul class="tiles" role="list">
 			{#each points as point (point.id)}
 				<li>
 					<a href={resolve('/grammar/[point]', { point: point.id })}>{point.title}</a>

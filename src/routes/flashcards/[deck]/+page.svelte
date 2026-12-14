@@ -47,8 +47,10 @@
 <h1>{data.deck.topic}</h1>
 <p>Level {data.deck.level}</p>
 
-<p><a href={resolve('/flashcards/[deck]/study', { deck: slug })}>Study</a></p>
-<p><a href={resolve('/flashcards/[deck]/gender', { deck: slug })}>Gender drill</a></p>
+<p class="actions"><a href={resolve('/flashcards/[deck]/study', { deck: slug })}>Study</a></p>
+<p class="actions">
+	<a href={resolve('/flashcards/[deck]/gender', { deck: slug })}>Gender drill</a>
+</p>
 
 {#if storeError}
 	<p role="alert">Progress storage is unavailable: {storeError}</p>

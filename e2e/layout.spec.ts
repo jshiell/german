@@ -168,6 +168,28 @@ test.describe('home links at 375px', () => {
 		}
 	});
 
+	test('the deck and point lists and their pages', async ({ page }) => {
+		await page.goto('/settings');
+		await page.getByRole('radio', { name: 'A1' }).check();
+		await expect(page.getByText('Level saved')).toBeVisible();
+
+		await page.goto('/flashcards');
+		await expectTapTarget(page.getByRole('link', { name: 'food' }));
+
+		await page.goto('/grammar');
+		await expectTapTarget(page.getByRole('link', { name: 'Practise due' }));
+		const points = page.getByRole('listitem').getByRole('link');
+		await expect(points).toHaveCount(2);
+		for (let i = 0; i < 2; i++) await expectTapTarget(points.nth(i));
+
+		await page.goto('/flashcards/a1-food');
+		await expectTapTarget(page.getByRole('link', { name: 'Study' }));
+		await expectTapTarget(page.getByRole('link', { name: 'Gender drill' }));
+
+		await page.goto('/grammar/e2e-haben');
+		await expectTapTarget(page.getByRole('link', { name: 'Practise this point' }));
+	});
+
 	test('Back to home on a flashcards page', async ({ page }) => {
 		await page.goto('/flashcards/a1-food');
 

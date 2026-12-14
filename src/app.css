@@ -60,7 +60,8 @@ a {
 	text-underline-offset: 0.15em;
 }
 
-.actions a {
+.actions a,
+.tiles a {
 	display: flex;
 	align-items: center;
 	min-height: 2.75rem;
@@ -69,6 +70,16 @@ a {
 	border-radius: var(--radius);
 	background: var(--surface);
 	text-decoration: none;
+}
+
+.tiles {
+	margin: 0 0 var(--space-3);
+	padding: 0;
+	list-style: none;
+}
+
+.tiles li {
+	margin-bottom: var(--space-2);
 }
 
 .levels {

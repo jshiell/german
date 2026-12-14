@@ -39,7 +39,7 @@
 	{#if decks.length === 0}
 		<p>No decks at this level yet.</p>
 	{:else}
-		<ul>
+		<ul class="tiles" role="list">
 			{#each decks as deck (deckSlug(deck))}
 				<li>
 					<a href={resolve('/flashcards/[deck]', { deck: deckSlug(deck) })}>{deck.topic}</a>

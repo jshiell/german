@@ -12,6 +12,6 @@
 
 <p>{data.point.explanation}</p>
 
-<p>
+<p class="actions">
 	<a href={resolve('/grammar/[point]/practice', { point: data.point.id })}>Practise this point</a>
 </p>
