@@ -1,5 +1,6 @@
-import { expect, test } from '@playwright/test';
+import { expect, test, type Locator } from '@playwright/test';
 import { pages } from './pages.ts';
+import { useUpAllowance } from './seed.ts';
 
 const WIDTHS = [375, 768, 1280];
 
@@ -39,3 +40,132 @@ for (const width of WIDTHS) {
 		}
 	});
 }
+
+const TAP_TARGET = 44;
+
+async function expectTapTarget(target: Locator) {
+	await expect(target).toBeVisible();
+	const box = await target.boundingBox();
+
+	expect(box?.height ?? 0).toBeGreaterThanOrEqual(TAP_TARGET);
+}
+
+async function expectReadableInput(input: Locator) {
+	const size = await input.evaluate((element) => parseFloat(getComputedStyle(element).fontSize));
+
+	expect(size).toBeGreaterThanOrEqual(16);
+}
+
+test.describe('controls at 375px', () => {
+	test.use({ viewport: { width: 375, height: 800 } });
+
+	test('the study screen', async ({ page }) => {
+		await page.goto('/flashcards/a1-food/study');
+		await expectTapTarget(page.getByRole('button', { name: 'Reveal' }));
+		await expectTapTarget(page.getByRole('button', { name: 'Suspend' }));
+
+		await page.getByRole('button', { name: 'Reveal' }).click();
+		for (const name of ['Again', 'Hard', 'Good', 'Easy']) {
+			await expectTapTarget(page.getByRole('button', { name, exact: true }));
+		}
+		for (let i = 0; i < 2; i++) {
+			await page.getByRole('button', { name: 'Easy' }).click();
+			await page.getByRole('button', { name: 'Reveal' }).click();
+		}
+		await page.getByRole('button', { name: 'Easy' }).click();
+
+		const typed = page
+			.locator('label')
+			.filter({ has: page.getByRole('checkbox', { name: 'Typed' }) });
+		await expectTapTarget(typed);
+		await typed.getByRole('checkbox').check();
+		const answer = page.getByLabel('Answer');
+		await expectTapTarget(answer);
+		await expectReadableInput(answer);
+		await expectTapTarget(page.getByRole('button', { name: 'Check' }));
+		await answer.fill('Brot');
+		await page.getByRole('button', { name: 'Check' }).click();
+		await expectTapTarget(page.getByRole('button', { name: 'Next' }));
+	});
+
+	test('a grammar session', async ({ page }) => {
+		await page.goto('/grammar/e2e-sein/practice');
+		const answer = page.getByLabel('Answer');
+		await expectTapTarget(answer);
+		await expectReadableInput(answer);
+		await expectTapTarget(page.getByRole('button', { name: 'Check' }));
+		await answer.fill('bin');
+		await page.getByRole('button', { name: 'Check' }).click();
+		await expectTapTarget(page.getByRole('button', { name: 'Next' }));
+		await page.getByRole('button', { name: 'Next' }).click();
+
+		const options = page.getByRole('group', { name: 'Options' }).getByRole('button');
+		await expect(options).toHaveCount(4);
+		for (let i = 0; i < 4; i++) await expectTapTarget(options.nth(i));
+	});
+
+	test('the gender drill', async ({ page }) => {
+		await page.goto('/flashcards/a1-food/gender');
+		const articles = page.getByRole('group', { name: 'Article' }).getByRole('button');
+		await expect(articles).toHaveCount(3);
+		for (let i = 0; i < 3; i++) await expectTapTarget(articles.nth(i));
+		await articles.first().click();
+		await expectTapTarget(page.getByRole('button', { name: 'Next' }));
+	});
+
+	test('settings', async ({ page }) => {
+		await page.goto('/settings');
+		for (const level of ['A1', 'A2', 'B1', 'B2']) {
+			await expectTapTarget(
+				page.locator('label').filter({ has: page.getByRole('radio', { name: level }) })
+			);
+		}
+		await expectTapTarget(page.getByRole('button', { name: 'Export progress' }));
+		await expectTapTarget(
+			page.locator('label').filter({ has: page.getByLabel('Import progress') })
+		);
+	});
+
+	test('Unsuspend on the deck page', async ({ page }) => {
+		await page.goto('/flashcards/a1-food/study');
+		await page.getByRole('button', { name: 'Suspend' }).click();
+		await expect(page.getByTestId('front')).toHaveText('die Milch');
+		await page.goto('/flashcards/a1-food');
+
+		await expectTapTarget(page.getByRole('button', { name: 'Unsuspend' }));
+	});
+
+	test.describe('with the allowance used up', () => {
+		test.use({ timezoneId: 'UTC' });
+
+		test('the study more button', async ({ page }) => {
+			await useUpAllowance(page, { kind: 'card', count: 10 });
+			await page.goto('/flashcards/a1-food/study');
+
+			await expectTapTarget(page.getByRole('button', { name: 'Study more (up to 10)' }));
+		});
+	});
+});
+
+test('a focused button has a solid outline of at least 2px, offset from the edge', async ({
+	page
+}) => {
+	await page.goto('/flashcards/a1-food/study');
+	await expect(page.getByRole('button', { name: 'Reveal' })).toBeFocused();
+	await page.keyboard.press('Tab');
+	const suspend = page.getByRole('button', { name: 'Suspend' });
+	await expect(suspend).toBeFocused();
+
+	const outline = await suspend.evaluate((element) => {
+		const style = getComputedStyle(element);
+		return {
+			width: parseFloat(style.outlineWidth),
+			style: style.outlineStyle,
+			offset: parseFloat(style.outlineOffset)
+		};
+	});
+
+	expect(outline.style).toBe('solid');
+	expect(outline.width).toBeGreaterThanOrEqual(2);
+	expect(outline.offset).toBeGreaterThan(0);
+});
