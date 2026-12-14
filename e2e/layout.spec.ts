@@ -1,4 +1,4 @@
-import { expect, test, type Locator } from '@playwright/test';
+import { expect, test, type Locator, type Page } from '@playwright/test';
 import { pages } from './pages.ts';
 import { useUpAllowance } from './seed.ts';
 
@@ -219,3 +219,66 @@ test('a focused button has a solid outline of at least 2px, offset from the edge
 	expect(outline.width).toBeGreaterThanOrEqual(2);
 	expect(outline.offset).toBeGreaterThan(0);
 });
+
+test.describe('prompts and button groups', () => {
+	test('the prompts are large', async ({ page }) => {
+		const sizeOf = (target: Locator) =>
+			target.evaluate((element) => parseFloat(getComputedStyle(element).fontSize));
+
+		await page.goto('/flashcards/a1-food/study');
+		expect(await sizeOf(page.getByTestId('front'))).toBeGreaterThanOrEqual(24);
+
+		await page.goto('/grammar/e2e-sein/practice');
+		expect(await sizeOf(page.getByTestId('sentence'))).toBeGreaterThanOrEqual(24);
+
+		await page.goto('/flashcards/a1-food/gender');
+		expect(await sizeOf(page.getByTestId('lemma'))).toBeGreaterThanOrEqual(24);
+	});
+
+	test.describe('at 320px', () => {
+		test.use({ viewport: { width: 320, height: 800 } });
+
+		test('the grade buttons and the choice options stay inside the viewport', async ({ page }) => {
+			await page.goto('/flashcards/a1-food/study');
+			await page.getByRole('button', { name: 'Reveal' }).click();
+			const grades = page.getByRole('group', { name: 'Grade' }).getByRole('button');
+			await expect(grades).toHaveCount(4);
+			await expectInsideViewport(page, grades);
+
+			await page.goto('/grammar/e2e-sein/practice');
+			await page.getByLabel('Answer').fill('bin');
+			await page.getByRole('button', { name: 'Check' }).click();
+			await page.getByRole('button', { name: 'Next' }).click();
+			const options = page.getByRole('group', { name: 'Options' }).getByRole('button');
+			await expect(options).toHaveCount(4);
+			await expectInsideViewport(page, options);
+		});
+	});
+
+	test('at 1280px the four grade buttons share one row', async ({ page }) => {
+		await page.setViewportSize({ width: 1280, height: 800 });
+		await page.goto('/flashcards/a1-food/study');
+		await page.getByRole('button', { name: 'Reveal' }).click();
+		const grades = page.getByRole('group', { name: 'Grade' }).getByRole('button');
+		const tops = await grades.evaluateAll((buttons) =>
+			buttons.map((button) => Math.round(button.getBoundingClientRect().top))
+		);
+
+		expect(new Set(tops).size).toBe(1);
+	});
+});
+
+async function expectInsideViewport(page: Page, targets: Locator) {
+	const width = await page.evaluate(() => document.documentElement.clientWidth);
+	const edges = await targets.evaluateAll((elements) =>
+		elements.map((element) => {
+			const box = element.getBoundingClientRect();
+			return { left: box.left, right: box.right };
+		})
+	);
+
+	for (const edge of edges) {
+		expect(edge.left).toBeGreaterThanOrEqual(0);
+		expect(edge.right).toBeLessThanOrEqual(width);
+	}
+}

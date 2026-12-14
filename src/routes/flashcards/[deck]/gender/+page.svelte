@@ -21,7 +21,7 @@
 {#if prompts.length === 0}
 	<p>No nouns in this deck.</p>
 {:else if prompt}
-	<p id="gender-lemma" data-testid="lemma">{prompt.lemma}</p>
+	<p id="gender-lemma" class="prompt" data-testid="lemma">{prompt.lemma}</p>
 	<div role="status">
 		{#if result}
 			<p data-testid="feedback">
@@ -41,7 +41,7 @@
 			Next
 		</button>
 	{:else}
-		<div role="group" aria-label="Article" aria-describedby="gender-lemma">
+		<div class="grades" role="group" aria-label="Article" aria-describedby="gender-lemma">
 			{#each ARTICLES as article (article)}
 				<button type="button" onclick={() => (result = checkGender(prompt, article))}>
 					{article}

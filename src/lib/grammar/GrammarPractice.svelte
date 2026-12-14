@@ -179,7 +179,7 @@
 		<p data-testid="explanation">{entry.point.explanation}</p>
 		<button type="button" use:focusOnMount onclick={advance}>Next</button>
 	{:else}
-		<p id="gap-sentence" data-testid="sentence">{item.sentence}</p>
+		<p id="gap-sentence" class="prompt" data-testid="sentence">{item.sentence}</p>
 		{#if item.type === 'typed'}
 			<form onsubmit={checkTyped}>
 				<label>
@@ -193,7 +193,7 @@
 				<button type="submit">Check</button>
 			</form>
 		{:else}
-			<div role="group" aria-label="Options" aria-describedby="gap-sentence">
+			<div class="grades" role="group" aria-label="Options" aria-describedby="gap-sentence">
 				{#each choiceOptions(item, reps[entry.key] ?? 0) as option (option)}
 					<button type="button" onclick={() => check(option)}>{option}</button>
 				{/each}

@@ -154,8 +154,8 @@
 			: undefined}
 	/>
 {:else if card}
-	<p data-testid="progress">{plural(cardsLeft, 'card')} left</p>
-	<p id="card-front" data-testid="front">{card.front}</p>
+	<p class="muted" data-testid="progress">{plural(cardsLeft, 'card')} left</p>
+	<p id="card-front" class="prompt" data-testid="front">{card.front}</p>
 	<div role="status">
 		{#if feedback}
 			<p data-testid="feedback">
@@ -188,8 +188,8 @@
 			<button type="submit">Check</button>
 		</form>
 	{:else if revealed}
-		<p id="card-back" data-testid="back">{card.back}</p>
-		<div role="group" aria-label="Grade">
+		<p id="card-back" class="answer" data-testid="back">{card.back}</p>
+		<div class="grades" role="group" aria-label="Grade">
 			{#each GRADES as { grade: name, label } (name)}
 				<button
 					type="button"
