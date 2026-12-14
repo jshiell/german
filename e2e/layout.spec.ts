@@ -282,3 +282,34 @@ async function expectInsideViewport(page: Page, targets: Locator) {
 		expect(edge.right).toBeLessThanOrEqual(width);
 	}
 }
+
+test.describe('colour scheme', () => {
+	const luminanceOfBody = (page: Page) =>
+		page.evaluate(() => {
+			const [red, green, blue] = getComputedStyle(document.body)
+				.backgroundColor.match(/\d+(\.\d+)?/g)!
+				.slice(0, 3)
+				.map(Number) as [number, number, number];
+			return (0.2126 * red + 0.7152 * green + 0.0722 * blue) / 255;
+		});
+
+	test.describe('dark', () => {
+		test.use({ colorScheme: 'dark' });
+
+		test('the page background is dark', async ({ page }) => {
+			await page.goto('/');
+
+			expect(await luminanceOfBody(page)).toBeLessThan(0.5);
+		});
+	});
+
+	test.describe('light', () => {
+		test.use({ colorScheme: 'light' });
+
+		test('the page background is light', async ({ page }) => {
+			await page.goto('/');
+
+			expect(await luminanceOfBody(page)).toBeGreaterThan(0.5);
+		});
+	});
+});
