@@ -5,6 +5,6 @@
 	let { children }: { children: Snippet } = $props();
 </script>
 
-<p><a href={resolve('/')}>Back to home</a></p>
+<p class="actions"><a href={resolve('/')}>Back to home</a></p>
 
 {@render children()}

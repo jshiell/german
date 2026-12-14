@@ -61,7 +61,7 @@
 
 <h1>German Review</h1>
 
-<ul>
+<ul class="levels" role="list">
 	{#each LEVELS as level (level)}
 		<li>{level}</li>
 	{/each}
@@ -79,7 +79,7 @@
 				to study
 			</p>
 			{#if counts.firstDeck}
-				<p>
+				<p class="actions">
 					<a href={resolve('/flashcards/[deck]/study', { deck: deckSlug(counts.firstDeck.deck) })}>
 						Study {plural(counts.firstDeck.cards, 'card')}
 					</a>
@@ -92,7 +92,9 @@
 				to study
 			</p>
 			{#if counts.points > 0}
-				<p><a href={resolve('/grammar/practice')}>Practise {plural(counts.points, 'point')}</a></p>
+				<p class="actions">
+					<a href={resolve('/grammar/practice')}>Practise {plural(counts.points, 'point')}</a>
+				</p>
 			{:else}
 				<p>Nothing to practise</p>
 			{/if}
@@ -102,6 +104,6 @@
 	</div>
 {/if}
 
-<p><a href={resolve('/flashcards')}>Flashcards</a></p>
-<p><a href={resolve('/grammar')}>Grammar</a></p>
-<p><a href={resolve('/settings')}>Settings</a></p>
+<p class="actions"><a href={resolve('/flashcards')}>Flashcards</a></p>
+<p class="actions"><a href={resolve('/grammar')}>Grammar</a></p>
+<p class="actions"><a href={resolve('/settings')}>Settings</a></p>

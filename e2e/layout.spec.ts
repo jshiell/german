@@ -147,6 +147,34 @@ test.describe('controls at 375px', () => {
 	});
 });
 
+test.describe('home links at 375px', () => {
+	test.use({ viewport: { width: 375, height: 800 } });
+
+	test('the home page with a level chosen', async ({ page }) => {
+		await page.goto('/settings');
+		await page.getByRole('radio', { name: 'A1' }).check();
+		await expect(page.getByText('Level saved')).toBeVisible();
+		await page.goto('/');
+		await expect(page.getByTestId('flashcards-progress')).toBeVisible();
+
+		for (const name of [
+			/^Flashcards$/,
+			/^Grammar$/,
+			/^Settings$/,
+			/^Study \d+ cards?$/,
+			/^Practise \d+ points?$/
+		]) {
+			await expectTapTarget(page.getByRole('link', { name }));
+		}
+	});
+
+	test('Back to home on a flashcards page', async ({ page }) => {
+		await page.goto('/flashcards/a1-food');
+
+		await expectTapTarget(page.getByRole('link', { name: 'Back to home' }));
+	});
+});
+
 test('a focused button has a solid outline of at least 2px, offset from the edge', async ({
 	page
 }) => {
