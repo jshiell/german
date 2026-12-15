@@ -29,7 +29,9 @@ describe('seed content', () => {
 			.flatMap((p) => p.items)
 			.filter((item) => item.sentence.startsWith('___'))
 			.filter((item) =>
-				[...item.accepted, ...(item.distractors ?? [])].some((option) => !/^\p{Lu}/u.test(option))
+				[...item.accepted, ...('distractors' in item ? item.distractors : [])].some(
+					(option) => !/^\p{Lu}/u.test(option)
+				)
 			)
 			.map((item) => item.id);
 
