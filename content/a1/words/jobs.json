@@ -1,0 +1,112 @@
+{
+	"level": "A1",
+	"topic": "jobs",
+	"words": [
+		{
+			"id": "lehrer",
+			"lemma": "Lehrer",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Lehrer",
+			"gloss": "teacher",
+			"example": { "de": "Mein Vater ist Lehrer.", "en": "My father is a teacher." },
+			"reviewed": false
+		},
+		{
+			"id": "arzt",
+			"lemma": "Arzt",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Ärzte",
+			"gloss": "doctor",
+			"example": { "de": "Der Arzt ist freundlich.", "en": "The doctor is friendly." },
+			"reviewed": false
+		},
+		{
+			"id": "koch",
+			"lemma": "Koch",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Köche",
+			"gloss": "cook",
+			"example": { "de": "Der Koch macht eine Suppe.", "en": "The cook is making a soup." },
+			"reviewed": false
+		},
+		{
+			"id": "verkaeufer",
+			"lemma": "Verkäufer",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Verkäufer",
+			"gloss": "shop assistant",
+			"example": { "de": "Der Verkäufer hilft mir.", "en": "The shop assistant helps me." },
+			"reviewed": false
+		},
+		{
+			"id": "polizist",
+			"lemma": "Polizist",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Polizisten",
+			"gloss": "police officer",
+			"example": {
+				"de": "Der Polizist steht an der Straße.",
+				"en": "The police officer is standing on the street."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "baecker",
+			"lemma": "Bäcker",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Bäcker",
+			"gloss": "baker",
+			"example": { "de": "Der Bäcker arbeitet früh.", "en": "The baker works early." },
+			"reviewed": false
+		},
+		{
+			"id": "ingenieur",
+			"lemma": "Ingenieur",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Ingenieure",
+			"gloss": "engineer",
+			"example": { "de": "Mein Bruder ist Ingenieur.", "en": "My brother is an engineer." },
+			"reviewed": false
+		},
+		{
+			"id": "friseur",
+			"lemma": "Friseur",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Friseure",
+			"gloss": "hairdresser",
+			"example": {
+				"de": "Der Friseur schneidet meine Haare.",
+				"en": "The hairdresser is cutting my hair."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "fahrer",
+			"lemma": "Fahrer",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Fahrer",
+			"gloss": "driver",
+			"example": { "de": "Der Fahrer wartet am Bus.", "en": "The driver is waiting at the bus." },
+			"reviewed": false
+		},
+		{
+			"id": "pilot",
+			"lemma": "Pilot",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Piloten",
+			"gloss": "pilot",
+			"example": { "de": "Der Pilot ist im Flugzeug.", "en": "The pilot is in the aeroplane." },
+			"reviewed": false
+		}
+	]
+}
