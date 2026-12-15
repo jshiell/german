@@ -41,3 +41,4 @@ None. Existing `levels.json` writers in `load.test.ts` and `validate.test.ts` om
 
 ## Deviations
 
+- Cycle 2 (`Reject an unknown order key`): Zod reports an unknown level key at path `order`, not `order.C1` (verified by running the test). The test pins `order`; the key is still rejected.

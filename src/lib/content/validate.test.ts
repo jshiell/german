@@ -168,6 +168,16 @@ describe('content order', () => {
 		expect(errors).toEqual([]);
 		expect(content.decks.map((deck) => deck.topic)).toEqual(['numbers', 'food', 'family']);
 	});
+
+	it.each([
+		['an unknown level', { C1: { decks: [] } }, 'order'],
+		['an unknown key in a level', { A1: { words: [] } }, 'order.A1']
+	])('rejects %s', (_name, order, errorPath) => {
+		const { errors } = validateContent([levels(order)]);
+
+		expect(errors).toHaveLength(1);
+		expect(errors[0]).toMatchObject({ file: 'levels.json', path: errorPath });
+	});
 });
 
 describe('file paths', () => {
