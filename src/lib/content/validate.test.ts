@@ -301,6 +301,17 @@ describe('word files', () => {
 		expect(errors[0]).toMatchObject({ path: 'words.1.gloss' });
 	});
 
+	it('accepts the same gloss in different decks', () => {
+		const loaf = { ...food.words[0], id: 'laib', lemma: 'Laib' };
+
+		const { errors } = validateContent([
+			{ path: 'a1/words/food.json', data: food },
+			{ path: 'a1/words/drinks.json', data: { ...food, topic: 'drinks', words: [loaf] } }
+		]);
+
+		expect(errors).toEqual([]);
+	});
+
 	it('rejects a noun without an article', () => {
 		const noun = { ...food.words[0], article: undefined };
 
