@@ -13,7 +13,7 @@
 				"de": "Die Schule beginnt um acht Uhr.",
 				"en": "School starts at eight o'clock."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schueler",
@@ -23,7 +23,7 @@
 			"plural": "Schüler",
 			"gloss": "pupil",
 			"example": { "de": "Der Schüler hat ein Buch.", "en": "The pupil has a book." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "klasse",
@@ -33,7 +33,7 @@
 			"plural": "Klassen",
 			"gloss": "class",
 			"example": { "de": "Meine Klasse ist nett.", "en": "My class is nice." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "buch",
@@ -43,7 +43,7 @@
 			"plural": "Bücher",
 			"gloss": "book",
 			"example": { "de": "Das Buch ist interessant.", "en": "The book is interesting." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "heft",
@@ -53,7 +53,7 @@
 			"plural": "Hefte",
 			"gloss": "exercise book",
 			"example": { "de": "Mein Heft ist blau.", "en": "My exercise book is blue." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "stift",
@@ -63,7 +63,7 @@
 			"plural": "Stifte",
 			"gloss": "pen",
 			"example": { "de": "Ich brauche einen Stift.", "en": "I need a pen." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "tafel",
@@ -76,7 +76,7 @@
 				"de": "Der Lehrer schreibt an die Tafel.",
 				"en": "The teacher writes on the blackboard."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "hausaufgabe",
@@ -86,7 +86,7 @@
 			"plural": "Hausaufgaben",
 			"gloss": "homework",
 			"example": { "de": "Ich mache meine Hausaufgabe.", "en": "I am doing my homework." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "pruefung",
@@ -96,7 +96,7 @@
 			"plural": "Prüfungen",
 			"gloss": "exam",
 			"example": { "de": "Morgen habe ich eine Prüfung.", "en": "Tomorrow I have an exam." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "unterricht",
@@ -108,7 +108,7 @@
 				"de": "Der Unterricht beginnt um acht Uhr.",
 				"en": "Lessons begin at eight o'clock."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

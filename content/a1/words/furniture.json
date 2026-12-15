@@ -10,7 +10,7 @@
 			"plural": "Tische",
 			"gloss": "table",
 			"example": { "de": "Der Tisch ist neu.", "en": "The table is new." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "stuhl",
@@ -20,7 +20,7 @@
 			"plural": "Stühle",
 			"gloss": "chair",
 			"example": { "de": "Der Stuhl ist bequem.", "en": "The chair is comfortable." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bett",
@@ -30,7 +30,7 @@
 			"plural": "Betten",
 			"gloss": "bed",
 			"example": { "de": "Das Bett ist groß.", "en": "The bed is big." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sofa",
@@ -40,7 +40,7 @@
 			"plural": "Sofas",
 			"gloss": "sofa",
 			"example": { "de": "Das Sofa ist grün.", "en": "The sofa is green." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schrank",
@@ -50,7 +50,7 @@
 			"plural": "Schränke",
 			"gloss": "cupboard / wardrobe",
 			"example": { "de": "Die Teller sind im Schrank.", "en": "The plates are in the cupboard." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "regal",
@@ -60,7 +60,7 @@
 			"plural": "Regale",
 			"gloss": "shelf",
 			"example": { "de": "Die Bücher stehen im Regal.", "en": "The books are on the shelf." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "lampe",
@@ -70,7 +70,7 @@
 			"plural": "Lampen",
 			"gloss": "lamp",
 			"example": { "de": "Die Lampe ist an.", "en": "The lamp is on." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "teppich",
@@ -80,7 +80,7 @@
 			"plural": "Teppiche",
 			"gloss": "rug",
 			"example": { "de": "Der Teppich ist weich.", "en": "The rug is soft." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fenster",
@@ -90,7 +90,7 @@
 			"plural": "Fenster",
 			"gloss": "window",
 			"example": { "de": "Das Fenster ist offen.", "en": "The window is open." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "tuer",
@@ -100,7 +100,7 @@
 			"plural": "Türen",
 			"gloss": "door",
 			"example": { "de": "Die Tür ist zu.", "en": "The door is closed." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

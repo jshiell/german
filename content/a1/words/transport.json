@@ -10,7 +10,7 @@
 			"plural": "Autos",
 			"gloss": "car",
 			"example": { "de": "Das Auto ist rot.", "en": "The car is red." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bus",
@@ -20,7 +20,7 @@
 			"plural": "Busse",
 			"gloss": "bus",
 			"example": { "de": "Der Bus kommt gleich.", "en": "The bus is coming soon." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zug",
@@ -30,7 +30,7 @@
 			"plural": "Züge",
 			"gloss": "train",
 			"example": { "de": "Der Zug ist schnell.", "en": "The train is fast." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fahrrad",
@@ -40,7 +40,7 @@
 			"plural": "Fahrräder",
 			"gloss": "bicycle",
 			"example": { "de": "Ich habe ein Fahrrad.", "en": "I have a bicycle." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "taxi",
@@ -50,7 +50,7 @@
 			"plural": "Taxis",
 			"gloss": "taxi",
 			"example": { "de": "Wir nehmen ein Taxi.", "en": "We are taking a taxi." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "flugzeug",
@@ -60,7 +60,7 @@
 			"plural": "Flugzeuge",
 			"gloss": "aeroplane",
 			"example": { "de": "Das Flugzeug ist groß.", "en": "The aeroplane is big." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "strassenbahn",
@@ -70,7 +70,7 @@
 			"plural": "Straßenbahnen",
 			"gloss": "tram",
 			"example": { "de": "Die Straßenbahn fährt zum Markt.", "en": "The tram goes to the market." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schiff",
@@ -80,7 +80,7 @@
 			"plural": "Schiffe",
 			"gloss": "ship",
 			"example": { "de": "Das Schiff ist sehr groß.", "en": "The ship is very big." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "motorrad",
@@ -90,7 +90,7 @@
 			"plural": "Motorräder",
 			"gloss": "motorbike",
 			"example": { "de": "Das Motorrad ist laut.", "en": "The motorbike is loud." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "haltestelle",
@@ -100,7 +100,7 @@
 			"plural": "Haltestellen",
 			"gloss": "stop (bus, tram)",
 			"example": { "de": "Die Haltestelle ist hier.", "en": "The bus stop is here." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

@@ -10,7 +10,7 @@
 			"plural": "Städte",
 			"gloss": "city",
 			"example": { "de": "Berlin ist eine große Stadt.", "en": "Berlin is a big city." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "haus",
@@ -20,7 +20,7 @@
 			"plural": "Häuser",
 			"gloss": "house",
 			"example": { "de": "Das Haus ist alt.", "en": "The house is old." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "strasse",
@@ -30,7 +30,7 @@
 			"plural": "Straßen",
 			"gloss": "street",
 			"example": { "de": "Die Straße ist lang.", "en": "The street is long." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "park",
@@ -40,7 +40,7 @@
 			"plural": "Parks",
 			"gloss": "park",
 			"example": { "de": "Wir gehen in den Park.", "en": "We are going to the park." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kirche",
@@ -50,7 +50,7 @@
 			"plural": "Kirchen",
 			"gloss": "church",
 			"example": { "de": "Die Kirche ist sehr alt.", "en": "The church is very old." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "platz",
@@ -60,7 +60,7 @@
 			"plural": "Plätze",
 			"gloss": "square",
 			"example": { "de": "Der Platz ist groß.", "en": "The square is big." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bruecke",
@@ -70,7 +70,7 @@
 			"plural": "Brücken",
 			"gloss": "bridge",
 			"example": { "de": "Die Brücke ist lang.", "en": "The bridge is long." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "dorf",
@@ -80,7 +80,7 @@
 			"plural": "Dörfer",
 			"gloss": "village",
 			"example": { "de": "Mein Dorf ist klein.", "en": "My village is small." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kino",
@@ -90,7 +90,7 @@
 			"plural": "Kinos",
 			"gloss": "cinema",
 			"example": { "de": "Wir gehen heute ins Kino.", "en": "We are going to the cinema today." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "museum",
@@ -100,7 +100,7 @@
 			"plural": "Museen",
 			"gloss": "museum",
 			"example": { "de": "Das Museum ist interessant.", "en": "The museum is interesting." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

@@ -10,7 +10,7 @@
 			"plural": "Zimmer",
 			"gloss": "room",
 			"example": { "de": "Das Zimmer ist klein.", "en": "The room is small." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kueche",
@@ -20,7 +20,7 @@
 			"plural": "Küchen",
 			"gloss": "kitchen",
 			"example": { "de": "Ich bin in der Küche.", "en": "I am in the kitchen." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bad",
@@ -30,7 +30,7 @@
 			"plural": "Bäder",
 			"gloss": "bathroom",
 			"example": { "de": "Das Bad ist neu.", "en": "The bathroom is new." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schlafzimmer",
@@ -40,7 +40,7 @@
 			"plural": "Schlafzimmer",
 			"gloss": "bedroom",
 			"example": { "de": "Das Schlafzimmer ist ruhig.", "en": "The bedroom is quiet." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wohnzimmer",
@@ -50,7 +50,7 @@
 			"plural": "Wohnzimmer",
 			"gloss": "living room",
 			"example": { "de": "Wir sitzen im Wohnzimmer.", "en": "We are sitting in the living room." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "keller",
@@ -60,7 +60,7 @@
 			"plural": "Keller",
 			"gloss": "cellar",
 			"example": { "de": "Der Keller ist kalt.", "en": "The cellar is cold." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "garten",
@@ -70,7 +70,7 @@
 			"plural": "Gärten",
 			"gloss": "garden",
 			"example": { "de": "Der Garten ist groß.", "en": "The garden is big." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "balkon",
@@ -80,7 +80,7 @@
 			"plural": "Balkone",
 			"gloss": "balcony",
 			"example": { "de": "Ich esse auf dem Balkon.", "en": "I eat on the balcony." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "flur",
@@ -90,7 +90,7 @@
 			"plural": "Flure",
 			"gloss": "hallway",
 			"example": { "de": "Die Schuhe stehen im Flur.", "en": "The shoes are in the hallway." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wohnung",
@@ -100,7 +100,7 @@
 			"plural": "Wohnungen",
 			"gloss": "flat",
 			"example": { "de": "Meine Wohnung hat drei Zimmer.", "en": "My flat has three rooms." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
