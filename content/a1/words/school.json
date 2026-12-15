@@ -1,0 +1,114 @@
+{
+	"level": "A1",
+	"topic": "school",
+	"words": [
+		{
+			"id": "schule",
+			"lemma": "Schule",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Schulen",
+			"gloss": "school",
+			"example": {
+				"de": "Die Schule beginnt um acht Uhr.",
+				"en": "School starts at eight o'clock."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "schueler",
+			"lemma": "Schüler",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Schüler",
+			"gloss": "pupil",
+			"example": { "de": "Der Schüler hat ein Buch.", "en": "The pupil has a book." },
+			"reviewed": false
+		},
+		{
+			"id": "klasse",
+			"lemma": "Klasse",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Klassen",
+			"gloss": "class",
+			"example": { "de": "Meine Klasse ist nett.", "en": "My class is nice." },
+			"reviewed": false
+		},
+		{
+			"id": "buch",
+			"lemma": "Buch",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Bücher",
+			"gloss": "book",
+			"example": { "de": "Das Buch ist interessant.", "en": "The book is interesting." },
+			"reviewed": false
+		},
+		{
+			"id": "heft",
+			"lemma": "Heft",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Hefte",
+			"gloss": "exercise book",
+			"example": { "de": "Mein Heft ist blau.", "en": "My exercise book is blue." },
+			"reviewed": false
+		},
+		{
+			"id": "stift",
+			"lemma": "Stift",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Stifte",
+			"gloss": "pen",
+			"example": { "de": "Ich brauche einen Stift.", "en": "I need a pen." },
+			"reviewed": false
+		},
+		{
+			"id": "tafel",
+			"lemma": "Tafel",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Tafeln",
+			"gloss": "blackboard",
+			"example": {
+				"de": "Der Lehrer schreibt an die Tafel.",
+				"en": "The teacher writes on the blackboard."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "hausaufgabe",
+			"lemma": "Hausaufgabe",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Hausaufgaben",
+			"gloss": "homework task",
+			"example": { "de": "Die Hausaufgabe ist leicht.", "en": "The homework task is easy." },
+			"reviewed": false
+		},
+		{
+			"id": "pruefung",
+			"lemma": "Prüfung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Prüfungen",
+			"gloss": "exam",
+			"example": { "de": "Morgen habe ich eine Prüfung.", "en": "Tomorrow I have an exam." },
+			"reviewed": false
+		},
+		{
+			"id": "unterricht",
+			"lemma": "Unterricht",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "lessons",
+			"example": {
+				"de": "Der Unterricht beginnt um acht Uhr.",
+				"en": "Lessons begin at eight o'clock."
+			},
+			"reviewed": false
+		}
+	]
+}
