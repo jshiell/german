@@ -46,6 +46,15 @@
 			"translation": "The chair is next to the table.",
 			"accepted": ["neben"],
 			"reviewed": false
+		},
+		{
+			"id": "prepositions-place-dem",
+			"type": "choice",
+			"sentence": "Die Katze sitzt auf ___ Tisch. (the)",
+			"translation": "The cat is sitting on the table.",
+			"accepted": ["dem"],
+			"distractors": ["der", "den", "das"],
+			"reviewed": false
 		}
 	]
 }
