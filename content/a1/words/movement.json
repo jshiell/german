@@ -46,8 +46,8 @@
 			"id": "rennen",
 			"lemma": "rennen",
 			"pos": "verb",
-			"gloss": "to race / to dash",
-			"example": { "de": "Die Kinder rennen zum Bus.", "en": "The children dash to the bus." },
+			"gloss": "to run fast",
+			"example": { "de": "Die Kinder rennen zum Bus.", "en": "The children run to the bus." },
 			"reviewed": false
 		},
 		{

@@ -78,8 +78,8 @@
 			"pos": "noun",
 			"article": "die",
 			"plural": "Mützen",
-			"gloss": "cap",
-			"example": { "de": "Die Mütze ist blau.", "en": "The cap is blue." },
+			"gloss": "woolly hat",
+			"example": { "de": "Die Mütze ist blau.", "en": "The woolly hat is blue." },
 			"reviewed": false
 		},
 		{
@@ -98,8 +98,8 @@
 			"pos": "noun",
 			"article": "der",
 			"plural": "Pullover",
-			"gloss": "sweater",
-			"example": { "de": "Der Pullover ist grau.", "en": "The sweater is grey." },
+			"gloss": "jumper",
+			"example": { "de": "Der Pullover ist grau.", "en": "The jumper is grey." },
 			"reviewed": false
 		}
 	]

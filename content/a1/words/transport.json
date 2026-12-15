@@ -98,8 +98,8 @@
 			"pos": "noun",
 			"article": "die",
 			"plural": "Haltestellen",
-			"gloss": "stop",
-			"example": { "de": "Die Haltestelle ist hier.", "en": "The stop is here." },
+			"gloss": "stop (bus, tram)",
+			"example": { "de": "Die Haltestelle ist hier.", "en": "The bus stop is here." },
 			"reviewed": false
 		}
 	]

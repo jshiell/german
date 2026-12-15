@@ -84,8 +84,8 @@
 			"pos": "noun",
 			"article": "die",
 			"plural": "Hausaufgaben",
-			"gloss": "homework task",
-			"example": { "de": "Die Hausaufgabe ist leicht.", "en": "The homework task is easy." },
+			"gloss": "homework",
+			"example": { "de": "Ich mache meine Hausaufgabe.", "en": "I am doing my homework." },
 			"reviewed": false
 		},
 		{
