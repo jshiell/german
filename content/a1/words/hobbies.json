@@ -10,7 +10,7 @@
 			"plural": "Hobbys",
 			"gloss": "hobby",
 			"example": { "de": "Mein Hobby ist Musik.", "en": "My hobby is music." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "musik",
@@ -19,7 +19,7 @@
 			"article": "die",
 			"gloss": "music",
 			"example": { "de": "Ich höre gern Musik.", "en": "I like listening to music." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sport",
@@ -28,7 +28,7 @@
 			"article": "der",
 			"gloss": "sport",
 			"example": { "de": "Ich mache jeden Tag Sport.", "en": "I do sport every day." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fussball",
@@ -40,7 +40,7 @@
 				"de": "Mein Bruder spielt gern Fußball.",
 				"en": "My brother likes playing football."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "film",
@@ -50,7 +50,7 @@
 			"plural": "Filme",
 			"gloss": "film",
 			"example": { "de": "Der Film ist sehr gut.", "en": "The film is very good." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "spiel",
@@ -60,7 +60,7 @@
 			"plural": "Spiele",
 			"gloss": "game",
 			"example": { "de": "Das Spiel macht Spaß.", "en": "The game is fun." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "lesen",
@@ -68,7 +68,7 @@
 			"pos": "verb",
 			"gloss": "to read",
 			"example": { "de": "Wir lesen gern Bücher.", "en": "We like reading books." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "tanzen",
@@ -76,7 +76,7 @@
 			"pos": "verb",
 			"gloss": "to dance",
 			"example": { "de": "Wir tanzen am Samstag.", "en": "We dance on Saturday." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "singen",
@@ -84,7 +84,7 @@
 			"pos": "verb",
 			"gloss": "to sing",
 			"example": { "de": "Sie singen ein Lied.", "en": "They sing a song." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "malen",
@@ -92,7 +92,7 @@
 			"pos": "verb",
 			"gloss": "to paint",
 			"example": { "de": "Wir malen ein Bild.", "en": "We paint a picture." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

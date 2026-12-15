@@ -10,7 +10,7 @@
 			"plural": "Geschäfte",
 			"gloss": "shop",
 			"example": { "de": "Das Geschäft ist heute offen.", "en": "The shop is open today." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "supermarkt",
@@ -20,7 +20,7 @@
 			"plural": "Supermärkte",
 			"gloss": "supermarket",
 			"example": { "de": "Ich gehe in den Supermarkt.", "en": "I am going to the supermarket." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "markt",
@@ -33,7 +33,7 @@
 				"de": "Auf dem Markt gibt es frisches Obst.",
 				"en": "At the market there is fresh fruit."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "preis",
@@ -43,7 +43,7 @@
 			"plural": "Preise",
 			"gloss": "price",
 			"example": { "de": "Der Preis ist gut.", "en": "The price is good." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "geld",
@@ -52,7 +52,7 @@
 			"article": "das",
 			"gloss": "money",
 			"example": { "de": "Ich habe kein Geld.", "en": "I have no money." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kasse",
@@ -65,7 +65,7 @@
 				"de": "Die Kasse ist da hinten.",
 				"en": "The checkout is over there at the back."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "tuete",
@@ -75,7 +75,7 @@
 			"plural": "Tüten",
 			"gloss": "carrier bag",
 			"example": { "de": "Ich brauche eine Tüte.", "en": "I need a carrier bag." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kaufen",
@@ -83,7 +83,7 @@
 			"pos": "verb",
 			"gloss": "to buy",
 			"example": { "de": "Wir kaufen Obst.", "en": "We buy fruit." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kosten",
@@ -91,7 +91,7 @@
 			"pos": "verb",
 			"gloss": "to cost",
 			"example": { "de": "Was kosten die Äpfel?", "en": "How much do the apples cost?" },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bezahlen",
@@ -99,7 +99,7 @@
 			"pos": "verb",
 			"gloss": "to pay",
 			"example": { "de": "Wir bezahlen an der Kasse.", "en": "We pay at the checkout." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

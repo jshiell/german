@@ -8,7 +8,7 @@
 			"pos": "adverb",
 			"gloss": "today",
 			"example": { "de": "Heute habe ich frei.", "en": "Today I have the day off." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "morgen",
@@ -16,7 +16,7 @@
 			"pos": "adverb",
 			"gloss": "tomorrow",
 			"example": { "de": "Morgen gehe ich zur Arbeit.", "en": "Tomorrow I am going to work." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gestern",
@@ -24,7 +24,7 @@
 			"pos": "adverb",
 			"gloss": "yesterday",
 			"example": { "de": "Gestern war ich zu Hause.", "en": "Yesterday I was at home." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "jetzt",
@@ -32,7 +32,7 @@
 			"pos": "adverb",
 			"gloss": "now",
 			"example": { "de": "Ich esse jetzt.", "en": "I am eating now." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "immer",
@@ -40,7 +40,7 @@
 			"pos": "adverb",
 			"gloss": "always",
 			"example": { "de": "Er trinkt immer Tee.", "en": "He always drinks tea." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nie",
@@ -48,7 +48,7 @@
 			"pos": "adverb",
 			"gloss": "never",
 			"example": { "de": "Ich trinke nie Bier.", "en": "I never drink beer." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "oft",
@@ -56,7 +56,7 @@
 			"pos": "adverb",
 			"gloss": "often",
 			"example": { "de": "Wir gehen oft ins Kino.", "en": "We often go to the cinema." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "manchmal",
@@ -64,7 +64,7 @@
 			"pos": "adverb",
 			"gloss": "sometimes",
 			"example": { "de": "Manchmal lese ich abends.", "en": "Sometimes I read in the evening." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "spaet",
@@ -72,7 +72,7 @@
 			"pos": "adverb",
 			"gloss": "late",
 			"example": { "de": "Es ist schon spät.", "en": "It is already late." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "frueh",
@@ -80,7 +80,7 @@
 			"pos": "adverb",
 			"gloss": "early",
 			"example": { "de": "Ich stehe früh auf.", "en": "I get up early." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

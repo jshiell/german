@@ -9,7 +9,7 @@
 			"article": "das",
 			"gloss": "weather",
 			"example": { "de": "Das Wetter ist heute schön.", "en": "The weather is nice today." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sonne",
@@ -19,7 +19,7 @@
 			"plural": "Sonnen",
 			"gloss": "sun",
 			"example": { "de": "Die Sonne scheint.", "en": "The sun is shining." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "regen",
@@ -28,7 +28,7 @@
 			"article": "der",
 			"gloss": "rain",
 			"example": { "de": "Der Regen ist kalt.", "en": "The rain is cold." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wind",
@@ -38,7 +38,7 @@
 			"plural": "Winde",
 			"gloss": "wind",
 			"example": { "de": "Der Wind ist heute stark.", "en": "The wind is strong today." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schnee",
@@ -47,7 +47,7 @@
 			"article": "der",
 			"gloss": "snow",
 			"example": { "de": "Im Winter gibt es Schnee.", "en": "In winter there is snow." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wolke",
@@ -57,7 +57,7 @@
 			"plural": "Wolken",
 			"gloss": "cloud",
 			"example": { "de": "Da ist eine dunkle Wolke.", "en": "There is a dark cloud." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gewitter",
@@ -70,7 +70,7 @@
 				"de": "Heute Abend gibt es ein Gewitter.",
 				"en": "There will be a thunderstorm this evening."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fruehling",
@@ -80,7 +80,7 @@
 			"plural": "Frühlinge",
 			"gloss": "spring",
 			"example": { "de": "Im Frühling blühen die Blumen.", "en": "In spring the flowers bloom." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sommer",
@@ -90,7 +90,7 @@
 			"plural": "Sommer",
 			"gloss": "summer",
 			"example": { "de": "Im Sommer ist es heiß.", "en": "In summer it is hot." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "herbst",
@@ -100,7 +100,7 @@
 			"plural": "Herbste",
 			"gloss": "autumn",
 			"example": { "de": "Im Herbst regnet es oft.", "en": "In autumn it often rains." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "winter",
@@ -110,7 +110,7 @@
 			"plural": "Winter",
 			"gloss": "winter",
 			"example": { "de": "Der Winter ist kalt.", "en": "Winter is cold." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "regnen",
@@ -118,7 +118,7 @@
 			"pos": "verb",
 			"gloss": "to rain",
 			"example": { "de": "Morgen soll es regnen.", "en": "It is supposed to rain tomorrow." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

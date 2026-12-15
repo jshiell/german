@@ -10,7 +10,7 @@
 			"plural": "Restaurants",
 			"gloss": "restaurant",
 			"example": { "de": "Das Restaurant ist sehr gut.", "en": "The restaurant is very good." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "speisekarte",
@@ -20,7 +20,7 @@
 			"plural": "Speisekarten",
 			"gloss": "menu",
 			"example": { "de": "Die Speisekarte, bitte.", "en": "The menu, please." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kellner",
@@ -30,7 +30,7 @@
 			"plural": "Kellner",
 			"gloss": "waiter",
 			"example": { "de": "Der Kellner bringt das Essen.", "en": "The waiter brings the food." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "rechnung",
@@ -40,7 +40,7 @@
 			"plural": "Rechnungen",
 			"gloss": "bill",
 			"example": { "de": "Die Rechnung, bitte.", "en": "The bill, please." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bier",
@@ -50,7 +50,7 @@
 			"plural": "Biere",
 			"gloss": "beer",
 			"example": { "de": "Ich möchte ein Bier.", "en": "I would like a beer." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wein",
@@ -60,7 +60,7 @@
 			"plural": "Weine",
 			"gloss": "wine",
 			"example": { "de": "Der Wein ist rot.", "en": "The wine is red." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "saft",
@@ -70,7 +70,7 @@
 			"plural": "Säfte",
 			"gloss": "juice",
 			"example": { "de": "Ich trinke gern Saft.", "en": "I like drinking juice." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "tee",
@@ -80,7 +80,7 @@
 			"plural": "Tees",
 			"gloss": "tea",
 			"example": { "de": "Ich nehme einen Tee.", "en": "I will have a tea." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "getraenk",
@@ -90,7 +90,7 @@
 			"plural": "Getränke",
 			"gloss": "drink",
 			"example": { "de": "Möchten Sie ein Getränk?", "en": "Would you like a drink?" },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "glas",
@@ -100,7 +100,7 @@
 			"plural": "Gläser",
 			"gloss": "glass",
 			"example": { "de": "Ein Glas Wasser, bitte.", "en": "A glass of water, please." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "teller",
@@ -110,7 +110,7 @@
 			"plural": "Teller",
 			"gloss": "plate",
 			"example": { "de": "Der Teller ist leer.", "en": "The plate is empty." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "flasche",
@@ -120,7 +120,7 @@
 			"plural": "Flaschen",
 			"gloss": "bottle",
 			"example": { "de": "Eine Flasche Wein, bitte.", "en": "A bottle of wine, please." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
