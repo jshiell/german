@@ -8,7 +8,7 @@
 			"pos": "other",
 			"gloss": "Germany",
 			"example": { "de": "Ich wohne in Deutschland.", "en": "I live in Germany." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "oesterreich",
@@ -16,7 +16,7 @@
 			"pos": "other",
 			"gloss": "Austria",
 			"example": { "de": "Wien ist in Österreich.", "en": "Vienna is in Austria." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schweiz",
@@ -25,7 +25,7 @@
 			"article": "die",
 			"gloss": "Switzerland",
 			"example": { "de": "Die Schweiz ist schön.", "en": "Switzerland is beautiful." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "frankreich",
@@ -33,7 +33,7 @@
 			"pos": "other",
 			"gloss": "France",
 			"example": { "de": "Paris ist in Frankreich.", "en": "Paris is in France." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "spanien",
@@ -41,7 +41,7 @@
 			"pos": "other",
 			"gloss": "Spain",
 			"example": { "de": "Wir reisen nach Spanien.", "en": "We are travelling to Spain." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "italien",
@@ -49,7 +49,7 @@
 			"pos": "other",
 			"gloss": "Italy",
 			"example": { "de": "Rom ist in Italien.", "en": "Rome is in Italy." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "england",
@@ -57,7 +57,7 @@
 			"pos": "other",
 			"gloss": "England",
 			"example": { "de": "London ist in England.", "en": "London is in England." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "englisch",
@@ -65,7 +65,7 @@
 			"pos": "other",
 			"gloss": "English (language)",
 			"example": { "de": "Ich spreche Englisch.", "en": "I speak English." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "deutsch-sprache",
@@ -73,7 +73,7 @@
 			"pos": "other",
 			"gloss": "German (language)",
 			"example": { "de": "Ich lerne Deutsch.", "en": "I am learning German." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "franzoesisch",
@@ -81,7 +81,7 @@
 			"pos": "other",
 			"gloss": "French (language)",
 			"example": { "de": "Sie spricht Französisch.", "en": "She speaks French." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "spanisch",
@@ -89,7 +89,7 @@
 			"pos": "other",
 			"gloss": "Spanish (language)",
 			"example": { "de": "Er spricht Spanisch.", "en": "He speaks Spanish." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "italienisch",
@@ -97,7 +97,7 @@
 			"pos": "other",
 			"gloss": "Italian (language)",
 			"example": { "de": "Wir sprechen Italienisch.", "en": "We speak Italian." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

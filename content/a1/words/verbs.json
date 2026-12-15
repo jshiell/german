@@ -8,7 +8,7 @@
 			"pos": "verb",
 			"gloss": "to do / to make",
 			"example": { "de": "Wir machen eine Pause.", "en": "We are taking a break." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sagen",
@@ -16,7 +16,7 @@
 			"pos": "verb",
 			"gloss": "to say",
 			"example": { "de": "Wir sagen Danke.", "en": "We say thank you." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sehen",
@@ -24,7 +24,7 @@
 			"pos": "verb",
 			"gloss": "to see",
 			"example": { "de": "Wir sehen das Haus.", "en": "We see the house." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "hoeren",
@@ -32,7 +32,7 @@
 			"pos": "verb",
 			"gloss": "to hear / to listen to",
 			"example": { "de": "Wir hören Musik.", "en": "We are listening to music." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "lernen",
@@ -40,7 +40,7 @@
 			"pos": "verb",
 			"gloss": "to learn",
 			"example": { "de": "Wir lernen Deutsch.", "en": "We are learning German." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schreiben",
@@ -48,7 +48,7 @@
 			"pos": "verb",
 			"gloss": "to write",
 			"example": { "de": "Wir schreiben einen Brief.", "en": "We are writing a letter." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sprechen",
@@ -56,7 +56,7 @@
 			"pos": "verb",
 			"gloss": "to speak",
 			"example": { "de": "Wir sprechen Deutsch.", "en": "We speak German." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wohnen",
@@ -64,7 +64,7 @@
 			"pos": "verb",
 			"gloss": "to live (reside)",
 			"example": { "de": "Wir wohnen in Berlin.", "en": "We live in Berlin." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "heissen",
@@ -72,7 +72,7 @@
 			"pos": "verb",
 			"gloss": "to be called",
 			"example": { "de": "Wir heißen Müller.", "en": "Our name is Müller." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "brauchen",
@@ -80,7 +80,7 @@
 			"pos": "verb",
 			"gloss": "to need",
 			"example": { "de": "Wir brauchen Hilfe.", "en": "We need help." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wissen",
@@ -88,7 +88,7 @@
 			"pos": "verb",
 			"gloss": "to know (a fact)",
 			"example": { "de": "Wir wissen die Antwort.", "en": "We know the answer." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verstehen",
@@ -96,7 +96,7 @@
 			"pos": "verb",
 			"gloss": "to understand",
 			"example": { "de": "Wir verstehen das nicht.", "en": "We do not understand that." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

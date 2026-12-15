@@ -13,7 +13,7 @@
 				"de": "Meine Mutter ist im Krankenhaus.",
 				"en": "My mother is in hospital."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "apotheke",
@@ -26,7 +26,7 @@
 				"de": "Die Apotheke ist neben dem Bahnhof.",
 				"en": "The pharmacy is next to the station."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "medikament",
@@ -36,7 +36,7 @@
 			"plural": "Medikamente",
 			"gloss": "medicine",
 			"example": { "de": "Ich brauche ein Medikament.", "en": "I need some medicine." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "tablette",
@@ -46,7 +46,7 @@
 			"plural": "Tabletten",
 			"gloss": "tablet",
 			"example": { "de": "Ich nehme eine Tablette.", "en": "I take a tablet." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schmerz",
@@ -56,7 +56,7 @@
 			"plural": "Schmerzen",
 			"gloss": "pain",
 			"example": { "de": "Ich habe starke Schmerzen.", "en": "I am in a lot of pain." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fieber",
@@ -65,7 +65,7 @@
 			"article": "das",
 			"gloss": "fever",
 			"example": { "de": "Das Kind hat Fieber.", "en": "The child has a fever." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "husten",
@@ -74,7 +74,7 @@
 			"article": "der",
 			"gloss": "cough",
 			"example": { "de": "Ich habe Husten.", "en": "I have a cough." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "erkaeltung",
@@ -84,7 +84,7 @@
 			"plural": "Erkältungen",
 			"gloss": "cold (illness)",
 			"example": { "de": "Ich habe eine Erkältung.", "en": "I have a cold." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "krank",
@@ -92,7 +92,7 @@
 			"pos": "adjective",
 			"gloss": "ill",
 			"example": { "de": "Mein Vater ist krank.", "en": "My father is ill." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gesund",
@@ -100,7 +100,7 @@
 			"pos": "adjective",
 			"gloss": "healthy",
 			"example": { "de": "Obst ist gesund.", "en": "Fruit is healthy." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

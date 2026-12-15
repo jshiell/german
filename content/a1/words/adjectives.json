@@ -8,7 +8,7 @@
 			"pos": "adjective",
 			"gloss": "big",
 			"example": { "de": "Das Haus ist groß.", "en": "The house is big." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "klein",
@@ -16,7 +16,7 @@
 			"pos": "adjective",
 			"gloss": "small",
 			"example": { "de": "Die Katze ist klein.", "en": "The cat is small." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "alt",
@@ -24,7 +24,7 @@
 			"pos": "adjective",
 			"gloss": "old",
 			"example": { "de": "Mein Großvater ist alt.", "en": "My grandfather is old." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "jung",
@@ -32,7 +32,7 @@
 			"pos": "adjective",
 			"gloss": "young",
 			"example": { "de": "Meine Schwester ist noch jung.", "en": "My sister is still young." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "neu",
@@ -40,7 +40,7 @@
 			"pos": "adjective",
 			"gloss": "new",
 			"example": { "de": "Das Auto ist neu.", "en": "The car is new." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gut",
@@ -48,7 +48,7 @@
 			"pos": "adjective",
 			"gloss": "good",
 			"example": { "de": "Der Film ist gut.", "en": "The film is good." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schlecht",
@@ -56,7 +56,7 @@
 			"pos": "adjective",
 			"gloss": "bad",
 			"example": { "de": "Das Wetter ist schlecht.", "en": "The weather is bad." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schnell",
@@ -64,7 +64,7 @@
 			"pos": "adjective",
 			"gloss": "fast",
 			"example": { "de": "Der Zug ist schnell.", "en": "The train is fast." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "langsam",
@@ -72,7 +72,7 @@
 			"pos": "adjective",
 			"gloss": "slow",
 			"example": { "de": "Die Schnecke ist langsam.", "en": "The snail is slow." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schoen",
@@ -80,7 +80,7 @@
 			"pos": "adjective",
 			"gloss": "beautiful",
 			"example": { "de": "Die Stadt ist sehr schön.", "en": "The city is very beautiful." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "lang",
@@ -88,7 +88,7 @@
 			"pos": "adjective",
 			"gloss": "long",
 			"example": { "de": "Der Film ist lang.", "en": "The film is long." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kurz",
@@ -96,7 +96,7 @@
 			"pos": "adjective",
 			"gloss": "short",
 			"example": { "de": "Der Weg ist kurz.", "en": "The way is short." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

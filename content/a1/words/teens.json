@@ -11,7 +11,7 @@
 				"de": "Mein Bruder ist elf Jahre alt.",
 				"en": "My brother is eleven years old."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zwoelf",
@@ -19,7 +19,7 @@
 			"pos": "other",
 			"gloss": "twelve",
 			"example": { "de": "Es ist zwölf Uhr.", "en": "It is twelve o'clock." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "dreizehn",
@@ -27,7 +27,7 @@
 			"pos": "other",
 			"gloss": "thirteen",
 			"example": { "de": "Meine Tochter ist dreizehn.", "en": "My daughter is thirteen." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vierzehn",
@@ -38,7 +38,7 @@
 				"de": "Wir haben vierzehn Tage Urlaub.",
 				"en": "We have fourteen days of holiday."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fuenfzehn",
@@ -46,7 +46,7 @@
 			"pos": "other",
 			"gloss": "fifteen",
 			"example": { "de": "Das Buch kostet fünfzehn Euro.", "en": "The book costs fifteen euros." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sechzehn",
@@ -54,7 +54,7 @@
 			"pos": "other",
 			"gloss": "sixteen",
 			"example": { "de": "Mein Sohn ist sechzehn.", "en": "My son is sixteen." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "siebzehn",
@@ -62,7 +62,7 @@
 			"pos": "other",
 			"gloss": "seventeen",
 			"example": { "de": "Sie ist siebzehn Jahre alt.", "en": "She is seventeen years old." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "achtzehn",
@@ -70,7 +70,7 @@
 			"pos": "other",
 			"gloss": "eighteen",
 			"example": { "de": "Er ist achtzehn Jahre alt.", "en": "He is eighteen years old." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "neunzehn",
@@ -81,7 +81,7 @@
 				"de": "Der Bus kommt um neunzehn Uhr.",
 				"en": "The bus comes at 7 p.m. (19:00)."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zwanzig",
@@ -89,7 +89,7 @@
 			"pos": "other",
 			"gloss": "twenty",
 			"example": { "de": "Wir sind zwanzig Personen.", "en": "There are twenty of us." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

@@ -8,7 +8,7 @@
 			"pos": "other",
 			"gloss": "who",
 			"example": { "de": "Wer ist das?", "en": "Who is that?" },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "was",
@@ -16,7 +16,7 @@
 			"pos": "other",
 			"gloss": "what",
 			"example": { "de": "Was ist das?", "en": "What is that?" },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wo",
@@ -24,7 +24,7 @@
 			"pos": "other",
 			"gloss": "where",
 			"example": { "de": "Wo wohnst du?", "en": "Where do you live?" },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wann",
@@ -32,7 +32,7 @@
 			"pos": "other",
 			"gloss": "when",
 			"example": { "de": "Wann kommst du?", "en": "When are you coming?" },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "warum",
@@ -40,7 +40,7 @@
 			"pos": "other",
 			"gloss": "why",
 			"example": { "de": "Warum bist du müde?", "en": "Why are you tired?" },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wie",
@@ -48,7 +48,7 @@
 			"pos": "other",
 			"gloss": "how",
 			"example": { "de": "Wie geht es dir?", "en": "How are you?" },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "woher",
@@ -56,7 +56,7 @@
 			"pos": "other",
 			"gloss": "where from",
 			"example": { "de": "Woher kommst du?", "en": "Where do you come from?" },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wohin",
@@ -64,7 +64,7 @@
 			"pos": "other",
 			"gloss": "where to",
 			"example": { "de": "Wohin gehst du?", "en": "Where are you going?" },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "welcher",
@@ -72,7 +72,7 @@
 			"pos": "other",
 			"gloss": "which",
 			"example": { "de": "Welcher Bus fährt zum Bahnhof?", "en": "Which bus goes to the station?" },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
