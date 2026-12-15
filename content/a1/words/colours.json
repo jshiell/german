@@ -1,0 +1,86 @@
+{
+	"level": "A1",
+	"topic": "colours",
+	"words": [
+		{
+			"id": "rot",
+			"lemma": "rot",
+			"pos": "adjective",
+			"gloss": "red",
+			"example": { "de": "Der Apfel ist rot.", "en": "The apple is red." },
+			"reviewed": false
+		},
+		{
+			"id": "blau",
+			"lemma": "blau",
+			"pos": "adjective",
+			"gloss": "blue",
+			"example": { "de": "Der Himmel ist blau.", "en": "The sky is blue." },
+			"reviewed": false
+		},
+		{
+			"id": "gelb",
+			"lemma": "gelb",
+			"pos": "adjective",
+			"gloss": "yellow",
+			"example": { "de": "Die Banane ist gelb.", "en": "The banana is yellow." },
+			"reviewed": false
+		},
+		{
+			"id": "gruen",
+			"lemma": "grün",
+			"pos": "adjective",
+			"gloss": "green",
+			"example": { "de": "Das Gras ist grün.", "en": "The grass is green." },
+			"reviewed": false
+		},
+		{
+			"id": "schwarz",
+			"lemma": "schwarz",
+			"pos": "adjective",
+			"gloss": "black",
+			"example": { "de": "Meine Katze ist schwarz.", "en": "My cat is black." },
+			"reviewed": false
+		},
+		{
+			"id": "weiss",
+			"lemma": "weiß",
+			"pos": "adjective",
+			"gloss": "white",
+			"example": { "de": "Der Schnee ist weiß.", "en": "The snow is white." },
+			"reviewed": false
+		},
+		{
+			"id": "grau",
+			"lemma": "grau",
+			"pos": "adjective",
+			"gloss": "grey",
+			"example": { "de": "Der Himmel ist heute grau.", "en": "The sky is grey today." },
+			"reviewed": false
+		},
+		{
+			"id": "braun",
+			"lemma": "braun",
+			"pos": "adjective",
+			"gloss": "brown",
+			"example": { "de": "Der Hund ist braun.", "en": "The dog is brown." },
+			"reviewed": false
+		},
+		{
+			"id": "orange",
+			"lemma": "orange",
+			"pos": "adjective",
+			"gloss": "orange",
+			"example": { "de": "Die Tasche ist orange.", "en": "The bag is orange." },
+			"reviewed": false
+		},
+		{
+			"id": "rosa",
+			"lemma": "rosa",
+			"pos": "adjective",
+			"gloss": "pink",
+			"example": { "de": "Das Kleid ist rosa.", "en": "The dress is pink." },
+			"reviewed": false
+		}
+	]
+}
