@@ -1,0 +1,102 @@
+{
+	"level": "A1",
+	"topic": "adjectives",
+	"words": [
+		{
+			"id": "gross",
+			"lemma": "groß",
+			"pos": "adjective",
+			"gloss": "big",
+			"example": { "de": "Das Haus ist groß.", "en": "The house is big." },
+			"reviewed": false
+		},
+		{
+			"id": "klein",
+			"lemma": "klein",
+			"pos": "adjective",
+			"gloss": "small",
+			"example": { "de": "Die Katze ist klein.", "en": "The cat is small." },
+			"reviewed": false
+		},
+		{
+			"id": "alt",
+			"lemma": "alt",
+			"pos": "adjective",
+			"gloss": "old",
+			"example": { "de": "Mein Großvater ist alt.", "en": "My grandfather is old." },
+			"reviewed": false
+		},
+		{
+			"id": "jung",
+			"lemma": "jung",
+			"pos": "adjective",
+			"gloss": "young",
+			"example": { "de": "Meine Schwester ist noch jung.", "en": "My sister is still young." },
+			"reviewed": false
+		},
+		{
+			"id": "neu",
+			"lemma": "neu",
+			"pos": "adjective",
+			"gloss": "new",
+			"example": { "de": "Das Auto ist neu.", "en": "The car is new." },
+			"reviewed": false
+		},
+		{
+			"id": "gut",
+			"lemma": "gut",
+			"pos": "adjective",
+			"gloss": "good",
+			"example": { "de": "Der Film ist gut.", "en": "The film is good." },
+			"reviewed": false
+		},
+		{
+			"id": "schlecht",
+			"lemma": "schlecht",
+			"pos": "adjective",
+			"gloss": "bad",
+			"example": { "de": "Das Wetter ist schlecht.", "en": "The weather is bad." },
+			"reviewed": false
+		},
+		{
+			"id": "schnell",
+			"lemma": "schnell",
+			"pos": "adjective",
+			"gloss": "fast",
+			"example": { "de": "Der Zug ist schnell.", "en": "The train is fast." },
+			"reviewed": false
+		},
+		{
+			"id": "langsam",
+			"lemma": "langsam",
+			"pos": "adjective",
+			"gloss": "slow",
+			"example": { "de": "Die Schnecke ist langsam.", "en": "The snail is slow." },
+			"reviewed": false
+		},
+		{
+			"id": "schoen",
+			"lemma": "schön",
+			"pos": "adjective",
+			"gloss": "beautiful",
+			"example": { "de": "Die Stadt ist sehr schön.", "en": "The city is very beautiful." },
+			"reviewed": false
+		},
+		{
+			"id": "lang",
+			"lemma": "lang",
+			"pos": "adjective",
+			"gloss": "long",
+			"example": { "de": "Der Film ist lang.", "en": "The film is long." },
+			"reviewed": false
+		},
+		{
+			"id": "kurz",
+			"lemma": "kurz",
+			"pos": "adjective",
+			"gloss": "short",
+			"example": { "de": "Der Weg ist kurz.", "en": "The way is short." },
+			"reviewed": false
+		}
+	]
+}

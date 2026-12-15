@@ -25,7 +25,8 @@
 				"restaurant",
 				"time",
 				"travel",
-				"health"
+				"health",
+				"adjectives"
 			],
 			"points": ["sein-present", "haben-present", "regular-verbs-present"]
 		}
