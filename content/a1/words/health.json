@@ -11,7 +11,7 @@
 			"gloss": "hospital",
 			"example": {
 				"de": "Meine Mutter ist im Krankenhaus.",
-				"en": "My mother is in the hospital."
+				"en": "My mother is in hospital."
 			},
 			"reviewed": false
 		},
@@ -35,7 +35,7 @@
 			"article": "das",
 			"plural": "Medikamente",
 			"gloss": "medicine",
-			"example": { "de": "Ich brauche ein Medikament.", "en": "I need a medicine." },
+			"example": { "de": "Ich brauche ein Medikament.", "en": "I need some medicine." },
 			"reviewed": false
 		},
 		{
