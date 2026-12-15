@@ -18,7 +18,8 @@
 				"town",
 				"transport",
 				"school",
-				"jobs"
+				"jobs",
+				"hobbies"
 			],
 			"points": ["sein-present", "haben-present", "regular-verbs-present"]
 		}

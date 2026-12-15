@@ -1,0 +1,98 @@
+{
+	"level": "A1",
+	"topic": "hobbies",
+	"words": [
+		{
+			"id": "hobby",
+			"lemma": "Hobby",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Hobbys",
+			"gloss": "hobby",
+			"example": { "de": "Mein Hobby ist Musik.", "en": "My hobby is music." },
+			"reviewed": false
+		},
+		{
+			"id": "musik",
+			"lemma": "Musik",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "music",
+			"example": { "de": "Ich höre gern Musik.", "en": "I like listening to music." },
+			"reviewed": false
+		},
+		{
+			"id": "sport",
+			"lemma": "Sport",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "sport",
+			"example": { "de": "Ich mache jeden Tag Sport.", "en": "I do sport every day." },
+			"reviewed": false
+		},
+		{
+			"id": "fussball",
+			"lemma": "Fußball",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "football",
+			"example": {
+				"de": "Mein Bruder spielt gern Fußball.",
+				"en": "My brother likes playing football."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "film",
+			"lemma": "Film",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Filme",
+			"gloss": "film",
+			"example": { "de": "Der Film ist sehr gut.", "en": "The film is very good." },
+			"reviewed": false
+		},
+		{
+			"id": "spiel",
+			"lemma": "Spiel",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Spiele",
+			"gloss": "game",
+			"example": { "de": "Das Spiel macht Spaß.", "en": "The game is fun." },
+			"reviewed": false
+		},
+		{
+			"id": "lesen",
+			"lemma": "lesen",
+			"pos": "verb",
+			"gloss": "to read",
+			"example": { "de": "Wir lesen gern Bücher.", "en": "We like reading books." },
+			"reviewed": false
+		},
+		{
+			"id": "tanzen",
+			"lemma": "tanzen",
+			"pos": "verb",
+			"gloss": "to dance",
+			"example": { "de": "Wir tanzen am Samstag.", "en": "We dance on Saturday." },
+			"reviewed": false
+		},
+		{
+			"id": "singen",
+			"lemma": "singen",
+			"pos": "verb",
+			"gloss": "to sing",
+			"example": { "de": "Sie singen ein Lied.", "en": "They sing a song." },
+			"reviewed": false
+		},
+		{
+			"id": "malen",
+			"lemma": "malen",
+			"pos": "verb",
+			"gloss": "to paint",
+			"example": { "de": "Wir malen ein Bild.", "en": "We paint a picture." },
+			"reviewed": false
+		}
+	]
+}
