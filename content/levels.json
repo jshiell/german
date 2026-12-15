@@ -27,7 +27,8 @@
 				"travel",
 				"health",
 				"adjectives",
-				"verbs"
+				"verbs",
+				"movement"
 			],
 			"points": ["sein-present", "haben-present", "regular-verbs-present"]
 		}

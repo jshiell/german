@@ -1,0 +1,86 @@
+{
+	"level": "A1",
+	"topic": "movement",
+	"words": [
+		{
+			"id": "gehen",
+			"lemma": "gehen",
+			"pos": "verb",
+			"gloss": "to go (on foot)",
+			"example": { "de": "Wir gehen zur Schule.", "en": "We are going to school." },
+			"reviewed": false
+		},
+		{
+			"id": "fahren",
+			"lemma": "fahren",
+			"pos": "verb",
+			"gloss": "to go (by vehicle)",
+			"example": { "de": "Wir fahren nach Hamburg.", "en": "We are going to Hamburg." },
+			"reviewed": false
+		},
+		{
+			"id": "kommen",
+			"lemma": "kommen",
+			"pos": "verb",
+			"gloss": "to come",
+			"example": { "de": "Wir kommen aus Berlin.", "en": "We come from Berlin." },
+			"reviewed": false
+		},
+		{
+			"id": "fliegen",
+			"lemma": "fliegen",
+			"pos": "verb",
+			"gloss": "to fly",
+			"example": { "de": "Wir fliegen nach Wien.", "en": "We are flying to Vienna." },
+			"reviewed": false
+		},
+		{
+			"id": "laufen",
+			"lemma": "laufen",
+			"pos": "verb",
+			"gloss": "to walk / to run",
+			"example": { "de": "Wir laufen durch den Park.", "en": "We are walking through the park." },
+			"reviewed": false
+		},
+		{
+			"id": "rennen",
+			"lemma": "rennen",
+			"pos": "verb",
+			"gloss": "to race / to dash",
+			"example": { "de": "Die Kinder rennen zum Bus.", "en": "The children dash to the bus." },
+			"reviewed": false
+		},
+		{
+			"id": "reisen",
+			"lemma": "reisen",
+			"pos": "verb",
+			"gloss": "to travel",
+			"example": { "de": "Wir reisen gern.", "en": "We like to travel." },
+			"reviewed": false
+		},
+		{
+			"id": "ankommen",
+			"lemma": "ankommen",
+			"pos": "verb",
+			"gloss": "to arrive",
+			"example": { "de": "Wir kommen um acht Uhr an.", "en": "We arrive at eight o'clock." },
+			"reviewed": false
+		},
+		{
+			"id": "abfahren",
+			"lemma": "abfahren",
+			"pos": "verb",
+			"gloss": "to depart",
+			"example": { "de": "Wir fahren um neun Uhr ab.", "en": "We depart at nine o'clock." },
+			"reviewed": false
+		},
+		{
+			"id": "zurueckkommen",
+			"lemma": "zurückkommen",
+			"pos": "verb",
+			"gloss": "to come back",
+			"example": { "de": "Wir kommen morgen zurück.", "en": "We are coming back tomorrow." },
+			"reviewed": false
+		}
+	]
+}
