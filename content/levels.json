@@ -15,7 +15,8 @@
 				"months",
 				"rooms",
 				"furniture",
-				"town"
+				"town",
+				"transport"
 			],
 			"points": ["sein-present", "haben-present", "regular-verbs-present"]
 		}

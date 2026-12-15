@@ -1,0 +1,106 @@
+{
+	"level": "A1",
+	"topic": "transport",
+	"words": [
+		{
+			"id": "auto",
+			"lemma": "Auto",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Autos",
+			"gloss": "car",
+			"example": { "de": "Das Auto ist rot.", "en": "The car is red." },
+			"reviewed": false
+		},
+		{
+			"id": "bus",
+			"lemma": "Bus",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Busse",
+			"gloss": "bus",
+			"example": { "de": "Der Bus kommt gleich.", "en": "The bus is coming soon." },
+			"reviewed": false
+		},
+		{
+			"id": "zug",
+			"lemma": "Zug",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Züge",
+			"gloss": "train",
+			"example": { "de": "Der Zug ist schnell.", "en": "The train is fast." },
+			"reviewed": false
+		},
+		{
+			"id": "fahrrad",
+			"lemma": "Fahrrad",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Fahrräder",
+			"gloss": "bicycle",
+			"example": { "de": "Ich habe ein Fahrrad.", "en": "I have a bicycle." },
+			"reviewed": false
+		},
+		{
+			"id": "taxi",
+			"lemma": "Taxi",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Taxis",
+			"gloss": "taxi",
+			"example": { "de": "Wir nehmen ein Taxi.", "en": "We are taking a taxi." },
+			"reviewed": false
+		},
+		{
+			"id": "flugzeug",
+			"lemma": "Flugzeug",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Flugzeuge",
+			"gloss": "aeroplane",
+			"example": { "de": "Das Flugzeug ist groß.", "en": "The aeroplane is big." },
+			"reviewed": false
+		},
+		{
+			"id": "strassenbahn",
+			"lemma": "Straßenbahn",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Straßenbahnen",
+			"gloss": "tram",
+			"example": { "de": "Die Straßenbahn fährt zum Markt.", "en": "The tram goes to the market." },
+			"reviewed": false
+		},
+		{
+			"id": "schiff",
+			"lemma": "Schiff",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Schiffe",
+			"gloss": "ship",
+			"example": { "de": "Das Schiff ist sehr groß.", "en": "The ship is very big." },
+			"reviewed": false
+		},
+		{
+			"id": "motorrad",
+			"lemma": "Motorrad",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Motorräder",
+			"gloss": "motorbike",
+			"example": { "de": "Das Motorrad ist laut.", "en": "The motorbike is loud." },
+			"reviewed": false
+		},
+		{
+			"id": "haltestelle",
+			"lemma": "Haltestelle",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Haltestellen",
+			"gloss": "stop",
+			"example": { "de": "Die Haltestelle ist hier.", "en": "The stop is here." },
+			"reviewed": false
+		}
+	]
+}
