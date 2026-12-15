@@ -199,6 +199,17 @@ describe('content order', () => {
 		expect(errors[0]).toMatchObject({ file: 'levels.json', path: errorPath });
 	});
 
+	it('rejects a name listed twice and keeps the deck once', () => {
+		const { errors, content } = validateContent([
+			deckFile('food'),
+			levels({ A1: { decks: ['food', 'food'] } })
+		]);
+
+		expect(errors).toHaveLength(1);
+		expect(errors[0]).toMatchObject({ file: 'levels.json', path: 'order.A1.decks.1' });
+		expect(content.decks).toHaveLength(1);
+	});
+
 	it('does not report a listed deck that already has its own error', () => {
 		const broken = { ...deckFile('food'), data: { ...food, topic: 'food', level: 'Z9' } };
 

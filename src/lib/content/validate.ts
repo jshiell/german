@@ -59,7 +59,7 @@ export function validateContent(files: ContentFile[]): {
 		else content.grammar.push(file.point);
 	}
 
-	errors.push(...unknownOrderNames(order, new Set(files.map((file) => file.path))));
+	errors.push(...orderErrors(order, new Set(files.map((file) => file.path))));
 
 	content.decks = sortedByOrder(
 		content.decks,
@@ -74,27 +74,32 @@ export function validateContent(files: ContentFile[]): {
 	return { errors, content };
 }
 
-/** A listed name needs an input file; checking inputs keeps a broken deck from erroring twice. */
-function unknownOrderNames(order: ContentOrder, inputPaths: Set<string>): ContentError[] {
+/**
+ * A listed name needs an input file (checking inputs keeps a broken deck from erroring twice)
+ * and may be listed only once.
+ */
+function orderErrors(order: ContentOrder, inputPaths: Set<string>): ContentError[] {
 	const kinds = [
 		{ key: 'decks', dir: 'words' },
 		{ key: 'points', dir: 'grammar' }
 	] as const;
 
 	return Object.entries(order).flatMap(([level, lists]) =>
-		kinds.flatMap(({ key, dir }) =>
-			(lists[key] ?? []).flatMap((name, i) =>
-				inputPaths.has(`${level.toLowerCase()}/${dir}/${name}.json`)
-					? []
-					: [
-							{
-								file: LEVELS_PATH,
-								path: `order.${level}.${key}.${i}`,
-								message: `no file for "${name}"`
-							}
-						]
-			)
-		)
+		kinds.flatMap(({ key, dir }) => {
+			const names = lists[key] ?? [];
+			const error = (i: number, message: string) => ({
+				file: LEVELS_PATH,
+				path: `order.${level}.${key}.${i}`,
+				message
+			});
+
+			return names.flatMap((name, i) => {
+				if (names.indexOf(name) < i) return [error(i, `"${name}" is listed twice`)];
+				if (!inputPaths.has(`${level.toLowerCase()}/${dir}/${name}.json`))
+					return [error(i, `no file for "${name}"`)];
+				return [];
+			});
+		})
 	);
 }
 
