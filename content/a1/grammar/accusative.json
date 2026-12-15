@@ -1,0 +1,51 @@
+{
+	"id": "accusative",
+	"level": "A1",
+	"title": "The accusative case",
+	"explanation": "The thing that receives the action (the direct object) is in the accusative. Only masculine nouns change: der becomes den, ein becomes einen, kein becomes keinen. Feminine, neuter and plural stay the same: die Frau, das Buch, eine Lampe.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "accusative-mann",
+			"type": "typed",
+			"sentence": "Ich sehe ___ Mann. (der)",
+			"translation": "I see the man.",
+			"accepted": ["den"],
+			"reviewed": false
+		},
+		{
+			"id": "accusative-hund",
+			"type": "choice",
+			"sentence": "Ich habe ___ Hund. (ein)",
+			"translation": "I have a dog.",
+			"accepted": ["einen"],
+			"distractors": ["ein", "eine", "einer"],
+			"reviewed": false
+		},
+		{
+			"id": "accusative-tisch",
+			"type": "typed",
+			"sentence": "Er kauft ___ Tisch. (ein)",
+			"translation": "He buys a table.",
+			"accepted": ["einen"],
+			"reviewed": false
+		},
+		{
+			"id": "accusative-frau",
+			"type": "choice",
+			"sentence": "Wir sehen ___ Frau. (die)",
+			"translation": "We see the woman.",
+			"accepted": ["die"],
+			"distractors": ["den", "der", "das"],
+			"reviewed": false
+		},
+		{
+			"id": "accusative-bruder",
+			"type": "typed",
+			"sentence": "Ich habe ___ Bruder. (kein)",
+			"translation": "I do not have a brother.",
+			"accepted": ["keinen"],
+			"reviewed": false
+		}
+	]
+}
