@@ -22,7 +22,8 @@
 				"hobbies",
 				"weather",
 				"shopping",
-				"restaurant"
+				"restaurant",
+				"time"
 			],
 			"points": ["sein-present", "haben-present", "regular-verbs-present"]
 		}

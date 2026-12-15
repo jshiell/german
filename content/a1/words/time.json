@@ -1,0 +1,86 @@
+{
+	"level": "A1",
+	"topic": "time",
+	"words": [
+		{
+			"id": "heute",
+			"lemma": "heute",
+			"pos": "adverb",
+			"gloss": "today",
+			"example": { "de": "Heute habe ich frei.", "en": "Today I have the day off." },
+			"reviewed": false
+		},
+		{
+			"id": "morgen",
+			"lemma": "morgen",
+			"pos": "adverb",
+			"gloss": "tomorrow",
+			"example": { "de": "Morgen gehe ich zur Arbeit.", "en": "Tomorrow I am going to work." },
+			"reviewed": false
+		},
+		{
+			"id": "gestern",
+			"lemma": "gestern",
+			"pos": "adverb",
+			"gloss": "yesterday",
+			"example": { "de": "Gestern war ich zu Hause.", "en": "Yesterday I was at home." },
+			"reviewed": false
+		},
+		{
+			"id": "jetzt",
+			"lemma": "jetzt",
+			"pos": "adverb",
+			"gloss": "now",
+			"example": { "de": "Ich esse jetzt.", "en": "I am eating now." },
+			"reviewed": false
+		},
+		{
+			"id": "immer",
+			"lemma": "immer",
+			"pos": "adverb",
+			"gloss": "always",
+			"example": { "de": "Er trinkt immer Tee.", "en": "He always drinks tea." },
+			"reviewed": false
+		},
+		{
+			"id": "nie",
+			"lemma": "nie",
+			"pos": "adverb",
+			"gloss": "never",
+			"example": { "de": "Ich trinke nie Bier.", "en": "I never drink beer." },
+			"reviewed": false
+		},
+		{
+			"id": "oft",
+			"lemma": "oft",
+			"pos": "adverb",
+			"gloss": "often",
+			"example": { "de": "Wir gehen oft ins Kino.", "en": "We often go to the cinema." },
+			"reviewed": false
+		},
+		{
+			"id": "manchmal",
+			"lemma": "manchmal",
+			"pos": "adverb",
+			"gloss": "sometimes",
+			"example": { "de": "Manchmal lese ich abends.", "en": "Sometimes I read in the evening." },
+			"reviewed": false
+		},
+		{
+			"id": "spaet",
+			"lemma": "spät",
+			"pos": "adverb",
+			"gloss": "late",
+			"example": { "de": "Es ist schon spät.", "en": "It is already late." },
+			"reviewed": false
+		},
+		{
+			"id": "frueh",
+			"lemma": "früh",
+			"pos": "adverb",
+			"gloss": "early",
+			"example": { "de": "Ich stehe früh auf.", "en": "I get up early." },
+			"reviewed": false
+		}
+	]
+}
