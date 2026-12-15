@@ -19,7 +19,8 @@
 				"transport",
 				"school",
 				"jobs",
-				"hobbies"
+				"hobbies",
+				"weather"
 			],
 			"points": ["sein-present", "haben-present", "regular-verbs-present"]
 		}

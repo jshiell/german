@@ -1,0 +1,124 @@
+{
+	"level": "A1",
+	"topic": "weather",
+	"words": [
+		{
+			"id": "wetter",
+			"lemma": "Wetter",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "weather",
+			"example": { "de": "Das Wetter ist heute schön.", "en": "The weather is nice today." },
+			"reviewed": false
+		},
+		{
+			"id": "sonne",
+			"lemma": "Sonne",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Sonnen",
+			"gloss": "sun",
+			"example": { "de": "Die Sonne scheint.", "en": "The sun is shining." },
+			"reviewed": false
+		},
+		{
+			"id": "regen",
+			"lemma": "Regen",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "rain",
+			"example": { "de": "Der Regen ist kalt.", "en": "The rain is cold." },
+			"reviewed": false
+		},
+		{
+			"id": "wind",
+			"lemma": "Wind",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Winde",
+			"gloss": "wind",
+			"example": { "de": "Der Wind ist heute stark.", "en": "The wind is strong today." },
+			"reviewed": false
+		},
+		{
+			"id": "schnee",
+			"lemma": "Schnee",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "snow",
+			"example": { "de": "Im Winter gibt es Schnee.", "en": "In winter there is snow." },
+			"reviewed": false
+		},
+		{
+			"id": "wolke",
+			"lemma": "Wolke",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Wolken",
+			"gloss": "cloud",
+			"example": { "de": "Da ist eine dunkle Wolke.", "en": "There is a dark cloud." },
+			"reviewed": false
+		},
+		{
+			"id": "gewitter",
+			"lemma": "Gewitter",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Gewitter",
+			"gloss": "thunderstorm",
+			"example": {
+				"de": "Heute Abend gibt es ein Gewitter.",
+				"en": "There is a thunderstorm this evening."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "fruehling",
+			"lemma": "Frühling",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Frühlinge",
+			"gloss": "spring",
+			"example": { "de": "Im Frühling blühen die Blumen.", "en": "In spring the flowers bloom." },
+			"reviewed": false
+		},
+		{
+			"id": "sommer",
+			"lemma": "Sommer",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Sommer",
+			"gloss": "summer",
+			"example": { "de": "Im Sommer ist es heiß.", "en": "In summer it is hot." },
+			"reviewed": false
+		},
+		{
+			"id": "herbst",
+			"lemma": "Herbst",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Herbste",
+			"gloss": "autumn",
+			"example": { "de": "Im Herbst regnet es oft.", "en": "In autumn it often rains." },
+			"reviewed": false
+		},
+		{
+			"id": "winter",
+			"lemma": "Winter",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Winter",
+			"gloss": "winter",
+			"example": { "de": "Der Winter ist kalt.", "en": "Winter is cold." },
+			"reviewed": false
+		},
+		{
+			"id": "regnen",
+			"lemma": "regnen",
+			"pos": "verb",
+			"gloss": "to rain",
+			"example": { "de": "Morgen soll es regnen.", "en": "It is supposed to rain tomorrow." },
+			"reviewed": false
+		}
+	]
+}
