@@ -290,6 +290,17 @@ describe('word files', () => {
 		expect(errors[0]?.message).toContain('words.0');
 	});
 
+	it('treats glosses differing in case or surrounding whitespace as the same', () => {
+		const twin = { ...food.words[0], id: 'brot-2', lemma: 'Laib', gloss: ' Bread ' };
+
+		const { errors } = validateContent([
+			{ path: 'a1/words/food.json', data: { ...food, words: [food.words[0], twin] } }
+		]);
+
+		expect(errors).toHaveLength(1);
+		expect(errors[0]).toMatchObject({ path: 'words.1.gloss' });
+	});
+
 	it('rejects a noun without an article', () => {
 		const noun = { ...food.words[0], article: undefined };
 

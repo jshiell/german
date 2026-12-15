@@ -34,9 +34,10 @@ export const WordFileSchema = z
 	.superRefine((deck, ctx) => {
 		const firstIndexByGloss = new Map<string, number>();
 		deck.words.forEach((word, i) => {
-			const first = firstIndexByGloss.get(word.gloss);
+			const key = word.gloss.trim().toLowerCase();
+			const first = firstIndexByGloss.get(key);
 			if (first === undefined) {
-				firstIndexByGloss.set(word.gloss, i);
+				firstIndexByGloss.set(key, i);
 				return;
 			}
 			ctx.addIssue({
