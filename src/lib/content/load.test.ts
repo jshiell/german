@@ -3,6 +3,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { afterEach, describe, expect, it } from 'vitest';
 import { loadContentDir } from '#lib/content/load.ts';
+import { contentFor } from '#lib/content/vite-plugin.ts';
 
 const goodDir = path.join(import.meta.dirname, 'fixtures', 'good');
 const tempDirs: string[] = [];
@@ -57,5 +58,38 @@ describe('loadContentDir', () => {
 		const dir = tempDir({ 'levels.json': '{ "released": [] }', 'a1/notes.md': '# notes' });
 
 		expect(loadContentDir(dir).errors).toEqual([]);
+	});
+});
+
+describe('content order in a build', () => {
+	function deck(topic: string, reviewed: boolean): string {
+		const word = {
+			id: `${topic}-word`,
+			lemma: 'Brot',
+			pos: 'noun',
+			article: 'das',
+			gloss: topic,
+			example: { de: 'Ich esse Brot.', en: 'I eat bread.' },
+			reviewed
+		};
+		return JSON.stringify({ level: 'A1', topic, words: [word] });
+	}
+
+	it('keeps the listed order of the reviewed decks', () => {
+		const dir = tempDir({
+			'a1/words/family.json': deck('family', true),
+			'a1/words/food.json': deck('food', true),
+			'a1/words/numbers.json': deck('numbers', false),
+			'levels.json': JSON.stringify({
+				released: [],
+				order: { A1: { decks: ['numbers', 'food', 'family'] } }
+			})
+		});
+
+		const loaded = loadContentDir(dir);
+		const built = contentFor('build', loaded);
+
+		expect(loaded.errors).toEqual([]);
+		expect(built.decks.map((d) => d.topic)).toEqual(['food', 'family']);
 	});
 });
