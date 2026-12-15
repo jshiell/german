@@ -59,6 +59,8 @@ export function validateContent(files: ContentFile[]): {
 		else content.grammar.push(file.point);
 	}
 
+	errors.push(...unknownOrderNames(order, new Set(files.map((file) => file.path))));
+
 	content.decks = sortedByOrder(
 		content.decks,
 		(deck) => order[deck.level]?.decks,
@@ -70,6 +72,30 @@ export function validateContent(files: ContentFile[]): {
 		(point) => point.id
 	);
 	return { errors, content };
+}
+
+/** A listed name needs an input file; checking inputs keeps a broken deck from erroring twice. */
+function unknownOrderNames(order: ContentOrder, inputPaths: Set<string>): ContentError[] {
+	const kinds = [
+		{ key: 'decks', dir: 'words' },
+		{ key: 'points', dir: 'grammar' }
+	] as const;
+
+	return Object.entries(order).flatMap(([level, lists]) =>
+		kinds.flatMap(({ key, dir }) =>
+			(lists[key] ?? []).flatMap((name, i) =>
+				inputPaths.has(`${level.toLowerCase()}/${dir}/${name}.json`)
+					? []
+					: [
+							{
+								file: LEVELS_PATH,
+								path: `order.${level}.${key}.${i}`,
+								message: `no file for "${name}"`
+							}
+						]
+			)
+		)
+	);
 }
 
 /** Stable: listed names first in list order, the rest keep their input order. */

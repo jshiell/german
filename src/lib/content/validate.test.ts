@@ -189,6 +189,39 @@ describe('content order', () => {
 	});
 
 	it.each([
+		['a deck', { A1: { decks: ['food', 'nope'] } }, 'order.A1.decks.1'],
+		['a point', { A1: { points: ['nope'] } }, 'order.A1.points.0'],
+		['a deck of another level', { A2: { decks: ['food'] } }, 'order.A2.decks.0']
+	])('rejects a listed name with no file: %s', (_name, order, errorPath) => {
+		const { errors } = validateContent([deckFile('food'), levels(order)]);
+
+		expect(errors).toHaveLength(1);
+		expect(errors[0]).toMatchObject({ file: 'levels.json', path: errorPath });
+	});
+
+	it('does not report a listed deck that already has its own error', () => {
+		const broken = { ...deckFile('food'), data: { ...food, topic: 'food', level: 'Z9' } };
+
+		const { errors } = validateContent([broken, levels({ A1: { decks: ['food'] } })]);
+
+		expect(errors).toHaveLength(1);
+		expect(errors[0]?.file).toBe('a1/words/food.json');
+	});
+
+	it('does not report a listed deck dropped for a duplicate id', () => {
+		const twin = deckFile('family');
+		twin.data.words[0] = { ...twin.data.words[0]!, id: 'food-word' };
+
+		const { errors } = validateContent([
+			...[deckFile('food'), twin],
+			levels({ A1: { decks: ['food', 'family'] } })
+		]);
+
+		expect(errors).toHaveLength(1);
+		expect(errors[0]?.file).toBe('a1/words/family.json');
+	});
+
+	it.each([
 		['an unknown level', { C1: { decks: [] } }, 'order'],
 		['an unknown key in a level', { A1: { words: [] } }, 'order.A1']
 	])('rejects %s', (_name, order, errorPath) => {
