@@ -283,6 +283,55 @@ async function expectInsideViewport(page: Page, targets: Locator) {
 	}
 }
 
+test.describe('secondary buttons, feedback and the session summary', () => {
+	const styleOf = (target: Locator, property: string) =>
+		target.evaluate((element, name) => getComputedStyle(element).getPropertyValue(name), property);
+
+	test('Suspend is styled apart from the primary buttons', async ({ page }) => {
+		await page.goto('/flashcards/a1-food/study');
+		const primary = await styleOf(page.getByRole('button', { name: 'Reveal' }), 'background-color');
+		const secondary = await styleOf(
+			page.getByRole('button', { name: 'Suspend' }),
+			'background-color'
+		);
+
+		expect(secondary).not.toBe(primary);
+	});
+
+	test('feedback has an accent edge', async ({ page }) => {
+		await page.goto('/flashcards/a1-food/gender');
+		await page.getByRole('button', { name: 'das', exact: true }).click();
+
+		const width = await styleOf(page.getByTestId('feedback'), 'border-left-width');
+		expect(parseFloat(width)).toBeGreaterThanOrEqual(3);
+	});
+
+	test('the finished session is a panel', async ({ page }) => {
+		await page.goto('/flashcards/a1-food/study');
+		for (let i = 0; i < 6; i++) {
+			await page.getByRole('button', { name: 'Reveal' }).click();
+			await page.getByRole('button', { name: 'Easy' }).click();
+		}
+		await expect(page.getByTestId('reviewed')).toHaveText('6 reviewed');
+
+		const width = await styleOf(page.getByTestId('reviewed').locator('..'), 'border-top-width');
+		expect(parseFloat(width)).toBeGreaterThanOrEqual(1);
+	});
+});
+
+test.describe('every control at 320px', () => {
+	test.use({ viewport: { width: 320, height: 800 } });
+
+	for (const [path, , loaded] of pages) {
+		test(`${path} keeps its controls inside the viewport`, async ({ page }) => {
+			await page.goto(path);
+			await expect(loaded(page)).toBeVisible();
+
+			await expectInsideViewport(page, page.locator('main a, main button, main input, main label'));
+		});
+	}
+});
+
 test.describe('colour scheme', () => {
 	const luminanceOfBody = (page: Page) =>
 		page.evaluate(() => {

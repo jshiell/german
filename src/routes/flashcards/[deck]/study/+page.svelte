@@ -158,7 +158,7 @@
 	<p id="card-front" class="prompt" data-testid="front">{card.front}</p>
 	<div role="status">
 		{#if feedback}
-			<p data-testid="feedback">
+			<p class="feedback" data-testid="feedback">
 				{#if feedback.result.outcome === 'wrong'}
 					Wrong. Expected {feedback.result.expected}
 				{:else if feedback.result.outcome === 'accepted-with-note'}
@@ -212,7 +212,7 @@
 		</button>
 	{/if}
 	{#if !feedback}
-		<button type="button" onclick={suspend}>Suspend</button>
+		<button type="button" class="secondary" onclick={suspend}>Suspend</button>
 	{/if}
 	{#if typedAvailable(card) && !feedback && !revealed}
 		<label><input type="checkbox" bind:checked={typed} /> Typed</label>

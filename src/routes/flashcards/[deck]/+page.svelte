@@ -62,7 +62,7 @@
 		{#each suspended as card (card.key)}
 			<li>
 				{card.front}
-				<button type="button" onclick={() => unsuspend(card)}>Unsuspend</button>
+				<button type="button" class="secondary" onclick={() => unsuspend(card)}>Unsuspend</button>
 			</li>
 		{/each}
 	</ul>

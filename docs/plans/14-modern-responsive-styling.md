@@ -53,7 +53,6 @@ What step 1 and the review found:
 
 ## Deviations
 
-- `e2fa873` (cycle 2): no separate primary and secondary button look. Every button has the accent fill; the disabled style is present. Decided not to add one: nothing in the tests or the screens needs it.
-- `f65add3` (cycle 5): `SessionDone.svelte` and the feedback are not styled beyond the shared base rules, and progress only got `.muted`. Decision 11's `.card` shipped as `.prompt`, plus `.answer` and `.muted`, and `.grades` is reused for the grammar options and gender articles.
-- Decision 14 (cycles 1 and 5): the per-control "right edge within `clientWidth`" check exists only for the grade buttons and `e2e-sein` options at 320px. The other pages rely on the `scrollWidth` check.
+- `e2fa873` (cycle 2) and `f65add3` (cycle 5), resolved in the gap-closing commit after the audit: a `secondary` button class (Suspend, Unsuspend), a `feedback` class on the three feedback paragraphs and a `summary` panel around the `SessionDone` counts. Tests: `e2e/layout.spec.ts` (secondary background differs from primary; feedback border-left at least 3px; the summary has a border). One commit for the three, not one each. The `.card` to `.prompt` rename stays: Decision 11 is superseded, and `.grades` is reused for the grammar options and gender articles.
+- Decision 14: the same commit adds a 320px check that every link, button, input and label in `main` lies inside the viewport, over the whole page table. It was a guard (green before the styling).
 - Cycle 1: the 10× repeat and `npm run check` (no `declare module '*.css'` needed) were run but not written down in the commit message. Cycles 1 to 6 each passed their new specs 10× in a row.

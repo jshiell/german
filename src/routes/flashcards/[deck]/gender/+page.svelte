@@ -24,7 +24,7 @@
 	<p id="gender-lemma" class="prompt" data-testid="lemma">{prompt.lemma}</p>
 	<div role="status">
 		{#if result}
-			<p data-testid="feedback">
+			<p class="feedback" data-testid="feedback">
 				{result.outcome === 'correct' ? 'Correct' : `Wrong. Expected ${result.expected}`}
 			</p>
 		{/if}

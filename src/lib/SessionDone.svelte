@@ -20,11 +20,13 @@
 	{/if}
 {:else}
 	<h2>Session complete</h2>
-	<p data-testid="reviewed">{result.reviewed} reviewed</p>
-	<p data-testid="grade-counts">
-		Again {result.counts.again}, Hard {result.counts.hard}, Good {result.counts.good}, Easy {result
-			.counts.easy}
-	</p>
+	<div class="summary">
+		<p data-testid="reviewed">{result.reviewed} reviewed</p>
+		<p data-testid="grade-counts">
+			Again {result.counts.again}, Hard {result.counts.hard}, Good {result.counts.good}, Easy {result
+				.counts.easy}
+		</p>
+	</div>
 	{#if more}
 		<button type="button" use:focusOnMount disabled={more.pending} onclick={more.onclick}>
 			{more.label}

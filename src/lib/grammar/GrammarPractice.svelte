@@ -161,7 +161,7 @@
 {:else if entry && item}
 	<div role="status">
 		{#if feedback}
-			<p data-testid="feedback">
+			<p class="feedback" data-testid="feedback">
 				{#if feedback.result.outcome === 'wrong'}
 					Wrong. Expected {feedback.result.expected}
 				{:else if feedback.result.outcome === 'accepted-with-note'}
