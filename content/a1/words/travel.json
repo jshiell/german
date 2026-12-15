@@ -1,0 +1,111 @@
+{
+	"level": "A1",
+	"topic": "travel",
+	"words": [
+		{
+			"id": "reise",
+			"lemma": "Reise",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Reisen",
+			"gloss": "journey",
+			"example": { "de": "Die Reise ist lang.", "en": "The journey is long." },
+			"reviewed": false
+		},
+		{
+			"id": "urlaub",
+			"lemma": "Urlaub",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Urlaube",
+			"gloss": "holiday",
+			"example": {
+				"de": "Wir machen Urlaub in Italien.",
+				"en": "We are going on holiday in Italy."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "koffer",
+			"lemma": "Koffer",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Koffer",
+			"gloss": "suitcase",
+			"example": { "de": "Mein Koffer ist schwer.", "en": "My suitcase is heavy." },
+			"reviewed": false
+		},
+		{
+			"id": "gepaeck",
+			"lemma": "Gepäck",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "luggage",
+			"example": { "de": "Wo ist mein Gepäck?", "en": "Where is my luggage?" },
+			"reviewed": false
+		},
+		{
+			"id": "hotel",
+			"lemma": "Hotel",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Hotels",
+			"gloss": "hotel",
+			"example": { "de": "Das Hotel ist neu.", "en": "The hotel is new." },
+			"reviewed": false
+		},
+		{
+			"id": "reisepass",
+			"lemma": "Reisepass",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Reisepässe",
+			"gloss": "passport",
+			"example": { "de": "Hast du deinen Reisepass?", "en": "Do you have your passport?" },
+			"reviewed": false
+		},
+		{
+			"id": "ausflug",
+			"lemma": "Ausflug",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Ausflüge",
+			"gloss": "day trip",
+			"example": {
+				"de": "Wir machen am Sonntag einen Ausflug.",
+				"en": "We are going on a day trip on Sunday."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "strand",
+			"lemma": "Strand",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Strände",
+			"gloss": "beach",
+			"example": { "de": "Der Strand ist sehr schön.", "en": "The beach is very beautiful." },
+			"reviewed": false
+		},
+		{
+			"id": "meer",
+			"lemma": "Meer",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Meere",
+			"gloss": "sea",
+			"example": { "de": "Wir fahren ans Meer.", "en": "We are going to the sea." },
+			"reviewed": false
+		},
+		{
+			"id": "landkarte",
+			"lemma": "Landkarte",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Landkarten",
+			"gloss": "map",
+			"example": { "de": "Ich brauche eine Landkarte.", "en": "I need a map." },
+			"reviewed": false
+		}
+	]
+}

@@ -23,7 +23,8 @@
 				"weather",
 				"shopping",
 				"restaurant",
-				"time"
+				"time",
+				"travel"
 			],
 			"points": ["sein-present", "haben-present", "regular-verbs-present"]
 		}
