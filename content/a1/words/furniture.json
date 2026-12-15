@@ -1,0 +1,106 @@
+{
+	"level": "A1",
+	"topic": "furniture",
+	"words": [
+		{
+			"id": "tisch",
+			"lemma": "Tisch",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Tische",
+			"gloss": "table",
+			"example": { "de": "Der Tisch ist neu.", "en": "The table is new." },
+			"reviewed": false
+		},
+		{
+			"id": "stuhl",
+			"lemma": "Stuhl",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Stühle",
+			"gloss": "chair",
+			"example": { "de": "Der Stuhl ist bequem.", "en": "The chair is comfortable." },
+			"reviewed": false
+		},
+		{
+			"id": "bett",
+			"lemma": "Bett",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Betten",
+			"gloss": "bed",
+			"example": { "de": "Das Bett ist groß.", "en": "The bed is big." },
+			"reviewed": false
+		},
+		{
+			"id": "sofa",
+			"lemma": "Sofa",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Sofas",
+			"gloss": "sofa",
+			"example": { "de": "Das Sofa ist grün.", "en": "The sofa is green." },
+			"reviewed": false
+		},
+		{
+			"id": "schrank",
+			"lemma": "Schrank",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Schränke",
+			"gloss": "cupboard",
+			"example": { "de": "Die Teller sind im Schrank.", "en": "The plates are in the cupboard." },
+			"reviewed": false
+		},
+		{
+			"id": "regal",
+			"lemma": "Regal",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Regale",
+			"gloss": "shelf",
+			"example": { "de": "Die Bücher stehen im Regal.", "en": "The books are on the shelf." },
+			"reviewed": false
+		},
+		{
+			"id": "lampe",
+			"lemma": "Lampe",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Lampen",
+			"gloss": "lamp",
+			"example": { "de": "Die Lampe ist an.", "en": "The lamp is on." },
+			"reviewed": false
+		},
+		{
+			"id": "teppich",
+			"lemma": "Teppich",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Teppiche",
+			"gloss": "rug",
+			"example": { "de": "Der Teppich ist weich.", "en": "The rug is soft." },
+			"reviewed": false
+		},
+		{
+			"id": "fenster",
+			"lemma": "Fenster",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Fenster",
+			"gloss": "window",
+			"example": { "de": "Das Fenster ist offen.", "en": "The window is open." },
+			"reviewed": false
+		},
+		{
+			"id": "tuer",
+			"lemma": "Tür",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Türen",
+			"gloss": "door",
+			"example": { "de": "Die Tür ist zu.", "en": "The door is closed." },
+			"reviewed": false
+		}
+	]
+}

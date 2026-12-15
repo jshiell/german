@@ -13,7 +13,8 @@
 				"colours",
 				"days",
 				"months",
-				"rooms"
+				"rooms",
+				"furniture"
 			],
 			"points": ["sein-present", "haben-present", "regular-verbs-present"]
 		}
