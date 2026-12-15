@@ -77,5 +77,5 @@ Resolves sections 1 to 3 of `docs/a1-review.md` (language review of `content/a1/
 - Cycle 1 (`Capitalise gap-first answer options`, 0d96483): the new test did not type-check (`distractors` exists only on choice items), which `npm test` does not catch; the full gate found it after cycle 8. Fixed in the commit `Type the capital-rule test`, which also adds this note.
 - Cycle 3: the `prepositions-place-in` item's `translation` changed with its sentence, and so did the `modal-moechten-du` translation. Both are implied by the plan.
 - Open for the user at the plan 17 cycle 8 review: `hausaufgabe` (singular example vs the usual plural `Hausaufgaben`), and five of 12 body examples now read "tut weh".
-- Final results: `npm run verify` passes (GATE OK, 187 e2e, 353 unit); `content-report`: A1 words 40/300 reviewed, 15 points, items 15/76 reviewed, not released.
+- Final results: `npm run verify` passes (GATE OK, 187 e2e, 353 unit); `content-report`: A1 words 40/300 reviewed, 15 points, items 15/76 reviewed, not released. Superseded by plan 17 cycle 9: all reviewed and released.
 
