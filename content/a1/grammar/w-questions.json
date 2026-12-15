@@ -10,8 +10,8 @@
 			"type": "choice",
 			"sentence": "___ wohnst du? Ich wohne in Berlin.",
 			"translation": "Where do you live? I live in Berlin.",
-			"accepted": ["wo"],
-			"distractors": ["wer", "wann", "warum", "wohin"],
+			"accepted": ["Wo"],
+			"distractors": ["Wer", "Wann", "Warum", "Wohin"],
 			"reviewed": false
 		},
 		{
@@ -19,7 +19,7 @@
 			"type": "typed",
 			"sentence": "___ heißt du? Ich heiße Anna.",
 			"translation": "What is your name? My name is Anna.",
-			"accepted": ["wie", "Wie"],
+			"accepted": ["Wie"],
 			"reviewed": false
 		},
 		{
@@ -27,7 +27,7 @@
 			"type": "typed",
 			"sentence": "___ kommst du? Ich komme aus Spanien.",
 			"translation": "Where are you from? I come from Spain.",
-			"accepted": ["woher", "Woher"],
+			"accepted": ["Woher"],
 			"reviewed": false
 		},
 		{
@@ -35,8 +35,8 @@
 			"type": "choice",
 			"sentence": "___ gehst du? Ich gehe nach Hause.",
 			"translation": "Where are you going? I am going home.",
-			"accepted": ["wohin"],
-			"distractors": ["woher", "wo", "wann"],
+			"accepted": ["Wohin"],
+			"distractors": ["Woher", "Wo", "Wann"],
 			"reviewed": false
 		},
 		{
@@ -44,7 +44,7 @@
 			"type": "typed",
 			"sentence": "___ isst du? Ich esse einen Apfel.",
 			"translation": "What are you eating? I am eating an apple.",
-			"accepted": ["was", "Was"],
+			"accepted": ["Was"],
 			"reviewed": false
 		}
 	]

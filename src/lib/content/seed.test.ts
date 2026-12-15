@@ -23,6 +23,19 @@ describe('seed content', () => {
 		expect([...points].sort()).toEqual([...(listed.points ?? [])].sort());
 	});
 
+	it('capitalises every answer option of a gap that starts the sentence', () => {
+		const offenders = content.grammar
+			.filter((p) => p.level === 'A1')
+			.flatMap((p) => p.items)
+			.filter((item) => item.sentence.startsWith('___'))
+			.filter((item) =>
+				[...item.accepted, ...(item.distractors ?? [])].some((option) => !/^\p{Lu}/u.test(option))
+			)
+			.map((item) => item.id);
+
+		expect(offenders).toEqual([]);
+	});
+
 	it('has an A1 deck with a word and an A1 grammar point', () => {
 		expect(content.decks.some((d) => d.level === 'A1' && d.words.length > 0)).toBe(true);
 		expect(content.grammar.some((p) => p.level === 'A1' && p.items.length > 0)).toBe(true);

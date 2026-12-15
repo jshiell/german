@@ -10,7 +10,7 @@
 			"type": "typed",
 			"sentence": "___ Tisch ist neu. (the)",
 			"translation": "The table is new.",
-			"accepted": ["der", "Der"],
+			"accepted": ["Der"],
 			"reviewed": false
 		},
 		{
@@ -18,8 +18,8 @@
 			"type": "choice",
 			"sentence": "___ Lampe ist groß. (the)",
 			"translation": "The lamp is big.",
-			"accepted": ["die"],
-			"distractors": ["der", "das"],
+			"accepted": ["Die"],
+			"distractors": ["Der", "Das"],
 			"reviewed": false
 		},
 		{
@@ -27,7 +27,7 @@
 			"type": "typed",
 			"sentence": "___ Buch ist gut. (the)",
 			"translation": "The book is good.",
-			"accepted": ["das", "Das"],
+			"accepted": ["Das"],
 			"reviewed": false
 		},
 		{
@@ -35,8 +35,8 @@
 			"type": "choice",
 			"sentence": "___ Kinder spielen. (the)",
 			"translation": "The children are playing.",
-			"accepted": ["die"],
-			"distractors": ["der", "das"],
+			"accepted": ["Die"],
+			"distractors": ["Der", "Das"],
 			"reviewed": false
 		},
 		{
@@ -44,8 +44,8 @@
 			"type": "choice",
 			"sentence": "___ Hund ist klein. (the)",
 			"translation": "The dog is small.",
-			"accepted": ["der"],
-			"distractors": ["die", "das"],
+			"accepted": ["Der"],
+			"distractors": ["Die", "Das"],
 			"reviewed": false
 		}
 	]
