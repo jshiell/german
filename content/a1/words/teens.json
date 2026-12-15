@@ -1,0 +1,95 @@
+{
+	"level": "A1",
+	"topic": "teens",
+	"words": [
+		{
+			"id": "elf",
+			"lemma": "elf",
+			"pos": "other",
+			"gloss": "eleven",
+			"example": {
+				"de": "Mein Bruder ist elf Jahre alt.",
+				"en": "My brother is eleven years old."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zwoelf",
+			"lemma": "zwölf",
+			"pos": "other",
+			"gloss": "twelve",
+			"example": { "de": "Es ist zwölf Uhr.", "en": "It is twelve o'clock." },
+			"reviewed": false
+		},
+		{
+			"id": "dreizehn",
+			"lemma": "dreizehn",
+			"pos": "other",
+			"gloss": "thirteen",
+			"example": { "de": "Meine Tochter ist dreizehn.", "en": "My daughter is thirteen." },
+			"reviewed": false
+		},
+		{
+			"id": "vierzehn",
+			"lemma": "vierzehn",
+			"pos": "other",
+			"gloss": "fourteen",
+			"example": {
+				"de": "Wir haben vierzehn Tage Urlaub.",
+				"en": "We have fourteen days of holiday."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "fuenfzehn",
+			"lemma": "fünfzehn",
+			"pos": "other",
+			"gloss": "fifteen",
+			"example": { "de": "Das Buch kostet fünfzehn Euro.", "en": "The book costs fifteen euros." },
+			"reviewed": false
+		},
+		{
+			"id": "sechzehn",
+			"lemma": "sechzehn",
+			"pos": "other",
+			"gloss": "sixteen",
+			"example": { "de": "Mein Sohn ist sechzehn.", "en": "My son is sixteen." },
+			"reviewed": false
+		},
+		{
+			"id": "siebzehn",
+			"lemma": "siebzehn",
+			"pos": "other",
+			"gloss": "seventeen",
+			"example": { "de": "Sie ist siebzehn Jahre alt.", "en": "She is seventeen years old." },
+			"reviewed": false
+		},
+		{
+			"id": "achtzehn",
+			"lemma": "achtzehn",
+			"pos": "other",
+			"gloss": "eighteen",
+			"example": { "de": "Er ist achtzehn Jahre alt.", "en": "He is eighteen years old." },
+			"reviewed": false
+		},
+		{
+			"id": "neunzehn",
+			"lemma": "neunzehn",
+			"pos": "other",
+			"gloss": "nineteen",
+			"example": {
+				"de": "Der Bus kommt um neunzehn Uhr.",
+				"en": "The bus comes at nineteen hundred hours (7 p.m.)."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zwanzig",
+			"lemma": "zwanzig",
+			"pos": "other",
+			"gloss": "twenty",
+			"example": { "de": "Wir sind zwanzig Personen.", "en": "There are twenty of us." },
+			"reviewed": false
+		}
+	]
+}

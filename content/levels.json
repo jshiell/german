@@ -30,7 +30,8 @@
 				"verbs",
 				"movement",
 				"questions",
-				"countries"
+				"countries",
+				"teens"
 			],
 			"points": ["sein-present", "haben-present", "regular-verbs-present"]
 		}
