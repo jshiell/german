@@ -225,6 +225,16 @@ describe('choice items', () => {
 		expect(errors[0]?.message).toContain('"ist"');
 	});
 
+	it.each([
+		['surrounding whitespace', ['ist', ' ist ']],
+		['composed against decomposed umlauts', ['grüßen', 'grüßen']]
+	])('rejects distractors that differ only by %s', (_name, distractors) => {
+		const { errors } = validateItem({ ...choiceItem, distractors });
+
+		expect(errors).toHaveLength(1);
+		expect(errors[0]).toMatchObject({ path: 'items.0.distractors' });
+	});
+
 	it('rejects distractors on a typed item', () => {
 		const { errors } = validateItem({ ...seinPoint.items[0], distractors: ['ist'] });
 

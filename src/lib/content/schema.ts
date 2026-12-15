@@ -56,14 +56,15 @@ export const GrammarItemSchema = z.discriminatedUnion('type', [
 		.superRefine((item, ctx) => {
 			const seen = new Set<string>();
 			for (const distractor of item.distractors) {
-				if (seen.has(distractor)) {
+				const key = distractor.trim().normalize('NFC');
+				if (seen.has(key)) {
 					ctx.addIssue({
 						code: 'custom',
 						path: ['distractors'],
 						message: `a distractor repeats "${distractor}"`
 					});
 				}
-				seen.add(distractor);
+				seen.add(key);
 			}
 		})
 ]);
