@@ -1,0 +1,106 @@
+{
+	"level": "A1",
+	"topic": "town",
+	"words": [
+		{
+			"id": "stadt",
+			"lemma": "Stadt",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Städte",
+			"gloss": "city",
+			"example": { "de": "Berlin ist eine große Stadt.", "en": "Berlin is a big city." },
+			"reviewed": false
+		},
+		{
+			"id": "haus",
+			"lemma": "Haus",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Häuser",
+			"gloss": "house",
+			"example": { "de": "Das Haus ist alt.", "en": "The house is old." },
+			"reviewed": false
+		},
+		{
+			"id": "strasse",
+			"lemma": "Straße",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Straßen",
+			"gloss": "street",
+			"example": { "de": "Die Straße ist lang.", "en": "The street is long." },
+			"reviewed": false
+		},
+		{
+			"id": "park",
+			"lemma": "Park",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Parks",
+			"gloss": "park",
+			"example": { "de": "Wir gehen in den Park.", "en": "We are going to the park." },
+			"reviewed": false
+		},
+		{
+			"id": "kirche",
+			"lemma": "Kirche",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Kirchen",
+			"gloss": "church",
+			"example": { "de": "Die Kirche ist sehr alt.", "en": "The church is very old." },
+			"reviewed": false
+		},
+		{
+			"id": "platz",
+			"lemma": "Platz",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Plätze",
+			"gloss": "square",
+			"example": { "de": "Der Platz ist groß.", "en": "The square is big." },
+			"reviewed": false
+		},
+		{
+			"id": "bruecke",
+			"lemma": "Brücke",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Brücken",
+			"gloss": "bridge",
+			"example": { "de": "Die Brücke ist lang.", "en": "The bridge is long." },
+			"reviewed": false
+		},
+		{
+			"id": "dorf",
+			"lemma": "Dorf",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Dörfer",
+			"gloss": "village",
+			"example": { "de": "Mein Dorf ist klein.", "en": "My village is small." },
+			"reviewed": false
+		},
+		{
+			"id": "kino",
+			"lemma": "Kino",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Kinos",
+			"gloss": "cinema",
+			"example": { "de": "Wir gehen heute ins Kino.", "en": "We are going to the cinema today." },
+			"reviewed": false
+		},
+		{
+			"id": "museum",
+			"lemma": "Museum",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Museen",
+			"gloss": "museum",
+			"example": { "de": "Das Museum ist interessant.", "en": "The museum is interesting." },
+			"reviewed": false
+		}
+	]
+}
