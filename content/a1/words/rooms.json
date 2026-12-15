@@ -1,0 +1,106 @@
+{
+	"level": "A1",
+	"topic": "rooms",
+	"words": [
+		{
+			"id": "zimmer",
+			"lemma": "Zimmer",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Zimmer",
+			"gloss": "room",
+			"example": { "de": "Das Zimmer ist klein.", "en": "The room is small." },
+			"reviewed": false
+		},
+		{
+			"id": "kueche",
+			"lemma": "Küche",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Küchen",
+			"gloss": "kitchen",
+			"example": { "de": "Ich bin in der Küche.", "en": "I am in the kitchen." },
+			"reviewed": false
+		},
+		{
+			"id": "bad",
+			"lemma": "Bad",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Bäder",
+			"gloss": "bathroom",
+			"example": { "de": "Das Bad ist neu.", "en": "The bathroom is new." },
+			"reviewed": false
+		},
+		{
+			"id": "schlafzimmer",
+			"lemma": "Schlafzimmer",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Schlafzimmer",
+			"gloss": "bedroom",
+			"example": { "de": "Das Schlafzimmer ist ruhig.", "en": "The bedroom is quiet." },
+			"reviewed": false
+		},
+		{
+			"id": "wohnzimmer",
+			"lemma": "Wohnzimmer",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Wohnzimmer",
+			"gloss": "living room",
+			"example": { "de": "Wir sitzen im Wohnzimmer.", "en": "We are sitting in the living room." },
+			"reviewed": false
+		},
+		{
+			"id": "keller",
+			"lemma": "Keller",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Keller",
+			"gloss": "cellar",
+			"example": { "de": "Der Keller ist kalt.", "en": "The cellar is cold." },
+			"reviewed": false
+		},
+		{
+			"id": "garten",
+			"lemma": "Garten",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Gärten",
+			"gloss": "garden",
+			"example": { "de": "Der Garten ist groß.", "en": "The garden is big." },
+			"reviewed": false
+		},
+		{
+			"id": "balkon",
+			"lemma": "Balkon",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Balkone",
+			"gloss": "balcony",
+			"example": { "de": "Ich esse auf dem Balkon.", "en": "I eat on the balcony." },
+			"reviewed": false
+		},
+		{
+			"id": "flur",
+			"lemma": "Flur",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Flure",
+			"gloss": "hallway",
+			"example": { "de": "Die Schuhe stehen im Flur.", "en": "The shoes are in the hallway." },
+			"reviewed": false
+		},
+		{
+			"id": "wohnung",
+			"lemma": "Wohnung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Wohnungen",
+			"gloss": "flat",
+			"example": { "de": "Meine Wohnung hat drei Zimmer.", "en": "My flat has three rooms." },
+			"reviewed": false
+		}
+	]
+}
