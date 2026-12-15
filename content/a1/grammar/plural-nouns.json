@@ -1,0 +1,51 @@
+{
+	"id": "plural-nouns",
+	"level": "A1",
+	"title": "Plural nouns",
+	"explanation": "German plurals follow several patterns, so learn the plural with each noun: Bruder → Brüder (umlaut), Baum → Bäume (umlaut + -e), Buch → Bücher (umlaut + -er), Kind → Kinder (-er), Frau → Frauen (-en). The plural article is always die.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "plural-nouns-bruder",
+			"type": "typed",
+			"sentence": "Ich habe zwei ___. (Bruder)",
+			"translation": "I have two brothers.",
+			"accepted": ["Brüder"],
+			"reviewed": false
+		},
+		{
+			"id": "plural-nouns-baum",
+			"type": "choice",
+			"sentence": "Im Garten sind drei ___. (Baum)",
+			"translation": "There are three trees in the garden.",
+			"accepted": ["Bäume"],
+			"distractors": ["Baums", "Baumen", "Bäumer"],
+			"reviewed": false
+		},
+		{
+			"id": "plural-nouns-buch",
+			"type": "typed",
+			"sentence": "Auf dem Tisch liegen vier ___. (Buch)",
+			"translation": "Four books are lying on the table.",
+			"accepted": ["Bücher"],
+			"reviewed": false
+		},
+		{
+			"id": "plural-nouns-kind",
+			"type": "choice",
+			"sentence": "Wir haben zwei ___. (Kind)",
+			"translation": "We have two children.",
+			"accepted": ["Kinder"],
+			"distractors": ["Kinde", "Kinds", "Kindern"],
+			"reviewed": false
+		},
+		{
+			"id": "plural-nouns-apfel",
+			"type": "typed",
+			"sentence": "Ich kaufe drei ___. (Apfel)",
+			"translation": "I buy three apples.",
+			"accepted": ["Äpfel"],
+			"reviewed": false
+		}
+	]
+}
