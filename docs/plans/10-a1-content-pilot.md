@@ -36,7 +36,7 @@ Implements the first batch of module 8 of `docs/plans/1-german-review-site.md`: 
 13. **Gap sentence rules.**
     - The learner sees no translation before answering, so a sentence must be unambiguous alone.
     - Never use `Sie` or `sie` as the subject of a gap sentence; use a name or a noun (`Anna ___`, `Die Kinder ___`) for the third person.
-    - A gap is never the first word, because marking is case-sensitive.
+    - A gap is never the first word, because a case-only difference is accepted with a note (plan 13), so a gap where case carries meaning would accept the wrong word.
     - A choice distractor is never correct German for the sentence as shown, never repeats `accepted[0]`, and is distinct from the other distractors.
 14. **Regular verbs** are limited to wohnen, machen, lernen, spielen, kaufen, kommen, gehen. No stems in -t/-d, -s/-ß/-z, or -eln/-ern.
 15. **The bracketed infinitive stays in the feedback** ("Ich wohne (wohnen) in Berlin."). Accepted.
