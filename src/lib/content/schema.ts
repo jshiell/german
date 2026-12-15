@@ -95,7 +95,17 @@ export const GrammarPointSchema = z.strictObject({
 	items: z.array(GrammarItemSchema).min(1)
 });
 
-export const LevelsFileSchema = z.strictObject({ released: z.array(LevelSchema) });
+const LevelOrderSchema = z.strictObject({
+	decks: z.array(id).optional(),
+	points: z.array(id).optional()
+});
+
+export const LevelsFileSchema = z.strictObject({
+	released: z.array(LevelSchema),
+	order: z.partialRecord(LevelSchema, LevelOrderSchema).optional()
+});
+
+export type ContentOrder = NonNullable<z.infer<typeof LevelsFileSchema>['order']>;
 
 export type Level = z.infer<typeof LevelSchema>;
 export type Word = z.infer<typeof WordSchema>;

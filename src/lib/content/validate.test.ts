@@ -148,6 +148,28 @@ describe('released levels', () => {
 	});
 });
 
+describe('content order', () => {
+	function deckFile(topic: string) {
+		const word = { ...food.words[0], id: `${topic}-word`, gloss: `${topic} gloss` };
+		return { path: `a1/words/${topic}.json`, data: { ...food, topic, words: [word] } };
+	}
+	const deckFiles = ['family', 'food', 'numbers'].map(deckFile);
+
+	function levels(order: unknown) {
+		return { path: 'levels.json', data: { released: [], order } };
+	}
+
+	it('puts listed decks first, in list order, and the rest in path order', () => {
+		const { errors, content } = validateContent([
+			...deckFiles,
+			levels({ A1: { decks: ['numbers', 'food'] } })
+		]);
+
+		expect(errors).toEqual([]);
+		expect(content.decks.map((deck) => deck.topic)).toEqual(['numbers', 'food', 'family']);
+	});
+});
+
 describe('file paths', () => {
 	it.each([
 		['a directory that disagrees with the level', 'a2/words/food.json', food, 'level'],

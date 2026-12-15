@@ -1,4 +1,11 @@
-import type { Content, ContentError, Deck, GrammarPoint, Level } from '#lib/content/schema.ts';
+import type {
+	Content,
+	ContentError,
+	ContentOrder,
+	Deck,
+	GrammarPoint,
+	Level
+} from '#lib/content/schema.ts';
 import { GrammarPointSchema, LevelsFileSchema, WordFileSchema } from '#lib/content/schema.ts';
 
 export type ContentFile = { path: string; data: unknown };
@@ -14,12 +21,15 @@ export function validateContent(files: ContentFile[]): {
 	const errors: ContentError[] = [];
 	const parsedFiles: ParsedFile[] = [];
 	const released: Level[] = [];
+	let order: ContentOrder = {};
 
 	for (const file of files) {
 		if (file.path === LEVELS_PATH) {
 			const parsed = LevelsFileSchema.safeParse(file.data);
-			if (parsed.success) released.push(...parsed.data.released);
-			else errors.push(...toContentErrors(file.path, parsed.error.issues));
+			if (parsed.success) {
+				released.push(...parsed.data.released);
+				order = parsed.data.order ?? {};
+			} else errors.push(...toContentErrors(file.path, parsed.error.issues));
 			continue;
 		}
 		const parsed = parseFile(file);
@@ -49,7 +59,25 @@ export function validateContent(files: ContentFile[]): {
 		else content.grammar.push(file.point);
 	}
 
+	content.decks = sortedByOrder(
+		content.decks,
+		(deck) => order[deck.level]?.decks,
+		(d) => d.topic
+	);
 	return { errors, content };
+}
+
+/** Stable: listed names first in list order, the rest keep their input order. */
+function sortedByOrder<T extends { level: Level }>(
+	items: T[],
+	listFor: (item: T) => string[] | undefined,
+	nameOf: (item: T) => string
+): T[] {
+	const rank = (item: T) => {
+		const position = listFor(item)?.indexOf(nameOf(item)) ?? -1;
+		return position === -1 ? Infinity : position;
+	};
+	return [...items].sort((a, b) => (rank(a) === rank(b) ? 0 : rank(a) < rank(b) ? -1 : 1));
 }
 
 function levelOf(file: ParsedFile): Level {
