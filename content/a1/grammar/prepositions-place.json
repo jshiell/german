@@ -1,0 +1,51 @@
+{
+	"id": "prepositions-place",
+	"level": "A1",
+	"title": "Prepositions of place",
+	"explanation": "To say where something is, use in (in), auf (on), an (at, on a wall), unter (under), neben (next to), vor (in front of) and hinter (behind). When it answers wo? they take the dative: auf dem Tisch, neben dem Haus, in der Stadt.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "prepositions-place-auf",
+			"type": "typed",
+			"sentence": "Das Buch liegt ___ dem Tisch. (on)",
+			"translation": "The book is lying on the table.",
+			"accepted": ["auf"],
+			"reviewed": false
+		},
+		{
+			"id": "prepositions-place-unter",
+			"type": "choice",
+			"sentence": "Die Katze ist ___ dem Tisch. (under)",
+			"translation": "The cat is under the table.",
+			"accepted": ["unter"],
+			"distractors": ["auf", "neben", "vor"],
+			"reviewed": false
+		},
+		{
+			"id": "prepositions-place-in",
+			"type": "typed",
+			"sentence": "Ich wohne ___ Berlin. (in)",
+			"translation": "I live in Berlin.",
+			"accepted": ["in"],
+			"reviewed": false
+		},
+		{
+			"id": "prepositions-place-vor",
+			"type": "choice",
+			"sentence": "Das Auto steht ___ dem Haus. (in front of)",
+			"translation": "The car is standing in front of the house.",
+			"accepted": ["vor"],
+			"distractors": ["hinter", "unter", "auf"],
+			"reviewed": false
+		},
+		{
+			"id": "prepositions-place-neben",
+			"type": "typed",
+			"sentence": "Der Stuhl steht ___ dem Tisch. (next to)",
+			"translation": "The chair is next to the table.",
+			"accepted": ["neben"],
+			"reviewed": false
+		}
+	]
+}
