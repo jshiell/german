@@ -9,7 +9,7 @@
 			"article": "der",
 			"gloss": "January",
 			"example": { "de": "Im Januar ist es kalt.", "en": "In January it is cold." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "februar",
@@ -18,7 +18,7 @@
 			"article": "der",
 			"gloss": "February",
 			"example": { "de": "Der Februar ist kurz.", "en": "February is short." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "maerz",
@@ -27,7 +27,7 @@
 			"article": "der",
 			"gloss": "March",
 			"example": { "de": "Im März beginnt der Frühling.", "en": "Spring begins in March." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "april",
@@ -36,7 +36,7 @@
 			"article": "der",
 			"gloss": "April",
 			"example": { "de": "Im April regnet es oft.", "en": "In April it often rains." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "mai",
@@ -45,7 +45,7 @@
 			"article": "der",
 			"gloss": "May",
 			"example": { "de": "Im Mai ist das Wetter schön.", "en": "In May the weather is nice." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "juni",
@@ -54,7 +54,7 @@
 			"article": "der",
 			"gloss": "June",
 			"example": { "de": "Im Juni haben wir Urlaub.", "en": "In June we are on holiday." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "juli",
@@ -63,7 +63,7 @@
 			"article": "der",
 			"gloss": "July",
 			"example": { "de": "Im Juli ist es heiß.", "en": "In July it is hot." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "august",
@@ -72,7 +72,7 @@
 			"article": "der",
 			"gloss": "August",
 			"example": { "de": "Im August fahren wir ans Meer.", "en": "In August we go to the sea." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "september",
@@ -81,7 +81,7 @@
 			"article": "der",
 			"gloss": "September",
 			"example": { "de": "Im September beginnt die Schule.", "en": "School starts in September." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "oktober",
@@ -90,7 +90,7 @@
 			"article": "der",
 			"gloss": "October",
 			"example": { "de": "Im Oktober ist es kühl.", "en": "In October it is cool." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "november",
@@ -99,7 +99,7 @@
 			"article": "der",
 			"gloss": "November",
 			"example": { "de": "Im November regnet es viel.", "en": "In November it rains a lot." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "dezember",
@@ -111,7 +111,7 @@
 				"de": "Im Dezember feiern wir Weihnachten.",
 				"en": "In December we celebrate Christmas."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

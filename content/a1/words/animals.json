@@ -13,7 +13,7 @@
 				"de": "Der Hund schläft im Garten.",
 				"en": "The dog is sleeping in the garden."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "katze",
@@ -26,7 +26,7 @@
 				"de": "Die Katze sitzt auf dem Stuhl.",
 				"en": "The cat is sitting on the chair."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vogel",
@@ -36,7 +36,7 @@
 			"plural": "Vögel",
 			"gloss": "bird",
 			"example": { "de": "Der Vogel singt am Morgen.", "en": "The bird sings in the morning." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "pferd",
@@ -46,7 +46,7 @@
 			"plural": "Pferde",
 			"gloss": "horse",
 			"example": { "de": "Das Pferd ist sehr groß.", "en": "The horse is very big." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kuh",
@@ -56,7 +56,7 @@
 			"plural": "Kühe",
 			"gloss": "cow",
 			"example": { "de": "Die Kuh gibt Milch.", "en": "The cow gives milk." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fisch",
@@ -66,7 +66,7 @@
 			"plural": "Fische",
 			"gloss": "fish",
 			"example": { "de": "Der Fisch schwimmt im Wasser.", "en": "The fish swims in the water." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "maus",
@@ -76,7 +76,7 @@
 			"plural": "Mäuse",
 			"gloss": "mouse",
 			"example": { "de": "Die Maus ist klein.", "en": "The mouse is small." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schwein",
@@ -89,7 +89,7 @@
 				"de": "Das Schwein lebt auf dem Bauernhof.",
 				"en": "The pig lives on the farm."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "hase",
@@ -99,7 +99,7 @@
 			"plural": "Hasen",
 			"gloss": "hare",
 			"example": { "de": "Der Hase läuft schnell.", "en": "The hare runs fast." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "baer",
@@ -109,7 +109,7 @@
 			"plural": "Bären",
 			"gloss": "bear",
 			"example": { "de": "Der Bär mag Honig.", "en": "The bear likes honey." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

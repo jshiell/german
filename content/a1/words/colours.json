@@ -8,7 +8,7 @@
 			"pos": "adjective",
 			"gloss": "red",
 			"example": { "de": "Der Apfel ist rot.", "en": "The apple is red." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "blau",
@@ -16,7 +16,7 @@
 			"pos": "adjective",
 			"gloss": "blue",
 			"example": { "de": "Der Himmel ist blau.", "en": "The sky is blue." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gelb",
@@ -24,7 +24,7 @@
 			"pos": "adjective",
 			"gloss": "yellow",
 			"example": { "de": "Die Banane ist gelb.", "en": "The banana is yellow." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gruen",
@@ -32,7 +32,7 @@
 			"pos": "adjective",
 			"gloss": "green",
 			"example": { "de": "Das Gras ist grün.", "en": "The grass is green." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schwarz",
@@ -40,7 +40,7 @@
 			"pos": "adjective",
 			"gloss": "black",
 			"example": { "de": "Meine Katze ist schwarz.", "en": "My cat is black." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "weiss",
@@ -48,7 +48,7 @@
 			"pos": "adjective",
 			"gloss": "white",
 			"example": { "de": "Der Schnee ist weiß.", "en": "The snow is white." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "grau",
@@ -56,7 +56,7 @@
 			"pos": "adjective",
 			"gloss": "grey",
 			"example": { "de": "Der Himmel ist heute grau.", "en": "The sky is grey today." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "braun",
@@ -64,7 +64,7 @@
 			"pos": "adjective",
 			"gloss": "brown",
 			"example": { "de": "Der Hund ist braun.", "en": "The dog is brown." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "orange",
@@ -72,7 +72,7 @@
 			"pos": "adjective",
 			"gloss": "orange",
 			"example": { "de": "Die Tasche ist orange.", "en": "The bag is orange." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "rosa",
@@ -80,7 +80,7 @@
 			"pos": "adjective",
 			"gloss": "pink",
 			"example": { "de": "Das Kleid ist rosa.", "en": "The dress is pink." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

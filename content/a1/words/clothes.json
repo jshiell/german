@@ -10,7 +10,7 @@
 			"plural": "Hosen",
 			"gloss": "trousers",
 			"example": { "de": "Die Hose ist zu klein.", "en": "The trousers are too small." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "hemd",
@@ -20,7 +20,7 @@
 			"plural": "Hemden",
 			"gloss": "shirt",
 			"example": { "de": "Er trägt ein weißes Hemd.", "en": "He is wearing a white shirt." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "jacke",
@@ -30,7 +30,7 @@
 			"plural": "Jacken",
 			"gloss": "jacket",
 			"example": { "de": "Die Jacke ist warm.", "en": "The jacket is warm." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schuh",
@@ -40,7 +40,7 @@
 			"plural": "Schuhe",
 			"gloss": "shoe",
 			"example": { "de": "Der Schuh ist neu.", "en": "The shoe is new." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kleid",
@@ -50,7 +50,7 @@
 			"plural": "Kleider",
 			"gloss": "dress",
 			"example": { "de": "Das Kleid ist schön.", "en": "The dress is beautiful." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "rock",
@@ -60,7 +60,7 @@
 			"plural": "Röcke",
 			"gloss": "skirt",
 			"example": { "de": "Sie trägt einen roten Rock.", "en": "She is wearing a red skirt." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "mantel",
@@ -70,7 +70,7 @@
 			"plural": "Mäntel",
 			"gloss": "coat",
 			"example": { "de": "Im Winter trage ich einen Mantel.", "en": "In winter I wear a coat." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "muetze",
@@ -80,7 +80,7 @@
 			"plural": "Mützen",
 			"gloss": "woolly hat",
 			"example": { "de": "Die Mütze ist blau.", "en": "The woolly hat is blue." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "socke",
@@ -90,7 +90,7 @@
 			"plural": "Socken",
 			"gloss": "sock",
 			"example": { "de": "Ich suche meine Socke.", "en": "I am looking for my sock." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "pullover",
@@ -100,7 +100,7 @@
 			"plural": "Pullover",
 			"gloss": "jumper",
 			"example": { "de": "Der Pullover ist grau.", "en": "The jumper is grey." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

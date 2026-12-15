@@ -10,7 +10,7 @@
 			"plural": "Köpfe",
 			"gloss": "head",
 			"example": { "de": "Mein Kopf tut weh.", "en": "My head hurts." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "auge",
@@ -20,7 +20,7 @@
 			"plural": "Augen",
 			"gloss": "eye",
 			"example": { "de": "Sie hat blaue Augen.", "en": "She has blue eyes." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ohr",
@@ -30,7 +30,7 @@
 			"plural": "Ohren",
 			"gloss": "ear",
 			"example": { "de": "Das Ohr ist kalt.", "en": "The ear is cold." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nase",
@@ -40,7 +40,7 @@
 			"plural": "Nasen",
 			"gloss": "nose",
 			"example": { "de": "Die Nase ist rot.", "en": "The nose is red." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "mund",
@@ -50,7 +50,7 @@
 			"plural": "Münder",
 			"gloss": "mouth",
 			"example": { "de": "Bitte mach den Mund auf.", "en": "Please open your mouth." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "hand",
@@ -60,7 +60,7 @@
 			"plural": "Hände",
 			"gloss": "hand",
 			"example": { "de": "Meine Hand ist kalt.", "en": "My hand is cold." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fuss",
@@ -70,7 +70,7 @@
 			"plural": "Füße",
 			"gloss": "foot",
 			"example": { "de": "Mein Fuß tut weh.", "en": "My foot hurts." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "arm",
@@ -80,7 +80,7 @@
 			"plural": "Arme",
 			"gloss": "arm",
 			"example": { "de": "Mein Arm tut weh.", "en": "My arm hurts." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bein",
@@ -90,7 +90,7 @@
 			"plural": "Beine",
 			"gloss": "leg",
 			"example": { "de": "Das Bein ist gebrochen.", "en": "The leg is broken." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "haar",
@@ -100,7 +100,7 @@
 			"plural": "Haare",
 			"gloss": "hair",
 			"example": { "de": "Sie hat lange Haare.", "en": "She has long hair." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bauch",
@@ -110,7 +110,7 @@
 			"plural": "Bäuche",
 			"gloss": "stomach",
 			"example": { "de": "Mein Bauch tut weh.", "en": "My stomach hurts." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ruecken",
@@ -120,7 +120,7 @@
 			"plural": "Rücken",
 			"gloss": "back",
 			"example": { "de": "Der Rücken tut mir weh.", "en": "My back hurts." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
