@@ -26,7 +26,8 @@
 				"time",
 				"travel",
 				"health",
-				"adjectives"
+				"adjectives",
+				"verbs"
 			],
 			"points": ["sein-present", "haben-present", "regular-verbs-present"]
 		}

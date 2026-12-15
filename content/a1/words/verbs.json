@@ -1,0 +1,102 @@
+{
+	"level": "A1",
+	"topic": "verbs",
+	"words": [
+		{
+			"id": "machen",
+			"lemma": "machen",
+			"pos": "verb",
+			"gloss": "to do / to make",
+			"example": { "de": "Wir machen eine Pause.", "en": "We are taking a break." },
+			"reviewed": false
+		},
+		{
+			"id": "sagen",
+			"lemma": "sagen",
+			"pos": "verb",
+			"gloss": "to say",
+			"example": { "de": "Wir sagen Danke.", "en": "We say thank you." },
+			"reviewed": false
+		},
+		{
+			"id": "sehen",
+			"lemma": "sehen",
+			"pos": "verb",
+			"gloss": "to see",
+			"example": { "de": "Wir sehen das Haus.", "en": "We see the house." },
+			"reviewed": false
+		},
+		{
+			"id": "hoeren",
+			"lemma": "hören",
+			"pos": "verb",
+			"gloss": "to hear",
+			"example": { "de": "Wir hören Musik.", "en": "We are listening to music." },
+			"reviewed": false
+		},
+		{
+			"id": "lernen",
+			"lemma": "lernen",
+			"pos": "verb",
+			"gloss": "to learn",
+			"example": { "de": "Wir lernen Deutsch.", "en": "We are learning German." },
+			"reviewed": false
+		},
+		{
+			"id": "schreiben",
+			"lemma": "schreiben",
+			"pos": "verb",
+			"gloss": "to write",
+			"example": { "de": "Wir schreiben einen Brief.", "en": "We are writing a letter." },
+			"reviewed": false
+		},
+		{
+			"id": "sprechen",
+			"lemma": "sprechen",
+			"pos": "verb",
+			"gloss": "to speak",
+			"example": { "de": "Wir sprechen Deutsch.", "en": "We speak German." },
+			"reviewed": false
+		},
+		{
+			"id": "wohnen",
+			"lemma": "wohnen",
+			"pos": "verb",
+			"gloss": "to live (reside)",
+			"example": { "de": "Wir wohnen in Berlin.", "en": "We live in Berlin." },
+			"reviewed": false
+		},
+		{
+			"id": "heissen",
+			"lemma": "heißen",
+			"pos": "verb",
+			"gloss": "to be called",
+			"example": { "de": "Wir heißen Müller.", "en": "Our name is Müller." },
+			"reviewed": false
+		},
+		{
+			"id": "brauchen",
+			"lemma": "brauchen",
+			"pos": "verb",
+			"gloss": "to need",
+			"example": { "de": "Wir brauchen Hilfe.", "en": "We need help." },
+			"reviewed": false
+		},
+		{
+			"id": "wissen",
+			"lemma": "wissen",
+			"pos": "verb",
+			"gloss": "to know (a fact)",
+			"example": { "de": "Wir wissen die Antwort.", "en": "We know the answer." },
+			"reviewed": false
+		},
+		{
+			"id": "verstehen",
+			"lemma": "verstehen",
+			"pos": "verb",
+			"gloss": "to understand",
+			"example": { "de": "Wir verstehen das nicht.", "en": "We do not understand that." },
+			"reviewed": false
+		}
+	]
+}
