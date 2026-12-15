@@ -3,7 +3,7 @@
 	"level": "A1",
 	"title": "W-questions",
 	"explanation": "Question words start with W and come first, followed by the verb: wer (who), was (what), wo (where), wann (when), warum (why), wie (how). Wo asks for a place, woher for the origin (where from) and wohin for the direction (where to).",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "w-questions-wo",
@@ -12,7 +12,7 @@
 			"translation": "Where do you live? I live in Berlin.",
 			"accepted": ["Wo"],
 			"distractors": ["Wer", "Wann", "Warum", "Wohin"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "w-questions-wie",
@@ -20,7 +20,7 @@
 			"sentence": "___ heißt du? Ich heiße Anna.",
 			"translation": "What is your name? My name is Anna.",
 			"accepted": ["Wie"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "w-questions-woher",
@@ -28,7 +28,7 @@
 			"sentence": "___ kommst du? Ich komme aus Spanien.",
 			"translation": "Where are you from? I come from Spain.",
 			"accepted": ["Woher"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "w-questions-wohin",
@@ -37,7 +37,7 @@
 			"translation": "Where are you going? I am going home.",
 			"accepted": ["Wohin"],
 			"distractors": ["Woher", "Wo", "Wann"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "w-questions-was",
@@ -45,7 +45,7 @@
 			"sentence": "___ isst du? Ich esse einen Apfel.",
 			"translation": "What are you eating? I am eating an apple.",
 			"accepted": ["Was"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

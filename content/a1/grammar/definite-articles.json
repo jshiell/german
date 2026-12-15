@@ -3,7 +3,7 @@
 	"level": "A1",
 	"title": "Definite articles: der, die, das",
 	"explanation": "German nouns have a gender, and the word for \"the\" depends on it: der Tisch (masculine), die Lampe (feminine), das Buch (neuter). In the plural, every noun uses die: die Kinder.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "definite-articles-tisch",
@@ -11,7 +11,7 @@
 			"sentence": "___ Tisch ist neu. (the)",
 			"translation": "The table is new.",
 			"accepted": ["Der"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "definite-articles-lampe",
@@ -20,7 +20,7 @@
 			"translation": "The lamp is big.",
 			"accepted": ["Die"],
 			"distractors": ["Der", "Das"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "definite-articles-buch",
@@ -28,7 +28,7 @@
 			"sentence": "___ Buch ist gut. (the)",
 			"translation": "The book is good.",
 			"accepted": ["Das"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "definite-articles-kinder",
@@ -37,7 +37,7 @@
 			"translation": "The children are playing.",
 			"accepted": ["Die"],
 			"distractors": ["Der", "Das"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "definite-articles-hund",
@@ -46,7 +46,7 @@
 			"translation": "The dog is small.",
 			"accepted": ["Der"],
 			"distractors": ["Die", "Das"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

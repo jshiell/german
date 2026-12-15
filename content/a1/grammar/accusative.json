@@ -3,7 +3,7 @@
 	"level": "A1",
 	"title": "The accusative case",
 	"explanation": "The thing that receives the action (the direct object) is in the accusative. Only the masculine articles change, never the noun: der becomes den, ein becomes einen, kein becomes keinen, mein becomes meinen. Feminine, neuter and plural stay the same: die Frau, das Buch, eine Lampe.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "accusative-mann",
@@ -11,7 +11,7 @@
 			"sentence": "Ich sehe ___ Mann. (der)",
 			"translation": "I see the man.",
 			"accepted": ["den"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "accusative-hund",
@@ -20,7 +20,7 @@
 			"translation": "I have a dog.",
 			"accepted": ["einen"],
 			"distractors": ["ein", "eine", "einer"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "accusative-tisch",
@@ -28,7 +28,7 @@
 			"sentence": "Er kauft ___ Tisch. (ein)",
 			"translation": "He buys a table.",
 			"accepted": ["einen"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "accusative-frau",
@@ -37,7 +37,7 @@
 			"translation": "We see the woman.",
 			"accepted": ["die"],
 			"distractors": ["den", "der", "das"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "accusative-bruder",
@@ -45,7 +45,7 @@
 			"sentence": "Ich habe ___ Bruder. (kein)",
 			"translation": "I do not have a brother.",
 			"accepted": ["keinen"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

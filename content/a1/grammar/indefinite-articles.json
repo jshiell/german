@@ -3,7 +3,7 @@
 	"level": "A1",
 	"title": "Indefinite articles: ein, eine",
 	"explanation": "The word for \"a\" is ein for masculine and neuter nouns (ein Tisch, ein Buch) and eine for feminine nouns (eine Lampe). There is no plural of ein.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "indefinite-articles-tisch",
@@ -11,7 +11,7 @@
 			"sentence": "Das ist ___ Tisch. (a)",
 			"translation": "That is a table.",
 			"accepted": ["ein"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "indefinite-articles-lampe",
@@ -19,7 +19,7 @@
 			"sentence": "Das ist ___ Lampe. (a)",
 			"translation": "That is a lamp.",
 			"accepted": ["eine"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "indefinite-articles-buch",
@@ -28,7 +28,7 @@
 			"translation": "That is a book.",
 			"accepted": ["ein"],
 			"distractors": ["eine", "einen"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "indefinite-articles-frau",
@@ -37,7 +37,7 @@
 			"translation": "That is a woman.",
 			"accepted": ["eine"],
 			"distractors": ["ein", "einen"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "indefinite-articles-hund",
@@ -45,7 +45,7 @@
 			"sentence": "Das ist ___ Hund. (a)",
 			"translation": "That is a dog.",
 			"accepted": ["ein"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
