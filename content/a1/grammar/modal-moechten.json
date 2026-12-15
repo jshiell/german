@@ -1,0 +1,51 @@
+{
+	"id": "modal-moechten",
+	"level": "A1",
+	"title": "möchten (would like to)",
+	"explanation": "möchten says what you would like: ich möchte, du möchtest, er/sie/es möchte, wir möchten, ihr möchtet, sie/Sie möchten. Another verb stays in the infinitive at the end: Ich möchte Kaffee trinken.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "modal-moechten-ich",
+			"type": "typed",
+			"sentence": "Ich ___ einen Kaffee. (möchten)",
+			"translation": "I would like a coffee.",
+			"accepted": ["möchte"],
+			"reviewed": false
+		},
+		{
+			"id": "modal-moechten-du",
+			"type": "choice",
+			"sentence": "Du ___ ein Brot. (möchten)",
+			"translation": "You would like a piece of bread.",
+			"accepted": ["möchtest"],
+			"distractors": ["möchte", "möchten", "möchtet"],
+			"reviewed": false
+		},
+		{
+			"id": "modal-moechten-wir",
+			"type": "typed",
+			"sentence": "Wir ___ nach Berlin fahren. (möchten)",
+			"translation": "We would like to go to Berlin.",
+			"accepted": ["möchten"],
+			"reviewed": false
+		},
+		{
+			"id": "modal-moechten-er",
+			"type": "choice",
+			"sentence": "Er ___ heute Pizza essen. (möchten)",
+			"translation": "He would like to eat pizza today.",
+			"accepted": ["möchte"],
+			"distractors": ["möchtest", "möchten", "möchtet"],
+			"reviewed": false
+		},
+		{
+			"id": "modal-moechten-ihr",
+			"type": "typed",
+			"sentence": "Ihr ___ Wasser trinken. (möchten)",
+			"translation": "You (all) would like to drink water.",
+			"accepted": ["möchtet"],
+			"reviewed": false
+		}
+	]
+}
