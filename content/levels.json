@@ -20,7 +20,8 @@
 				"school",
 				"jobs",
 				"hobbies",
-				"weather"
+				"weather",
+				"shopping"
 			],
 			"points": ["sein-present", "haben-present", "regular-verbs-present"]
 		}

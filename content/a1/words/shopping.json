@@ -1,0 +1,105 @@
+{
+	"level": "A1",
+	"topic": "shopping",
+	"words": [
+		{
+			"id": "geschaeft",
+			"lemma": "Geschäft",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Geschäfte",
+			"gloss": "shop",
+			"example": { "de": "Das Geschäft ist heute offen.", "en": "The shop is open today." },
+			"reviewed": false
+		},
+		{
+			"id": "supermarkt",
+			"lemma": "Supermarkt",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Supermärkte",
+			"gloss": "supermarket",
+			"example": { "de": "Ich gehe in den Supermarkt.", "en": "I am going to the supermarket." },
+			"reviewed": false
+		},
+		{
+			"id": "markt",
+			"lemma": "Markt",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Märkte",
+			"gloss": "market",
+			"example": {
+				"de": "Auf dem Markt gibt es frisches Obst.",
+				"en": "At the market there is fresh fruit."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "preis",
+			"lemma": "Preis",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Preise",
+			"gloss": "price",
+			"example": { "de": "Der Preis ist gut.", "en": "The price is good." },
+			"reviewed": false
+		},
+		{
+			"id": "geld",
+			"lemma": "Geld",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "money",
+			"example": { "de": "Ich habe kein Geld.", "en": "I have no money." },
+			"reviewed": false
+		},
+		{
+			"id": "kasse",
+			"lemma": "Kasse",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Kassen",
+			"gloss": "checkout",
+			"example": {
+				"de": "Die Kasse ist da hinten.",
+				"en": "The checkout is over there at the back."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "tuete",
+			"lemma": "Tüte",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Tüten",
+			"gloss": "bag",
+			"example": { "de": "Ich brauche eine Tüte.", "en": "I need a bag." },
+			"reviewed": false
+		},
+		{
+			"id": "kaufen",
+			"lemma": "kaufen",
+			"pos": "verb",
+			"gloss": "to buy",
+			"example": { "de": "Wir kaufen Obst.", "en": "We buy fruit." },
+			"reviewed": false
+		},
+		{
+			"id": "kosten",
+			"lemma": "kosten",
+			"pos": "verb",
+			"gloss": "to cost",
+			"example": { "de": "Was kosten die Äpfel?", "en": "How much do the apples cost?" },
+			"reviewed": false
+		},
+		{
+			"id": "bezahlen",
+			"lemma": "bezahlen",
+			"pos": "verb",
+			"gloss": "to pay",
+			"example": { "de": "Wir bezahlen an der Kasse.", "en": "We pay at the checkout." },
+			"reviewed": false
+		}
+	]
+}
