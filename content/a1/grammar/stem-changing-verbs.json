@@ -1,0 +1,51 @@
+{
+	"id": "stem-changing-verbs",
+	"level": "A1",
+	"title": "Stem-changing verbs",
+	"explanation": "Some verbs change their stem vowel in the du and er/sie/es forms only: essen becomes du isst, er isst; sprechen becomes du sprichst, er spricht; lesen becomes du liest, er liest; fahren becomes du fährst, er fährt. The ich and wir forms stay regular.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "stem-changing-verbs-essen",
+			"type": "typed",
+			"sentence": "Er ___ Brot. (essen)",
+			"translation": "He eats bread.",
+			"accepted": ["isst"],
+			"reviewed": false
+		},
+		{
+			"id": "stem-changing-verbs-sprechen",
+			"type": "typed",
+			"sentence": "Du ___ Deutsch. (sprechen)",
+			"translation": "You speak German.",
+			"accepted": ["sprichst"],
+			"reviewed": false
+		},
+		{
+			"id": "stem-changing-verbs-lesen",
+			"type": "choice",
+			"sentence": "Anna ___ ein Buch. (lesen)",
+			"translation": "Anna is reading a book.",
+			"accepted": ["liest"],
+			"distractors": ["lese", "lesen", "lest"],
+			"reviewed": false
+		},
+		{
+			"id": "stem-changing-verbs-sehen",
+			"type": "choice",
+			"sentence": "Du ___ einen Hund. (sehen)",
+			"translation": "You see a dog.",
+			"accepted": ["siehst"],
+			"distractors": ["sehe", "sehst", "sieht"],
+			"reviewed": false
+		},
+		{
+			"id": "stem-changing-verbs-fahren",
+			"type": "typed",
+			"sentence": "Er ___ nach Berlin. (fahren)",
+			"translation": "He is travelling to Berlin.",
+			"accepted": ["fährt"],
+			"reviewed": false
+		}
+	]
+}
