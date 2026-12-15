@@ -1,0 +1,108 @@
+{
+	"level": "A1",
+	"topic": "countries",
+	"words": [
+		{
+			"id": "deutschland",
+			"lemma": "Deutschland",
+			"pos": "other",
+			"gloss": "Germany",
+			"example": { "de": "Ich wohne in Deutschland.", "en": "I live in Germany." },
+			"reviewed": false
+		},
+		{
+			"id": "oesterreich",
+			"lemma": "Österreich",
+			"pos": "other",
+			"gloss": "Austria",
+			"example": { "de": "Wien ist in Österreich.", "en": "Vienna is in Austria." },
+			"reviewed": false
+		},
+		{
+			"id": "schweiz",
+			"lemma": "Schweiz",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "Switzerland",
+			"example": { "de": "Die Schweiz ist schön.", "en": "Switzerland is beautiful." },
+			"reviewed": false
+		},
+		{
+			"id": "frankreich",
+			"lemma": "Frankreich",
+			"pos": "other",
+			"gloss": "France",
+			"example": { "de": "Paris ist in Frankreich.", "en": "Paris is in France." },
+			"reviewed": false
+		},
+		{
+			"id": "spanien",
+			"lemma": "Spanien",
+			"pos": "other",
+			"gloss": "Spain",
+			"example": { "de": "Wir reisen nach Spanien.", "en": "We are travelling to Spain." },
+			"reviewed": false
+		},
+		{
+			"id": "italien",
+			"lemma": "Italien",
+			"pos": "other",
+			"gloss": "Italy",
+			"example": { "de": "Rom ist in Italien.", "en": "Rome is in Italy." },
+			"reviewed": false
+		},
+		{
+			"id": "england",
+			"lemma": "England",
+			"pos": "other",
+			"gloss": "England",
+			"example": { "de": "London ist in England.", "en": "London is in England." },
+			"reviewed": false
+		},
+		{
+			"id": "englisch",
+			"lemma": "Englisch",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "English (language)",
+			"example": { "de": "Ich spreche Englisch.", "en": "I speak English." },
+			"reviewed": false
+		},
+		{
+			"id": "deutsch-sprache",
+			"lemma": "Deutsch",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "German (language)",
+			"example": { "de": "Ich lerne Deutsch.", "en": "I am learning German." },
+			"reviewed": false
+		},
+		{
+			"id": "franzoesisch",
+			"lemma": "Französisch",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "French (language)",
+			"example": { "de": "Sie spricht Französisch.", "en": "She speaks French." },
+			"reviewed": false
+		},
+		{
+			"id": "spanisch",
+			"lemma": "Spanisch",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "Spanish (language)",
+			"example": { "de": "Er spricht Spanisch.", "en": "He speaks Spanish." },
+			"reviewed": false
+		},
+		{
+			"id": "italienisch",
+			"lemma": "Italienisch",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "Italian (language)",
+			"example": { "de": "Wir sprechen Italienisch.", "en": "We speak Italian." },
+			"reviewed": false
+		}
+	]
+}

@@ -29,7 +29,8 @@
 				"adjectives",
 				"verbs",
 				"movement",
-				"questions"
+				"questions",
+				"countries"
 			],
 			"points": ["sein-present", "haben-present", "regular-verbs-present"]
 		}
