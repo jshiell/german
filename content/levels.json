@@ -33,7 +33,7 @@
 				"countries",
 				"teens"
 			],
-			"points": ["sein-present", "haben-present", "regular-verbs-present"]
+			"points": ["sein-present", "haben-present", "regular-verbs-present", "definite-articles"]
 		}
 	}
 }
