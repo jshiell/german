@@ -1,5 +1,5 @@
 {
-	"released": ["A1"],
+	"released": [],
 	"order": {
 		"A1": {
 			"decks": ["greetings", "numbers", "family", "food"],
