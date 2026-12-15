@@ -62,8 +62,7 @@
 		{
 			"id": "englisch",
 			"lemma": "Englisch",
-			"pos": "noun",
-			"article": "das",
+			"pos": "other",
 			"gloss": "English (language)",
 			"example": { "de": "Ich spreche Englisch.", "en": "I speak English." },
 			"reviewed": false
@@ -71,8 +70,7 @@
 		{
 			"id": "deutsch-sprache",
 			"lemma": "Deutsch",
-			"pos": "noun",
-			"article": "das",
+			"pos": "other",
 			"gloss": "German (language)",
 			"example": { "de": "Ich lerne Deutsch.", "en": "I am learning German." },
 			"reviewed": false
@@ -80,8 +78,7 @@
 		{
 			"id": "franzoesisch",
 			"lemma": "Französisch",
-			"pos": "noun",
-			"article": "das",
+			"pos": "other",
 			"gloss": "French (language)",
 			"example": { "de": "Sie spricht Französisch.", "en": "She speaks French." },
 			"reviewed": false
@@ -89,8 +86,7 @@
 		{
 			"id": "spanisch",
 			"lemma": "Spanisch",
-			"pos": "noun",
-			"article": "das",
+			"pos": "other",
 			"gloss": "Spanish (language)",
 			"example": { "de": "Er spricht Spanisch.", "en": "He speaks Spanish." },
 			"reviewed": false
@@ -98,8 +94,7 @@
 		{
 			"id": "italienisch",
 			"lemma": "Italienisch",
-			"pos": "noun",
-			"article": "das",
+			"pos": "other",
 			"gloss": "Italian (language)",
 			"example": { "de": "Wir sprechen Italienisch.", "en": "We speak Italian." },
 			"reviewed": false

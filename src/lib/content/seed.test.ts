@@ -36,6 +36,17 @@ describe('seed content', () => {
 		expect(offenders).toEqual([]);
 	});
 
+	it('keeps language names out of the nouns, so the gender drill skips them', () => {
+		const languages = ['englisch', 'deutsch-sprache', 'franzoesisch', 'spanisch', 'italienisch'];
+		const words = content.decks.flatMap((d) => d.words).filter((w) => languages.includes(w.id));
+
+		expect(words.map((w) => w.id).sort()).toEqual([...languages].sort());
+		for (const word of words) {
+			expect(word.pos).toBe('other');
+			expect(word.article).toBeUndefined();
+		}
+	});
+
 	it('has an A1 deck with a word and an A1 grammar point', () => {
 		expect(content.decks.some((d) => d.level === 'A1' && d.words.length > 0)).toBe(true);
 		expect(content.grammar.some((p) => p.level === 'A1' && p.items.length > 0)).toBe(true);
