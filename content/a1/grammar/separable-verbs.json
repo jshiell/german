@@ -3,7 +3,7 @@
 	"level": "A1",
 	"title": "Separable verbs",
 	"explanation": "Many verbs have a prefix that splits off in the present tense and goes to the end of the sentence: aufstehen becomes Ich stehe um sieben Uhr auf. The stem is conjugated as usual (er ruft an, wir kaufen ein).",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "separable-verbs-aufstehen",
@@ -11,7 +11,7 @@
 			"sentence": "Ich ___ um sieben Uhr auf. (aufstehen)",
 			"translation": "I get up at seven o'clock.",
 			"accepted": ["stehe"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "separable-verbs-anrufen",
@@ -20,7 +20,7 @@
 			"translation": "He calls his mother.",
 			"accepted": ["ruft"],
 			"distractors": ["rufe", "rufst", "rufen"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "separable-verbs-einkaufen",
@@ -28,7 +28,7 @@
 			"sentence": "Wir ___ heute im Supermarkt ein. (einkaufen)",
 			"translation": "We shop at the supermarket today.",
 			"accepted": ["kaufen"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "separable-verbs-mitkommen",
@@ -37,7 +37,7 @@
 			"translation": "You are coming along tonight.",
 			"accepted": ["kommst"],
 			"distractors": ["komme", "kommt", "kommen"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "separable-verbs-ankommen",
@@ -45,7 +45,7 @@
 			"sentence": "Der Zug ___ um acht Uhr an. (ankommen)",
 			"translation": "The train arrives at eight o'clock.",
 			"accepted": ["kommt"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

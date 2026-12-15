@@ -3,7 +3,7 @@
 	"level": "A1",
 	"title": "Possessives (mein, dein, sein, ihr, unser)",
 	"explanation": "Possessives match the owner: ich → mein, du → dein, er → sein, sie → ihr, wir → unser, ihr → euer, sie (they) → ihr, Sie (formal) → Ihr. Before a feminine or plural noun add -e: meine Schwester, unsere Kinder. Before a masculine noun in the accusative add -en: Ich sehe meinen Bruder (nominative: mein Bruder).",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "possessives-mein",
@@ -11,7 +11,7 @@
 			"sentence": "Das ist ___ Buch. (ich)",
 			"translation": "That is my book.",
 			"accepted": ["mein"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "possessives-deine",
@@ -20,7 +20,7 @@
 			"translation": "Where is your bag?",
 			"accepted": ["deine"],
 			"distractors": ["dein", "meine", "deinen"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "possessives-seine",
@@ -28,7 +28,7 @@
 			"sentence": "Das ist Peter und das ist ___ Schwester. (er)",
 			"translation": "This is Peter and this is his sister.",
 			"accepted": ["seine"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "possessives-unser",
@@ -37,7 +37,7 @@
 			"translation": "That is our house.",
 			"accepted": ["unser"],
 			"distractors": ["unsere", "unseren", "euer"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "possessives-ihr",
@@ -45,7 +45,7 @@
 			"sentence": "Das ist Maria und das ist ___ Bruder. (sie)",
 			"translation": "This is Maria and this is her brother.",
 			"accepted": ["ihr"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

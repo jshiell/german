@@ -3,7 +3,7 @@
 	"level": "A1",
 	"title": "können (can, to be able to)",
 	"explanation": "können is a modal verb: ich kann, du kannst, er/sie/es kann, wir können, ihr könnt, sie/Sie können. The second verb stays in the infinitive and goes to the end of the sentence: Ich kann gut schwimmen.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "modal-koennen-ich",
@@ -11,7 +11,7 @@
 			"sentence": "Ich ___ gut schwimmen. (können)",
 			"translation": "I can swim well.",
 			"accepted": ["kann"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "modal-koennen-du",
@@ -20,7 +20,7 @@
 			"translation": "You can cook very well.",
 			"accepted": ["kannst"],
 			"distractors": ["kann", "können", "könnt"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "modal-koennen-wir",
@@ -28,7 +28,7 @@
 			"sentence": "Wir ___ heute nicht kommen. (können)",
 			"translation": "We cannot come today.",
 			"accepted": ["können"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "modal-koennen-anna",
@@ -37,7 +37,7 @@
 			"translation": "Anna can drive a car.",
 			"accepted": ["kann"],
 			"distractors": ["kannst", "können", "könnt"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "modal-koennen-ihr",
@@ -45,7 +45,7 @@
 			"sentence": "Ihr ___ gut Deutsch sprechen. (können)",
 			"translation": "You (all) can speak German well.",
 			"accepted": ["könnt"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
