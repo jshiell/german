@@ -53,6 +53,19 @@ export const GrammarItemSchema = z.discriminatedUnion('type', [
 			path: ['distractors'],
 			message: 'a distractor may not be an accepted answer'
 		})
+		.superRefine((item, ctx) => {
+			const seen = new Set<string>();
+			for (const distractor of item.distractors) {
+				if (seen.has(distractor)) {
+					ctx.addIssue({
+						code: 'custom',
+						path: ['distractors'],
+						message: `a distractor repeats "${distractor}"`
+					});
+				}
+				seen.add(distractor);
+			}
+		})
 ]);
 
 export const GrammarPointSchema = z.strictObject({
