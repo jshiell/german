@@ -1,0 +1,51 @@
+{
+	"id": "negation",
+	"level": "A1",
+	"title": "Negation: nicht and kein",
+	"explanation": "Use kein to negate a noun with ein or no article: Ich habe ein Auto becomes Ich habe kein Auto. Kein takes the endings of ein: kein Tisch, keine Lampe, kein Buch, keinen Bruder (accusative masculine). Use nicht for everything else: Anna kommt nicht.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "negation-auto",
+			"type": "typed",
+			"sentence": "Ich habe ___ Auto. (not a)",
+			"translation": "I do not have a car.",
+			"accepted": ["kein"],
+			"reviewed": false
+		},
+		{
+			"id": "negation-arbeite",
+			"type": "choice",
+			"sentence": "Ich arbeite ___ heute. (not)",
+			"translation": "I am not working today.",
+			"accepted": ["nicht"],
+			"distractors": ["kein", "keine"],
+			"reviewed": false
+		},
+		{
+			"id": "negation-lampe",
+			"type": "typed",
+			"sentence": "Das ist ___ Lampe. (not a)",
+			"translation": "That is not a lamp.",
+			"accepted": ["keine"],
+			"reviewed": false
+		},
+		{
+			"id": "negation-bruder",
+			"type": "choice",
+			"sentence": "Ich habe ___ Bruder. (not a)",
+			"translation": "I do not have a brother.",
+			"accepted": ["keinen"],
+			"distractors": ["kein", "keine", "nicht"],
+			"reviewed": false
+		},
+		{
+			"id": "negation-anna",
+			"type": "typed",
+			"sentence": "Anna kommt ___. (not)",
+			"translation": "Anna is not coming.",
+			"accepted": ["nicht"],
+			"reviewed": false
+		}
+	]
+}

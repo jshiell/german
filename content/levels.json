@@ -39,7 +39,8 @@
 				"regular-verbs-present",
 				"definite-articles",
 				"indefinite-articles",
-				"accusative"
+				"accusative",
+				"negation"
 			]
 		}
 	}
