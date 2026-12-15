@@ -28,7 +28,8 @@
 				"health",
 				"adjectives",
 				"verbs",
-				"movement"
+				"movement",
+				"questions"
 			],
 			"points": ["sein-present", "haben-present", "regular-verbs-present"]
 		}

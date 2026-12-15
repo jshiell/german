@@ -1,0 +1,78 @@
+{
+	"level": "A1",
+	"topic": "questions",
+	"words": [
+		{
+			"id": "wer",
+			"lemma": "wer",
+			"pos": "other",
+			"gloss": "who",
+			"example": { "de": "Wer ist das?", "en": "Who is that?" },
+			"reviewed": false
+		},
+		{
+			"id": "was",
+			"lemma": "was",
+			"pos": "other",
+			"gloss": "what",
+			"example": { "de": "Was ist das?", "en": "What is that?" },
+			"reviewed": false
+		},
+		{
+			"id": "wo",
+			"lemma": "wo",
+			"pos": "other",
+			"gloss": "where",
+			"example": { "de": "Wo wohnst du?", "en": "Where do you live?" },
+			"reviewed": false
+		},
+		{
+			"id": "wann",
+			"lemma": "wann",
+			"pos": "other",
+			"gloss": "when",
+			"example": { "de": "Wann kommst du?", "en": "When are you coming?" },
+			"reviewed": false
+		},
+		{
+			"id": "warum",
+			"lemma": "warum",
+			"pos": "other",
+			"gloss": "why",
+			"example": { "de": "Warum bist du müde?", "en": "Why are you tired?" },
+			"reviewed": false
+		},
+		{
+			"id": "wie",
+			"lemma": "wie",
+			"pos": "other",
+			"gloss": "how",
+			"example": { "de": "Wie geht es dir?", "en": "How are you?" },
+			"reviewed": false
+		},
+		{
+			"id": "woher",
+			"lemma": "woher",
+			"pos": "other",
+			"gloss": "where from",
+			"example": { "de": "Woher kommst du?", "en": "Where do you come from?" },
+			"reviewed": false
+		},
+		{
+			"id": "wohin",
+			"lemma": "wohin",
+			"pos": "other",
+			"gloss": "where to",
+			"example": { "de": "Wohin gehst du?", "en": "Where are you going?" },
+			"reviewed": false
+		},
+		{
+			"id": "welcher",
+			"lemma": "welcher",
+			"pos": "other",
+			"gloss": "which",
+			"example": { "de": "Welcher Bus fährt zum Bahnhof?", "en": "Which bus goes to the station?" },
+			"reviewed": false
+		}
+	]
+}
