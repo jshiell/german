@@ -1,10 +1,10 @@
 # Plan 18: A1 review corrections
 
-Resolves sections 1 to 3 of `a1-review.md` (language review of `content/a1/` at `b3d07e9`), with the plan reviewer's findings folded in. Content plus two seed tests. Implemented on branch `17-complete-a1-content`, after plan 17 cycle 7 and before its cycle 8 (the user's batch review), so the user reviews corrected text.
+Resolves sections 1 to 3 of `docs/a1-review.md` (language review of `content/a1/` at `b3d07e9`), with the plan reviewer's findings folded in. Content plus two seed tests. Implemented on branch `17-complete-a1-content`, after plan 17 cycle 7 and before its cycle 8 (the user's batch review), so the user reviews corrected text.
 
 ## Problem
 
-- `a1-review.md` lists real errors, unnatural sentences, weak glosses and thin explanations in the 25 unreviewed decks and 12 unreviewed points drafted by plan 17, plus two reviewed points (`sein-present`, `regular-verbs-present`) whose explanations are thin.
+- `docs/a1-review.md` lists real errors, unnatural sentences, weak glosses and thin explanations in the 25 unreviewed decks and 12 unreviewed points drafted by plan 17, plus two reviewed points (`sein-present`, `regular-verbs-present`) whose explanations are thin.
 - Gap-first items show a lower-case sentence start. `GrammarPractice.svelte:177` (`src/lib/grammar/`) fills `result.expected` into the sentence. `mark` returns the first accepted answer when the answer is wrong, but the matched variant when it is correct (`mark.ts:53-59`), so a second lower-case variant still renders lower case for a learner who types it. A choice item shows `[accepted[0], ...distractors]` as written (`options.ts`). Only 10 items in the tree start with `___`: the 5 in `definite-articles` and the 5 in `w-questions` (reviewer read all 15 point files).
 - `negation-arbeite` is `Ich arbeite ___ heute. (not)`, which gives "Ich arbeite nicht heute".
 - The five language words (`countries.json`: `englisch`, `deutsch-sprache`, `franzoesisch`, `spanisch`, `italienisch`) are `pos: "noun"`, `article: "das"`, so `genderPrompts` (`gender.ts:16`, needs `pos === 'noun' && article`) puts them in the gender drill. The schema demands an article only for `pos === 'noun'` (`schema.ts:23-26`), so `other` with no article is valid and leaves the drill.
