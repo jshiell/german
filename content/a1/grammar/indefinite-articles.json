@@ -1,0 +1,51 @@
+{
+	"id": "indefinite-articles",
+	"level": "A1",
+	"title": "Indefinite articles: ein, eine",
+	"explanation": "The word for \"a\" is ein for masculine and neuter nouns (ein Tisch, ein Buch) and eine for feminine nouns (eine Lampe). There is no plural of ein.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "indefinite-articles-tisch",
+			"type": "typed",
+			"sentence": "Das ist ___ Tisch. (a)",
+			"translation": "That is a table.",
+			"accepted": ["ein"],
+			"reviewed": false
+		},
+		{
+			"id": "indefinite-articles-lampe",
+			"type": "typed",
+			"sentence": "Das ist ___ Lampe. (a)",
+			"translation": "That is a lamp.",
+			"accepted": ["eine"],
+			"reviewed": false
+		},
+		{
+			"id": "indefinite-articles-buch",
+			"type": "choice",
+			"sentence": "Das ist ___ Buch. (a)",
+			"translation": "That is a book.",
+			"accepted": ["ein"],
+			"distractors": ["eine", "einen"],
+			"reviewed": false
+		},
+		{
+			"id": "indefinite-articles-frau",
+			"type": "choice",
+			"sentence": "Das ist ___ Frau. (a)",
+			"translation": "That is a woman.",
+			"accepted": ["eine"],
+			"distractors": ["ein", "einen"],
+			"reviewed": false
+		},
+		{
+			"id": "indefinite-articles-hund",
+			"type": "typed",
+			"sentence": "Das ist ___ Hund. (a)",
+			"translation": "That is a dog.",
+			"accepted": ["ein"],
+			"reviewed": false
+		}
+	]
+}
