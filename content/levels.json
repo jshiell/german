@@ -2,7 +2,17 @@
 	"released": [],
 	"order": {
 		"A1": {
-			"decks": ["greetings", "numbers", "family", "food", "animals", "body", "clothes", "colours"],
+			"decks": [
+				"greetings",
+				"numbers",
+				"family",
+				"food",
+				"animals",
+				"body",
+				"clothes",
+				"colours",
+				"days"
+			],
 			"points": ["sein-present", "haben-present", "regular-verbs-present"]
 		}
 	}

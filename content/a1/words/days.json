@@ -1,0 +1,79 @@
+{
+	"level": "A1",
+	"topic": "days",
+	"words": [
+		{
+			"id": "montag",
+			"lemma": "Montag",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Montage",
+			"gloss": "Monday",
+			"example": { "de": "Am Montag arbeite ich.", "en": "On Monday I work." },
+			"reviewed": false
+		},
+		{
+			"id": "dienstag",
+			"lemma": "Dienstag",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Dienstage",
+			"gloss": "Tuesday",
+			"example": { "de": "Am Dienstag lerne ich Deutsch.", "en": "On Tuesday I learn German." },
+			"reviewed": false
+		},
+		{
+			"id": "mittwoch",
+			"lemma": "Mittwoch",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Mittwoche",
+			"gloss": "Wednesday",
+			"example": { "de": "Der Mittwoch ist mein freier Tag.", "en": "Wednesday is my day off." },
+			"reviewed": false
+		},
+		{
+			"id": "donnerstag",
+			"lemma": "Donnerstag",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Donnerstage",
+			"gloss": "Thursday",
+			"example": { "de": "Am Donnerstag gehe ich einkaufen.", "en": "On Thursday I go shopping." },
+			"reviewed": false
+		},
+		{
+			"id": "freitag",
+			"lemma": "Freitag",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Freitage",
+			"gloss": "Friday",
+			"example": {
+				"de": "Am Freitag besuche ich meine Mutter.",
+				"en": "On Friday I visit my mother."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "samstag",
+			"lemma": "Samstag",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Samstage",
+			"gloss": "Saturday",
+			"example": { "de": "Am Samstag schlafe ich lange.", "en": "On Saturday I sleep late." },
+			"reviewed": false
+		},
+		{
+			"id": "sonntag",
+			"lemma": "Sonntag",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Sonntage",
+			"gloss": "Sunday",
+			"example": { "de": "Am Sonntag essen wir zusammen.", "en": "On Sunday we eat together." },
+			"reviewed": false
+		}
+	]
+}
