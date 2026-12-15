@@ -2,11 +2,11 @@
 
 Second batch of module 8 of `docs/plans/1-german-review-site.md`, after the pilot in `docs/plans/10-a1-content-pilot.md`. Content only. Drafted by me, reviewed by the user, as in plan 10.
 
-**Prerequisites, each its own plan, implemented first:** plan 15 (validator checks for duplicate choice options and duplicate glosses in a deck) and plan 16 (an explicit content order). Neither is drafted yet. Their numbers are reserved here; this plan was written as 15 and renumbered when the review split off the code work.
+**Prerequisites, each its own plan, implemented first:** plan 15 (validator checks for duplicate choice options and duplicate glosses in a deck) and plan 16 (an explicit content order). Plan 15 is merged and plan 16 is implemented on its branch. This plan was written as 15 and renumbered when the review split off the code work.
 
 ## Problem
 
-- A1 holds 40 words in 4 decks (`content/a1/words/{family,food,greetings,numbers}.json`, 10 each) and 3 points (`content/a1/grammar/{haben-present,regular-verbs-present,sein-present}.json`, 5 items each), all reviewed. `content/levels.json` is `{ "released": ["A1"] }`.
+- A1 holds 40 words in 4 decks (`content/a1/words/{family,food,greetings,numbers}.json`, 10 each) and 3 points (`content/a1/grammar/{haben-present,regular-verbs-present,sein-present}.json`, 5 items each), all reviewed. `content/levels.json` is `released: ["A1"]` plus the `order` plan 16 adds.
 - Plan 1 decision 19 sets targets of about 300 words and 15 points per level, as a guide and never a gate (decision 9). The user asked for the full target.
 - A released level may hold no unreviewed content: `src/lib/content/validate.ts:31` adds a "released but not reviewed" error for each unreviewed word, point and item. New drafts are unreviewed, so with A1 released the gate would fail. The user chose to un-release A1 while drafting and re-release it at the end. No route or component reads `released` (it feeds only validation, `scripts/content-report.ts:13` and `selectReviewed`), so un-releasing has no user-visible effect. Nothing ships unreviewed because `build` filters to reviewed content (`src/lib/content/vite-plugin.ts:42-48`: `serve` returns everything, `build` calls `selectReviewed`).
 - What pins the real tree: `src/lib/content/seed.test.ts` (validates `content/`; A1 has a deck and a point), `src/lib/content/virtual-content.test.ts` (loads `virtual:content` from the real `content/` and asserts the ids `sein-present` and `food` exist), and `npm run validate-content`. `src/lib/content/cli.test.ts:20` checks only a line per level. No test pins German text or counts. `vite-plugin.test.ts` and the e2e specs use `e2e/content`.
@@ -35,13 +35,13 @@ Second batch of module 8 of `docs/plans/1-german-review-site.md`, after the pilo
 12. **Branch `17-complete-a1-content`.** `main` stays released while the branch is open.
 13. **Review batches are small.** A decks 1 to 6, B decks 7 to 12, C decks 13 to 18, D decks 19 to 25, E points 1 to 6, F points 7 to 12. A batch the user rejects outright is dropped (plan 10 decision 5); a batch that stalls leaves the branch open and A1 unreleased.
 14. **Guard commands for every content cycle:** `npm run format`, `npm run lint`, `npm test`, `npm run validate-content`. `npm run verify` runs in the first and last cycles and after each flip.
-15. **Ordering.** Plan 16's mechanism decides how new decks and points are placed. Each deck and point cycle adds its id to the order list in the same commit if that mechanism needs it. Unverified until plan 16 exists.
+15. **Ordering.** Each deck and point cycle appends its id to `order.A1.decks` or `order.A1.points` in `content/levels.json` in the same commit, which the seed test from plan 16 enforces (every A1 deck and point must be listed).
 
 ## Cycles (one commit each, suite green at every commit)
 
 Prerequisite: plans 15 and 16 are merged. Every content cycle is a guard, not a red test: the validator and `seed.test.ts` already check shape and uniqueness and can fail. Files are under `content/a1/`.
 
-1. **Un-release A1 (guard).** `content/levels.json` becomes `{ "released": [] }`. Run `npm run verify`. Files: `content/levels.json`.
+1. **Un-release A1 (guard).** `content/levels.json` changes only `released`, to `[]`, and keeps `order`. Run `npm run verify`. Files: `content/levels.json`.
 2. **Decks 1 to 6, one commit each:** animals, body, clothes, colours, days, months. `words/<topic>.json`, `"reviewed": false`.
 3. **Decks 7 to 12:** rooms, furniture, town, transport, school, jobs.
 4. **Decks 13 to 18:** hobbies, weather, shopping, restaurant, time, travel.
@@ -49,11 +49,11 @@ Prerequisite: plans 15 and 16 are merged. Every content cycle is a guard, not a 
 6. **Points 1 to 6, one commit each:** definite-articles, indefinite-articles, accusative, negation, stem-changing-verbs, w-questions. `grammar/<point>.json`, explanation and 5 items.
 7. **Points 7 to 12:** modal-koennen, modal-moechten, separable-verbs, plural-nouns, possessives, prepositions-place.
 8. **User review, per batch A to F.** Each: the user reads the batch in dev (`npm run dev`, restarted after new files) and sends corrections; "Fix batch X after review" (one commit, skipped when none); "Mark batch X reviewed" (one commit setting `reviewed: true` on every word, or on the point and its items). Guards: Decision 14.
-9. **Re-release A1 and final check (guard).** `content/levels.json` becomes `{ "released": ["A1"] }`. `npm run verify` exits 0, `npm run content-report` shows A1 all reviewed and released, and `npm run build` on the real `content/` succeeds and is served (`npx sirv build --single 200.html`) for a manual smoke test of a deck, a study session and a point. Record totals and results under "Final results" in Deviations. Files: `content/levels.json`.
+9. **Re-release A1 and final check (guard).** `content/levels.json` changes only `released`, back to `["A1"]`, and keeps `order`. `npm run verify` exits 0, `npm run content-report` shows A1 all reviewed and released, and `npm run build` on the real `content/` succeeds and is served (`npx sirv build --single 200.html`) for a manual smoke test of a deck, a study session and a point. Record totals and results under "Final results" in Deviations. Files: `content/levels.json`.
 
 ## Tests touched by user-visible text
 
-None change. `src/lib/content/seed.test.ts`, `src/lib/content/cli.test.ts` and `src/lib/content/virtual-content.test.ts` check validity, a line per level and two ids (`sein-present`, `food`), which stay. Plans 15 and 16 own their own test changes.
+None change. `src/lib/content/seed.test.ts` gains plan 16's order-completeness test, which every deck and point cycle must keep green. `src/lib/content/seed.test.ts`, `src/lib/content/cli.test.ts` and `src/lib/content/virtual-content.test.ts` check validity, a line per level and two ids (`sein-present`, `food`), which stay. Plans 15 and 16 own their own test changes.
 
 ## Deviations
 
