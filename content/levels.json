@@ -2,7 +2,7 @@
 	"released": [],
 	"order": {
 		"A1": {
-			"decks": ["greetings", "numbers", "family", "food", "animals"],
+			"decks": ["greetings", "numbers", "family", "food", "animals", "body"],
 			"points": ["sein-present", "haben-present", "regular-verbs-present"]
 		}
 	}

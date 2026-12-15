@@ -1,0 +1,126 @@
+{
+	"level": "A1",
+	"topic": "body",
+	"words": [
+		{
+			"id": "kopf",
+			"lemma": "Kopf",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Köpfe",
+			"gloss": "head",
+			"example": { "de": "Mein Kopf tut weh.", "en": "My head hurts." },
+			"reviewed": false
+		},
+		{
+			"id": "auge",
+			"lemma": "Auge",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Augen",
+			"gloss": "eye",
+			"example": { "de": "Sie hat blaue Augen.", "en": "She has blue eyes." },
+			"reviewed": false
+		},
+		{
+			"id": "ohr",
+			"lemma": "Ohr",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Ohren",
+			"gloss": "ear",
+			"example": { "de": "Das Ohr ist kalt.", "en": "The ear is cold." },
+			"reviewed": false
+		},
+		{
+			"id": "nase",
+			"lemma": "Nase",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Nasen",
+			"gloss": "nose",
+			"example": { "de": "Die Nase ist rot.", "en": "The nose is red." },
+			"reviewed": false
+		},
+		{
+			"id": "mund",
+			"lemma": "Mund",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Münder",
+			"gloss": "mouth",
+			"example": { "de": "Bitte mach den Mund auf.", "en": "Please open your mouth." },
+			"reviewed": false
+		},
+		{
+			"id": "hand",
+			"lemma": "Hand",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Hände",
+			"gloss": "hand",
+			"example": { "de": "Ich wasche die Hände.", "en": "I wash my hands." },
+			"reviewed": false
+		},
+		{
+			"id": "fuss",
+			"lemma": "Fuß",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Füße",
+			"gloss": "foot",
+			"example": { "de": "Mein Fuß tut weh.", "en": "My foot hurts." },
+			"reviewed": false
+		},
+		{
+			"id": "arm",
+			"lemma": "Arm",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Arme",
+			"gloss": "arm",
+			"example": { "de": "Er hat einen langen Arm.", "en": "He has a long arm." },
+			"reviewed": false
+		},
+		{
+			"id": "bein",
+			"lemma": "Bein",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Beine",
+			"gloss": "leg",
+			"example": { "de": "Das Bein ist gebrochen.", "en": "The leg is broken." },
+			"reviewed": false
+		},
+		{
+			"id": "haar",
+			"lemma": "Haar",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Haare",
+			"gloss": "hair",
+			"example": { "de": "Sie hat lange Haare.", "en": "She has long hair." },
+			"reviewed": false
+		},
+		{
+			"id": "bauch",
+			"lemma": "Bauch",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Bäuche",
+			"gloss": "belly",
+			"example": { "de": "Mein Bauch tut weh.", "en": "My stomach hurts." },
+			"reviewed": false
+		},
+		{
+			"id": "ruecken",
+			"lemma": "Rücken",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Rücken",
+			"gloss": "back",
+			"example": { "de": "Der Rücken tut mir weh.", "en": "My back hurts." },
+			"reviewed": false
+		}
+	]
+}
