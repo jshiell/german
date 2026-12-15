@@ -1,0 +1,126 @@
+{
+	"level": "A1",
+	"topic": "restaurant",
+	"words": [
+		{
+			"id": "restaurant",
+			"lemma": "Restaurant",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Restaurants",
+			"gloss": "restaurant",
+			"example": { "de": "Das Restaurant ist sehr gut.", "en": "The restaurant is very good." },
+			"reviewed": false
+		},
+		{
+			"id": "speisekarte",
+			"lemma": "Speisekarte",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Speisekarten",
+			"gloss": "menu",
+			"example": { "de": "Die Speisekarte, bitte.", "en": "The menu, please." },
+			"reviewed": false
+		},
+		{
+			"id": "kellner",
+			"lemma": "Kellner",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Kellner",
+			"gloss": "waiter",
+			"example": { "de": "Der Kellner bringt das Essen.", "en": "The waiter brings the food." },
+			"reviewed": false
+		},
+		{
+			"id": "rechnung",
+			"lemma": "Rechnung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Rechnungen",
+			"gloss": "bill",
+			"example": { "de": "Die Rechnung, bitte.", "en": "The bill, please." },
+			"reviewed": false
+		},
+		{
+			"id": "bier",
+			"lemma": "Bier",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Biere",
+			"gloss": "beer",
+			"example": { "de": "Ich möchte ein Bier.", "en": "I would like a beer." },
+			"reviewed": false
+		},
+		{
+			"id": "wein",
+			"lemma": "Wein",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Weine",
+			"gloss": "wine",
+			"example": { "de": "Der Wein ist rot.", "en": "The wine is red." },
+			"reviewed": false
+		},
+		{
+			"id": "saft",
+			"lemma": "Saft",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Säfte",
+			"gloss": "juice",
+			"example": { "de": "Ich trinke gern Saft.", "en": "I like drinking juice." },
+			"reviewed": false
+		},
+		{
+			"id": "tee",
+			"lemma": "Tee",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Tees",
+			"gloss": "tea",
+			"example": { "de": "Ich nehme einen Tee.", "en": "I will have a tea." },
+			"reviewed": false
+		},
+		{
+			"id": "getraenk",
+			"lemma": "Getränk",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Getränke",
+			"gloss": "drink",
+			"example": { "de": "Was möchten Sie als Getränk?", "en": "What would you like as a drink?" },
+			"reviewed": false
+		},
+		{
+			"id": "glas",
+			"lemma": "Glas",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Gläser",
+			"gloss": "glass",
+			"example": { "de": "Ein Glas Wasser, bitte.", "en": "A glass of water, please." },
+			"reviewed": false
+		},
+		{
+			"id": "teller",
+			"lemma": "Teller",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Teller",
+			"gloss": "plate",
+			"example": { "de": "Der Teller ist leer.", "en": "The plate is empty." },
+			"reviewed": false
+		},
+		{
+			"id": "flasche",
+			"lemma": "Flasche",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Flaschen",
+			"gloss": "bottle",
+			"example": { "de": "Eine Flasche Wein, bitte.", "en": "A bottle of wine, please." },
+			"reviewed": false
+		}
+	]
+}
