@@ -1,3 +1,4 @@
+import fs from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { loadContentDir } from '#lib/content/load.ts';
@@ -9,6 +10,17 @@ describe('seed content', () => {
 
 	it('validates', () => {
 		expect(errors).toEqual([]);
+	});
+
+	it('lists every A1 deck and point in the order', () => {
+		const levels = JSON.parse(fs.readFileSync(path.join(seedDir, 'levels.json'), 'utf8'));
+		const listed = levels.order?.A1 ?? {};
+
+		const decks = content.decks.filter((d) => d.level === 'A1').map((d) => d.topic);
+		const points = content.grammar.filter((p) => p.level === 'A1').map((p) => p.id);
+
+		expect([...decks].sort()).toEqual([...(listed.decks ?? [])].sort());
+		expect([...points].sort()).toEqual([...(listed.points ?? [])].sort());
 	});
 
 	it('has an A1 deck with a word and an A1 grammar point', () => {
