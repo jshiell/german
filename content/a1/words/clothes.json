@@ -1,0 +1,106 @@
+{
+	"level": "A1",
+	"topic": "clothes",
+	"words": [
+		{
+			"id": "hose",
+			"lemma": "Hose",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Hosen",
+			"gloss": "trousers",
+			"example": { "de": "Die Hose ist zu klein.", "en": "The trousers are too small." },
+			"reviewed": false
+		},
+		{
+			"id": "hemd",
+			"lemma": "Hemd",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Hemden",
+			"gloss": "shirt",
+			"example": { "de": "Er trägt ein weißes Hemd.", "en": "He is wearing a white shirt." },
+			"reviewed": false
+		},
+		{
+			"id": "jacke",
+			"lemma": "Jacke",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Jacken",
+			"gloss": "jacket",
+			"example": { "de": "Die Jacke ist warm.", "en": "The jacket is warm." },
+			"reviewed": false
+		},
+		{
+			"id": "schuh",
+			"lemma": "Schuh",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Schuhe",
+			"gloss": "shoe",
+			"example": { "de": "Der Schuh ist neu.", "en": "The shoe is new." },
+			"reviewed": false
+		},
+		{
+			"id": "kleid",
+			"lemma": "Kleid",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Kleider",
+			"gloss": "dress",
+			"example": { "de": "Das Kleid ist schön.", "en": "The dress is beautiful." },
+			"reviewed": false
+		},
+		{
+			"id": "rock",
+			"lemma": "Rock",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Röcke",
+			"gloss": "skirt",
+			"example": { "de": "Sie trägt einen roten Rock.", "en": "She is wearing a red skirt." },
+			"reviewed": false
+		},
+		{
+			"id": "mantel",
+			"lemma": "Mantel",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Mäntel",
+			"gloss": "coat",
+			"example": { "de": "Im Winter trage ich einen Mantel.", "en": "In winter I wear a coat." },
+			"reviewed": false
+		},
+		{
+			"id": "muetze",
+			"lemma": "Mütze",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Mützen",
+			"gloss": "cap",
+			"example": { "de": "Die Mütze ist blau.", "en": "The cap is blue." },
+			"reviewed": false
+		},
+		{
+			"id": "socke",
+			"lemma": "Socke",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Socken",
+			"gloss": "sock",
+			"example": { "de": "Ich suche meine Socke.", "en": "I am looking for my sock." },
+			"reviewed": false
+		},
+		{
+			"id": "pullover",
+			"lemma": "Pullover",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Pullover",
+			"gloss": "sweater",
+			"example": { "de": "Der Pullover ist grau.", "en": "The sweater is grey." },
+			"reviewed": false
+		}
+	]
+}
