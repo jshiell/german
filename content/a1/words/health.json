@@ -1,0 +1,106 @@
+{
+	"level": "A1",
+	"topic": "health",
+	"words": [
+		{
+			"id": "krankenhaus",
+			"lemma": "Krankenhaus",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Krankenhäuser",
+			"gloss": "hospital",
+			"example": {
+				"de": "Meine Mutter ist im Krankenhaus.",
+				"en": "My mother is in the hospital."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "apotheke",
+			"lemma": "Apotheke",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Apotheken",
+			"gloss": "pharmacy",
+			"example": {
+				"de": "Die Apotheke ist neben dem Bahnhof.",
+				"en": "The pharmacy is next to the station."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "medikament",
+			"lemma": "Medikament",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Medikamente",
+			"gloss": "medicine",
+			"example": { "de": "Ich brauche ein Medikament.", "en": "I need a medicine." },
+			"reviewed": false
+		},
+		{
+			"id": "tablette",
+			"lemma": "Tablette",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Tabletten",
+			"gloss": "tablet",
+			"example": { "de": "Ich nehme eine Tablette.", "en": "I take a tablet." },
+			"reviewed": false
+		},
+		{
+			"id": "schmerz",
+			"lemma": "Schmerz",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Schmerzen",
+			"gloss": "pain",
+			"example": { "de": "Ich habe starke Schmerzen.", "en": "I am in a lot of pain." },
+			"reviewed": false
+		},
+		{
+			"id": "fieber",
+			"lemma": "Fieber",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "fever",
+			"example": { "de": "Das Kind hat Fieber.", "en": "The child has a fever." },
+			"reviewed": false
+		},
+		{
+			"id": "husten",
+			"lemma": "Husten",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "cough",
+			"example": { "de": "Ich habe einen Husten.", "en": "I have a cough." },
+			"reviewed": false
+		},
+		{
+			"id": "erkaeltung",
+			"lemma": "Erkältung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Erkältungen",
+			"gloss": "cold (illness)",
+			"example": { "de": "Ich habe eine Erkältung.", "en": "I have a cold." },
+			"reviewed": false
+		},
+		{
+			"id": "krank",
+			"lemma": "krank",
+			"pos": "adjective",
+			"gloss": "ill",
+			"example": { "de": "Mein Vater ist krank.", "en": "My father is ill." },
+			"reviewed": false
+		},
+		{
+			"id": "gesund",
+			"lemma": "gesund",
+			"pos": "adjective",
+			"gloss": "healthy",
+			"example": { "de": "Obst ist gesund.", "en": "Fruit is healthy." },
+			"reviewed": false
+		}
+	]
+}
