@@ -169,6 +169,25 @@ describe('content order', () => {
 		expect(content.decks.map((deck) => deck.topic)).toEqual(['numbers', 'food', 'family']);
 	});
 
+	it('puts listed points first, in list order, and the rest in path order', () => {
+		function pointFile(id: string) {
+			const item = { ...seinPoint.items[0], id: `${id}-ich` };
+			return { path: `a1/grammar/${id}.json`, data: { ...seinPoint, id, items: [item] } };
+		}
+
+		const { errors, content } = validateContent([
+			...['accusative', 'haben-present', 'sein-present'].map(pointFile),
+			levels({ A1: { points: ['sein-present', 'haben-present'] } })
+		]);
+
+		expect(errors).toEqual([]);
+		expect(content.grammar.map((point) => point.id)).toEqual([
+			'sein-present',
+			'haben-present',
+			'accusative'
+		]);
+	});
+
 	it.each([
 		['an unknown level', { C1: { decks: [] } }, 'order'],
 		['an unknown key in a level', { A1: { words: [] } }, 'order.A1']

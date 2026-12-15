@@ -62,7 +62,12 @@ export function validateContent(files: ContentFile[]): {
 	content.decks = sortedByOrder(
 		content.decks,
 		(deck) => order[deck.level]?.decks,
-		(d) => d.topic
+		(deck) => deck.topic
+	);
+	content.grammar = sortedByOrder(
+		content.grammar,
+		(point) => order[point.level]?.points,
+		(point) => point.id
 	);
 	return { errors, content };
 }
