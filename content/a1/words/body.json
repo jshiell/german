@@ -59,7 +59,7 @@
 			"article": "die",
 			"plural": "Hände",
 			"gloss": "hand",
-			"example": { "de": "Ich wasche die Hände.", "en": "I wash my hands." },
+			"example": { "de": "Meine Hand ist kalt.", "en": "My hand is cold." },
 			"reviewed": false
 		},
 		{
@@ -79,7 +79,7 @@
 			"article": "der",
 			"plural": "Arme",
 			"gloss": "arm",
-			"example": { "de": "Er hat einen langen Arm.", "en": "He has a long arm." },
+			"example": { "de": "Mein Arm tut weh.", "en": "My arm hurts." },
 			"reviewed": false
 		},
 		{

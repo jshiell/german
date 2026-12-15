@@ -16,8 +16,8 @@
 		{
 			"id": "modal-moechten-du",
 			"type": "choice",
-			"sentence": "Du ___ ein Brot. (möchten)",
-			"translation": "You would like a piece of bread.",
+			"sentence": "Du ___ einen Tee. (möchten)",
+			"translation": "You would like a tea.",
 			"accepted": ["möchtest"],
 			"distractors": ["möchte", "möchten", "möchtet"],
 			"reviewed": false

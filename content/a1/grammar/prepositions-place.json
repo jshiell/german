@@ -23,11 +23,11 @@
 			"reviewed": false
 		},
 		{
-			"id": "prepositions-place-in",
+			"id": "prepositions-place-hinter",
 			"type": "typed",
-			"sentence": "Ich wohne ___ Berlin. (in)",
-			"translation": "I live in Berlin.",
-			"accepted": ["in"],
+			"sentence": "Der Garten ist ___ dem Haus. (behind)",
+			"translation": "The garden is behind the house.",
+			"accepted": ["hinter"],
 			"reviewed": false
 		},
 		{

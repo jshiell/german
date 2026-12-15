@@ -16,7 +16,7 @@
 		{
 			"id": "negation-arbeite",
 			"type": "choice",
-			"sentence": "Ich arbeite ___ heute. (not)",
+			"sentence": "Ich arbeite heute ___. (not)",
 			"translation": "I am not working today.",
 			"accepted": ["nicht"],
 			"distractors": ["kein", "keine"],
