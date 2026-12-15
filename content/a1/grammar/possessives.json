@@ -2,7 +2,7 @@
 	"id": "possessives",
 	"level": "A1",
 	"title": "Possessives (mein, dein, sein, ihr, unser)",
-	"explanation": "Possessives match the owner: ich → mein, du → dein, er → sein, sie → ihr, wir → unser. Before a feminine or plural noun add -e: mein Bruder, meine Schwester, unser Haus, unsere Kinder.",
+	"explanation": "Possessives match the owner: ich → mein, du → dein, er → sein, sie → ihr, wir → unser, ihr → euer, sie (they) → ihr, Sie (formal) → Ihr. Before a feminine or plural noun add -e: meine Schwester, unsere Kinder. Before a masculine noun in the accusative add -en: Ich sehe meinen Bruder (nominative: mein Bruder).",
 	"reviewed": false,
 	"items": [
 		{
