@@ -57,3 +57,6 @@ None change. `src/lib/content/seed.test.ts` gains plan 16's order-completeness t
 
 ## Deviations
 
+- Cycle 8: the user replied "reviewed, continue" after plan 18 corrected the drafts, with no per-batch corrections, so no "Fix batch X after review" commits exist. I read that as sign-off for all six batches and flipped them in six commits (9ddf5bd, d7a7bb4, e30f611, e2d5a68, 9814a3a, 0690968).
+- Plan 18 (`docs/plans/18-a1-review-corrections.md`) corrected the drafts before the review; it adds one item to `prepositions-place`.
+- Final results: A1 has 300 words (300 reviewed), 15 points, 76 items (76 reviewed), released. `npm run verify` exits 0 (187 e2e, 353 unit). `npm run build` on the real `content/` succeeds and the bundle contains the new content. The manual browser smoke test (serving with `npx sirv build --single 200.html`) was not done by me; it is left to the user.
