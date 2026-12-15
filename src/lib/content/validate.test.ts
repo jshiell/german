@@ -278,6 +278,18 @@ describe('word files', () => {
 		expect(errors[0]).toMatchObject({ file: 'a1/words/food.json', path: 'level' });
 	});
 
+	it('rejects a gloss repeated in a deck, naming the first word', () => {
+		const twin = { ...food.words[0], id: 'brot-2', lemma: 'Laib' };
+
+		const { errors } = validateContent([
+			{ path: 'a1/words/food.json', data: { ...food, words: [food.words[0], twin] } }
+		]);
+
+		expect(errors).toHaveLength(1);
+		expect(errors[0]).toMatchObject({ file: 'a1/words/food.json', path: 'words.1.gloss' });
+		expect(errors[0]?.message).toContain('words.0');
+	});
+
 	it('rejects a noun without an article', () => {
 		const noun = { ...food.words[0], article: undefined };
 

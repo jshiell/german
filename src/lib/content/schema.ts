@@ -25,11 +25,27 @@ export const WordSchema = z
 		message: 'a noun needs an article'
 	});
 
-export const WordFileSchema = z.strictObject({
-	level: LevelSchema,
-	topic: z.string().min(1),
-	words: z.array(WordSchema).min(1)
-});
+export const WordFileSchema = z
+	.strictObject({
+		level: LevelSchema,
+		topic: z.string().min(1),
+		words: z.array(WordSchema).min(1)
+	})
+	.superRefine((deck, ctx) => {
+		const firstIndexByGloss = new Map<string, number>();
+		deck.words.forEach((word, i) => {
+			const first = firstIndexByGloss.get(word.gloss);
+			if (first === undefined) {
+				firstIndexByGloss.set(word.gloss, i);
+				return;
+			}
+			ctx.addIssue({
+				code: 'custom',
+				path: ['words', i, 'gloss'],
+				message: `gloss "${word.gloss}" is already used by words.${first}`
+			});
+		});
+	});
 
 const itemFields = {
 	id,
