@@ -1,0 +1,117 @@
+{
+	"level": "A1",
+	"topic": "months",
+	"words": [
+		{
+			"id": "januar",
+			"lemma": "Januar",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "January",
+			"example": { "de": "Im Januar ist es kalt.", "en": "In January it is cold." },
+			"reviewed": false
+		},
+		{
+			"id": "februar",
+			"lemma": "Februar",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "February",
+			"example": { "de": "Der Februar ist kurz.", "en": "February is short." },
+			"reviewed": false
+		},
+		{
+			"id": "maerz",
+			"lemma": "März",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "March",
+			"example": { "de": "Im März beginnt der Frühling.", "en": "Spring begins in March." },
+			"reviewed": false
+		},
+		{
+			"id": "april",
+			"lemma": "April",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "April",
+			"example": { "de": "Im April regnet es oft.", "en": "In April it often rains." },
+			"reviewed": false
+		},
+		{
+			"id": "mai",
+			"lemma": "Mai",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "May",
+			"example": { "de": "Im Mai ist das Wetter schön.", "en": "In May the weather is nice." },
+			"reviewed": false
+		},
+		{
+			"id": "juni",
+			"lemma": "Juni",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "June",
+			"example": { "de": "Im Juni haben wir Urlaub.", "en": "In June we have a holiday." },
+			"reviewed": false
+		},
+		{
+			"id": "juli",
+			"lemma": "Juli",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "July",
+			"example": { "de": "Im Juli ist es heiß.", "en": "In July it is hot." },
+			"reviewed": false
+		},
+		{
+			"id": "august",
+			"lemma": "August",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "August",
+			"example": { "de": "Im August fahren wir ans Meer.", "en": "In August we go to the sea." },
+			"reviewed": false
+		},
+		{
+			"id": "september",
+			"lemma": "September",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "September",
+			"example": { "de": "Im September beginnt die Schule.", "en": "School starts in September." },
+			"reviewed": false
+		},
+		{
+			"id": "oktober",
+			"lemma": "Oktober",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "October",
+			"example": { "de": "Im Oktober ist es kühl.", "en": "In October it is cool." },
+			"reviewed": false
+		},
+		{
+			"id": "november",
+			"lemma": "November",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "November",
+			"example": { "de": "Im November regnet es viel.", "en": "In November it rains a lot." },
+			"reviewed": false
+		},
+		{
+			"id": "dezember",
+			"lemma": "Dezember",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "December",
+			"example": {
+				"de": "Im Dezember feiern wir Weihnachten.",
+				"en": "In December we celebrate Christmas."
+			},
+			"reviewed": false
+		}
+	]
+}

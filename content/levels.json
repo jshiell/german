@@ -11,7 +11,8 @@
 				"body",
 				"clothes",
 				"colours",
-				"days"
+				"days",
+				"months"
 			],
 			"points": ["sein-present", "haben-present", "regular-verbs-present"]
 		}
