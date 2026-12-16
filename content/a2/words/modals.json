@@ -1,0 +1,66 @@
+{
+	"level": "A2",
+	"topic": "modals",
+	"words": [
+		{
+			"id": "duerfen",
+			"lemma": "dürfen",
+			"pos": "verb",
+			"gloss": "to be allowed to",
+			"example": { "de": "Darf ich Sie etwas fragen?", "en": "May I ask you something?" },
+			"reviewed": false
+		},
+		{
+			"id": "koennen",
+			"lemma": "können",
+			"pos": "verb",
+			"gloss": "can / to be able to",
+			"example": {
+				"de": "Ich kann heute leider nicht kommen.",
+				"en": "Unfortunately I cannot come today."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "wollen",
+			"lemma": "wollen",
+			"pos": "verb",
+			"gloss": "to want to",
+			"example": {
+				"de": "Er will nächstes Jahr nach Spanien fahren.",
+				"en": "He wants to go to Spain next year."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sollen",
+			"lemma": "sollen",
+			"pos": "verb",
+			"gloss": "should / to be supposed to",
+			"example": {
+				"de": "Der Arzt sagt, ich soll mehr Wasser trinken.",
+				"en": "The doctor says I should drink more water."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "werden",
+			"lemma": "werden",
+			"pos": "verb",
+			"gloss": "to become / will",
+			"example": { "de": "Im Winter wird es früh dunkel.", "en": "In winter it gets dark early." },
+			"reviewed": false
+		},
+		{
+			"id": "moechten",
+			"lemma": "möchten",
+			"pos": "verb",
+			"gloss": "would like to",
+			"example": {
+				"de": "Ich möchte einen Kaffee, bitte.",
+				"en": "I would like a coffee, please."
+			},
+			"reviewed": false
+		}
+	]
+}
