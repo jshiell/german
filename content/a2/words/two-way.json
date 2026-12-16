@@ -1,0 +1,93 @@
+{
+	"level": "A2",
+	"topic": "two-way",
+	"words": [
+		{
+			"id": "in",
+			"lemma": "in",
+			"pos": "other",
+			"gloss": "in / into (+ acc. or dat.)",
+			"example": { "de": "Ich gehe in die Stadt.", "en": "I am going into town." },
+			"reviewed": false
+		},
+		{
+			"id": "an",
+			"lemma": "an",
+			"pos": "other",
+			"gloss": "at / on (vertical) (+ acc. or dat.)",
+			"example": { "de": "Das Bild hängt an der Wand.", "en": "The picture hangs on the wall." },
+			"reviewed": false
+		},
+		{
+			"id": "auf",
+			"lemma": "auf",
+			"pos": "other",
+			"gloss": "on (top of) (+ acc. or dat.)",
+			"example": { "de": "Das Buch liegt auf dem Tisch.", "en": "The book is lying on the table." },
+			"reviewed": false
+		},
+		{
+			"id": "vor",
+			"lemma": "vor",
+			"pos": "other",
+			"gloss": "in front of / before (+ acc. or dat.)",
+			"example": {
+				"de": "Wir warten vor dem Kino.",
+				"en": "We are waiting in front of the cinema."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "hinter",
+			"lemma": "hinter",
+			"pos": "other",
+			"gloss": "behind (+ acc. or dat.)",
+			"example": {
+				"de": "Der Garten liegt hinter dem Haus.",
+				"en": "The garden is behind the house."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ueber",
+			"lemma": "über",
+			"pos": "other",
+			"gloss": "over / above (+ acc. or dat.)",
+			"example": {
+				"de": "Die Lampe hängt über dem Tisch.",
+				"en": "The lamp hangs above the table."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "unter",
+			"lemma": "unter",
+			"pos": "other",
+			"gloss": "under / below (+ acc. or dat.)",
+			"example": {
+				"de": "Die Katze schläft unter dem Bett.",
+				"en": "The cat sleeps under the bed."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "neben",
+			"lemma": "neben",
+			"pos": "other",
+			"gloss": "next to (+ acc. or dat.)",
+			"example": { "de": "Setz dich neben mich.", "en": "Sit down next to me." },
+			"reviewed": false
+		},
+		{
+			"id": "zwischen",
+			"lemma": "zwischen",
+			"pos": "other",
+			"gloss": "between (+ acc. or dat.)",
+			"example": {
+				"de": "Die Bank ist zwischen dem Café und der Post.",
+				"en": "The bank is between the café and the post office."
+			},
+			"reviewed": false
+		}
+	]
+}
