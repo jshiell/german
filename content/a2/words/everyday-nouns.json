@@ -1,0 +1,154 @@
+{
+	"level": "A2",
+	"topic": "everyday-nouns",
+	"words": [
+		{
+			"id": "frage",
+			"lemma": "Frage",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Fragen",
+			"gloss": "question",
+			"example": { "de": "Darf ich Ihnen eine Frage stellen?", "en": "May I ask you a question?" },
+			"reviewed": false
+		},
+		{
+			"id": "antwort",
+			"lemma": "Antwort",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Antworten",
+			"gloss": "answer",
+			"example": {
+				"de": "Ich warte noch auf seine Antwort.",
+				"en": "I am still waiting for his answer."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "problem",
+			"lemma": "Problem",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Probleme",
+			"gloss": "problem",
+			"example": { "de": "Das ist kein Problem.", "en": "That is not a problem." },
+			"reviewed": false
+		},
+		{
+			"id": "idee",
+			"lemma": "Idee",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Ideen",
+			"gloss": "idea",
+			"example": { "de": "Das ist eine gute Idee.", "en": "That is a good idea." },
+			"reviewed": false
+		},
+		{
+			"id": "zeit",
+			"lemma": "Zeit",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "time",
+			"example": { "de": "Hast du morgen Zeit?", "en": "Do you have time tomorrow?" },
+			"reviewed": false
+		},
+		{
+			"id": "hunger",
+			"lemma": "Hunger",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "hunger",
+			"example": { "de": "Ich habe großen Hunger.", "en": "I am very hungry." },
+			"reviewed": false
+		},
+		{
+			"id": "durst",
+			"lemma": "Durst",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "thirst",
+			"example": { "de": "Hast du Durst?", "en": "Are you thirsty?" },
+			"reviewed": false
+		},
+		{
+			"id": "hilfe",
+			"lemma": "Hilfe",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "help",
+			"example": { "de": "Danke für deine Hilfe.", "en": "Thank you for your help." },
+			"reviewed": false
+		},
+		{
+			"id": "beruf",
+			"lemma": "Beruf",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Berufe",
+			"gloss": "profession",
+			"example": { "de": "Was ist Ihr Beruf?", "en": "What is your profession?" },
+			"reviewed": false
+		},
+		{
+			"id": "pause",
+			"lemma": "Pause",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Pausen",
+			"gloss": "break",
+			"example": { "de": "Wir machen eine kurze Pause.", "en": "We are taking a short break." },
+			"reviewed": false
+		},
+		{
+			"id": "vormittag",
+			"lemma": "Vormittag",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Vormittage",
+			"gloss": "late morning",
+			"example": {
+				"de": "Am Vormittag habe ich Unterricht.",
+				"en": "In the late morning I have lessons."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "nachmittag",
+			"lemma": "Nachmittag",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Nachmittage",
+			"gloss": "afternoon",
+			"example": {
+				"de": "Am Nachmittag gehe ich schwimmen.",
+				"en": "In the afternoon I am going swimming."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "wochenende",
+			"lemma": "Wochenende",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Wochenenden",
+			"gloss": "weekend",
+			"example": {
+				"de": "Am Wochenende besuchen wir meine Eltern.",
+				"en": "At the weekend we are visiting my parents."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "datum",
+			"lemma": "Datum",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Daten",
+			"gloss": "date (calendar)",
+			"example": { "de": "Welches Datum haben wir heute?", "en": "What is the date today?" },
+			"reviewed": false
+		}
+	]
+}
