@@ -1,0 +1,113 @@
+{
+	"level": "A2",
+	"topic": "traffic",
+	"words": [
+		{
+			"id": "ampel",
+			"lemma": "Ampel",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Ampeln",
+			"gloss": "traffic light",
+			"example": { "de": "Die Ampel ist rot.", "en": "The traffic light is red." },
+			"reviewed": false
+		},
+		{
+			"id": "verkehr",
+			"lemma": "Verkehr",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "traffic",
+			"example": { "de": "Es gibt heute viel Verkehr.", "en": "There is a lot of traffic today." },
+			"reviewed": false
+		},
+		{
+			"id": "stau",
+			"lemma": "Stau",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Staus",
+			"gloss": "traffic jam",
+			"example": { "de": "Wir stehen im Stau.", "en": "We are stuck in a traffic jam." },
+			"reviewed": false
+		},
+		{
+			"id": "parkplatz",
+			"lemma": "Parkplatz",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Parkplätze",
+			"gloss": "car park",
+			"example": { "de": "Der Parkplatz ist voll.", "en": "The car park is full." },
+			"reviewed": false
+		},
+		{
+			"id": "unfall",
+			"lemma": "Unfall",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Unfälle",
+			"gloss": "accident",
+			"example": {
+				"de": "Es gibt einen Unfall auf der Straße.",
+				"en": "There is an accident on the road."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "fuehrerschein",
+			"lemma": "Führerschein",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Führerscheine",
+			"gloss": "driving licence",
+			"example": { "de": "Ich habe einen Führerschein.", "en": "I have a driving licence." },
+			"reviewed": false
+		},
+		{
+			"id": "tankstelle",
+			"lemma": "Tankstelle",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Tankstellen",
+			"gloss": "petrol station",
+			"example": {
+				"de": "Die Tankstelle ist an der Autobahn.",
+				"en": "The petrol station is on the motorway."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "benzin",
+			"lemma": "Benzin",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "petrol",
+			"example": { "de": "Das Benzin ist teuer.", "en": "Petrol is expensive." },
+			"reviewed": false
+		},
+		{
+			"id": "autobahn",
+			"lemma": "Autobahn",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Autobahnen",
+			"gloss": "motorway",
+			"example": { "de": "Wir fahren auf der Autobahn.", "en": "We are driving on the motorway." },
+			"reviewed": false
+		},
+		{
+			"id": "fussgaenger",
+			"lemma": "Fußgänger",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Fußgänger",
+			"gloss": "pedestrian",
+			"example": {
+				"de": "Der Fußgänger wartet an der Ampel.",
+				"en": "The pedestrian waits at the traffic light."
+			},
+			"reviewed": false
+		}
+	]
+}
