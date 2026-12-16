@@ -1,0 +1,92 @@
+{
+	"level": "A2",
+	"topic": "communication",
+	"words": [
+		{
+			"id": "fragen",
+			"lemma": "fragen",
+			"pos": "verb",
+			"gloss": "to ask (a question)",
+			"example": { "de": "Ich frage den Lehrer.", "en": "I ask the teacher." },
+			"reviewed": false
+		},
+		{
+			"id": "antworten",
+			"lemma": "antworten",
+			"pos": "verb",
+			"gloss": "to answer",
+			"example": { "de": "Sie antwortet nicht.", "en": "She does not answer." },
+			"reviewed": false
+		},
+		{
+			"id": "erzaehlen",
+			"lemma": "erzählen",
+			"pos": "verb",
+			"gloss": "to tell (a story)",
+			"example": { "de": "Er erzählt eine Geschichte.", "en": "He tells a story." },
+			"reviewed": false
+		},
+		{
+			"id": "telefonieren",
+			"lemma": "telefonieren",
+			"pos": "verb",
+			"gloss": "to phone",
+			"example": {
+				"de": "Ich telefoniere mit meiner Mutter.",
+				"en": "I am on the phone with my mother."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "erklaeren",
+			"lemma": "erklären",
+			"pos": "verb",
+			"gloss": "to explain",
+			"example": { "de": "Sie erklärt die Aufgabe.", "en": "She explains the task." },
+			"reviewed": false
+		},
+		{
+			"id": "rufen",
+			"lemma": "rufen",
+			"pos": "verb",
+			"gloss": "to call (summon)",
+			"example": { "de": "Er ruft den Arzt.", "en": "He calls the doctor." },
+			"reviewed": false
+		},
+		{
+			"id": "bitten",
+			"lemma": "bitten",
+			"pos": "verb",
+			"gloss": "to ask (for something)",
+			"example": { "de": "Ich bitte sie um Hilfe.", "en": "I ask her for help." },
+			"reviewed": false
+		},
+		{
+			"id": "einladen",
+			"lemma": "einladen",
+			"pos": "verb",
+			"gloss": "to invite",
+			"example": { "de": "Ich lade dich zum Essen ein.", "en": "I invite you to dinner." },
+			"reviewed": false
+		},
+		{
+			"id": "vorschlagen",
+			"lemma": "vorschlagen",
+			"pos": "verb",
+			"gloss": "to suggest",
+			"example": { "de": "Er schlägt einen Film vor.", "en": "He suggests a film." },
+			"reviewed": false
+		},
+		{
+			"id": "besprechen",
+			"lemma": "besprechen",
+			"pos": "verb",
+			"gloss": "to discuss",
+			"example": {
+				"de": "Sie bespricht das Problem mit dem Chef.",
+				"en": "She discusses the problem with the boss."
+			},
+			"reviewed": false
+		}
+	]
+}
