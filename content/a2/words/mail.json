@@ -38,7 +38,10 @@
 			"article": "das",
 			"plural": "Pakete",
 			"gloss": "parcel",
-			"example": { "de": "Das Paket ist schwer.", "en": "The parcel is heavy." },
+			"example": {
+				"de": "Gestern ist ein Paket für dich angekommen.",
+				"en": "A parcel arrived for you yesterday."
+			},
 			"reviewed": false
 		},
 		{
@@ -58,7 +61,10 @@
 			"article": "die",
 			"plural": "E-Mails",
 			"gloss": "email",
-			"example": { "de": "Ich schreibe eine E-Mail.", "en": "I am writing an email." },
+			"example": {
+				"de": "Ich habe dir gestern eine E-Mail geschickt.",
+				"en": "I sent you an email yesterday."
+			},
 			"reviewed": false
 		},
 		{

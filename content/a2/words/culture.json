@@ -31,7 +31,10 @@
 			"article": "der",
 			"plural": "Romane",
 			"gloss": "novel",
-			"example": { "de": "Der Roman ist lang.", "en": "The novel is long." },
+			"example": {
+				"de": "Ich habe den Roman in drei Tagen gelesen.",
+				"en": "I read the novel in three days."
+			},
 			"reviewed": false
 		},
 		{
@@ -62,8 +65,8 @@
 			"plural": "Ausstellungen",
 			"gloss": "exhibition",
 			"example": {
-				"de": "Die Ausstellung ist im Museum.",
-				"en": "The exhibition is in the museum."
+				"de": "Ich möchte die Ausstellung besuchen, weil ich Kunst mag.",
+				"en": "I would like to visit the exhibition because I like art."
 			},
 			"reviewed": false
 		},

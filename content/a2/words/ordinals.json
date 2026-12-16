@@ -23,7 +23,10 @@
 			"lemma": "dritte",
 			"pos": "other",
 			"gloss": "third",
-			"example": { "de": "Das ist die dritte Tür.", "en": "That is the third door." },
+			"example": {
+				"de": "Nehmen Sie die dritte Straße links.",
+				"en": "Take the third street on the left."
+			},
 			"reviewed": false
 		},
 		{
@@ -87,7 +90,10 @@
 			"lemma": "letzte",
 			"pos": "other",
 			"gloss": "last",
-			"example": { "de": "Das ist der letzte Zug.", "en": "That is the last train." },
+			"example": {
+				"de": "Der letzte Zug ist schon abgefahren.",
+				"en": "The last train has already left."
+			},
 			"reviewed": false
 		}
 	]

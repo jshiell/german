@@ -9,7 +9,10 @@
 			"article": "der",
 			"plural": "Geburtstage",
 			"gloss": "birthday",
-			"example": { "de": "Morgen habe ich Geburtstag.", "en": "Tomorrow is my birthday." },
+			"example": {
+				"de": "Ich habe ihm zum Geburtstag ein Buch geschenkt.",
+				"en": "I gave him a book for his birthday."
+			},
 			"reviewed": false
 		},
 		{
@@ -42,7 +45,10 @@
 			"article": "das",
 			"plural": "Geschenke",
 			"gloss": "present",
-			"example": { "de": "Das Geschenk ist für dich.", "en": "The present is for you." },
+			"example": {
+				"de": "Ich habe ein Geschenk für meine Mutter gekauft.",
+				"en": "I bought a present for my mother."
+			},
 			"reviewed": false
 		},
 		{

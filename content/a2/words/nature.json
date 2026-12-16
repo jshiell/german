@@ -9,7 +9,10 @@
 			"article": "der",
 			"plural": "Wälder",
 			"gloss": "forest",
-			"example": { "de": "Wir gehen im Wald spazieren.", "en": "We are walking in the forest." },
+			"example": {
+				"de": "Wir sind am Sonntag im Wald spazieren gegangen.",
+				"en": "We went for a walk in the forest on Sunday."
+			},
 			"reviewed": false
 		},
 		{
@@ -29,7 +32,10 @@
 			"article": "der",
 			"plural": "Berge",
 			"gloss": "mountain",
-			"example": { "de": "Der Berg ist hoch.", "en": "The mountain is high." },
+			"example": {
+				"de": "Wenn das Wetter gut ist, kann man vom Berg weit sehen.",
+				"en": "If the weather is good, you can see far from the mountain."
+			},
 			"reviewed": false
 		},
 		{

@@ -47,7 +47,10 @@
 			"lemma": "schwer",
 			"pos": "adjective",
 			"gloss": "heavy / difficult",
-			"example": { "de": "Die Tasche ist schwer.", "en": "The bag is heavy." },
+			"example": {
+				"de": "Die Tasche ist so schwer, dass ich sie nicht tragen kann.",
+				"en": "The bag is so heavy that I cannot carry it."
+			},
 			"reviewed": false
 		},
 		{
@@ -55,7 +58,10 @@
 			"lemma": "voll",
 			"pos": "adjective",
 			"gloss": "full",
-			"example": { "de": "Der Bus ist voll.", "en": "The bus is full." },
+			"example": {
+				"de": "Der Bus ist voll, deshalb nehme ich den nächsten.",
+				"en": "The bus is full, so I take the next one."
+			},
 			"reviewed": false
 		},
 		{
