@@ -204,6 +204,16 @@ test('typing the German for an English card is marked correct', async ({ page })
 	await expect(page.getByTestId('front')).toHaveText('milk');
 });
 
+test('typing an alternative answer is marked correct', async ({ page }) => {
+	await reachEnglishCards(page);
+	await page.getByRole('checkbox', { name: 'Typed' }).check();
+
+	await page.getByLabel('Answer').fill('Laib');
+	await page.getByRole('button', { name: 'Check' }).click();
+
+	await expect(page.getByTestId('feedback')).toHaveText('Correct');
+});
+
 test('a typed answer is announced through a status region that is there before it', async ({
 	page
 }) => {

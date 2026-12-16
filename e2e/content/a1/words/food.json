@@ -9,6 +9,7 @@
 			"article": "das",
 			"plural": "Brote",
 			"gloss": "bread",
+			"alternatives": ["der Laib"],
 			"example": { "de": "Ich esse Brot.", "en": "I eat bread." },
 			"reviewed": true
 		},
