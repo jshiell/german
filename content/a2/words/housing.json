@@ -1,0 +1,111 @@
+{
+	"level": "A2",
+	"topic": "housing",
+	"words": [
+		{
+			"id": "miete",
+			"lemma": "Miete",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Mieten",
+			"gloss": "rent",
+			"example": { "de": "Die Miete ist zu hoch.", "en": "The rent is too high." },
+			"reviewed": false
+		},
+		{
+			"id": "vermieter",
+			"lemma": "Vermieter",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Vermieter",
+			"gloss": "landlord",
+			"example": { "de": "Der Vermieter wohnt im Haus.", "en": "The landlord lives in the house." },
+			"reviewed": false
+		},
+		{
+			"id": "moebel",
+			"lemma": "Möbel",
+			"pos": "other",
+			"article": "die",
+			"gloss": "furniture (pieces)",
+			"example": { "de": "Wir brauchen neue Möbel.", "en": "We need new furniture." },
+			"reviewed": false
+		},
+		{
+			"id": "treppe",
+			"lemma": "Treppe",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Treppen",
+			"gloss": "stairs",
+			"example": { "de": "Die Treppe ist sehr steil.", "en": "The stairs are very steep." },
+			"reviewed": false
+		},
+		{
+			"id": "toilette",
+			"lemma": "Toilette",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Toiletten",
+			"gloss": "toilet",
+			"example": { "de": "Wo ist die Toilette, bitte?", "en": "Where is the toilet, please?" },
+			"reviewed": false
+		},
+		{
+			"id": "stock",
+			"lemma": "Stock",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "storey (im ersten Stock)",
+			"alternatives": ["die Etage"],
+			"example": { "de": "Wir wohnen im zweiten Stock.", "en": "We live on the second floor." },
+			"reviewed": false
+		},
+		{
+			"id": "eingang",
+			"lemma": "Eingang",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Eingänge",
+			"gloss": "entrance",
+			"example": {
+				"de": "Der Eingang ist auf der linken Seite.",
+				"en": "The entrance is on the left."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ausgang",
+			"lemma": "Ausgang",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Ausgänge",
+			"gloss": "exit",
+			"example": { "de": "Wo ist der Ausgang?", "en": "Where is the exit?" },
+			"reviewed": false
+		},
+		{
+			"id": "formular",
+			"lemma": "Formular",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Formulare",
+			"gloss": "form (to fill in)",
+			"example": { "de": "Bitte füllen Sie das Formular aus.", "en": "Please fill in the form." },
+			"reviewed": false
+		},
+		{
+			"id": "krankenkasse",
+			"lemma": "Krankenkasse",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Krankenkassen",
+			"gloss": "health insurance",
+			"example": {
+				"de": "Meine Krankenkasse bezahlt den Arzt.",
+				"en": "My health insurance pays for the doctor."
+			},
+			"reviewed": false
+		}
+	]
+}

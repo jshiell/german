@@ -99,6 +99,7 @@
 			"article": "die",
 			"plural": "Etagen",
 			"gloss": "floor (storey)",
+			"alternatives": ["der Stock"],
 			"example": { "de": "Mein Zimmer ist auf dieser Etage.", "en": "My room is on this floor." },
 			"reviewed": false
 		},
