@@ -1,0 +1,51 @@
+{
+	"id": "modal-muessen-duerfen",
+	"level": "A2",
+	"title": "müssen and dürfen",
+	"explanation": "Müssen means must, have to; dürfen means may, be allowed to. Müssen: ich muss, du musst, er muss, wir müssen. Dürfen: ich darf, du darfst, er darf, wir dürfen. The other verb stays in the infinitive at the end: Ich muss heute arbeiten. Du darfst hier nicht parken.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "modal-muessen-duerfen-muss",
+			"type": "typed",
+			"sentence": "Ich ___ heute arbeiten. (müssen)",
+			"translation": "I have to work today.",
+			"accepted": ["muss"],
+			"reviewed": false
+		},
+		{
+			"id": "modal-muessen-duerfen-darfst",
+			"type": "typed",
+			"sentence": "Du ___ hier nicht parken. (dürfen)",
+			"translation": "You are not allowed to park here.",
+			"accepted": ["darfst"],
+			"reviewed": false
+		},
+		{
+			"id": "modal-muessen-duerfen-er-muss",
+			"type": "choice",
+			"sentence": "Er ___ früh aufstehen. (müssen)",
+			"translation": "He has to get up early.",
+			"accepted": ["muss"],
+			"distractors": ["müssen", "musst", "mussen"],
+			"reviewed": false
+		},
+		{
+			"id": "modal-muessen-duerfen-wir-duerfen",
+			"type": "choice",
+			"sentence": "Wir ___ heute nicht arbeiten. (dürfen)",
+			"translation": "We are not allowed to work today.",
+			"accepted": ["dürfen"],
+			"distractors": ["darf", "darfst", "dürft"],
+			"reviewed": false
+		},
+		{
+			"id": "modal-muessen-duerfen-kinder",
+			"type": "typed",
+			"sentence": "Die Kinder ___ nicht laut sein. (dürfen)",
+			"translation": "The children must not be loud.",
+			"accepted": ["dürfen"],
+			"reviewed": false
+		}
+	]
+}
