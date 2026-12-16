@@ -1,0 +1,117 @@
+{
+	"level": "A2",
+	"topic": "connectors",
+	"words": [
+		{
+			"id": "weil",
+			"lemma": "weil",
+			"pos": "other",
+			"gloss": "because (verb last)",
+			"example": {
+				"de": "Ich bleibe zu Hause, weil ich müde bin.",
+				"en": "I am staying at home because I am tired."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "denn",
+			"lemma": "denn",
+			"pos": "other",
+			"gloss": "because (main clause)",
+			"example": {
+				"de": "Ich bleibe zu Hause, denn ich bin müde.",
+				"en": "I am staying at home, for I am tired."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "dass",
+			"lemma": "dass",
+			"pos": "other",
+			"gloss": "that",
+			"example": { "de": "Ich weiß, dass du Hunger hast.", "en": "I know that you are hungry." },
+			"reviewed": false
+		},
+		{
+			"id": "wenn",
+			"lemma": "wenn",
+			"pos": "other",
+			"gloss": "if / when",
+			"example": { "de": "Wenn es regnet, bleibe ich hier.", "en": "If it rains, I stay here." },
+			"reviewed": false
+		},
+		{
+			"id": "deshalb",
+			"lemma": "deshalb",
+			"pos": "other",
+			"gloss": "therefore",
+			"example": {
+				"de": "Ich bin krank, deshalb bleibe ich im Bett.",
+				"en": "I am ill, so I am staying in bed."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "dann",
+			"lemma": "dann",
+			"pos": "other",
+			"gloss": "then",
+			"example": { "de": "Erst esse ich, dann lese ich.", "en": "First I eat, then I read." },
+			"reviewed": false
+		},
+		{
+			"id": "danach",
+			"lemma": "danach",
+			"pos": "other",
+			"gloss": "afterwards",
+			"example": { "de": "Danach gehe ich schlafen.", "en": "Afterwards I go to sleep." },
+			"reviewed": false
+		},
+		{
+			"id": "zuerst",
+			"lemma": "zuerst",
+			"pos": "other",
+			"gloss": "first (of all)",
+			"example": { "de": "Zuerst trinke ich Kaffee.", "en": "First of all I drink coffee." },
+			"reviewed": false
+		},
+		{
+			"id": "auch",
+			"lemma": "auch",
+			"pos": "other",
+			"gloss": "also / too",
+			"example": { "de": "Ich komme auch.", "en": "I am coming too." },
+			"reviewed": false
+		},
+		{
+			"id": "nur",
+			"lemma": "nur",
+			"pos": "other",
+			"gloss": "only",
+			"example": { "de": "Ich habe nur zehn Euro.", "en": "I have only ten euros." },
+			"reviewed": false
+		},
+		{
+			"id": "sondern",
+			"lemma": "sondern",
+			"pos": "other",
+			"gloss": "but rather",
+			"example": {
+				"de": "Ich trinke nicht Tee, sondern Kaffee.",
+				"en": "I am not drinking tea but coffee."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ausserdem",
+			"lemma": "außerdem",
+			"pos": "other",
+			"gloss": "besides / in addition",
+			"example": {
+				"de": "Ich bin müde. Außerdem habe ich Hunger.",
+				"en": "I am tired. Besides, I am hungry."
+			},
+			"reviewed": false
+		}
+	]
+}
