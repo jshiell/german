@@ -1,0 +1,164 @@
+{
+	"level": "A2",
+	"topic": "everyday-verbs",
+	"words": [
+		{
+			"id": "vergessen",
+			"lemma": "vergessen",
+			"pos": "verb",
+			"gloss": "to forget",
+			"example": {
+				"de": "Du darfst den Termin nicht vergessen.",
+				"en": "You must not forget the appointment."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verlieren",
+			"lemma": "verlieren",
+			"pos": "verb",
+			"gloss": "to lose",
+			"example": {
+				"de": "Unsere Mannschaft hat das Spiel verloren.",
+				"en": "Our team lost the game."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "suchen",
+			"lemma": "suchen",
+			"pos": "verb",
+			"gloss": "to look for",
+			"example": {
+				"de": "Sie sucht eine Wohnung in der Stadt.",
+				"en": "She is looking for a flat in the city."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "warten",
+			"lemma": "warten",
+			"pos": "verb",
+			"gloss": "to wait",
+			"example": {
+				"de": "Ich warte seit zehn Minuten auf den Bus.",
+				"en": "I have been waiting for the bus for ten minutes."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "besuchen",
+			"lemma": "besuchen",
+			"pos": "verb",
+			"gloss": "to visit (a person)",
+			"example": {
+				"de": "Am Wochenende besuche ich meine Oma.",
+				"en": "At the weekend I am visiting my grandma."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "bestellen",
+			"lemma": "bestellen",
+			"pos": "verb",
+			"gloss": "to order",
+			"example": {
+				"de": "Er hat einen Kaffee und ein Brötchen bestellt.",
+				"en": "He ordered a coffee and a bread roll."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "kochen",
+			"lemma": "kochen",
+			"pos": "verb",
+			"gloss": "to cook",
+			"example": {
+				"de": "Sie kocht heute Abend Suppe.",
+				"en": "She is cooking soup this evening."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "putzen",
+			"lemma": "putzen",
+			"pos": "verb",
+			"gloss": "to clean",
+			"example": {
+				"de": "Ich muss noch das Bad putzen.",
+				"en": "I still have to clean the bathroom."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zeigen",
+			"lemma": "zeigen",
+			"pos": "verb",
+			"gloss": "to show",
+			"example": { "de": "Kannst du mir das Foto zeigen?", "en": "Can you show me the photo?" },
+			"reviewed": false
+		},
+		{
+			"id": "glauben",
+			"lemma": "glauben",
+			"pos": "verb",
+			"gloss": "to believe",
+			"example": { "de": "Ich glaube dir nicht.", "en": "I do not believe you." },
+			"reviewed": false
+		},
+		{
+			"id": "dauern",
+			"lemma": "dauern",
+			"pos": "verb",
+			"gloss": "to last (take time)",
+			"example": { "de": "Wie lange dauert der Kurs?", "en": "How long does the course last?" },
+			"reviewed": false
+		},
+		{
+			"id": "feiern",
+			"lemma": "feiern",
+			"pos": "verb",
+			"gloss": "to celebrate",
+			"example": {
+				"de": "Er feiert morgen seinen Geburtstag.",
+				"en": "He is celebrating his birthday tomorrow."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verkaufen",
+			"lemma": "verkaufen",
+			"pos": "verb",
+			"gloss": "to sell",
+			"example": { "de": "Sie hat ihr altes Auto verkauft.", "en": "She sold her old car." },
+			"reviewed": false
+		},
+		{
+			"id": "verdienen",
+			"lemma": "verdienen",
+			"pos": "verb",
+			"gloss": "to earn",
+			"example": { "de": "Er verdient nicht viel Geld.", "en": "He does not earn much money." },
+			"reviewed": false
+		},
+		{
+			"id": "mieten",
+			"lemma": "mieten",
+			"pos": "verb",
+			"gloss": "to rent",
+			"example": { "de": "Ich möchte ein Auto mieten.", "en": "I would like to rent a car." },
+			"reviewed": false
+		},
+		{
+			"id": "reservieren",
+			"lemma": "reservieren",
+			"pos": "verb",
+			"gloss": "to reserve",
+			"example": {
+				"de": "Ich habe einen Tisch für vier Personen reserviert.",
+				"en": "I reserved a table for four people."
+			},
+			"reviewed": false
+		}
+	]
+}
