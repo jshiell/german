@@ -1,0 +1,109 @@
+{
+	"level": "A2",
+	"topic": "celebrations",
+	"words": [
+		{
+			"id": "geburtstag",
+			"lemma": "Geburtstag",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Geburtstage",
+			"gloss": "birthday",
+			"example": { "de": "Morgen habe ich Geburtstag.", "en": "Tomorrow is my birthday." },
+			"reviewed": false
+		},
+		{
+			"id": "fest",
+			"lemma": "Fest",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Feste",
+			"gloss": "celebration",
+			"example": {
+				"de": "Das Fest beginnt um acht Uhr.",
+				"en": "The celebration starts at eight o'clock."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "party",
+			"lemma": "Party",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Partys",
+			"gloss": "party",
+			"example": { "de": "Die Party ist am Samstag.", "en": "The party is on Saturday." },
+			"reviewed": false
+		},
+		{
+			"id": "geschenk",
+			"lemma": "Geschenk",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Geschenke",
+			"gloss": "present",
+			"example": { "de": "Das Geschenk ist für dich.", "en": "The present is for you." },
+			"reviewed": false
+		},
+		{
+			"id": "hochzeit",
+			"lemma": "Hochzeit",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Hochzeiten",
+			"gloss": "wedding",
+			"example": { "de": "Die Hochzeit ist im Sommer.", "en": "The wedding is in summer." },
+			"reviewed": false
+		},
+		{
+			"id": "weihnachten",
+			"lemma": "Weihnachten",
+			"pos": "other",
+			"gloss": "Christmas",
+			"example": {
+				"de": "Wir feiern Weihnachten zu Hause.",
+				"en": "We celebrate Christmas at home."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ostern",
+			"lemma": "Ostern",
+			"pos": "other",
+			"gloss": "Easter",
+			"example": { "de": "Ostern ist im Frühling.", "en": "Easter is in spring." },
+			"reviewed": false
+		},
+		{
+			"id": "kuchen",
+			"lemma": "Kuchen",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Kuchen",
+			"gloss": "cake",
+			"example": { "de": "Der Kuchen ist lecker.", "en": "The cake is delicious." },
+			"reviewed": false
+		},
+		{
+			"id": "kerze",
+			"lemma": "Kerze",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Kerzen",
+			"gloss": "candle",
+			"example": { "de": "Die Kerze brennt.", "en": "The candle is burning." },
+			"reviewed": false
+		},
+		{
+			"id": "gratulieren",
+			"lemma": "gratulieren",
+			"pos": "verb",
+			"gloss": "to congratulate",
+			"example": {
+				"de": "Ich gratuliere dir zum Geburtstag.",
+				"en": "I congratulate you on your birthday."
+			},
+			"reviewed": false
+		}
+	]
+}
