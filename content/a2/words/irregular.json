@@ -1,0 +1,105 @@
+{
+	"level": "A2",
+	"topic": "irregular",
+	"words": [
+		{
+			"id": "bringen",
+			"lemma": "bringen",
+			"pos": "verb",
+			"gloss": "to bring",
+			"example": { "de": "Ich habe dir Brot gebracht.", "en": "I brought you bread." },
+			"reviewed": false
+		},
+		{
+			"id": "denken",
+			"lemma": "denken",
+			"pos": "verb",
+			"gloss": "to think",
+			"example": { "de": "Er hat an dich gedacht.", "en": "He thought of you." },
+			"reviewed": false
+		},
+		{
+			"id": "geben",
+			"lemma": "geben",
+			"pos": "verb",
+			"gloss": "to give",
+			"example": { "de": "Sie hat mir das Buch gegeben.", "en": "She gave me the book." },
+			"reviewed": false
+		},
+		{
+			"id": "finden",
+			"lemma": "finden",
+			"pos": "verb",
+			"gloss": "to find",
+			"example": { "de": "Ich habe den Schlüssel gefunden.", "en": "I found the key." },
+			"reviewed": false
+		},
+		{
+			"id": "bleiben",
+			"lemma": "bleiben",
+			"pos": "verb",
+			"gloss": "to stay",
+			"example": { "de": "Er ist zu Hause geblieben.", "en": "He stayed at home." },
+			"reviewed": false
+		},
+		{
+			"id": "kennen",
+			"lemma": "kennen",
+			"pos": "verb",
+			"gloss": "to know (a person or place)",
+			"example": { "de": "Ich habe ihn gut gekannt.", "en": "I knew him well." },
+			"reviewed": false
+		},
+		{
+			"id": "helfen",
+			"lemma": "helfen",
+			"pos": "verb",
+			"gloss": "to help",
+			"example": { "de": "Er hat mir geholfen.", "en": "He helped me." },
+			"reviewed": false
+		},
+		{
+			"id": "treffen",
+			"lemma": "treffen",
+			"pos": "verb",
+			"gloss": "to meet",
+			"example": { "de": "Ich habe sie gestern getroffen.", "en": "I met her yesterday." },
+			"reviewed": false
+		},
+		{
+			"id": "tragen",
+			"lemma": "tragen",
+			"pos": "verb",
+			"gloss": "to carry / to wear",
+			"example": { "de": "Sie hat eine rote Jacke getragen.", "en": "She wore a red jacket." },
+			"reviewed": false
+		},
+		{
+			"id": "lassen",
+			"lemma": "lassen",
+			"pos": "verb",
+			"gloss": "to leave (behind) / to let",
+			"example": {
+				"de": "Er hat das Handy zu Hause gelassen.",
+				"en": "He left his phone at home."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gewinnen",
+			"lemma": "gewinnen",
+			"pos": "verb",
+			"gloss": "to win",
+			"example": { "de": "Du hast das Spiel gewonnen.", "en": "You won the game." },
+			"reviewed": false
+		},
+		{
+			"id": "bekommen",
+			"lemma": "bekommen",
+			"pos": "verb",
+			"gloss": "to get / to receive",
+			"example": { "de": "Ich habe einen Brief bekommen.", "en": "I received a letter." },
+			"reviewed": false
+		}
+	]
+}
