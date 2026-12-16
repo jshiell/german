@@ -45,6 +45,43 @@ Content for level A2: about 310 words in 30 decks and 15 grammar points of 5 ite
 14. **Known behaviour, not changed:** the daily new-item allowance is shared across levels (see Problem).
 15. **Out of scope:** UI, new exercise types, word-order items, B1 grammar (obwohl, Konjunktiv), and any change to A1.
 
+## Word lists (cycle 0 draft, for the user's approval)
+
+Ids are the lemma lowercased and transliterated to ASCII (ä ae, ö oe, ü ue, ß ss), with the article and plural as in decisions 7 and 8. Exceptions: reflexive ids are `sich-<verb>` and the lemma is `sich <verb>`; `E-Mail` is `e-mail`; Post is `die-post` (mail) and the post office is `das-postamt` (places). Homograph allocation: Post, Postamt (mail, places); Rezept only in `doctor` (kitchen has Kochbuch); Bank only in `places` (money has Konto); Gast only in `people` (hotel has no Gast); buchen only in `hotel`; Ampel only in `traffic`, Kreuzung only in `directions`; Termin only in `office`; See (der, lake) only in `nature` (Meer exists in A1); Schlüssel only in `household`. Glosses follow decision 12 and are fixed when drafting.
+
+- **prepositions (12):** mit, ohne, bei, nach, von, zu, für, gegen, durch, um, seit, aus.
+- **connectors (12):** weil, denn, dass, wenn, deshalb, dann, danach, zuerst, auch, nur, sondern, außerdem.
+- **irregular (12):** bringen, denken, geben, finden, bleiben, kennen, helfen, treffen, tragen, lassen, gewinnen, bekommen.
+- **reflexive (10):** sich freuen, waschen, setzen, fühlen, interessieren, erinnern, anziehen, beeilen, ausruhen, entschuldigen.
+- **communication (10):** fragen, antworten, erzählen, telefonieren, erklären, rufen, bitten, einladen, vorschlagen, besprechen.
+- **adverbs (10):** vielleicht, wirklich, leider, schon, noch, bald, wieder, ziemlich, zusammen, allein.
+- **people (10):** Nachbar, Gast, Leute (plural-only, `other`), Paar, Mensch, Person, Junge, Mädchen, Chef, Kollege.
+- **household (10):** Schlüssel, Spiegel, Waschmaschine, Fernseher, Vorhang, Handtuch, Seife, Dusche, Müll, Wand.
+- **kitchen (10):** Löffel, Gabel, Messer, Topf, Pfanne, Herd, Kühlschrank, Tasse, Kochbuch, Ofen.
+- **places (12):** Bank, Postamt, Bibliothek, Rathaus, Polizei, Schwimmbad, Theater, Bäckerei, Café, Spielplatz, Fabrik, Zentrum.
+- **directions (10):** links, rechts, geradeaus, Ecke, Kreuzung, Norden, Süden, Osten, Westen, Weg.
+- **railway (10):** Gleis, Fahrkarte, Fahrplan, Abfahrt, Ankunft, Verspätung, Bahnsteig, Anschluss, Abteil, umsteigen.
+- **traffic (10):** Ampel, Verkehr, Stau, Parkplatz, Unfall, Führerschein, Tankstelle, Benzin, Autobahn, Fußgänger.
+- **hotel (10):** Rezeption, Doppelzimmer, Einzelzimmer, Frühstück, Reservierung, Aufzug, Übernachtung, buchen, Etage, Ausweis.
+- **holiday (10):** Sehenswürdigkeit, Reiseführer, Souvenir, Foto, Zelt, Insel, Wanderung, Sonnenbrille, Ferien (plural-only, `other`), besichtigen.
+- **feelings (12):** glücklich, traurig, wütend, nervös, froh, zufrieden, überrascht, einsam, stolz, Angst, Freude, lieben.
+- **character (10):** freundlich, nett, lustig, ernst, ruhig, ehrlich, höflich, fleißig, faul, klug.
+- **appearance (10):** hübsch, hässlich, dünn, dick, schlank, blond, Bart, Brille, Glatze, Locke.
+- **doctor (10):** Rezept, Praxis, Patient, Untersuchung, Verband, Impfung, Allergie, Grippe, Zahnarzt, Wartezimmer.
+- **sports (10):** Mannschaft, Tor, Ball, Training, Spieler, Wettkampf, schwimmen, trainieren, Verein, Schiedsrichter.
+- **technology (10):** Computer, Handy, Internet, Bildschirm, Tastatur, Drucker, Kamera, Datei, Passwort, Ladegerät.
+- **office (10):** Büro, Termin, Besprechung, Vertrag, Bewerbung, Lebenslauf, Gehalt, Firma, Kunde, Aufgabe.
+- **course (10):** Kurs, Teilnehmer, Übung, Wörterbuch, Satz, Grammatik, Aussprache, Fehler, wiederholen, üben.
+- **money (10):** Konto, Kreditkarte, Bargeld, Münze, Euro, Cent, sparen, Rabatt, Quittung, abheben.
+- **mail (10):** Post, Brief, Briefmarke, Paket, Umschlag, Adresse, E-Mail, Postkarte, schicken, Absender.
+- **nature (10):** Wald, Fluss, Berg, See, Baum, Blume, Feld, Himmel, Natur, Wiese.
+- **ordinals (10, `other`):** erste, zweite, dritte, vierte, fünfte, sechste, siebte, achte, zehnte, letzte.
+- **celebrations (10):** Geburtstag, Fest, Party, Geschenk, Hochzeit, Weihnachten, Ostern, Kuchen, Kerze, gratulieren.
+- **culture (10):** Kunst, Geschichte, Roman, Gedicht, Bild, Ausstellung, Konzert, Tradition, Sprache, Zeitung.
+- **opposites (12):** hell, dunkel, laut, leise, leicht, schwer, voll, leer, richtig, falsch, nah, weit.
+
+Total 312 (66, 62, 62, 60, 62).
+
 ## Cycles (one commit each, suite green at every commit)
 
 Files are under `content/` unless noted.
