@@ -80,7 +80,7 @@
 			"pos": "phrase",
 			"gloss": "how much / how many",
 			"example": { "de": "Wie viel kostet das?", "en": "How much does that cost?" },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

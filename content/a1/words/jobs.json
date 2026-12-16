@@ -10,7 +10,7 @@
 			"plural": "Lehrer",
 			"gloss": "teacher (male)",
 			"example": { "de": "Mein Vater ist Lehrer.", "en": "My father is a teacher." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "arzt",
@@ -20,7 +20,7 @@
 			"plural": "Ärzte",
 			"gloss": "doctor (male)",
 			"example": { "de": "Der Arzt ist freundlich.", "en": "The doctor is friendly." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "koch",
@@ -30,7 +30,7 @@
 			"plural": "Köche",
 			"gloss": "cook (male)",
 			"example": { "de": "Der Koch macht eine Suppe.", "en": "The cook is making a soup." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verkaeufer",
@@ -40,7 +40,7 @@
 			"plural": "Verkäufer",
 			"gloss": "shop assistant (male)",
 			"example": { "de": "Der Verkäufer hilft mir.", "en": "The shop assistant helps me." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "polizist",
@@ -53,7 +53,7 @@
 				"de": "Der Polizist steht an der Straße.",
 				"en": "The police officer is standing by the road."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "baecker",
@@ -63,7 +63,7 @@
 			"plural": "Bäcker",
 			"gloss": "baker (male)",
 			"example": { "de": "Der Bäcker arbeitet früh.", "en": "The baker works early." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ingenieur",
@@ -73,7 +73,7 @@
 			"plural": "Ingenieure",
 			"gloss": "engineer (male)",
 			"example": { "de": "Mein Bruder ist Ingenieur.", "en": "My brother is an engineer." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "friseur",
@@ -86,7 +86,7 @@
 				"de": "Der Friseur schneidet meine Haare.",
 				"en": "The hairdresser is cutting my hair."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fahrer",
@@ -96,7 +96,7 @@
 			"plural": "Fahrer",
 			"gloss": "driver (male)",
 			"example": { "de": "Der Fahrer wartet am Bus.", "en": "The driver is waiting by the bus." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "pilot",
@@ -106,7 +106,7 @@
 			"plural": "Piloten",
 			"gloss": "pilot (male)",
 			"example": { "de": "Der Pilot ist im Flugzeug.", "en": "The pilot is in the aeroplane." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "arbeit",
@@ -115,7 +115,7 @@
 			"article": "die",
 			"gloss": "work",
 			"example": { "de": "Meine Arbeit ist interessant.", "en": "My work is interesting." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "lehrerin",
@@ -125,7 +125,7 @@
 			"plural": "Lehrerinnen",
 			"gloss": "teacher (female)",
 			"example": { "de": "Die Lehrerin ist freundlich.", "en": "The teacher is friendly." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "aerztin",
@@ -135,7 +135,7 @@
 			"plural": "Ärztinnen",
 			"gloss": "doctor (female)",
 			"example": { "de": "Die Ärztin hilft mir.", "en": "The doctor helps me." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verkaeuferin",
@@ -145,7 +145,7 @@
 			"plural": "Verkäuferinnen",
 			"gloss": "shop assistant (female)",
 			"example": { "de": "Die Verkäuferin ist nett.", "en": "The shop assistant is nice." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "koechin",
@@ -155,7 +155,7 @@
 			"plural": "Köchinnen",
 			"gloss": "cook (female)",
 			"example": { "de": "Die Köchin kocht Suppe.", "en": "The cook is making soup." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "polizistin",
@@ -168,7 +168,7 @@
 				"de": "Die Polizistin steht an der Straße.",
 				"en": "The police officer is standing by the road."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "baeckerin",
@@ -178,7 +178,7 @@
 			"plural": "Bäckerinnen",
 			"gloss": "baker (female)",
 			"example": { "de": "Die Bäckerin backt Brot.", "en": "The baker is baking bread." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ingenieurin",
@@ -188,7 +188,7 @@
 			"plural": "Ingenieurinnen",
 			"gloss": "engineer (female)",
 			"example": { "de": "Die Ingenieurin arbeitet viel.", "en": "The engineer works a lot." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "friseurin",
@@ -201,7 +201,7 @@
 				"de": "Die Friseurin schneidet Haare.",
 				"en": "The hairdresser is cutting hair."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fahrerin",
@@ -211,7 +211,7 @@
 			"plural": "Fahrerinnen",
 			"gloss": "driver (female)",
 			"example": { "de": "Die Fahrerin wartet am Bus.", "en": "The driver is waiting by the bus." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "pilotin",
@@ -221,7 +221,7 @@
 			"plural": "Pilotinnen",
 			"gloss": "pilot (female)",
 			"example": { "de": "Die Pilotin fliegt nach Rom.", "en": "The pilot is flying to Rome." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

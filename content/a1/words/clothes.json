@@ -110,7 +110,7 @@
 			"plural": "Taschen",
 			"gloss": "bag",
 			"example": { "de": "Meine Tasche ist schwer.", "en": "My bag is heavy." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

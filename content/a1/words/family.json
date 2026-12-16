@@ -113,7 +113,7 @@
 			"plural": "Männer",
 			"gloss": "man",
 			"example": { "de": "Der Mann liest ein Buch.", "en": "The man is reading a book." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "frau",
@@ -123,7 +123,7 @@
 			"plural": "Frauen",
 			"gloss": "woman",
 			"example": { "de": "Die Frau wohnt in Berlin.", "en": "The woman lives in Berlin." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "freund",
@@ -133,7 +133,7 @@
 			"plural": "Freunde",
 			"gloss": "friend",
 			"example": { "de": "Mein Freund heißt Tom.", "en": "My friend is called Tom." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "eltern",
@@ -142,7 +142,7 @@
 			"article": "die",
 			"gloss": "parents",
 			"example": { "de": "Meine Eltern wohnen in Wien.", "en": "My parents live in Vienna." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

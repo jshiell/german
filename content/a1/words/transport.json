@@ -110,7 +110,7 @@
 			"plural": "Bahnhöfe",
 			"gloss": "station",
 			"example": { "de": "Der Bahnhof ist groß.", "en": "The station is big." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
