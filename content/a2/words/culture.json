@@ -1,0 +1,114 @@
+{
+	"level": "A2",
+	"topic": "culture",
+	"words": [
+		{
+			"id": "kunst",
+			"lemma": "Kunst",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "art",
+			"example": { "de": "Ich mag moderne Kunst.", "en": "I like modern art." },
+			"reviewed": false
+		},
+		{
+			"id": "geschichte",
+			"lemma": "Geschichte",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Geschichten",
+			"gloss": "history / story",
+			"example": {
+				"de": "Die Geschichte der Stadt ist interessant.",
+				"en": "The history of the town is interesting."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "roman",
+			"lemma": "Roman",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Romane",
+			"gloss": "novel",
+			"example": { "de": "Der Roman ist lang.", "en": "The novel is long." },
+			"reviewed": false
+		},
+		{
+			"id": "gedicht",
+			"lemma": "Gedicht",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Gedichte",
+			"gloss": "poem",
+			"example": { "de": "Das Gedicht ist kurz.", "en": "The poem is short." },
+			"reviewed": false
+		},
+		{
+			"id": "bild",
+			"lemma": "Bild",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Bilder",
+			"gloss": "picture",
+			"example": { "de": "Das Bild hängt an der Wand.", "en": "The picture hangs on the wall." },
+			"reviewed": false
+		},
+		{
+			"id": "ausstellung",
+			"lemma": "Ausstellung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Ausstellungen",
+			"gloss": "exhibition",
+			"example": {
+				"de": "Die Ausstellung ist im Museum.",
+				"en": "The exhibition is in the museum."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "konzert",
+			"lemma": "Konzert",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Konzerte",
+			"gloss": "concert",
+			"example": {
+				"de": "Das Konzert beginnt um acht Uhr.",
+				"en": "The concert starts at eight o'clock."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "tradition",
+			"lemma": "Tradition",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Traditionen",
+			"gloss": "tradition",
+			"example": { "de": "Das ist eine alte Tradition.", "en": "That is an old tradition." },
+			"reviewed": false
+		},
+		{
+			"id": "sprache",
+			"lemma": "Sprache",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Sprachen",
+			"gloss": "language",
+			"example": { "de": "Ich lerne eine neue Sprache.", "en": "I am learning a new language." },
+			"reviewed": false
+		},
+		{
+			"id": "zeitung",
+			"lemma": "Zeitung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Zeitungen",
+			"gloss": "newspaper",
+			"example": { "de": "Er liest die Zeitung.", "en": "He reads the newspaper." },
+			"reviewed": false
+		}
+	]
+}
