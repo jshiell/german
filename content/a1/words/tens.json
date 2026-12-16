@@ -1,0 +1,98 @@
+{
+	"level": "A1",
+	"topic": "tens",
+	"words": [
+		{
+			"id": "null",
+			"lemma": "null",
+			"pos": "other",
+			"gloss": "zero",
+			"example": { "de": "Das Spiel steht eins zu null.", "en": "The score is one to nil." },
+			"reviewed": false
+		},
+		{
+			"id": "einundzwanzig",
+			"lemma": "einundzwanzig",
+			"pos": "other",
+			"gloss": "twenty-one",
+			"example": {
+				"de": "Meine Schwester ist einundzwanzig Jahre alt.",
+				"en": "My sister is twenty-one years old."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "dreissig",
+			"lemma": "dreißig",
+			"pos": "other",
+			"gloss": "thirty",
+			"example": {
+				"de": "Die Reise dauert dreißig Minuten.",
+				"en": "The journey takes thirty minutes."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "vierzig",
+			"lemma": "vierzig",
+			"pos": "other",
+			"gloss": "forty",
+			"example": { "de": "Mein Vater ist vierzig.", "en": "My father is forty." },
+			"reviewed": false
+		},
+		{
+			"id": "fuenfzig",
+			"lemma": "fünfzig",
+			"pos": "other",
+			"gloss": "fifty",
+			"example": { "de": "Das Buch kostet fünfzig Euro.", "en": "The book costs fifty euros." },
+			"reviewed": false
+		},
+		{
+			"id": "sechzig",
+			"lemma": "sechzig",
+			"pos": "other",
+			"gloss": "sixty",
+			"example": { "de": "Eine Stunde hat sechzig Minuten.", "en": "An hour has sixty minutes." },
+			"reviewed": false
+		},
+		{
+			"id": "siebzig",
+			"lemma": "siebzig",
+			"pos": "other",
+			"gloss": "seventy",
+			"example": {
+				"de": "Meine Oma ist siebzig Jahre alt.",
+				"en": "My grandma is seventy years old."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "achtzig",
+			"lemma": "achtzig",
+			"pos": "other",
+			"gloss": "eighty",
+			"example": {
+				"de": "Der Bus fährt achtzig Kilometer pro Stunde.",
+				"en": "The bus goes eighty kilometres per hour."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "neunzig",
+			"lemma": "neunzig",
+			"pos": "other",
+			"gloss": "ninety",
+			"example": { "de": "Der Mantel kostet neunzig Euro.", "en": "The coat costs ninety euros." },
+			"reviewed": false
+		},
+		{
+			"id": "hundert",
+			"lemma": "hundert",
+			"pos": "other",
+			"gloss": "one hundred",
+			"example": { "de": "Ich habe hundert Euro.", "en": "I have one hundred euros." },
+			"reviewed": false
+		}
+	]
+}
