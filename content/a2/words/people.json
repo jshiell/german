@@ -1,0 +1,108 @@
+{
+	"level": "A2",
+	"topic": "people",
+	"words": [
+		{
+			"id": "nachbar",
+			"lemma": "Nachbar",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Nachbarn",
+			"gloss": "neighbour",
+			"example": { "de": "Mein Nachbar ist nett.", "en": "My neighbour is nice." },
+			"reviewed": false
+		},
+		{
+			"id": "gast",
+			"lemma": "Gast",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Gäste",
+			"gloss": "guest",
+			"example": { "de": "Der Gast sitzt am Tisch.", "en": "The guest is sitting at the table." },
+			"reviewed": false
+		},
+		{
+			"id": "leute",
+			"lemma": "Leute",
+			"pos": "other",
+			"article": "die",
+			"gloss": "people",
+			"example": { "de": "Die Leute sind freundlich.", "en": "The people are friendly." },
+			"reviewed": false
+		},
+		{
+			"id": "paar",
+			"lemma": "Paar",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Paare",
+			"gloss": "couple",
+			"example": { "de": "Das Paar wohnt in Wien.", "en": "The couple lives in Vienna." },
+			"reviewed": false
+		},
+		{
+			"id": "mensch",
+			"lemma": "Mensch",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Menschen",
+			"gloss": "human being",
+			"example": { "de": "Jeder Mensch braucht Wasser.", "en": "Every human being needs water." },
+			"reviewed": false
+		},
+		{
+			"id": "person",
+			"lemma": "Person",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Personen",
+			"gloss": "person",
+			"example": {
+				"de": "Ein Tisch für zwei Personen, bitte.",
+				"en": "A table for two people, please."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "junge",
+			"lemma": "Junge",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Jungen",
+			"gloss": "boy",
+			"example": { "de": "Der Junge spielt Fußball.", "en": "The boy plays football." },
+			"reviewed": false
+		},
+		{
+			"id": "maedchen",
+			"lemma": "Mädchen",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Mädchen",
+			"gloss": "girl",
+			"example": { "de": "Das Mädchen liest ein Buch.", "en": "The girl is reading a book." },
+			"reviewed": false
+		},
+		{
+			"id": "chef",
+			"lemma": "Chef",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Chefs",
+			"gloss": "boss",
+			"example": { "de": "Der Chef ist heute nicht da.", "en": "The boss is not here today." },
+			"reviewed": false
+		},
+		{
+			"id": "kollege",
+			"lemma": "Kollege",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Kollegen",
+			"gloss": "colleague",
+			"example": { "de": "Mein Kollege hilft mir.", "en": "My colleague helps me." },
+			"reviewed": false
+		}
+	]
+}
