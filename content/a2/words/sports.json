@@ -10,7 +10,7 @@
 			"plural": "Mannschaften",
 			"gloss": "team",
 			"alternatives": ["das Team"],
-			"example": { "de": "Die Mannschaft spielt gut.", "en": "The team plays well." },
+			"example": { "de": "Die Mannschaft hat gestern gewonnen.", "en": "The team won yesterday." },
 			"reviewed": false
 		},
 		{
@@ -20,7 +20,7 @@
 			"article": "das",
 			"plural": "Tore",
 			"gloss": "goal",
-			"example": { "de": "Er schießt ein Tor.", "en": "He scores a goal." },
+			"example": { "de": "Er hat zwei Tore geschossen.", "en": "He scored two goals." },
 			"reviewed": false
 		},
 		{

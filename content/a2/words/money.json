@@ -31,7 +31,10 @@
 			"pos": "noun",
 			"article": "das",
 			"gloss": "cash",
-			"example": { "de": "Ich habe kein Bargeld.", "en": "I have no cash." },
+			"example": {
+				"de": "Ich muss noch Bargeld abheben.",
+				"en": "I still have to withdraw some cash."
+			},
 			"reviewed": false
 		},
 		{
@@ -49,7 +52,10 @@
 			"lemma": "sparen",
 			"pos": "verb",
 			"gloss": "to save (money)",
-			"example": { "de": "Ich spare Geld.", "en": "I am saving money." },
+			"example": {
+				"de": "Ich spare Geld, weil ich ein Auto kaufen will.",
+				"en": "I am saving money because I want to buy a car."
+			},
 			"reviewed": false
 		},
 		{

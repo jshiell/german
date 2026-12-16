@@ -46,8 +46,8 @@
 			"plural": "Wörterbücher",
 			"gloss": "dictionary",
 			"example": {
-				"de": "Ich suche das Wort im Wörterbuch.",
-				"en": "I look the word up in the dictionary."
+				"de": "Wenn ich ein Wort nicht kenne, suche ich es im Wörterbuch.",
+				"en": "If I do not know a word, I look it up in the dictionary."
 			},
 			"reviewed": false
 		},
@@ -95,7 +95,7 @@
 			"lemma": "wiederholen",
 			"pos": "verb",
 			"gloss": "to repeat",
-			"example": { "de": "Er wiederholt das Wort.", "en": "He repeats the word." },
+			"example": { "de": "Kannst du das bitte wiederholen?", "en": "Can you repeat that, please?" },
 			"reviewed": false
 		},
 		{

@@ -36,8 +36,8 @@
 			"plural": "Patienten",
 			"gloss": "patient",
 			"example": {
-				"de": "Der Patient wartet im Wartezimmer.",
-				"en": "The patient is waiting in the waiting room."
+				"de": "Der Arzt hat den Patienten gründlich untersucht.",
+				"en": "The doctor examined the patient thoroughly."
 			},
 			"reviewed": false
 		},
@@ -90,7 +90,10 @@
 			"pos": "noun",
 			"article": "die",
 			"gloss": "flu",
-			"example": { "de": "Er hat die Grippe.", "en": "He has the flu." },
+			"example": {
+				"de": "Er ist zu Hause geblieben, weil er die Grippe hat.",
+				"en": "He stayed at home because he has the flu."
+			},
 			"reviewed": false
 		},
 		{

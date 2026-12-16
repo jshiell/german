@@ -22,7 +22,10 @@
 			"article": "der",
 			"plural": "Termine",
 			"gloss": "appointment",
-			"example": { "de": "Ich habe morgen einen Termin.", "en": "I have an appointment tomorrow." },
+			"example": {
+				"de": "Ich kann nicht kommen, weil ich einen Termin habe.",
+				"en": "I cannot come because I have an appointment."
+			},
 			"reviewed": false
 		},
 		{
@@ -56,7 +59,10 @@
 			"article": "die",
 			"plural": "Bewerbungen",
 			"gloss": "job application",
-			"example": { "de": "Ich schreibe eine Bewerbung.", "en": "I am writing a job application." },
+			"example": {
+				"de": "Ich habe gestern eine Bewerbung geschrieben.",
+				"en": "I wrote a job application yesterday."
+			},
 			"reviewed": false
 		},
 		{
@@ -96,7 +102,10 @@
 			"article": "der",
 			"plural": "Kunden",
 			"gloss": "customer (male)",
-			"example": { "de": "Der Kunde wartet.", "en": "The customer is waiting." },
+			"example": {
+				"de": "Ich habe den Kunden gestern angerufen.",
+				"en": "I phoned the customer yesterday."
+			},
 			"reviewed": false
 		},
 		{

@@ -19,7 +19,10 @@
 			"article": "das",
 			"plural": "Handys",
 			"gloss": "mobile phone",
-			"example": { "de": "Mein Handy ist kaputt.", "en": "My mobile phone is broken." },
+			"example": {
+				"de": "Kannst du mich auf dem Handy anrufen?",
+				"en": "Can you call me on my mobile?"
+			},
 			"reviewed": false
 		},
 		{
@@ -58,7 +61,10 @@
 			"article": "der",
 			"plural": "Drucker",
 			"gloss": "printer",
-			"example": { "de": "Der Drucker ist im Büro.", "en": "The printer is in the office." },
+			"example": {
+				"de": "Ich kann nichts drucken, weil der Drucker kaputt ist.",
+				"en": "I cannot print anything because the printer is broken."
+			},
 			"reviewed": false
 		},
 		{
@@ -78,7 +84,10 @@
 			"article": "die",
 			"plural": "Dateien",
 			"gloss": "file",
-			"example": { "de": "Ich öffne die Datei.", "en": "I am opening the file." },
+			"example": {
+				"de": "Ich habe die Datei per E-Mail geschickt.",
+				"en": "I sent the file by email."
+			},
 			"reviewed": false
 		},
 		{
