@@ -97,6 +97,70 @@
 			"gloss": "to understand",
 			"example": { "de": "Sie versteht das nicht.", "en": "She does not understand that." },
 			"reviewed": false
+		},
+		{
+			"id": "sein",
+			"lemma": "sein",
+			"pos": "verb",
+			"gloss": "to be",
+			"example": { "de": "Ich bin müde.", "en": "I am tired." },
+			"reviewed": false
+		},
+		{
+			"id": "haben",
+			"lemma": "haben",
+			"pos": "verb",
+			"gloss": "to have",
+			"example": { "de": "Er hat einen Hund.", "en": "He has a dog." },
+			"reviewed": false
+		},
+		{
+			"id": "arbeiten",
+			"lemma": "arbeiten",
+			"pos": "verb",
+			"gloss": "to work",
+			"example": { "de": "Sie arbeitet in einer Bank.", "en": "She works in a bank." },
+			"reviewed": false
+		},
+		{
+			"id": "spielen",
+			"lemma": "spielen",
+			"pos": "verb",
+			"gloss": "to play",
+			"example": { "de": "Du spielst gut Fußball.", "en": "You play football well." },
+			"reviewed": false
+		},
+		{
+			"id": "nehmen",
+			"lemma": "nehmen",
+			"pos": "verb",
+			"gloss": "to take",
+			"example": { "de": "Er nimmt den Bus.", "en": "He takes the bus." },
+			"reviewed": false
+		},
+		{
+			"id": "schlafen",
+			"lemma": "schlafen",
+			"pos": "verb",
+			"gloss": "to sleep",
+			"example": { "de": "Das Baby schläft.", "en": "The baby is sleeping." },
+			"reviewed": false
+		},
+		{
+			"id": "muessen",
+			"lemma": "müssen",
+			"pos": "verb",
+			"gloss": "must / to have to",
+			"example": { "de": "Ich muss heute arbeiten.", "en": "I have to work today." },
+			"reviewed": false
+		},
+		{
+			"id": "moegen",
+			"lemma": "mögen",
+			"pos": "verb",
+			"gloss": "to like",
+			"example": { "de": "Ich mag Kaffee.", "en": "I like coffee." },
+			"reviewed": false
 		}
 	]
 }
