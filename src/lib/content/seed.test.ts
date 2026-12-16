@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { loadContentDir } from '#lib/content/load.ts';
+import { LEVELS } from '#lib/levels.ts';
 
 const seedDir = path.join(import.meta.dirname, '..', '..', '..', 'content');
 
@@ -12,31 +13,34 @@ describe('seed content', () => {
 		expect(errors).toEqual([]);
 	});
 
-	it('lists every A1 deck and point in the order', () => {
+	it.each(LEVELS)('lists every %s deck and point in the order', (level) => {
 		const levels = JSON.parse(fs.readFileSync(path.join(seedDir, 'levels.json'), 'utf8'));
-		const listed = levels.order?.A1 ?? {};
+		const listed = levels.order?.[level] ?? {};
 
-		const decks = content.decks.filter((d) => d.level === 'A1').map((d) => d.topic);
-		const points = content.grammar.filter((p) => p.level === 'A1').map((p) => p.id);
+		const decks = content.decks.filter((d) => d.level === level).map((d) => d.topic);
+		const points = content.grammar.filter((p) => p.level === level).map((p) => p.id);
 
 		expect([...decks].sort()).toEqual([...(listed.decks ?? [])].sort());
 		expect([...points].sort()).toEqual([...(listed.points ?? [])].sort());
 	});
 
-	it('capitalises every answer option of a gap that starts the sentence', () => {
-		const offenders = content.grammar
-			.filter((p) => p.level === 'A1')
-			.flatMap((p) => p.items)
-			.filter((item) => item.sentence.startsWith('___'))
-			.filter((item) =>
-				[...item.accepted, ...('distractors' in item ? item.distractors : [])].some(
-					(option) => !/^\p{Lu}/u.test(option)
+	it.each(LEVELS)(
+		'capitalises every %s answer option of a gap that starts the sentence',
+		(level) => {
+			const offenders = content.grammar
+				.filter((p) => p.level === level)
+				.flatMap((p) => p.items)
+				.filter((item) => item.sentence.startsWith('___'))
+				.filter((item) =>
+					[...item.accepted, ...('distractors' in item ? item.distractors : [])].some(
+						(option) => !/^\p{Lu}/u.test(option)
+					)
 				)
-			)
-			.map((item) => item.id);
+				.map((item) => item.id);
 
-		expect(offenders).toEqual([]);
-	});
+			expect(offenders).toEqual([]);
+		}
+	);
 
 	it('keeps language names out of the nouns, so the gender drill skips them', () => {
 		const languages = ['englisch', 'deutsch-sprache', 'franzoesisch', 'spanisch', 'italienisch'];
