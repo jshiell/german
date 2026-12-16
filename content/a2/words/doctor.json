@@ -1,0 +1,117 @@
+{
+	"level": "A2",
+	"topic": "doctor",
+	"words": [
+		{
+			"id": "rezept",
+			"lemma": "Rezept",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Rezepte",
+			"gloss": "prescription",
+			"example": {
+				"de": "Der Arzt schreibt ein Rezept.",
+				"en": "The doctor writes a prescription."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "praxis",
+			"lemma": "Praxis",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Praxen",
+			"gloss": "doctor's surgery",
+			"example": {
+				"de": "Die Praxis ist am Montag offen.",
+				"en": "The surgery is open on Monday."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "patient",
+			"lemma": "Patient",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Patienten",
+			"gloss": "patient",
+			"example": {
+				"de": "Der Patient wartet im Wartezimmer.",
+				"en": "The patient is waiting in the waiting room."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "untersuchung",
+			"lemma": "Untersuchung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Untersuchungen",
+			"gloss": "examination",
+			"example": {
+				"de": "Die Untersuchung dauert zehn Minuten.",
+				"en": "The examination takes ten minutes."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verband",
+			"lemma": "Verband",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Verbände",
+			"gloss": "bandage",
+			"example": { "de": "Er hat einen Verband am Arm.", "en": "He has a bandage on his arm." },
+			"reviewed": false
+		},
+		{
+			"id": "impfung",
+			"lemma": "Impfung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Impfungen",
+			"gloss": "vaccination",
+			"example": { "de": "Die Impfung ist heute.", "en": "The vaccination is today." },
+			"reviewed": false
+		},
+		{
+			"id": "allergie",
+			"lemma": "Allergie",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Allergien",
+			"gloss": "allergy",
+			"example": { "de": "Ich habe eine Allergie.", "en": "I have an allergy." },
+			"reviewed": false
+		},
+		{
+			"id": "grippe",
+			"lemma": "Grippe",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "flu",
+			"example": { "de": "Er hat die Grippe.", "en": "He has the flu." },
+			"reviewed": false
+		},
+		{
+			"id": "zahnarzt",
+			"lemma": "Zahnarzt",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Zahnärzte",
+			"gloss": "dentist",
+			"example": { "de": "Ich gehe zum Zahnarzt.", "en": "I am going to the dentist." },
+			"reviewed": false
+		},
+		{
+			"id": "wartezimmer",
+			"lemma": "Wartezimmer",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Wartezimmer",
+			"gloss": "waiting room",
+			"example": { "de": "Das Wartezimmer ist voll.", "en": "The waiting room is full." },
+			"reviewed": false
+		}
+	]
+}
