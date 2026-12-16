@@ -104,6 +104,45 @@
 				"en": "My grandfather reads the newspaper."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "mann",
+			"lemma": "Mann",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Männer",
+			"gloss": "man",
+			"example": { "de": "Der Mann liest ein Buch.", "en": "The man is reading a book." },
+			"reviewed": false
+		},
+		{
+			"id": "frau",
+			"lemma": "Frau",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Frauen",
+			"gloss": "woman",
+			"example": { "de": "Die Frau wohnt in Berlin.", "en": "The woman lives in Berlin." },
+			"reviewed": false
+		},
+		{
+			"id": "freund",
+			"lemma": "Freund",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Freunde",
+			"gloss": "friend",
+			"example": { "de": "Mein Freund heißt Tom.", "en": "My friend is called Tom." },
+			"reviewed": false
+		},
+		{
+			"id": "eltern",
+			"lemma": "Eltern",
+			"pos": "other",
+			"article": "die",
+			"gloss": "parents",
+			"example": { "de": "Meine Eltern wohnen in Wien.", "en": "My parents live in Vienna." },
+			"reviewed": false
 		}
 	]
 }
