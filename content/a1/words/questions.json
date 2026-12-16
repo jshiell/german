@@ -73,6 +73,14 @@
 			"gloss": "which",
 			"example": { "de": "Welcher Bus fährt zum Bahnhof?", "en": "Which bus goes to the station?" },
 			"reviewed": true
+		},
+		{
+			"id": "wie-viel",
+			"lemma": "wie viel",
+			"pos": "phrase",
+			"gloss": "how much / how many",
+			"example": { "de": "Wie viel kostet das?", "en": "How much does that cost?" },
+			"reviewed": false
 		}
 	]
 }
