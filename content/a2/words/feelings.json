@@ -1,0 +1,108 @@
+{
+	"level": "A2",
+	"topic": "feelings",
+	"words": [
+		{
+			"id": "gluecklich",
+			"lemma": "glücklich",
+			"pos": "adjective",
+			"gloss": "happy",
+			"example": { "de": "Ich bin heute glücklich.", "en": "I am happy today." },
+			"reviewed": false
+		},
+		{
+			"id": "traurig",
+			"lemma": "traurig",
+			"pos": "adjective",
+			"gloss": "sad",
+			"example": { "de": "Er ist traurig.", "en": "He is sad." },
+			"reviewed": false
+		},
+		{
+			"id": "wuetend",
+			"lemma": "wütend",
+			"pos": "adjective",
+			"gloss": "angry",
+			"example": { "de": "Sie ist wütend.", "en": "She is angry." },
+			"reviewed": false
+		},
+		{
+			"id": "nervoes",
+			"lemma": "nervös",
+			"pos": "adjective",
+			"gloss": "nervous",
+			"example": { "de": "Ich bin vor der Prüfung nervös.", "en": "I am nervous before the exam." },
+			"reviewed": false
+		},
+		{
+			"id": "froh",
+			"lemma": "froh",
+			"pos": "adjective",
+			"gloss": "glad",
+			"example": { "de": "Ich bin froh, dass du da bist.", "en": "I am glad that you are here." },
+			"reviewed": false
+		},
+		{
+			"id": "zufrieden",
+			"lemma": "zufrieden",
+			"pos": "adjective",
+			"gloss": "satisfied",
+			"example": {
+				"de": "Sie ist mit dem Zimmer zufrieden.",
+				"en": "She is satisfied with the room."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ueberrascht",
+			"lemma": "überrascht",
+			"pos": "adjective",
+			"gloss": "surprised",
+			"example": { "de": "Er ist überrascht.", "en": "He is surprised." },
+			"reviewed": false
+		},
+		{
+			"id": "einsam",
+			"lemma": "einsam",
+			"pos": "adjective",
+			"gloss": "lonely",
+			"example": { "de": "Ich bin manchmal einsam.", "en": "I am sometimes lonely." },
+			"reviewed": false
+		},
+		{
+			"id": "stolz",
+			"lemma": "stolz",
+			"pos": "adjective",
+			"gloss": "proud",
+			"example": { "de": "Sie ist stolz auf ihren Sohn.", "en": "She is proud of her son." },
+			"reviewed": false
+		},
+		{
+			"id": "angst",
+			"lemma": "Angst",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Ängste",
+			"gloss": "fear",
+			"example": { "de": "Ich habe Angst.", "en": "I am afraid." },
+			"reviewed": false
+		},
+		{
+			"id": "freude",
+			"lemma": "Freude",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "joy",
+			"example": { "de": "Die Musik macht mir Freude.", "en": "Music gives me joy." },
+			"reviewed": false
+		},
+		{
+			"id": "lieben",
+			"lemma": "lieben",
+			"pos": "verb",
+			"gloss": "to love",
+			"example": { "de": "Ich liebe dich.", "en": "I love you." },
+			"reviewed": false
+		}
+	]
+}
