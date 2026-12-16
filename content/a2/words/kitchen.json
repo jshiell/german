@@ -39,7 +39,10 @@
 			"article": "der",
 			"plural": "Töpfe",
 			"gloss": "pot",
-			"example": { "de": "Der Topf ist heiß.", "en": "The pot is hot." },
+			"example": {
+				"de": "Ich habe die Suppe im Topf gekocht.",
+				"en": "I cooked the soup in the pot."
+			},
 			"reviewed": false
 		},
 		{
@@ -59,7 +62,10 @@
 			"article": "der",
 			"plural": "Herde",
 			"gloss": "cooker",
-			"example": { "de": "Der Herd ist an.", "en": "The cooker is on." },
+			"example": {
+				"de": "Er hat den Herd nicht ausgemacht.",
+				"en": "He did not turn the cooker off."
+			},
 			"reviewed": false
 		},
 		{

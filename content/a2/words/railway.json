@@ -23,7 +23,10 @@
 			"plural": "Fahrkarten",
 			"gloss": "ticket",
 			"alternatives": ["das Ticket"],
-			"example": { "de": "Ich kaufe eine Fahrkarte.", "en": "I am buying a ticket." },
+			"example": {
+				"de": "Ich habe die Fahrkarte am Automaten gekauft.",
+				"en": "I bought the ticket at the machine."
+			},
 			"reviewed": false
 		},
 		{
@@ -69,7 +72,10 @@
 			"article": "die",
 			"plural": "Verspätungen",
 			"gloss": "delay",
-			"example": { "de": "Der Zug hat Verspätung.", "en": "The train is delayed." },
+			"example": {
+				"de": "Der Zug hatte eine Stunde Verspätung.",
+				"en": "The train was an hour late."
+			},
 			"reviewed": false
 		},
 		{
@@ -97,7 +103,10 @@
 			"lemma": "umsteigen",
 			"pos": "verb",
 			"gloss": "to change (trains)",
-			"example": { "de": "Ich steige in Köln um.", "en": "I change trains in Cologne." },
+			"example": {
+				"de": "Du musst in Köln umsteigen.",
+				"en": "You have to change trains in Cologne."
+			},
 			"reviewed": false
 		}
 	]

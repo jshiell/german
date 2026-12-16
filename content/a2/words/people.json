@@ -9,7 +9,10 @@
 			"article": "der",
 			"plural": "Nachbarn",
 			"gloss": "neighbour (male)",
-			"example": { "de": "Mein Nachbar ist nett.", "en": "My neighbour is nice." },
+			"example": {
+				"de": "Ich kenne meinen Nachbarn schon lange.",
+				"en": "I have known my neighbour for a long time."
+			},
 			"reviewed": false
 		},
 		{
@@ -68,7 +71,7 @@
 			"article": "der",
 			"plural": "Menschen",
 			"gloss": "human being",
-			"example": { "de": "Jeder Mensch braucht Wasser.", "en": "Every human being needs water." },
+			"example": { "de": "Ich kenne diesen Menschen nicht.", "en": "I do not know this person." },
 			"reviewed": false
 		},
 		{
@@ -91,7 +94,10 @@
 			"article": "der",
 			"plural": "Jungen",
 			"gloss": "boy",
-			"example": { "de": "Der Junge spielt Fußball.", "en": "The boy plays football." },
+			"example": {
+				"de": "Ich kenne den Jungen aus der Schule.",
+				"en": "I know the boy from school."
+			},
 			"reviewed": false
 		},
 		{
@@ -111,7 +117,10 @@
 			"article": "der",
 			"plural": "Chefs",
 			"gloss": "boss (male)",
-			"example": { "de": "Der Chef ist heute nicht da.", "en": "The boss is not here today." },
+			"example": {
+				"de": "Der Chef muss heute lange arbeiten.",
+				"en": "The boss has to work late today."
+			},
 			"reviewed": false
 		},
 		{
@@ -131,7 +140,10 @@
 			"article": "der",
 			"plural": "Kollegen",
 			"gloss": "colleague (male)",
-			"example": { "de": "Mein Kollege hilft mir.", "en": "My colleague helps me." },
+			"example": {
+				"de": "Ich muss meinen Kollegen etwas fragen.",
+				"en": "I have to ask my colleague something."
+			},
 			"reviewed": false
 		},
 		{

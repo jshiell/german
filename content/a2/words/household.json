@@ -9,7 +9,7 @@
 			"article": "der",
 			"plural": "Schlüssel",
 			"gloss": "key",
-			"example": { "de": "Wo ist mein Schlüssel?", "en": "Where is my key?" },
+			"example": { "de": "Ich habe meinen Schlüssel verloren.", "en": "I have lost my key." },
 			"reviewed": false
 		},
 		{
@@ -29,7 +29,10 @@
 			"article": "die",
 			"plural": "Waschmaschinen",
 			"gloss": "washing machine",
-			"example": { "de": "Die Waschmaschine ist kaputt.", "en": "The washing machine is broken." },
+			"example": {
+				"de": "Die Waschmaschine ist kaputt, deshalb wasche ich mit der Hand.",
+				"en": "The washing machine is broken, so I wash by hand."
+			},
 			"reviewed": false
 		},
 		{
@@ -49,7 +52,7 @@
 			"article": "der",
 			"plural": "Vorhänge",
 			"gloss": "curtain",
-			"example": { "de": "Der Vorhang ist grün.", "en": "The curtain is green." },
+			"example": { "de": "Sie hat den Vorhang zugezogen.", "en": "She drew the curtain." },
 			"reviewed": false
 		},
 		{

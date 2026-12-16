@@ -7,7 +7,10 @@
 			"lemma": "links",
 			"pos": "other",
 			"gloss": "left",
-			"example": { "de": "Das Hotel ist links.", "en": "The hotel is on the left." },
+			"example": {
+				"de": "Wenn du links gehst, siehst du das Hotel.",
+				"en": "If you go left, you will see the hotel."
+			},
 			"reviewed": false
 		},
 		{
@@ -100,7 +103,10 @@
 			"article": "der",
 			"plural": "Wege",
 			"gloss": "way / path",
-			"example": { "de": "Ich kenne den Weg.", "en": "I know the way." },
+			"example": {
+				"de": "Können Sie mir den Weg zum Bahnhof zeigen?",
+				"en": "Can you show me the way to the station?"
+			},
 			"reviewed": false
 		}
 	]

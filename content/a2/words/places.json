@@ -22,7 +22,10 @@
 			"article": "die",
 			"plural": "Bibliotheken",
 			"gloss": "library",
-			"example": { "de": "Ich lese in der Bibliothek.", "en": "I read in the library." },
+			"example": {
+				"de": "Ich muss ein Buch in die Bibliothek zurückbringen.",
+				"en": "I have to take a book back to the library."
+			},
 			"reviewed": false
 		},
 		{
@@ -74,7 +77,10 @@
 			"article": "die",
 			"plural": "Bäckereien",
 			"gloss": "bakery",
-			"example": { "de": "Die Bäckerei verkauft Brot.", "en": "The bakery sells bread." },
+			"example": {
+				"de": "Ich habe in der Bäckerei Brötchen gekauft.",
+				"en": "I bought rolls at the bakery."
+			},
 			"reviewed": false
 		},
 		{
