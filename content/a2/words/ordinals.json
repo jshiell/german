@@ -67,6 +67,14 @@
 			"reviewed": false
 		},
 		{
+			"id": "neunte",
+			"lemma": "neunte",
+			"pos": "other",
+			"gloss": "ninth",
+			"example": { "de": "Der neunte Monat ist September.", "en": "The ninth month is September." },
+			"reviewed": false
+		},
+		{
 			"id": "zehnte",
 			"lemma": "zehnte",
 			"pos": "other",

@@ -45,26 +45,6 @@
 			"reviewed": false
 		},
 		{
-			"id": "euro",
-			"lemma": "Euro",
-			"pos": "noun",
-			"article": "der",
-			"plural": "Euro",
-			"gloss": "euro",
-			"example": { "de": "Das kostet fünf Euro.", "en": "That costs five euros." },
-			"reviewed": false
-		},
-		{
-			"id": "cent",
-			"lemma": "Cent",
-			"pos": "noun",
-			"article": "der",
-			"plural": "Cent",
-			"gloss": "cent",
-			"example": { "de": "Das kostet fünfzig Cent.", "en": "That costs fifty cents." },
-			"reviewed": false
-		},
-		{
 			"id": "sparen",
 			"lemma": "sparen",
 			"pos": "verb",

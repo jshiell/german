@@ -76,17 +76,6 @@
 			"gloss": "to suggest",
 			"example": { "de": "Er schlägt einen Film vor.", "en": "He suggests a film." },
 			"reviewed": false
-		},
-		{
-			"id": "besprechen",
-			"lemma": "besprechen",
-			"pos": "verb",
-			"gloss": "to discuss",
-			"example": {
-				"de": "Sie bespricht das Problem mit dem Chef.",
-				"en": "She discusses the problem with the boss."
-			},
-			"reviewed": false
 		}
 	]
 }

@@ -16,16 +16,6 @@
 			"reviewed": false
 		},
 		{
-			"id": "das-postamt",
-			"lemma": "Postamt",
-			"pos": "noun",
-			"article": "das",
-			"plural": "Postämter",
-			"gloss": "post office",
-			"example": { "de": "Das Postamt ist am Markt.", "en": "The post office is at the market." },
-			"reviewed": false
-		},
-		{
 			"id": "bibliothek",
 			"lemma": "Bibliothek",
 			"pos": "noun",

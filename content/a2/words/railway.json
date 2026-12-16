@@ -92,16 +92,6 @@
 			"reviewed": false
 		},
 		{
-			"id": "abteil",
-			"lemma": "Abteil",
-			"pos": "noun",
-			"article": "das",
-			"plural": "Abteile",
-			"gloss": "compartment",
-			"example": { "de": "Das Abteil ist leer.", "en": "The compartment is empty." },
-			"reviewed": false
-		},
-		{
 			"id": "umsteigen",
 			"lemma": "umsteigen",
 			"pos": "verb",

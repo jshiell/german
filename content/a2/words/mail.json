@@ -42,16 +42,6 @@
 			"reviewed": false
 		},
 		{
-			"id": "umschlag",
-			"lemma": "Umschlag",
-			"pos": "noun",
-			"article": "der",
-			"plural": "Umschläge",
-			"gloss": "envelope",
-			"example": { "de": "Der Umschlag ist weiß.", "en": "The envelope is white." },
-			"reviewed": false
-		},
-		{
 			"id": "adresse",
 			"lemma": "Adresse",
 			"pos": "noun",
@@ -97,8 +87,8 @@
 			"plural": "Absender",
 			"gloss": "sender",
 			"example": {
-				"de": "Der Absender steht auf dem Umschlag.",
-				"en": "The sender is on the envelope."
+				"de": "Der Absender steht auf dem Brief.",
+				"en": "The sender is on the letter."
 			},
 			"reviewed": false
 		}

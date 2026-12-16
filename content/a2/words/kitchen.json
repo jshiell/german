@@ -83,19 +83,6 @@
 			"reviewed": false
 		},
 		{
-			"id": "kochbuch",
-			"lemma": "Kochbuch",
-			"pos": "noun",
-			"article": "das",
-			"plural": "Kochbücher",
-			"gloss": "cookbook",
-			"example": {
-				"de": "Das Kochbuch ist von meiner Oma.",
-				"en": "The cookbook is from my grandma."
-			},
-			"reviewed": false
-		},
-		{
 			"id": "ofen",
 			"lemma": "Ofen",
 			"pos": "noun",

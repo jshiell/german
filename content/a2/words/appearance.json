@@ -71,16 +71,6 @@
 			"reviewed": false
 		},
 		{
-			"id": "glatze",
-			"lemma": "Glatze",
-			"pos": "noun",
-			"article": "die",
-			"plural": "Glatzen",
-			"gloss": "bald head",
-			"example": { "de": "Mein Onkel hat eine Glatze.", "en": "My uncle has a bald head." },
-			"reviewed": false
-		},
-		{
 			"id": "locke",
 			"lemma": "Locke",
 			"pos": "noun",

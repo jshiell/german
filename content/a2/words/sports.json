@@ -55,16 +55,6 @@
 			"reviewed": false
 		},
 		{
-			"id": "wettkampf",
-			"lemma": "Wettkampf",
-			"pos": "noun",
-			"article": "der",
-			"plural": "Wettkämpfe",
-			"gloss": "competition",
-			"example": { "de": "Der Wettkampf ist am Sonntag.", "en": "The competition is on Sunday." },
-			"reviewed": false
-		},
-		{
 			"id": "schwimmen",
 			"lemma": "schwimmen",
 			"pos": "verb",
@@ -91,16 +81,6 @@
 			"plural": "Vereine",
 			"gloss": "club",
 			"example": { "de": "Er ist im Sportverein.", "en": "He is in the sports club." },
-			"reviewed": false
-		},
-		{
-			"id": "schiedsrichter",
-			"lemma": "Schiedsrichter",
-			"pos": "noun",
-			"article": "der",
-			"plural": "Schiedsrichter",
-			"gloss": "referee",
-			"example": { "de": "Der Schiedsrichter pfeift.", "en": "The referee blows the whistle." },
 			"reviewed": false
 		}
 	]
