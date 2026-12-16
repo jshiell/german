@@ -101,3 +101,5 @@ Order notes: cycle 8 precedes cycles 11 to 13 so no fixed text references a remo
 - No test pins an A2 sentence or gloss (grep above).
 
 ## Deviations
+
+- Cycle 0: the id, lemma and gloss script found no clash for the 139 new words. No gloss is shared across decks today; A1 `Freund` is "friend", so `freundin` "friend (female)" is distinct. The eleven section 5 repeats (items whose filled sentence appears in their explanation): `comparative-schnell`, `dass-clauses-weiss`, `dass-clauses-sagt`, `dative-verbs-hilft`, `modal-muessen-duerfen-muss`, `modal-muessen-duerfen-darfst`, `modal-wollen-sollen-will`, `modal-wollen-sollen-sollst`, `perfekt-sein-fahren`, `prepositions-direction-legen`, `prepositions-direction-liegen`. Cycles 11 to 13 clear them by changing the explanation example.

@@ -104,3 +104,5 @@ Files are under `content/` unless noted.
 None change in meaning. Two `seed.test.ts` tests are generalised over `LEVELS` (cycle 1). `cli.test.ts`, `report.test.ts`, `virtual-content.test.ts` and `validate-content` stay green at every commit; the e2e specs build `e2e/content`, so A2 content does not reach them. No test pins A2 German text or counts (`seed.test.ts:41-50` pins five A1 language ids).
 
 ## Deviations
+
+- Plan 22 (A2 review fixes) runs before cycle 10. Cycle 10 also reviews the new batches I to K (decks `separable`, `everyday-verbs`, `verbs-dative`, `positions`, `modals`, `two-way`, `small-words`, `adjectives`, `everyday-nouns`, `family`, `food`, `housing`, `phrases`).
