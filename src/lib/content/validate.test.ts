@@ -483,6 +483,25 @@ describe('word files', () => {
 		});
 	});
 
+	it('rejects an alternative equal to another word in the deck', () => {
+		const adverb = (id: string, lemma: string, alternatives?: string[]) => ({
+			id,
+			lemma,
+			pos: 'adverb',
+			gloss: id,
+			alternatives,
+			example: { de: 'Ja.', en: 'Yes.' },
+			reviewed: false
+		});
+		const words = [adverb('deshalb', 'deshalb', ['darum']), adverb('darum', 'darum')];
+
+		const { errors } = validateContent([{ path: 'a1/words/food.json', data: { ...food, words } }]);
+
+		expect(errors).toHaveLength(1);
+		expect(errors[0]).toMatchObject({ path: 'words.0.alternatives.0' });
+		expect(errors[0]?.message).toContain('words.1');
+	});
+
 	it('rejects a noun without an article', () => {
 		const noun = { ...food.words[0], article: undefined };
 

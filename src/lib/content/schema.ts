@@ -61,6 +61,19 @@ export const WordFileSchema = z
 		words: z.array(WordSchema).min(1)
 	})
 	.superRefine((deck, ctx) => {
+		const indexByLemma = new Map<string, number>();
+		deck.words.forEach((word, i) => indexByLemma.set(bareForm(word.lemma, false), i));
+		deck.words.forEach((word, i) => {
+			word.alternatives?.forEach((alternative, j) => {
+				const other = indexByLemma.get(bareForm(alternative, word.article !== undefined));
+				if (other === undefined || other === i) return;
+				ctx.addIssue({
+					code: 'custom',
+					path: ['words', i, 'alternatives', j],
+					message: `alternative "${alternative}" is the lemma of words.${other}`
+				});
+			});
+		});
 		const firstIndexByGloss = new Map<string, number>();
 		deck.words.forEach((word, i) => {
 			const key = word.gloss.trim().toLowerCase();
