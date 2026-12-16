@@ -465,6 +465,11 @@ describe('word files', () => {
 			['a word with an article needs the article on an alternative', { article: 'die' }, 'Team'],
 			['the article prefix is case-sensitive', { article: 'die' }, 'Das Team'],
 			[
+				'a plural-only word with an article needs the article on an alternative',
+				{ pos: 'other', article: 'die' },
+				'Team'
+			],
+			[
 				'a word without an article may not use an article prefix',
 				{ pos: 'other', article: undefined },
 				'das Team'
