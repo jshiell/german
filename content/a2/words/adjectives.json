@@ -1,0 +1,114 @@
+{
+	"level": "A2",
+	"topic": "adjectives",
+	"words": [
+		{
+			"id": "wichtig",
+			"lemma": "wichtig",
+			"pos": "adjective",
+			"gloss": "important",
+			"example": { "de": "Das Treffen ist sehr wichtig.", "en": "The meeting is very important." },
+			"reviewed": false
+		},
+		{
+			"id": "interessant",
+			"lemma": "interessant",
+			"pos": "adjective",
+			"gloss": "interesting",
+			"example": {
+				"de": "Der Film war richtig interessant.",
+				"en": "The film was really interesting."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "langweilig",
+			"lemma": "langweilig",
+			"pos": "adjective",
+			"gloss": "boring",
+			"example": {
+				"de": "Die Party war leider langweilig.",
+				"en": "The party was boring, unfortunately."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "schwierig",
+			"lemma": "schwierig",
+			"pos": "adjective",
+			"gloss": "difficult (tricky)",
+			"example": {
+				"de": "Die Frage ist ziemlich schwierig.",
+				"en": "The question is quite difficult."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "kaputt",
+			"lemma": "kaputt",
+			"pos": "adjective",
+			"gloss": "broken",
+			"example": { "de": "Mein Handy ist kaputt.", "en": "My phone is broken." },
+			"reviewed": false
+		},
+		{
+			"id": "nass",
+			"lemma": "nass",
+			"pos": "adjective",
+			"gloss": "wet",
+			"example": { "de": "Meine Schuhe sind nass.", "en": "My shoes are wet." },
+			"reviewed": false
+		},
+		{
+			"id": "sauber",
+			"lemma": "sauber",
+			"pos": "adjective",
+			"gloss": "clean",
+			"example": { "de": "Das Zimmer ist sauber.", "en": "The room is clean." },
+			"reviewed": false
+		},
+		{
+			"id": "schmutzig",
+			"lemma": "schmutzig",
+			"pos": "adjective",
+			"gloss": "dirty",
+			"example": { "de": "Deine Hose ist schmutzig.", "en": "Your trousers are dirty." },
+			"reviewed": false
+		},
+		{
+			"id": "lecker",
+			"lemma": "lecker",
+			"pos": "adjective",
+			"gloss": "tasty",
+			"example": { "de": "Der Kuchen schmeckt lecker.", "en": "The cake tastes delicious." },
+			"reviewed": false
+		},
+		{
+			"id": "suess",
+			"lemma": "süß",
+			"pos": "adjective",
+			"gloss": "sweet",
+			"example": { "de": "Der Tee ist mir zu süß.", "en": "The tea is too sweet for me." },
+			"reviewed": false
+		},
+		{
+			"id": "puenktlich",
+			"lemma": "pünktlich",
+			"pos": "adjective",
+			"gloss": "punctual",
+			"example": { "de": "Der Zug ist pünktlich angekommen.", "en": "The train arrived on time." },
+			"reviewed": false
+		},
+		{
+			"id": "gefaehrlich",
+			"lemma": "gefährlich",
+			"pos": "adjective",
+			"gloss": "dangerous",
+			"example": {
+				"de": "Die Straße ist nachts gefährlich.",
+				"en": "The road is dangerous at night."
+			},
+			"reviewed": false
+		}
+	]
+}
