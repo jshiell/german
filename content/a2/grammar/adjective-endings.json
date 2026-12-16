@@ -1,0 +1,51 @@
+{
+	"id": "adjective-endings",
+	"level": "A2",
+	"title": "Adjective endings",
+	"explanation": "An adjective before a noun takes an ending. After ein-: masculine nominative -er (ein kleiner Hund), feminine -e (eine kleine Katze), neuter -es (ein neues Haus); masculine accusative -en (einen kleinen Hund). After der, die, das: -e in the nominative singular (der alte Mann, die kleine Katze) and -en in the masculine accusative (den blauen Mantel).",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "adjective-endings-hund",
+			"type": "typed",
+			"sentence": "Ich sehe einen ___ Hund. (klein)",
+			"translation": "I see a small dog.",
+			"accepted": ["kleinen"],
+			"reviewed": false
+		},
+		{
+			"id": "adjective-endings-katze",
+			"type": "typed",
+			"sentence": "Das ist eine ___ Katze. (klein)",
+			"translation": "That is a small cat.",
+			"accepted": ["kleine"],
+			"reviewed": false
+		},
+		{
+			"id": "adjective-endings-haus",
+			"type": "choice",
+			"sentence": "Er hat ein ___ Haus. (neu)",
+			"translation": "He has a new house.",
+			"accepted": ["neues"],
+			"distractors": ["neue", "neuen", "neuer"],
+			"reviewed": false
+		},
+		{
+			"id": "adjective-endings-mantel",
+			"type": "choice",
+			"sentence": "Ich kaufe den ___ Mantel. (blau)",
+			"translation": "I am buying the blue coat.",
+			"accepted": ["blauen"],
+			"distractors": ["blaue", "blauer", "blaues"],
+			"reviewed": false
+		},
+		{
+			"id": "adjective-endings-mann",
+			"type": "typed",
+			"sentence": "Der ___ Mann liest die Zeitung. (alt)",
+			"translation": "The old man is reading the newspaper.",
+			"accepted": ["alte"],
+			"reviewed": false
+		}
+	]
+}
