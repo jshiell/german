@@ -36,6 +36,29 @@
 			"reviewed": false
 		},
 		{
+			"id": "flughafen",
+			"lemma": "Flughafen",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Flughäfen",
+			"gloss": "airport",
+			"example": {
+				"de": "Der Flughafen ist weit von der Stadt.",
+				"en": "The airport is far from the city."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "flug",
+			"lemma": "Flug",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Flüge",
+			"gloss": "flight",
+			"example": { "de": "Der Flug dauert zwei Stunden.", "en": "The flight takes two hours." },
+			"reviewed": false
+		},
+		{
 			"id": "foto",
 			"lemma": "Foto",
 			"pos": "noun",

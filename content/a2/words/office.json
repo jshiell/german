@@ -95,8 +95,21 @@
 			"pos": "noun",
 			"article": "der",
 			"plural": "Kunden",
-			"gloss": "customer",
+			"gloss": "customer (male)",
 			"example": { "de": "Der Kunde wartet.", "en": "The customer is waiting." },
+			"reviewed": false
+		},
+		{
+			"id": "kundin",
+			"lemma": "Kundin",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Kundinnen",
+			"gloss": "customer (female)",
+			"example": {
+				"de": "Die Kundin bezahlt an der Kasse.",
+				"en": "The customer is paying at the till."
+			},
 			"reviewed": false
 		},
 		{

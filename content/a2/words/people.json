@@ -8,8 +8,28 @@
 			"pos": "noun",
 			"article": "der",
 			"plural": "Nachbarn",
-			"gloss": "neighbour",
+			"gloss": "neighbour (male)",
 			"example": { "de": "Mein Nachbar ist nett.", "en": "My neighbour is nice." },
+			"reviewed": false
+		},
+		{
+			"id": "nachbarin",
+			"lemma": "Nachbarin",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Nachbarinnen",
+			"gloss": "neighbour (female)",
+			"example": { "de": "Die Nachbarin hat einen Hund.", "en": "The neighbour has a dog." },
+			"reviewed": false
+		},
+		{
+			"id": "freundin",
+			"lemma": "Freundin",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Freundinnen",
+			"gloss": "friend (female)",
+			"example": { "de": "Meine Freundin wohnt in Wien.", "en": "My friend lives in Vienna." },
 			"reviewed": false
 		},
 		{
@@ -90,8 +110,18 @@
 			"pos": "noun",
 			"article": "der",
 			"plural": "Chefs",
-			"gloss": "boss",
+			"gloss": "boss (male)",
 			"example": { "de": "Der Chef ist heute nicht da.", "en": "The boss is not here today." },
+			"reviewed": false
+		},
+		{
+			"id": "chefin",
+			"lemma": "Chefin",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Chefinnen",
+			"gloss": "boss (female)",
+			"example": { "de": "Die Chefin ist heute nicht da.", "en": "The boss is not here today." },
 			"reviewed": false
 		},
 		{
@@ -100,8 +130,21 @@
 			"pos": "noun",
 			"article": "der",
 			"plural": "Kollegen",
-			"gloss": "colleague",
+			"gloss": "colleague (male)",
 			"example": { "de": "Mein Kollege hilft mir.", "en": "My colleague helps me." },
+			"reviewed": false
+		},
+		{
+			"id": "kollegin",
+			"lemma": "Kollegin",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Kolleginnen",
+			"gloss": "colleague (female)",
+			"example": {
+				"de": "Meine Kollegin arbeitet im Büro.",
+				"en": "My colleague works in the office."
+			},
 			"reviewed": false
 		}
 	]

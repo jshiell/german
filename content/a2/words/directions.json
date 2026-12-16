@@ -50,6 +50,14 @@
 			"reviewed": false
 		},
 		{
+			"id": "abbiegen",
+			"lemma": "abbiegen",
+			"pos": "verb",
+			"gloss": "to turn (off)",
+			"example": { "de": "Am Park biegen Sie links ab.", "en": "Turn left at the park." },
+			"reviewed": false
+		},
+		{
 			"id": "norden",
 			"lemma": "Norden",
 			"pos": "noun",
