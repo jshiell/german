@@ -1,0 +1,107 @@
+{
+	"level": "A2",
+	"topic": "course",
+	"words": [
+		{
+			"id": "kurs",
+			"lemma": "Kurs",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Kurse",
+			"gloss": "course",
+			"example": {
+				"de": "Der Kurs beginnt im September.",
+				"en": "The course starts in September."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "teilnehmer",
+			"lemma": "Teilnehmer",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Teilnehmer",
+			"gloss": "participant",
+			"example": { "de": "Der Teilnehmer fragt etwas.", "en": "The participant asks something." },
+			"reviewed": false
+		},
+		{
+			"id": "uebung",
+			"lemma": "Übung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Übungen",
+			"gloss": "exercise",
+			"example": { "de": "Die Übung ist leicht.", "en": "The exercise is easy." },
+			"reviewed": false
+		},
+		{
+			"id": "woerterbuch",
+			"lemma": "Wörterbuch",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Wörterbücher",
+			"gloss": "dictionary",
+			"example": {
+				"de": "Ich suche das Wort im Wörterbuch.",
+				"en": "I look the word up in the dictionary."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "satz",
+			"lemma": "Satz",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Sätze",
+			"gloss": "sentence",
+			"example": { "de": "Der Satz ist falsch.", "en": "The sentence is wrong." },
+			"reviewed": false
+		},
+		{
+			"id": "grammatik",
+			"lemma": "Grammatik",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Grammatiken",
+			"gloss": "grammar",
+			"example": { "de": "Die Grammatik ist schwer.", "en": "The grammar is difficult." },
+			"reviewed": false
+		},
+		{
+			"id": "aussprache",
+			"lemma": "Aussprache",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "pronunciation",
+			"example": { "de": "Ihre Aussprache ist sehr gut.", "en": "Her pronunciation is very good." },
+			"reviewed": false
+		},
+		{
+			"id": "fehler",
+			"lemma": "Fehler",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Fehler",
+			"gloss": "mistake",
+			"example": { "de": "Ich habe einen Fehler gemacht.", "en": "I made a mistake." },
+			"reviewed": false
+		},
+		{
+			"id": "wiederholen",
+			"lemma": "wiederholen",
+			"pos": "verb",
+			"gloss": "to repeat",
+			"example": { "de": "Er wiederholt das Wort.", "en": "He repeats the word." },
+			"reviewed": false
+		},
+		{
+			"id": "ueben",
+			"lemma": "üben",
+			"pos": "verb",
+			"gloss": "to practise",
+			"example": { "de": "Ich übe jeden Tag.", "en": "I practise every day." },
+			"reviewed": false
+		}
+	]
+}
