@@ -22,7 +22,10 @@
 			"article": "der",
 			"plural": "Teilnehmer",
 			"gloss": "participant",
-			"example": { "de": "Der Teilnehmer fragt etwas.", "en": "The participant asks something." },
+			"example": {
+				"de": "Der Teilnehmer hat eine Frage.",
+				"en": "The participant has a question."
+			},
 			"reviewed": false
 		},
 		{

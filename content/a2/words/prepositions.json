@@ -6,7 +6,7 @@
 			"id": "mit",
 			"lemma": "mit",
 			"pos": "other",
-			"gloss": "with",
+			"gloss": "with / by (transport) (+ dative)",
 			"example": { "de": "Ich fahre mit dem Bus.", "en": "I go by bus." },
 			"reviewed": false
 		},
@@ -14,7 +14,7 @@
 			"id": "ohne",
 			"lemma": "ohne",
 			"pos": "other",
-			"gloss": "without",
+			"gloss": "without (+ accusative)",
 			"example": { "de": "Ich trinke Kaffee ohne Milch.", "en": "I drink coffee without milk." },
 			"reviewed": false
 		},
@@ -22,7 +22,7 @@
 			"id": "bei",
 			"lemma": "bei",
 			"pos": "other",
-			"gloss": "at / near (a place)",
+			"gloss": "at (a person's or company) / near (+ dative)",
 			"example": { "de": "Er arbeitet bei einer Bank.", "en": "He works at a bank." },
 			"reviewed": false
 		},
@@ -30,7 +30,7 @@
 			"id": "nach",
 			"lemma": "nach",
 			"pos": "other",
-			"gloss": "to (a town or country) / after",
+			"gloss": "to (a town or country) / after (+ dative)",
 			"example": { "de": "Ich fahre nach Berlin.", "en": "I am going to Berlin." },
 			"reviewed": false
 		},
@@ -38,7 +38,7 @@
 			"id": "von",
 			"lemma": "von",
 			"pos": "other",
-			"gloss": "from (a person) / of",
+			"gloss": "from (a person) / of (+ dative)",
 			"example": {
 				"de": "Das Geschenk ist von meiner Mutter.",
 				"en": "The present is from my mother."
@@ -49,7 +49,7 @@
 			"id": "zu",
 			"lemma": "zu",
 			"pos": "other",
-			"gloss": "to (a person or place)",
+			"gloss": "to (a person or place) (+ dative)",
 			"example": { "de": "Er geht zum Arzt.", "en": "He is going to the doctor." },
 			"reviewed": false
 		},
@@ -57,7 +57,7 @@
 			"id": "fuer",
 			"lemma": "für",
 			"pos": "other",
-			"gloss": "for",
+			"gloss": "for (+ accusative)",
 			"example": { "de": "Das Buch ist für dich.", "en": "The book is for you." },
 			"reviewed": false
 		},
@@ -65,7 +65,7 @@
 			"id": "gegen",
 			"lemma": "gegen",
 			"pos": "other",
-			"gloss": "against",
+			"gloss": "against (+ accusative)",
 			"example": { "de": "Wir spielen gegen Bayern.", "en": "We are playing against Bayern." },
 			"reviewed": false
 		},
@@ -73,7 +73,7 @@
 			"id": "durch",
 			"lemma": "durch",
 			"pos": "other",
-			"gloss": "through",
+			"gloss": "through (+ accusative)",
 			"example": { "de": "Sie läuft durch den Park.", "en": "She runs through the park." },
 			"reviewed": false
 		},
@@ -81,7 +81,7 @@
 			"id": "um",
 			"lemma": "um",
 			"pos": "other",
-			"gloss": "around / at (a time)",
+			"gloss": "around / at (a time) (+ accusative)",
 			"example": { "de": "Der Zug kommt um acht Uhr.", "en": "The train comes at eight o'clock." },
 			"reviewed": false
 		},
@@ -89,7 +89,7 @@
 			"id": "seit",
 			"lemma": "seit",
 			"pos": "other",
-			"gloss": "since / for (a time)",
+			"gloss": "since / for (a time) (+ dative)",
 			"example": {
 				"de": "Ich lerne seit einem Jahr Deutsch.",
 				"en": "I have been learning German for a year."
@@ -100,7 +100,7 @@
 			"id": "aus",
 			"lemma": "aus",
 			"pos": "other",
-			"gloss": "out of / from (a place)",
+			"gloss": "out of / from (a place) (+ dative)",
 			"example": { "de": "Ich komme aus Spanien.", "en": "I come from Spain." },
 			"reviewed": false
 		}

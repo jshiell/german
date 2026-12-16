@@ -52,7 +52,7 @@
 			"plural": "Schwimmbäder",
 			"gloss": "swimming pool",
 			"example": {
-				"de": "Das Schwimmbad ist heute offen.",
+				"de": "Das Schwimmbad ist heute geöffnet.",
 				"en": "The swimming pool is open today."
 			},
 			"reviewed": false
@@ -96,7 +96,7 @@
 			"gloss": "playground",
 			"example": {
 				"de": "Die Kinder sind auf dem Spielplatz.",
-				"en": "The children are on the playground."
+				"en": "The children are in the playground."
 			},
 			"reviewed": false
 		},

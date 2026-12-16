@@ -37,7 +37,6 @@
 			"lemma": "Frühstück",
 			"pos": "noun",
 			"article": "das",
-			"plural": "Frühstücke",
 			"gloss": "breakfast",
 			"example": {
 				"de": "Das Frühstück ist um sieben Uhr.",
@@ -92,7 +91,7 @@
 			"pos": "noun",
 			"article": "die",
 			"plural": "Etagen",
-			"gloss": "floor",
+			"gloss": "floor (storey)",
 			"example": { "de": "Mein Zimmer ist auf dieser Etage.", "en": "My room is on this floor." },
 			"reviewed": false
 		},

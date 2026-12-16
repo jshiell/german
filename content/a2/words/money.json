@@ -22,7 +22,7 @@
 			"article": "die",
 			"plural": "Kreditkarten",
 			"gloss": "credit card",
-			"example": { "de": "Ich bezahle mit der Kreditkarte.", "en": "I pay by credit card." },
+			"example": { "de": "Ich bezahle mit Kreditkarte.", "en": "I pay by credit card." },
 			"reviewed": false
 		},
 		{
@@ -48,7 +48,7 @@
 			"id": "sparen",
 			"lemma": "sparen",
 			"pos": "verb",
-			"gloss": "to save",
+			"gloss": "to save (money)",
 			"example": { "de": "Ich spare Geld.", "en": "I am saving money." },
 			"reviewed": false
 		},
@@ -76,7 +76,7 @@
 			"id": "abheben",
 			"lemma": "abheben",
 			"pos": "verb",
-			"gloss": "to withdraw",
+			"gloss": "to withdraw (money)",
 			"example": { "de": "Ich hebe hundert Euro ab.", "en": "I withdraw a hundred euros." },
 			"reviewed": false
 		}

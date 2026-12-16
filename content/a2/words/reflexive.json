@@ -41,7 +41,7 @@
 			"id": "sich-interessieren",
 			"lemma": "sich interessieren",
 			"pos": "verb",
-			"gloss": "to be interested",
+			"gloss": "to be interested (in: für)",
 			"example": { "de": "Sie interessiert sich für Musik.", "en": "She is interested in music." },
 			"reviewed": false
 		},
@@ -49,7 +49,7 @@
 			"id": "sich-erinnern",
 			"lemma": "sich erinnern",
 			"pos": "verb",
-			"gloss": "to remember",
+			"gloss": "to remember (an)",
 			"example": { "de": "Ich erinnere mich an den Tag.", "en": "I remember the day." },
 			"reviewed": false
 		},

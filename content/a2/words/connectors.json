@@ -36,7 +36,7 @@
 			"id": "wenn",
 			"lemma": "wenn",
 			"pos": "other",
-			"gloss": "if / when",
+			"gloss": "if / when(ever)",
 			"example": { "de": "Wenn es regnet, bleibe ich hier.", "en": "If it rains, I stay here." },
 			"reviewed": false
 		},
@@ -88,7 +88,7 @@
 			"lemma": "nur",
 			"pos": "other",
 			"gloss": "only",
-			"example": { "de": "Ich habe nur zehn Euro.", "en": "I have only ten euros." },
+			"example": { "de": "Ich habe nur zehn Euro.", "en": "I only have ten euros." },
 			"reviewed": false
 		},
 		{

@@ -22,7 +22,7 @@
 			"id": "wuetend",
 			"lemma": "wütend",
 			"pos": "adjective",
-			"gloss": "angry",
+			"gloss": "furious",
 			"example": { "de": "Sie ist wütend.", "en": "She is angry." },
 			"reviewed": false
 		},
@@ -93,7 +93,7 @@
 			"pos": "noun",
 			"article": "die",
 			"gloss": "joy",
-			"example": { "de": "Die Musik macht mir Freude.", "en": "Music gives me joy." },
+			"example": { "de": "Musik macht mir Freude.", "en": "Music gives me joy." },
 			"reviewed": false
 		},
 		{
