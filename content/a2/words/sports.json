@@ -1,0 +1,107 @@
+{
+	"level": "A2",
+	"topic": "sports",
+	"words": [
+		{
+			"id": "mannschaft",
+			"lemma": "Mannschaft",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Mannschaften",
+			"gloss": "team",
+			"example": { "de": "Die Mannschaft spielt gut.", "en": "The team plays well." },
+			"reviewed": false
+		},
+		{
+			"id": "tor",
+			"lemma": "Tor",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Tore",
+			"gloss": "goal",
+			"example": { "de": "Er schießt ein Tor.", "en": "He scores a goal." },
+			"reviewed": false
+		},
+		{
+			"id": "ball",
+			"lemma": "Ball",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Bälle",
+			"gloss": "ball",
+			"example": { "de": "Der Ball ist rund.", "en": "The ball is round." },
+			"reviewed": false
+		},
+		{
+			"id": "training",
+			"lemma": "Training",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "training",
+			"example": {
+				"de": "Das Training beginnt um sechs Uhr.",
+				"en": "Training starts at six o'clock."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "spieler",
+			"lemma": "Spieler",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Spieler",
+			"gloss": "player",
+			"example": { "de": "Der Spieler ist sehr schnell.", "en": "The player is very fast." },
+			"reviewed": false
+		},
+		{
+			"id": "wettkampf",
+			"lemma": "Wettkampf",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Wettkämpfe",
+			"gloss": "competition",
+			"example": { "de": "Der Wettkampf ist am Sonntag.", "en": "The competition is on Sunday." },
+			"reviewed": false
+		},
+		{
+			"id": "schwimmen",
+			"lemma": "schwimmen",
+			"pos": "verb",
+			"gloss": "to swim",
+			"example": { "de": "Ich schwimme jeden Tag.", "en": "I swim every day." },
+			"reviewed": false
+		},
+		{
+			"id": "trainieren",
+			"lemma": "trainieren",
+			"pos": "verb",
+			"gloss": "to train",
+			"example": {
+				"de": "Sie trainiert dreimal pro Woche.",
+				"en": "She trains three times a week."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verein",
+			"lemma": "Verein",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Vereine",
+			"gloss": "club",
+			"example": { "de": "Er ist im Sportverein.", "en": "He is in the sports club." },
+			"reviewed": false
+		},
+		{
+			"id": "schiedsrichter",
+			"lemma": "Schiedsrichter",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Schiedsrichter",
+			"gloss": "referee",
+			"example": { "de": "Der Schiedsrichter pfeift.", "en": "The referee blows the whistle." },
+			"reviewed": false
+		}
+	]
+}
