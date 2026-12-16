@@ -1,0 +1,137 @@
+{
+	"level": "A2",
+	"topic": "places",
+	"words": [
+		{
+			"id": "bank",
+			"lemma": "Bank",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Banken",
+			"gloss": "bank",
+			"example": {
+				"de": "Die Bank ist neben der Post.",
+				"en": "The bank is next to the post office."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "das-postamt",
+			"lemma": "Postamt",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Postämter",
+			"gloss": "post office",
+			"example": { "de": "Das Postamt ist am Markt.", "en": "The post office is at the market." },
+			"reviewed": false
+		},
+		{
+			"id": "bibliothek",
+			"lemma": "Bibliothek",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Bibliotheken",
+			"gloss": "library",
+			"example": { "de": "Ich lese in der Bibliothek.", "en": "I read in the library." },
+			"reviewed": false
+		},
+		{
+			"id": "rathaus",
+			"lemma": "Rathaus",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Rathäuser",
+			"gloss": "town hall",
+			"example": { "de": "Das Rathaus ist alt.", "en": "The town hall is old." },
+			"reviewed": false
+		},
+		{
+			"id": "polizei",
+			"lemma": "Polizei",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "police",
+			"example": { "de": "Die Polizei kommt sofort.", "en": "The police are coming at once." },
+			"reviewed": false
+		},
+		{
+			"id": "schwimmbad",
+			"lemma": "Schwimmbad",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Schwimmbäder",
+			"gloss": "swimming pool",
+			"example": {
+				"de": "Das Schwimmbad ist heute offen.",
+				"en": "The swimming pool is open today."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "theater",
+			"lemma": "Theater",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Theater",
+			"gloss": "theatre",
+			"example": { "de": "Das Theater ist im Zentrum.", "en": "The theatre is in the centre." },
+			"reviewed": false
+		},
+		{
+			"id": "baeckerei",
+			"lemma": "Bäckerei",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Bäckereien",
+			"gloss": "bakery",
+			"example": { "de": "Die Bäckerei verkauft Brot.", "en": "The bakery sells bread." },
+			"reviewed": false
+		},
+		{
+			"id": "cafe",
+			"lemma": "Café",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Cafés",
+			"gloss": "café",
+			"example": { "de": "Wir treffen uns im Café.", "en": "We are meeting in the café." },
+			"reviewed": false
+		},
+		{
+			"id": "spielplatz",
+			"lemma": "Spielplatz",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Spielplätze",
+			"gloss": "playground",
+			"example": {
+				"de": "Die Kinder sind auf dem Spielplatz.",
+				"en": "The children are on the playground."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "fabrik",
+			"lemma": "Fabrik",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Fabriken",
+			"gloss": "factory",
+			"example": {
+				"de": "Mein Vater arbeitet in einer Fabrik.",
+				"en": "My father works in a factory."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zentrum",
+			"lemma": "Zentrum",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Zentren",
+			"gloss": "centre",
+			"example": { "de": "Das Hotel ist im Zentrum.", "en": "The hotel is in the centre." },
+			"reviewed": false
+		}
+	]
+}
