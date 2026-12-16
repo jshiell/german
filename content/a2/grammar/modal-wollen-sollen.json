@@ -1,0 +1,51 @@
+{
+	"id": "modal-wollen-sollen",
+	"level": "A2",
+	"title": "wollen and sollen",
+	"explanation": "Wollen means want to; sollen means should, be supposed to. Wollen: ich will, du willst, er will, wir wollen. Sollen: ich soll, du sollst, er soll, wir sollen. As with the other modals, the second verb is an infinitive at the end: Ich will ein Eis essen. Du sollst mehr Wasser trinken.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "modal-wollen-sollen-will",
+			"type": "typed",
+			"sentence": "Ich ___ ein Eis essen. (wollen)",
+			"translation": "I want to eat an ice cream.",
+			"accepted": ["will"],
+			"reviewed": false
+		},
+		{
+			"id": "modal-wollen-sollen-sollst",
+			"type": "typed",
+			"sentence": "Du ___ mehr Wasser trinken. (sollen)",
+			"translation": "You should drink more water.",
+			"accepted": ["sollst"],
+			"reviewed": false
+		},
+		{
+			"id": "modal-wollen-sollen-soll",
+			"type": "choice",
+			"sentence": "Er ___ heute früh ins Bett gehen. (sollen)",
+			"translation": "He is supposed to go to bed early today.",
+			"accepted": ["soll"],
+			"distractors": ["sollst", "sollen", "will"],
+			"reviewed": false
+		},
+		{
+			"id": "modal-wollen-sollen-wollen",
+			"type": "choice",
+			"sentence": "Wir ___ nach Italien fahren. (wollen)",
+			"translation": "We want to go to Italy.",
+			"accepted": ["wollen"],
+			"distractors": ["will", "willst", "wollt"],
+			"reviewed": false
+		},
+		{
+			"id": "modal-wollen-sollen-aerztin",
+			"type": "typed",
+			"sentence": "Sie ___ Ärztin werden. (wollen)",
+			"translation": "She wants to become a doctor.",
+			"accepted": ["will"],
+			"reviewed": false
+		}
+	]
+}
