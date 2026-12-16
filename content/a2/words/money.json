@@ -1,0 +1,104 @@
+{
+	"level": "A2",
+	"topic": "money",
+	"words": [
+		{
+			"id": "konto",
+			"lemma": "Konto",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Konten",
+			"gloss": "account",
+			"example": {
+				"de": "Ich habe ein Konto bei der Bank.",
+				"en": "I have an account at the bank."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "kreditkarte",
+			"lemma": "Kreditkarte",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Kreditkarten",
+			"gloss": "credit card",
+			"example": { "de": "Ich bezahle mit der Kreditkarte.", "en": "I pay by credit card." },
+			"reviewed": false
+		},
+		{
+			"id": "bargeld",
+			"lemma": "Bargeld",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "cash",
+			"example": { "de": "Ich habe kein Bargeld.", "en": "I have no cash." },
+			"reviewed": false
+		},
+		{
+			"id": "muenze",
+			"lemma": "Münze",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Münzen",
+			"gloss": "coin",
+			"example": { "de": "Ich habe eine Münze.", "en": "I have a coin." },
+			"reviewed": false
+		},
+		{
+			"id": "euro",
+			"lemma": "Euro",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Euro",
+			"gloss": "euro",
+			"example": { "de": "Das kostet fünf Euro.", "en": "That costs five euros." },
+			"reviewed": false
+		},
+		{
+			"id": "cent",
+			"lemma": "Cent",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Cent",
+			"gloss": "cent",
+			"example": { "de": "Das kostet fünfzig Cent.", "en": "That costs fifty cents." },
+			"reviewed": false
+		},
+		{
+			"id": "sparen",
+			"lemma": "sparen",
+			"pos": "verb",
+			"gloss": "to save",
+			"example": { "de": "Ich spare Geld.", "en": "I am saving money." },
+			"reviewed": false
+		},
+		{
+			"id": "rabatt",
+			"lemma": "Rabatt",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Rabatte",
+			"gloss": "discount",
+			"example": { "de": "Es gibt zehn Prozent Rabatt.", "en": "There is a ten percent discount." },
+			"reviewed": false
+		},
+		{
+			"id": "quittung",
+			"lemma": "Quittung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Quittungen",
+			"gloss": "receipt",
+			"example": { "de": "Ich brauche eine Quittung.", "en": "I need a receipt." },
+			"reviewed": false
+		},
+		{
+			"id": "abheben",
+			"lemma": "abheben",
+			"pos": "verb",
+			"gloss": "to withdraw",
+			"example": { "de": "Ich hebe hundert Euro ab.", "en": "I withdraw a hundred euros." },
+			"reviewed": false
+		}
+	]
+}
