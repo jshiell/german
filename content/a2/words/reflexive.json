@@ -6,7 +6,7 @@
 			"id": "sich-freuen",
 			"lemma": "sich freuen",
 			"pos": "verb",
-			"gloss": "to be glad",
+			"gloss": "to be glad / to look forward (to)",
 			"example": {
 				"de": "Ich freue mich auf den Urlaub.",
 				"en": "I am looking forward to the holiday."
@@ -18,7 +18,7 @@
 			"lemma": "sich waschen",
 			"pos": "verb",
 			"gloss": "to wash (oneself)",
-			"example": { "de": "Er wäscht sich die Hände.", "en": "He washes his hands." },
+			"example": { "de": "Er wäscht sich.", "en": "He washes (himself)." },
 			"reviewed": false
 		},
 		{

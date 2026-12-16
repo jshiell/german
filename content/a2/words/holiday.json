@@ -8,8 +8,11 @@
 			"pos": "noun",
 			"article": "die",
 			"plural": "Sehenswürdigkeiten",
-			"gloss": "sight",
-			"example": { "de": "Der Dom ist eine Sehenswürdigkeit.", "en": "The cathedral is a sight." },
+			"gloss": "sight / tourist attraction",
+			"example": {
+				"de": "Der Dom ist eine bekannte Sehenswürdigkeit.",
+				"en": "The cathedral is a well-known sight."
+			},
 			"reviewed": false
 		},
 		{

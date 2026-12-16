@@ -15,7 +15,7 @@
 			"lemma": "rechts",
 			"pos": "other",
 			"gloss": "right",
-			"example": { "de": "Gehen Sie rechts.", "en": "Turn right." },
+			"example": { "de": "Gehen Sie nach rechts.", "en": "Turn right." },
 			"reviewed": false
 		},
 		{
@@ -43,7 +43,10 @@
 			"article": "die",
 			"plural": "Kreuzungen",
 			"gloss": "crossroads",
-			"example": { "de": "An der Kreuzung gehen Sie links.", "en": "At the crossroads turn left." },
+			"example": {
+				"de": "An der Kreuzung gehen Sie nach links.",
+				"en": "At the crossroads turn left."
+			},
 			"reviewed": false
 		},
 		{

@@ -8,10 +8,10 @@
 			"pos": "noun",
 			"article": "das",
 			"plural": "Gleise",
-			"gloss": "track",
+			"gloss": "track / platform (number)",
 			"example": {
-				"de": "Der Zug fährt auf Gleis fünf.",
-				"en": "The train leaves from track five."
+				"de": "Der Zug fährt von Gleis fünf ab.",
+				"en": "The train leaves from platform five."
 			},
 			"reviewed": false
 		},
