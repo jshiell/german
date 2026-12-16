@@ -101,6 +101,16 @@
 			"gloss": "stop (bus, tram)",
 			"example": { "de": "Die Haltestelle ist hier.", "en": "The bus stop is here." },
 			"reviewed": true
+		},
+		{
+			"id": "bahnhof",
+			"lemma": "Bahnhof",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Bahnhöfe",
+			"gloss": "station",
+			"example": { "de": "Der Bahnhof ist groß.", "en": "The station is big." },
+			"reviewed": false
 		}
 	]
 }
