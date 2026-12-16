@@ -97,6 +97,54 @@
 			"gloss": "short",
 			"example": { "de": "Der Weg ist kurz.", "en": "The way is short." },
 			"reviewed": true
+		},
+		{
+			"id": "kalt",
+			"lemma": "kalt",
+			"pos": "adjective",
+			"gloss": "cold",
+			"example": { "de": "Das Wasser ist kalt.", "en": "The water is cold." },
+			"reviewed": false
+		},
+		{
+			"id": "warm",
+			"lemma": "warm",
+			"pos": "adjective",
+			"gloss": "warm",
+			"example": { "de": "Die Suppe ist warm.", "en": "The soup is warm." },
+			"reviewed": false
+		},
+		{
+			"id": "heiss",
+			"lemma": "heiß",
+			"pos": "adjective",
+			"gloss": "hot",
+			"example": { "de": "Der Kaffee ist heiß.", "en": "The coffee is hot." },
+			"reviewed": false
+		},
+		{
+			"id": "muede",
+			"lemma": "müde",
+			"pos": "adjective",
+			"gloss": "tired",
+			"example": { "de": "Ich bin müde.", "en": "I am tired." },
+			"reviewed": false
+		},
+		{
+			"id": "teuer",
+			"lemma": "teuer",
+			"pos": "adjective",
+			"gloss": "expensive",
+			"example": { "de": "Das Auto ist teuer.", "en": "The car is expensive." },
+			"reviewed": false
+		},
+		{
+			"id": "billig",
+			"lemma": "billig",
+			"pos": "adjective",
+			"gloss": "cheap",
+			"example": { "de": "Das Brot ist billig.", "en": "The bread is cheap." },
+			"reviewed": false
 		}
 	]
 }
