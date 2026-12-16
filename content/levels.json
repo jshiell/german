@@ -65,7 +65,8 @@
 				"people",
 				"household",
 				"kitchen",
-				"places"
+				"places",
+				"directions"
 			]
 		}
 	}

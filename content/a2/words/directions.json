@@ -1,0 +1,96 @@
+{
+	"level": "A2",
+	"topic": "directions",
+	"words": [
+		{
+			"id": "links",
+			"lemma": "links",
+			"pos": "other",
+			"gloss": "left",
+			"example": { "de": "Das Hotel ist links.", "en": "The hotel is on the left." },
+			"reviewed": false
+		},
+		{
+			"id": "rechts",
+			"lemma": "rechts",
+			"pos": "other",
+			"gloss": "right",
+			"example": { "de": "Gehen Sie rechts.", "en": "Turn right." },
+			"reviewed": false
+		},
+		{
+			"id": "geradeaus",
+			"lemma": "geradeaus",
+			"pos": "other",
+			"gloss": "straight ahead",
+			"example": { "de": "Gehen Sie geradeaus.", "en": "Go straight ahead." },
+			"reviewed": false
+		},
+		{
+			"id": "ecke",
+			"lemma": "Ecke",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Ecken",
+			"gloss": "corner",
+			"example": { "de": "Die Bank ist an der Ecke.", "en": "The bank is on the corner." },
+			"reviewed": false
+		},
+		{
+			"id": "kreuzung",
+			"lemma": "Kreuzung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Kreuzungen",
+			"gloss": "crossroads",
+			"example": { "de": "An der Kreuzung gehen Sie links.", "en": "At the crossroads turn left." },
+			"reviewed": false
+		},
+		{
+			"id": "norden",
+			"lemma": "Norden",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "north",
+			"example": { "de": "Hamburg liegt im Norden.", "en": "Hamburg is in the north." },
+			"reviewed": false
+		},
+		{
+			"id": "sueden",
+			"lemma": "Süden",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "south",
+			"example": { "de": "Im Süden ist es warm.", "en": "It is warm in the south." },
+			"reviewed": false
+		},
+		{
+			"id": "osten",
+			"lemma": "Osten",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "east",
+			"example": { "de": "Berlin liegt im Osten.", "en": "Berlin is in the east." },
+			"reviewed": false
+		},
+		{
+			"id": "westen",
+			"lemma": "Westen",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "west",
+			"example": { "de": "Köln liegt im Westen.", "en": "Cologne is in the west." },
+			"reviewed": false
+		},
+		{
+			"id": "weg",
+			"lemma": "Weg",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Wege",
+			"gloss": "way",
+			"example": { "de": "Ich kenne den Weg.", "en": "I know the way." },
+			"reviewed": false
+		}
+	]
+}
