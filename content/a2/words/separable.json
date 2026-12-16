@@ -1,0 +1,110 @@
+{
+	"level": "A2",
+	"topic": "separable",
+	"words": [
+		{
+			"id": "anrufen",
+			"lemma": "anrufen",
+			"pos": "verb",
+			"gloss": "to call (by phone)",
+			"example": { "de": "Ich rufe dich heute Abend an.", "en": "I will call you this evening." },
+			"reviewed": false
+		},
+		{
+			"id": "anfangen",
+			"lemma": "anfangen",
+			"pos": "verb",
+			"gloss": "to begin",
+			"example": {
+				"de": "Der Film fängt um acht Uhr an.",
+				"en": "The film begins at eight o'clock."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "aufhoeren",
+			"lemma": "aufhören",
+			"pos": "verb",
+			"gloss": "to stop",
+			"example": { "de": "Es hat aufgehört zu regnen.", "en": "It has stopped raining." },
+			"reviewed": false
+		},
+		{
+			"id": "aufstehen",
+			"lemma": "aufstehen",
+			"pos": "verb",
+			"gloss": "to get up",
+			"example": {
+				"de": "Ich stehe jeden Tag um sieben Uhr auf.",
+				"en": "I get up at seven o'clock every day."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "abholen",
+			"lemma": "abholen",
+			"pos": "verb",
+			"gloss": "to pick up",
+			"example": {
+				"de": "Ich hole dich um acht Uhr vom Bahnhof ab.",
+				"en": "I will pick you up from the station at eight o'clock."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "einkaufen",
+			"lemma": "einkaufen",
+			"pos": "verb",
+			"gloss": "to do the shopping",
+			"example": {
+				"de": "Er kauft jeden Samstag auf dem Markt ein.",
+				"en": "He does the shopping at the market every Saturday."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "aufraeumen",
+			"lemma": "aufräumen",
+			"pos": "verb",
+			"gloss": "to tidy up",
+			"example": {
+				"de": "Du musst dein Zimmer aufräumen.",
+				"en": "You have to tidy up your room."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "einsteigen",
+			"lemma": "einsteigen",
+			"pos": "verb",
+			"gloss": "to get on / get in",
+			"example": {
+				"de": "Sie ist in den falschen Zug eingestiegen.",
+				"en": "She got on the wrong train."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "aussteigen",
+			"lemma": "aussteigen",
+			"pos": "verb",
+			"gloss": "to get off / get out",
+			"example": {
+				"de": "Ich muss am nächsten Halt aussteigen.",
+				"en": "I have to get off at the next stop."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "umziehen",
+			"lemma": "umziehen",
+			"pos": "verb",
+			"gloss": "to move (house)",
+			"example": {
+				"de": "Er ist letztes Jahr nach Hamburg umgezogen.",
+				"en": "He moved to Hamburg last year."
+			},
+			"reviewed": false
+		}
+	]
+}
