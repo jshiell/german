@@ -53,6 +53,9 @@
 				"possessives",
 				"prepositions-place"
 			]
+		},
+		"A2": {
+			"decks": ["prepositions"]
 		}
 	}
 }
