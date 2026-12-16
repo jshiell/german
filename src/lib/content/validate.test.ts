@@ -452,6 +452,37 @@ describe('word files', () => {
 		});
 	});
 
+	describe('alternative answers and articles', () => {
+		const base = { ...food.words[0], id: 'mannschaft', lemma: 'Mannschaft', gloss: 'team' };
+
+		function errorsFor(word: object) {
+			return validateContent([
+				{ path: 'a1/words/food.json', data: { ...food, words: [{ ...base, ...word }] } }
+			]).errors;
+		}
+
+		it.each([
+			['a word with an article needs the article on an alternative', { article: 'die' }, 'Team'],
+			['the article prefix is case-sensitive', { article: 'die' }, 'Das Team'],
+			[
+				'a word without an article may not use an article prefix',
+				{ pos: 'other', article: undefined },
+				'das Team'
+			]
+		])('%s', (_name, word, alternative) => {
+			const errors = errorsFor({ ...word, alternatives: [alternative] });
+
+			expect(errors).toHaveLength(1);
+			expect(errors[0]).toMatchObject({ path: 'words.0.alternatives.0' });
+		});
+
+		it('accepts a bare alternative for a word without an article', () => {
+			const word = { pos: 'other', article: undefined, alternatives: ['Team'] };
+
+			expect(errorsFor(word)).toEqual([]);
+		});
+	});
+
 	it('rejects a noun without an article', () => {
 		const noun = { ...food.words[0], article: undefined };
 

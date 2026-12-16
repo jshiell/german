@@ -38,12 +38,17 @@ export const WordSchema = z
 		const seen = new Set([bareForm(word.lemma, false)]);
 		word.alternatives?.forEach((alternative, i) => {
 			const bare = bareForm(alternative, hasArticle);
+			const prefixed = ARTICLE_PREFIX.test(alternative.trim());
 			const problem =
 				bare === ''
 					? 'an alternative may not be empty'
-					: seen.has(bare)
-						? 'an alternative repeats the lemma or another alternative'
-						: undefined;
+					: hasArticle && !prefixed
+						? 'an alternative of a word with an article starts with der, die or das'
+						: !hasArticle && prefixed
+							? 'a word without an article may not use an article prefix'
+							: seen.has(bare)
+								? 'an alternative repeats the lemma or another alternative'
+								: undefined;
 			seen.add(bare);
 			if (problem) ctx.addIssue({ code: 'custom', path: ['alternatives', i], message: problem });
 		});
