@@ -27,6 +27,17 @@ function card(word: Word, direction: Direction): FlashCard {
 	};
 }
 
+export interface CardDetails {
+	example: Word['example'];
+	pluralForm?: string;
+}
+
+/** What the learner sees once the answer is out: the example, and a noun's plural with its article. */
+export function cardDetails(word: Word): CardDetails {
+	if (word.pos !== 'noun' || word.plural === undefined) return { example: word.example };
+	return { example: word.example, pluralForm: `die ${word.plural}` };
+}
+
 /** All de-en cards in deck order, then all en-de cards, so a sibling never gives the answer away. */
 export function cardsForDeck(deck: Deck): FlashCard[] {
 	return DIRECTIONS.flatMap((direction) => deck.words.map((word) => card(word, direction)));

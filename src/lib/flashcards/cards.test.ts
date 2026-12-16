@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { Deck, Word } from '#lib/content/schema.ts';
-import { cardsForDeck } from '#lib/flashcards/cards.ts';
+import { cardDetails, cardsForDeck } from '#lib/flashcards/cards.ts';
 
 const word = (overrides: Partial<Word>): Word => ({
 	id: 'x',
@@ -46,5 +46,23 @@ describe('cardsForDeck', () => {
 	it('keeps the word for marking', () => {
 		expect(cards[0]!.word.id).toBe('brot');
 		expect(cards[0]!.direction).toBe('de-en');
+	});
+});
+
+describe('cardDetails', () => {
+	const example = { de: 'Ich esse Apfel.', en: 'I eat an apple.' };
+
+	it('writes the plural of a noun with the plural article', () => {
+		const details = cardDetails(word({ article: 'der', lemma: 'Apfel', plural: 'Äpfel', example }));
+		expect(details).toEqual({ example, pluralForm: 'die Äpfel' });
+	});
+
+	it('leaves the plural out for a noun without one', () => {
+		expect(cardDetails(word({ article: 'die', lemma: 'Milch', example }))).toEqual({ example });
+	});
+
+	it('leaves the plural out for a word that is not a noun', () => {
+		const details = cardDetails(word({ pos: 'verb', plural: 'x', example }));
+		expect(details).toEqual({ example });
 	});
 });
