@@ -8,8 +8,8 @@
 			"pos": "other",
 			"gloss": "because (verb last)",
 			"example": {
-				"de": "Ich bleibe zu Hause, weil ich müde bin.",
-				"en": "I am staying at home because I am tired."
+				"de": "Er ist zu Hause geblieben, weil er krank war.",
+				"en": "He stayed at home because he was ill."
 			},
 			"reviewed": false
 		},
@@ -29,7 +29,10 @@
 			"lemma": "dass",
 			"pos": "other",
 			"gloss": "that",
-			"example": { "de": "Ich weiß, dass du Hunger hast.", "en": "I know that you are hungry." },
+			"example": {
+				"de": "Ich hoffe, dass du mich besuchen kannst.",
+				"en": "I hope that you can visit me."
+			},
 			"reviewed": false
 		},
 		{

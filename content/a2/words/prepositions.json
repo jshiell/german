@@ -15,7 +15,10 @@
 			"lemma": "ohne",
 			"pos": "other",
 			"gloss": "without (+ accusative)",
-			"example": { "de": "Ich trinke Kaffee ohne Milch.", "en": "I drink coffee without milk." },
+			"example": {
+				"de": "Ich kann ohne Kaffee nicht arbeiten.",
+				"en": "I cannot work without coffee."
+			},
 			"reviewed": false
 		},
 		{
@@ -23,7 +26,10 @@
 			"lemma": "bei",
 			"pos": "other",
 			"gloss": "at (a person's or company) / near (+ dative)",
-			"example": { "de": "Er arbeitet bei einer Bank.", "en": "He works at a bank." },
+			"example": {
+				"de": "Ich habe zwei Wochen bei meiner Tante gewohnt.",
+				"en": "I lived at my aunt's for two weeks."
+			},
 			"reviewed": false
 		},
 		{

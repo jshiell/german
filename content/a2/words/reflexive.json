@@ -58,7 +58,7 @@
 			"lemma": "sich anziehen",
 			"pos": "verb",
 			"gloss": "to get dressed",
-			"example": { "de": "Er zieht sich schnell an.", "en": "He gets dressed quickly." },
+			"example": { "de": "Er hat sich schnell angezogen.", "en": "He got dressed quickly." },
 			"reviewed": false
 		},
 		{
@@ -66,7 +66,10 @@
 			"lemma": "sich beeilen",
 			"pos": "verb",
 			"gloss": "to hurry",
-			"example": { "de": "Ich beeile mich.", "en": "I am hurrying." },
+			"example": {
+				"de": "Ich muss mich beeilen, sonst verpasse ich den Bus.",
+				"en": "I must hurry, or I will miss the bus."
+			},
 			"reviewed": false
 		},
 		{

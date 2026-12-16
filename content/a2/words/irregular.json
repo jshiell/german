@@ -23,7 +23,10 @@
 			"lemma": "geben",
 			"pos": "verb",
 			"gloss": "to give",
-			"example": { "de": "Sie hat mir das Buch gegeben.", "en": "She gave me the book." },
+			"example": {
+				"de": "Er gibt mir oft Tipps. Gestern hat er mir einen guten Tipp gegeben.",
+				"en": "He often gives me tips. Yesterday he gave me a good tip."
+			},
 			"reviewed": false
 		},
 		{
@@ -55,7 +58,10 @@
 			"lemma": "helfen",
 			"pos": "verb",
 			"gloss": "to help",
-			"example": { "de": "Er hat mir geholfen.", "en": "He helped me." },
+			"example": {
+				"de": "Er hilft mir oft. Gestern hat er mir auch geholfen.",
+				"en": "He often helps me. Yesterday he helped me too."
+			},
 			"reviewed": false
 		},
 		{
@@ -63,7 +69,10 @@
 			"lemma": "treffen",
 			"pos": "verb",
 			"gloss": "to meet",
-			"example": { "de": "Ich habe sie gestern getroffen.", "en": "I met her yesterday." },
+			"example": {
+				"de": "Er trifft sie oft. Gestern hat er sie auch getroffen.",
+				"en": "He often meets her. Yesterday he met her too."
+			},
 			"reviewed": false
 		},
 		{
@@ -71,7 +80,10 @@
 			"lemma": "tragen",
 			"pos": "verb",
 			"gloss": "to carry / to wear",
-			"example": { "de": "Sie hat eine rote Jacke getragen.", "en": "She wore a red jacket." },
+			"example": {
+				"de": "Sie trägt oft eine rote Jacke. Gestern hat sie eine blaue getragen.",
+				"en": "She often wears a red jacket. Yesterday she wore a blue one."
+			},
 			"reviewed": false
 		},
 		{
@@ -80,8 +92,8 @@
 			"pos": "verb",
 			"gloss": "to leave (behind) / to let",
 			"example": {
-				"de": "Er hat das Handy zu Hause gelassen.",
-				"en": "He left his phone at home."
+				"de": "Er lässt sein Handy oft zu Hause. Gestern hat er es auch dort gelassen.",
+				"en": "He often leaves his phone at home. Yesterday he left it there too."
 			},
 			"reviewed": false
 		},

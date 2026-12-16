@@ -7,7 +7,7 @@
 			"lemma": "vielleicht",
 			"pos": "other",
 			"gloss": "perhaps",
-			"example": { "de": "Vielleicht komme ich später.", "en": "Perhaps I will come later." },
+			"example": { "de": "Vielleicht kann ich morgen kommen.", "en": "Maybe I can come tomorrow." },
 			"reviewed": false
 		},
 		{
@@ -31,7 +31,7 @@
 			"lemma": "schon",
 			"pos": "other",
 			"gloss": "already",
-			"example": { "de": "Er ist schon da.", "en": "He is already here." },
+			"example": { "de": "Er ist schon nach Hause gegangen.", "en": "He has already gone home." },
 			"reviewed": false
 		},
 		{

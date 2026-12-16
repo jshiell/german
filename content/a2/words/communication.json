@@ -7,7 +7,7 @@
 			"lemma": "fragen",
 			"pos": "verb",
 			"gloss": "to ask (a question)",
-			"example": { "de": "Ich frage den Lehrer.", "en": "I ask the teacher." },
+			"example": { "de": "Du darfst mich alles fragen.", "en": "You can ask me anything." },
 			"reviewed": false
 		},
 		{
@@ -23,7 +23,10 @@
 			"lemma": "erzählen",
 			"pos": "verb",
 			"gloss": "to tell (a story)",
-			"example": { "de": "Er erzählt eine Geschichte.", "en": "He tells a story." },
+			"example": {
+				"de": "Gestern hat er mir eine lange Geschichte erzählt.",
+				"en": "Yesterday he told me a long story."
+			},
 			"reviewed": false
 		},
 		{
