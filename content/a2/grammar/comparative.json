@@ -1,0 +1,51 @@
+{
+	"id": "comparative",
+	"level": "A2",
+	"title": "The comparative",
+	"explanation": "To compare two things, add -er to the adjective and use als for than: Das Auto ist schneller als das Fahrrad. Many short adjectives add an umlaut: alt, älter; jung, jünger; groß, größer. Three are irregular: gut, besser; viel, mehr; gern, lieber.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "comparative-alt",
+			"type": "typed",
+			"sentence": "Mein Bruder ist ___ als ich. (alt)",
+			"translation": "My brother is older than I am.",
+			"accepted": ["älter"],
+			"reviewed": false
+		},
+		{
+			"id": "comparative-schnell",
+			"type": "typed",
+			"sentence": "Das Auto ist ___ als das Fahrrad. (schnell)",
+			"translation": "The car is faster than the bike.",
+			"accepted": ["schneller"],
+			"reviewed": false
+		},
+		{
+			"id": "comparative-gut",
+			"type": "choice",
+			"sentence": "Der Kuchen ist ___ als das Brot. (gut)",
+			"translation": "The cake is better than the bread.",
+			"accepted": ["besser"],
+			"distractors": ["guter", "gütter", "mehr"],
+			"reviewed": false
+		},
+		{
+			"id": "comparative-als",
+			"type": "choice",
+			"sentence": "Er ist größer ___ ich. (than)",
+			"translation": "He is taller than I am.",
+			"accepted": ["als"],
+			"distractors": ["wie", "dass", "denn"],
+			"reviewed": false
+		},
+		{
+			"id": "comparative-gern",
+			"type": "typed",
+			"sentence": "Ich esse ___ Fisch als Fleisch. (gern)",
+			"translation": "I prefer fish to meat.",
+			"accepted": ["lieber"],
+			"reviewed": false
+		}
+	]
+}
