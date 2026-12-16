@@ -1,0 +1,51 @@
+{
+	"id": "perfekt-sein",
+	"level": "A2",
+	"title": "Perfekt with sein",
+	"explanation": "Verbs of movement and change of place or state use sein, not haben: Ich bin nach Berlin gefahren. Er ist gekommen. Sie ist geflogen. So does bleiben: Er ist geblieben. Most other verbs use haben. The participle is the same either way, so the point is choosing the right auxiliary.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "perfekt-sein-fahren",
+			"type": "choice",
+			"sentence": "Ich ___ nach Berlin gefahren. (sein or haben)",
+			"translation": "I went to Berlin.",
+			"accepted": ["bin"],
+			"distractors": ["habe", "hat", "ist"],
+			"reviewed": false
+		},
+		{
+			"id": "perfekt-sein-bleiben",
+			"type": "typed",
+			"sentence": "Er ___ gestern zu Hause geblieben. (sein or haben)",
+			"translation": "He stayed at home yesterday.",
+			"accepted": ["ist"],
+			"reviewed": false
+		},
+		{
+			"id": "perfekt-sein-spielen",
+			"type": "choice",
+			"sentence": "Wir ___ Fußball gespielt. (sein or haben)",
+			"translation": "We played football.",
+			"accepted": ["haben"],
+			"distractors": ["sind", "bin", "hat"],
+			"reviewed": false
+		},
+		{
+			"id": "perfekt-sein-fliegen",
+			"type": "typed",
+			"sentence": "Sie ist nach Wien ___. (fliegen)",
+			"translation": "She flew to Vienna.",
+			"accepted": ["geflogen"],
+			"reviewed": false
+		},
+		{
+			"id": "perfekt-sein-ankommen",
+			"type": "typed",
+			"sentence": "Der Zug ist um acht Uhr ___. (ankommen)",
+			"translation": "The train arrived at eight o'clock.",
+			"accepted": ["angekommen"],
+			"reviewed": false
+		}
+	]
+}
