@@ -2,7 +2,7 @@
 	import { onMount } from 'svelte';
 	import SessionDone from '#lib/SessionDone.svelte';
 	import { focusOnMount } from '#lib/focus.ts';
-	import { cardsForDeck, type FlashCard } from '#lib/flashcards/cards.ts';
+	import { cardDetails, cardsForDeck, type FlashCard } from '#lib/flashcards/cards.ts';
 	import { buildQueue } from '#lib/flashcards/queue.ts';
 	import { reviewCard, setSuspended } from '#lib/flashcards/review.ts';
 	import {
@@ -137,6 +137,17 @@
 	}
 </script>
 
+{#snippet details(shown: FlashCard)}
+	{@const { example, pluralForm } = cardDetails(shown.word)}
+	<div data-testid="details">
+		<p lang="de" data-testid="example-de">{example.de}</p>
+		<p class="muted" data-testid="example-en">{example.en}</p>
+		{#if pluralForm}
+			<p lang="de" data-testid="plural">Plural: {pluralForm}</p>
+		{/if}
+	</div>
+{/snippet}
+
 <svelte:head>
 	<title>Study {data.deck.topic} – German Review</title>
 </svelte:head>
@@ -189,6 +200,7 @@
 		</form>
 	{:else if revealed}
 		<p id="card-back" class="answer" data-testid="back">{card.back}</p>
+		{@render details(card)}
 		<div class="grades" role="group" aria-label="Grade">
 			{#each GRADES as { grade: name, label } (name)}
 				<button

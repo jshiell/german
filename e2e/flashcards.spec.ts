@@ -56,6 +56,27 @@ test('the study page shows a card front and reveals its back', async ({ page }) 
 	await expect(page.getByTestId('back')).toHaveText('bread');
 });
 
+test('a revealed card shows its example, and the plural of a noun that has one', async ({
+	page
+}) => {
+	await page.goto('/flashcards/a1-food/study');
+
+	await expect(page.getByTestId('front')).toHaveText('das Brot');
+	await expect(page.getByTestId('details')).toHaveCount(0);
+	await page.getByRole('button', { name: 'Reveal' }).click();
+
+	await expect(page.getByTestId('example-de')).toHaveText('Ich esse Brot.');
+	await expect(page.getByTestId('example-en')).toHaveText('I eat bread.');
+	await expect(page.getByTestId('plural')).toHaveText('Plural: die Brote');
+
+	await page.getByRole('button', { name: 'Easy' }).click();
+	await expect(page.getByTestId('front')).toHaveText('die Milch');
+	await page.getByRole('button', { name: 'Reveal' }).click();
+
+	await expect(page.getByTestId('example-de')).toHaveText('Ich trinke Milch.');
+	await expect(page.getByTestId('plural')).toHaveCount(0);
+});
+
 test('grading a card saves it and shows the next one', async ({ page }) => {
 	await page.goto('/flashcards/a1-food/study');
 	await page.getByRole('button', { name: 'Reveal' }).click();
