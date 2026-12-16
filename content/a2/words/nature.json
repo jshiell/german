@@ -13,7 +13,7 @@
 				"de": "Wir sind am Sonntag im Wald spazieren gegangen.",
 				"en": "We went for a walk in the forest on Sunday."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fluss",
@@ -23,7 +23,7 @@
 			"plural": "Flüsse",
 			"gloss": "river",
 			"example": { "de": "Der Fluss ist breit.", "en": "The river is wide." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "berg",
@@ -36,7 +36,7 @@
 				"de": "Wenn das Wetter gut ist, kann man vom Berg weit sehen.",
 				"en": "If the weather is good, you can see far from the mountain."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "der-see",
@@ -46,7 +46,7 @@
 			"plural": "Seen",
 			"gloss": "lake",
 			"example": { "de": "Der See ist kalt.", "en": "The lake is cold." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "baum",
@@ -56,7 +56,7 @@
 			"plural": "Bäume",
 			"gloss": "tree",
 			"example": { "de": "Der Baum ist groß.", "en": "The tree is big." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "blume",
@@ -66,7 +66,7 @@
 			"plural": "Blumen",
 			"gloss": "flower",
 			"example": { "de": "Die Blume ist rot.", "en": "The flower is red." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "feld",
@@ -76,7 +76,7 @@
 			"plural": "Felder",
 			"gloss": "field",
 			"example": { "de": "Das Feld ist grün.", "en": "The field is green." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "himmel",
@@ -85,7 +85,7 @@
 			"article": "der",
 			"gloss": "sky",
 			"example": { "de": "Der Himmel ist blau.", "en": "The sky is blue." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "natur",
@@ -94,7 +94,7 @@
 			"article": "die",
 			"gloss": "nature",
 			"example": { "de": "Ich liebe die Natur.", "en": "I love nature." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wiese",
@@ -104,7 +104,7 @@
 			"plural": "Wiesen",
 			"gloss": "meadow",
 			"example": { "de": "Die Kuh steht auf der Wiese.", "en": "The cow stands in the meadow." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

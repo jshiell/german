@@ -13,7 +13,7 @@
 				"de": "Zum Frühstück esse ich zwei Brötchen.",
 				"en": "For breakfast I eat two bread rolls."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "butter",
@@ -22,7 +22,7 @@
 			"article": "die",
 			"gloss": "butter",
 			"example": { "de": "Die Butter ist im Kühlschrank.", "en": "The butter is in the fridge." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "salat",
@@ -35,7 +35,7 @@
 				"de": "Zum Essen gibt es einen Salat.",
 				"en": "There is a salad with the meal."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "tomate",
@@ -45,7 +45,7 @@
 			"plural": "Tomaten",
 			"gloss": "tomato",
 			"example": { "de": "Ich brauche drei Tomaten.", "en": "I need three tomatoes." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "haehnchen",
@@ -58,7 +58,7 @@
 				"de": "Heute Abend gibt es Hähnchen mit Reis.",
 				"en": "Tonight there is chicken with rice."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zucker",
@@ -70,7 +70,7 @@
 				"de": "Ich trinke den Kaffee ohne Zucker.",
 				"en": "I drink my coffee without sugar."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "salz",
@@ -79,7 +79,7 @@
 			"article": "das",
 			"gloss": "salt",
 			"example": { "de": "Die Suppe braucht noch Salz.", "en": "The soup still needs salt." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

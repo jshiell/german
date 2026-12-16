@@ -8,7 +8,7 @@
 			"pos": "adjective",
 			"gloss": "friendly",
 			"example": { "de": "Der Kellner ist freundlich.", "en": "The waiter is friendly." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nett",
@@ -16,7 +16,7 @@
 			"pos": "adjective",
 			"gloss": "nice",
 			"example": { "de": "Meine Nachbarin ist nett.", "en": "My neighbour is nice." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "lustig",
@@ -24,7 +24,7 @@
 			"pos": "adjective",
 			"gloss": "funny",
 			"example": { "de": "Er ist sehr lustig.", "en": "He is very funny." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ernst",
@@ -32,7 +32,7 @@
 			"pos": "adjective",
 			"gloss": "serious",
 			"example": { "de": "Sie ist heute ernst.", "en": "She is serious today." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ruhig",
@@ -40,7 +40,7 @@
 			"pos": "adjective",
 			"gloss": "calm / quiet",
 			"example": { "de": "Er ist ein ruhiger Mensch.", "en": "He is a calm person." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ehrlich",
@@ -51,7 +51,7 @@
 				"de": "Ich finde, dass sie sehr ehrlich ist.",
 				"en": "I think that she is very honest."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "hoeflich",
@@ -59,7 +59,7 @@
 			"pos": "adjective",
 			"gloss": "polite",
 			"example": { "de": "Der Junge ist höflich.", "en": "The boy is polite." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fleissig",
@@ -67,7 +67,7 @@
 			"pos": "adjective",
 			"gloss": "hard-working",
 			"example": { "de": "Die Schülerin ist fleißig.", "en": "The pupil is hard-working." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "faul",
@@ -75,7 +75,7 @@
 			"pos": "adjective",
 			"gloss": "lazy",
 			"example": { "de": "Du darfst nicht so faul sein.", "en": "You must not be so lazy." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "klug",
@@ -84,7 +84,7 @@
 			"gloss": "clever",
 			"alternatives": ["schlau", "intelligent"],
 			"example": { "de": "Das Mädchen ist klug.", "en": "The girl is clever." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

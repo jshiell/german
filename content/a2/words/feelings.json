@@ -8,7 +8,7 @@
 			"pos": "adjective",
 			"gloss": "happy",
 			"example": { "de": "Ich bin heute glücklich.", "en": "I am happy today." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "traurig",
@@ -19,7 +19,7 @@
 				"de": "Er ist traurig, weil sein Freund umgezogen ist.",
 				"en": "He is sad because his friend has moved away."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wuetend",
@@ -30,7 +30,7 @@
 				"de": "Sie ist wütend, weil er zu spät gekommen ist.",
 				"en": "She is furious because he arrived late."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nervoes",
@@ -38,7 +38,7 @@
 			"pos": "adjective",
 			"gloss": "nervous",
 			"example": { "de": "Ich bin vor der Prüfung nervös.", "en": "I am nervous before the exam." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "froh",
@@ -46,7 +46,7 @@
 			"pos": "adjective",
 			"gloss": "glad",
 			"example": { "de": "Ich bin froh, dass du da bist.", "en": "I am glad that you are here." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zufrieden",
@@ -57,7 +57,7 @@
 				"de": "Sie ist mit dem Zimmer zufrieden.",
 				"en": "She is satisfied with the room."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ueberrascht",
@@ -65,7 +65,7 @@
 			"pos": "adjective",
 			"gloss": "surprised",
 			"example": { "de": "Er ist überrascht.", "en": "He is surprised." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "einsam",
@@ -73,7 +73,7 @@
 			"pos": "adjective",
 			"gloss": "lonely",
 			"example": { "de": "Ich bin manchmal einsam.", "en": "I am sometimes lonely." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "stolz",
@@ -81,7 +81,7 @@
 			"pos": "adjective",
 			"gloss": "proud",
 			"example": { "de": "Sie ist stolz auf ihren Sohn.", "en": "She is proud of her son." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "angst",
@@ -94,7 +94,7 @@
 				"de": "Ich habe Angst, weil es so dunkel ist.",
 				"en": "I am afraid because it is so dark."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "freude",
@@ -103,7 +103,7 @@
 			"article": "die",
 			"gloss": "joy",
 			"example": { "de": "Musik macht mir Freude.", "en": "Music gives me joy." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "lieben",
@@ -111,7 +111,7 @@
 			"pos": "verb",
 			"gloss": "to love",
 			"example": { "de": "Ich liebe dich.", "en": "I love you." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

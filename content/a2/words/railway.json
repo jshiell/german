@@ -13,7 +13,7 @@
 				"de": "Der Zug fährt von Gleis fünf ab.",
 				"en": "The train leaves from platform five."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fahrkarte",
@@ -27,7 +27,7 @@
 				"de": "Ich habe die Fahrkarte am Automaten gekauft.",
 				"en": "I bought the ticket at the machine."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fahrplan",
@@ -40,7 +40,7 @@
 				"de": "Der Fahrplan hängt am Bahnhof.",
 				"en": "The timetable is on display at the station."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "abfahrt",
@@ -53,7 +53,7 @@
 				"de": "Die Abfahrt ist um neun Uhr.",
 				"en": "The departure is at nine o'clock."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ankunft",
@@ -63,7 +63,7 @@
 			"plural": "Ankünfte",
 			"gloss": "arrival",
 			"example": { "de": "Die Ankunft ist um zehn Uhr.", "en": "The arrival is at ten o'clock." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verspaetung",
@@ -76,7 +76,7 @@
 				"de": "Der Zug hatte eine Stunde Verspätung.",
 				"en": "The train was an hour late."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bahnsteig",
@@ -86,7 +86,7 @@
 			"plural": "Bahnsteige",
 			"gloss": "platform",
 			"example": { "de": "Der Bahnsteig ist voll.", "en": "The platform is crowded." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "anschluss",
@@ -96,7 +96,7 @@
 			"plural": "Anschlüsse",
 			"gloss": "connection",
 			"example": { "de": "Ich habe den Anschluss verpasst.", "en": "I missed the connection." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "umsteigen",
@@ -107,7 +107,7 @@
 				"de": "Du musst in Köln umsteigen.",
 				"en": "You have to change trains in Cologne."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

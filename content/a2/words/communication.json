@@ -8,7 +8,7 @@
 			"pos": "verb",
 			"gloss": "to ask (a question)",
 			"example": { "de": "Du darfst mich alles fragen.", "en": "You can ask me anything." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "antworten",
@@ -16,7 +16,7 @@
 			"pos": "verb",
 			"gloss": "to answer",
 			"example": { "de": "Sie antwortet nicht.", "en": "She does not answer." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "erzaehlen",
@@ -27,7 +27,7 @@
 				"de": "Gestern hat er mir eine lange Geschichte erzählt.",
 				"en": "Yesterday he told me a long story."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "telefonieren",
@@ -38,7 +38,7 @@
 				"de": "Ich telefoniere mit meiner Mutter.",
 				"en": "I am on the phone with my mother."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "erklaeren",
@@ -46,7 +46,7 @@
 			"pos": "verb",
 			"gloss": "to explain",
 			"example": { "de": "Sie erklärt die Aufgabe.", "en": "She explains the task." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "rufen",
@@ -54,7 +54,7 @@
 			"pos": "verb",
 			"gloss": "to call (summon)",
 			"example": { "de": "Er ruft den Arzt.", "en": "He calls the doctor." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bitten",
@@ -62,7 +62,7 @@
 			"pos": "verb",
 			"gloss": "to ask (for something)",
 			"example": { "de": "Ich bitte sie um Hilfe.", "en": "I ask her for help." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "einladen",
@@ -70,7 +70,7 @@
 			"pos": "verb",
 			"gloss": "to invite",
 			"example": { "de": "Ich lade dich zum Essen ein.", "en": "I invite you to dinner." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vorschlagen",
@@ -78,7 +78,7 @@
 			"pos": "verb",
 			"gloss": "to suggest",
 			"example": { "de": "Er schlägt einen Film vor.", "en": "He suggests a film." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

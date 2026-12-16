@@ -8,7 +8,7 @@
 			"pos": "adjective",
 			"gloss": "pretty",
 			"example": { "de": "Das Kleid ist hübsch.", "en": "The dress is pretty." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "haesslich",
@@ -16,7 +16,7 @@
 			"pos": "adjective",
 			"gloss": "ugly",
 			"example": { "de": "Der Teppich ist hässlich.", "en": "The carpet is ugly." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "duenn",
@@ -24,7 +24,7 @@
 			"pos": "adjective",
 			"gloss": "thin",
 			"example": { "de": "Das Buch ist dünn.", "en": "The book is thin." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "dick",
@@ -32,7 +32,7 @@
 			"pos": "adjective",
 			"gloss": "thick / fat (blunt for a person)",
 			"example": { "de": "Das Buch ist sehr dick.", "en": "The book is very thick." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schlank",
@@ -40,7 +40,7 @@
 			"pos": "adjective",
 			"gloss": "slim",
 			"example": { "de": "Er ist groß und schlank.", "en": "He is tall and slim." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "blond",
@@ -48,7 +48,7 @@
 			"pos": "adjective",
 			"gloss": "blond",
 			"example": { "de": "Sie hat blonde Haare.", "en": "She has blond hair." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bart",
@@ -58,7 +58,7 @@
 			"plural": "Bärte",
 			"gloss": "beard",
 			"example": { "de": "Früher hatte er keinen Bart.", "en": "He did not use to have a beard." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "brille",
@@ -71,7 +71,7 @@
 				"de": "Ich brauche eine neue Brille, weil ich nicht gut sehe.",
 				"en": "I need new glasses because I cannot see well."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "locke",
@@ -81,7 +81,7 @@
 			"plural": "Locken",
 			"gloss": "curl",
 			"example": { "de": "Sie hat schöne Locken.", "en": "She has beautiful curls." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

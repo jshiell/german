@@ -13,7 +13,7 @@
 				"de": "Ich habe ein Konto bei der Bank.",
 				"en": "I have an account at the bank."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kreditkarte",
@@ -23,7 +23,7 @@
 			"plural": "Kreditkarten",
 			"gloss": "credit card",
 			"example": { "de": "Ich bezahle mit Kreditkarte.", "en": "I pay by credit card." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bargeld",
@@ -35,7 +35,7 @@
 				"de": "Ich muss noch Bargeld abheben.",
 				"en": "I still have to withdraw some cash."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "muenze",
@@ -45,7 +45,7 @@
 			"plural": "Münzen",
 			"gloss": "coin",
 			"example": { "de": "Ich habe eine Münze.", "en": "I have a coin." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sparen",
@@ -56,7 +56,7 @@
 				"de": "Ich spare Geld, weil ich ein Auto kaufen will.",
 				"en": "I am saving money because I want to buy a car."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "rabatt",
@@ -66,7 +66,7 @@
 			"plural": "Rabatte",
 			"gloss": "discount",
 			"example": { "de": "Es gibt zehn Prozent Rabatt.", "en": "There is a ten percent discount." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "quittung",
@@ -76,7 +76,7 @@
 			"plural": "Quittungen",
 			"gloss": "receipt",
 			"example": { "de": "Ich brauche eine Quittung.", "en": "I need a receipt." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "abheben",
@@ -84,7 +84,7 @@
 			"pos": "verb",
 			"gloss": "to withdraw (money)",
 			"example": { "de": "Ich hebe hundert Euro ab.", "en": "I withdraw a hundred euros." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

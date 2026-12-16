@@ -11,7 +11,7 @@
 				"de": "Du darfst den Termin nicht vergessen.",
 				"en": "You must not forget the appointment."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verlieren",
@@ -22,7 +22,7 @@
 				"de": "Unsere Mannschaft hat das Spiel verloren.",
 				"en": "Our team lost the game."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "suchen",
@@ -33,7 +33,7 @@
 				"de": "Sie sucht eine Wohnung in der Stadt.",
 				"en": "She is looking for a flat in the city."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "warten",
@@ -44,7 +44,7 @@
 				"de": "Ich warte seit zehn Minuten auf den Bus.",
 				"en": "I have been waiting for the bus for ten minutes."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "besuchen",
@@ -55,7 +55,7 @@
 				"de": "Am Wochenende besuche ich meine Oma.",
 				"en": "At the weekend I am visiting my grandma."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bestellen",
@@ -66,7 +66,7 @@
 				"de": "Er hat einen Kaffee und ein Brötchen bestellt.",
 				"en": "He ordered a coffee and a bread roll."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kochen",
@@ -77,7 +77,7 @@
 				"de": "Sie kocht heute Abend Suppe.",
 				"en": "She is cooking soup this evening."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "putzen",
@@ -88,7 +88,7 @@
 				"de": "Ich muss noch das Bad putzen.",
 				"en": "I still have to clean the bathroom."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zeigen",
@@ -96,7 +96,7 @@
 			"pos": "verb",
 			"gloss": "to show",
 			"example": { "de": "Kannst du mir das Foto zeigen?", "en": "Can you show me the photo?" },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "glauben",
@@ -104,7 +104,7 @@
 			"pos": "verb",
 			"gloss": "to believe",
 			"example": { "de": "Ich glaube dir nicht.", "en": "I do not believe you." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "dauern",
@@ -112,7 +112,7 @@
 			"pos": "verb",
 			"gloss": "to last (take time)",
 			"example": { "de": "Wie lange dauert der Kurs?", "en": "How long does the course last?" },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "feiern",
@@ -123,7 +123,7 @@
 				"de": "Er feiert morgen seinen Geburtstag.",
 				"en": "He is celebrating his birthday tomorrow."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verkaufen",
@@ -131,7 +131,7 @@
 			"pos": "verb",
 			"gloss": "to sell",
 			"example": { "de": "Sie hat ihr altes Auto verkauft.", "en": "She sold her old car." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verdienen",
@@ -139,7 +139,7 @@
 			"pos": "verb",
 			"gloss": "to earn",
 			"example": { "de": "Er verdient nicht viel Geld.", "en": "He does not earn much money." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "mieten",
@@ -147,7 +147,7 @@
 			"pos": "verb",
 			"gloss": "to rent",
 			"example": { "de": "Ich möchte ein Auto mieten.", "en": "I would like to rent a car." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "reservieren",
@@ -158,7 +158,7 @@
 				"de": "Ich habe einen Tisch für vier Personen reserviert.",
 				"en": "I reserved a table for four people."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

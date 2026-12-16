@@ -8,7 +8,7 @@
 			"pos": "verb",
 			"gloss": "to please (I like it)",
 			"example": { "de": "Das Hotel hat mir gut gefallen.", "en": "I liked the hotel a lot." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gehoeren",
@@ -16,7 +16,7 @@
 			"pos": "verb",
 			"gloss": "to belong to",
 			"example": { "de": "Gehört die Tasche dir?", "en": "Does the bag belong to you?" },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "danken",
@@ -24,7 +24,7 @@
 			"pos": "verb",
 			"gloss": "to thank",
 			"example": { "de": "Ich danke Ihnen für Ihre Hilfe.", "en": "I thank you for your help." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schmecken",
@@ -35,7 +35,7 @@
 				"de": "Die Suppe schmeckt mir nicht.",
 				"en": "I do not like the taste of the soup."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "passen",
@@ -43,7 +43,7 @@
 			"pos": "verb",
 			"gloss": "to fit / suit",
 			"example": { "de": "Die Jacke passt mir nicht.", "en": "The jacket does not fit me." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wehtun",
@@ -51,7 +51,7 @@
 			"pos": "verb",
 			"gloss": "to hurt (be painful)",
 			"example": { "de": "Mir tut der Kopf weh.", "en": "My head hurts." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

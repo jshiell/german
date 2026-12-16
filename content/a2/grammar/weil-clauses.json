@@ -3,7 +3,7 @@
 	"level": "A2",
 	"title": "Clauses with weil",
 	"explanation": "Weil means because and sends the verb to the end of its clause: Ich bleibe zu Hause, weil ich müde bin. The comma before weil is compulsory. A separable verb stays in one piece at the end: weil der Zug später ankommt. Denn also means because, but it is followed by a normal main clause: Ich bleibe zu Hause, denn ich bin müde.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "weil-clauses-weil",
@@ -12,7 +12,7 @@
 			"translation": "I am staying at home because I am ill.",
 			"accepted": ["weil"],
 			"distractors": ["denn", "dass", "aber"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "weil-clauses-denn",
@@ -21,7 +21,7 @@
 			"translation": "I am staying at home, for I am ill.",
 			"accepted": ["denn"],
 			"distractors": ["weil", "dass", "sondern"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "weil-clauses-wohnen",
@@ -29,7 +29,7 @@
 			"sentence": "Ich lerne Deutsch, weil ich in Berlin ___. (wohnen)",
 			"translation": "I am learning German because I live in Berlin.",
 			"accepted": ["wohne"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "weil-clauses-arbeiten",
@@ -37,7 +37,7 @@
 			"sentence": "Er kommt nicht, weil er heute arbeiten ___. (müssen)",
 			"translation": "He is not coming because he has to work today.",
 			"accepted": ["muss"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "weil-clauses-ankommen",
@@ -45,7 +45,7 @@
 			"sentence": "Wir warten, weil der Zug später ___. (ankommen)",
 			"translation": "We are waiting because the train arrives later.",
 			"accepted": ["ankommt"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

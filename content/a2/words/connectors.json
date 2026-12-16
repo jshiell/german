@@ -11,7 +11,7 @@
 				"de": "Er ist zu Hause geblieben, weil er krank war.",
 				"en": "He stayed at home because he was ill."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "denn",
@@ -22,7 +22,7 @@
 				"de": "Ich bleibe zu Hause, denn ich bin müde.",
 				"en": "I am staying at home, for I am tired."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "dass",
@@ -33,7 +33,7 @@
 				"de": "Ich hoffe, dass du mich besuchen kannst.",
 				"en": "I hope that you can visit me."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wenn",
@@ -41,7 +41,7 @@
 			"pos": "other",
 			"gloss": "if / when(ever)",
 			"example": { "de": "Wenn es regnet, bleibe ich hier.", "en": "If it rains, I stay here." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "deshalb",
@@ -53,7 +53,7 @@
 				"de": "Ich bin krank, deshalb bleibe ich im Bett.",
 				"en": "I am ill, so I am staying in bed."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "dann",
@@ -61,7 +61,7 @@
 			"pos": "other",
 			"gloss": "then",
 			"example": { "de": "Erst esse ich, dann lese ich.", "en": "First I eat, then I read." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "danach",
@@ -69,7 +69,7 @@
 			"pos": "other",
 			"gloss": "afterwards",
 			"example": { "de": "Danach gehe ich schlafen.", "en": "Afterwards I go to sleep." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zuerst",
@@ -77,7 +77,7 @@
 			"pos": "other",
 			"gloss": "first (of all)",
 			"example": { "de": "Zuerst trinke ich Kaffee.", "en": "First of all I drink coffee." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "auch",
@@ -85,7 +85,7 @@
 			"pos": "other",
 			"gloss": "also / too",
 			"example": { "de": "Ich komme auch.", "en": "I am coming too." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nur",
@@ -93,7 +93,7 @@
 			"pos": "other",
 			"gloss": "only",
 			"example": { "de": "Ich habe nur zehn Euro.", "en": "I only have ten euros." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sondern",
@@ -104,7 +104,7 @@
 				"de": "Ich trinke keinen Tee, sondern Kaffee.",
 				"en": "I am not drinking tea but coffee."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ausserdem",
@@ -115,7 +115,7 @@
 				"de": "Ich bin müde. Außerdem habe ich Hunger.",
 				"en": "I am tired. Besides, I am hungry."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

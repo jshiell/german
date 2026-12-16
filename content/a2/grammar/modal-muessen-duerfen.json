@@ -3,7 +3,7 @@
 	"level": "A2",
 	"title": "müssen and dürfen",
 	"explanation": "Müssen means must, have to; dürfen means may, be allowed to. Müssen: ich muss, du musst, er muss, wir müssen, ihr müsst, sie/Sie müssen. Dürfen: ich darf, du darfst, er darf, wir dürfen, ihr dürft, sie/Sie dürfen. The other verb stays in the infinitive at the end: Ich muss morgen früh aufstehen. Du darfst hier nicht rauchen. Careful with nicht: nicht müssen means do not have to (Du musst nicht kommen), nicht dürfen means must not (Du darfst nicht kommen).",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "modal-muessen-duerfen-muss",
@@ -11,7 +11,7 @@
 			"sentence": "Ich ___ heute arbeiten. (müssen)",
 			"translation": "I have to work today.",
 			"accepted": ["muss"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "modal-muessen-duerfen-darfst",
@@ -19,7 +19,7 @@
 			"sentence": "Du ___ hier nicht parken. (dürfen)",
 			"translation": "You are not allowed to park here.",
 			"accepted": ["darfst"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "modal-muessen-duerfen-er-muss",
@@ -28,7 +28,7 @@
 			"translation": "He has to get up early.",
 			"accepted": ["muss"],
 			"distractors": ["müssen", "musst", "mussen"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "modal-muessen-duerfen-wir-duerfen",
@@ -37,7 +37,7 @@
 			"translation": "We are not allowed to work today.",
 			"accepted": ["dürfen"],
 			"distractors": ["darf", "darfst", "dürft"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "modal-muessen-duerfen-kinder",
@@ -45,7 +45,7 @@
 			"sentence": "Die Kinder ___ nicht laut sein. (dürfen)",
 			"translation": "The children must not be loud.",
 			"accepted": ["dürfen"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "modal-muessen-duerfen-freiwillig",
@@ -53,7 +53,7 @@
 			"sentence": "Du ___ nicht kommen, es ist freiwillig. (müssen)",
 			"translation": "You do not have to come, it is voluntary.",
 			"accepted": ["musst"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "modal-muessen-duerfen-ihr",
@@ -62,7 +62,7 @@
 			"translation": "You (all) are not allowed to sleep here.",
 			"accepted": ["dürft"],
 			"distractors": ["darf", "darfst", "dürfen"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "modal-muessen-duerfen-eltern",
@@ -70,7 +70,7 @@
 			"sentence": "Meine Eltern ___ morgen arbeiten. (müssen)",
 			"translation": "My parents have to work tomorrow.",
 			"accepted": ["müssen"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

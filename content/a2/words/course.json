@@ -13,7 +13,7 @@
 				"de": "Der Kurs beginnt im September.",
 				"en": "The course starts in September."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "teilnehmer",
@@ -26,7 +26,7 @@
 				"de": "Der Teilnehmer hat eine Frage.",
 				"en": "The participant has a question."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "uebung",
@@ -36,7 +36,7 @@
 			"plural": "Übungen",
 			"gloss": "exercise",
 			"example": { "de": "Die Übung ist leicht.", "en": "The exercise is easy." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "woerterbuch",
@@ -49,7 +49,7 @@
 				"de": "Wenn ich ein Wort nicht kenne, suche ich es im Wörterbuch.",
 				"en": "If I do not know a word, I look it up in the dictionary."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "satz",
@@ -59,7 +59,7 @@
 			"plural": "Sätze",
 			"gloss": "sentence",
 			"example": { "de": "Der Satz ist falsch.", "en": "The sentence is wrong." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "grammatik",
@@ -69,7 +69,7 @@
 			"plural": "Grammatiken",
 			"gloss": "grammar",
 			"example": { "de": "Die Grammatik ist schwer.", "en": "The grammar is difficult." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "aussprache",
@@ -78,7 +78,7 @@
 			"article": "die",
 			"gloss": "pronunciation",
 			"example": { "de": "Ihre Aussprache ist sehr gut.", "en": "Her pronunciation is very good." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fehler",
@@ -88,7 +88,7 @@
 			"plural": "Fehler",
 			"gloss": "mistake",
 			"example": { "de": "Ich habe einen Fehler gemacht.", "en": "I made a mistake." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wiederholen",
@@ -96,7 +96,7 @@
 			"pos": "verb",
 			"gloss": "to repeat",
 			"example": { "de": "Kannst du das bitte wiederholen?", "en": "Can you repeat that, please?" },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ueben",
@@ -104,7 +104,7 @@
 			"pos": "verb",
 			"gloss": "to practise",
 			"example": { "de": "Ich übe jeden Tag.", "en": "I practise every day." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

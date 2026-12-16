@@ -3,7 +3,7 @@
 	"level": "A2",
 	"title": "Adjective endings",
 	"explanation": "An adjective before a noun takes an ending. After ein-: masculine nominative -er (ein kleiner Hund), feminine -e (eine kleine Katze), neuter -es (ein neues Haus); masculine accusative -en (einen kleinen Hund). After der, die, das: -e in the nominative singular (der alte Mann, die kleine Katze) and -en in the masculine accusative (den blauen Mantel). In the dative and in the plural the ending is -en: mit dem alten Mann, die kleinen Hunde. Other cases are not covered here.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "adjective-endings-hund",
@@ -11,7 +11,7 @@
 			"sentence": "Ich sehe einen ___ Hund. (klein)",
 			"translation": "I see a small dog.",
 			"accepted": ["kleinen"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "adjective-endings-katze",
@@ -19,7 +19,7 @@
 			"sentence": "Das ist eine ___ Katze. (klein)",
 			"translation": "That is a small cat.",
 			"accepted": ["kleine"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "adjective-endings-haus",
@@ -28,7 +28,7 @@
 			"translation": "He has a new house.",
 			"accepted": ["neues"],
 			"distractors": ["neue", "neuen", "neuer"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "adjective-endings-mantel",
@@ -37,7 +37,7 @@
 			"translation": "I am buying the blue coat.",
 			"accepted": ["blauen"],
 			"distractors": ["blaue", "blauer", "blaues"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "adjective-endings-mann",
@@ -45,7 +45,7 @@
 			"sentence": "Der ___ Mann liest die Zeitung. (alt)",
 			"translation": "The old man is reading the newspaper.",
 			"accepted": ["alte"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "adjective-endings-dativ",
@@ -53,7 +53,7 @@
 			"sentence": "Ich helfe dem ___ Mann. (alt)",
 			"translation": "I help the old man.",
 			"accepted": ["alten"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "adjective-endings-plural",
@@ -61,7 +61,7 @@
 			"sentence": "Die ___ Kinder spielen im Garten. (klein)",
 			"translation": "The small children are playing in the garden.",
 			"accepted": ["kleinen"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

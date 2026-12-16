@@ -10,7 +10,7 @@
 			"plural": "Ampeln",
 			"gloss": "traffic light",
 			"example": { "de": "Die Ampel ist rot.", "en": "The traffic light is red." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verkehr",
@@ -19,7 +19,7 @@
 			"article": "der",
 			"gloss": "traffic",
 			"example": { "de": "Es gibt heute viel Verkehr.", "en": "There is a lot of traffic today." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "stau",
@@ -32,7 +32,7 @@
 				"de": "Ich komme zu spät, weil ich im Stau stehe.",
 				"en": "I will be late because I am stuck in a traffic jam."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "parkplatz",
@@ -42,7 +42,7 @@
 			"plural": "Parkplätze",
 			"gloss": "car park / parking space",
 			"example": { "de": "Der Parkplatz ist voll.", "en": "The car park is full." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "unfall",
@@ -55,7 +55,7 @@
 				"de": "Auf der Autobahn ist ein Unfall passiert.",
 				"en": "An accident happened on the motorway."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fuehrerschein",
@@ -65,7 +65,7 @@
 			"plural": "Führerscheine",
 			"gloss": "driving licence",
 			"example": { "de": "Ich habe einen Führerschein.", "en": "I have a driving licence." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "tankstelle",
@@ -78,7 +78,7 @@
 				"de": "Die Tankstelle ist an der Autobahn.",
 				"en": "The petrol station is on the motorway."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "benzin",
@@ -87,7 +87,7 @@
 			"article": "das",
 			"gloss": "petrol",
 			"example": { "de": "Das Benzin ist teuer.", "en": "Petrol is expensive." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "autobahn",
@@ -97,7 +97,7 @@
 			"plural": "Autobahnen",
 			"gloss": "motorway",
 			"example": { "de": "Wir fahren auf der Autobahn.", "en": "We are driving on the motorway." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fussgaenger",
@@ -110,7 +110,7 @@
 				"de": "Der Fußgänger wartet an der Ampel.",
 				"en": "The pedestrian waits at the traffic light."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

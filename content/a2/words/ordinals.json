@@ -8,7 +8,7 @@
 			"pos": "other",
 			"gloss": "first",
 			"example": { "de": "Heute ist der erste Mai.", "en": "Today is the first of May." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zweite",
@@ -16,7 +16,7 @@
 			"pos": "other",
 			"gloss": "second",
 			"example": { "de": "Er wohnt im zweiten Stock.", "en": "He lives on the second floor." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "dritte",
@@ -27,7 +27,7 @@
 				"de": "Nehmen Sie die dritte Straße links.",
 				"en": "Take the third street on the left."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vierte",
@@ -35,7 +35,7 @@
 			"pos": "other",
 			"gloss": "fourth",
 			"example": { "de": "Heute ist der vierte Juni.", "en": "Today is the fourth of June." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fuenfte",
@@ -43,7 +43,7 @@
 			"pos": "other",
 			"gloss": "fifth",
 			"example": { "de": "Heute ist der fünfte April.", "en": "Today is the fifth of April." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sechste",
@@ -51,7 +51,7 @@
 			"pos": "other",
 			"gloss": "sixth",
 			"example": { "de": "Der sechste Tag ist Samstag.", "en": "The sixth day is Saturday." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "siebte",
@@ -59,7 +59,7 @@
 			"pos": "other",
 			"gloss": "seventh",
 			"example": { "de": "Der siebte Tag ist Sonntag.", "en": "The seventh day is Sunday." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "achte",
@@ -67,7 +67,7 @@
 			"pos": "other",
 			"gloss": "eighth",
 			"example": { "de": "Der achte Monat ist August.", "en": "The eighth month is August." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "neunte",
@@ -75,7 +75,7 @@
 			"pos": "other",
 			"gloss": "ninth",
 			"example": { "de": "Der neunte Monat ist September.", "en": "The ninth month is September." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zehnte",
@@ -83,7 +83,7 @@
 			"pos": "other",
 			"gloss": "tenth",
 			"example": { "de": "Der zehnte Monat ist Oktober.", "en": "The tenth month is October." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "letzte",
@@ -94,7 +94,7 @@
 				"de": "Der letzte Zug ist schon abgefahren.",
 				"en": "The last train has already left."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

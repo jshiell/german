@@ -13,7 +13,7 @@
 				"de": "Das Büro ist im dritten Stock.",
 				"en": "The office is on the third floor."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "termin",
@@ -26,7 +26,7 @@
 				"de": "Ich kann nicht kommen, weil ich einen Termin habe.",
 				"en": "I cannot come because I have an appointment."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "besprechung",
@@ -40,7 +40,7 @@
 				"de": "Die Besprechung beginnt um zehn Uhr.",
 				"en": "The meeting starts at ten o'clock."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vertrag",
@@ -50,7 +50,7 @@
 			"plural": "Verträge",
 			"gloss": "contract",
 			"example": { "de": "Der Vertrag ist fertig.", "en": "The contract is ready." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bewerbung",
@@ -63,7 +63,7 @@
 				"de": "Ich habe gestern eine Bewerbung geschrieben.",
 				"en": "I wrote a job application yesterday."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "lebenslauf",
@@ -73,7 +73,7 @@
 			"plural": "Lebensläufe",
 			"gloss": "CV",
 			"example": { "de": "Mein Lebenslauf ist kurz.", "en": "My CV is short." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gehalt",
@@ -83,7 +83,7 @@
 			"plural": "Gehälter",
 			"gloss": "salary",
 			"example": { "de": "Das Gehalt ist gut.", "en": "The salary is good." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "firma",
@@ -93,7 +93,7 @@
 			"plural": "Firmen",
 			"gloss": "company",
 			"example": { "de": "Die Firma ist in München.", "en": "The company is in Munich." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kunde",
@@ -106,7 +106,7 @@
 				"de": "Ich habe den Kunden gestern angerufen.",
 				"en": "I phoned the customer yesterday."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kundin",
@@ -119,7 +119,7 @@
 				"de": "Die Kundin bezahlt an der Kasse.",
 				"en": "The customer is paying at the till."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "aufgabe",
@@ -129,7 +129,7 @@
 			"plural": "Aufgaben",
 			"gloss": "task",
 			"example": { "de": "Die Aufgabe ist schwer.", "en": "The task is difficult." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

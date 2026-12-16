@@ -13,7 +13,7 @@
 				"de": "Ich kenne meinen Nachbarn schon lange.",
 				"en": "I have known my neighbour for a long time."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nachbarin",
@@ -23,7 +23,7 @@
 			"plural": "Nachbarinnen",
 			"gloss": "neighbour (female)",
 			"example": { "de": "Die Nachbarin hat einen Hund.", "en": "The neighbour has a dog." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "freundin",
@@ -33,7 +33,7 @@
 			"plural": "Freundinnen",
 			"gloss": "friend (female)",
 			"example": { "de": "Meine Freundin wohnt in Wien.", "en": "My friend lives in Vienna." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gast",
@@ -43,7 +43,7 @@
 			"plural": "Gäste",
 			"gloss": "guest",
 			"example": { "de": "Der Gast sitzt am Tisch.", "en": "The guest is sitting at the table." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "leute",
@@ -52,7 +52,7 @@
 			"article": "die",
 			"gloss": "people",
 			"example": { "de": "Die Leute sind freundlich.", "en": "The people are friendly." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "paar",
@@ -62,7 +62,7 @@
 			"plural": "Paare",
 			"gloss": "couple",
 			"example": { "de": "Das Paar wohnt in Wien.", "en": "The couple lives in Vienna." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "mensch",
@@ -72,7 +72,7 @@
 			"plural": "Menschen",
 			"gloss": "human being",
 			"example": { "de": "Ich kenne diesen Menschen nicht.", "en": "I do not know this person." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "person",
@@ -85,7 +85,7 @@
 				"de": "Ein Tisch für zwei Personen, bitte.",
 				"en": "A table for two people, please."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "junge",
@@ -98,7 +98,7 @@
 				"de": "Ich kenne den Jungen aus der Schule.",
 				"en": "I know the boy from school."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "maedchen",
@@ -108,7 +108,7 @@
 			"plural": "Mädchen",
 			"gloss": "girl",
 			"example": { "de": "Das Mädchen liest ein Buch.", "en": "The girl is reading a book." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "chef",
@@ -121,7 +121,7 @@
 				"de": "Der Chef muss heute lange arbeiten.",
 				"en": "The boss has to work late today."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "chefin",
@@ -131,7 +131,7 @@
 			"plural": "Chefinnen",
 			"gloss": "boss (female)",
 			"example": { "de": "Die Chefin ist heute nicht da.", "en": "The boss is not here today." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kollege",
@@ -144,7 +144,7 @@
 				"de": "Ich muss meinen Kollegen etwas fragen.",
 				"en": "I have to ask my colleague something."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kollegin",
@@ -157,7 +157,7 @@
 				"de": "Meine Kollegin arbeitet im Büro.",
 				"en": "My colleague works in the office."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

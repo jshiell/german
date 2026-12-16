@@ -13,7 +13,7 @@
 				"de": "Ich habe ihm zum Geburtstag ein Buch geschenkt.",
 				"en": "I gave him a book for his birthday."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fest",
@@ -26,7 +26,7 @@
 				"de": "Das Fest beginnt um acht Uhr.",
 				"en": "The celebration starts at eight o'clock."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "party",
@@ -36,7 +36,7 @@
 			"plural": "Partys",
 			"gloss": "party",
 			"example": { "de": "Die Party ist am Samstag.", "en": "The party is on Saturday." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "geschenk",
@@ -49,7 +49,7 @@
 				"de": "Ich habe ein Geschenk für meine Mutter gekauft.",
 				"en": "I bought a present for my mother."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "hochzeit",
@@ -59,7 +59,7 @@
 			"plural": "Hochzeiten",
 			"gloss": "wedding",
 			"example": { "de": "Die Hochzeit ist im Sommer.", "en": "The wedding is in summer." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "weihnachten",
@@ -70,7 +70,7 @@
 				"de": "Wir feiern Weihnachten zu Hause.",
 				"en": "We celebrate Christmas at home."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ostern",
@@ -78,7 +78,7 @@
 			"pos": "other",
 			"gloss": "Easter",
 			"example": { "de": "Ostern ist im Frühling.", "en": "Easter is in spring." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kuchen",
@@ -88,7 +88,7 @@
 			"plural": "Kuchen",
 			"gloss": "cake",
 			"example": { "de": "Der Kuchen ist lecker.", "en": "The cake is delicious." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kerze",
@@ -98,7 +98,7 @@
 			"plural": "Kerzen",
 			"gloss": "candle",
 			"example": { "de": "Die Kerze brennt.", "en": "The candle is burning." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gratulieren",
@@ -109,7 +109,7 @@
 				"de": "Ich gratuliere dir zum Geburtstag.",
 				"en": "I congratulate you on your birthday."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

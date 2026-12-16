@@ -8,7 +8,7 @@
 			"pos": "verb",
 			"gloss": "to be allowed to",
 			"example": { "de": "Darf ich Sie etwas fragen?", "en": "May I ask you something?" },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "koennen",
@@ -19,7 +19,7 @@
 				"de": "Ich kann heute leider nicht kommen.",
 				"en": "Unfortunately I cannot come today."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wollen",
@@ -30,7 +30,7 @@
 				"de": "Er will nächstes Jahr nach Spanien fahren.",
 				"en": "He wants to go to Spain next year."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sollen",
@@ -41,7 +41,7 @@
 				"de": "Der Arzt sagt, ich soll mehr Wasser trinken.",
 				"en": "The doctor says I should drink more water."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "werden",
@@ -49,7 +49,7 @@
 			"pos": "verb",
 			"gloss": "to become / will",
 			"example": { "de": "Im Winter wird es früh dunkel.", "en": "In winter it gets dark early." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "moechten",
@@ -60,7 +60,7 @@
 				"de": "Ich möchte einen Kaffee, bitte.",
 				"en": "I would like a coffee, please."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

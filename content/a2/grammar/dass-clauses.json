@@ -3,7 +3,7 @@
 	"level": "A2",
 	"title": "Clauses with dass",
 	"explanation": "Dass means that. It introduces what someone says, thinks or knows, and it sends the verb to the end: Ich hoffe, dass es morgen schön ist. Sie sagt, dass sie Zeit hat. A comma always comes before dass. Do not confuse dass with das (the, that), which has one s.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "dass-clauses-weiss",
@@ -12,7 +12,7 @@
 			"translation": "I know that you are hungry.",
 			"accepted": ["dass"],
 			"distractors": ["das", "weil", "wenn"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "dass-clauses-sagt",
@@ -21,7 +21,7 @@
 			"translation": "He says that he is tired.",
 			"accepted": ["dass"],
 			"distractors": ["das", "denn", "dann"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "dass-clauses-glauben",
@@ -29,7 +29,7 @@
 			"sentence": "Ich glaube, dass er heute ___. (kommen)",
 			"translation": "I think he is coming today.",
 			"accepted": ["kommt"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "dass-clauses-koennen",
@@ -37,7 +37,7 @@
 			"sentence": "Sie sagt, dass sie nicht schwimmen ___. (können)",
 			"translation": "She says that she cannot swim.",
 			"accepted": ["kann"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "dass-clauses-aufstehen",
@@ -45,7 +45,7 @@
 			"sentence": "Ich weiß, dass er immer früh ___. (aufstehen)",
 			"translation": "I know that he always gets up early.",
 			"accepted": ["aufsteht"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

@@ -3,7 +3,7 @@
 	"level": "A2",
 	"title": "wollen and sollen",
 	"explanation": "Wollen means want to; sollen means should, be supposed to. Wollen: ich will, du willst, er will, wir wollen, ihr wollt, sie/Sie wollen. Sollen: ich soll, du sollst, er soll, wir sollen, ihr sollt, sie/Sie sollen. As with the other modals, the second verb is an infinitive at the end: Ich will ein Buch lesen. Du sollst nicht so viel arbeiten. Ich will is blunt; in a request ich möchte is the usual form.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "modal-wollen-sollen-will",
@@ -11,7 +11,7 @@
 			"sentence": "Ich ___ ein Eis essen. (wollen)",
 			"translation": "I want to eat an ice cream.",
 			"accepted": ["will"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "modal-wollen-sollen-sollst",
@@ -19,7 +19,7 @@
 			"sentence": "Du ___ mehr Wasser trinken. (sollen)",
 			"translation": "You should drink more water.",
 			"accepted": ["sollst"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "modal-wollen-sollen-soll",
@@ -28,7 +28,7 @@
 			"translation": "He is supposed to go to bed early this evening.",
 			"accepted": ["soll"],
 			"distractors": ["sollst", "sollen", "will"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "modal-wollen-sollen-wollen",
@@ -37,7 +37,7 @@
 			"translation": "We want to go to Italy.",
 			"accepted": ["wollen"],
 			"distractors": ["will", "willst", "wollt"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "modal-wollen-sollen-aerztin",
@@ -45,7 +45,7 @@
 			"sentence": "Meine Schwester ___ Ärztin werden. (wollen)",
 			"translation": "My sister wants to become a doctor.",
 			"accepted": ["will"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "modal-wollen-sollen-ihr",
@@ -54,7 +54,7 @@
 			"translation": "You (all) are supposed to come early tomorrow.",
 			"accepted": ["sollt"],
 			"distractors": ["soll", "sollen", "sollst"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "modal-wollen-sollen-eltern",
@@ -62,7 +62,7 @@
 			"sentence": "Meine Eltern ___ ein Haus kaufen. (wollen)",
 			"translation": "My parents want to buy a house.",
 			"accepted": ["wollen"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

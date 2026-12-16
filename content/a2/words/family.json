@@ -9,7 +9,7 @@
 			"article": "die",
 			"gloss": "siblings",
 			"example": { "de": "Ich habe zwei Geschwister.", "en": "I have two siblings." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "onkel",
@@ -19,7 +19,7 @@
 			"plural": "Onkel",
 			"gloss": "uncle",
 			"example": { "de": "Mein Onkel wohnt in Köln.", "en": "My uncle lives in Cologne." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "tante",
@@ -32,7 +32,7 @@
 				"de": "Meine Tante kommt am Sonntag zu Besuch.",
 				"en": "My aunt is coming to visit on Sunday."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "oma",
@@ -42,7 +42,7 @@
 			"plural": "Omas",
 			"gloss": "grandma",
 			"example": { "de": "Meine Oma backt gern Kuchen.", "en": "My grandma likes baking cake." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "opa",
@@ -55,7 +55,7 @@
 				"de": "Mein Opa liest jeden Tag die Zeitung.",
 				"en": "My grandpa reads the newspaper every day."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

@@ -13,7 +13,7 @@
 				"de": "Die Bank ist neben der Post.",
 				"en": "The bank is next to the post office."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bibliothek",
@@ -26,7 +26,7 @@
 				"de": "Ich muss ein Buch in die Bibliothek zurückbringen.",
 				"en": "I have to take a book back to the library."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "rathaus",
@@ -36,7 +36,7 @@
 			"plural": "Rathäuser",
 			"gloss": "town hall",
 			"example": { "de": "Das Rathaus ist alt.", "en": "The town hall is old." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "polizei",
@@ -45,7 +45,7 @@
 			"article": "die",
 			"gloss": "police",
 			"example": { "de": "Die Polizei kommt sofort.", "en": "The police are coming at once." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schwimmbad",
@@ -58,7 +58,7 @@
 				"de": "Das Schwimmbad ist heute geöffnet.",
 				"en": "The swimming pool is open today."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "theater",
@@ -68,7 +68,7 @@
 			"plural": "Theater",
 			"gloss": "theatre",
 			"example": { "de": "Das Theater ist im Zentrum.", "en": "The theatre is in the centre." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "baeckerei",
@@ -81,7 +81,7 @@
 				"de": "Ich habe in der Bäckerei Brötchen gekauft.",
 				"en": "I bought rolls at the bakery."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "cafe",
@@ -91,7 +91,7 @@
 			"plural": "Cafés",
 			"gloss": "café",
 			"example": { "de": "Wir treffen uns im Café.", "en": "We are meeting in the café." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "spielplatz",
@@ -104,7 +104,7 @@
 				"de": "Die Kinder sind auf dem Spielplatz.",
 				"en": "The children are in the playground."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fabrik",
@@ -117,7 +117,7 @@
 				"de": "Mein Vater arbeitet in einer Fabrik.",
 				"en": "My father works in a factory."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zentrum",
@@ -127,7 +127,7 @@
 			"plural": "Zentren",
 			"gloss": "centre",
 			"example": { "de": "Das Hotel ist im Zentrum.", "en": "The hotel is in the centre." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

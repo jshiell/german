@@ -8,7 +8,7 @@
 			"pos": "adjective",
 			"gloss": "bright / light",
 			"example": { "de": "Das Zimmer ist hell.", "en": "The room is bright." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "dunkel",
@@ -16,7 +16,7 @@
 			"pos": "adjective",
 			"gloss": "dark",
 			"example": { "de": "Der Keller ist dunkel.", "en": "The cellar is dark." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "laut",
@@ -24,7 +24,7 @@
 			"pos": "adjective",
 			"gloss": "loud",
 			"example": { "de": "Die Musik ist zu laut.", "en": "The music is too loud." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "leise",
@@ -32,7 +32,7 @@
 			"pos": "adjective",
 			"gloss": "quiet / soft",
 			"example": { "de": "Sei bitte leise.", "en": "Please be quiet." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "leicht",
@@ -40,7 +40,7 @@
 			"pos": "adjective",
 			"gloss": "easy / light",
 			"example": { "de": "Die Aufgabe ist leicht.", "en": "The task is easy." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schwer",
@@ -51,7 +51,7 @@
 				"de": "Die Tasche ist so schwer, dass ich sie nicht tragen kann.",
 				"en": "The bag is so heavy that I cannot carry it."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "voll",
@@ -62,7 +62,7 @@
 				"de": "Der Bus ist voll, deshalb nehme ich den nächsten.",
 				"en": "The bus is full, so I take the next one."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "leer",
@@ -70,7 +70,7 @@
 			"pos": "adjective",
 			"gloss": "empty",
 			"example": { "de": "Die Flasche ist leer.", "en": "The bottle is empty." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "richtig",
@@ -78,7 +78,7 @@
 			"pos": "adjective",
 			"gloss": "right / correct",
 			"example": { "de": "Die Antwort ist richtig.", "en": "The answer is correct." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "falsch",
@@ -86,7 +86,7 @@
 			"pos": "adjective",
 			"gloss": "wrong / false",
 			"example": { "de": "Die Antwort ist falsch.", "en": "The answer is wrong." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nah",
@@ -94,7 +94,7 @@
 			"pos": "adjective",
 			"gloss": "near",
 			"example": { "de": "Der Bahnhof ist ganz nah.", "en": "The station is very near." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "weit",
@@ -102,7 +102,7 @@
 			"pos": "adjective",
 			"gloss": "far",
 			"example": { "de": "Das Hotel ist nicht weit.", "en": "The hotel is not far." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

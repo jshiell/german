@@ -8,7 +8,7 @@
 			"pos": "other",
 			"gloss": "in / into (+ acc. or dat.)",
 			"example": { "de": "Ich gehe in die Stadt.", "en": "I am going into town." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "an",
@@ -16,7 +16,7 @@
 			"pos": "other",
 			"gloss": "at / on (vertical) (+ acc. or dat.)",
 			"example": { "de": "Das Bild hängt an der Wand.", "en": "The picture hangs on the wall." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "auf",
@@ -24,7 +24,7 @@
 			"pos": "other",
 			"gloss": "on (top of) (+ acc. or dat.)",
 			"example": { "de": "Das Buch liegt auf dem Tisch.", "en": "The book is lying on the table." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vor",
@@ -35,7 +35,7 @@
 				"de": "Wir warten vor dem Kino.",
 				"en": "We are waiting in front of the cinema."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "hinter",
@@ -46,7 +46,7 @@
 				"de": "Der Garten liegt hinter dem Haus.",
 				"en": "The garden is behind the house."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ueber",
@@ -57,7 +57,7 @@
 				"de": "Die Lampe hängt über dem Tisch.",
 				"en": "The lamp hangs above the table."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "unter",
@@ -68,7 +68,7 @@
 				"de": "Die Katze schläft unter dem Bett.",
 				"en": "The cat sleeps under the bed."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "neben",
@@ -76,7 +76,7 @@
 			"pos": "other",
 			"gloss": "next to (+ acc. or dat.)",
 			"example": { "de": "Setz dich neben mich.", "en": "Sit down next to me." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zwischen",
@@ -87,7 +87,7 @@
 				"de": "Die Bank ist zwischen dem Café und der Post.",
 				"en": "The bank is between the café and the post office."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

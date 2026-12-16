@@ -8,7 +8,7 @@
 			"pos": "other",
 			"gloss": "perhaps",
 			"example": { "de": "Vielleicht kann ich morgen kommen.", "en": "Maybe I can come tomorrow." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wirklich",
@@ -16,7 +16,7 @@
 			"pos": "other",
 			"gloss": "really",
 			"example": { "de": "Das ist wirklich gut.", "en": "That is really good." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "leider",
@@ -24,7 +24,7 @@
 			"pos": "other",
 			"gloss": "unfortunately",
 			"example": { "de": "Leider habe ich keine Zeit.", "en": "Unfortunately I have no time." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schon",
@@ -32,7 +32,7 @@
 			"pos": "other",
 			"gloss": "already",
 			"example": { "de": "Er ist schon nach Hause gegangen.", "en": "He has already gone home." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "noch",
@@ -40,7 +40,7 @@
 			"pos": "other",
 			"gloss": "still / yet",
 			"example": { "de": "Ich habe noch Hunger.", "en": "I am still hungry." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bald",
@@ -48,7 +48,7 @@
 			"pos": "other",
 			"gloss": "soon",
 			"example": { "de": "Ich komme bald.", "en": "I am coming soon." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wieder",
@@ -56,7 +56,7 @@
 			"pos": "other",
 			"gloss": "again",
 			"example": { "de": "Ich sehe ihn morgen wieder.", "en": "I will see him again tomorrow." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ziemlich",
@@ -64,7 +64,7 @@
 			"pos": "other",
 			"gloss": "quite / fairly",
 			"example": { "de": "Das Wetter ist ziemlich kalt.", "en": "The weather is quite cold." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zusammen",
@@ -72,7 +72,7 @@
 			"pos": "other",
 			"gloss": "together",
 			"example": { "de": "Wir lernen zusammen.", "en": "We study together." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "allein",
@@ -80,7 +80,7 @@
 			"pos": "other",
 			"gloss": "alone",
 			"example": { "de": "Sie wohnt allein.", "en": "She lives alone." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

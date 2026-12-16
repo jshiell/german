@@ -10,7 +10,7 @@
 			"plural": "Computer",
 			"gloss": "computer",
 			"example": { "de": "Der Computer ist neu.", "en": "The computer is new." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "handy",
@@ -23,7 +23,7 @@
 				"de": "Kannst du mich auf dem Handy anrufen?",
 				"en": "Can you call me on my mobile?"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "internet",
@@ -32,7 +32,7 @@
 			"article": "das",
 			"gloss": "internet",
 			"example": { "de": "Das Internet ist langsam.", "en": "The internet is slow." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bildschirm",
@@ -42,7 +42,7 @@
 			"plural": "Bildschirme",
 			"gloss": "screen",
 			"example": { "de": "Der Bildschirm ist groß.", "en": "The screen is big." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "tastatur",
@@ -52,7 +52,7 @@
 			"plural": "Tastaturen",
 			"gloss": "keyboard",
 			"example": { "de": "Die Tastatur ist alt.", "en": "The keyboard is old." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "drucker",
@@ -65,7 +65,7 @@
 				"de": "Ich kann nichts drucken, weil der Drucker kaputt ist.",
 				"en": "I cannot print anything because the printer is broken."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kamera",
@@ -75,7 +75,7 @@
 			"plural": "Kameras",
 			"gloss": "camera",
 			"example": { "de": "Die Kamera ist klein.", "en": "The camera is small." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "datei",
@@ -88,7 +88,7 @@
 				"de": "Ich habe die Datei per E-Mail geschickt.",
 				"en": "I sent the file by email."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "passwort",
@@ -101,7 +101,7 @@
 				"de": "Ich habe mein Passwort vergessen.",
 				"en": "I have forgotten my password."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ladegeraet",
@@ -111,7 +111,7 @@
 			"plural": "Ladegeräte",
 			"gloss": "charger",
 			"example": { "de": "Wo ist mein Ladegerät?", "en": "Where is my charger?" },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

@@ -8,7 +8,7 @@
 			"pos": "other",
 			"gloss": "with / by (transport) (+ dative)",
 			"example": { "de": "Ich fahre mit dem Bus.", "en": "I go by bus." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ohne",
@@ -19,7 +19,7 @@
 				"de": "Ich kann ohne Kaffee nicht arbeiten.",
 				"en": "I cannot work without coffee."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bei",
@@ -30,7 +30,7 @@
 				"de": "Ich habe zwei Wochen bei meiner Tante gewohnt.",
 				"en": "I lived at my aunt's for two weeks."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nach",
@@ -38,7 +38,7 @@
 			"pos": "other",
 			"gloss": "to (a town or country) / after (+ dative)",
 			"example": { "de": "Ich fahre nach Berlin.", "en": "I am going to Berlin." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "von",
@@ -49,7 +49,7 @@
 				"de": "Das Geschenk ist von meiner Mutter.",
 				"en": "The present is from my mother."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zu",
@@ -57,7 +57,7 @@
 			"pos": "other",
 			"gloss": "to (a person or place) (+ dative)",
 			"example": { "de": "Er geht zum Arzt.", "en": "He is going to the doctor." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fuer",
@@ -65,7 +65,7 @@
 			"pos": "other",
 			"gloss": "for (+ accusative)",
 			"example": { "de": "Das Buch ist für dich.", "en": "The book is for you." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gegen",
@@ -73,7 +73,7 @@
 			"pos": "other",
 			"gloss": "against (+ accusative)",
 			"example": { "de": "Wir spielen gegen Bayern.", "en": "We are playing against Bayern." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "durch",
@@ -81,7 +81,7 @@
 			"pos": "other",
 			"gloss": "through (+ accusative)",
 			"example": { "de": "Sie läuft durch den Park.", "en": "She runs through the park." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "um",
@@ -89,7 +89,7 @@
 			"pos": "other",
 			"gloss": "around / at (a time) (+ accusative)",
 			"example": { "de": "Der Zug kommt um acht Uhr.", "en": "The train comes at eight o'clock." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "seit",
@@ -100,7 +100,7 @@
 				"de": "Ich lerne seit einem Jahr Deutsch.",
 				"en": "I have been learning German for a year."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "aus",
@@ -108,7 +108,7 @@
 			"pos": "other",
 			"gloss": "out of / from (a place) (+ dative)",
 			"example": { "de": "Ich komme aus Spanien.", "en": "I come from Spain." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

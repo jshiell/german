@@ -8,7 +8,7 @@
 			"pos": "adjective",
 			"gloss": "important",
 			"example": { "de": "Das Treffen ist sehr wichtig.", "en": "The meeting is very important." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "interessant",
@@ -19,7 +19,7 @@
 				"de": "Der Film war richtig interessant.",
 				"en": "The film was really interesting."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "langweilig",
@@ -30,7 +30,7 @@
 				"de": "Die Party war leider langweilig.",
 				"en": "The party was boring, unfortunately."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schwierig",
@@ -41,7 +41,7 @@
 				"de": "Die Frage ist ziemlich schwierig.",
 				"en": "The question is quite difficult."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kaputt",
@@ -49,7 +49,7 @@
 			"pos": "adjective",
 			"gloss": "broken",
 			"example": { "de": "Mein Handy ist kaputt.", "en": "My phone is broken." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nass",
@@ -57,7 +57,7 @@
 			"pos": "adjective",
 			"gloss": "wet",
 			"example": { "de": "Meine Schuhe sind nass.", "en": "My shoes are wet." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sauber",
@@ -65,7 +65,7 @@
 			"pos": "adjective",
 			"gloss": "clean",
 			"example": { "de": "Das Zimmer ist sauber.", "en": "The room is clean." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schmutzig",
@@ -73,7 +73,7 @@
 			"pos": "adjective",
 			"gloss": "dirty",
 			"example": { "de": "Deine Hose ist schmutzig.", "en": "Your trousers are dirty." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "lecker",
@@ -81,7 +81,7 @@
 			"pos": "adjective",
 			"gloss": "tasty",
 			"example": { "de": "Der Kuchen schmeckt lecker.", "en": "The cake tastes delicious." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "suess",
@@ -89,7 +89,7 @@
 			"pos": "adjective",
 			"gloss": "sweet",
 			"example": { "de": "Der Tee ist mir zu süß.", "en": "The tea is too sweet for me." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "puenktlich",
@@ -97,7 +97,7 @@
 			"pos": "adjective",
 			"gloss": "punctual",
 			"example": { "de": "Der Zug ist pünktlich angekommen.", "en": "The train arrived on time." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gefaehrlich",
@@ -108,7 +108,7 @@
 				"de": "Die Straße ist nachts gefährlich.",
 				"en": "The road is dangerous at night."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

@@ -10,7 +10,7 @@
 			"plural": "Mieten",
 			"gloss": "rent",
 			"example": { "de": "Die Miete ist zu hoch.", "en": "The rent is too high." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vermieter",
@@ -20,7 +20,7 @@
 			"plural": "Vermieter",
 			"gloss": "landlord",
 			"example": { "de": "Der Vermieter wohnt im Haus.", "en": "The landlord lives in the house." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "moebel",
@@ -29,7 +29,7 @@
 			"article": "die",
 			"gloss": "furniture (pieces)",
 			"example": { "de": "Wir brauchen neue Möbel.", "en": "We need new furniture." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "treppe",
@@ -39,7 +39,7 @@
 			"plural": "Treppen",
 			"gloss": "stairs",
 			"example": { "de": "Die Treppe ist sehr steil.", "en": "The stairs are very steep." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "toilette",
@@ -49,7 +49,7 @@
 			"plural": "Toiletten",
 			"gloss": "toilet",
 			"example": { "de": "Wo ist die Toilette, bitte?", "en": "Where is the toilet, please?" },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "stock",
@@ -59,7 +59,7 @@
 			"gloss": "storey (im ersten Stock)",
 			"alternatives": ["die Etage"],
 			"example": { "de": "Wir wohnen im zweiten Stock.", "en": "We live on the second floor." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "eingang",
@@ -72,7 +72,7 @@
 				"de": "Der Eingang ist auf der linken Seite.",
 				"en": "The entrance is on the left."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ausgang",
@@ -82,7 +82,7 @@
 			"plural": "Ausgänge",
 			"gloss": "exit",
 			"example": { "de": "Wo ist der Ausgang?", "en": "Where is the exit?" },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "formular",
@@ -92,7 +92,7 @@
 			"plural": "Formulare",
 			"gloss": "form (to fill in)",
 			"example": { "de": "Bitte füllen Sie das Formular aus.", "en": "Please fill in the form." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "krankenkasse",
@@ -105,7 +105,7 @@
 				"de": "Meine Krankenkasse bezahlt den Arzt.",
 				"en": "My health insurance pays for the doctor."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

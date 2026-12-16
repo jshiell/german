@@ -9,7 +9,7 @@
 			"article": "die",
 			"gloss": "post office / mail",
 			"example": { "de": "Die Post kommt um zehn Uhr.", "en": "The mail comes at ten o'clock." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "brief",
@@ -19,7 +19,7 @@
 			"plural": "Briefe",
 			"gloss": "letter",
 			"example": { "de": "Ich schreibe einen Brief.", "en": "I am writing a letter." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "briefmarke",
@@ -29,7 +29,7 @@
 			"plural": "Briefmarken",
 			"gloss": "stamp",
 			"example": { "de": "Ich brauche eine Briefmarke.", "en": "I need a stamp." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "paket",
@@ -42,7 +42,7 @@
 				"de": "Gestern ist ein Paket für dich angekommen.",
 				"en": "A parcel arrived for you yesterday."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "adresse",
@@ -52,7 +52,7 @@
 			"plural": "Adressen",
 			"gloss": "address",
 			"example": { "de": "Wie ist deine Adresse?", "en": "What is your address?" },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "e-mail",
@@ -65,7 +65,7 @@
 				"de": "Ich habe dir gestern eine E-Mail geschickt.",
 				"en": "I sent you an email yesterday."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "postkarte",
@@ -75,7 +75,7 @@
 			"plural": "Postkarten",
 			"gloss": "postcard",
 			"example": { "de": "Ich schicke dir eine Postkarte.", "en": "I am sending you a postcard." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schicken",
@@ -83,7 +83,7 @@
 			"pos": "verb",
 			"gloss": "to send",
 			"example": { "de": "Er schickt mir ein Foto.", "en": "He sends me a photo." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "absender",
@@ -96,7 +96,7 @@
 				"de": "Der Absender steht auf dem Brief.",
 				"en": "The sender's name is on the letter."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

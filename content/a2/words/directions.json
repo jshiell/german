@@ -11,7 +11,7 @@
 				"de": "Wenn du links gehst, siehst du das Hotel.",
 				"en": "If you go left, you will see the hotel."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "rechts",
@@ -19,7 +19,7 @@
 			"pos": "other",
 			"gloss": "right",
 			"example": { "de": "Gehen Sie nach rechts.", "en": "Turn right." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "geradeaus",
@@ -27,7 +27,7 @@
 			"pos": "other",
 			"gloss": "straight ahead",
 			"example": { "de": "Gehen Sie geradeaus.", "en": "Go straight ahead." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ecke",
@@ -37,7 +37,7 @@
 			"plural": "Ecken",
 			"gloss": "corner",
 			"example": { "de": "Die Bank ist an der Ecke.", "en": "The bank is on the corner." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kreuzung",
@@ -50,7 +50,7 @@
 				"de": "An der Kreuzung gehen Sie nach links.",
 				"en": "At the crossroads turn left."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "abbiegen",
@@ -58,7 +58,7 @@
 			"pos": "verb",
 			"gloss": "to turn (off)",
 			"example": { "de": "Am Park biegen Sie links ab.", "en": "Turn left at the park." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "norden",
@@ -67,7 +67,7 @@
 			"article": "der",
 			"gloss": "north",
 			"example": { "de": "Hamburg liegt im Norden.", "en": "Hamburg is in the north." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sueden",
@@ -76,7 +76,7 @@
 			"article": "der",
 			"gloss": "south",
 			"example": { "de": "Im Süden ist es warm.", "en": "It is warm in the south." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "osten",
@@ -85,7 +85,7 @@
 			"article": "der",
 			"gloss": "east",
 			"example": { "de": "Berlin liegt im Osten.", "en": "Berlin is in the east." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "westen",
@@ -94,7 +94,7 @@
 			"article": "der",
 			"gloss": "west",
 			"example": { "de": "Köln liegt im Westen.", "en": "Cologne is in the west." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "weg",
@@ -107,7 +107,7 @@
 				"de": "Können Sie mir den Weg zum Bahnhof zeigen?",
 				"en": "Can you show me the way to the station?"
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

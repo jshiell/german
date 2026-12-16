@@ -9,7 +9,7 @@
 			"article": "die",
 			"gloss": "art",
 			"example": { "de": "Ich mag moderne Kunst.", "en": "I like modern art." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "geschichte",
@@ -22,7 +22,7 @@
 				"de": "Die Geschichte der Stadt ist interessant.",
 				"en": "The history of the town is interesting."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "roman",
@@ -35,7 +35,7 @@
 				"de": "Ich habe den Roman in drei Tagen gelesen.",
 				"en": "I read the novel in three days."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gedicht",
@@ -45,7 +45,7 @@
 			"plural": "Gedichte",
 			"gloss": "poem",
 			"example": { "de": "Das Gedicht ist kurz.", "en": "The poem is short." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bild",
@@ -55,7 +55,7 @@
 			"plural": "Bilder",
 			"gloss": "picture",
 			"example": { "de": "Das Bild hängt an der Wand.", "en": "The picture hangs on the wall." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ausstellung",
@@ -68,7 +68,7 @@
 				"de": "Ich möchte die Ausstellung besuchen, weil ich Kunst mag.",
 				"en": "I would like to visit the exhibition because I like art."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "konzert",
@@ -81,7 +81,7 @@
 				"de": "Das Konzert beginnt um acht Uhr.",
 				"en": "The concert starts at eight o'clock."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "tradition",
@@ -91,7 +91,7 @@
 			"plural": "Traditionen",
 			"gloss": "tradition",
 			"example": { "de": "Das ist eine alte Tradition.", "en": "That is an old tradition." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sprache",
@@ -101,7 +101,7 @@
 			"plural": "Sprachen",
 			"gloss": "language",
 			"example": { "de": "Ich lerne eine neue Sprache.", "en": "I am learning a new language." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zeitung",
@@ -111,7 +111,7 @@
 			"plural": "Zeitungen",
 			"gloss": "newspaper",
 			"example": { "de": "Er liest die Zeitung.", "en": "He reads the newspaper." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

@@ -3,7 +3,7 @@
 	"level": "A2",
 	"title": "Simple past of sein and haben",
 	"explanation": "For sein and haben the simple past is normal, in speech as well as in writing. Sein: ich war, du warst, er war, wir waren. Haben: ich hatte, du hattest, er hatte, wir hatten. Most other verbs use the Perfekt in speech.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "praeteritum-sein-haben-war",
@@ -11,7 +11,7 @@
 			"sentence": "Gestern ___ ich müde. (sein)",
 			"translation": "Yesterday I was tired.",
 			"accepted": ["war"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "praeteritum-sein-haben-waren",
@@ -20,7 +20,7 @@
 			"translation": "We were in Italy last year.",
 			"accepted": ["waren"],
 			"distractors": ["war", "warst", "wart"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "praeteritum-sein-haben-hatte",
@@ -28,7 +28,7 @@
 			"sentence": "Er ___ gestern keine Zeit. (haben)",
 			"translation": "He had no time yesterday.",
 			"accepted": ["hatte"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "praeteritum-sein-haben-hatte-hund",
@@ -37,7 +37,7 @@
 			"translation": "I had a dog as a child.",
 			"accepted": ["hatte"],
 			"distractors": ["hatten", "hattest", "hat"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "praeteritum-sein-haben-warst",
@@ -45,7 +45,7 @@
 			"sentence": "Du ___ gestern krank. (sein)",
 			"translation": "You were ill yesterday.",
 			"accepted": ["warst"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

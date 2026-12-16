@@ -13,7 +13,7 @@
 				"de": "Der Arzt schreibt ein Rezept.",
 				"en": "The doctor writes a prescription."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "praxis",
@@ -26,7 +26,7 @@
 				"de": "Die Praxis ist am Montag geöffnet.",
 				"en": "The surgery is open on Monday."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "patient",
@@ -39,7 +39,7 @@
 				"de": "Der Arzt hat den Patienten gründlich untersucht.",
 				"en": "The doctor examined the patient thoroughly."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "untersuchung",
@@ -52,7 +52,7 @@
 				"de": "Die Untersuchung dauert zehn Minuten.",
 				"en": "The examination takes ten minutes."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verband",
@@ -62,7 +62,7 @@
 			"plural": "Verbände",
 			"gloss": "bandage",
 			"example": { "de": "Er hat einen Verband am Arm.", "en": "He has a bandage on his arm." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "impfung",
@@ -72,7 +72,7 @@
 			"plural": "Impfungen",
 			"gloss": "vaccination",
 			"example": { "de": "Die Impfung ist heute.", "en": "The vaccination is today." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "allergie",
@@ -82,7 +82,7 @@
 			"plural": "Allergien",
 			"gloss": "allergy",
 			"example": { "de": "Ich habe eine Allergie.", "en": "I have an allergy." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "grippe",
@@ -94,7 +94,7 @@
 				"de": "Er ist zu Hause geblieben, weil er die Grippe hat.",
 				"en": "He stayed at home because he has the flu."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zahnarzt",
@@ -104,7 +104,7 @@
 			"plural": "Zahnärzte",
 			"gloss": "dentist",
 			"example": { "de": "Ich gehe zum Zahnarzt.", "en": "I am going to the dentist." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wartezimmer",
@@ -114,7 +114,7 @@
 			"plural": "Wartezimmer",
 			"gloss": "waiting room",
 			"example": { "de": "Das Wartezimmer ist voll.", "en": "The waiting room is full." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

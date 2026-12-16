@@ -11,7 +11,7 @@
 				"de": "Ich freue mich auf den Urlaub.",
 				"en": "I am looking forward to the holiday."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-waschen",
@@ -19,7 +19,7 @@
 			"pos": "verb",
 			"gloss": "to wash (oneself)",
 			"example": { "de": "Er wäscht sich.", "en": "He washes (himself)." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-setzen",
@@ -27,7 +27,7 @@
 			"pos": "verb",
 			"gloss": "to sit down",
 			"example": { "de": "Ich setze mich auf das Sofa.", "en": "I sit down on the sofa." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-fuehlen",
@@ -35,7 +35,7 @@
 			"pos": "verb",
 			"gloss": "to feel",
 			"example": { "de": "Ich fühle mich gut.", "en": "I feel good." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-interessieren",
@@ -43,7 +43,7 @@
 			"pos": "verb",
 			"gloss": "to be interested (in: für)",
 			"example": { "de": "Sie interessiert sich für Musik.", "en": "She is interested in music." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-erinnern",
@@ -51,7 +51,7 @@
 			"pos": "verb",
 			"gloss": "to remember (an)",
 			"example": { "de": "Ich erinnere mich an den Tag.", "en": "I remember the day." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-anziehen",
@@ -59,7 +59,7 @@
 			"pos": "verb",
 			"gloss": "to get dressed",
 			"example": { "de": "Er hat sich schnell angezogen.", "en": "He got dressed quickly." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-beeilen",
@@ -70,7 +70,7 @@
 				"de": "Ich muss mich beeilen, sonst verpasse ich den Bus.",
 				"en": "I must hurry, or I will miss the bus."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-ausruhen",
@@ -78,7 +78,7 @@
 			"pos": "verb",
 			"gloss": "to rest",
 			"example": { "de": "Ich ruhe mich kurz aus.", "en": "I am resting for a moment." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-entschuldigen",
@@ -86,7 +86,7 @@
 			"pos": "verb",
 			"gloss": "to apologise",
 			"example": { "de": "Er entschuldigt sich bei ihr.", "en": "He apologises to her." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

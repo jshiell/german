@@ -3,7 +3,7 @@
 	"level": "A2",
 	"title": "Perfekt with haben",
 	"explanation": "The Perfekt talks about the past. Use haben in the present, and put the participle at the end: Ich habe Fußball gespielt. A regular verb makes its participle with ge- + stem + -t: machen, gemacht; spielen, gespielt; lernen, gelernt. A stem ending in -t or -d adds an e: arbeiten, gearbeitet. Verbs ending in -ieren, and verbs with the prefixes be-, er- and ver-, take no ge-: telefonieren, telefoniert; besuchen, besucht; erklären, erklärt; verkaufen, verkauft. A separable verb puts ge- in the middle: einkaufen, eingekauft.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "perfekt-haben-spielen",
@@ -11,7 +11,7 @@
 			"sentence": "Ich habe gestern Fußball ___. (spielen)",
 			"translation": "I played football yesterday.",
 			"accepted": ["gespielt"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "perfekt-haben-machen",
@@ -20,7 +20,7 @@
 			"translation": "He did the homework.",
 			"accepted": ["gemacht"],
 			"distractors": ["machen", "gemachen", "gemachte"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "perfekt-haben-telefonieren",
@@ -28,7 +28,7 @@
 			"sentence": "Sie hat mit ihrer Mutter ___. (telefonieren)",
 			"translation": "She phoned her mother.",
 			"accepted": ["telefoniert"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "perfekt-haben-lernen",
@@ -37,7 +37,7 @@
 			"translation": "We learned German.",
 			"accepted": ["gelernt"],
 			"distractors": ["lernt", "gelernen", "gelernte"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "perfekt-haben-einkaufen",
@@ -45,7 +45,7 @@
 			"sentence": "Ich habe im Supermarkt ___. (einkaufen)",
 			"translation": "I did the shopping at the supermarket.",
 			"accepted": ["eingekauft"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "perfekt-haben-arbeiten",
@@ -53,7 +53,7 @@
 			"sentence": "Er hat den ganzen Tag ___. (arbeiten)",
 			"translation": "He worked all day.",
 			"accepted": ["gearbeitet"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "perfekt-haben-verkaufen",
@@ -62,7 +62,7 @@
 			"translation": "She sold the car.",
 			"accepted": ["verkauft"],
 			"distractors": ["geverkauft", "verkaufen", "gekauft"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

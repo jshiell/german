@@ -3,7 +3,7 @@
 	"level": "A2",
 	"title": "Reflexive verbs",
 	"explanation": "With a reflexive verb the action goes back to the subject. The pronoun changes with the person: ich mich, du dich, er/sie sich, wir uns, ihr euch, sie sich. Ich freue mich. Du beeilst dich. Wir setzen uns. With a second object (a body part, say) the pronoun is dative: ich wasche mir die Hände, du wäschst dir, er wäscht sich.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "reflexive-verbs-freuen",
@@ -11,7 +11,7 @@
 			"sentence": "Ich freue ___ auf den Urlaub. (ich)",
 			"translation": "I am looking forward to the holiday.",
 			"accepted": ["mich"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "reflexive-verbs-waschen",
@@ -19,7 +19,7 @@
 			"sentence": "Er wäscht ___ die Hände. (er)",
 			"translation": "He washes his hands.",
 			"accepted": ["sich"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "reflexive-verbs-beeilen",
@@ -27,7 +27,7 @@
 			"sentence": "Du musst ___ beeilen. (du)",
 			"translation": "You must hurry.",
 			"accepted": ["dich"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "reflexive-verbs-setzen",
@@ -36,7 +36,7 @@
 			"translation": "We sit down on the sofa.",
 			"accepted": ["uns"],
 			"distractors": ["mich", "sich", "dich"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "reflexive-verbs-interessieren",
@@ -45,7 +45,7 @@
 			"translation": "She is interested in art.",
 			"accepted": ["sich"],
 			"distractors": ["ihr", "mich", "uns"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "reflexive-verbs-waschen-mir",
@@ -53,7 +53,7 @@
 			"sentence": "Ich wasche ___ die Hände. (ich)",
 			"translation": "I wash my hands.",
 			"accepted": ["mir"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

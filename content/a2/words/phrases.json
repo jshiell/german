@@ -11,7 +11,7 @@
 				"de": "Guten Tag, Frau Weber! Wie geht es Ihnen?",
 				"en": "Hello, Mrs Weber! How are you?"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "es-tut-mir-leid",
@@ -19,7 +19,7 @@
 			"pos": "phrase",
 			"gloss": "I am sorry",
 			"example": { "de": "Es tut mir leid, ich bin zu spät.", "en": "I am sorry, I am late." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "das-macht-nichts",
@@ -30,7 +30,7 @@
 				"de": "Das macht nichts, ich warte gern.",
 				"en": "It does not matter, I am happy to wait."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "keine-ahnung",
@@ -38,7 +38,7 @@
 			"pos": "phrase",
 			"gloss": "No idea",
 			"example": { "de": "Wo ist Tim? – Keine Ahnung.", "en": "Where is Tim? – No idea." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "das-stimmt",
@@ -46,7 +46,7 @@
 			"pos": "phrase",
 			"gloss": "That is right",
 			"example": { "de": "Ja, das stimmt.", "en": "Yes, that is right." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ich-haette-gern",
@@ -57,7 +57,7 @@
 				"de": "Ich hätte gern ein Glas Wasser.",
 				"en": "I would like a glass of water."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "koennten-sie-mir-bitte-helfen",
@@ -68,7 +68,7 @@
 				"de": "Entschuldigung, könnten Sie mir bitte helfen?",
 				"en": "Excuse me, could you help me, please?"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "koennen-sie-das-bitte-wiederholen",
@@ -79,7 +79,7 @@
 				"de": "Können Sie das bitte wiederholen? Ich habe es nicht verstanden.",
 				"en": "Can you repeat that, please? I did not understand it."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "es-gibt",
@@ -90,7 +90,7 @@
 				"de": "In der Stadt gibt es ein neues Kino.",
 				"en": "There is a new cinema in the town."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gute-besserung",
@@ -101,7 +101,7 @@
 				"de": "Du bist krank? Dann gute Besserung!",
 				"en": "You are ill? Then get well soon!"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "herzlichen-glueckwunsch",
@@ -112,7 +112,7 @@
 				"de": "Herzlichen Glückwunsch zum Geburtstag!",
 				"en": "Congratulations on your birthday!"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "viel-spass",
@@ -120,7 +120,7 @@
 			"pos": "phrase",
 			"gloss": "Have fun",
 			"example": { "de": "Viel Spaß auf der Party!", "en": "Have fun at the party!" },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

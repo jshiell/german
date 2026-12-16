@@ -11,7 +11,7 @@
 				"de": "Das Auto steht vor dem Haus.",
 				"en": "The car is standing in front of the house."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "liegen",
@@ -19,7 +19,7 @@
 			"pos": "verb",
 			"gloss": "to lie (be lying)",
 			"example": { "de": "Mein Handy liegt auf dem Bett.", "en": "My phone is lying on the bed." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sitzen",
@@ -30,7 +30,7 @@
 				"de": "Sie sitzt im Garten und liest.",
 				"en": "She is sitting in the garden reading."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "haengen",
@@ -41,7 +41,7 @@
 				"de": "Die Jacke hängt im Schrank.",
 				"en": "The jacket is hanging in the wardrobe."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "stellen",
@@ -52,7 +52,7 @@
 				"de": "Er stellt das Glas auf den Tisch.",
 				"en": "He puts the glass on the table."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "legen",
@@ -63,7 +63,7 @@
 				"de": "Er legt die Zeitung auf den Stuhl.",
 				"en": "He lays the newspaper on the chair."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

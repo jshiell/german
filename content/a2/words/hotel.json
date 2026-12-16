@@ -10,7 +10,7 @@
 			"plural": "Rezeptionen",
 			"gloss": "reception",
 			"example": { "de": "Die Rezeption ist unten.", "en": "The reception is downstairs." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "doppelzimmer",
@@ -20,7 +20,7 @@
 			"plural": "Doppelzimmer",
 			"gloss": "double room",
 			"example": { "de": "Wir nehmen ein Doppelzimmer.", "en": "We will take a double room." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "einzelzimmer",
@@ -30,7 +30,7 @@
 			"plural": "Einzelzimmer",
 			"gloss": "single room",
 			"example": { "de": "Ich brauche ein Einzelzimmer.", "en": "I need a single room." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fruehstueck",
@@ -42,7 +42,7 @@
 				"de": "Das Frühstück ist um sieben Uhr.",
 				"en": "Breakfast is at seven o'clock."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "reservierung",
@@ -52,7 +52,7 @@
 			"plural": "Reservierungen",
 			"gloss": "reservation",
 			"example": { "de": "Ich habe eine Reservierung.", "en": "I have a reservation." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "aufzug",
@@ -66,7 +66,7 @@
 				"de": "Der Aufzug ist kaputt, deshalb muss ich die Treppe nehmen.",
 				"en": "The lift is broken, so I have to take the stairs."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "uebernachtung",
@@ -79,7 +79,7 @@
 				"de": "Eine Übernachtung kostet achtzig Euro.",
 				"en": "One night costs eighty euros."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "buchen",
@@ -90,7 +90,7 @@
 				"de": "Ich habe ein Zimmer für zwei Nächte gebucht.",
 				"en": "I booked a room for two nights."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "etage",
@@ -101,7 +101,7 @@
 			"gloss": "floor (storey)",
 			"alternatives": ["der Stock"],
 			"example": { "de": "Mein Zimmer ist auf dieser Etage.", "en": "My room is on this floor." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ausweis",
@@ -111,7 +111,7 @@
 			"plural": "Ausweise",
 			"gloss": "ID card",
 			"example": { "de": "Haben Sie Ihren Ausweis?", "en": "Do you have your ID card?" },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

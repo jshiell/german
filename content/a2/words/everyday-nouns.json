@@ -10,7 +10,7 @@
 			"plural": "Fragen",
 			"gloss": "question",
 			"example": { "de": "Darf ich Ihnen eine Frage stellen?", "en": "May I ask you a question?" },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "antwort",
@@ -23,7 +23,7 @@
 				"de": "Ich warte noch auf seine Antwort.",
 				"en": "I am still waiting for his answer."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "problem",
@@ -33,7 +33,7 @@
 			"plural": "Probleme",
 			"gloss": "problem",
 			"example": { "de": "Das ist kein Problem.", "en": "That is not a problem." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "idee",
@@ -43,7 +43,7 @@
 			"plural": "Ideen",
 			"gloss": "idea",
 			"example": { "de": "Das ist eine gute Idee.", "en": "That is a good idea." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zeit",
@@ -52,7 +52,7 @@
 			"article": "die",
 			"gloss": "time",
 			"example": { "de": "Hast du morgen Zeit?", "en": "Do you have time tomorrow?" },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "hunger",
@@ -61,7 +61,7 @@
 			"article": "der",
 			"gloss": "hunger",
 			"example": { "de": "Ich habe großen Hunger.", "en": "I am very hungry." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "durst",
@@ -70,7 +70,7 @@
 			"article": "der",
 			"gloss": "thirst",
 			"example": { "de": "Hast du Durst?", "en": "Are you thirsty?" },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "hilfe",
@@ -79,7 +79,7 @@
 			"article": "die",
 			"gloss": "help",
 			"example": { "de": "Danke für deine Hilfe.", "en": "Thank you for your help." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "beruf",
@@ -89,7 +89,7 @@
 			"plural": "Berufe",
 			"gloss": "profession",
 			"example": { "de": "Was ist Ihr Beruf?", "en": "What is your profession?" },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "pause",
@@ -99,7 +99,7 @@
 			"plural": "Pausen",
 			"gloss": "break",
 			"example": { "de": "Wir machen eine kurze Pause.", "en": "We are taking a short break." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vormittag",
@@ -112,7 +112,7 @@
 				"de": "Am Vormittag habe ich Unterricht.",
 				"en": "In the late morning I have lessons."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nachmittag",
@@ -125,7 +125,7 @@
 				"de": "Am Nachmittag gehe ich schwimmen.",
 				"en": "In the afternoon I am going swimming."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wochenende",
@@ -138,7 +138,7 @@
 				"de": "Am Wochenende besuchen wir meine Eltern.",
 				"en": "At the weekend we are visiting my parents."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "datum",
@@ -148,7 +148,7 @@
 			"plural": "Daten",
 			"gloss": "date (calendar)",
 			"example": { "de": "Welches Datum haben wir heute?", "en": "What is the date today?" },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

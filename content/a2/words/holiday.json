@@ -13,7 +13,7 @@
 				"de": "Der Dom ist eine bekannte Sehenswürdigkeit.",
 				"en": "The cathedral is a well-known sight."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "reisefuehrer",
@@ -26,7 +26,7 @@
 				"de": "Ich habe einen Reiseführer für Wien gekauft.",
 				"en": "I bought a guidebook for Vienna."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "souvenir",
@@ -36,7 +36,7 @@
 			"plural": "Souvenirs",
 			"gloss": "souvenir",
 			"example": { "de": "Ich kaufe ein Souvenir.", "en": "I am buying a souvenir." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "flughafen",
@@ -49,7 +49,7 @@
 				"de": "Der Flughafen ist weit von der Stadt.",
 				"en": "The airport is far from the city."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "flug",
@@ -59,7 +59,7 @@
 			"plural": "Flüge",
 			"gloss": "flight",
 			"example": { "de": "Der Flug dauert zwei Stunden.", "en": "The flight takes two hours." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "foto",
@@ -69,7 +69,7 @@
 			"plural": "Fotos",
 			"gloss": "photo",
 			"example": { "de": "Ich mache ein Foto.", "en": "I am taking a photo." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zelt",
@@ -79,7 +79,7 @@
 			"plural": "Zelte",
 			"gloss": "tent",
 			"example": { "de": "Das Zelt steht am See.", "en": "The tent is by the lake." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "insel",
@@ -89,7 +89,7 @@
 			"plural": "Inseln",
 			"gloss": "island",
 			"example": { "de": "Die Insel ist klein.", "en": "The island is small." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wanderung",
@@ -102,7 +102,7 @@
 				"de": "Wenn das Wetter gut ist, machen wir morgen eine Wanderung.",
 				"en": "If the weather is good, we are going on a hike tomorrow."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sonnenbrille",
@@ -112,7 +112,7 @@
 			"plural": "Sonnenbrillen",
 			"gloss": "sunglasses",
 			"example": { "de": "Ich brauche meine Sonnenbrille.", "en": "I need my sunglasses." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ferien",
@@ -121,7 +121,7 @@
 			"article": "die",
 			"gloss": "holidays",
 			"example": { "de": "Die Ferien beginnen bald.", "en": "The holidays begin soon." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "besichtigen",
@@ -129,7 +129,7 @@
 			"pos": "verb",
 			"gloss": "to visit (a sight)",
 			"example": { "de": "Ich besichtige das Schloss.", "en": "I am visiting the castle." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

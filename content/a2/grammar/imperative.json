@@ -3,7 +3,7 @@
 	"level": "A2",
 	"title": "The imperative",
 	"explanation": "To give an order, use the verb first. Du: the stem, without -st: Komm! A verb that changes e to i keeps it: Sprich! (not Sprech!). A verb with an umlaut loses it: Fahr! A stem ending in -t or -d adds -e: Warte! Arbeite! A separable verb sends its prefix to the end: Mach die Tür zu! Sie: infinitive plus Sie: Warten Sie! Ihr: the ihr form: Kommt! Sein is irregular: Sei leise! (du), Seid leise! (ihr), Seien Sie leise! (Sie).",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "imperative-sprechen",
@@ -11,7 +11,7 @@
 			"sentence": "___ bitte langsam! (sprechen, du)",
 			"translation": "Please speak slowly!",
 			"accepted": ["Sprich"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "imperative-warten",
@@ -19,7 +19,7 @@
 			"sentence": "___ Sie bitte hier! (warten)",
 			"translation": "Please wait here!",
 			"accepted": ["Warten"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "imperative-kommen",
@@ -28,7 +28,7 @@
 			"translation": "Do come along!",
 			"accepted": ["Kommt"],
 			"distractors": ["Komm", "Kommen", "Kommst"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "imperative-zumachen",
@@ -36,7 +36,7 @@
 			"sentence": "Bitte ___ die Tür zu! (zumachen, du)",
 			"translation": "Please close the door!",
 			"accepted": ["mach"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "imperative-fahren",
@@ -45,7 +45,7 @@
 			"translation": "Do not drive so fast!",
 			"accepted": ["Fahr"],
 			"distractors": ["Fähr", "Fährst", "Fahrt"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "imperative-sein",
@@ -53,7 +53,7 @@
 			"sentence": "___ bitte leise! (sein, du)",
 			"translation": "Please be quiet!",
 			"accepted": ["Sei"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "imperative-warten-du",
@@ -61,7 +61,7 @@
 			"sentence": "___ bitte einen Moment! (warten, du)",
 			"translation": "Please wait a moment!",
 			"accepted": ["Warte"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

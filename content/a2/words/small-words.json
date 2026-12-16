@@ -11,7 +11,7 @@
 				"de": "Es regnet, aber wir gehen trotzdem spazieren.",
 				"en": "It is raining, but we are going for a walk anyway."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ob",
@@ -22,7 +22,7 @@
 				"de": "Ich weiß nicht, ob er kommt.",
 				"en": "I do not know whether he is coming."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "als",
@@ -30,7 +30,7 @@
 			"pos": "other",
 			"gloss": "than / when (once, past)",
 			"example": { "de": "Er ist größer als ich.", "en": "He is taller than me." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bis",
@@ -38,7 +38,7 @@
 			"pos": "other",
 			"gloss": "until",
 			"example": { "de": "Ich warte bis acht Uhr.", "en": "I will wait until eight o'clock." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "etwas",
@@ -46,7 +46,7 @@
 			"pos": "other",
 			"gloss": "something",
 			"example": { "de": "Möchten Sie etwas trinken?", "en": "Would you like something to drink?" },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nichts",
@@ -54,7 +54,7 @@
 			"pos": "other",
 			"gloss": "nothing",
 			"example": { "de": "Ich habe heute nichts gegessen.", "en": "I have eaten nothing today." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "jemand",
@@ -62,7 +62,7 @@
 			"pos": "other",
 			"gloss": "someone",
 			"example": { "de": "Hat jemand meinen Schlüssel gesehen?", "en": "Has someone seen my key?" },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "niemand",
@@ -70,7 +70,7 @@
 			"pos": "other",
 			"gloss": "nobody",
 			"example": { "de": "Niemand hat die Tür geöffnet.", "en": "Nobody opened the door." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "mehr",
@@ -78,7 +78,7 @@
 			"pos": "adverb",
 			"gloss": "more",
 			"example": { "de": "Ich habe nicht mehr viel Zeit.", "en": "I do not have much time left." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "genug",
@@ -89,7 +89,7 @@
 				"de": "Wir haben genug Brot für alle.",
 				"en": "We have enough bread for everyone."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gleich",
@@ -97,7 +97,7 @@
 			"pos": "adverb",
 			"gloss": "in a moment",
 			"example": { "de": "Ich komme gleich.", "en": "I am coming in a moment." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gerade",
@@ -105,7 +105,7 @@
 			"pos": "adverb",
 			"gloss": "just now",
 			"example": { "de": "Er telefoniert gerade.", "en": "He is on the phone just now." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "endlich",
@@ -113,7 +113,7 @@
 			"pos": "adverb",
 			"gloss": "at last",
 			"example": { "de": "Endlich ist das Wochenende da.", "en": "At last the weekend is here." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "hier",
@@ -121,7 +121,7 @@
 			"pos": "adverb",
 			"gloss": "here",
 			"example": { "de": "Ist hier noch ein Platz frei?", "en": "Is there a seat free here?" },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "dort",
@@ -129,7 +129,7 @@
 			"pos": "adverb",
 			"gloss": "there",
 			"example": { "de": "Dort drüben ist die Haltestelle.", "en": "The stop is over there." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "oben",
@@ -137,7 +137,7 @@
 			"pos": "adverb",
 			"gloss": "up / above",
 			"example": { "de": "Die Küche ist oben.", "en": "The kitchen is upstairs." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "unten",
@@ -145,7 +145,7 @@
 			"pos": "adverb",
 			"gloss": "down / below",
 			"example": { "de": "Unten wartet ein Taxi.", "en": "A taxi is waiting downstairs." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

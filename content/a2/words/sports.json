@@ -11,7 +11,7 @@
 			"gloss": "team",
 			"alternatives": ["das Team"],
 			"example": { "de": "Die Mannschaft hat gestern gewonnen.", "en": "The team won yesterday." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "tor",
@@ -21,7 +21,7 @@
 			"plural": "Tore",
 			"gloss": "goal",
 			"example": { "de": "Er hat zwei Tore geschossen.", "en": "He scored two goals." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ball",
@@ -31,7 +31,7 @@
 			"plural": "Bälle",
 			"gloss": "ball",
 			"example": { "de": "Der Ball ist rund.", "en": "The ball is round." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "training",
@@ -43,7 +43,7 @@
 				"de": "Das Training beginnt um sechs Uhr.",
 				"en": "Training starts at six o'clock."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "spieler",
@@ -53,7 +53,7 @@
 			"plural": "Spieler",
 			"gloss": "player",
 			"example": { "de": "Der Spieler ist sehr schnell.", "en": "The player is very fast." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schwimmen",
@@ -61,7 +61,7 @@
 			"pos": "verb",
 			"gloss": "to swim",
 			"example": { "de": "Ich schwimme jeden Tag.", "en": "I swim every day." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "trainieren",
@@ -72,7 +72,7 @@
 				"de": "Sie trainiert dreimal pro Woche.",
 				"en": "She trains three times a week."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verein",
@@ -82,7 +82,7 @@
 			"plural": "Vereine",
 			"gloss": "club",
 			"example": { "de": "Er spielt in einem Verein.", "en": "He plays in a club." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

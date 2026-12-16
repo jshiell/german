@@ -8,7 +8,7 @@
 			"pos": "verb",
 			"gloss": "to bring",
 			"example": { "de": "Ich habe dir Brot gebracht.", "en": "I brought you bread." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "denken",
@@ -16,7 +16,7 @@
 			"pos": "verb",
 			"gloss": "to think",
 			"example": { "de": "Er hat an dich gedacht.", "en": "He thought of you." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "geben",
@@ -27,7 +27,7 @@
 				"de": "Er gibt mir oft Tipps. Gestern hat er mir einen guten Tipp gegeben.",
 				"en": "He often gives me tips. Yesterday he gave me a good tip."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "finden",
@@ -35,7 +35,7 @@
 			"pos": "verb",
 			"gloss": "to find",
 			"example": { "de": "Ich habe den Schlüssel gefunden.", "en": "I found the key." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bleiben",
@@ -43,7 +43,7 @@
 			"pos": "verb",
 			"gloss": "to stay",
 			"example": { "de": "Er ist zu Hause geblieben.", "en": "He stayed at home." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kennen",
@@ -51,7 +51,7 @@
 			"pos": "verb",
 			"gloss": "to know (a person or place)",
 			"example": { "de": "Ich habe ihn gut gekannt.", "en": "I knew him well." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "helfen",
@@ -62,7 +62,7 @@
 				"de": "Er hilft mir oft. Gestern hat er mir auch geholfen.",
 				"en": "He often helps me. Yesterday he helped me too."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "treffen",
@@ -73,7 +73,7 @@
 				"de": "Er trifft sie oft. Gestern hat er sie auch getroffen.",
 				"en": "He often meets her. Yesterday he met her too."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "tragen",
@@ -84,7 +84,7 @@
 				"de": "Sie trägt oft eine rote Jacke. Gestern hat sie eine blaue getragen.",
 				"en": "She often wears a red jacket. Yesterday she wore a blue one."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "lassen",
@@ -95,7 +95,7 @@
 				"de": "Er lässt sein Handy oft zu Hause. Gestern hat er es auch dort gelassen.",
 				"en": "He often leaves his phone at home. Yesterday he left it there too."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gewinnen",
@@ -103,7 +103,7 @@
 			"pos": "verb",
 			"gloss": "to win",
 			"example": { "de": "Du hast das Spiel gewonnen.", "en": "You won the game." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bekommen",
@@ -111,7 +111,7 @@
 			"pos": "verb",
 			"gloss": "to get / to receive",
 			"example": { "de": "Ich habe einen Brief bekommen.", "en": "I received a letter." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
