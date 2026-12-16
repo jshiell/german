@@ -103,3 +103,10 @@ Order notes: cycle 8 precedes cycles 11 to 13 so no fixed text references a remo
 ## Deviations
 
 - Cycle 0: the id, lemma and gloss script found no clash for the 139 new words. No gloss is shared across decks today; A1 `Freund` is "friend", so `freundin` "friend (female)" is distinct. The eleven section 5 repeats (items whose filled sentence appears in their explanation): `comparative-schnell`, `dass-clauses-weiss`, `dass-clauses-sagt`, `dative-verbs-hilft`, `modal-muessen-duerfen-muss`, `modal-muessen-duerfen-darfst`, `modal-wollen-sollen-will`, `modal-wollen-sollen-sollst`, `perfekt-sein-fahren`, `prepositions-direction-legen`, `prepositions-direction-liegen`. Cycles 11 to 13 clear them by changing the explanation example.
+- Commit `012e772` is not in the plan: three translation fixes (fahrplan, sich-ausruhen, absender) found while checking.
+- `participles-irregular` and `praeteritum-sein-haben` needed no change; the review lists none.
+- Cycles 15 to 19 rewrote more than about two examples in decks with weak nouns or irregular present forms (batch A 15, B 17, C 13, D 14, E 12).
+- Cycles 12 and 13 added items beyond the review's minimum (extra ihr and Ihnen items).
+- Cycles 20 to 22 each commit one deck, not one commit per batch; cycle 22 also puts `stock` in `housing` with the `etage` alternative (commit `43d1eb1`).
+- Cycle 23 skipped: no validator rule changed; the phrase-lemma and cross-deck gloss points are conventions only.
+- Cycle 24: `npm run verify` exits 0 (379 unit, 191 e2e). `content-report`: A2 words 0/441 reviewed, points 15, items 0/94 reviewed, not released; A1 unchanged (368 words, 76 items, released).
