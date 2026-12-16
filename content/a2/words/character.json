@@ -1,0 +1,86 @@
+{
+	"level": "A2",
+	"topic": "character",
+	"words": [
+		{
+			"id": "freundlich",
+			"lemma": "freundlich",
+			"pos": "adjective",
+			"gloss": "friendly",
+			"example": { "de": "Der Kellner ist freundlich.", "en": "The waiter is friendly." },
+			"reviewed": false
+		},
+		{
+			"id": "nett",
+			"lemma": "nett",
+			"pos": "adjective",
+			"gloss": "nice",
+			"example": { "de": "Meine Nachbarin ist nett.", "en": "My neighbour is nice." },
+			"reviewed": false
+		},
+		{
+			"id": "lustig",
+			"lemma": "lustig",
+			"pos": "adjective",
+			"gloss": "funny",
+			"example": { "de": "Er ist sehr lustig.", "en": "He is very funny." },
+			"reviewed": false
+		},
+		{
+			"id": "ernst",
+			"lemma": "ernst",
+			"pos": "adjective",
+			"gloss": "serious",
+			"example": { "de": "Sie ist heute ernst.", "en": "She is serious today." },
+			"reviewed": false
+		},
+		{
+			"id": "ruhig",
+			"lemma": "ruhig",
+			"pos": "adjective",
+			"gloss": "calm / quiet",
+			"example": { "de": "Er ist ein ruhiger Mensch.", "en": "He is a calm person." },
+			"reviewed": false
+		},
+		{
+			"id": "ehrlich",
+			"lemma": "ehrlich",
+			"pos": "adjective",
+			"gloss": "honest",
+			"example": { "de": "Sie ist immer ehrlich.", "en": "She is always honest." },
+			"reviewed": false
+		},
+		{
+			"id": "hoeflich",
+			"lemma": "höflich",
+			"pos": "adjective",
+			"gloss": "polite",
+			"example": { "de": "Der Junge ist höflich.", "en": "The boy is polite." },
+			"reviewed": false
+		},
+		{
+			"id": "fleissig",
+			"lemma": "fleißig",
+			"pos": "adjective",
+			"gloss": "hard-working",
+			"example": { "de": "Die Schülerin ist fleißig.", "en": "The pupil is hard-working." },
+			"reviewed": false
+		},
+		{
+			"id": "faul",
+			"lemma": "faul",
+			"pos": "adjective",
+			"gloss": "lazy",
+			"example": { "de": "Er ist heute faul.", "en": "He is lazy today." },
+			"reviewed": false
+		},
+		{
+			"id": "klug",
+			"lemma": "klug",
+			"pos": "adjective",
+			"gloss": "clever",
+			"example": { "de": "Das Mädchen ist klug.", "en": "The girl is clever." },
+			"reviewed": false
+		}
+	]
+}
