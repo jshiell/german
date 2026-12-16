@@ -8,9 +8,9 @@
 			"pos": "noun",
 			"article": "der",
 			"plural": "Lehrer",
-			"gloss": "teacher",
+			"gloss": "teacher (male)",
 			"example": { "de": "Mein Vater ist Lehrer.", "en": "My father is a teacher." },
-			"reviewed": true
+			"reviewed": false
 		},
 		{
 			"id": "arzt",
@@ -18,9 +18,9 @@
 			"pos": "noun",
 			"article": "der",
 			"plural": "Ärzte",
-			"gloss": "doctor",
+			"gloss": "doctor (male)",
 			"example": { "de": "Der Arzt ist freundlich.", "en": "The doctor is friendly." },
-			"reviewed": true
+			"reviewed": false
 		},
 		{
 			"id": "koch",
@@ -28,9 +28,9 @@
 			"pos": "noun",
 			"article": "der",
 			"plural": "Köche",
-			"gloss": "cook",
+			"gloss": "cook (male)",
 			"example": { "de": "Der Koch macht eine Suppe.", "en": "The cook is making a soup." },
-			"reviewed": true
+			"reviewed": false
 		},
 		{
 			"id": "verkaeufer",
@@ -38,9 +38,9 @@
 			"pos": "noun",
 			"article": "der",
 			"plural": "Verkäufer",
-			"gloss": "shop assistant",
+			"gloss": "shop assistant (male)",
 			"example": { "de": "Der Verkäufer hilft mir.", "en": "The shop assistant helps me." },
-			"reviewed": true
+			"reviewed": false
 		},
 		{
 			"id": "polizist",
@@ -48,12 +48,12 @@
 			"pos": "noun",
 			"article": "der",
 			"plural": "Polizisten",
-			"gloss": "police officer",
+			"gloss": "police officer (male)",
 			"example": {
 				"de": "Der Polizist steht an der Straße.",
 				"en": "The police officer is standing by the road."
 			},
-			"reviewed": true
+			"reviewed": false
 		},
 		{
 			"id": "baecker",
@@ -61,9 +61,9 @@
 			"pos": "noun",
 			"article": "der",
 			"plural": "Bäcker",
-			"gloss": "baker",
+			"gloss": "baker (male)",
 			"example": { "de": "Der Bäcker arbeitet früh.", "en": "The baker works early." },
-			"reviewed": true
+			"reviewed": false
 		},
 		{
 			"id": "ingenieur",
@@ -71,9 +71,9 @@
 			"pos": "noun",
 			"article": "der",
 			"plural": "Ingenieure",
-			"gloss": "engineer",
+			"gloss": "engineer (male)",
 			"example": { "de": "Mein Bruder ist Ingenieur.", "en": "My brother is an engineer." },
-			"reviewed": true
+			"reviewed": false
 		},
 		{
 			"id": "friseur",
@@ -81,12 +81,12 @@
 			"pos": "noun",
 			"article": "der",
 			"plural": "Friseure",
-			"gloss": "hairdresser",
+			"gloss": "hairdresser (male)",
 			"example": {
 				"de": "Der Friseur schneidet meine Haare.",
 				"en": "The hairdresser is cutting my hair."
 			},
-			"reviewed": true
+			"reviewed": false
 		},
 		{
 			"id": "fahrer",
@@ -94,9 +94,9 @@
 			"pos": "noun",
 			"article": "der",
 			"plural": "Fahrer",
-			"gloss": "driver",
+			"gloss": "driver (male)",
 			"example": { "de": "Der Fahrer wartet am Bus.", "en": "The driver is waiting by the bus." },
-			"reviewed": true
+			"reviewed": false
 		},
 		{
 			"id": "pilot",
@@ -104,9 +104,124 @@
 			"pos": "noun",
 			"article": "der",
 			"plural": "Piloten",
-			"gloss": "pilot",
+			"gloss": "pilot (male)",
 			"example": { "de": "Der Pilot ist im Flugzeug.", "en": "The pilot is in the aeroplane." },
-			"reviewed": true
+			"reviewed": false
+		},
+		{
+			"id": "arbeit",
+			"lemma": "Arbeit",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "work",
+			"example": { "de": "Meine Arbeit ist interessant.", "en": "My work is interesting." },
+			"reviewed": false
+		},
+		{
+			"id": "lehrerin",
+			"lemma": "Lehrerin",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Lehrerinnen",
+			"gloss": "teacher (female)",
+			"example": { "de": "Die Lehrerin ist freundlich.", "en": "The teacher is friendly." },
+			"reviewed": false
+		},
+		{
+			"id": "aerztin",
+			"lemma": "Ärztin",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Ärztinnen",
+			"gloss": "doctor (female)",
+			"example": { "de": "Die Ärztin hilft mir.", "en": "The doctor helps me." },
+			"reviewed": false
+		},
+		{
+			"id": "verkaeuferin",
+			"lemma": "Verkäuferin",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Verkäuferinnen",
+			"gloss": "shop assistant (female)",
+			"example": { "de": "Die Verkäuferin ist nett.", "en": "The shop assistant is nice." },
+			"reviewed": false
+		},
+		{
+			"id": "koechin",
+			"lemma": "Köchin",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Köchinnen",
+			"gloss": "cook (female)",
+			"example": { "de": "Die Köchin kocht Suppe.", "en": "The cook is making soup." },
+			"reviewed": false
+		},
+		{
+			"id": "polizistin",
+			"lemma": "Polizistin",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Polizistinnen",
+			"gloss": "police officer (female)",
+			"example": {
+				"de": "Die Polizistin steht an der Straße.",
+				"en": "The police officer is standing by the road."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "baeckerin",
+			"lemma": "Bäckerin",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Bäckerinnen",
+			"gloss": "baker (female)",
+			"example": { "de": "Die Bäckerin backt Brot.", "en": "The baker is baking bread." },
+			"reviewed": false
+		},
+		{
+			"id": "ingenieurin",
+			"lemma": "Ingenieurin",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Ingenieurinnen",
+			"gloss": "engineer (female)",
+			"example": { "de": "Die Ingenieurin arbeitet viel.", "en": "The engineer works a lot." },
+			"reviewed": false
+		},
+		{
+			"id": "friseurin",
+			"lemma": "Friseurin",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Friseurinnen",
+			"gloss": "hairdresser (female)",
+			"example": {
+				"de": "Die Friseurin schneidet Haare.",
+				"en": "The hairdresser is cutting hair."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "fahrerin",
+			"lemma": "Fahrerin",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Fahrerinnen",
+			"gloss": "driver (female)",
+			"example": { "de": "Die Fahrerin wartet am Bus.", "en": "The driver is waiting by the bus." },
+			"reviewed": false
+		},
+		{
+			"id": "pilotin",
+			"lemma": "Pilotin",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Pilotinnen",
+			"gloss": "pilot (female)",
+			"example": { "de": "Die Pilotin fliegt nach Rom.", "en": "The pilot is flying to Rome." },
+			"reviewed": false
 		}
 	]
 }
