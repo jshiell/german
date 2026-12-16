@@ -1,0 +1,51 @@
+{
+	"id": "imperative",
+	"level": "A2",
+	"title": "The imperative",
+	"explanation": "To give an order, use the verb first. Du: the stem, without -st: Komm! Mach die Tür zu! A verb that changes e to i keeps it: Sprich! (not Sprech!). A verb with an umlaut loses it: Fahr! Sie: infinitive plus Sie: Warten Sie! Ihr: the ihr form: Kommt!",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "imperative-sprechen",
+			"type": "typed",
+			"sentence": "___ bitte langsam! (sprechen, du)",
+			"translation": "Please speak slowly!",
+			"accepted": ["Sprich"],
+			"reviewed": false
+		},
+		{
+			"id": "imperative-warten",
+			"type": "typed",
+			"sentence": "___ Sie bitte hier! (warten)",
+			"translation": "Please wait here!",
+			"accepted": ["Warten"],
+			"reviewed": false
+		},
+		{
+			"id": "imperative-kommen",
+			"type": "choice",
+			"sentence": "___ doch mit! (kommen, ihr)",
+			"translation": "Do come along!",
+			"accepted": ["Kommt"],
+			"distractors": ["Komm", "Kommen", "Kommst"],
+			"reviewed": false
+		},
+		{
+			"id": "imperative-zumachen",
+			"type": "typed",
+			"sentence": "Bitte ___ die Tür zu! (zumachen, du)",
+			"translation": "Please close the door!",
+			"accepted": ["mach"],
+			"reviewed": false
+		},
+		{
+			"id": "imperative-fahren",
+			"type": "choice",
+			"sentence": "___ nicht so schnell! (fahren, du)",
+			"translation": "Do not drive so fast!",
+			"accepted": ["Fahr"],
+			"distractors": ["Fähr", "Fährst", "Fahrt"],
+			"reviewed": false
+		}
+	]
+}
