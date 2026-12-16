@@ -1,0 +1,51 @@
+{
+	"id": "perfekt-haben",
+	"level": "A2",
+	"title": "Perfekt with haben",
+	"explanation": "The Perfekt talks about the past. Use haben in the present, and put the participle at the end: Ich habe Fußball gespielt. A regular verb makes its participle with ge- + stem + -t: machen, gemacht; spielen, gespielt; lernen, gelernt. Verbs ending in -ieren take no ge-: telefonieren, telefoniert. A separable verb puts ge- in the middle: einkaufen, eingekauft.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "perfekt-haben-spielen",
+			"type": "typed",
+			"sentence": "Ich habe gestern Fußball ___. (spielen)",
+			"translation": "I played football yesterday.",
+			"accepted": ["gespielt"],
+			"reviewed": false
+		},
+		{
+			"id": "perfekt-haben-machen",
+			"type": "choice",
+			"sentence": "Er hat die Hausaufgabe ___. (machen)",
+			"translation": "He did the homework.",
+			"accepted": ["gemacht"],
+			"distractors": ["machen", "gemachen", "gemachte"],
+			"reviewed": false
+		},
+		{
+			"id": "perfekt-haben-telefonieren",
+			"type": "typed",
+			"sentence": "Sie hat mit ihrer Mutter ___. (telefonieren)",
+			"translation": "She phoned her mother.",
+			"accepted": ["telefoniert"],
+			"reviewed": false
+		},
+		{
+			"id": "perfekt-haben-lernen",
+			"type": "choice",
+			"sentence": "Wir haben Deutsch ___. (lernen)",
+			"translation": "We learned German.",
+			"accepted": ["gelernt"],
+			"distractors": ["lernt", "gelernen", "gelernte"],
+			"reviewed": false
+		},
+		{
+			"id": "perfekt-haben-einkaufen",
+			"type": "typed",
+			"sentence": "Ich habe Brot ___. (einkaufen)",
+			"translation": "I bought bread.",
+			"accepted": ["eingekauft"],
+			"reviewed": false
+		}
+	]
+}
