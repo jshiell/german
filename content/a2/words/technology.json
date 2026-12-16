@@ -1,0 +1,108 @@
+{
+	"level": "A2",
+	"topic": "technology",
+	"words": [
+		{
+			"id": "computer",
+			"lemma": "Computer",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Computer",
+			"gloss": "computer",
+			"example": { "de": "Der Computer ist neu.", "en": "The computer is new." },
+			"reviewed": false
+		},
+		{
+			"id": "handy",
+			"lemma": "Handy",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Handys",
+			"gloss": "mobile phone",
+			"example": { "de": "Mein Handy ist kaputt.", "en": "My mobile phone is broken." },
+			"reviewed": false
+		},
+		{
+			"id": "internet",
+			"lemma": "Internet",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "internet",
+			"example": { "de": "Das Internet ist langsam.", "en": "The internet is slow." },
+			"reviewed": false
+		},
+		{
+			"id": "bildschirm",
+			"lemma": "Bildschirm",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Bildschirme",
+			"gloss": "screen",
+			"example": { "de": "Der Bildschirm ist groß.", "en": "The screen is big." },
+			"reviewed": false
+		},
+		{
+			"id": "tastatur",
+			"lemma": "Tastatur",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Tastaturen",
+			"gloss": "keyboard",
+			"example": { "de": "Die Tastatur ist alt.", "en": "The keyboard is old." },
+			"reviewed": false
+		},
+		{
+			"id": "drucker",
+			"lemma": "Drucker",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Drucker",
+			"gloss": "printer",
+			"example": { "de": "Der Drucker ist im Büro.", "en": "The printer is in the office." },
+			"reviewed": false
+		},
+		{
+			"id": "kamera",
+			"lemma": "Kamera",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Kameras",
+			"gloss": "camera",
+			"example": { "de": "Die Kamera ist klein.", "en": "The camera is small." },
+			"reviewed": false
+		},
+		{
+			"id": "datei",
+			"lemma": "Datei",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Dateien",
+			"gloss": "file",
+			"example": { "de": "Ich öffne die Datei.", "en": "I am opening the file." },
+			"reviewed": false
+		},
+		{
+			"id": "passwort",
+			"lemma": "Passwort",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Passwörter",
+			"gloss": "password",
+			"example": {
+				"de": "Ich habe mein Passwort vergessen.",
+				"en": "I have forgotten my password."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ladegeraet",
+			"lemma": "Ladegerät",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Ladegeräte",
+			"gloss": "charger",
+			"example": { "de": "Wo ist mein Ladegerät?", "en": "Where is my charger?" },
+			"reviewed": false
+		}
+	]
+}
