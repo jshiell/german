@@ -8,7 +8,7 @@
 			"pos": "verb",
 			"gloss": "to go (on foot)",
 			"example": { "de": "Ich gehe zur Schule.", "en": "I am going to school." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fahren",
@@ -16,7 +16,7 @@
 			"pos": "verb",
 			"gloss": "to go (by vehicle)",
 			"example": { "de": "Er fährt nach Hamburg.", "en": "He is going to Hamburg." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kommen",
@@ -24,7 +24,7 @@
 			"pos": "verb",
 			"gloss": "to come",
 			"example": { "de": "Ich komme aus Berlin.", "en": "I come from Berlin." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fliegen",
@@ -32,7 +32,7 @@
 			"pos": "verb",
 			"gloss": "to fly",
 			"example": { "de": "Sie fliegt nach Wien.", "en": "She is flying to Vienna." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "laufen",
@@ -40,7 +40,7 @@
 			"pos": "verb",
 			"gloss": "to walk / to run",
 			"example": { "de": "Er läuft durch den Park.", "en": "He is walking through the park." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "rennen",
@@ -56,7 +56,7 @@
 			"pos": "verb",
 			"gloss": "to travel",
 			"example": { "de": "Ich reise gern.", "en": "I like to travel." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ankommen",
@@ -67,7 +67,7 @@
 				"de": "Der Zug kommt um acht Uhr an.",
 				"en": "The train arrives at eight o'clock."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "abfahren",
@@ -75,7 +75,7 @@
 			"pos": "verb",
 			"gloss": "to depart",
 			"example": { "de": "Du fährst um neun Uhr ab.", "en": "You depart at nine o'clock." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zurueckkommen",
@@ -83,7 +83,7 @@
 			"pos": "verb",
 			"gloss": "to come back",
 			"example": { "de": "Ich komme morgen zurück.", "en": "I am coming back tomorrow." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

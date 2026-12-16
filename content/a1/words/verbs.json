@@ -8,7 +8,7 @@
 			"pos": "verb",
 			"gloss": "to do / to make",
 			"example": { "de": "Ich mache eine Pause.", "en": "I am taking a break." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sagen",
@@ -16,7 +16,7 @@
 			"pos": "verb",
 			"gloss": "to say",
 			"example": { "de": "Du sagst Danke.", "en": "You say thank you." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sehen",
@@ -24,7 +24,7 @@
 			"pos": "verb",
 			"gloss": "to see",
 			"example": { "de": "Er sieht das Haus.", "en": "He sees the house." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "hoeren",
@@ -32,7 +32,7 @@
 			"pos": "verb",
 			"gloss": "to hear / to listen to",
 			"example": { "de": "Sie hört Musik.", "en": "She is listening to music." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "lernen",
@@ -40,7 +40,7 @@
 			"pos": "verb",
 			"gloss": "to learn",
 			"example": { "de": "Ich lerne Deutsch.", "en": "I am learning German." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schreiben",
@@ -48,7 +48,7 @@
 			"pos": "verb",
 			"gloss": "to write",
 			"example": { "de": "Du schreibst einen Brief.", "en": "You are writing a letter." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sprechen",
@@ -56,7 +56,7 @@
 			"pos": "verb",
 			"gloss": "to speak",
 			"example": { "de": "Er spricht Deutsch.", "en": "He speaks German." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wohnen",
@@ -64,7 +64,7 @@
 			"pos": "verb",
 			"gloss": "to live (reside)",
 			"example": { "de": "Ich wohne in Berlin.", "en": "I live in Berlin." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "heissen",
@@ -72,7 +72,7 @@
 			"pos": "verb",
 			"gloss": "to be called",
 			"example": { "de": "Ich heiße Müller.", "en": "My name is Müller." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "brauchen",
@@ -80,7 +80,7 @@
 			"pos": "verb",
 			"gloss": "to need",
 			"example": { "de": "Du brauchst Hilfe.", "en": "You need help." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wissen",
@@ -88,7 +88,7 @@
 			"pos": "verb",
 			"gloss": "to know (a fact)",
 			"example": { "de": "Ich weiß es nicht.", "en": "I do not know." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verstehen",
@@ -96,7 +96,7 @@
 			"pos": "verb",
 			"gloss": "to understand",
 			"example": { "de": "Sie versteht das nicht.", "en": "She does not understand that." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sein",
@@ -104,7 +104,7 @@
 			"pos": "verb",
 			"gloss": "to be",
 			"example": { "de": "Ich bin müde.", "en": "I am tired." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "haben",
@@ -112,7 +112,7 @@
 			"pos": "verb",
 			"gloss": "to have",
 			"example": { "de": "Er hat einen Hund.", "en": "He has a dog." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "arbeiten",
@@ -120,7 +120,7 @@
 			"pos": "verb",
 			"gloss": "to work",
 			"example": { "de": "Sie arbeitet in einer Bank.", "en": "She works in a bank." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "spielen",
@@ -128,7 +128,7 @@
 			"pos": "verb",
 			"gloss": "to play",
 			"example": { "de": "Du spielst gut Fußball.", "en": "You play football well." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nehmen",
@@ -136,7 +136,7 @@
 			"pos": "verb",
 			"gloss": "to take",
 			"example": { "de": "Er nimmt den Bus.", "en": "He takes the bus." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schlafen",
@@ -144,7 +144,7 @@
 			"pos": "verb",
 			"gloss": "to sleep",
 			"example": { "de": "Das Baby schläft.", "en": "The baby is sleeping." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "muessen",
@@ -152,7 +152,7 @@
 			"pos": "verb",
 			"gloss": "must / to have to",
 			"example": { "de": "Ich muss heute arbeiten.", "en": "I have to work today." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "moegen",
@@ -160,7 +160,7 @@
 			"pos": "verb",
 			"gloss": "to like",
 			"example": { "de": "Ich mag Kaffee.", "en": "I like coffee." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
