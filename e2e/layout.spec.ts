@@ -238,6 +238,20 @@ test.describe('prompts and button groups', () => {
 	test.describe('at 320px', () => {
 		test.use({ viewport: { width: 320, height: 800 } });
 
+		test('a revealed card with its example and plural does not scroll sideways', async ({
+			page
+		}) => {
+			await page.goto('/flashcards/a1-food/study');
+			await page.getByRole('button', { name: 'Reveal' }).click();
+			await expect(page.getByTestId('plural')).toBeVisible();
+
+			const overflow = await page.evaluate(
+				() => document.documentElement.scrollWidth - document.documentElement.clientWidth
+			);
+
+			expect(overflow).toBeLessThanOrEqual(0);
+		});
+
 		test('the grade buttons and the choice options stay inside the viewport', async ({ page }) => {
 			await page.goto('/flashcards/a1-food/study');
 			await page.getByRole('button', { name: 'Reveal' }).click();
