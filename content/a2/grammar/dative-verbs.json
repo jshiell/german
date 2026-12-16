@@ -1,0 +1,51 @@
+{
+	"id": "dative-verbs",
+	"level": "A2",
+	"title": "Verbs with the dative",
+	"explanation": "Some verbs take the dative, not the accusative: helfen, danken, gehören, gefallen, antworten. The person is in the dative: Ich helfe dem Kind. With pronouns: mir, dir, ihm, ihr, uns, euch, ihnen. Er hilft mir. Das Buch gehört ihr.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "dative-verbs-helfen",
+			"type": "typed",
+			"sentence": "Ich helfe ___. (er)",
+			"translation": "I help him.",
+			"accepted": ["ihm"],
+			"reviewed": false
+		},
+		{
+			"id": "dative-verbs-gehoeren",
+			"type": "typed",
+			"sentence": "Das Buch gehört ___. (ich)",
+			"translation": "The book belongs to me.",
+			"accepted": ["mir"],
+			"reviewed": false
+		},
+		{
+			"id": "dative-verbs-gefallen",
+			"type": "typed",
+			"sentence": "Der Film gefällt ___. (wir)",
+			"translation": "We like the film.",
+			"accepted": ["uns"],
+			"reviewed": false
+		},
+		{
+			"id": "dative-verbs-gefallen-dir",
+			"type": "choice",
+			"sentence": "Die Jacke gefällt ___. (du)",
+			"translation": "You like the jacket.",
+			"accepted": ["dir"],
+			"distractors": ["dich", "du", "dein"],
+			"reviewed": false
+		},
+		{
+			"id": "dative-verbs-hilft",
+			"type": "choice",
+			"sentence": "Er hilft ___. (ich)",
+			"translation": "He helps me.",
+			"accepted": ["mir"],
+			"distractors": ["mich", "ich", "mein"],
+			"reviewed": false
+		}
+	]
+}
