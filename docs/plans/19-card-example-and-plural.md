@@ -43,3 +43,6 @@ Each cycle runs `npm test`, `npm run check`, `npm run lint` and `npm run verify`
 - New: unit tests in `cards.test.ts`; e2e tests in `flashcards.spec.ts` and `layout.spec.ts`.
 
 ## Deviations
+
+- Cycle 1: `cardDetails` tests also cover a noun without a plural (three unit tests, as planned). No deviation.
+- Cycle 4 passed without a CSS change, as the plan expected; it is a guard. The full gate ends at 190 e2e and 356 unit tests.
