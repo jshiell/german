@@ -1,0 +1,102 @@
+{
+	"level": "A2",
+	"topic": "opposites",
+	"words": [
+		{
+			"id": "hell",
+			"lemma": "hell",
+			"pos": "adjective",
+			"gloss": "bright / light",
+			"example": { "de": "Das Zimmer ist hell.", "en": "The room is bright." },
+			"reviewed": false
+		},
+		{
+			"id": "dunkel",
+			"lemma": "dunkel",
+			"pos": "adjective",
+			"gloss": "dark",
+			"example": { "de": "Der Keller ist dunkel.", "en": "The cellar is dark." },
+			"reviewed": false
+		},
+		{
+			"id": "laut",
+			"lemma": "laut",
+			"pos": "adjective",
+			"gloss": "loud",
+			"example": { "de": "Die Musik ist zu laut.", "en": "The music is too loud." },
+			"reviewed": false
+		},
+		{
+			"id": "leise",
+			"lemma": "leise",
+			"pos": "adjective",
+			"gloss": "quiet / soft",
+			"example": { "de": "Sei bitte leise.", "en": "Please be quiet." },
+			"reviewed": false
+		},
+		{
+			"id": "leicht",
+			"lemma": "leicht",
+			"pos": "adjective",
+			"gloss": "easy / light",
+			"example": { "de": "Die Aufgabe ist leicht.", "en": "The task is easy." },
+			"reviewed": false
+		},
+		{
+			"id": "schwer",
+			"lemma": "schwer",
+			"pos": "adjective",
+			"gloss": "heavy / difficult",
+			"example": { "de": "Die Tasche ist schwer.", "en": "The bag is heavy." },
+			"reviewed": false
+		},
+		{
+			"id": "voll",
+			"lemma": "voll",
+			"pos": "adjective",
+			"gloss": "full",
+			"example": { "de": "Der Bus ist voll.", "en": "The bus is full." },
+			"reviewed": false
+		},
+		{
+			"id": "leer",
+			"lemma": "leer",
+			"pos": "adjective",
+			"gloss": "empty",
+			"example": { "de": "Die Flasche ist leer.", "en": "The bottle is empty." },
+			"reviewed": false
+		},
+		{
+			"id": "richtig",
+			"lemma": "richtig",
+			"pos": "adjective",
+			"gloss": "right / correct",
+			"example": { "de": "Die Antwort ist richtig.", "en": "The answer is correct." },
+			"reviewed": false
+		},
+		{
+			"id": "falsch",
+			"lemma": "falsch",
+			"pos": "adjective",
+			"gloss": "wrong / false",
+			"example": { "de": "Die Antwort ist falsch.", "en": "The answer is wrong." },
+			"reviewed": false
+		},
+		{
+			"id": "nah",
+			"lemma": "nah",
+			"pos": "adjective",
+			"gloss": "near",
+			"example": { "de": "Der Bahnhof ist nah.", "en": "The station is near." },
+			"reviewed": false
+		},
+		{
+			"id": "weit",
+			"lemma": "weit",
+			"pos": "adjective",
+			"gloss": "far",
+			"example": { "de": "Das Hotel ist nicht weit.", "en": "The hotel is not far." },
+			"reviewed": false
+		}
+	]
+}
