@@ -1,0 +1,132 @@
+{
+	"level": "A1",
+	"topic": "clock",
+	"words": [
+		{
+			"id": "uhr",
+			"lemma": "Uhr",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Uhren",
+			"gloss": "clock / o'clock",
+			"example": { "de": "Wie viel Uhr ist es?", "en": "What time is it?" },
+			"reviewed": false
+		},
+		{
+			"id": "stunde",
+			"lemma": "Stunde",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Stunden",
+			"gloss": "hour",
+			"example": { "de": "Die Stunde hat sechzig Minuten.", "en": "The hour has sixty minutes." },
+			"reviewed": false
+		},
+		{
+			"id": "minute",
+			"lemma": "Minute",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Minuten",
+			"gloss": "minute",
+			"example": { "de": "Warte bitte eine Minute.", "en": "Please wait a minute." },
+			"reviewed": false
+		},
+		{
+			"id": "halb",
+			"lemma": "halb",
+			"pos": "other",
+			"gloss": "half",
+			"example": { "de": "Es ist halb drei.", "en": "It is half past two." },
+			"reviewed": false
+		},
+		{
+			"id": "viertel",
+			"lemma": "Viertel",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Viertel",
+			"gloss": "quarter",
+			"example": { "de": "Es ist Viertel nach acht.", "en": "It is a quarter past eight." },
+			"reviewed": false
+		},
+		{
+			"id": "tag",
+			"lemma": "Tag",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Tage",
+			"gloss": "day",
+			"example": { "de": "Der Tag ist lang.", "en": "The day is long." },
+			"reviewed": false
+		},
+		{
+			"id": "woche",
+			"lemma": "Woche",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Wochen",
+			"gloss": "week",
+			"example": { "de": "Die Woche hat sieben Tage.", "en": "The week has seven days." },
+			"reviewed": false
+		},
+		{
+			"id": "monat",
+			"lemma": "Monat",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Monate",
+			"gloss": "month",
+			"example": { "de": "Der Monat hat dreißig Tage.", "en": "The month has thirty days." },
+			"reviewed": false
+		},
+		{
+			"id": "jahr",
+			"lemma": "Jahr",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Jahre",
+			"gloss": "year",
+			"example": { "de": "Das Jahr hat zwölf Monate.", "en": "The year has twelve months." },
+			"reviewed": false
+		},
+		{
+			"id": "der-morgen",
+			"lemma": "Morgen",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "morning",
+			"example": { "de": "Am Morgen trinke ich Kaffee.", "en": "In the morning I drink coffee." },
+			"reviewed": false
+		},
+		{
+			"id": "mittag",
+			"lemma": "Mittag",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "midday / noon",
+			"example": { "de": "Zu Mittag esse ich Suppe.", "en": "At midday I eat soup." },
+			"reviewed": false
+		},
+		{
+			"id": "abend",
+			"lemma": "Abend",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Abende",
+			"gloss": "evening",
+			"example": { "de": "Am Abend sehe ich fern.", "en": "In the evening I watch television." },
+			"reviewed": false
+		},
+		{
+			"id": "nacht",
+			"lemma": "Nacht",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Nächte",
+			"gloss": "night",
+			"example": { "de": "Gute Nacht!", "en": "Good night!" },
+			"reviewed": false
+		}
+	]
+}
