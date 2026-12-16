@@ -407,6 +407,23 @@ describe('word files', () => {
 		expect(errors).toEqual([]);
 	});
 
+	it('accepts a word with alternative answers', () => {
+		const team = {
+			...food.words[0],
+			id: 'mannschaft',
+			lemma: 'Mannschaft',
+			article: 'die',
+			gloss: 'team',
+			alternatives: ['das Team']
+		};
+
+		const { errors } = validateContent([
+			{ path: 'a1/words/food.json', data: { ...food, words: [team] } }
+		]);
+
+		expect(errors).toEqual([]);
+	});
+
 	it('rejects a noun without an article', () => {
 		const noun = { ...food.words[0], article: undefined };
 

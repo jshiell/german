@@ -17,6 +17,7 @@ export const WordSchema = z
 		article: z.enum(['der', 'die', 'das']).optional(),
 		plural: z.string().min(1).optional(),
 		gloss: z.string().min(1),
+		alternatives: z.array(z.string()).optional(),
 		example: z.strictObject({ de: z.string().min(1), en: z.string().min(1) }),
 		reviewed: z.boolean()
 	})
