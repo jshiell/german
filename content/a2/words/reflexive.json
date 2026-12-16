@@ -1,0 +1,89 @@
+{
+	"level": "A2",
+	"topic": "reflexive",
+	"words": [
+		{
+			"id": "sich-freuen",
+			"lemma": "sich freuen",
+			"pos": "verb",
+			"gloss": "to be glad",
+			"example": {
+				"de": "Ich freue mich auf den Urlaub.",
+				"en": "I am looking forward to the holiday."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sich-waschen",
+			"lemma": "sich waschen",
+			"pos": "verb",
+			"gloss": "to wash (oneself)",
+			"example": { "de": "Er wäscht sich die Hände.", "en": "He washes his hands." },
+			"reviewed": false
+		},
+		{
+			"id": "sich-setzen",
+			"lemma": "sich setzen",
+			"pos": "verb",
+			"gloss": "to sit down",
+			"example": { "de": "Ich setze mich auf das Sofa.", "en": "I sit down on the sofa." },
+			"reviewed": false
+		},
+		{
+			"id": "sich-fuehlen",
+			"lemma": "sich fühlen",
+			"pos": "verb",
+			"gloss": "to feel",
+			"example": { "de": "Ich fühle mich gut.", "en": "I feel good." },
+			"reviewed": false
+		},
+		{
+			"id": "sich-interessieren",
+			"lemma": "sich interessieren",
+			"pos": "verb",
+			"gloss": "to be interested",
+			"example": { "de": "Sie interessiert sich für Musik.", "en": "She is interested in music." },
+			"reviewed": false
+		},
+		{
+			"id": "sich-erinnern",
+			"lemma": "sich erinnern",
+			"pos": "verb",
+			"gloss": "to remember",
+			"example": { "de": "Ich erinnere mich an den Tag.", "en": "I remember the day." },
+			"reviewed": false
+		},
+		{
+			"id": "sich-anziehen",
+			"lemma": "sich anziehen",
+			"pos": "verb",
+			"gloss": "to get dressed",
+			"example": { "de": "Er zieht sich schnell an.", "en": "He gets dressed quickly." },
+			"reviewed": false
+		},
+		{
+			"id": "sich-beeilen",
+			"lemma": "sich beeilen",
+			"pos": "verb",
+			"gloss": "to hurry",
+			"example": { "de": "Ich beeile mich.", "en": "I am hurrying." },
+			"reviewed": false
+		},
+		{
+			"id": "sich-ausruhen",
+			"lemma": "sich ausruhen",
+			"pos": "verb",
+			"gloss": "to rest",
+			"example": { "de": "Ich ruhe mich kurz aus.", "en": "I rest for a moment." },
+			"reviewed": false
+		},
+		{
+			"id": "sich-entschuldigen",
+			"lemma": "sich entschuldigen",
+			"pos": "verb",
+			"gloss": "to apologise",
+			"example": { "de": "Er entschuldigt sich bei ihr.", "en": "He apologises to her." },
+			"reviewed": false
+		}
+	]
+}
