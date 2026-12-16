@@ -1,0 +1,104 @@
+{
+	"level": "A2",
+	"topic": "nature",
+	"words": [
+		{
+			"id": "wald",
+			"lemma": "Wald",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Wälder",
+			"gloss": "forest",
+			"example": { "de": "Wir gehen im Wald spazieren.", "en": "We are walking in the forest." },
+			"reviewed": false
+		},
+		{
+			"id": "fluss",
+			"lemma": "Fluss",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Flüsse",
+			"gloss": "river",
+			"example": { "de": "Der Fluss ist breit.", "en": "The river is wide." },
+			"reviewed": false
+		},
+		{
+			"id": "berg",
+			"lemma": "Berg",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Berge",
+			"gloss": "mountain",
+			"example": { "de": "Der Berg ist hoch.", "en": "The mountain is high." },
+			"reviewed": false
+		},
+		{
+			"id": "der-see",
+			"lemma": "See",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Seen",
+			"gloss": "lake",
+			"example": { "de": "Der See ist kalt.", "en": "The lake is cold." },
+			"reviewed": false
+		},
+		{
+			"id": "baum",
+			"lemma": "Baum",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Bäume",
+			"gloss": "tree",
+			"example": { "de": "Der Baum ist groß.", "en": "The tree is big." },
+			"reviewed": false
+		},
+		{
+			"id": "blume",
+			"lemma": "Blume",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Blumen",
+			"gloss": "flower",
+			"example": { "de": "Die Blume ist rot.", "en": "The flower is red." },
+			"reviewed": false
+		},
+		{
+			"id": "feld",
+			"lemma": "Feld",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Felder",
+			"gloss": "field",
+			"example": { "de": "Das Feld ist grün.", "en": "The field is green." },
+			"reviewed": false
+		},
+		{
+			"id": "himmel",
+			"lemma": "Himmel",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "sky",
+			"example": { "de": "Der Himmel ist blau.", "en": "The sky is blue." },
+			"reviewed": false
+		},
+		{
+			"id": "natur",
+			"lemma": "Natur",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "nature",
+			"example": { "de": "Ich liebe die Natur.", "en": "I love nature." },
+			"reviewed": false
+		},
+		{
+			"id": "wiese",
+			"lemma": "Wiese",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Wiesen",
+			"gloss": "meadow",
+			"example": { "de": "Die Kuh steht auf der Wiese.", "en": "The cow stands in the meadow." },
+			"reviewed": false
+		}
+	]
+}
