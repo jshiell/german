@@ -87,7 +87,13 @@
 				"culture",
 				"opposites"
 			],
-			"points": ["perfekt-haben", "participles-irregular", "perfekt-sein", "praeteritum-sein-haben"]
+			"points": [
+				"perfekt-haben",
+				"participles-irregular",
+				"perfekt-sein",
+				"praeteritum-sein-haben",
+				"dative-articles"
+			]
 		}
 	}
 }

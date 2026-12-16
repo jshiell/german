@@ -1,0 +1,51 @@
+{
+	"id": "dative-articles",
+	"level": "A2",
+	"title": "Dative articles",
+	"explanation": "The dative follows mit, bei, nach, von, zu, aus and seit, and it marks the person who receives something. Der and das become dem, die becomes der, and the plural die becomes den: mit dem Bus, zu der Bank, bei den Eltern. With ein-words: einem, einer. After mit, von and the like, the dative never changes.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "dative-articles-mit",
+			"type": "choice",
+			"sentence": "Ich fahre mit ___ Bus. (the)",
+			"translation": "I go by bus.",
+			"accepted": ["dem"],
+			"distractors": ["den", "der", "das"],
+			"reviewed": false
+		},
+		{
+			"id": "dative-articles-zu",
+			"type": "typed",
+			"sentence": "Wir gehen zu ___ Bank. (the)",
+			"translation": "We are going to the bank.",
+			"accepted": ["der"],
+			"reviewed": false
+		},
+		{
+			"id": "dative-articles-bei",
+			"type": "typed",
+			"sentence": "Er wohnt bei ___ Eltern. (the)",
+			"translation": "He lives with his parents.",
+			"accepted": ["den"],
+			"reviewed": false
+		},
+		{
+			"id": "dative-articles-aus",
+			"type": "choice",
+			"sentence": "Ich komme aus ___ Schule. (the)",
+			"translation": "I am coming from school.",
+			"accepted": ["der"],
+			"distractors": ["dem", "den", "die"],
+			"reviewed": false
+		},
+		{
+			"id": "dative-articles-kind",
+			"type": "typed",
+			"sentence": "Sie spricht mit ___ Kind. (the)",
+			"translation": "She is talking to the child.",
+			"accepted": ["dem"],
+			"reviewed": false
+		}
+	]
+}
