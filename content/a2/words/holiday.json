@@ -1,0 +1,106 @@
+{
+	"level": "A2",
+	"topic": "holiday",
+	"words": [
+		{
+			"id": "sehenswuerdigkeit",
+			"lemma": "Sehenswürdigkeit",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Sehenswürdigkeiten",
+			"gloss": "sight",
+			"example": { "de": "Der Dom ist eine Sehenswürdigkeit.", "en": "The cathedral is a sight." },
+			"reviewed": false
+		},
+		{
+			"id": "reisefuehrer",
+			"lemma": "Reiseführer",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Reiseführer",
+			"gloss": "guidebook",
+			"example": { "de": "Ich lese den Reiseführer.", "en": "I am reading the guidebook." },
+			"reviewed": false
+		},
+		{
+			"id": "souvenir",
+			"lemma": "Souvenir",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Souvenirs",
+			"gloss": "souvenir",
+			"example": { "de": "Ich kaufe ein Souvenir.", "en": "I am buying a souvenir." },
+			"reviewed": false
+		},
+		{
+			"id": "foto",
+			"lemma": "Foto",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Fotos",
+			"gloss": "photo",
+			"example": { "de": "Ich mache ein Foto.", "en": "I am taking a photo." },
+			"reviewed": false
+		},
+		{
+			"id": "zelt",
+			"lemma": "Zelt",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Zelte",
+			"gloss": "tent",
+			"example": { "de": "Das Zelt steht am See.", "en": "The tent is by the lake." },
+			"reviewed": false
+		},
+		{
+			"id": "insel",
+			"lemma": "Insel",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Inseln",
+			"gloss": "island",
+			"example": { "de": "Die Insel ist klein.", "en": "The island is small." },
+			"reviewed": false
+		},
+		{
+			"id": "wanderung",
+			"lemma": "Wanderung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Wanderungen",
+			"gloss": "hike",
+			"example": {
+				"de": "Die Wanderung dauert drei Stunden.",
+				"en": "The hike takes three hours."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sonnenbrille",
+			"lemma": "Sonnenbrille",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Sonnenbrillen",
+			"gloss": "sunglasses",
+			"example": { "de": "Ich brauche meine Sonnenbrille.", "en": "I need my sunglasses." },
+			"reviewed": false
+		},
+		{
+			"id": "ferien",
+			"lemma": "Ferien",
+			"pos": "other",
+			"article": "die",
+			"gloss": "holidays",
+			"example": { "de": "Die Ferien beginnen bald.", "en": "The holidays begin soon." },
+			"reviewed": false
+		},
+		{
+			"id": "besichtigen",
+			"lemma": "besichtigen",
+			"pos": "verb",
+			"gloss": "to visit (a sight)",
+			"example": { "de": "Wir besichtigen das Schloss.", "en": "We are visiting the castle." },
+			"reviewed": false
+		}
+	]
+}
