@@ -1,0 +1,69 @@
+{
+	"level": "A2",
+	"topic": "positions",
+	"words": [
+		{
+			"id": "stehen",
+			"lemma": "stehen",
+			"pos": "verb",
+			"gloss": "to stand (be upright)",
+			"example": {
+				"de": "Das Auto steht vor dem Haus.",
+				"en": "The car is standing in front of the house."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "liegen",
+			"lemma": "liegen",
+			"pos": "verb",
+			"gloss": "to lie (be lying)",
+			"example": { "de": "Mein Handy liegt auf dem Bett.", "en": "My phone is lying on the bed." },
+			"reviewed": false
+		},
+		{
+			"id": "sitzen",
+			"lemma": "sitzen",
+			"pos": "verb",
+			"gloss": "to sit (be seated)",
+			"example": {
+				"de": "Sie sitzt im Garten und liest.",
+				"en": "She is sitting in the garden reading."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "haengen",
+			"lemma": "hängen",
+			"pos": "verb",
+			"gloss": "to hang (be hanging)",
+			"example": {
+				"de": "Die Jacke hängt im Schrank.",
+				"en": "The jacket is hanging in the wardrobe."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "stellen",
+			"lemma": "stellen",
+			"pos": "verb",
+			"gloss": "to put (upright)",
+			"example": {
+				"de": "Er stellt das Glas auf den Tisch.",
+				"en": "He puts the glass on the table."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "legen",
+			"lemma": "legen",
+			"pos": "verb",
+			"gloss": "to lay (flat)",
+			"example": {
+				"de": "Er legt die Zeitung auf den Stuhl.",
+				"en": "He lays the newspaper on the chair."
+			},
+			"reviewed": false
+		}
+	]
+}
