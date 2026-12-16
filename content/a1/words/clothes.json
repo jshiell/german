@@ -101,6 +101,16 @@
 			"gloss": "jumper",
 			"example": { "de": "Der Pullover ist grau.", "en": "The jumper is grey." },
 			"reviewed": true
+		},
+		{
+			"id": "tasche",
+			"lemma": "Tasche",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Taschen",
+			"gloss": "bag",
+			"example": { "de": "Meine Tasche ist schwer.", "en": "My bag is heavy." },
+			"reviewed": false
 		}
 	]
 }
