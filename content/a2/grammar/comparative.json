@@ -2,7 +2,7 @@
 	"id": "comparative",
 	"level": "A2",
 	"title": "The comparative",
-	"explanation": "To compare two things, add -er to the adjective and use als for than: Das Auto ist schneller als das Fahrrad. Many short adjectives add an umlaut: alt, älter; jung, jünger; groß, größer. Three are irregular: gut, besser; viel, mehr; gern, lieber.",
+	"explanation": "To compare two things, add -er to the adjective and use als for than: Der Zug ist schneller als der Bus. Many short adjectives add an umlaut: alt, älter; jung, jünger; groß, größer. Some common ones are irregular: gut, besser; viel, mehr; gern, lieber; hoch, höher; teuer, teurer.",
 	"reviewed": false,
 	"items": [
 		{
@@ -45,6 +45,22 @@
 			"sentence": "Ich esse ___ Fisch als Fleisch. (gern)",
 			"translation": "I prefer fish to meat.",
 			"accepted": ["lieber"],
+			"reviewed": false
+		},
+		{
+			"id": "comparative-teuer",
+			"type": "typed",
+			"sentence": "Das Haus ist ___ als die Wohnung. (teuer)",
+			"translation": "The house is more expensive than the flat.",
+			"accepted": ["teurer"],
+			"reviewed": false
+		},
+		{
+			"id": "comparative-hoch",
+			"type": "typed",
+			"sentence": "Der Berg ist ___ als der Turm. (hoch)",
+			"translation": "The mountain is higher than the tower.",
+			"accepted": ["höher"],
 			"reviewed": false
 		}
 	]

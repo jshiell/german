@@ -2,7 +2,7 @@
 	"id": "dass-clauses",
 	"level": "A2",
 	"title": "Clauses with dass",
-	"explanation": "Dass means that. It introduces what someone says, thinks or knows, and it sends the verb to the end: Ich weiß, dass du Hunger hast. Er sagt, dass er müde ist. Do not confuse dass with das (the, that), which has one s.",
+	"explanation": "Dass means that. It introduces what someone says, thinks or knows, and it sends the verb to the end: Ich hoffe, dass es morgen schön ist. Sie sagt, dass sie Zeit hat. A comma always comes before dass. Do not confuse dass with das (the, that), which has one s.",
 	"reviewed": false,
 	"items": [
 		{
@@ -42,8 +42,8 @@
 		{
 			"id": "dass-clauses-aufstehen",
 			"type": "typed",
-			"sentence": "Ich weiß, dass er heute früh ___. (aufstehen)",
-			"translation": "I know that he is getting up early today.",
+			"sentence": "Ich weiß, dass er immer früh ___. (aufstehen)",
+			"translation": "I know that he always gets up early.",
 			"accepted": ["aufsteht"],
 			"reviewed": false
 		}

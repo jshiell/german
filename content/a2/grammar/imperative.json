@@ -2,7 +2,7 @@
 	"id": "imperative",
 	"level": "A2",
 	"title": "The imperative",
-	"explanation": "To give an order, use the verb first. Du: the stem, without -st: Komm! Mach die Tür zu! A verb that changes e to i keeps it: Sprich! (not Sprech!). A verb with an umlaut loses it: Fahr! Sie: infinitive plus Sie: Warten Sie! Ihr: the ihr form: Kommt!",
+	"explanation": "To give an order, use the verb first. Du: the stem, without -st: Komm! A verb that changes e to i keeps it: Sprich! (not Sprech!). A verb with an umlaut loses it: Fahr! A stem ending in -t or -d adds -e: Warte! Arbeite! A separable verb sends its prefix to the end: Mach die Tür zu! Sie: infinitive plus Sie: Warten Sie! Ihr: the ihr form: Kommt! Sein is irregular: Sei leise! (du), Seid leise! (ihr), Seien Sie leise! (Sie).",
 	"reviewed": false,
 	"items": [
 		{
@@ -45,6 +45,22 @@
 			"translation": "Do not drive so fast!",
 			"accepted": ["Fahr"],
 			"distractors": ["Fähr", "Fährst", "Fahrt"],
+			"reviewed": false
+		},
+		{
+			"id": "imperative-sein",
+			"type": "typed",
+			"sentence": "___ bitte leise! (sein, du)",
+			"translation": "Please be quiet!",
+			"accepted": ["Sei"],
+			"reviewed": false
+		},
+		{
+			"id": "imperative-warten-du",
+			"type": "typed",
+			"sentence": "___ bitte einen Moment! (warten, du)",
+			"translation": "Please wait a moment!",
+			"accepted": ["Warte"],
 			"reviewed": false
 		}
 	]
