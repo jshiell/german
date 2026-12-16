@@ -1,0 +1,51 @@
+{
+	"id": "participles-irregular",
+	"level": "A2",
+	"title": "Irregular participles",
+	"explanation": "Strong and mixed verbs have their own participle, often ending in -en and with a changed stem: sehen, gesehen; essen, gegessen; trinken, getrunken; schreiben, geschrieben; finden, gefunden. Mixed verbs change the stem but end in -t: bringen, gebracht; denken, gedacht. Learn each participle together with its verb.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "participles-irregular-sehen",
+			"type": "choice",
+			"sentence": "Ich habe den Film schon ___. (sehen)",
+			"translation": "I have already seen the film.",
+			"accepted": ["gesehen"],
+			"distractors": ["gesehnt", "gesiet", "gesehte"],
+			"reviewed": false
+		},
+		{
+			"id": "participles-irregular-trinken",
+			"type": "typed",
+			"sentence": "Er hat zu viel Kaffee ___. (trinken)",
+			"translation": "He drank too much coffee.",
+			"accepted": ["getrunken"],
+			"reviewed": false
+		},
+		{
+			"id": "participles-irregular-schreiben",
+			"type": "typed",
+			"sentence": "Sie hat mir einen Brief ___. (schreiben)",
+			"translation": "She wrote me a letter.",
+			"accepted": ["geschrieben"],
+			"reviewed": false
+		},
+		{
+			"id": "participles-irregular-bringen",
+			"type": "choice",
+			"sentence": "Ich habe dir Blumen ___. (bringen)",
+			"translation": "I brought you flowers.",
+			"accepted": ["gebracht"],
+			"distractors": ["gebringt", "gebrungen", "gebringen"],
+			"reviewed": false
+		},
+		{
+			"id": "participles-irregular-finden",
+			"type": "typed",
+			"sentence": "Ich habe den Schlüssel ___. (finden)",
+			"translation": "I found the key.",
+			"accepted": ["gefunden"],
+			"reviewed": false
+		}
+	]
+}
