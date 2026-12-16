@@ -2,7 +2,7 @@
 	"id": "perfekt-haben",
 	"level": "A2",
 	"title": "Perfekt with haben",
-	"explanation": "The Perfekt talks about the past. Use haben in the present, and put the participle at the end: Ich habe Fußball gespielt. A regular verb makes its participle with ge- + stem + -t: machen, gemacht; spielen, gespielt; lernen, gelernt. Verbs ending in -ieren take no ge-: telefonieren, telefoniert. A separable verb puts ge- in the middle: einkaufen, eingekauft.",
+	"explanation": "The Perfekt talks about the past. Use haben in the present, and put the participle at the end: Ich habe Fußball gespielt. A regular verb makes its participle with ge- + stem + -t: machen, gemacht; spielen, gespielt; lernen, gelernt. A stem ending in -t or -d adds an e: arbeiten, gearbeitet. Verbs ending in -ieren, and verbs with the prefixes be-, er- and ver-, take no ge-: telefonieren, telefoniert; besuchen, besucht; erklären, erklärt; verkaufen, verkauft. A separable verb puts ge- in the middle: einkaufen, eingekauft.",
 	"reviewed": false,
 	"items": [
 		{
@@ -42,9 +42,26 @@
 		{
 			"id": "perfekt-haben-einkaufen",
 			"type": "typed",
-			"sentence": "Ich habe Brot ___. (einkaufen)",
-			"translation": "I bought bread.",
+			"sentence": "Ich habe im Supermarkt ___. (einkaufen)",
+			"translation": "I did the shopping at the supermarket.",
 			"accepted": ["eingekauft"],
+			"reviewed": false
+		},
+		{
+			"id": "perfekt-haben-arbeiten",
+			"type": "typed",
+			"sentence": "Er hat den ganzen Tag ___. (arbeiten)",
+			"translation": "He worked all day.",
+			"accepted": ["gearbeitet"],
+			"reviewed": false
+		},
+		{
+			"id": "perfekt-haben-verkaufen",
+			"type": "choice",
+			"sentence": "Sie hat das Auto ___. (verkaufen)",
+			"translation": "She sold the car.",
+			"accepted": ["verkauft"],
+			"distractors": ["geverkauft", "verkaufen", "gekauft"],
 			"reviewed": false
 		}
 	]

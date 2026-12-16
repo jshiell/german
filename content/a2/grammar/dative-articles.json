@@ -2,7 +2,7 @@
 	"id": "dative-articles",
 	"level": "A2",
 	"title": "Dative articles",
-	"explanation": "The dative follows mit, bei, nach, von, zu, aus and seit, and it marks the person who receives something. Der and das become dem, die becomes der, and the plural die becomes den: mit dem Bus, zu der Bank, bei den Eltern. With ein-words: einem, einer. After mit, von and the like, the dative never changes.",
+	"explanation": "The dative follows mit, bei, nach, von, zu, aus and seit, and it marks the person who receives something. These prepositions always take the dative. Der and das become dem, die becomes der, and the plural die becomes den: mit dem Bus, bei der Frau, mit den Eltern. A plural noun adds -n, unless it already ends in -n or -s: mit den Kindern. With ein-words: einem, einer. Zu, bei and von merge with dem and der: zu dem is zum, zu der is zur, bei dem is beim, von dem is vom.",
 	"reviewed": false,
 	"items": [
 		{
@@ -17,17 +17,17 @@
 		{
 			"id": "dative-articles-zu",
 			"type": "typed",
-			"sentence": "Wir gehen zu ___ Bank. (the)",
+			"sentence": "Wir gehen ___ Bank. (zu + der)",
 			"translation": "We are going to the bank.",
-			"accepted": ["der"],
+			"accepted": ["zur"],
 			"reviewed": false
 		},
 		{
 			"id": "dative-articles-bei",
 			"type": "typed",
-			"sentence": "Er wohnt bei ___ Eltern. (the)",
+			"sentence": "Er wohnt bei ___ Eltern. (seine)",
 			"translation": "He lives with his parents.",
-			"accepted": ["den"],
+			"accepted": ["seinen"],
 			"reviewed": false
 		},
 		{
@@ -45,6 +45,31 @@
 			"sentence": "Sie spricht mit ___ Kind. (the)",
 			"translation": "She is talking to the child.",
 			"accepted": ["dem"],
+			"reviewed": false
+		},
+		{
+			"id": "dative-articles-kindern",
+			"type": "typed",
+			"sentence": "Sie spielt mit den ___. (Kind)",
+			"translation": "She is playing with the children.",
+			"accepted": ["Kindern"],
+			"reviewed": false
+		},
+		{
+			"id": "dative-articles-einer",
+			"type": "typed",
+			"sentence": "Er wohnt bei ___ Freundin. (eine)",
+			"translation": "He lives at a friend's place.",
+			"accepted": ["einer"],
+			"reviewed": false
+		},
+		{
+			"id": "dative-articles-einem",
+			"type": "choice",
+			"sentence": "Ich gebe ___ Mann das Buch. (ein)",
+			"translation": "I give a man the book.",
+			"accepted": ["einem"],
+			"distractors": ["einen", "einer", "ein"],
 			"reviewed": false
 		}
 	]
