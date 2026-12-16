@@ -81,7 +81,8 @@
 				"course",
 				"money",
 				"mail",
-				"nature"
+				"nature",
+				"ordinals"
 			]
 		}
 	}

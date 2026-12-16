@@ -1,0 +1,86 @@
+{
+	"level": "A2",
+	"topic": "ordinals",
+	"words": [
+		{
+			"id": "erste",
+			"lemma": "erste",
+			"pos": "other",
+			"gloss": "first",
+			"example": { "de": "Heute ist der erste Mai.", "en": "Today is the first of May." },
+			"reviewed": false
+		},
+		{
+			"id": "zweite",
+			"lemma": "zweite",
+			"pos": "other",
+			"gloss": "second",
+			"example": { "de": "Er wohnt im zweiten Stock.", "en": "He lives on the second floor." },
+			"reviewed": false
+		},
+		{
+			"id": "dritte",
+			"lemma": "dritte",
+			"pos": "other",
+			"gloss": "third",
+			"example": { "de": "Das ist die dritte Tür.", "en": "That is the third door." },
+			"reviewed": false
+		},
+		{
+			"id": "vierte",
+			"lemma": "vierte",
+			"pos": "other",
+			"gloss": "fourth",
+			"example": { "de": "Heute ist der vierte Juni.", "en": "Today is the fourth of June." },
+			"reviewed": false
+		},
+		{
+			"id": "fuenfte",
+			"lemma": "fünfte",
+			"pos": "other",
+			"gloss": "fifth",
+			"example": { "de": "Er ist im fünften Jahr hier.", "en": "He is in his fifth year here." },
+			"reviewed": false
+		},
+		{
+			"id": "sechste",
+			"lemma": "sechste",
+			"pos": "other",
+			"gloss": "sixth",
+			"example": { "de": "Der sechste Tag ist Samstag.", "en": "The sixth day is Saturday." },
+			"reviewed": false
+		},
+		{
+			"id": "siebte",
+			"lemma": "siebte",
+			"pos": "other",
+			"gloss": "seventh",
+			"example": { "de": "Der siebte Tag ist Sonntag.", "en": "The seventh day is Sunday." },
+			"reviewed": false
+		},
+		{
+			"id": "achte",
+			"lemma": "achte",
+			"pos": "other",
+			"gloss": "eighth",
+			"example": { "de": "Der achte Monat ist August.", "en": "The eighth month is August." },
+			"reviewed": false
+		},
+		{
+			"id": "zehnte",
+			"lemma": "zehnte",
+			"pos": "other",
+			"gloss": "tenth",
+			"example": { "de": "Der zehnte Monat ist Oktober.", "en": "The tenth month is October." },
+			"reviewed": false
+		},
+		{
+			"id": "letzte",
+			"lemma": "letzte",
+			"pos": "other",
+			"gloss": "last",
+			"example": { "de": "Das ist der letzte Zug.", "en": "That is the last train." },
+			"reviewed": false
+		}
+	]
+}
