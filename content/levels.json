@@ -68,7 +68,8 @@
 				"places",
 				"directions",
 				"railway",
-				"traffic"
+				"traffic",
+				"hotel"
 			]
 		}
 	}

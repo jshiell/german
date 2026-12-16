@@ -1,0 +1,110 @@
+{
+	"level": "A2",
+	"topic": "hotel",
+	"words": [
+		{
+			"id": "rezeption",
+			"lemma": "Rezeption",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Rezeptionen",
+			"gloss": "reception",
+			"example": { "de": "Die Rezeption ist unten.", "en": "The reception is downstairs." },
+			"reviewed": false
+		},
+		{
+			"id": "doppelzimmer",
+			"lemma": "Doppelzimmer",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Doppelzimmer",
+			"gloss": "double room",
+			"example": { "de": "Wir nehmen ein Doppelzimmer.", "en": "We will take a double room." },
+			"reviewed": false
+		},
+		{
+			"id": "einzelzimmer",
+			"lemma": "Einzelzimmer",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Einzelzimmer",
+			"gloss": "single room",
+			"example": { "de": "Ich brauche ein Einzelzimmer.", "en": "I need a single room." },
+			"reviewed": false
+		},
+		{
+			"id": "fruehstueck",
+			"lemma": "Frühstück",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Frühstücke",
+			"gloss": "breakfast",
+			"example": {
+				"de": "Das Frühstück ist um sieben Uhr.",
+				"en": "Breakfast is at seven o'clock."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "reservierung",
+			"lemma": "Reservierung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Reservierungen",
+			"gloss": "reservation",
+			"example": { "de": "Ich habe eine Reservierung.", "en": "I have a reservation." },
+			"reviewed": false
+		},
+		{
+			"id": "aufzug",
+			"lemma": "Aufzug",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Aufzüge",
+			"gloss": "lift",
+			"example": { "de": "Der Aufzug ist kaputt.", "en": "The lift is broken." },
+			"reviewed": false
+		},
+		{
+			"id": "uebernachtung",
+			"lemma": "Übernachtung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Übernachtungen",
+			"gloss": "overnight stay",
+			"example": {
+				"de": "Eine Übernachtung kostet achtzig Euro.",
+				"en": "One night costs eighty euros."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "buchen",
+			"lemma": "buchen",
+			"pos": "verb",
+			"gloss": "to book",
+			"example": { "de": "Ich buche ein Zimmer.", "en": "I am booking a room." },
+			"reviewed": false
+		},
+		{
+			"id": "etage",
+			"lemma": "Etage",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Etagen",
+			"gloss": "floor",
+			"example": { "de": "Mein Zimmer ist auf dieser Etage.", "en": "My room is on this floor." },
+			"reviewed": false
+		},
+		{
+			"id": "ausweis",
+			"lemma": "Ausweis",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Ausweise",
+			"gloss": "ID card",
+			"example": { "de": "Haben Sie Ihren Ausweis?", "en": "Do you have your ID card?" },
+			"reviewed": false
+		}
+	]
+}
