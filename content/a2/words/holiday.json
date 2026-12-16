@@ -22,7 +22,10 @@
 			"article": "der",
 			"plural": "Reiseführer",
 			"gloss": "guidebook",
-			"example": { "de": "Ich lese den Reiseführer.", "en": "I am reading the guidebook." },
+			"example": {
+				"de": "Ich habe einen Reiseführer für Wien gekauft.",
+				"en": "I bought a guidebook for Vienna."
+			},
 			"reviewed": false
 		},
 		{
@@ -96,8 +99,8 @@
 			"plural": "Wanderungen",
 			"gloss": "hike",
 			"example": {
-				"de": "Die Wanderung dauert drei Stunden.",
-				"en": "The hike takes three hours."
+				"de": "Wenn das Wetter gut ist, machen wir morgen eine Wanderung.",
+				"en": "If the weather is good, we are going on a hike tomorrow."
 			},
 			"reviewed": false
 		},

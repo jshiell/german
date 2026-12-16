@@ -57,7 +57,7 @@
 			"article": "der",
 			"plural": "Bärte",
 			"gloss": "beard",
-			"example": { "de": "Er hat einen Bart.", "en": "He has a beard." },
+			"example": { "de": "Früher hatte er keinen Bart.", "en": "He did not use to have a beard." },
 			"reviewed": false
 		},
 		{
@@ -67,7 +67,10 @@
 			"article": "die",
 			"plural": "Brillen",
 			"gloss": "glasses",
-			"example": { "de": "Ich brauche eine neue Brille.", "en": "I need new glasses." },
+			"example": {
+				"de": "Ich brauche eine neue Brille, weil ich nicht gut sehe.",
+				"en": "I need new glasses because I cannot see well."
+			},
 			"reviewed": false
 		},
 		{

@@ -15,7 +15,10 @@
 			"lemma": "traurig",
 			"pos": "adjective",
 			"gloss": "sad",
-			"example": { "de": "Er ist traurig.", "en": "He is sad." },
+			"example": {
+				"de": "Er ist traurig, weil sein Freund umgezogen ist.",
+				"en": "He is sad because his friend has moved away."
+			},
 			"reviewed": false
 		},
 		{
@@ -23,7 +26,10 @@
 			"lemma": "wütend",
 			"pos": "adjective",
 			"gloss": "furious",
-			"example": { "de": "Sie ist wütend.", "en": "She is angry." },
+			"example": {
+				"de": "Sie ist wütend, weil er zu spät gekommen ist.",
+				"en": "She is furious because he arrived late."
+			},
 			"reviewed": false
 		},
 		{
@@ -84,7 +90,10 @@
 			"article": "die",
 			"plural": "Ängste",
 			"gloss": "fear",
-			"example": { "de": "Ich habe Angst.", "en": "I am afraid." },
+			"example": {
+				"de": "Ich habe Angst, weil es so dunkel ist.",
+				"en": "I am afraid because it is so dark."
+			},
 			"reviewed": false
 		},
 		{

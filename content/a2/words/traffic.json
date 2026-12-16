@@ -28,7 +28,10 @@
 			"article": "der",
 			"plural": "Staus",
 			"gloss": "traffic jam",
-			"example": { "de": "Wir stehen im Stau.", "en": "We are stuck in a traffic jam." },
+			"example": {
+				"de": "Ich komme zu spät, weil ich im Stau stehe.",
+				"en": "I will be late because I am stuck in a traffic jam."
+			},
 			"reviewed": false
 		},
 		{
@@ -49,8 +52,8 @@
 			"plural": "Unfälle",
 			"gloss": "accident",
 			"example": {
-				"de": "Es gibt einen Unfall auf der Straße.",
-				"en": "There is an accident on the road."
+				"de": "Auf der Autobahn ist ein Unfall passiert.",
+				"en": "An accident happened on the motorway."
 			},
 			"reviewed": false
 		},

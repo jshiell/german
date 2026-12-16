@@ -62,7 +62,10 @@
 			"plural": "Aufzüge",
 			"gloss": "lift",
 			"alternatives": ["der Lift", "der Fahrstuhl"],
-			"example": { "de": "Der Aufzug ist kaputt.", "en": "The lift is broken." },
+			"example": {
+				"de": "Der Aufzug ist kaputt, deshalb muss ich die Treppe nehmen.",
+				"en": "The lift is broken, so I have to take the stairs."
+			},
 			"reviewed": false
 		},
 		{
@@ -83,7 +86,10 @@
 			"lemma": "buchen",
 			"pos": "verb",
 			"gloss": "to book",
-			"example": { "de": "Ich buche ein Zimmer.", "en": "I am booking a room." },
+			"example": {
+				"de": "Ich habe ein Zimmer für zwei Nächte gebucht.",
+				"en": "I booked a room for two nights."
+			},
 			"reviewed": false
 		},
 		{

@@ -47,7 +47,10 @@
 			"lemma": "ehrlich",
 			"pos": "adjective",
 			"gloss": "honest",
-			"example": { "de": "Sie ist immer ehrlich.", "en": "She is always honest." },
+			"example": {
+				"de": "Ich finde, dass sie sehr ehrlich ist.",
+				"en": "I think that she is very honest."
+			},
 			"reviewed": false
 		},
 		{
@@ -71,7 +74,7 @@
 			"lemma": "faul",
 			"pos": "adjective",
 			"gloss": "lazy",
-			"example": { "de": "Er ist heute faul.", "en": "He is lazy today." },
+			"example": { "de": "Du darfst nicht so faul sein.", "en": "You must not be so lazy." },
 			"reviewed": false
 		},
 		{
