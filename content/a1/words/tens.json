@@ -8,7 +8,7 @@
 			"pos": "other",
 			"gloss": "zero",
 			"example": { "de": "Das Spiel steht eins zu null.", "en": "The score is one to nil." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "einundzwanzig",
@@ -19,7 +19,7 @@
 				"de": "Meine Schwester ist einundzwanzig Jahre alt.",
 				"en": "My sister is twenty-one years old."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "dreissig",
@@ -30,7 +30,7 @@
 				"de": "Die Reise dauert dreißig Minuten.",
 				"en": "The journey takes thirty minutes."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vierzig",
@@ -38,7 +38,7 @@
 			"pos": "other",
 			"gloss": "forty",
 			"example": { "de": "Mein Vater ist vierzig.", "en": "My father is forty." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fuenfzig",
@@ -46,7 +46,7 @@
 			"pos": "other",
 			"gloss": "fifty",
 			"example": { "de": "Das Buch kostet fünfzig Euro.", "en": "The book costs fifty euros." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sechzig",
@@ -54,7 +54,7 @@
 			"pos": "other",
 			"gloss": "sixty",
 			"example": { "de": "Eine Stunde hat sechzig Minuten.", "en": "An hour has sixty minutes." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "siebzig",
@@ -65,7 +65,7 @@
 				"de": "Meine Oma ist siebzig Jahre alt.",
 				"en": "My grandma is seventy years old."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "achtzig",
@@ -76,7 +76,7 @@
 				"de": "Der Bus fährt achtzig Kilometer pro Stunde.",
 				"en": "The bus goes eighty kilometres per hour."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "neunzig",
@@ -84,7 +84,7 @@
 			"pos": "other",
 			"gloss": "ninety",
 			"example": { "de": "Der Mantel kostet neunzig Euro.", "en": "The coat costs ninety euros." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "hundert",
@@ -92,7 +92,7 @@
 			"pos": "other",
 			"gloss": "one hundred",
 			"example": { "de": "Ich habe hundert Euro.", "en": "I have one hundred euros." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

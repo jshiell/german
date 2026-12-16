@@ -8,7 +8,7 @@
 			"pos": "other",
 			"gloss": "yes",
 			"example": { "de": "Ja, ich komme gern.", "en": "Yes, I would like to come." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nein",
@@ -16,7 +16,7 @@
 			"pos": "other",
 			"gloss": "no",
 			"example": { "de": "Nein, danke.", "en": "No, thank you." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nicht",
@@ -24,7 +24,7 @@
 			"pos": "other",
 			"gloss": "not",
 			"example": { "de": "Ich weiß es nicht.", "en": "I do not know." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "und",
@@ -35,7 +35,7 @@
 				"de": "Ich habe einen Bruder und eine Schwester.",
 				"en": "I have a brother and a sister."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "aber",
@@ -43,7 +43,7 @@
 			"pos": "other",
 			"gloss": "but",
 			"example": { "de": "Ich bin müde, aber glücklich.", "en": "I am tired, but happy." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "oder",
@@ -51,7 +51,7 @@
 			"pos": "other",
 			"gloss": "or",
 			"example": { "de": "Möchtest du Tee oder Kaffee?", "en": "Would you like tea or coffee?" },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sehr",
@@ -59,7 +59,7 @@
 			"pos": "other",
 			"gloss": "very",
 			"example": { "de": "Das Essen ist sehr gut.", "en": "The food is very good." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gern",
@@ -67,7 +67,7 @@
 			"pos": "other",
 			"gloss": "gladly / like to",
 			"example": { "de": "Ich lese gern.", "en": "I like reading." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

@@ -10,7 +10,7 @@
 			"plural": "Uhren",
 			"gloss": "clock / o'clock",
 			"example": { "de": "Wie viel Uhr ist es?", "en": "What time is it?" },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "stunde",
@@ -20,7 +20,7 @@
 			"plural": "Stunden",
 			"gloss": "hour",
 			"example": { "de": "Die Stunde hat sechzig Minuten.", "en": "The hour has sixty minutes." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "minute",
@@ -30,7 +30,7 @@
 			"plural": "Minuten",
 			"gloss": "minute",
 			"example": { "de": "Warte bitte eine Minute.", "en": "Please wait a minute." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "halb",
@@ -38,7 +38,7 @@
 			"pos": "other",
 			"gloss": "half",
 			"example": { "de": "Es ist halb drei.", "en": "It is half past two." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "viertel",
@@ -48,7 +48,7 @@
 			"plural": "Viertel",
 			"gloss": "quarter",
 			"example": { "de": "Es ist Viertel nach acht.", "en": "It is a quarter past eight." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "tag",
@@ -58,7 +58,7 @@
 			"plural": "Tage",
 			"gloss": "day",
 			"example": { "de": "Der Tag ist lang.", "en": "The day is long." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "woche",
@@ -68,7 +68,7 @@
 			"plural": "Wochen",
 			"gloss": "week",
 			"example": { "de": "Die Woche hat sieben Tage.", "en": "The week has seven days." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "monat",
@@ -78,7 +78,7 @@
 			"plural": "Monate",
 			"gloss": "month",
 			"example": { "de": "Der Monat hat dreißig Tage.", "en": "The month has thirty days." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "jahr",
@@ -88,7 +88,7 @@
 			"plural": "Jahre",
 			"gloss": "year",
 			"example": { "de": "Das Jahr hat zwölf Monate.", "en": "The year has twelve months." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "der-morgen",
@@ -97,7 +97,7 @@
 			"article": "der",
 			"gloss": "morning",
 			"example": { "de": "Am Morgen trinke ich Kaffee.", "en": "In the morning I drink coffee." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "mittag",
@@ -106,7 +106,7 @@
 			"article": "der",
 			"gloss": "midday / noon",
 			"example": { "de": "Zu Mittag esse ich Suppe.", "en": "At midday I eat soup." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "abend",
@@ -116,7 +116,7 @@
 			"plural": "Abende",
 			"gloss": "evening",
 			"example": { "de": "Am Abend sehe ich fern.", "en": "In the evening I watch television." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nacht",
@@ -126,7 +126,7 @@
 			"plural": "Nächte",
 			"gloss": "night",
 			"example": { "de": "Gute Nacht!", "en": "Good night!" },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
