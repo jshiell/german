@@ -78,3 +78,51 @@ describe('typedAvailable', () => {
 		expect(typedAvailable({ ...tisch, direction: 'de-en' })).toBe(false);
 	});
 });
+
+describe('markTyped with alternatives', () => {
+	const mannschaft = enDe(
+		word({
+			id: 'mannschaft',
+			lemma: 'Mannschaft',
+			article: 'die',
+			gloss: 'team',
+			alternatives: ['das Team']
+		})
+	);
+	const deshalb = enDe(
+		word({
+			id: 'deshalb',
+			lemma: 'deshalb',
+			pos: 'adverb',
+			gloss: 'therefore',
+			alternatives: ['deswegen']
+		})
+	);
+
+	it.each(['die Mannschaft', 'Mannschaft', 'das Team', 'Team'])(
+		'accepts %j for a noun',
+		(answer) => {
+			expect(markTyped(mannschaft, answer).outcome).toBe('correct');
+		}
+	);
+
+	it('accepts a bare alternative for a word without an article', () => {
+		expect(markTyped(deshalb, 'deswegen').outcome).toBe('correct');
+	});
+
+	it('still expects the article and lemma for a wrong answer', () => {
+		expect(markTyped(mannschaft, 'Gruppe')).toEqual({
+			outcome: 'wrong',
+			rules: [],
+			expected: 'die Mannschaft'
+		});
+	});
+
+	it('notes a case-only difference from an alternative', () => {
+		expect(markTyped(mannschaft, 'das team')).toEqual({
+			outcome: 'accepted-with-note',
+			rules: ['case'],
+			expected: 'das Team'
+		});
+	});
+});

@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { ARTICLE_PREFIX, bareForm } from '#lib/content/bare-form.ts';
 import { LEVELS } from '#lib/levels.ts';
 
 export const LevelSchema = z.enum(LEVELS);
@@ -8,14 +9,6 @@ export const GAP_MARKER = '___';
 const id = z
 	.string()
 	.regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'an id is lowercase words joined by hyphens');
-
-const ARTICLE_PREFIX = /^(der|die|das)(\s+|$)/;
-
-/** An answer without its leading article (only words with an article carry one), trimmed and NFC. */
-export function bareForm(answer: string, hasArticle: boolean): string {
-	const text = answer.trim().normalize('NFC');
-	return hasArticle ? text.replace(ARTICLE_PREFIX, '') : text;
-}
 
 export const WordSchema = z
 	.strictObject({
