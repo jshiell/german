@@ -44,5 +44,6 @@ Each cycle runs `npm test`, `npm run check`, `npm run lint` and `npm run verify`
 
 ## Deviations
 
-- Cycle 1: `cardDetails` tests also cover a noun without a plural (three unit tests, as planned). No deviation.
+- Cycle 1: three unit tests, not four: the planned "example passed through" case is covered by the whole-object `toEqual` in each of the three.
 - Cycle 4 passed without a CSS change, as the plan expected; it is a guard. The full gate ends at 190 e2e and 356 unit tests.
+- The new e2e tests (cycles 2 and 3) and the 320px overflow tests were each rerun 10 times (`--repeat-each=10`) and passed.
