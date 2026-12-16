@@ -424,6 +424,34 @@ describe('word files', () => {
 		expect(errors).toEqual([]);
 	});
 
+	describe('alternative answers', () => {
+		const team = {
+			...food.words[0],
+			id: 'mannschaft',
+			lemma: 'Mannschaft',
+			article: 'die',
+			gloss: 'team'
+		};
+
+		function errorsFor(alternatives: string[]) {
+			const word = { ...team, alternatives };
+			return validateContent([{ path: 'a1/words/food.json', data: { ...food, words: [word] } }])
+				.errors;
+		}
+
+		it.each([
+			['an empty alternative', ['']],
+			['a blank alternative', ['das ']],
+			['two alternatives equal without the article', ['das Team', 'der Team']],
+			['an alternative equal to the lemma', ['die Mannschaft']]
+		])('rejects %s', (_name, alternatives) => {
+			const errors = errorsFor(alternatives);
+
+			expect(errors).toHaveLength(1);
+			expect(errors[0]).toMatchObject({ path: expect.stringMatching(/^words\.0\.alternatives/) });
+		});
+	});
+
 	it('rejects a noun without an article', () => {
 		const noun = { ...food.words[0], article: undefined };
 

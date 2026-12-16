@@ -9,6 +9,14 @@ const id = z
 	.string()
 	.regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'an id is lowercase words joined by hyphens');
 
+const ARTICLE_PREFIX = /^(der|die|das)(\s+|$)/;
+
+/** An answer without its leading article (only words with an article carry one), trimmed and NFC. */
+export function bareForm(answer: string, hasArticle: boolean): string {
+	const text = answer.trim().normalize('NFC');
+	return hasArticle ? text.replace(ARTICLE_PREFIX, '') : text;
+}
+
 export const WordSchema = z
 	.strictObject({
 		id,
@@ -24,6 +32,21 @@ export const WordSchema = z
 	.refine((word) => word.pos !== 'noun' || word.article !== undefined, {
 		path: ['article'],
 		message: 'a noun needs an article'
+	})
+	.superRefine((word, ctx) => {
+		const hasArticle = word.article !== undefined;
+		const seen = new Set([bareForm(word.lemma, false)]);
+		word.alternatives?.forEach((alternative, i) => {
+			const bare = bareForm(alternative, hasArticle);
+			const problem =
+				bare === ''
+					? 'an alternative may not be empty'
+					: seen.has(bare)
+						? 'an alternative repeats the lemma or another alternative'
+						: undefined;
+			seen.add(bare);
+			if (problem) ctx.addIssue({ code: 'custom', path: ['alternatives', i], message: problem });
+		});
 	});
 
 export const WordFileSchema = z
