@@ -1,0 +1,86 @@
+{
+	"level": "A2",
+	"topic": "adverbs",
+	"words": [
+		{
+			"id": "vielleicht",
+			"lemma": "vielleicht",
+			"pos": "other",
+			"gloss": "perhaps",
+			"example": { "de": "Vielleicht komme ich später.", "en": "Perhaps I will come later." },
+			"reviewed": false
+		},
+		{
+			"id": "wirklich",
+			"lemma": "wirklich",
+			"pos": "other",
+			"gloss": "really",
+			"example": { "de": "Das ist wirklich gut.", "en": "That is really good." },
+			"reviewed": false
+		},
+		{
+			"id": "leider",
+			"lemma": "leider",
+			"pos": "other",
+			"gloss": "unfortunately",
+			"example": { "de": "Leider habe ich keine Zeit.", "en": "Unfortunately I have no time." },
+			"reviewed": false
+		},
+		{
+			"id": "schon",
+			"lemma": "schon",
+			"pos": "other",
+			"gloss": "already",
+			"example": { "de": "Er ist schon da.", "en": "He is already here." },
+			"reviewed": false
+		},
+		{
+			"id": "noch",
+			"lemma": "noch",
+			"pos": "other",
+			"gloss": "still / yet",
+			"example": { "de": "Ich habe noch Hunger.", "en": "I am still hungry." },
+			"reviewed": false
+		},
+		{
+			"id": "bald",
+			"lemma": "bald",
+			"pos": "other",
+			"gloss": "soon",
+			"example": { "de": "Ich komme bald.", "en": "I am coming soon." },
+			"reviewed": false
+		},
+		{
+			"id": "wieder",
+			"lemma": "wieder",
+			"pos": "other",
+			"gloss": "again",
+			"example": { "de": "Ich sehe ihn morgen wieder.", "en": "I will see him again tomorrow." },
+			"reviewed": false
+		},
+		{
+			"id": "ziemlich",
+			"lemma": "ziemlich",
+			"pos": "other",
+			"gloss": "quite / fairly",
+			"example": { "de": "Das Wetter ist ziemlich kalt.", "en": "The weather is quite cold." },
+			"reviewed": false
+		},
+		{
+			"id": "zusammen",
+			"lemma": "zusammen",
+			"pos": "other",
+			"gloss": "together",
+			"example": { "de": "Wir lernen zusammen.", "en": "We study together." },
+			"reviewed": false
+		},
+		{
+			"id": "allein",
+			"lemma": "allein",
+			"pos": "other",
+			"gloss": "alone",
+			"example": { "de": "Sie wohnt allein.", "en": "She lives alone." },
+			"reviewed": false
+		}
+	]
+}
