@@ -1,0 +1,51 @@
+{
+	"id": "dass-clauses",
+	"level": "A2",
+	"title": "Clauses with dass",
+	"explanation": "Dass means that. It introduces what someone says, thinks or knows, and it sends the verb to the end: Ich weiß, dass du Hunger hast. Er sagt, dass er müde ist. Do not confuse dass with das (the, that), which has one s.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "dass-clauses-weiss",
+			"type": "choice",
+			"sentence": "Ich weiß, ___ du Hunger hast. (that)",
+			"translation": "I know that you are hungry.",
+			"accepted": ["dass"],
+			"distractors": ["das", "weil", "wenn"],
+			"reviewed": false
+		},
+		{
+			"id": "dass-clauses-sagt",
+			"type": "choice",
+			"sentence": "Er sagt, ___ er müde ist. (that)",
+			"translation": "He says that he is tired.",
+			"accepted": ["dass"],
+			"distractors": ["das", "denn", "dann"],
+			"reviewed": false
+		},
+		{
+			"id": "dass-clauses-glauben",
+			"type": "typed",
+			"sentence": "Ich glaube, dass er heute ___. (kommen)",
+			"translation": "I think he is coming today.",
+			"accepted": ["kommt"],
+			"reviewed": false
+		},
+		{
+			"id": "dass-clauses-koennen",
+			"type": "typed",
+			"sentence": "Sie sagt, dass sie nicht schwimmen ___. (können)",
+			"translation": "She says that she cannot swim.",
+			"accepted": ["kann"],
+			"reviewed": false
+		},
+		{
+			"id": "dass-clauses-aufstehen",
+			"type": "typed",
+			"sentence": "Ich weiß, dass er heute früh ___. (aufstehen)",
+			"translation": "I know that he is getting up early today.",
+			"accepted": ["aufsteht"],
+			"reviewed": false
+		}
+	]
+}
