@@ -1,0 +1,61 @@
+{
+	"level": "A2",
+	"topic": "family",
+	"words": [
+		{
+			"id": "geschwister",
+			"lemma": "Geschwister",
+			"pos": "other",
+			"article": "die",
+			"gloss": "siblings",
+			"example": { "de": "Ich habe zwei Geschwister.", "en": "I have two siblings." },
+			"reviewed": false
+		},
+		{
+			"id": "onkel",
+			"lemma": "Onkel",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Onkel",
+			"gloss": "uncle",
+			"example": { "de": "Mein Onkel wohnt in Köln.", "en": "My uncle lives in Cologne." },
+			"reviewed": false
+		},
+		{
+			"id": "tante",
+			"lemma": "Tante",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Tanten",
+			"gloss": "aunt",
+			"example": {
+				"de": "Meine Tante kommt am Sonntag zu Besuch.",
+				"en": "My aunt is coming to visit on Sunday."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "oma",
+			"lemma": "Oma",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Omas",
+			"gloss": "grandma",
+			"example": { "de": "Meine Oma backt gern Kuchen.", "en": "My grandma likes baking cake." },
+			"reviewed": false
+		},
+		{
+			"id": "opa",
+			"lemma": "Opa",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Opas",
+			"gloss": "grandpa",
+			"example": {
+				"de": "Mein Opa liest jeden Tag die Zeitung.",
+				"en": "My grandpa reads the newspaper every day."
+			},
+			"reviewed": false
+		}
+	]
+}
