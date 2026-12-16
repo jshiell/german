@@ -1,0 +1,57 @@
+{
+	"level": "A2",
+	"topic": "verbs-dative",
+	"words": [
+		{
+			"id": "gefallen",
+			"lemma": "gefallen",
+			"pos": "verb",
+			"gloss": "to please (I like it)",
+			"example": { "de": "Das Hotel hat mir gut gefallen.", "en": "I liked the hotel a lot." },
+			"reviewed": false
+		},
+		{
+			"id": "gehoeren",
+			"lemma": "gehören",
+			"pos": "verb",
+			"gloss": "to belong to",
+			"example": { "de": "Gehört die Tasche dir?", "en": "Does the bag belong to you?" },
+			"reviewed": false
+		},
+		{
+			"id": "danken",
+			"lemma": "danken",
+			"pos": "verb",
+			"gloss": "to thank",
+			"example": { "de": "Ich danke Ihnen für Ihre Hilfe.", "en": "I thank you for your help." },
+			"reviewed": false
+		},
+		{
+			"id": "schmecken",
+			"lemma": "schmecken",
+			"pos": "verb",
+			"gloss": "to taste (good)",
+			"example": {
+				"de": "Die Suppe schmeckt mir nicht.",
+				"en": "I do not like the taste of the soup."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "passen",
+			"lemma": "passen",
+			"pos": "verb",
+			"gloss": "to fit / suit",
+			"example": { "de": "Die Jacke passt mir nicht.", "en": "The jacket does not fit me." },
+			"reviewed": false
+		},
+		{
+			"id": "wehtun",
+			"lemma": "wehtun",
+			"pos": "verb",
+			"gloss": "to hurt (be painful)",
+			"example": { "de": "Mir tut der Kopf weh.", "en": "My head hurts." },
+			"reviewed": false
+		}
+	]
+}
