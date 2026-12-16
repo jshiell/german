@@ -242,6 +242,19 @@ test('a typed answer that differs only in case is accepted with a note and grade
 	await expect(page.getByTestId('grade-counts')).toContainText('Again 0, Hard 0, Good 1, Easy 6');
 });
 
+test('typed feedback shows the example and plural outside the status region', async ({ page }) => {
+	await reachEnglishCards(page);
+	await page.getByRole('checkbox', { name: 'Typed' }).check();
+	await page.getByLabel('Answer').fill('Brot');
+	await page.getByRole('button', { name: 'Check' }).click();
+
+	await expect(page.getByTestId('example-de')).toHaveText('Ich esse Brot.');
+	await expect(page.getByTestId('example-en')).toHaveText('I eat bread.');
+	await expect(page.getByTestId('plural')).toHaveText('Plural: die Brote');
+	await expect(page.getByRole('status').getByTestId('details')).toHaveCount(0);
+	await expect(page.getByRole('button', { name: 'Next' })).toBeFocused();
+});
+
 test('a wrong typed answer shows the expected form and repeats the card', async ({ page }) => {
 	await reachEnglishCards(page);
 	await page.getByRole('checkbox', { name: 'Typed' }).check();

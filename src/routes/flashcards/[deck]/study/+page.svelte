@@ -182,6 +182,7 @@
 		{/if}
 	</div>
 	{#if feedback}
+		{@render details(card)}
 		<button type="button" use:focusOnMount onclick={() => feedback && advance(feedback.next)}>
 			Next
 		</button>
