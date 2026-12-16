@@ -93,6 +93,52 @@
 			"gloss": "egg",
 			"example": { "de": "Ich esse ein Ei.", "en": "I eat an egg." },
 			"reviewed": true
+		},
+		{
+			"id": "fleisch",
+			"lemma": "Fleisch",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "meat",
+			"example": { "de": "Ich esse kein Fleisch.", "en": "I do not eat meat." },
+			"reviewed": false
+		},
+		{
+			"id": "gemuese",
+			"lemma": "Gemüse",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "vegetables",
+			"example": { "de": "Das Gemüse ist frisch.", "en": "The vegetables are fresh." },
+			"reviewed": false
+		},
+		{
+			"id": "obst",
+			"lemma": "Obst",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "fruit",
+			"example": { "de": "Das Obst ist gesund.", "en": "Fruit is healthy." },
+			"reviewed": false
+		},
+		{
+			"id": "kartoffel",
+			"lemma": "Kartoffel",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Kartoffeln",
+			"gloss": "potato",
+			"example": { "de": "Die Kartoffel ist rund.", "en": "The potato is round." },
+			"reviewed": false
+		},
+		{
+			"id": "reis",
+			"lemma": "Reis",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "rice",
+			"example": { "de": "Ich esse gern Reis.", "en": "I like eating rice." },
+			"reviewed": false
 		}
 	]
 }
