@@ -1,0 +1,112 @@
+{
+	"level": "A2",
+	"topic": "office",
+	"words": [
+		{
+			"id": "buero",
+			"lemma": "Büro",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Büros",
+			"gloss": "office",
+			"example": {
+				"de": "Das Büro ist im dritten Stock.",
+				"en": "The office is on the third floor."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "termin",
+			"lemma": "Termin",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Termine",
+			"gloss": "appointment",
+			"example": { "de": "Ich habe morgen einen Termin.", "en": "I have an appointment tomorrow." },
+			"reviewed": false
+		},
+		{
+			"id": "besprechung",
+			"lemma": "Besprechung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Besprechungen",
+			"gloss": "meeting",
+			"example": {
+				"de": "Die Besprechung beginnt um zehn Uhr.",
+				"en": "The meeting starts at ten o'clock."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "vertrag",
+			"lemma": "Vertrag",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Verträge",
+			"gloss": "contract",
+			"example": { "de": "Der Vertrag ist fertig.", "en": "The contract is ready." },
+			"reviewed": false
+		},
+		{
+			"id": "bewerbung",
+			"lemma": "Bewerbung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Bewerbungen",
+			"gloss": "job application",
+			"example": { "de": "Ich schreibe eine Bewerbung.", "en": "I am writing a job application." },
+			"reviewed": false
+		},
+		{
+			"id": "lebenslauf",
+			"lemma": "Lebenslauf",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Lebensläufe",
+			"gloss": "CV",
+			"example": { "de": "Mein Lebenslauf ist kurz.", "en": "My CV is short." },
+			"reviewed": false
+		},
+		{
+			"id": "gehalt",
+			"lemma": "Gehalt",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Gehälter",
+			"gloss": "salary",
+			"example": { "de": "Das Gehalt ist gut.", "en": "The salary is good." },
+			"reviewed": false
+		},
+		{
+			"id": "firma",
+			"lemma": "Firma",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Firmen",
+			"gloss": "company",
+			"example": { "de": "Die Firma ist in München.", "en": "The company is in Munich." },
+			"reviewed": false
+		},
+		{
+			"id": "kunde",
+			"lemma": "Kunde",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Kunden",
+			"gloss": "customer",
+			"example": { "de": "Der Kunde wartet.", "en": "The customer is waiting." },
+			"reviewed": false
+		},
+		{
+			"id": "aufgabe",
+			"lemma": "Aufgabe",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Aufgaben",
+			"gloss": "task",
+			"example": { "de": "Die Aufgabe ist schwer.", "en": "The task is difficult." },
+			"reviewed": false
+		}
+	]
+}
