@@ -1,0 +1,105 @@
+{
+	"level": "A2",
+	"topic": "household",
+	"words": [
+		{
+			"id": "schluessel",
+			"lemma": "Schlüssel",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Schlüssel",
+			"gloss": "key",
+			"example": { "de": "Wo ist mein Schlüssel?", "en": "Where is my key?" },
+			"reviewed": false
+		},
+		{
+			"id": "spiegel",
+			"lemma": "Spiegel",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Spiegel",
+			"gloss": "mirror",
+			"example": { "de": "Der Spiegel hängt im Bad.", "en": "The mirror hangs in the bathroom." },
+			"reviewed": false
+		},
+		{
+			"id": "waschmaschine",
+			"lemma": "Waschmaschine",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Waschmaschinen",
+			"gloss": "washing machine",
+			"example": { "de": "Die Waschmaschine ist kaputt.", "en": "The washing machine is broken." },
+			"reviewed": false
+		},
+		{
+			"id": "fernseher",
+			"lemma": "Fernseher",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Fernseher",
+			"gloss": "television",
+			"example": { "de": "Der Fernseher ist neu.", "en": "The television is new." },
+			"reviewed": false
+		},
+		{
+			"id": "vorhang",
+			"lemma": "Vorhang",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Vorhänge",
+			"gloss": "curtain",
+			"example": { "de": "Der Vorhang ist grün.", "en": "The curtain is green." },
+			"reviewed": false
+		},
+		{
+			"id": "handtuch",
+			"lemma": "Handtuch",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Handtücher",
+			"gloss": "towel",
+			"example": { "de": "Das Handtuch ist nass.", "en": "The towel is wet." },
+			"reviewed": false
+		},
+		{
+			"id": "seife",
+			"lemma": "Seife",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Seifen",
+			"gloss": "soap",
+			"example": { "de": "Ich brauche Seife.", "en": "I need soap." },
+			"reviewed": false
+		},
+		{
+			"id": "dusche",
+			"lemma": "Dusche",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Duschen",
+			"gloss": "shower",
+			"example": { "de": "Die Dusche ist im Bad.", "en": "The shower is in the bathroom." },
+			"reviewed": false
+		},
+		{
+			"id": "muell",
+			"lemma": "Müll",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "rubbish",
+			"example": { "de": "Ich bringe den Müll raus.", "en": "I am taking the rubbish out." },
+			"reviewed": false
+		},
+		{
+			"id": "wand",
+			"lemma": "Wand",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Wände",
+			"gloss": "wall",
+			"example": { "de": "Die Wand ist weiß.", "en": "The wall is white." },
+			"reviewed": false
+		}
+	]
+}
