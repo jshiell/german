@@ -1,0 +1,113 @@
+{
+	"level": "A2",
+	"topic": "railway",
+	"words": [
+		{
+			"id": "gleis",
+			"lemma": "Gleis",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Gleise",
+			"gloss": "track",
+			"example": {
+				"de": "Der Zug fährt auf Gleis fünf.",
+				"en": "The train leaves from track five."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "fahrkarte",
+			"lemma": "Fahrkarte",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Fahrkarten",
+			"gloss": "ticket",
+			"example": { "de": "Ich kaufe eine Fahrkarte.", "en": "I am buying a ticket." },
+			"reviewed": false
+		},
+		{
+			"id": "fahrplan",
+			"lemma": "Fahrplan",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Fahrpläne",
+			"gloss": "timetable",
+			"example": {
+				"de": "Der Fahrplan hängt am Bahnhof.",
+				"en": "The timetable hangs at the station."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "abfahrt",
+			"lemma": "Abfahrt",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Abfahrten",
+			"gloss": "departure",
+			"example": {
+				"de": "Die Abfahrt ist um neun Uhr.",
+				"en": "The departure is at nine o'clock."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ankunft",
+			"lemma": "Ankunft",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Ankünfte",
+			"gloss": "arrival",
+			"example": { "de": "Die Ankunft ist um zehn Uhr.", "en": "The arrival is at ten o'clock." },
+			"reviewed": false
+		},
+		{
+			"id": "verspaetung",
+			"lemma": "Verspätung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Verspätungen",
+			"gloss": "delay",
+			"example": { "de": "Der Zug hat Verspätung.", "en": "The train is delayed." },
+			"reviewed": false
+		},
+		{
+			"id": "bahnsteig",
+			"lemma": "Bahnsteig",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Bahnsteige",
+			"gloss": "platform",
+			"example": { "de": "Der Bahnsteig ist voll.", "en": "The platform is crowded." },
+			"reviewed": false
+		},
+		{
+			"id": "anschluss",
+			"lemma": "Anschluss",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Anschlüsse",
+			"gloss": "connection",
+			"example": { "de": "Ich habe den Anschluss verpasst.", "en": "I missed the connection." },
+			"reviewed": false
+		},
+		{
+			"id": "abteil",
+			"lemma": "Abteil",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Abteile",
+			"gloss": "compartment",
+			"example": { "de": "Das Abteil ist leer.", "en": "The compartment is empty." },
+			"reviewed": false
+		},
+		{
+			"id": "umsteigen",
+			"lemma": "umsteigen",
+			"pos": "verb",
+			"gloss": "to change (trains)",
+			"example": { "de": "Ich steige in Köln um.", "en": "I change trains in Cologne." },
+			"reviewed": false
+		}
+	]
+}
