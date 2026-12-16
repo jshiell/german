@@ -1,0 +1,109 @@
+{
+	"level": "A2",
+	"topic": "kitchen",
+	"words": [
+		{
+			"id": "loeffel",
+			"lemma": "Löffel",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Löffel",
+			"gloss": "spoon",
+			"example": { "de": "Ich brauche einen Löffel.", "en": "I need a spoon." },
+			"reviewed": false
+		},
+		{
+			"id": "gabel",
+			"lemma": "Gabel",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Gabeln",
+			"gloss": "fork",
+			"example": { "de": "Die Gabel liegt auf dem Tisch.", "en": "The fork is on the table." },
+			"reviewed": false
+		},
+		{
+			"id": "messer",
+			"lemma": "Messer",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Messer",
+			"gloss": "knife",
+			"example": { "de": "Das Messer ist scharf.", "en": "The knife is sharp." },
+			"reviewed": false
+		},
+		{
+			"id": "topf",
+			"lemma": "Topf",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Töpfe",
+			"gloss": "pot",
+			"example": { "de": "Der Topf ist heiß.", "en": "The pot is hot." },
+			"reviewed": false
+		},
+		{
+			"id": "pfanne",
+			"lemma": "Pfanne",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Pfannen",
+			"gloss": "frying pan",
+			"example": { "de": "Die Pfanne ist neu.", "en": "The frying pan is new." },
+			"reviewed": false
+		},
+		{
+			"id": "herd",
+			"lemma": "Herd",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Herde",
+			"gloss": "cooker",
+			"example": { "de": "Der Herd ist an.", "en": "The cooker is on." },
+			"reviewed": false
+		},
+		{
+			"id": "kuehlschrank",
+			"lemma": "Kühlschrank",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Kühlschränke",
+			"gloss": "fridge",
+			"example": { "de": "Die Milch ist im Kühlschrank.", "en": "The milk is in the fridge." },
+			"reviewed": false
+		},
+		{
+			"id": "tasse",
+			"lemma": "Tasse",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Tassen",
+			"gloss": "cup",
+			"example": { "de": "Ich trinke eine Tasse Tee.", "en": "I drink a cup of tea." },
+			"reviewed": false
+		},
+		{
+			"id": "kochbuch",
+			"lemma": "Kochbuch",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Kochbücher",
+			"gloss": "cookbook",
+			"example": {
+				"de": "Das Kochbuch ist von meiner Oma.",
+				"en": "The cookbook is from my grandma."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ofen",
+			"lemma": "Ofen",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Öfen",
+			"gloss": "oven",
+			"example": { "de": "Der Kuchen ist im Ofen.", "en": "The cake is in the oven." },
+			"reviewed": false
+		}
+	]
+}
