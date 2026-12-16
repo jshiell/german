@@ -1,0 +1,51 @@
+{
+	"id": "prepositions-direction",
+	"level": "A2",
+	"title": "Where to and where",
+	"explanation": "After in, an and auf, the case depends on the question. Wohin? (movement to a place) takes the accusative: Ich lege das Buch auf den Tisch. Wo? (position) takes the dative: Das Buch liegt auf dem Tisch. Only der changes: den (accusative) against dem (dative); die stays die in the accusative and becomes der in the dative. In das is often ins: Wir gehen ins Kino.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "prepositions-direction-legen",
+			"type": "typed",
+			"sentence": "Ich lege das Buch auf ___ Tisch. (the)",
+			"translation": "I put the book on the table.",
+			"accepted": ["den"],
+			"reviewed": false
+		},
+		{
+			"id": "prepositions-direction-haengen",
+			"type": "choice",
+			"sentence": "Er hängt das Bild an ___ Wand. (the)",
+			"translation": "He hangs the picture on the wall.",
+			"accepted": ["die"],
+			"distractors": ["der", "dem", "den"],
+			"reviewed": false
+		},
+		{
+			"id": "prepositions-direction-liegen",
+			"type": "typed",
+			"sentence": "Das Buch liegt auf ___ Tisch. (the)",
+			"translation": "The book is lying on the table.",
+			"accepted": ["dem"],
+			"reviewed": false
+		},
+		{
+			"id": "prepositions-direction-kino",
+			"type": "choice",
+			"sentence": "Wir gehen heute ___ Kino. (in + das)",
+			"translation": "We are going to the cinema today.",
+			"accepted": ["ins"],
+			"distractors": ["im", "in", "ans"],
+			"reviewed": false
+		},
+		{
+			"id": "prepositions-direction-wand",
+			"type": "typed",
+			"sentence": "Das Bild hängt an ___ Wand. (the)",
+			"translation": "The picture hangs on the wall.",
+			"accepted": ["der"],
+			"reviewed": false
+		}
+	]
+}
