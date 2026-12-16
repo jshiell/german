@@ -1,0 +1,85 @@
+{
+	"level": "A2",
+	"topic": "food",
+	"words": [
+		{
+			"id": "broetchen",
+			"lemma": "Brötchen",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Brötchen",
+			"gloss": "bread roll",
+			"example": {
+				"de": "Zum Frühstück esse ich zwei Brötchen.",
+				"en": "For breakfast I eat two bread rolls."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "butter",
+			"lemma": "Butter",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "butter",
+			"example": { "de": "Die Butter ist im Kühlschrank.", "en": "The butter is in the fridge." },
+			"reviewed": false
+		},
+		{
+			"id": "salat",
+			"lemma": "Salat",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Salate",
+			"gloss": "salad",
+			"example": {
+				"de": "Zum Essen gibt es einen Salat.",
+				"en": "There is a salad with the meal."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "tomate",
+			"lemma": "Tomate",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Tomaten",
+			"gloss": "tomato",
+			"example": { "de": "Ich brauche drei Tomaten.", "en": "I need three tomatoes." },
+			"reviewed": false
+		},
+		{
+			"id": "haehnchen",
+			"lemma": "Hähnchen",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Hähnchen",
+			"gloss": "chicken",
+			"example": {
+				"de": "Heute Abend gibt es Hähnchen mit Reis.",
+				"en": "Tonight there is chicken with rice."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zucker",
+			"lemma": "Zucker",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "sugar",
+			"example": {
+				"de": "Ich trinke den Kaffee ohne Zucker.",
+				"en": "I drink my coffee without sugar."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "salz",
+			"lemma": "Salz",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "salt",
+			"example": { "de": "Die Suppe braucht noch Salz.", "en": "The soup still needs salt." },
+			"reviewed": false
+		}
+	]
+}
