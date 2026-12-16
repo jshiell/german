@@ -1,0 +1,94 @@
+{
+	"level": "A2",
+	"topic": "appearance",
+	"words": [
+		{
+			"id": "huebsch",
+			"lemma": "hübsch",
+			"pos": "adjective",
+			"gloss": "pretty",
+			"example": { "de": "Das Kleid ist hübsch.", "en": "The dress is pretty." },
+			"reviewed": false
+		},
+		{
+			"id": "haesslich",
+			"lemma": "hässlich",
+			"pos": "adjective",
+			"gloss": "ugly",
+			"example": { "de": "Der Teppich ist hässlich.", "en": "The carpet is ugly." },
+			"reviewed": false
+		},
+		{
+			"id": "duenn",
+			"lemma": "dünn",
+			"pos": "adjective",
+			"gloss": "thin",
+			"example": { "de": "Das Buch ist dünn.", "en": "The book is thin." },
+			"reviewed": false
+		},
+		{
+			"id": "dick",
+			"lemma": "dick",
+			"pos": "adjective",
+			"gloss": "thick / fat",
+			"example": { "de": "Das Buch ist sehr dick.", "en": "The book is very thick." },
+			"reviewed": false
+		},
+		{
+			"id": "schlank",
+			"lemma": "schlank",
+			"pos": "adjective",
+			"gloss": "slim",
+			"example": { "de": "Er ist groß und schlank.", "en": "He is tall and slim." },
+			"reviewed": false
+		},
+		{
+			"id": "blond",
+			"lemma": "blond",
+			"pos": "adjective",
+			"gloss": "blond",
+			"example": { "de": "Sie hat blonde Haare.", "en": "She has blond hair." },
+			"reviewed": false
+		},
+		{
+			"id": "bart",
+			"lemma": "Bart",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Bärte",
+			"gloss": "beard",
+			"example": { "de": "Er hat einen Bart.", "en": "He has a beard." },
+			"reviewed": false
+		},
+		{
+			"id": "brille",
+			"lemma": "Brille",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Brillen",
+			"gloss": "glasses",
+			"example": { "de": "Ich brauche eine neue Brille.", "en": "I need new glasses." },
+			"reviewed": false
+		},
+		{
+			"id": "glatze",
+			"lemma": "Glatze",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Glatzen",
+			"gloss": "bald head",
+			"example": { "de": "Mein Onkel hat eine Glatze.", "en": "My uncle has a bald head." },
+			"reviewed": false
+		},
+		{
+			"id": "locke",
+			"lemma": "Locke",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Locken",
+			"gloss": "curl",
+			"example": { "de": "Sie hat schöne Locken.", "en": "She has beautiful curls." },
+			"reviewed": false
+		}
+	]
+}
