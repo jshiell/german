@@ -61,3 +61,7 @@ Files are under `content/` unless noted.
 None change. `seed.test.ts` (every deck listed in the order), `virtual-content.test.ts`, `cli.test.ts` and `validate-content` must stay green at every commit; no test pins German text or word counts (grep of `src`, `e2e` and `scripts` in plans 17 and 18, re-checked for the new ids).
 
 ## Deviations
+- The three batches were signed off together ("Reviewed, continue", no corrections), so each got one flip commit: A `53f624c`, B `7340b3f`, C `c9acebf`.
+- Cycle 5 `jobs` also renamed the 10 masculine glosses to "(male)" and reset them to unreviewed, as decision 4 says; the flip commit for batch B covers them.
+- New examples for the rewritten verbs use ich, du, er or sie; `ankommen` uses "Der Zug" (third person, not a pronoun).
+- Final results: `npm run verify` passes (190 e2e, 356 unit). `content-report`: A1 368/368 words, 76/76 items reviewed, 15 points, released. `npm run build` on the real `content/` succeeds. The manual browser smoke test (`npx sirv build --single 200.html`) is the user's to do; I did not run it.
