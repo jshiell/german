@@ -1,0 +1,151 @@
+{
+	"level": "A2",
+	"topic": "small-words",
+	"words": [
+		{
+			"id": "trotzdem",
+			"lemma": "trotzdem",
+			"pos": "adverb",
+			"gloss": "nevertheless",
+			"example": {
+				"de": "Es regnet, aber wir gehen trotzdem spazieren.",
+				"en": "It is raining, but we are going for a walk anyway."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ob",
+			"lemma": "ob",
+			"pos": "other",
+			"gloss": "whether (verb last)",
+			"example": {
+				"de": "Ich weiß nicht, ob er kommt.",
+				"en": "I do not know whether he is coming."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "als",
+			"lemma": "als",
+			"pos": "other",
+			"gloss": "than / when (once, past)",
+			"example": { "de": "Er ist größer als ich.", "en": "He is taller than me." },
+			"reviewed": false
+		},
+		{
+			"id": "bis",
+			"lemma": "bis",
+			"pos": "other",
+			"gloss": "until",
+			"example": { "de": "Ich warte bis acht Uhr.", "en": "I will wait until eight o'clock." },
+			"reviewed": false
+		},
+		{
+			"id": "etwas",
+			"lemma": "etwas",
+			"pos": "other",
+			"gloss": "something",
+			"example": { "de": "Möchten Sie etwas trinken?", "en": "Would you like something to drink?" },
+			"reviewed": false
+		},
+		{
+			"id": "nichts",
+			"lemma": "nichts",
+			"pos": "other",
+			"gloss": "nothing",
+			"example": { "de": "Ich habe heute nichts gegessen.", "en": "I have eaten nothing today." },
+			"reviewed": false
+		},
+		{
+			"id": "jemand",
+			"lemma": "jemand",
+			"pos": "other",
+			"gloss": "someone",
+			"example": { "de": "Hat jemand meinen Schlüssel gesehen?", "en": "Has someone seen my key?" },
+			"reviewed": false
+		},
+		{
+			"id": "niemand",
+			"lemma": "niemand",
+			"pos": "other",
+			"gloss": "nobody",
+			"example": { "de": "Niemand hat die Tür geöffnet.", "en": "Nobody opened the door." },
+			"reviewed": false
+		},
+		{
+			"id": "mehr",
+			"lemma": "mehr",
+			"pos": "adverb",
+			"gloss": "more",
+			"example": { "de": "Ich habe nicht mehr viel Zeit.", "en": "I do not have much time left." },
+			"reviewed": false
+		},
+		{
+			"id": "genug",
+			"lemma": "genug",
+			"pos": "adverb",
+			"gloss": "enough",
+			"example": {
+				"de": "Wir haben genug Brot für alle.",
+				"en": "We have enough bread for everyone."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gleich",
+			"lemma": "gleich",
+			"pos": "adverb",
+			"gloss": "in a moment",
+			"example": { "de": "Ich komme gleich.", "en": "I am coming in a moment." },
+			"reviewed": false
+		},
+		{
+			"id": "gerade",
+			"lemma": "gerade",
+			"pos": "adverb",
+			"gloss": "just now",
+			"example": { "de": "Er telefoniert gerade.", "en": "He is on the phone just now." },
+			"reviewed": false
+		},
+		{
+			"id": "endlich",
+			"lemma": "endlich",
+			"pos": "adverb",
+			"gloss": "at last",
+			"example": { "de": "Endlich ist das Wochenende da.", "en": "At last the weekend is here." },
+			"reviewed": false
+		},
+		{
+			"id": "hier",
+			"lemma": "hier",
+			"pos": "adverb",
+			"gloss": "here",
+			"example": { "de": "Ist hier noch ein Platz frei?", "en": "Is there a seat free here?" },
+			"reviewed": false
+		},
+		{
+			"id": "dort",
+			"lemma": "dort",
+			"pos": "adverb",
+			"gloss": "there",
+			"example": { "de": "Dort drüben ist die Haltestelle.", "en": "The stop is over there." },
+			"reviewed": false
+		},
+		{
+			"id": "oben",
+			"lemma": "oben",
+			"pos": "adverb",
+			"gloss": "up / above",
+			"example": { "de": "Die Küche ist oben.", "en": "The kitchen is upstairs." },
+			"reviewed": false
+		},
+		{
+			"id": "unten",
+			"lemma": "unten",
+			"pos": "adverb",
+			"gloss": "down / below",
+			"example": { "de": "Unten wartet ein Taxi.", "en": "A taxi is waiting downstairs." },
+			"reviewed": false
+		}
+	]
+}

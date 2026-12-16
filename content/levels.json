@@ -91,7 +91,8 @@
 				"verbs-dative",
 				"positions",
 				"modals",
-				"two-way"
+				"two-way",
+				"small-words"
 			],
 			"points": [
 				"perfekt-haben",
