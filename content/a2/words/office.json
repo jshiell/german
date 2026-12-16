@@ -32,6 +32,7 @@
 			"article": "die",
 			"plural": "Besprechungen",
 			"gloss": "meeting",
+			"alternatives": ["das Meeting"],
 			"example": {
 				"de": "Die Besprechung beginnt um zehn Uhr.",
 				"en": "The meeting starts at ten o'clock."

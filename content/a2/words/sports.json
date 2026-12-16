@@ -9,6 +9,7 @@
 			"article": "die",
 			"plural": "Mannschaften",
 			"gloss": "team",
+			"alternatives": ["das Team"],
 			"example": { "de": "Die Mannschaft spielt gut.", "en": "The team plays well." },
 			"reviewed": false
 		},

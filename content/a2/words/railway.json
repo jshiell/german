@@ -22,6 +22,7 @@
 			"article": "die",
 			"plural": "Fahrkarten",
 			"gloss": "ticket",
+			"alternatives": ["das Ticket"],
 			"example": { "de": "Ich kaufe eine Fahrkarte.", "en": "I am buying a ticket." },
 			"reviewed": false
 		},

@@ -79,6 +79,7 @@
 			"lemma": "klug",
 			"pos": "adjective",
 			"gloss": "clever",
+			"alternatives": ["schlau", "intelligent"],
 			"example": { "de": "Das Mädchen ist klug.", "en": "The girl is clever." },
 			"reviewed": false
 		}

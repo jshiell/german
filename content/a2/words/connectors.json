@@ -45,6 +45,7 @@
 			"lemma": "deshalb",
 			"pos": "other",
 			"gloss": "therefore",
+			"alternatives": ["deswegen", "darum"],
 			"example": {
 				"de": "Ich bin krank, deshalb bleibe ich im Bett.",
 				"en": "I am ill, so I am staying in bed."
