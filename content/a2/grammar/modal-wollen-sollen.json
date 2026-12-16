@@ -2,7 +2,7 @@
 	"id": "modal-wollen-sollen",
 	"level": "A2",
 	"title": "wollen and sollen",
-	"explanation": "Wollen means want to; sollen means should, be supposed to. Wollen: ich will, du willst, er will, wir wollen. Sollen: ich soll, du sollst, er soll, wir sollen. As with the other modals, the second verb is an infinitive at the end: Ich will ein Eis essen. Du sollst mehr Wasser trinken.",
+	"explanation": "Wollen means want to; sollen means should, be supposed to. Wollen: ich will, du willst, er will, wir wollen, ihr wollt, sie/Sie wollen. Sollen: ich soll, du sollst, er soll, wir sollen, ihr sollt, sie/Sie sollen. As with the other modals, the second verb is an infinitive at the end: Ich will ein Buch lesen. Du sollst nicht so viel arbeiten. Ich will is blunt; in a request ich möchte is the usual form.",
 	"reviewed": false,
 	"items": [
 		{
@@ -24,8 +24,8 @@
 		{
 			"id": "modal-wollen-sollen-soll",
 			"type": "choice",
-			"sentence": "Er ___ heute früh ins Bett gehen. (sollen)",
-			"translation": "He is supposed to go to bed early today.",
+			"sentence": "Er ___ heute Abend früh ins Bett gehen. (sollen)",
+			"translation": "He is supposed to go to bed early this evening.",
 			"accepted": ["soll"],
 			"distractors": ["sollst", "sollen", "will"],
 			"reviewed": false
@@ -42,9 +42,26 @@
 		{
 			"id": "modal-wollen-sollen-aerztin",
 			"type": "typed",
-			"sentence": "Sie ___ Ärztin werden. (wollen)",
-			"translation": "She wants to become a doctor.",
+			"sentence": "Meine Schwester ___ Ärztin werden. (wollen)",
+			"translation": "My sister wants to become a doctor.",
 			"accepted": ["will"],
+			"reviewed": false
+		},
+		{
+			"id": "modal-wollen-sollen-ihr",
+			"type": "choice",
+			"sentence": "Ihr ___ morgen früh kommen. (sollen)",
+			"translation": "You (all) are supposed to come early tomorrow.",
+			"accepted": ["sollt"],
+			"distractors": ["soll", "sollen", "sollst"],
+			"reviewed": false
+		},
+		{
+			"id": "modal-wollen-sollen-eltern",
+			"type": "typed",
+			"sentence": "Meine Eltern ___ ein Haus kaufen. (wollen)",
+			"translation": "My parents want to buy a house.",
+			"accepted": ["wollen"],
 			"reviewed": false
 		}
 	]

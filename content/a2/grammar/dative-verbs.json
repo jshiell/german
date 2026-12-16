@@ -2,7 +2,7 @@
 	"id": "dative-verbs",
 	"level": "A2",
 	"title": "Verbs with the dative",
-	"explanation": "Some verbs take the dative, not the accusative: helfen, danken, gehören, gefallen, antworten. The person is in the dative: Ich helfe dem Kind. With pronouns: mir, dir, ihm, ihr, uns, euch, ihnen. Er hilft mir. Das Buch gehört ihr.",
+	"explanation": "Some verbs take the dative, not the accusative: helfen, danken, gehören, gefallen, antworten. The person is in the dative: Ich helfe dem Kind. With pronouns: mir, dir, ihm, ihr, uns, euch, ihnen. Formal (Sie): Ihnen. Sie hilft uns. Das Auto gehört ihr.",
 	"reviewed": false,
 	"items": [
 		{
@@ -45,6 +45,14 @@
 			"translation": "He helps me.",
 			"accepted": ["mir"],
 			"distractors": ["mich", "ich", "mein"],
+			"reviewed": false
+		},
+		{
+			"id": "dative-verbs-ihnen",
+			"type": "typed",
+			"sentence": "Kann ich ___ helfen, Frau Schmidt? (Sie, formal)",
+			"translation": "Can I help you, Mrs Schmidt?",
+			"accepted": ["Ihnen"],
 			"reviewed": false
 		}
 	]

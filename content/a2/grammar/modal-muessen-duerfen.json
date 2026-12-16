@@ -2,7 +2,7 @@
 	"id": "modal-muessen-duerfen",
 	"level": "A2",
 	"title": "müssen and dürfen",
-	"explanation": "Müssen means must, have to; dürfen means may, be allowed to. Müssen: ich muss, du musst, er muss, wir müssen. Dürfen: ich darf, du darfst, er darf, wir dürfen. The other verb stays in the infinitive at the end: Ich muss heute arbeiten. Du darfst hier nicht parken.",
+	"explanation": "Müssen means must, have to; dürfen means may, be allowed to. Müssen: ich muss, du musst, er muss, wir müssen, ihr müsst, sie/Sie müssen. Dürfen: ich darf, du darfst, er darf, wir dürfen, ihr dürft, sie/Sie dürfen. The other verb stays in the infinitive at the end: Ich muss morgen früh aufstehen. Du darfst hier nicht rauchen. Careful with nicht: nicht müssen means do not have to (Du musst nicht kommen), nicht dürfen means must not (Du darfst nicht kommen).",
 	"reviewed": false,
 	"items": [
 		{
@@ -45,6 +45,31 @@
 			"sentence": "Die Kinder ___ nicht laut sein. (dürfen)",
 			"translation": "The children must not be loud.",
 			"accepted": ["dürfen"],
+			"reviewed": false
+		},
+		{
+			"id": "modal-muessen-duerfen-freiwillig",
+			"type": "typed",
+			"sentence": "Du ___ nicht kommen, es ist freiwillig. (müssen)",
+			"translation": "You do not have to come, it is voluntary.",
+			"accepted": ["musst"],
+			"reviewed": false
+		},
+		{
+			"id": "modal-muessen-duerfen-ihr",
+			"type": "choice",
+			"sentence": "Ihr ___ hier nicht schlafen. (dürfen)",
+			"translation": "You (all) are not allowed to sleep here.",
+			"accepted": ["dürft"],
+			"distractors": ["darf", "darfst", "dürfen"],
+			"reviewed": false
+		},
+		{
+			"id": "modal-muessen-duerfen-eltern",
+			"type": "typed",
+			"sentence": "Meine Eltern ___ morgen arbeiten. (müssen)",
+			"translation": "My parents have to work tomorrow.",
+			"accepted": ["müssen"],
 			"reviewed": false
 		}
 	]
