@@ -33,11 +33,13 @@
 {#if storeError}
 	<p role="alert">Progress storage is unavailable: {storeError}</p>
 {:else if loaded && level === null}
-	<p>Choose your level in <a href={resolve('/settings')}>Settings</a> to see grammar points.</p>
+	<p class="status">
+		Choose your level in <a href={resolve('/settings')}>Settings</a> to see grammar points.
+	</p>
 {:else if loaded}
 	<h2>Level {level}</h2>
 	{#if points.length === 0}
-		<p>No grammar points at this level yet.</p>
+		<p class="status">No grammar points at this level yet.</p>
 	{:else}
 		<p class="actions"><a href={resolve('/grammar/practice')}>Practise due</a></p>
 		<ul class="tiles" role="list">

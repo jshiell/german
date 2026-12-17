@@ -121,6 +121,13 @@ a {
 	color: var(--muted);
 }
 
+.status {
+	margin-left: var(--space-1);
+	padding-left: var(--space-2);
+	border-left: 3px solid var(--border);
+	color: var(--muted);
+}
+
 .grades {
 	display: flex;
 	flex-wrap: wrap;

@@ -33,11 +33,13 @@
 {#if storeError}
 	<p role="alert">Progress storage is unavailable: {storeError}</p>
 {:else if loaded && level === null}
-	<p>Choose your level in <a href={resolve('/settings')}>Settings</a> to see your decks.</p>
+	<p class="status">
+		Choose your level in <a href={resolve('/settings')}>Settings</a> to see your decks.
+	</p>
 {:else if loaded}
 	<h2>Level {level}</h2>
 	{#if decks.length === 0}
-		<p>No decks at this level yet.</p>
+		<p class="status">No decks at this level yet.</p>
 	{:else}
 		<ul class="tiles" role="list">
 			{#each decks as deck (deckSlug(deck))}

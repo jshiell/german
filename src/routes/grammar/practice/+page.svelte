@@ -32,7 +32,9 @@
 {#if storeError}
 	<p role="alert">Progress storage is unavailable: {storeError}</p>
 {:else if loaded && level === null}
-	<p>Choose your level in <a href={resolve('/settings')}>Settings</a> to practise grammar.</p>
+	<p class="status">
+		Choose your level in <a href={resolve('/settings')}>Settings</a> to practise grammar.
+	</p>
 {:else if level !== null}
 	<GrammarPractice
 		queueFor={({ records, log, now, extra }) =>

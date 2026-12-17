@@ -15,7 +15,7 @@
 </script>
 
 {#if result.reviewed === 0}
-	<p>{emptyText}</p>
+	<p class="status">{emptyText}</p>
 	{#if more}
 		<button type="button" disabled={more.pending} onclick={more.onclick}>{more.label}</button>
 	{/if}

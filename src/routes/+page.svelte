@@ -99,17 +99,17 @@
 					</a>
 				</p>
 			{:else}
-				<p>Nothing to study</p>
+				<p class="status">Nothing to study</p>
 			{/if}
 			{#if counts.points > 0}
 				<p class="actions">
 					<a href={resolve('/grammar/practice')}>Practise {plural(counts.points, 'point')}</a>
 				</p>
 			{:else}
-				<p>Nothing to practise</p>
+				<p class="status">Nothing to practise</p>
 			{/if}
 		{:else}
-			<p>Choose a level to see your progress</p>
+			<p class="status">Choose a level to see your progress</p>
 		{/if}
 	</div>
 {/if}

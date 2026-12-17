@@ -115,7 +115,7 @@
 </fieldset>
 
 {#if levelSaved}
-	<p>Level saved</p>
+	<p class="status">Level saved</p>
 {/if}
 
 <button type="button" onclick={exportProgress}>Export progress</button>
@@ -136,7 +136,7 @@
 {/if}
 
 {#if imported}
-	<p>Progress imported</p>
+	<p class="status">Progress imported</p>
 {/if}
 
 <p data-testid="persistence-status">{persistence ? persistenceText[persistence] : ''}</p>

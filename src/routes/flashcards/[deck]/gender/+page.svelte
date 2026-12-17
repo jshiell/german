@@ -19,7 +19,7 @@
 <h1>Gender drill {data.deck.topic}</h1>
 
 {#if prompts.length === 0}
-	<p>No nouns in this deck.</p>
+	<p class="status">No nouns in this deck.</p>
 {:else if prompt}
 	<p id="gender-lemma" class="prompt" data-testid="lemma">{prompt.lemma}</p>
 	<div role="status">

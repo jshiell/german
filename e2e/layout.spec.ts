@@ -388,6 +388,41 @@ test.describe('secondary buttons, feedback and the session summary', () => {
 		await expect(panel.getByText('Choose a level to see your progress')).toHaveCount(0);
 	});
 
+	test.describe('status messages', () => {
+		test.use({ timezoneId: 'UTC' });
+
+		const mutedColour = (page: Page) =>
+			page.evaluate(() => {
+				const probe = document.createElement('span');
+				probe.style.color = 'var(--muted)';
+				document.body.append(probe);
+				const colour = getComputedStyle(probe).color;
+				probe.remove();
+				return colour;
+			});
+
+		test('Nothing to study is muted, unlike the progress line', async ({ page }) => {
+			await useUpAllowance(page, { kind: 'card', count: 10 });
+			await page.goto('/');
+			await expect(page.getByTestId('dashboard')).toBeVisible();
+
+			const muted = await mutedColour(page);
+			expect(await styleOf(page.getByText('Nothing to study'), 'color')).toBe(muted);
+			expect(await styleOf(page.getByTestId('flashcards-progress'), 'color')).not.toBe(muted);
+		});
+
+		test('the empty study screen and the settings confirmations are muted status messages', async ({
+			page
+		}) => {
+			await useUpAllowance(page, { kind: 'card', count: 10 });
+			const muted = await mutedColour(page);
+			await expect(page.getByText('Progress imported')).toHaveCSS('color', muted);
+
+			await page.goto('/flashcards/a1-food/study');
+			await expect(page.getByText('Nothing to study')).toHaveCSS('color', muted);
+		});
+	});
+
 	test('the finished session is a panel', async ({ page }) => {
 		await page.goto('/flashcards/a1-food/study');
 		for (let i = 0; i < 6; i++) {
