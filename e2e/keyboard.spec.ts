@@ -110,6 +110,18 @@ test('the gender drill can be answered with the keyboard alone', async ({ page }
 	await expect(page.getByTestId('lemma')).toHaveText('Milch');
 });
 
+test('the settings page starts with the link home, before the heading', async ({ page }) => {
+	await page.goto('/settings');
+	await expect(page.getByRole('heading', { level: 1, name: 'Settings' })).toBeVisible();
+	const home = page.getByRole('link', { name: 'Back to home' });
+
+	await expect(
+		page.locator('main > :first-child').getByRole('link', { name: 'Back to home' })
+	).toHaveCount(1);
+	await page.keyboard.press('Tab');
+	await expect(home).toBeFocused();
+});
+
 test.describe('asking for more cards', () => {
 	test.use({ timezoneId: 'UTC' });
 

@@ -215,6 +215,12 @@ test.describe('home links at 375px', () => {
 		await expectTapTarget(page.getByRole('link', { name: 'Back to home' }));
 	});
 
+	test('Back to home on the settings page', async ({ page }) => {
+		await page.goto('/settings');
+
+		await expectTapTarget(page.getByRole('link', { name: 'Back to home' }));
+	});
+
 	test('Back to home on the finished screen', async ({ page }) => {
 		await finishFoodSession(page);
 
