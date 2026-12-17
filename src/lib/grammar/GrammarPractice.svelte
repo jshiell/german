@@ -9,6 +9,7 @@
 		summary,
 		type Session
 	} from '#lib/flashcards/session.ts';
+	import Explanation from '#lib/grammar/Explanation.svelte';
 	import { fillGap, gapGrade, markGap } from '#lib/grammar/gap.ts';
 	import { choiceOptions } from '#lib/grammar/options.ts';
 	import { itemFor, type PointEntry } from '#lib/grammar/points.ts';
@@ -181,7 +182,7 @@
 	{#if feedback}
 		<p data-testid="filled">{fillGap(feedback.item, feedback.result.expected)}</p>
 		<p data-testid="translation">{feedback.item.translation}</p>
-		<p data-testid="explanation">{entry.point.explanation}</p>
+		<Explanation text={entry.point.explanation} />
 		<button type="button" use:focusOnMount onclick={advance}>Next</button>
 	{:else}
 		<p id="gap-sentence" class="prompt" data-testid="sentence">{item.sentence}</p>

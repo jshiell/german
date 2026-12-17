@@ -78,6 +78,28 @@ test('a typed gap is checked and explained', async ({ page }) => {
 	await expect(page.getByText('haben: ich habe, du hast.')).toBeVisible();
 });
 
+test('a blank line in an explanation starts a new paragraph on the point page', async ({
+	page
+}) => {
+	await page.goto('/grammar/e2e-haben');
+
+	await expect(page.getByTestId('explanation').locator('p')).toHaveText([
+		'haben: ich habe, du hast.',
+		'Use it for what you have.'
+	]);
+});
+
+test('a blank line in an explanation starts a new paragraph in the feedback', async ({ page }) => {
+	await page.goto('/grammar/e2e-haben/practice');
+	await page.getByLabel('Answer').fill('habe');
+	await page.getByRole('button', { name: 'Check' }).click();
+
+	await expect(page.getByTestId('explanation').locator('p')).toHaveText([
+		'haben: ich habe, du hast.',
+		'Use it for what you have.'
+	]);
+});
+
 test('the next review of a point moves on to its next sentence', async ({ page }) => {
 	await page.goto('/grammar/e2e-sein/practice');
 
