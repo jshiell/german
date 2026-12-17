@@ -339,6 +339,25 @@ describe('choice items', () => {
 	});
 });
 
+describe('noun on an item', () => {
+	const busItem = {
+		...seinPoint.items[0],
+		sentence: 'Ich fahre mit ___ Bus.',
+		accepted: ['dem'],
+		noun: { word: 'Bus', gender: 'masculine' }
+	};
+
+	function validateItem(item: unknown) {
+		return validateContent([
+			{ path: 'a1/grammar/sein-present.json', data: { ...seinPoint, items: [item] } }
+		]);
+	}
+
+	it('accepts a typed item with a noun', () => {
+		expect(validateItem(busItem).errors).toEqual([]);
+	});
+});
+
 describe('gap marker', () => {
 	it.each([
 		['no gap', 'Ich bin müde.'],

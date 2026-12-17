@@ -83,6 +83,10 @@ export const WordFileSchema = z
 		});
 	});
 
+export const GENDERS = ['masculine', 'feminine', 'neuter', 'plural'] as const;
+
+const NounSchema = z.strictObject({ word: z.string().min(1), gender: z.enum(GENDERS) });
+
 const itemFields = {
 	id,
 	sentence: z.string().refine((s) => s.split(GAP_MARKER).length === 2, {
@@ -90,6 +94,7 @@ const itemFields = {
 	}),
 	translation: z.string().min(1),
 	accepted: z.array(z.string().min(1)).min(1),
+	noun: NounSchema.optional(),
 	reviewed: z.boolean()
 };
 
