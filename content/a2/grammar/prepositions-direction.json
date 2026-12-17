@@ -11,6 +11,7 @@
 			"sentence": "Ich lege das Buch auf ___ Tisch. (the)",
 			"translation": "I put the book on the table.",
 			"accepted": ["den"],
+			"noun": { "word": "Tisch", "gender": "masculine" },
 			"reviewed": true
 		},
 		{
@@ -20,6 +21,7 @@
 			"translation": "He hangs the picture on the wall.",
 			"accepted": ["die"],
 			"distractors": ["der", "dem", "den"],
+			"noun": { "word": "Wand", "gender": "feminine" },
 			"reviewed": true
 		},
 		{
@@ -28,6 +30,7 @@
 			"sentence": "Das Buch liegt auf ___ Tisch. (the)",
 			"translation": "The book is lying on the table.",
 			"accepted": ["dem"],
+			"noun": { "word": "Tisch", "gender": "masculine" },
 			"reviewed": true
 		},
 		{
@@ -37,6 +40,7 @@
 			"translation": "We are going to the cinema today.",
 			"accepted": ["ins"],
 			"distractors": ["im", "in", "ans"],
+			"noun": { "word": "Kino", "gender": "neuter" },
 			"reviewed": true
 		},
 		{
@@ -45,6 +49,7 @@
 			"sentence": "Das Bild hängt an ___ Wand. (the)",
 			"translation": "The picture hangs on the wall.",
 			"accepted": ["der"],
+			"noun": { "word": "Wand", "gender": "feminine" },
 			"reviewed": true
 		}
 	]
