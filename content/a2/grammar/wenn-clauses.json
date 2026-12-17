@@ -3,7 +3,7 @@
 	"level": "A2",
 	"title": "Wenn-clauses",
 	"explanation": "Wenn means if, whenever or when (present or future). The verb goes to the end of the wenn clause, and the main clause then starts with its verb: Wenn ich müde bin, gehe ich früh ins Bett. A comma separates the two clauses. Als is for a single event in the past.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "wenn-clauses-wenn",
@@ -12,7 +12,7 @@
 			"translation": "If the train is late, I take a taxi.",
 			"accepted": ["Wenn"],
 			"distractors": ["Weil", "Dass", "Denn"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wenn-clauses-verb-last",
@@ -20,7 +20,7 @@
 			"sentence": "Wenn ich Zeit ___, rufe ich dich an. (haben)",
 			"translation": "If I have time, I will call you.",
 			"accepted": ["habe"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wenn-clauses-swap",
@@ -28,7 +28,7 @@
 			"sentence": "Wenn du müde bist, ___ du nach Hause gehen. (können)",
 			"translation": "If you are tired, you can go home.",
 			"accepted": ["kannst"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wenn-clauses-order",
@@ -37,7 +37,7 @@
 			"translation": "If it is cold, I drink a tea.",
 			"accepted": ["trinke ich"],
 			"distractors": ["ich trinke", "ich trinken"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wenn-clauses-whenever",
@@ -46,7 +46,7 @@
 			"translation": "I call you whenever I have time.",
 			"accepted": ["wenn"],
 			"distractors": ["als", "ob", "dass"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
