@@ -273,6 +273,7 @@ test('a wrong typed answer shows the expected form and repeats the card', async 
 	await page.getByRole('button', { name: 'Check' }).click();
 
 	await expect(page.getByTestId('feedback')).toContainText('Expected das Brot');
+	await expect(page.getByTestId('feedback')).toHaveText('Wrong. You wrote Käse. Expected das Brot');
 	await page.getByRole('button', { name: 'Next' }).click();
 	await expect(page.getByTestId('front')).toHaveText('milk');
 	await page.getByRole('checkbox', { name: 'Typed' }).uncheck();
@@ -281,6 +282,28 @@ test('a wrong typed answer shows the expected form and repeats the card', async 
 		await page.getByRole('button', { name: 'Easy' }).click();
 	}
 	await expect(page.getByTestId('front')).toHaveText('bread');
+});
+
+test('a near-miss typed answer marks the differing characters on both sides', async ({ page }) => {
+	await reachEnglishCards(page);
+	await page.getByRole('checkbox', { name: 'Typed' }).check();
+
+	await page.getByLabel('Answer').fill('Brod');
+	await page.getByRole('button', { name: 'Check' }).click();
+
+	await expect(page.getByTestId('typed').locator('.miss')).toHaveText(['d']);
+	await expect(page.getByTestId('expected').locator('.miss')).toHaveText(['das ', 't']);
+});
+
+test('an empty typed answer says nothing was written', async ({ page }) => {
+	await reachEnglishCards(page);
+	await page.getByRole('checkbox', { name: 'Typed' }).check();
+
+	await page.getByRole('button', { name: 'Check' }).click();
+
+	await expect(page.getByTestId('feedback')).toHaveText(
+		'Wrong. You wrote nothing. Expected das Brot'
+	);
 });
 
 test('a suspended card leaves the queue and can be unsuspended', async ({ page }) => {

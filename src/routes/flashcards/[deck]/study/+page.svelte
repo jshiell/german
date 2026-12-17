@@ -16,6 +16,7 @@
 	import { markTyped, autoGrade, typedAvailable } from '#lib/flashcards/typed.ts';
 	import { plural } from '#lib/plural.ts';
 	import { ruleText } from '#lib/marking/rule-text.ts';
+	import WrongTyped from '#lib/marking/WrongTyped.svelte';
 	import type { MarkResult } from '#lib/marking/mark.ts';
 	import { getProgressStore } from '#lib/progress/browser.ts';
 	import type { ProgressStore } from '#lib/progress/store.ts';
@@ -35,7 +36,9 @@
 	let revealed = $state(false);
 	let typed = $state(false);
 	let typedAnswer = $state('');
-	let feedback = $state<{ result: MarkResult; next: Session<FlashCard> } | null>(null);
+	let feedback = $state<{ result: MarkResult; answer: string; next: Session<FlashCard> } | null>(
+		null
+	);
 	let allowance: Allowance | null = null;
 	let moreAvailableNow = $state(false);
 	let moreIsPending = $state(false);
@@ -133,7 +136,7 @@
 		if (!card) return;
 		const result = markTyped(card, typedAnswer);
 		const next = await save(autoGrade(result));
-		if (next) feedback = { result, next };
+		if (next) feedback = { result, answer: typedAnswer, next };
 	}
 </script>
 
@@ -171,7 +174,7 @@
 		{#if feedback}
 			<p class="feedback" data-testid="feedback">
 				{#if feedback.result.outcome === 'wrong'}
-					Wrong. Expected {feedback.result.expected}
+					<WrongTyped answer={feedback.answer} expected={feedback.result.expected} />
 				{:else if feedback.result.outcome === 'accepted-with-note'}
 					Correct, written with {feedback.result.rules.map(ruleText).join(', ')}. Expected {feedback
 						.result.expected}
