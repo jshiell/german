@@ -3,7 +3,7 @@
 	"level": "A2",
 	"title": "The superlative",
 	"explanation": "To say something is the most, use am and add -sten: Das Auto ist am schnellsten. After d, t, s, ß or z the ending is -esten, and short adjectives add an umlaut: am ältesten, am jüngsten; but am größten. Some are irregular: am besten, am meisten, am liebsten. To say two things are equal, use so … wie: Sie ist so alt wie ich.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "superlative-schnell",
@@ -11,7 +11,7 @@
 			"sentence": "Der Zug ist am ___. (schnell)",
 			"translation": "The train is the fastest.",
 			"accepted": ["schnellsten"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "superlative-alt",
@@ -19,7 +19,7 @@
 			"sentence": "Mein Bruder ist am ___. (alt)",
 			"translation": "My brother is the oldest.",
 			"accepted": ["ältesten"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "superlative-gut",
@@ -28,7 +28,7 @@
 			"translation": "This cake is the best.",
 			"accepted": ["besten"],
 			"distractors": ["gutesten", "guter", "meisten"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "superlative-gern",
@@ -36,7 +36,7 @@
 			"sentence": "Ich esse am ___ Pizza. (gern)",
 			"translation": "I like eating pizza best of all.",
 			"accepted": ["liebsten"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "superlative-wie",
@@ -45,7 +45,7 @@
 			"translation": "He is as tall as his father.",
 			"accepted": ["wie"],
 			"distractors": ["als", "dass", "denn"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
