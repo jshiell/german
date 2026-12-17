@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { loadContentDir } from '#lib/content/load.ts';
+import { explanationParagraphs } from '#lib/grammar/explanation.ts';
 import { LEVELS } from '#lib/levels.ts';
 
 const seedDir = path.join(import.meta.dirname, '..', '..', '..', 'content');
@@ -23,6 +24,19 @@ describe('seed content', () => {
 		expect([...decks].sort()).toEqual([...(listed.decks ?? [])].sort());
 		expect([...points].sort()).toEqual([...(listed.points ?? [])].sort());
 	});
+
+	// A2 joins in the next commit, once its explanations are split.
+	it.each(LEVELS.filter((level) => level === 'A1'))(
+		'keeps every %s explanation paragraph at 300 characters or fewer',
+		(level) => {
+			const offenders = content.grammar
+				.filter((p) => p.level === level)
+				.filter((p) => explanationParagraphs(p.explanation).some((text) => text.length > 300))
+				.map((p) => p.id);
+
+			expect(offenders).toEqual([]);
+		}
+	);
 
 	it.each(LEVELS)(
 		'capitalises every %s answer option of a gap that starts the sentence',
