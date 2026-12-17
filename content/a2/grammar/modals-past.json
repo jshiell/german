@@ -1,0 +1,51 @@
+{
+	"id": "modals-past",
+	"level": "A2",
+	"title": "Modal verbs in the simple past",
+	"explanation": "In speech the modal verbs use the simple past, not the Perfekt: müssen, musste; können, konnte; wollen, wollte; dürfen, durfte; sollen, sollte. The umlaut is dropped. Ich and er take the same form, du adds -st, wir and sie add -n, ihr adds -t: du musstest, wir konnten, ihr wolltet. The other verb stays an infinitive at the end: Er musste gestern zum Arzt gehen.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "modals-past-muessen",
+			"type": "typed",
+			"sentence": "Gestern ___ ich lange arbeiten. (müssen)",
+			"translation": "Yesterday I had to work for a long time.",
+			"accepted": ["musste"],
+			"reviewed": false
+		},
+		{
+			"id": "modals-past-koennen",
+			"type": "typed",
+			"sentence": "Als Kind ___ ich nicht schwimmen. (können)",
+			"translation": "As a child I could not swim.",
+			"accepted": ["konnte"],
+			"reviewed": false
+		},
+		{
+			"id": "modals-past-wollen",
+			"type": "typed",
+			"sentence": "Wir ___ gestern ins Kino gehen. (wollen)",
+			"translation": "Yesterday we wanted to go to the cinema.",
+			"accepted": ["wollten"],
+			"reviewed": false
+		},
+		{
+			"id": "modals-past-duerfen",
+			"type": "choice",
+			"sentence": "Du ___ gestern nicht fernsehen. (dürfen)",
+			"translation": "Yesterday you were not allowed to watch television.",
+			"accepted": ["durftest"],
+			"distractors": ["darfst", "durfte", "gedurft"],
+			"reviewed": false
+		},
+		{
+			"id": "modals-past-sollen",
+			"type": "choice",
+			"sentence": "Früher ___ er jeden Tag Klavier üben. (sollen)",
+			"translation": "Earlier he was supposed to practise piano every day.",
+			"accepted": ["sollte"],
+			"distractors": ["soll", "sollen", "gesollt"],
+			"reviewed": false
+		}
+	]
+}
