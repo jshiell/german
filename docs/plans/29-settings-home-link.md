@@ -40,3 +40,4 @@ The Settings page gets a "Back to home" link, first on the page, like the flashc
 - Cycle 1 (`70a790f`): the new test failed on `toHaveCount(1)` before the change; 10x rerun passed.
 - Cycle 2 (`d328329`): both guards passed on first run; 10x rerun passed (20). Mutation check (link moved to the end of the page): the first-child assertion failed. The Tab assertion was not reached, because the first-child assertion fails first, so it was not checked on its own.
 - Final results (cycle 3): `npm run verify` exit 0 (413 unit, 221 e2e).
+- Audit follow-up: the Accessibility Focus bullet in AGENTS.md gained a Settings clause (cycle 3 had only added the note after the SessionDone bullet). The Settings bullet stays where it is, beside the other page notes.
