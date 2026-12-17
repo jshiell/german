@@ -53,3 +53,5 @@ The screen shown when a study or practice session ends (and the "nothing to stud
 
 - Cycle 1 (`3fa3a74`): the three red tests were confirmed failing before the change (2 tests, covering the finished, and via reload, empty screens); 10x rerun passed (20).
 - Cycle 2: with `grammar/+layout.svelte` added and `keyboard.spec.ts` unchanged, the full e2e suite passed except the `/grammar/zz-nope` row, so Tab after Next goes to the first option, not the top link; `keyboard.spec.ts` is not edited (Decision 8). Adding `grammar/+error.svelte` turned the 404 row green.
+- Cycle 3 (`e9d1a19`): the guards passed on first run (3 layout tests, plus a Tab/Shift+Tab step in the "more button" keyboard test); 10x rerun passed.
+- Final results (cycle 4): `npm run verify` exit 0 (413 unit, 217 e2e).
