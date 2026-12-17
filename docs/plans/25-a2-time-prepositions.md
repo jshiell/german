@@ -42,3 +42,4 @@ None. A grep of `src`, `e2e`, `scripts`, `content` and `docs` finds no use of `t
 
 ## Deviations
 - Cycle 0 (recorded in cycle 1): no id clashes; echo check 0 hits; nothing under `src/routes` or `src/lib` outside `src/lib/content` and test fixtures reads `released`. The only content hit for the phrase list was `Im Juli ist es heiß.` (`a1/words/months.json`), a different sentence from `Wir fahren im Juli nach Italien`, so the draft stands.
+- Final results (cycle 4): `npm run verify` exit 0 (380 unit, 191 e2e); content-report A2 words 441/441, points 22, items 129/129 reviewed, released; `npm run build` on real content succeeded. Cycle 3 flip: one commit after the user wrote "Approved".
