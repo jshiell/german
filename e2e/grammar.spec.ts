@@ -102,7 +102,9 @@ test('a wrong typed answer is shown and the point comes round again', async ({ p
 	await page.getByLabel('Answer').fill('bist');
 	await page.getByRole('button', { name: 'Check' }).click();
 
-	await expect(page.getByTestId('feedback')).toHaveText('Wrong. Expected bin');
+	await expect(page.getByTestId('feedback')).toHaveText('Wrong. You wrote bist. Expected bin');
+	await expect(page.getByTestId('typed').locator('.miss')).toHaveText('st');
+	await expect(page.getByTestId('expected').locator('.miss')).toHaveText('n');
 	await page.getByRole('button', { name: 'Next' }).click();
 
 	await expect(page.getByText('Du ___ mein Freund.')).toBeVisible();

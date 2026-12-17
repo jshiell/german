@@ -1,0 +1,14 @@
+<script lang="ts">
+	import { diffAnswer, type Segment } from '#lib/marking/diff.ts';
+
+	let { answer, expected }: { answer: string; expected: string } = $props();
+
+	const diff = $derived(diffAnswer(answer, expected));
+</script>
+
+<!-- Whitespace inside the spans would show up in the text, so prettier must leave the markup alone. -->
+<!-- prettier-ignore -->
+{#snippet marked(segments: Segment[])}{#each segments as segment, index (index)}<span class:miss={segment.wrong}>{segment.text}</span>{/each}{/snippet}
+
+<!-- prettier-ignore -->
+<span>Wrong. You wrote <span data-testid="typed" class="typed">{#if diff.answer.length === 0}nothing{:else}{@render marked(diff.answer)}{/if}</span>. Expected <span data-testid="expected">{@render marked(diff.expected)}</span></span>

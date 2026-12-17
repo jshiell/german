@@ -14,6 +14,7 @@
 	import { itemFor, type PointEntry } from '#lib/grammar/points.ts';
 	import { reviewPoint } from '#lib/grammar/review.ts';
 	import { ruleText } from '#lib/marking/rule-text.ts';
+	import WrongTyped from '#lib/marking/WrongTyped.svelte';
 	import type { MarkResult } from '#lib/marking/mark.ts';
 	import { getProgressStore } from '#lib/progress/browser.ts';
 	import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
@@ -47,6 +48,7 @@
 
 	interface Feedback {
 		result: MarkResult;
+		answer: string;
 		item: GrammarItem;
 		next: Session<PointEntry>;
 	}
@@ -123,6 +125,7 @@
 			reps[entry.key] = saved.reps;
 			feedback = {
 				result,
+				answer: given,
 				item: answered,
 				next: answer(session, gapGrade(result), saved.dueAt, now)
 			};
@@ -162,7 +165,9 @@
 	<div role="status">
 		{#if feedback}
 			<p class="feedback" data-testid="feedback">
-				{#if feedback.result.outcome === 'wrong'}
+				{#if feedback.result.outcome === 'wrong' && feedback.item.type === 'typed'}
+					<WrongTyped answer={feedback.answer} expected={feedback.result.expected} />
+				{:else if feedback.result.outcome === 'wrong'}
 					Wrong. Expected {feedback.result.expected}
 				{:else if feedback.result.outcome === 'accepted-with-note'}
 					Correct, written with {feedback.result.rules.map(ruleText).join(', ')}. Expected {feedback
