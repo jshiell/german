@@ -54,3 +54,6 @@ None. A grep of `src`, `e2e` and `scripts` finds no test that names `wenn-clause
 
 ## Deviations
 
+- Cycle 0 (recorded in cycle 1): no id clashes; no code under `src/routes` reads `released` (only `src/lib/content`). The `müssen`/`mögen` card request was dropped (lemmas already in A1).
+- Cycle 0 echo fixes, applied in cycles 2–3: the `wenn` choice item uses `Wenn der Zug zu spät kommt, nehme ich ein Taxi.` (the drafted `du Hunger hast` echoed the `dass-clauses` item `Ich weiß, ___ du Hunger hast`); the `hätte` items use `einen Tee` and `ein Zimmer mit Bad` (a deck example has `ein Zimmer für zwei Nächte`).
+
