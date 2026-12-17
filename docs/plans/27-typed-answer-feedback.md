@@ -47,5 +47,7 @@ When a typed answer is wrong, the feedback says what the learner wrote and marks
 
 - Cycle 2 (`a6d1a81`): `WrongTyped.svelte` carries the whole sentence in a wrapping `<span>` and its markup is under `prettier-ignore`, because prettier-plugin-svelte inserted whitespace inside the spans, which showed in the text. The typed wrapper has the class `typed`, which gains `white-space: pre-wrap` in cycle 4. The red e2e state of cycles 2 and 3 was not run before the implementation; the exact-text assertions passed only after it.
 - Cycle 4 (`f606144`): the red state of the new layout tests was confirmed afterwards by reverting `app.css` (3 failed), then restoring it. The axe scans were guards and passed.
+- Cycle 0: the grep of `src` and `e2e` found no other place that renders `Wrong. Expected` for typed answers; the touched-test list above was confirmed. Afterwards `e2e/flashcards.spec.ts:316` (gender) moved to `:339` because of the new tests.
+- Cycles 2 and 3: the e2e specs were rerun 10 times each (`grammar.spec.ts` 160 passed, `flashcards.spec.ts` 300 passed).
 - Final results (cycle 5): `npm run verify` exit 0 (413 unit, 200 e2e).
 
