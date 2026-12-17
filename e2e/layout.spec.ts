@@ -41,6 +41,19 @@ for (const width of WIDTHS) {
 	});
 }
 
+/** The "Back to home" link that follows the finished-session summary, not the one at the top. */
+const finishedHomeLink = (page: Page) =>
+	page.getByTestId('reviewed').locator('xpath=following::a[normalize-space()="Back to home"]');
+
+async function finishFoodSession(page: Page) {
+	await page.goto('/flashcards/a1-food/study');
+	for (let i = 0; i < 6; i++) {
+		await page.getByRole('button', { name: 'Reveal' }).click();
+		await page.getByRole('button', { name: 'Easy' }).click();
+	}
+	await expect(page.getByTestId('reviewed')).toHaveText('6 reviewed');
+}
+
 const TAP_TARGET = 44;
 
 async function expectTapTarget(target: Locator) {
@@ -195,6 +208,18 @@ test.describe('home links at 375px', () => {
 
 		await expectTapTarget(page.getByRole('link', { name: 'Back to home' }));
 	});
+
+	test('Back to home on a grammar page', async ({ page }) => {
+		await page.goto('/grammar/e2e-haben');
+
+		await expectTapTarget(page.getByRole('link', { name: 'Back to home' }));
+	});
+
+	test('Back to home on the finished screen', async ({ page }) => {
+		await finishFoodSession(page);
+
+		await expectTapTarget(finishedHomeLink(page));
+	});
 });
 
 test('a focused button has a solid outline of at least 2px, offset from the edge', async ({
@@ -344,6 +369,20 @@ test.describe('every control at 320px', () => {
 			await expectInsideViewport(page, page.locator('main a, main button, main input, main label'));
 		});
 	}
+});
+
+test.describe('the finished screen at 320px', () => {
+	test.use({ viewport: { width: 320, height: 800 } });
+
+	test('keeps its link inside the viewport and does not scroll sideways', async ({ page }) => {
+		await finishFoodSession(page);
+
+		await expectInsideViewport(page, finishedHomeLink(page));
+		const overflow = await page.evaluate(
+			() => document.documentElement.scrollWidth - document.documentElement.clientWidth
+		);
+		expect(overflow).toBeLessThanOrEqual(0);
+	});
 });
 
 test.describe('colour scheme', () => {

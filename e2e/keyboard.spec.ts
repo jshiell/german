@@ -130,6 +130,12 @@ test.describe('asking for more cards', () => {
 		const more = page.getByRole('button', { name: 'Study more (up to 10)' });
 
 		await expect(more).toBeFocused();
+		await page.keyboard.press('Tab');
+		await expect(
+			page.getByTestId('reviewed').locator('xpath=following::a[normalize-space()="Back to home"]')
+		).toBeFocused();
+		await page.keyboard.press('Shift+Tab');
+		await expect(more).toBeFocused();
 		await page.keyboard.press('Enter');
 
 		await expect(reveal).toBeFocused();
