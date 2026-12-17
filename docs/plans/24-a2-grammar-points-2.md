@@ -57,3 +57,4 @@ None. A grep of `src`, `e2e`, `scripts`, `content` and `docs/plans` finds no use
 
 ## Deviations
 
+- Cycle 0 (recorded in cycle 1): no id clashes; no code under `src/routes` reads `released`. The echo check (containment both ways) found one hit: `ich habe hunger` inside the e2e fixture item `e2e-haben-ich` (`Ich ___ Hunger`). It is a fixture that never ships and a different sentence, so the draft `Ich habe Hunger, deshalb bestelle ich eine Pizza` stands.
