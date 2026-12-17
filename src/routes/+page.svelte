@@ -71,13 +71,27 @@
 	<p role="alert">Progress storage is unavailable: {storeError}</p>
 {:else if loaded}
 	<div data-testid="dashboard">
-		<p data-testid="streak">{streakText}</p>
+		<div class="progress">
+			<p data-testid="streak">{streakText}</p>
+			{#if summary}
+				<p data-testid="flashcards-progress">
+					Flashcards: {summary.progress.cards.started} of {plural(
+						summary.progress.cards.total,
+						'card'
+					)} started,
+					{summary.counts.cards} to study
+				</p>
+				<p data-testid="grammar-progress">
+					Grammar: {summary.progress.points.started} of {plural(
+						summary.progress.points.total,
+						'point'
+					)} started,
+					{summary.counts.points} to study
+				</p>
+			{/if}
+		</div>
 		{#if summary}
-			{@const { progress, counts } = summary}
-			<p data-testid="flashcards-progress">
-				Flashcards: {progress.cards.started} of {plural(progress.cards.total, 'card')} started, {counts.cards}
-				to study
-			</p>
+			{@const { counts } = summary}
 			{#if counts.firstDeck}
 				<p class="actions">
 					<a href={resolve('/flashcards/[deck]/study', { deck: deckSlug(counts.firstDeck.deck) })}>
@@ -87,10 +101,6 @@
 			{:else}
 				<p>Nothing to study</p>
 			{/if}
-			<p data-testid="grammar-progress">
-				Grammar: {progress.points.started} of {plural(progress.points.total, 'point')} started, {counts.points}
-				to study
-			</p>
 			{#if counts.points > 0}
 				<p class="actions">
 					<a href={resolve('/grammar/practice')}>Practise {plural(counts.points, 'point')}</a>

@@ -152,7 +152,8 @@ a {
 	text-underline-offset: 0.2em;
 }
 
-.summary {
+.summary,
+.progress {
 	margin: 0 0 var(--space-3);
 	padding: var(--space-3);
 	border: 1px solid var(--border);
@@ -160,7 +161,8 @@ a {
 	background: var(--surface);
 }
 
-.summary p:last-child {
+.summary p:last-child,
+.progress p:last-child {
 	margin-bottom: 0;
 }
 

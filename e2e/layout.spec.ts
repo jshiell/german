@@ -363,6 +363,31 @@ test.describe('secondary buttons, feedback and the session summary', () => {
 		expect(lineHeight / fontSize).toBeGreaterThanOrEqual(1.6);
 	});
 
+	test('on the home page the progress lines share one panel and the links sit outside it', async ({
+		page
+	}) => {
+		await page.goto('/settings');
+		await page.getByRole('radio', { name: 'A1' }).check();
+		await expect(page.getByText('Level saved')).toBeVisible();
+		await page.goto('/');
+		const panel = page.getByTestId('flashcards-progress').locator('..');
+		await expect(panel).toBeVisible();
+
+		expect(parseFloat(await styleOf(panel, 'border-top-width'))).toBeGreaterThanOrEqual(1);
+		await expect(panel.getByTestId('streak')).toBeVisible();
+		await expect(panel.getByTestId('grammar-progress')).toBeVisible();
+		await expect(panel.getByRole('link')).toHaveCount(0);
+	});
+
+	test('on the home page without a level the panel holds the streak', async ({ page }) => {
+		await page.goto('/');
+		const panel = page.getByTestId('streak').locator('..');
+		await expect(panel).toBeVisible();
+
+		expect(parseFloat(await styleOf(panel, 'border-top-width'))).toBeGreaterThanOrEqual(1);
+		await expect(panel.getByText('Choose a level to see your progress')).toHaveCount(0);
+	});
+
 	test('the finished session is a panel', async ({ page }) => {
 		await page.goto('/flashcards/a1-food/study');
 		for (let i = 0; i < 6; i++) {
