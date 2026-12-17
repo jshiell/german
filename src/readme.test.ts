@@ -110,4 +110,9 @@ describe('README.md', () => {
 		expect(scriptsNamed(readme())).toEqual(expect.arrayContaining(['dev', 'build']));
 		expect(relativeLinks(readme())).toContain('docs/deploy.md');
 	});
+
+	it('documents the verify gate and links the contributor rules', () => {
+		expect(scriptsNamed(readme())).toContain('verify');
+		expect(relativeLinks(readme())).toContain('AGENTS.md');
+	});
 });
