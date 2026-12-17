@@ -64,3 +64,29 @@ Content is JSON: `content/<level>/words/<topic>.json` for flashcard decks and `c
 - Run `npm run format` after editing JSON, and restart the dev server after adding a file.
 
 The full content rules, such as ids, gap sentences and ordering, are in [AGENTS.md](AGENTS.md).
+
+## Architecture
+
+The app has four layers. Data flows one way, from content files to the screen, and progress is written back to the browser.
+
+```mermaid
+flowchart LR
+  content["content/ JSON"] --> validate["Validation (schema.ts, validate.ts)"]
+  validate --> plugin["Vite plugin"]
+  plugin --> virtual["virtual:content"]
+  virtual --> app["SvelteKit SPA (src/routes)"]
+  app --> lib["Domain logic (src/lib)"]
+  app --> store["ProgressStore"]
+  store --> idb[("IndexedDB")]
+  store <--> file["Export / import file"]
+```
+
+(The diagram uses Mermaid. Whether your viewer renders it is not guaranteed; the text below says the same.)
+
+**Content.** Decks and grammar points are JSON files. `src/lib/content` validates them with Zod schemas and extra rules, and a Vite plugin exposes the result to the app as the module `virtual:content`. On `build` the plugin drops unreviewed content; on `dev` it keeps everything. The app reads content only through that module.
+
+**App.** `src/routes` is a SvelteKit app with server-side rendering off, built by the static adapter into plain files with a `200.html` fallback. Pages cover the home dashboard, flashcards, grammar and settings.
+
+**Domain logic.** `src/lib` holds the behaviour, kept free of the UI and tested on its own: `flashcards` and `grammar` build study queues and sessions, `marking` checks typed answers, `scheduling` wraps `ts-fsrs` for spaced repetition, `stats` computes the streak, progress and what is due, and `time` supplies an injected clock and local-day arithmetic so tests control time.
+
+**Progress.** Progress is stored in IndexedDB behind the `ProgressStore` interface in `src/lib/progress`. The export file carries a schema version, with a migration step for each older version, and is the only backup.

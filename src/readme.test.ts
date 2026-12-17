@@ -115,4 +115,10 @@ describe('README.md', () => {
 		expect(scriptsNamed(readme())).toContain('verify');
 		expect(relativeLinks(readme())).toContain('AGENTS.md');
 	});
+
+	it('ends with the architecture section', () => {
+		const headings = h2Headings(readme());
+		expect(headings).toContain('Architecture');
+		expect(headings.at(-1)).toBe('Architecture');
+	});
 });
