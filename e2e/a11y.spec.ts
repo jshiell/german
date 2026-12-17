@@ -72,6 +72,15 @@ for (const colorScheme of ['light', 'dark'] as const) {
 				await expectNoViolations(page);
 			});
 
+			test('a wrong grammar gap with a gender note', async ({ page }) => {
+				await page.goto('/grammar/e2e-haben/practice');
+				await page.getByLabel('Answer').fill('hast');
+				await page.getByRole('button', { name: 'Check' }).click();
+
+				await expect(page.getByTestId('gender-note')).toBeVisible();
+				await expectNoViolations(page);
+			});
+
 			test('a finished study session', async ({ page }) => {
 				await page.goto('/flashcards/a1-food/study');
 				await reviewAllCardsEasy(page, 6);

@@ -10,6 +10,7 @@
 		type Session
 	} from '#lib/flashcards/session.ts';
 	import Explanation from '#lib/grammar/Explanation.svelte';
+	import { genderNote } from '#lib/grammar/gender-note.ts';
 	import { fillGap, gapGrade, markGap } from '#lib/grammar/gap.ts';
 	import { choiceOptions } from '#lib/grammar/options.ts';
 	import { itemFor, type PointEntry } from '#lib/grammar/points.ts';
@@ -177,6 +178,9 @@
 					Correct
 				{/if}
 			</p>
+			{#if feedback.result.outcome === 'wrong' && genderNote(feedback.item)}
+				<p data-testid="gender-note">{genderNote(feedback.item)}</p>
+			{/if}
 		{/if}
 	</div>
 	{#if feedback}

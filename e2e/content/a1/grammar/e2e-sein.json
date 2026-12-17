@@ -20,6 +20,7 @@
 			"translation": "You are my friend.",
 			"accepted": ["bist"],
 			"distractors": ["bin", "ist", "seid"],
+			"noun": { "word": "Freund", "gender": "masculine" },
 			"reviewed": true
 		}
 	]

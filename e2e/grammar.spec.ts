@@ -150,6 +150,47 @@ test('a wrong typed answer is shown and the point comes round again', async ({ p
 	await expect(page.getByRole('group', { name: 'Options' })).toBeVisible();
 });
 
+test('a wrong typed gap names the noun gender', async ({ page }) => {
+	await page.goto('/grammar/e2e-haben/practice');
+	await page.getByLabel('Answer').fill('hast');
+	await page.getByRole('button', { name: 'Check' }).click();
+
+	await expect(page.getByTestId('feedback')).toContainText('Wrong.');
+	await expect(page.getByTestId('gender-note')).toHaveText('Hunger is masculine (der Hunger)');
+});
+
+test('a wrong choice gap names the noun gender', async ({ page }) => {
+	await page.goto('/grammar/e2e-sein/practice');
+	await page.getByLabel('Answer').fill('bin');
+	await page.getByRole('button', { name: 'Check' }).click();
+	await page.getByRole('button', { name: 'Next' }).click();
+	await page
+		.getByRole('group', { name: 'Options' })
+		.getByRole('button', { name: 'ist', exact: true })
+		.click();
+
+	await expect(page.getByTestId('feedback')).toHaveText('Wrong. Expected bist');
+	await expect(page.getByTestId('gender-note')).toHaveText('Freund is masculine (der Freund)');
+});
+
+test('guard: a correct answer shows no gender note', async ({ page }) => {
+	await page.goto('/grammar/e2e-haben/practice');
+	await page.getByLabel('Answer').fill('habe');
+	await page.getByRole('button', { name: 'Check' }).click();
+
+	await expect(page.getByTestId('feedback')).toHaveText('Correct');
+	await expect(page.getByTestId('gender-note')).toHaveCount(0);
+});
+
+test('guard: a wrong answer on an item without a noun shows no gender note', async ({ page }) => {
+	await page.goto('/grammar/e2e-sein/practice');
+	await page.getByLabel('Answer').fill('bist');
+	await page.getByRole('button', { name: 'Check' }).click();
+
+	await expect(page.getByTestId('feedback')).toContainText('Wrong.');
+	await expect(page.getByTestId('gender-note')).toHaveCount(0);
+});
+
 async function answerTyped(page: Page, sentence: string, answer: string) {
 	await expect(page.getByTestId('sentence')).toHaveText(sentence);
 	await page.getByLabel('Answer').fill(answer);
