@@ -1,0 +1,52 @@
+{
+	"id": "deshalb-trotzdem",
+	"level": "A2",
+	"title": "Deshalb and trotzdem",
+	"explanation": "Deshalb means therefore or that is why, and trotzdem means nevertheless. At the start of the second clause neither sends the verb to the end, unlike weil: the verb comes straight after, then the subject. Es ist spät, deshalb gehen wir nach Hause. Er ist müde, trotzdem arbeitet er. Both words can also stand after the verb: Wir bleiben trotzdem zu Hause.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "deshalb-trotzdem-bestellen",
+			"type": "typed",
+			"sentence": "Ich habe Hunger, deshalb ___ ich eine Pizza. (bestellen)",
+			"translation": "I am hungry, so I order a pizza.",
+			"accepted": ["bestelle"],
+			"reviewed": false
+		},
+		{
+			"id": "deshalb-trotzdem-test",
+			"type": "typed",
+			"sentence": "Der Test ist schwer, trotzdem ___ sie keine Angst. (haben)",
+			"translation": "The test is hard, but she is not afraid anyway.",
+			"accepted": ["hat"],
+			"reviewed": false
+		},
+		{
+			"id": "deshalb-trotzdem-kinder",
+			"type": "choice",
+			"sentence": "Es ist kalt, trotzdem ___ draußen. (spielen, die Kinder)",
+			"translation": "It is cold, but the children play outside anyway.",
+			"accepted": ["spielen die Kinder"],
+			"distractors": ["die Kinder spielen", "die Kinder spielt"],
+			"reviewed": false
+		},
+		{
+			"id": "deshalb-trotzdem-trotzdem",
+			"type": "choice",
+			"sentence": "Er ist krank, ___ geht er zur Arbeit. (nevertheless, verb next)",
+			"translation": "He is ill, but he goes to work anyway.",
+			"accepted": ["trotzdem"],
+			"distractors": ["weil", "dass", "denn"],
+			"reviewed": false
+		},
+		{
+			"id": "deshalb-trotzdem-deshalb",
+			"type": "choice",
+			"sentence": "Es regnet, ___ nehme ich einen Schirm. (that is why, verb next)",
+			"translation": "It is raining, so I take an umbrella.",
+			"accepted": ["deshalb"],
+			"distractors": ["weil", "dass", "denn"],
+			"reviewed": false
+		}
+	]
+}
