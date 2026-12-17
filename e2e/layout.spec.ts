@@ -351,6 +351,18 @@ test.describe('secondary buttons, feedback and the session summary', () => {
 		expect(parseFloat(width)).toBeGreaterThanOrEqual(3);
 	});
 
+	test('an explanation is a panel with generous line spacing', async ({ page }) => {
+		await page.goto('/grammar/e2e-haben');
+		const block = page.getByTestId('explanation');
+		await expect(block).toBeVisible();
+
+		const width = await styleOf(block, 'border-top-width');
+		const lineHeight = parseFloat(await styleOf(block.locator('p').first(), 'line-height'));
+		const fontSize = parseFloat(await styleOf(block.locator('p').first(), 'font-size'));
+		expect(parseFloat(width)).toBeGreaterThanOrEqual(1);
+		expect(lineHeight / fontSize).toBeGreaterThanOrEqual(1.6);
+	});
+
 	test('the finished session is a panel', async ({ page }) => {
 		await page.goto('/flashcards/a1-food/study');
 		for (let i = 0; i < 6; i++) {
