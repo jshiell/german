@@ -45,8 +45,12 @@ function matchWithRules(answer: string, variant: string): MarkingRule[] | null {
 	return RULE_ORDER.filter((rule) => used.has(rule));
 }
 
+export function normaliseAnswer(rawAnswer: string): string {
+	return rawAnswer.trim().normalize('NFC');
+}
+
 export function mark(rawAnswer: string, rawAccepted: string[]): MarkResult {
-	const answer = rawAnswer.trim().normalize('NFC');
+	const answer = normaliseAnswer(rawAnswer);
 	const accepted = rawAccepted.map((variant) => variant.normalize('NFC'));
 	const [first] = accepted;
 	if (first === undefined) throw new Error('mark needs at least one accepted answer');
