@@ -52,6 +52,26 @@ for (const colorScheme of ['light', 'dark'] as const) {
 				await expectNoViolations(page);
 			});
 
+			test('a wrong typed answer on an English card', async ({ page }) => {
+				await page.goto('/flashcards/a1-food/study');
+				await reviewAllCardsEasy(page, 3);
+				await page.getByRole('checkbox', { name: 'Typed' }).check();
+				await page.getByLabel('Answer').fill('Brod');
+				await page.getByRole('button', { name: 'Check' }).click();
+
+				await expect(page.getByTestId('typed').locator('.miss')).toHaveText(['d']);
+				await expectNoViolations(page);
+			});
+
+			test('a wrong typed grammar gap', async ({ page }) => {
+				await page.goto('/grammar/e2e-sein/practice');
+				await page.getByLabel('Answer').fill('bist');
+				await page.getByRole('button', { name: 'Check' }).click();
+
+				await expect(page.getByTestId('typed').locator('.miss')).toHaveText(['st']);
+				await expectNoViolations(page);
+			});
+
 			test('a finished study session', async ({ page }) => {
 				await page.goto('/flashcards/a1-food/study');
 				await reviewAllCardsEasy(page, 6);

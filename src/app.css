@@ -6,6 +6,7 @@
 	--border: #d6d7dc;
 	--accent: #2250c8;
 	--on-accent: #ffffff;
+	--error: #b3261e;
 	--space-1: 0.25rem;
 	--space-2: 0.5rem;
 	--space-3: 1rem;
@@ -25,6 +26,7 @@
 		--border: #3a3c44;
 		--accent: #8ab4ff;
 		--on-accent: #0b1220;
+		--error: #ff8a80;
 	}
 }
 
@@ -137,6 +139,17 @@ a {
 	border-left: 4px solid var(--accent);
 	border-radius: var(--radius);
 	background: var(--surface);
+	overflow-wrap: anywhere;
+}
+
+.typed {
+	white-space: pre-wrap;
+}
+
+.miss {
+	color: var(--error);
+	text-decoration: underline wavy;
+	text-underline-offset: 0.2em;
 }
 
 .summary {

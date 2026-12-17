@@ -376,3 +376,47 @@ test.describe('colour scheme', () => {
 		});
 	});
 });
+
+test.describe('wrong typed answers', () => {
+	async function wrongTypedGap(page: Page, answer: string) {
+		await page.goto('/grammar/e2e-sein/practice');
+		await page.getByLabel('Answer').fill(answer);
+		await page.getByRole('button', { name: 'Check' }).click();
+		await expect(page.getByTestId('feedback')).toContainText('Wrong.');
+	}
+
+	for (const colorScheme of ['light', 'dark'] as const) {
+		test.describe(`${colorScheme} scheme`, () => {
+			test.use({ colorScheme });
+
+			test('a missed character is red with a wavy underline', async ({ page }) => {
+				await wrongTypedGap(page, 'bist');
+
+				const miss = page.getByTestId('typed').locator('.miss');
+				const [red, green, blue] = (
+					await miss.evaluate((element) => getComputedStyle(element).color)
+				)
+					.match(/\d+/g)!
+					.map(Number) as [number, number, number];
+				expect(red).toBeGreaterThan(green + 60);
+				expect(red).toBeGreaterThan(blue + 60);
+				expect(
+					await miss.evaluate((element) => getComputedStyle(element).textDecorationStyle)
+				).toBe('wavy');
+			});
+		});
+	}
+
+	test.describe('at 320px', () => {
+		test.use({ viewport: { width: 320, height: 800 } });
+
+		test('a long wrong answer does not scroll sideways', async ({ page }) => {
+			await wrongTypedGap(page, 'x'.repeat(60));
+
+			const overflow = await page.evaluate(
+				() => document.documentElement.scrollWidth - document.documentElement.clientWidth
+			);
+			expect(overflow).toBeLessThanOrEqual(0);
+		});
+	});
+});
