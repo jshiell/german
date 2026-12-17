@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { resolve } from '$app/paths';
 	import { onMount } from 'svelte';
 	import { LEVELS, type Level } from '#lib/levels.ts';
 	import { getProgressStore } from '#lib/progress/browser.ts';
@@ -88,6 +89,8 @@
 <svelte:head>
 	<title>Settings – German Review</title>
 </svelte:head>
+
+<p class="actions"><a href={resolve('/')}>Back to home</a></p>
 
 <h1>Settings</h1>
 

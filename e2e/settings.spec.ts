@@ -1,6 +1,17 @@
 import { readFile } from 'node:fs/promises';
 import { expect, test } from '@playwright/test';
 
+test('the settings page links back to the home page', async ({ page }) => {
+	await page.goto('/settings');
+	const home = page.getByRole('link', { name: 'Back to home' });
+	await expect(home).toHaveCount(1);
+
+	await home.click();
+
+	await expect(page).toHaveURL('/');
+	await expect(page.getByTestId('dashboard')).toBeVisible();
+});
+
 test('choosing a level saves it and keeps it after a reload', async ({ page }) => {
 	await page.goto('/settings');
 	const group = page.getByRole('group', { name: 'Level' });
