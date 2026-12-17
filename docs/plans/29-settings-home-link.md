@@ -37,4 +37,6 @@ The Settings page gets a "Back to home" link, first on the page, like the flashc
 - `e2e/a11y.spec.ts` and `e2e/layout.spec.ts` scans of `/settings` (via `e2e/pages.ts:7`) now include the link; unchanged.
 
 ## Deviations
-
+- Cycle 1 (`70a790f`): the new test failed on `toHaveCount(1)` before the change; 10x rerun passed.
+- Cycle 2 (`d328329`): both guards passed on first run; 10x rerun passed (20). Mutation check (link moved to the end of the page): the first-child assertion failed. The Tab assertion was not reached, because the first-child assertion fails first, so it was not checked on its own.
+- Final results (cycle 3): `npm run verify` exit 0 (413 unit, 221 e2e).

@@ -71,6 +71,7 @@ Text-only German review site (A1–B2): flashcards and grammar gap exercises. Ro
 - The gender drill is unscheduled: it takes no store and writes no progress.
 - Shared by flashcards and grammar: `scheduling/queue.ts` (`buildKeyedQueue`), `scheduling/review.ts` (`reviewItem`, which returns `{ dueAt, reps }`), the generic `Session<T>` in `flashcards/session.ts`, `marking/rule-text.ts` and `SessionDone.svelte`.
 - `SessionDone.svelte` (finished and empty screens) ends with a `<p class="actions">` "Back to home" link after the "more" button; it takes no focus, the button keeps it. A finished screen therefore has two links with this name (layout, top; `SessionDone`, bottom), so tests find the bottom one relative to the screen (`getByTestId('reviewed')` then `xpath=following::a`), never by name alone or `.last()`.
+- `src/routes/settings/+page.svelte` has its own "Back to home" link (`<p class="actions">`), first in the page before the h1 and its first Tab stop (nothing there auto-focuses). It is in the page, not a layout, because Settings is one route; `keyboard.spec.ts` pins the first position and the Tab stop.
 
 ## Grammar
 
