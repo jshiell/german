@@ -48,3 +48,12 @@ After a wrong answer to a grammar gap that turns on a noun's gender, the feedbac
 - New cases go in `grammar.spec.ts`, `a11y.spec.ts`, `validate.test.ts`, `gender-note.test.ts` and `seed.test.ts`.
 
 ## Deviations
+
+- Cycles 1 and 2 (`16379c8`, `04cf730`): cycle 1 added the shape only (`NounSchema` with the `GENDERS` list, optional on both variants); cycle 2 added the whole-word rule, with the choice, invalid-gender, unknown-key and umlaut tests in the same commit. The guards the plan put in a separate commit shipped with the rule.
+- Cycle 4 (`fb39737`): the choice test clicks `ist` with `exact: true` (a substring match also hit `bist`).
+- Cycle 5 (`175e9b4`): the guard has a pinned-count table `[level, count]`, A1 only here, so it passes alone. 22 A1 items got `noun`; the scripted check (drop `noun`, deep-compare with `HEAD`, key order) found no differences.
+- Cycle 6 (`fe53b24`): 12 A2 items got `noun`; the guard table widened to A1 24, A2 14, B1 0, B2 0 in the same commit as the content, so it has no red phase.
+
+### Final results
+
+`npm run verify` exits 0: 438 unit tests, 235 e2e tests.
