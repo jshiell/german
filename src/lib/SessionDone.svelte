@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { resolve } from '$app/paths';
 	import { focusOnMount } from '#lib/focus.ts';
 	import type { SessionSummary } from '#lib/flashcards/session.ts';
 
@@ -18,6 +19,7 @@
 	{#if more}
 		<button type="button" disabled={more.pending} onclick={more.onclick}>{more.label}</button>
 	{/if}
+	<p class="actions"><a href={resolve('/')}>Back to home</a></p>
 {:else}
 	<h2>Session complete</h2>
 	<div class="summary">
@@ -32,4 +34,5 @@
 			{more.label}
 		</button>
 	{/if}
+	<p class="actions"><a href={resolve('/')}>Back to home</a></p>
 {/if}

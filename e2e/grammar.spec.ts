@@ -147,6 +147,31 @@ test('level practice runs the due points to a summary, then has nothing left', a
 	await expect(page.getByText('Nothing to practise')).toBeVisible();
 });
 
+test('level practice offers a way back home when finished and when empty', async ({ page }) => {
+	await chooseLevel(page, 'A1');
+	await page.goto('/grammar/practice');
+	await answerTyped(page, 'Ich ___ Hunger.', 'habe');
+	await answerTyped(page, 'Ich ___ müde.', 'bin');
+	await answerTyped(page, 'Ich ___ Hunger.', 'habe');
+	await page.getByRole('group', { name: 'Options' }).getByRole('button', { name: 'bist' }).click();
+	await page.getByRole('button', { name: 'Next' }).click();
+	await expect(page.getByTestId('reviewed')).toHaveText('4 reviewed');
+	const finishedHome = page
+		.getByTestId('reviewed')
+		.locator('xpath=following::a[normalize-space()="Back to home"]');
+	await expect(finishedHome).toBeVisible();
+
+	await page.reload();
+
+	const emptyHome = page
+		.getByText('Nothing to practise')
+		.locator('xpath=following::a[normalize-space()="Back to home"]');
+	await expect(emptyHome).toBeVisible();
+	await emptyHome.click();
+	await expect(page).toHaveURL('/');
+	await expect(page.getByTestId('dashboard')).toBeVisible();
+});
+
 test('level practice queues only the points not yet answered', async ({ page }) => {
 	await chooseLevel(page, 'A1');
 	await page.goto('/grammar/e2e-haben/practice');

@@ -88,6 +88,24 @@ test('grading a card saves it and shows the next one', async ({ page }) => {
 	await expect(page.getByTestId('front')).toHaveText('die Milch');
 });
 
+test('the finished session offers a way back home', async ({ page }) => {
+	await page.goto('/flashcards/a1-food/study');
+	for (let i = 0; i < 6; i++) {
+		await page.getByRole('button', { name: 'Reveal' }).click();
+		await page.getByRole('button', { name: 'Easy' }).click();
+	}
+	await expect(page.getByTestId('reviewed')).toHaveText('6 reviewed');
+
+	const home = page
+		.getByTestId('reviewed')
+		.locator('xpath=following::a[normalize-space()="Back to home"]');
+	await expect(home).toBeVisible();
+	await home.click();
+
+	await expect(page).toHaveURL('/');
+	await expect(page.getByTestId('dashboard')).toBeVisible();
+});
+
 test('grading every card easy ends the session with a summary', async ({ page }) => {
 	await page.goto('/flashcards/a1-food/study');
 
