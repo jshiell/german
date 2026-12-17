@@ -105,4 +105,9 @@ describe('README.md', () => {
 			expect(GITIGNORED).not.toContain(target.split('/')[0]);
 		}
 	});
+
+	it('documents running and building the app', () => {
+		expect(scriptsNamed(readme())).toEqual(expect.arrayContaining(['dev', 'build']));
+		expect(relativeLinks(readme())).toContain('docs/deploy.md');
+	});
 });
