@@ -98,14 +98,26 @@ const itemFields = {
 	reviewed: z.boolean()
 };
 
+const nounInSentence = (item: { sentence: string; noun?: { word: string } | undefined }) =>
+	item.noun === undefined ||
+	(item.sentence.normalize('NFC').match(/\p{L}+/gu) ?? ([] as string[])).includes(
+		item.noun.word.normalize('NFC')
+	);
+
+const nounRule = {
+	path: ['noun', 'word'],
+	message: 'the noun word must be a whole word of the sentence'
+};
+
 export const GrammarItemSchema = z.discriminatedUnion('type', [
-	z.strictObject({ ...itemFields, type: z.literal('typed') }),
+	z.strictObject({ ...itemFields, type: z.literal('typed') }).refine(nounInSentence, nounRule),
 	z
 		.strictObject({
 			...itemFields,
 			type: z.literal('choice'),
 			distractors: z.array(z.string().min(1)).min(1)
 		})
+		.refine(nounInSentence, nounRule)
 		.refine((item) => !item.distractors.some((d) => item.accepted.includes(d)), {
 			path: ['distractors'],
 			message: 'a distractor may not be an accepted answer'

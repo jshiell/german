@@ -356,6 +356,64 @@ describe('noun on an item', () => {
 	it('accepts a typed item with a noun', () => {
 		expect(validateItem(busItem).errors).toEqual([]);
 	});
+
+	it.each([
+		['a word missing from the sentence', { word: 'Tisch', gender: 'masculine' }, busItem.sentence],
+		[
+			'a word that is only part of a longer one',
+			{ word: 'Kind', gender: 'neuter' },
+			'Mit ___ Kindern.'
+		]
+	])('rejects %s', (_name, noun, sentence) => {
+		const { errors } = validateItem({ ...busItem, noun, sentence });
+
+		expect(errors).toHaveLength(1);
+		expect(errors[0]).toMatchObject({ path: 'items.0.noun.word' });
+	});
+
+	it('rejects a missing noun word on a choice item too', () => {
+		const choice = { ...busItem, type: 'choice', distractors: ['der'] };
+
+		const { errors } = validateItem({ ...choice, noun: { word: 'Tisch', gender: 'masculine' } });
+
+		expect(errors).toHaveLength(1);
+		expect(errors[0]).toMatchObject({ path: 'items.0.noun.word' });
+	});
+
+	it('accepts a noun on a choice item', () => {
+		const choice = { ...busItem, type: 'choice', distractors: ['der'] };
+
+		expect(validateItem(choice).errors).toEqual([]);
+	});
+
+	it('rejects a gender that is not one of the four (guard)', () => {
+		const { errors } = validateItem({ ...busItem, noun: { word: 'Bus', gender: 'common' } });
+
+		expect(errors).toHaveLength(1);
+		expect(errors[0]).toMatchObject({ path: 'items.0.noun.gender' });
+	});
+
+	it('rejects an unknown key inside the noun (guard)', () => {
+		const { errors } = validateItem({
+			...busItem,
+			noun: { word: 'Bus', gender: 'masculine', x: 1 }
+		});
+
+		expect(errors).toHaveLength(1);
+		expect(errors[0]?.path).toBe('items.0.noun');
+	});
+
+	it('finds a word that has an umlaut', () => {
+		const sentence = 'Das ist ___ Mädchen.';
+
+		const { errors } = validateItem({
+			...busItem,
+			sentence,
+			noun: { word: 'Mädchen', gender: 'neuter' }
+		});
+
+		expect(errors).toEqual([]);
+	});
 });
 
 describe('gap marker', () => {
