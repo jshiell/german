@@ -1,0 +1,52 @@
+{
+	"id": "wenn-clauses",
+	"level": "A2",
+	"title": "Wenn-clauses",
+	"explanation": "Wenn means if, whenever or when (present or future). The verb goes to the end of the wenn clause, and the main clause then starts with its verb: Wenn ich müde bin, gehe ich früh ins Bett. A comma separates the two clauses. Als is for a single event in the past.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "wenn-clauses-wenn",
+			"type": "choice",
+			"sentence": "___ der Zug zu spät kommt, nehme ich ein Taxi. (if, verb last)",
+			"translation": "If the train is late, I take a taxi.",
+			"accepted": ["Wenn"],
+			"distractors": ["Weil", "Dass", "Denn"],
+			"reviewed": false
+		},
+		{
+			"id": "wenn-clauses-verb-last",
+			"type": "typed",
+			"sentence": "Wenn ich Zeit ___, rufe ich dich an. (haben)",
+			"translation": "If I have time, I will call you.",
+			"accepted": ["habe"],
+			"reviewed": false
+		},
+		{
+			"id": "wenn-clauses-swap",
+			"type": "typed",
+			"sentence": "Wenn du müde bist, ___ du nach Hause gehen. (können)",
+			"translation": "If you are tired, you can go home.",
+			"accepted": ["kannst"],
+			"reviewed": false
+		},
+		{
+			"id": "wenn-clauses-order",
+			"type": "choice",
+			"sentence": "Wenn es kalt ist, ___ einen Tee. (trinken, ich)",
+			"translation": "If it is cold, I drink a tea.",
+			"accepted": ["trinke ich"],
+			"distractors": ["ich trinke", "ich trinken"],
+			"reviewed": false
+		},
+		{
+			"id": "wenn-clauses-whenever",
+			"type": "choice",
+			"sentence": "Ich rufe dich an, ___ ich Zeit habe. (if / whenever)",
+			"translation": "I call you whenever I have time.",
+			"accepted": ["wenn"],
+			"distractors": ["als", "ob", "dass"],
+			"reviewed": false
+		}
+	]
+}
