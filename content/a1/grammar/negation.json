@@ -11,6 +11,7 @@
 			"sentence": "Ich habe ___ Auto. (not a)",
 			"translation": "I do not have a car.",
 			"accepted": ["kein"],
+			"noun": { "word": "Auto", "gender": "neuter" },
 			"reviewed": true
 		},
 		{
@@ -28,6 +29,7 @@
 			"sentence": "Das ist ___ Lampe. (not a)",
 			"translation": "That is not a lamp.",
 			"accepted": ["keine"],
+			"noun": { "word": "Lampe", "gender": "feminine" },
 			"reviewed": true
 		},
 		{
@@ -37,6 +39,7 @@
 			"translation": "I do not have a brother.",
 			"accepted": ["keinen"],
 			"distractors": ["kein", "keine", "nicht"],
+			"noun": { "word": "Bruder", "gender": "masculine" },
 			"reviewed": true
 		},
 		{

@@ -11,6 +11,7 @@
 			"sentence": "Ich sehe ___ Mann. (der)",
 			"translation": "I see the man.",
 			"accepted": ["den"],
+			"noun": { "word": "Mann", "gender": "masculine" },
 			"reviewed": true
 		},
 		{
@@ -20,6 +21,7 @@
 			"translation": "I have a dog.",
 			"accepted": ["einen"],
 			"distractors": ["ein", "eine", "einer"],
+			"noun": { "word": "Hund", "gender": "masculine" },
 			"reviewed": true
 		},
 		{
@@ -28,6 +30,7 @@
 			"sentence": "Er kauft ___ Tisch. (ein)",
 			"translation": "He buys a table.",
 			"accepted": ["einen"],
+			"noun": { "word": "Tisch", "gender": "masculine" },
 			"reviewed": true
 		},
 		{
@@ -37,6 +40,7 @@
 			"translation": "We see the woman.",
 			"accepted": ["die"],
 			"distractors": ["den", "der", "das"],
+			"noun": { "word": "Frau", "gender": "feminine" },
 			"reviewed": true
 		},
 		{
@@ -45,6 +49,7 @@
 			"sentence": "Ich habe ___ Bruder. (kein)",
 			"translation": "I do not have a brother.",
 			"accepted": ["keinen"],
+			"noun": { "word": "Bruder", "gender": "masculine" },
 			"reviewed": true
 		}
 	]

@@ -11,6 +11,7 @@
 			"sentence": "___ Tisch ist neu. (the)",
 			"translation": "The table is new.",
 			"accepted": ["Der"],
+			"noun": { "word": "Tisch", "gender": "masculine" },
 			"reviewed": true
 		},
 		{
@@ -20,6 +21,7 @@
 			"translation": "The lamp is big.",
 			"accepted": ["Die"],
 			"distractors": ["Der", "Das"],
+			"noun": { "word": "Lampe", "gender": "feminine" },
 			"reviewed": true
 		},
 		{
@@ -28,6 +30,7 @@
 			"sentence": "___ Buch ist gut. (the)",
 			"translation": "The book is good.",
 			"accepted": ["Das"],
+			"noun": { "word": "Buch", "gender": "neuter" },
 			"reviewed": true
 		},
 		{
@@ -37,6 +40,7 @@
 			"translation": "The children are playing.",
 			"accepted": ["Die"],
 			"distractors": ["Der", "Das"],
+			"noun": { "word": "Kinder", "gender": "plural" },
 			"reviewed": true
 		},
 		{
@@ -46,6 +50,7 @@
 			"translation": "The dog is small.",
 			"accepted": ["Der"],
 			"distractors": ["Die", "Das"],
+			"noun": { "word": "Hund", "gender": "masculine" },
 			"reviewed": true
 		}
 	]

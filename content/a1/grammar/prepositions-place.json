@@ -54,6 +54,7 @@
 			"translation": "The cat is sitting on the table.",
 			"accepted": ["dem"],
 			"distractors": ["der", "den", "das"],
+			"noun": { "word": "Tisch", "gender": "masculine" },
 			"reviewed": true
 		}
 	]

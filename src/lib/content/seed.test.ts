@@ -52,6 +52,38 @@ describe('seed content', () => {
 		}
 	);
 
+	// Items whose gap is a determiner turn on the gender of the noun beside it.
+	const DETERMINERS = new Set(
+		(
+			'der die das dem den des ein eine einen einem einer eines kein keine keinen keinem keiner ' +
+			'mein meine meinen meinem meiner dein deine deinen deinem deiner sein seine seinen seinem ' +
+			'seiner ihr ihre ihren ihrem ihrer unser unsere unseren unserem unserer euer eure euren ' +
+			'eurem eurer zur zum im am ins beim vom'
+		).split(' ')
+	);
+	// The usual error there is the preposition or the owner, not the noun's gender.
+	const EXEMPT_FROM_NOUN = new Set([
+		'time-prepositions-im',
+		'time-prepositions-am',
+		'possessives-seine',
+		'possessives-ihr'
+	]);
+	const DETERMINER_ITEMS: [string, number][] = [['A1', 24]];
+
+	it.each(DETERMINER_ITEMS)('names the noun of every %s determiner gap', (level, count) => {
+		const determinerItems = content.grammar
+			.filter((p) => p.level === level)
+			.flatMap((p) => p.items)
+			.filter((item) => item.accepted.some((answer) => DETERMINERS.has(answer.toLowerCase())));
+
+		expect(determinerItems).toHaveLength(count);
+		expect(
+			determinerItems
+				.filter((item) => !EXEMPT_FROM_NOUN.has(item.id) && !item.noun)
+				.map((item) => item.id)
+		).toEqual([]);
+	});
+
 	it('keeps language names out of the nouns, so the gender drill skips them', () => {
 		const languages = ['englisch', 'deutsch-sprache', 'franzoesisch', 'spanisch', 'italienisch'];
 		const words = content.decks.flatMap((d) => d.words).filter((w) => languages.includes(w.id));

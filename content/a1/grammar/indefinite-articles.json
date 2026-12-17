@@ -11,6 +11,7 @@
 			"sentence": "Das ist ___ Tisch. (a)",
 			"translation": "That is a table.",
 			"accepted": ["ein"],
+			"noun": { "word": "Tisch", "gender": "masculine" },
 			"reviewed": true
 		},
 		{
@@ -19,6 +20,7 @@
 			"sentence": "Das ist ___ Lampe. (a)",
 			"translation": "That is a lamp.",
 			"accepted": ["eine"],
+			"noun": { "word": "Lampe", "gender": "feminine" },
 			"reviewed": true
 		},
 		{
@@ -28,6 +30,7 @@
 			"translation": "That is a book.",
 			"accepted": ["ein"],
 			"distractors": ["eine", "einen"],
+			"noun": { "word": "Buch", "gender": "neuter" },
 			"reviewed": true
 		},
 		{
@@ -37,6 +40,7 @@
 			"translation": "That is a woman.",
 			"accepted": ["eine"],
 			"distractors": ["ein", "einen"],
+			"noun": { "word": "Frau", "gender": "feminine" },
 			"reviewed": true
 		},
 		{
@@ -45,6 +49,7 @@
 			"sentence": "Das ist ___ Hund. (a)",
 			"translation": "That is a dog.",
 			"accepted": ["ein"],
+			"noun": { "word": "Hund", "gender": "masculine" },
 			"reviewed": true
 		}
 	]
