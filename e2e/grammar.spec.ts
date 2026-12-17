@@ -7,6 +7,23 @@ async function chooseLevel(page: Page, level: string) {
 	await expect(page.getByText('Level saved')).toBeVisible();
 }
 
+for (const path of [
+	'/grammar',
+	'/grammar/e2e-haben',
+	'/grammar/e2e-haben/practice',
+	'/grammar/practice',
+	'/grammar/zz-nope'
+]) {
+	test(`${path} links back to the home page`, async ({ page }) => {
+		await page.goto(path);
+
+		await page.getByRole('link', { name: 'Back to home' }).click();
+
+		await expect(page).toHaveURL('/');
+		await expect(page.getByTestId('dashboard')).toBeVisible();
+	});
+}
+
 test('the grammar browser lists the points of the chosen level', async ({ page }) => {
 	await chooseLevel(page, 'A1');
 	await page.goto('/grammar');

@@ -51,3 +51,5 @@ The screen shown when a study or practice session ends (and the "nothing to stud
 
 ## Deviations
 
+- Cycle 1 (`3fa3a74`): the three red tests were confirmed failing before the change (2 tests, covering the finished, and via reload, empty screens); 10x rerun passed (20).
+- Cycle 2: with `grammar/+layout.svelte` added and `keyboard.spec.ts` unchanged, the full e2e suite passed except the `/grammar/zz-nope` row, so Tab after Next goes to the first option, not the top link; `keyboard.spec.ts` is not edited (Decision 8). Adding `grammar/+error.svelte` turned the 404 row green.
