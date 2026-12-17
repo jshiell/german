@@ -52,3 +52,9 @@ Two styling changes. First, progress (the streak and the "Flashcards: 6 of 6 car
 
 ## Deviations
 
+- Cycle 1 (`3cb382e`): test and implementation were written together (trivial pure function), so no separate red run.
+- Cycle 4 (`2e323d2`): the Study and Practise links follow the panel instead of being interleaved with the progress lines, as planned.
+- Cycle 5 (`09a7417`): the status class also went on the `SessionDone` empty text and the list-page sentences. The red test covers home "Nothing to study", the empty study screen and the settings "Progress imported" (not every message).
+- Cycle 6: offenders were 6 of A1 (`ddcaf4d`) and 16 of A2 (`1c383c3`), 22 in all as expected. `dative-articles` needed two cuts, since one left a paragraph over 300. The A1 guard was parametrised to A1 only in 6a and widened to every level in 6b. The whole-file check against `HEAD` passed for each edited file.
+- Cycle 7: docs only (AGENTS.md).
+- Final results: see the closing report (gate: 421 unit, 228 e2e).
