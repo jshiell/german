@@ -1,0 +1,52 @@
+{
+	"id": "polite-requests",
+	"level": "A2",
+	"title": "Polite requests",
+	"explanation": "To ask politely, use könnten, würden or hätte as fixed forms: Könnten Sie bitte langsamer sprechen? Würden Sie bitte warten? Ich hätte gern einen Tisch. In the question, the second verb goes to the end as an infinitive.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "polite-requests-koennten",
+			"type": "choice",
+			"sentence": "___ Sie mir bitte den Weg erklären? (können, polite)",
+			"translation": "Could you explain the way to me, please?",
+			"accepted": ["Könnten"],
+			"distractors": ["Könnte", "Kannst", "Kann"],
+			"reviewed": false
+		},
+		{
+			"id": "polite-requests-haette",
+			"type": "typed",
+			"sentence": "Ich ___ gern einen Tee. (haben, polite)",
+			"translation": "I would like a tea.",
+			"accepted": ["hätte"],
+			"reviewed": false
+		},
+		{
+			"id": "polite-requests-wuerden",
+			"type": "typed",
+			"sentence": "___ Sie bitte das Fenster schließen? (werden, polite)",
+			"translation": "Would you close the window, please?",
+			"accepted": ["Würden"],
+			"reviewed": false
+		},
+		{
+			"id": "polite-requests-infinitive",
+			"type": "choice",
+			"sentence": "Würden Sie mir bitte das Salz ___? (to give)",
+			"translation": "Would you pass me the salt, please?",
+			"accepted": ["geben"],
+			"distractors": ["gibt", "gegeben", "gab"],
+			"reviewed": false
+		},
+		{
+			"id": "polite-requests-haette-zimmer",
+			"type": "choice",
+			"sentence": "Ich ___ gern ein Zimmer mit Bad. (haben, polite)",
+			"translation": "I would like a room with a bathroom.",
+			"accepted": ["hätte"],
+			"distractors": ["hätten", "hättest", "hatte"],
+			"reviewed": false
+		}
+	]
+}
