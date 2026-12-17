@@ -25,18 +25,14 @@ describe('seed content', () => {
 		expect([...points].sort()).toEqual([...(listed.points ?? [])].sort());
 	});
 
-	// A2 joins in the next commit, once its explanations are split.
-	it.each(LEVELS.filter((level) => level === 'A1'))(
-		'keeps every %s explanation paragraph at 300 characters or fewer',
-		(level) => {
-			const offenders = content.grammar
-				.filter((p) => p.level === level)
-				.filter((p) => explanationParagraphs(p.explanation).some((text) => text.length > 300))
-				.map((p) => p.id);
+	it.each(LEVELS)('keeps every %s explanation paragraph at 300 characters or fewer', (level) => {
+		const offenders = content.grammar
+			.filter((p) => p.level === level)
+			.filter((p) => explanationParagraphs(p.explanation).some((text) => text.length > 300))
+			.map((p) => p.id);
 
-			expect(offenders).toEqual([]);
-		}
-	);
+		expect(offenders).toEqual([]);
+	});
 
 	it.each(LEVELS)(
 		'capitalises every %s answer option of a gap that starts the sentence',
