@@ -41,4 +41,4 @@ Adds the last "next in line" grammar point from `docs/a2-review.md` section 4 (l
 None. A grep of `src`, `e2e`, `scripts`, `content` and `docs` finds no use of `time-prepositions` outside this plan, and no test names an A2 point title or explanation; `seed.test.ts` reads `content/` generally. The e2e suite builds `e2e/content`, which this plan does not touch.
 
 ## Deviations
-
+- Cycle 0 (recorded in cycle 1): no id clashes; echo check 0 hits; nothing under `src/routes` or `src/lib` outside `src/lib/content` and test fixtures reads `released`. The only content hit for the phrase list was `Im Juli ist es heiß.` (`a1/words/months.json`), a different sentence from `Wir fahren im Juli nach Italien`, so the draft stands.
