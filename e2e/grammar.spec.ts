@@ -164,7 +164,7 @@ test('level practice runs the due points to a summary, then has nothing left', a
 	await expect(page.getByText('Nothing to practise')).toBeVisible();
 });
 
-test('level practice offers a way back home when finished and when empty', async ({ page }) => {
+async function finishLevelPractice(page: Page) {
 	await chooseLevel(page, 'A1');
 	await page.goto('/grammar/practice');
 	await answerTyped(page, 'Ich ___ Hunger.', 'habe');
@@ -173,10 +173,23 @@ test('level practice offers a way back home when finished and when empty', async
 	await page.getByRole('group', { name: 'Options' }).getByRole('button', { name: 'bist' }).click();
 	await page.getByRole('button', { name: 'Next' }).click();
 	await expect(page.getByTestId('reviewed')).toHaveText('4 reviewed');
+}
+
+test('the finished level practice offers a way back home', async ({ page }) => {
+	await finishLevelPractice(page);
+
 	const finishedHome = page
 		.getByTestId('reviewed')
 		.locator('xpath=following::a[normalize-space()="Back to home"]');
 	await expect(finishedHome).toBeVisible();
+	await finishedHome.click();
+
+	await expect(page).toHaveURL('/');
+	await expect(page.getByTestId('dashboard')).toBeVisible();
+});
+
+test('the empty level practice offers a way back home', async ({ page }) => {
+	await finishLevelPractice(page);
 
 	await page.reload();
 
