@@ -1,0 +1,51 @@
+{
+	"id": "time-prepositions",
+	"level": "A2",
+	"title": "Time prepositions",
+	"explanation": "Use am for days and parts of the day, but in der Nacht: am Montag, am Abend. Use im for months and seasons: im Mai, im Winter. Use um for clock times: um halb sieben. Vor means ago and comes before the time, and seit means since or for; both take the dative: vor einer Woche, seit zwei Monaten. After seit German uses the present tense where English says have been: Er arbeitet seit zwei Monaten hier.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "time-prepositions-im",
+			"type": "choice",
+			"sentence": "Wir fahren ___ Juli nach Italien. (in)",
+			"translation": "We are going to Italy in July.",
+			"accepted": ["im"],
+			"distractors": ["am", "um", "an"],
+			"reviewed": false
+		},
+		{
+			"id": "time-prepositions-um",
+			"type": "typed",
+			"sentence": "Wir essen ___ halb eins. (at)",
+			"translation": "We eat at half past twelve.",
+			"accepted": ["um"],
+			"reviewed": false
+		},
+		{
+			"id": "time-prepositions-am",
+			"type": "typed",
+			"sentence": "Er liest ___ Abend die Zeitung. (in the)",
+			"translation": "He reads the newspaper in the evening.",
+			"accepted": ["am"],
+			"reviewed": false
+		},
+		{
+			"id": "time-prepositions-seit",
+			"type": "choice",
+			"sentence": "Ich wohne ___ drei Jahren in Berlin. (since / for)",
+			"translation": "I have been living in Berlin for three years.",
+			"accepted": ["seit"],
+			"distractors": ["vor", "am", "um"],
+			"reviewed": false
+		},
+		{
+			"id": "time-prepositions-vor",
+			"type": "typed",
+			"sentence": "Er ist ___ zwei Tagen angekommen. (ago)",
+			"translation": "He arrived two days ago.",
+			"accepted": ["vor"],
+			"reviewed": false
+		}
+	]
+}
