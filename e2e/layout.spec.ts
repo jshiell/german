@@ -423,6 +423,23 @@ test.describe('secondary buttons, feedback and the session summary', () => {
 		});
 	});
 
+	test('status messages have a left edge, including Level saved and the no-level home', async ({
+		page
+	}) => {
+		const edge = (target: Locator) => styleOf(target, 'border-left-width');
+		await page.goto('/');
+		await expect(page.getByTestId('streak')).toBeVisible();
+		expect(
+			parseFloat(await edge(page.getByText('Choose a level to see your progress')))
+		).toBeGreaterThan(0);
+
+		await page.goto('/settings');
+		await page.getByRole('group', { name: 'Level' }).getByRole('radio', { name: 'A1' }).check();
+		const saved = page.getByText('Level saved');
+		await expect(saved).toBeVisible();
+		expect(parseFloat(await edge(saved))).toBeGreaterThan(0);
+	});
+
 	test('the finished session is a panel', async ({ page }) => {
 		await page.goto('/flashcards/a1-food/study');
 		for (let i = 0; i < 6; i++) {
