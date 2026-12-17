@@ -49,3 +49,5 @@ None. A grep of `src`, `e2e`, `scripts`, `package.json`, `AGENTS.md` and `docs/d
 
 ## Deviations
 
+- Cycle 1: the README tests read the file lazily inside each `it`, so the helper tests run (and pass) while the three README tests are red; no other change.
+- Final results (cycle 5): `npm run verify` exit 0 (397 unit, 191 e2e). Mermaid rendering on GitHub is unverified and left to the user.
