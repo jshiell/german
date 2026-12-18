@@ -2,13 +2,13 @@
 	"id": "damit-um-zu",
 	"level": "B1",
 	"title": "Purpose: damit and um ... zu",
-	"explanation": "Both say what something is for. Damit starts a clause with its own subject and the verb last: Ich lerne Deutsch, damit ich in Berlin arbeiten kann.\n\nUm ... zu + infinitive is shorter and is used when both parts have the same subject: Ich lerne Deutsch, um in Berlin zu arbeiten. With a separable verb zu goes inside: um früh aufzustehen.",
+	"explanation": "Both say what something is for. If the subjects differ, you need damit, with the verb last: Ich rufe dich an, damit du nicht warten musst.\n\nIf the subject is the same, um ... zu + infinitive is usual: Ich lerne Deutsch, um in Berlin zu arbeiten. With a separable verb zu goes inside: um früh aufzustehen.",
 	"reviewed": false,
 	"items": [
 		{
 			"id": "damit-um-zu-damit-subjekt",
 			"type": "choice",
-			"sentence": "Ich erkläre es dir, ___ du es verstehst.",
+			"sentence": "Ich erkläre es dir, ___ du es verstehst. (purpose)",
 			"translation": "I explain it to you so that you understand it.",
 			"accepted": ["damit"],
 			"distractors": ["um", "weil", "obwohl"],
