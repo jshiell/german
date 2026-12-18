@@ -18,6 +18,7 @@
 			"lemma": "versuchen",
 			"pos": "verb",
 			"gloss": "to try",
+			"alternatives": ["probieren"],
 			"example": {
 				"de": "Ich versuche, früher aufzustehen.",
 				"en": "I am trying to get up earlier."
@@ -62,6 +63,7 @@
 			"lemma": "benutzen",
 			"pos": "verb",
 			"gloss": "to use",
+			"alternatives": ["verwenden", "nutzen"],
 			"example": {
 				"de": "Darf ich dein Handy benutzen?",
 				"en": "May I use your phone?"

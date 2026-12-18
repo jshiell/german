@@ -29,6 +29,7 @@
 			"lemma": "ungefähr",
 			"pos": "adverb",
 			"gloss": "approximately",
+			"alternatives": ["etwa", "circa"],
 			"example": {
 				"de": "Die Reise dauert ungefähr drei Stunden.",
 				"en": "The journey takes approximately three hours."
@@ -95,6 +96,7 @@
 			"lemma": "mindestens",
 			"pos": "adverb",
 			"gloss": "at least",
+			"alternatives": ["wenigstens", "zumindest"],
 			"example": {
 				"de": "Du solltest mindestens acht Stunden schlafen.",
 				"en": "You should sleep at least eight hours."

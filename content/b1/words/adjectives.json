@@ -40,6 +40,7 @@
 			"lemma": "notwendig",
 			"pos": "adjective",
 			"gloss": "necessary",
+			"alternatives": ["nötig"],
 			"example": {
 				"de": "Ist das wirklich notwendig?",
 				"en": "Is that really necessary?"

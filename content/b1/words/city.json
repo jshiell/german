@@ -9,6 +9,7 @@
 			"article": "die",
 			"plural": "Innenstädte",
 			"gloss": "city centre",
+			"alternatives": ["das Stadtzentrum", "die Stadtmitte"],
 			"example": {
 				"de": "Die Innenstadt ist am Samstag sehr voll.",
 				"en": "The city centre is very busy on Saturday."
@@ -88,6 +89,7 @@
 			"article": "der",
 			"plural": "Bürgersteige",
 			"gloss": "pavement",
+			"alternatives": ["der Gehweg", "der Gehsteig"],
 			"example": {
 				"de": "Kinder sollen auf dem Bürgersteig gehen.",
 				"en": "Children should walk on the pavement."

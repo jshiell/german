@@ -23,7 +23,7 @@
 			"article": "der",
 			"plural": "Arbeitnehmer",
 			"gloss": "employee",
-			"alternatives": ["die Arbeitnehmerin"],
+			"alternatives": ["die Arbeitnehmerin", "der Mitarbeiter", "die Mitarbeiterin"],
 			"example": {
 				"de": "Die Arbeitnehmer haben Anspruch auf Urlaub.",
 				"en": "Employees are entitled to holiday."
@@ -37,6 +37,7 @@
 			"article": "die",
 			"plural": "Stellen",
 			"gloss": "job / position (vacancy)",
+			"alternatives": ["der Job"],
 			"example": {
 				"de": "Die Firma hat eine Stelle frei.",
 				"en": "The company has a vacancy."

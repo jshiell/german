@@ -51,6 +51,7 @@
 			"lemma": "sich streiten",
 			"pos": "verb",
 			"gloss": "to argue",
+			"alternatives": ["streiten"],
 			"example": {
 				"de": "Die Kinder streiten sich schon wieder.",
 				"en": "The children are arguing again."

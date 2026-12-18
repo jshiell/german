@@ -111,6 +111,7 @@
 			"article": "der",
 			"plural": "Mietwagen",
 			"gloss": "rental car",
+			"alternatives": ["der Leihwagen"],
 			"example": {
 				"de": "Wir haben einen Mietwagen genommen.",
 				"en": "We took a rental car."

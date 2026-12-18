@@ -60,6 +60,7 @@
 			"article": "der",
 			"plural": "Abfälle",
 			"gloss": "waste / rubbish",
+			"alternatives": ["der Müll"],
 			"example": {
 				"de": "Bitte trennen Sie den Abfall.",
 				"en": "Please separate your waste."

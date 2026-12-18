@@ -62,7 +62,7 @@
 			"article": "der",
 			"plural": "Autoren",
 			"gloss": "author",
-			"alternatives": ["die Autorin"],
+			"alternatives": ["die Autorin", "der Schriftsteller", "die Schriftstellerin"],
 			"example": {
 				"de": "Der Autor liest aus seinem Buch.",
 				"en": "The author reads from his book."

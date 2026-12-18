@@ -36,7 +36,7 @@
 			"article": "der",
 			"plural": "Nutzer",
 			"gloss": "user",
-			"alternatives": ["die Nutzerin"],
+			"alternatives": ["die Nutzerin", "der Benutzer", "die Benutzerin"],
 			"example": {
 				"de": "Die Nutzer können ihr Passwort ändern.",
 				"en": "The users can change their password."

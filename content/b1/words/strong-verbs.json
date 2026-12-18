@@ -7,6 +7,7 @@
 			"lemma": "beginnen",
 			"pos": "verb",
 			"gloss": "to begin / to start",
+			"alternatives": ["anfangen"],
 			"example": {
 				"de": "Der Unterricht begann um acht Uhr.",
 				"en": "The lesson began at eight o'clock."
@@ -73,6 +74,7 @@
 			"lemma": "schließen",
 			"pos": "verb",
 			"gloss": "to close / to shut",
+			"alternatives": ["zumachen"],
 			"example": {
 				"de": "Das Geschäft schloss um sechs Uhr.",
 				"en": "The shop closed at six o'clock."

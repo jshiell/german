@@ -47,6 +47,7 @@
 			"article": "der",
 			"plural": "Kundendienste",
 			"gloss": "customer service",
+			"alternatives": ["der Kundenservice"],
 			"example": {
 				"de": "Rufen Sie bitte den Kundendienst an.",
 				"en": "Please call customer service."
@@ -86,7 +87,7 @@
 			"article": "der",
 			"plural": "Kassenbons",
 			"gloss": "till receipt",
-			"alternatives": ["der Kassenzettel"],
+			"alternatives": ["der Kassenzettel", "der Bon"],
 			"example": {
 				"de": "Bitte behalten Sie den Kassenbon.",
 				"en": "Please keep the receipt."

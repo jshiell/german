@@ -113,6 +113,7 @@
 			"article": "die",
 			"plural": "Radtouren",
 			"gloss": "cycling trip",
+			"alternatives": ["die Fahrradtour"],
 			"example": {
 				"de": "Am Sonntag machen wir eine Radtour.",
 				"en": "On Sunday we are going on a cycling trip."

@@ -86,6 +86,7 @@
 			"article": "der",
 			"plural": "Krankenwagen",
 			"gloss": "ambulance",
+			"alternatives": ["der Rettungswagen"],
 			"example": {
 				"de": "Der Krankenwagen war schnell da.",
 				"en": "The ambulance was there quickly."
