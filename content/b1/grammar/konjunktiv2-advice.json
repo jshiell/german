@@ -2,13 +2,13 @@
 	"id": "konjunktiv2-advice",
 	"level": "B1",
 	"title": "Advice and possibility (Konjunktiv II)",
-	"explanation": "Sollte, könnte and müsste soften advice and suggestions: Du solltest mehr schlafen. Du könntest den Arzt anrufen. Ich an deiner Stelle würde warten. The modal form is the same for ich and er; add -st for du and -n for wir and sie.\n\nSollte is advice, könnte is a suggestion, müsste means something is really necessary. This builds on A2 polite requests.",
+	"explanation": "Sollte, könnte and müsste soften advice and suggestions: Du solltest mehr schlafen. Du könntest morgen früher kommen. Ich an deiner Stelle würde warten. The modal form is the same for ich and er; add -st for du, -n for wir and sie, and -t for ihr.\n\nSollte is advice, könnte is a suggestion, and müsste says something really ought to happen, although it may not.",
 	"reviewed": false,
 	"items": [
 		{
 			"id": "konjunktiv2-advice-solltest",
 			"type": "typed",
-			"sentence": "Du ___ mehr Wasser trinken. (sollen)",
+			"sentence": "Du ___ mehr Wasser trinken. (sollen, Konjunktiv II)",
 			"translation": "You should drink more water.",
 			"accepted": ["solltest"],
 			"reviewed": false
@@ -16,7 +16,7 @@
 		{
 			"id": "konjunktiv2-advice-koenntest",
 			"type": "typed",
-			"sentence": "Du ___ den Arzt anrufen. (können)",
+			"sentence": "Du ___ den Arzt anrufen. (können, Konjunktiv II)",
 			"translation": "You could call the doctor.",
 			"accepted": ["könntest"],
 			"reviewed": false
@@ -33,7 +33,7 @@
 		{
 			"id": "konjunktiv2-advice-muesste",
 			"type": "choice",
-			"sentence": "Das Problem ___ man endlich lösen.",
+			"sentence": "Das Problem ___ man endlich lösen. (müssen, Konjunktiv II)",
 			"translation": "Someone really ought to solve the problem at last.",
 			"accepted": ["müsste"],
 			"distractors": ["muss", "musste", "müssten"],
@@ -42,7 +42,7 @@
 		{
 			"id": "konjunktiv2-advice-sollten",
 			"type": "choice",
-			"sentence": "Ihr ___ nicht so spät ins Bett gehen.",
+			"sentence": "Ihr ___ nicht so spät ins Bett gehen. (sollen, Konjunktiv II)",
 			"translation": "You should not go to bed so late.",
 			"accepted": ["solltet"],
 			"distractors": ["sollt", "sollten", "sollst"],
