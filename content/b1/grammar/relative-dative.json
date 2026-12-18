@@ -1,0 +1,72 @@
+{
+	"id": "relative-dative",
+	"level": "B1",
+	"title": "Relative clauses: dative",
+	"explanation": "When the noun is the indirect object, or follows a dative preposition such as mit, the pronoun is in the dative: dem (masculine), der (feminine), dem (neuter), denen (plural).\n\nThe preposition stands before the pronoun: Die Freunde, mit denen ich reise, kommen aus Spanien.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "relative-dative-mann",
+			"type": "choice",
+			"sentence": "Der Mann, ___ ich das Buch gegeben habe, ist mein Nachbar.",
+			"translation": "The man to whom I gave the book is my neighbour.",
+			"accepted": ["dem"],
+			"distractors": ["den", "der", "denen"],
+			"noun": {
+				"word": "Mann",
+				"gender": "masculine"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "relative-dative-frau",
+			"type": "typed",
+			"sentence": "Die Frau, ___ ich helfe, ist sehr nett. (relative pronoun)",
+			"translation": "The woman whom I am helping is very nice.",
+			"accepted": ["der"],
+			"noun": {
+				"word": "Frau",
+				"gender": "feminine"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "relative-dative-kind",
+			"type": "choice",
+			"sentence": "Das Kind, ___ ich ein Eis kaufe, freut sich.",
+			"translation": "The child for whom I buy an ice cream is happy.",
+			"accepted": ["dem"],
+			"distractors": ["den", "der", "denen"],
+			"noun": {
+				"word": "Kind",
+				"gender": "neuter"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "relative-dative-freunde",
+			"type": "typed",
+			"sentence": "Die Freunde, mit ___ ich reise, kommen aus Spanien. (relative pronoun)",
+			"translation": "The friends with whom I travel come from Spain.",
+			"accepted": ["denen"],
+			"noun": {
+				"word": "Freunde",
+				"gender": "plural"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "relative-dative-kollegin",
+			"type": "choice",
+			"sentence": "Die Kollegin, mit ___ ich arbeite, kommt aus Wien.",
+			"translation": "The colleague with whom I work comes from Vienna.",
+			"accepted": ["der"],
+			"distractors": ["dem", "den", "die"],
+			"noun": {
+				"word": "Kollegin",
+				"gender": "feminine"
+			},
+			"reviewed": false
+		}
+	]
+}
