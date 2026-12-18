@@ -138,3 +138,5 @@ None change in meaning. `seed.test.ts` `DETERMINER_ITEMS` B1 count is bumped in 
 ## Deviations
 
 - Cycle 0: the lists name lemmas only (as plan 21 did); glosses are written and checked for in-deck uniqueness in each deck commit, not listed here. Kosten and Wissen replaced (homographs of A1 verbs); the second review changed about 35 words (see Word lists).
+- Cycles 1 to 4: three gloss-fix commits followed deck commits where `glossclash` found a gloss shared with an A1/A2 word: `207eabe` (Verbindung), `556a01c` (Preisnachlass, Kassenbon), `0db29c3` (geduldig, Hälfte).
+- Cycles 6 to 9: the point commit bodies do not state the expected determiner count (decision 6). A script counts the B1 determiner items and sets the pin; it ended at 18 (relative-nominative 5, relative-accusative 5, relative-dative 4, genitive-articles 3, genitive-prepositions 1). `denen` is not in `DETERMINERS`, so that item carries `noun` without being counted.
