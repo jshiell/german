@@ -2,7 +2,7 @@
 	"id": "plusquamperfekt",
 	"level": "B1",
 	"title": "Past perfect (Plusquamperfekt)",
-	"explanation": "The past perfect says that something happened before another past event. Use hatte or war (Präteritum) + past participle at the end: Ich hatte schon gegessen, als er anrief. Wir waren abgefahren, bevor es regnete.\n\nThe auxiliary is the same as in the Perfekt: haben for most verbs, sein for movement and change of state.",
+	"explanation": "The past perfect says that something happened before another past event. Use hatte or war (Präteritum) + past participle at the end: Wir hatten schon bezahlt, als die Musik begann. Sie war gegangen, bevor wir kamen.\n\nThe auxiliary is the same as in the Perfekt: haben for most verbs, sein for movement and change of state.",
 	"reviewed": false,
 	"items": [
 		{
@@ -25,8 +25,8 @@
 		{
 			"id": "plusquamperfekt-gesehen",
 			"type": "choice",
-			"sentence": "Sie ___ ihn vorher nie gesehen.",
-			"translation": "She had never seen him before.",
+			"sentence": "Sie erkannte ihn nicht, denn sie ___ ihn vorher nie gesehen.",
+			"translation": "She did not recognise him, because she had never seen him before.",
 			"accepted": ["hatte"],
 			"distractors": ["war", "hat", "wurde"],
 			"reviewed": false
