@@ -2,7 +2,7 @@
 	"id": "genitive-prepositions",
 	"level": "B1",
 	"title": "Prepositions with the genitive",
-	"explanation": "Wegen (because of), trotz (despite) and während (during) take the genitive: wegen des Regens, trotz der Kälte, während der Ferien. Masculine and neuter nouns add -s or -es after des.\n\nIn everyday speech the dative is often heard (wegen dem Wetter), but the genitive is correct in writing. A2 trotzdem and deshalb are adverbs and need no case.",
+	"explanation": "Wegen (because of), trotz (despite) and während (during) take the genitive: wegen des Streiks, trotz des Staus, während der Fahrt. Masculine and neuter nouns add -s or -es after des.\n\nIn everyday speech the dative is often heard (wegen dem Wetter), but the genitive is correct in writing. Trotzdem and deshalb are adverbs, not prepositions, so they need no case.",
 	"reviewed": false,
 	"items": [
 		{
@@ -17,7 +17,7 @@
 		{
 			"id": "genitive-prepositions-waehrend",
 			"type": "choice",
-			"sentence": "___ der Ferien fahren wir nach Italien.",
+			"sentence": "___ der Ferien fahren wir nach Italien. (during)",
 			"translation": "During the holidays we go to Italy.",
 			"accepted": ["Während"],
 			"distractors": ["Wegen", "Trotz", "Seit"],
@@ -40,16 +40,12 @@
 			"reviewed": false
 		},
 		{
-			"id": "genitive-prepositions-krankheit",
+			"id": "genitive-prepositions-film",
 			"type": "choice",
-			"sentence": "Wegen ___ Krankheit blieb sie im Bett.",
-			"translation": "Because of illness she stayed in bed.",
-			"accepted": ["der"],
-			"distractors": ["die", "dem", "den"],
-			"noun": {
-				"word": "Krankheit",
-				"gender": "feminine"
-			},
+			"sentence": "Während ___ darf man nicht telefonieren. (the film)",
+			"translation": "You may not phone during the film.",
+			"accepted": ["des Films"],
+			"distractors": ["dem Film", "den Film", "der Film"],
 			"reviewed": false
 		}
 	]
