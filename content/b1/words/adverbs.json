@@ -1,0 +1,127 @@
+{
+	"level": "B1",
+	"topic": "adverbs",
+	"words": [
+		{
+			"id": "eigentlich",
+			"lemma": "eigentlich",
+			"pos": "adverb",
+			"gloss": "actually / really",
+			"example": {
+				"de": "Eigentlich wollte ich heute früh ins Bett gehen.",
+				"en": "Actually, I wanted to go to bed early today."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "besonders",
+			"lemma": "besonders",
+			"pos": "adverb",
+			"gloss": "especially",
+			"example": {
+				"de": "Ich mag Obst, besonders Äpfel.",
+				"en": "I like fruit, especially apples."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ungefaehr",
+			"lemma": "ungefähr",
+			"pos": "adverb",
+			"gloss": "approximately",
+			"example": {
+				"de": "Die Reise dauert ungefähr drei Stunden.",
+				"en": "The journey takes approximately three hours."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "allerdings",
+			"lemma": "allerdings",
+			"pos": "adverb",
+			"gloss": "however / admittedly",
+			"example": {
+				"de": "Das Essen war gut, allerdings etwas teuer.",
+				"en": "The food was good, but rather expensive, admittedly."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ploetzlich",
+			"lemma": "plötzlich",
+			"pos": "adverb",
+			"gloss": "suddenly",
+			"example": {
+				"de": "Plötzlich ging das Licht aus.",
+				"en": "Suddenly the light went out."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "normalerweise",
+			"lemma": "normalerweise",
+			"pos": "adverb",
+			"gloss": "normally",
+			"example": {
+				"de": "Normalerweise stehe ich um sieben Uhr auf.",
+				"en": "Normally I get up at seven o'clock."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "jedenfalls",
+			"lemma": "jedenfalls",
+			"pos": "adverb",
+			"gloss": "in any case",
+			"example": {
+				"de": "Ich komme jedenfalls pünktlich.",
+				"en": "I will be on time in any case."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "tatsaechlich",
+			"lemma": "tatsächlich",
+			"pos": "adverb",
+			"gloss": "really / in fact",
+			"example": {
+				"de": "Er hat tatsächlich gewonnen.",
+				"en": "He really did win."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "mindestens",
+			"lemma": "mindestens",
+			"pos": "adverb",
+			"gloss": "at least",
+			"example": {
+				"de": "Du solltest mindestens acht Stunden schlafen.",
+				"en": "You should sleep at least eight hours."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "hoffentlich",
+			"lemma": "hoffentlich",
+			"pos": "adverb",
+			"gloss": "hopefully",
+			"example": {
+				"de": "Hoffentlich scheint morgen die Sonne.",
+				"en": "Hopefully the sun will shine tomorrow."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "uebrigens",
+			"lemma": "übrigens",
+			"pos": "adverb",
+			"gloss": "by the way",
+			"example": {
+				"de": "Übrigens habe ich morgen Geburtstag.",
+				"en": "By the way, it is my birthday tomorrow."
+			},
+			"reviewed": false
+		}
+	]
+}
