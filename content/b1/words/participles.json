@@ -1,0 +1,127 @@
+{
+	"level": "B1",
+	"topic": "participles",
+	"words": [
+		{
+			"id": "begeistert",
+			"lemma": "begeistert",
+			"pos": "adjective",
+			"gloss": "enthusiastic",
+			"example": {
+				"de": "Die Kinder sind vom Zirkus begeistert.",
+				"en": "The children are enthusiastic about the circus."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "enttaeuscht",
+			"lemma": "enttäuscht",
+			"pos": "adjective",
+			"gloss": "disappointed",
+			"example": {
+				"de": "Ich war vom Ergebnis enttäuscht.",
+				"en": "I was disappointed with the result."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "erschoepft",
+			"lemma": "erschöpft",
+			"pos": "adjective",
+			"gloss": "exhausted",
+			"example": {
+				"de": "Nach der Wanderung war er völlig erschöpft.",
+				"en": "After the hike he was completely exhausted."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "beliebt",
+			"lemma": "beliebt",
+			"pos": "adjective",
+			"gloss": "popular",
+			"example": {
+				"de": "Das Café ist bei Studenten sehr beliebt.",
+				"en": "The café is very popular with students."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gelungen",
+			"lemma": "gelungen",
+			"pos": "adjective",
+			"gloss": "successful (turned out well)",
+			"example": {
+				"de": "Das Fest war wirklich gelungen.",
+				"en": "The party was really a success."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gespannt",
+			"lemma": "gespannt",
+			"pos": "adjective",
+			"gloss": "curious / eager",
+			"example": {
+				"de": "Ich bin gespannt auf das Ergebnis.",
+				"en": "I am eager to see the result."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "entspannt",
+			"lemma": "entspannt",
+			"pos": "adjective",
+			"gloss": "relaxed",
+			"example": {
+				"de": "Nach dem Urlaub war sie sehr entspannt.",
+				"en": "After the holiday she was very relaxed."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gestresst",
+			"lemma": "gestresst",
+			"pos": "adjective",
+			"gloss": "stressed",
+			"example": {
+				"de": "Er wirkt in letzter Zeit gestresst.",
+				"en": "He has seemed stressed lately."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "erfahren",
+			"lemma": "erfahren",
+			"pos": "adjective",
+			"gloss": "experienced",
+			"example": {
+				"de": "Der Arzt ist sehr erfahren.",
+				"en": "The doctor is very experienced."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "angestellt",
+			"lemma": "angestellt",
+			"pos": "adjective",
+			"gloss": "employed",
+			"example": {
+				"de": "Sie ist bei einer Bank angestellt.",
+				"en": "She is employed at a bank."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gebildet",
+			"lemma": "gebildet",
+			"pos": "adjective",
+			"gloss": "educated",
+			"example": {
+				"de": "Er ist ein sehr gebildeter Mann.",
+				"en": "He is a very educated man."
+			},
+			"reviewed": false
+		}
+	]
+}
