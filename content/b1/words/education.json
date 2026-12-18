@@ -1,0 +1,150 @@
+{
+	"level": "B1",
+	"topic": "education",
+	"words": [
+		{
+			"id": "universitaet",
+			"lemma": "Universität",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Universitäten",
+			"gloss": "university",
+			"example": {
+				"de": "Sie studiert an der Universität in Wien.",
+				"en": "She studies at the university in Vienna."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "studium",
+			"lemma": "Studium",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Studien",
+			"gloss": "studies / degree course",
+			"example": {
+				"de": "Nach dem Studium sucht er eine Stelle.",
+				"en": "After his studies he is looking for a job."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "student",
+			"lemma": "Student",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Studenten",
+			"gloss": "student (university)",
+			"alternatives": ["die Studentin"],
+			"example": {
+				"de": "Der Student schreibt eine Hausarbeit.",
+				"en": "The student is writing an essay."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "abschluss",
+			"lemma": "Abschluss",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Abschlüsse",
+			"gloss": "qualification / degree",
+			"example": {
+				"de": "Mit diesem Abschluss findet man leicht Arbeit.",
+				"en": "With this qualification it is easy to find work."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ausbildung",
+			"lemma": "Ausbildung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Ausbildungen",
+			"gloss": "vocational training",
+			"example": {
+				"de": "Er macht eine Ausbildung zum Mechaniker.",
+				"en": "He is doing training as a mechanic."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "fach",
+			"lemma": "Fach",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Fächer",
+			"gloss": "subject",
+			"example": {
+				"de": "Mein Lieblingsfach ist Geschichte, aber Mathe ist ein schwieriges Fach.",
+				"en": "My favourite subject is history, but maths is a difficult subject."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "note",
+			"lemma": "Note",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Noten",
+			"gloss": "grade / mark (school)",
+			"example": {
+				"de": "Ich habe in Deutsch eine gute Note bekommen.",
+				"en": "I got a good grade in German."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "stipendium",
+			"lemma": "Stipendium",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Stipendien",
+			"gloss": "scholarship",
+			"example": {
+				"de": "Sie bekommt ein Stipendium für ihr Studium.",
+				"en": "She gets a scholarship for her studies."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "vorlesung",
+			"lemma": "Vorlesung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Vorlesungen",
+			"gloss": "lecture",
+			"example": {
+				"de": "Die Vorlesung beginnt um neun Uhr.",
+				"en": "The lecture starts at nine o'clock."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "seminar",
+			"lemma": "Seminar",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Seminare",
+			"gloss": "seminar",
+			"example": {
+				"de": "Im Seminar diskutieren wir den Text.",
+				"en": "In the seminar we discuss the text."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "referat",
+			"lemma": "Referat",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Referate",
+			"gloss": "presentation (talk)",
+			"example": {
+				"de": "Morgen halte ich ein Referat über Berlin.",
+				"en": "Tomorrow I am giving a presentation about Berlin."
+			},
+			"reviewed": false
+		}
+	]
+}
