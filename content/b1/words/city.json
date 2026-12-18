@@ -1,0 +1,150 @@
+{
+	"level": "B1",
+	"topic": "city",
+	"words": [
+		{
+			"id": "innenstadt",
+			"lemma": "Innenstadt",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Innenstädte",
+			"gloss": "city centre",
+			"example": {
+				"de": "Die Innenstadt ist am Samstag sehr voll.",
+				"en": "The city centre is very busy on Saturday."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "vorort",
+			"lemma": "Vorort",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Vororte",
+			"gloss": "suburb",
+			"example": {
+				"de": "Sie wohnen in einem Vorort von Hamburg.",
+				"en": "They live in a suburb of Hamburg."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "einwohner",
+			"lemma": "Einwohner",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Einwohner",
+			"gloss": "inhabitant",
+			"alternatives": ["die Einwohnerin"],
+			"example": {
+				"de": "Die Stadt hat zwei Millionen Einwohner.",
+				"en": "The city has two million inhabitants."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "stadtplan",
+			"lemma": "Stadtplan",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Stadtpläne",
+			"gloss": "city map",
+			"example": {
+				"de": "Ich brauche einen Stadtplan.",
+				"en": "I need a city map."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "denkmal",
+			"lemma": "Denkmal",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Denkmäler",
+			"gloss": "monument",
+			"example": {
+				"de": "Das Denkmal steht auf dem Marktplatz.",
+				"en": "The monument stands on the market square."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "hochhaus",
+			"lemma": "Hochhaus",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Hochhäuser",
+			"gloss": "high-rise building",
+			"example": {
+				"de": "Er wohnt im zehnten Stock eines Hochhauses.",
+				"en": "He lives on the tenth floor of a high-rise."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "buergersteig",
+			"lemma": "Bürgersteig",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Bürgersteige",
+			"gloss": "pavement",
+			"example": {
+				"de": "Kinder sollen auf dem Bürgersteig gehen.",
+				"en": "Children should walk on the pavement."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gebaeude",
+			"lemma": "Gebäude",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Gebäude",
+			"gloss": "building",
+			"example": {
+				"de": "Das Gebäude ist über hundert Jahre alt.",
+				"en": "The building is over a hundred years old."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "kreisverkehr",
+			"lemma": "Kreisverkehr",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Kreisverkehre",
+			"gloss": "roundabout",
+			"example": {
+				"de": "Im Kreisverkehr nehmen Sie die zweite Ausfahrt.",
+				"en": "At the roundabout take the second exit."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "bezirk",
+			"lemma": "Bezirk",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Bezirke",
+			"gloss": "borough (administrative)",
+			"example": {
+				"de": "Der Bezirk plant einen neuen Park.",
+				"en": "The borough is planning a new park."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "stadtteil",
+			"lemma": "Stadtteil",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Stadtteile",
+			"gloss": "part of town",
+			"example": {
+				"de": "Dieser Stadtteil ist bei Studenten beliebt.",
+				"en": "This part of town is popular with students."
+			},
+			"reviewed": false
+		}
+	]
+}
