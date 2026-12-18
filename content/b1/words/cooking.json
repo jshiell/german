@@ -1,0 +1,141 @@
+{
+	"level": "B1",
+	"topic": "cooking",
+	"words": [
+		{
+			"id": "zutat",
+			"lemma": "Zutat",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Zutaten",
+			"gloss": "ingredient",
+			"example": {
+				"de": "Für den Kuchen brauchst du fünf Zutaten.",
+				"en": "For the cake you need five ingredients."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "portion",
+			"lemma": "Portion",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Portionen",
+			"gloss": "portion",
+			"example": {
+				"de": "Eine Portion reicht für zwei Personen.",
+				"en": "One portion is enough for two people."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gewuerz",
+			"lemma": "Gewürz",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Gewürze",
+			"gloss": "spice",
+			"example": {
+				"de": "Dieses Gewürz kommt aus Indien.",
+				"en": "This spice comes from India."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sosse",
+			"lemma": "Soße",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Soßen",
+			"gloss": "sauce",
+			"alternatives": ["die Sauce"],
+			"example": {
+				"de": "Die Soße schmeckt sehr gut.",
+				"en": "The sauce tastes very good."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "nudel",
+			"lemma": "Nudel",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Nudeln",
+			"gloss": "noodle",
+			"example": {
+				"de": "Ich koche gern Nudeln mit Tomatensoße.",
+				"en": "I like cooking noodles with tomato sauce."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zwiebel",
+			"lemma": "Zwiebel",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Zwiebeln",
+			"gloss": "onion",
+			"example": {
+				"de": "Schneide bitte die Zwiebel klein.",
+				"en": "Please chop the onion finely."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "knoblauch",
+			"lemma": "Knoblauch",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "garlic",
+			"example": {
+				"de": "Knoblauch gehört in diese Soße.",
+				"en": "Garlic belongs in this sauce."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "braten",
+			"lemma": "braten",
+			"pos": "verb",
+			"gloss": "to fry / to roast",
+			"example": {
+				"de": "Ich brate das Fleisch in der Pfanne.",
+				"en": "I fry the meat in the pan."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "backen",
+			"lemma": "backen",
+			"pos": "verb",
+			"gloss": "to bake",
+			"example": {
+				"de": "Am Wochenende backe ich einen Kuchen.",
+				"en": "At the weekend I bake a cake."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "schneiden",
+			"lemma": "schneiden",
+			"pos": "verb",
+			"gloss": "to cut",
+			"example": {
+				"de": "Schneide das Brot in Scheiben.",
+				"en": "Cut the bread into slices."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "wuerzen",
+			"lemma": "würzen",
+			"pos": "verb",
+			"gloss": "to season",
+			"example": {
+				"de": "Würzen Sie die Suppe mit Pfeffer.",
+				"en": "Season the soup with pepper."
+			},
+			"reviewed": false
+		}
+	]
+}
