@@ -1,0 +1,144 @@
+{
+	"level": "B1",
+	"topic": "weather",
+	"words": [
+		{
+			"id": "temperatur",
+			"lemma": "Temperatur",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Temperaturen",
+			"gloss": "temperature",
+			"example": {
+				"de": "Die Temperatur fällt unter null Grad.",
+				"en": "The temperature falls below zero degrees."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "hitze",
+			"lemma": "Hitze",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "heat",
+			"example": {
+				"de": "Bei dieser Hitze kann ich nicht schlafen.",
+				"en": "In this heat I cannot sleep."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "kaelte",
+			"lemma": "Kälte",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "cold (low temperature)",
+			"example": {
+				"de": "Die Kälte macht mir nichts aus.",
+				"en": "The cold does not bother me."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "nebel",
+			"lemma": "Nebel",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Nebel",
+			"gloss": "fog",
+			"example": {
+				"de": "Bei dichtem Nebel fahren keine Fähren.",
+				"en": "In thick fog no ferries run."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sturm",
+			"lemma": "Sturm",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Stürme",
+			"gloss": "storm",
+			"example": {
+				"de": "Der Sturm hat Bäume umgeworfen.",
+				"en": "The storm knocked down trees."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "blitz",
+			"lemma": "Blitz",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Blitze",
+			"gloss": "lightning",
+			"example": {
+				"de": "Der Blitz schlug in den Baum ein.",
+				"en": "The lightning struck the tree."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "donner",
+			"lemma": "Donner",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "thunder",
+			"example": {
+				"de": "Der Donner war sehr laut.",
+				"en": "The thunder was very loud."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "frost",
+			"lemma": "Frost",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Fröste",
+			"gloss": "frost",
+			"example": {
+				"de": "Heute Nacht gibt es Frost.",
+				"en": "There will be frost tonight."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "glatteis",
+			"lemma": "Glatteis",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "black ice",
+			"example": {
+				"de": "Auf der Straße liegt Glatteis.",
+				"en": "There is black ice on the road."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "hochwasser",
+			"lemma": "Hochwasser",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "high water",
+			"example": {
+				"de": "Der Fluss führt Hochwasser.",
+				"en": "The river is at high water."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "vorhersage",
+			"lemma": "Vorhersage",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Vorhersagen",
+			"gloss": "forecast",
+			"example": {
+				"de": "Die Vorhersage für morgen ist gut.",
+				"en": "The forecast for tomorrow is good."
+			},
+			"reviewed": false
+		}
+	]
+}
