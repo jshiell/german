@@ -1,0 +1,127 @@
+{
+	"level": "B1",
+	"topic": "verbs",
+	"words": [
+		{
+			"id": "vermeiden",
+			"lemma": "vermeiden",
+			"pos": "verb",
+			"gloss": "to avoid",
+			"example": {
+				"de": "Wir wollen Streit vermeiden.",
+				"en": "We want to avoid an argument."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "versuchen",
+			"lemma": "versuchen",
+			"pos": "verb",
+			"gloss": "to try",
+			"example": {
+				"de": "Ich versuche, früher aufzustehen.",
+				"en": "I am trying to get up earlier."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "empfehlen",
+			"lemma": "empfehlen",
+			"pos": "verb",
+			"gloss": "to recommend",
+			"example": {
+				"de": "Kannst du mir ein Restaurant empfehlen?",
+				"en": "Can you recommend a restaurant to me?"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "passieren",
+			"lemma": "passieren",
+			"pos": "verb",
+			"gloss": "to happen",
+			"example": {
+				"de": "Was ist gestern passiert?",
+				"en": "What happened yesterday?"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "bedeuten",
+			"lemma": "bedeuten",
+			"pos": "verb",
+			"gloss": "to mean",
+			"example": {
+				"de": "Was bedeutet dieses Wort?",
+				"en": "What does this word mean?"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "benutzen",
+			"lemma": "benutzen",
+			"pos": "verb",
+			"gloss": "to use",
+			"example": {
+				"de": "Darf ich dein Handy benutzen?",
+				"en": "May I use your phone?"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "erreichen",
+			"lemma": "erreichen",
+			"pos": "verb",
+			"gloss": "to reach / to achieve",
+			"example": {
+				"de": "Wir haben den Zug gerade noch erreicht.",
+				"en": "We just managed to catch the train."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "erlauben",
+			"lemma": "erlauben",
+			"pos": "verb",
+			"gloss": "to allow",
+			"example": {
+				"de": "Meine Eltern erlauben mir das nicht.",
+				"en": "My parents do not allow me that."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verbieten",
+			"lemma": "verbieten",
+			"pos": "verb",
+			"gloss": "to forbid",
+			"example": {
+				"de": "Hier verbietet man das Rauchen.",
+				"en": "Smoking is forbidden here."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "aendern",
+			"lemma": "ändern",
+			"pos": "verb",
+			"gloss": "to change (something)",
+			"example": {
+				"de": "Er hat seine Meinung geändert.",
+				"en": "He has changed his mind."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "folgen",
+			"lemma": "folgen",
+			"pos": "verb",
+			"gloss": "to follow",
+			"example": {
+				"de": "Folgen Sie bitte der Straße bis zur Ampel.",
+				"en": "Please follow the road to the traffic light."
+			},
+			"reviewed": false
+		}
+	]
+}
