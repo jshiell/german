@@ -1,0 +1,51 @@
+{
+	"id": "praeteritum-verbs",
+	"level": "B1",
+	"title": "Simple past of full verbs",
+	"explanation": "The simple past (Präteritum) is common in writing and stories. Regular verbs add -te: arbeiten, arbeitete. Irregular verbs change the stem: fahren, fuhr; schreiben, schrieb. Wir and sie add -(e)n: wir fuhren.\n\nIn speech the Perfekt is usual. A2 covered sein and haben; this point covers other verbs.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "praeteritum-verbs-arbeitete",
+			"type": "typed",
+			"sentence": "Gestern ___ ich lange im Büro. (arbeiten)",
+			"translation": "Yesterday I worked in the office for a long time.",
+			"accepted": ["arbeitete"],
+			"reviewed": false
+		},
+		{
+			"id": "praeteritum-verbs-fuhren",
+			"type": "typed",
+			"sentence": "Wir ___ am Wochenende nach Hamburg. (fahren)",
+			"translation": "We drove to Hamburg at the weekend.",
+			"accepted": ["fuhren"],
+			"reviewed": false
+		},
+		{
+			"id": "praeteritum-verbs-schrieb",
+			"type": "choice",
+			"sentence": "Er ___ mir einen langen Brief.",
+			"translation": "He wrote me a long letter.",
+			"accepted": ["schrieb"],
+			"distractors": ["schreibte", "schrieben", "geschrieben"],
+			"reviewed": false
+		},
+		{
+			"id": "praeteritum-verbs-parkte",
+			"type": "choice",
+			"sentence": "Sie ___ das Auto vor dem Haus.",
+			"translation": "She parked the car in front of the house.",
+			"accepted": ["parkte"],
+			"distractors": ["parkt", "parkten", "geparkt"],
+			"reviewed": false
+		},
+		{
+			"id": "praeteritum-verbs-spielte",
+			"type": "typed",
+			"sentence": "Als ich jung war, ___ ich viel Fußball. (spielen)",
+			"translation": "When I was young, I played a lot of football.",
+			"accepted": ["spielte"],
+			"reviewed": false
+		}
+	]
+}
