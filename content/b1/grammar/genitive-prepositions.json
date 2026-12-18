@@ -1,0 +1,56 @@
+{
+	"id": "genitive-prepositions",
+	"level": "B1",
+	"title": "Prepositions with the genitive",
+	"explanation": "Wegen (because of), trotz (despite) and während (during) take the genitive: wegen des Regens, trotz der Kälte, während der Ferien. Masculine and neuter nouns add -s or -es after des.\n\nIn everyday speech the dative is often heard (wegen dem Wetter), but the genitive is correct in writing. A2 trotzdem and deshalb are adverbs and need no case.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "genitive-prepositions-wegen-wetter",
+			"type": "choice",
+			"sentence": "___ des schlechten Wetters bleiben wir zu Hause.",
+			"translation": "Because of the bad weather we stay at home.",
+			"accepted": ["Wegen"],
+			"distractors": ["Mit", "Nach", "Seit"],
+			"reviewed": false
+		},
+		{
+			"id": "genitive-prepositions-waehrend",
+			"type": "choice",
+			"sentence": "___ der Ferien fahren wir nach Italien.",
+			"translation": "During the holidays we go to Italy.",
+			"accepted": ["Während"],
+			"distractors": ["Wegen", "Trotz", "Seit"],
+			"reviewed": false
+		},
+		{
+			"id": "genitive-prepositions-trotz",
+			"type": "typed",
+			"sentence": "___ des Regens gehen wir spazieren. (despite)",
+			"translation": "Despite the rain we go for a walk.",
+			"accepted": ["Trotz"],
+			"reviewed": false
+		},
+		{
+			"id": "genitive-prepositions-wegen-kaelte",
+			"type": "typed",
+			"sentence": "Er bleibt ___ der Kälte im Bett. (because of)",
+			"translation": "He stays in bed because of the cold.",
+			"accepted": ["wegen"],
+			"reviewed": false
+		},
+		{
+			"id": "genitive-prepositions-krankheit",
+			"type": "choice",
+			"sentence": "Wegen ___ Krankheit blieb sie im Bett.",
+			"translation": "Because of illness she stayed in bed.",
+			"accepted": ["der"],
+			"distractors": ["die", "dem", "den"],
+			"noun": {
+				"word": "Krankheit",
+				"gender": "feminine"
+			},
+			"reviewed": false
+		}
+	]
+}
