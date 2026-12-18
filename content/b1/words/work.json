@@ -1,0 +1,150 @@
+{
+	"level": "B1",
+	"topic": "work",
+	"words": [
+		{
+			"id": "arbeitgeber",
+			"lemma": "Arbeitgeber",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Arbeitgeber",
+			"gloss": "employer",
+			"alternatives": ["die Arbeitgeberin"],
+			"example": {
+				"de": "Mein Arbeitgeber zahlt gut.",
+				"en": "My employer pays well."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "arbeitnehmer",
+			"lemma": "Arbeitnehmer",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Arbeitnehmer",
+			"gloss": "employee",
+			"alternatives": ["die Arbeitnehmerin"],
+			"example": {
+				"de": "Die Arbeitnehmer haben Anspruch auf Urlaub.",
+				"en": "Employees are entitled to holiday."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "stelle",
+			"lemma": "Stelle",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Stellen",
+			"gloss": "job / position (vacancy)",
+			"example": {
+				"de": "Die Firma hat eine Stelle frei.",
+				"en": "The company has a vacancy."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "erfahrung",
+			"lemma": "Erfahrung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Erfahrungen",
+			"gloss": "experience",
+			"example": {
+				"de": "Haben Sie Erfahrung in diesem Beruf?",
+				"en": "Do you have experience in this job?"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "praktikum",
+			"lemma": "Praktikum",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Praktika",
+			"gloss": "internship",
+			"example": {
+				"de": "Sie macht ein Praktikum bei einer Zeitung.",
+				"en": "She is doing an internship at a newspaper."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "kuendigung",
+			"lemma": "Kündigung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Kündigungen",
+			"gloss": "notice / dismissal",
+			"example": {
+				"de": "Er hat die Kündigung erhalten.",
+				"en": "He has received his notice."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zeugnis",
+			"lemma": "Zeugnis",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Zeugnisse",
+			"gloss": "reference / certificate",
+			"example": {
+				"de": "Bitte schicken Sie Ihre Zeugnisse mit.",
+				"en": "Please send your certificates with it."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "abteilung",
+			"lemma": "Abteilung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Abteilungen",
+			"gloss": "department",
+			"example": {
+				"de": "Sie arbeitet in der Abteilung für Einkauf.",
+				"en": "She works in the purchasing department."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ueberstunde",
+			"lemma": "Überstunde",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Überstunden",
+			"gloss": "overtime hour",
+			"example": {
+				"de": "Diese Woche habe ich zehn Überstunden gemacht.",
+				"en": "This week I did ten hours of overtime."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "teilzeit",
+			"lemma": "Teilzeit",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "part-time work",
+			"example": {
+				"de": "Sie arbeitet in Teilzeit.",
+				"en": "She works part-time."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "arbeitsplatz",
+			"lemma": "Arbeitsplatz",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Arbeitsplätze",
+			"gloss": "workplace",
+			"example": {
+				"de": "Mein Arbeitsplatz ist in der Innenstadt.",
+				"en": "My workplace is in the city centre."
+			},
+			"reviewed": false
+		}
+	]
+}
