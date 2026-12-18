@@ -1,0 +1,146 @@
+{
+	"level": "B1",
+	"topic": "science",
+	"words": [
+		{
+			"id": "wissenschaft",
+			"lemma": "Wissenschaft",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Wissenschaften",
+			"gloss": "science",
+			"example": {
+				"de": "Die Wissenschaft hat große Fortschritte gemacht.",
+				"en": "Science has made great progress."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "forschung",
+			"lemma": "Forschung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Forschungen",
+			"gloss": "research",
+			"example": {
+				"de": "Die Forschung braucht viel Geld.",
+				"en": "Research needs a lot of money."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "experiment",
+			"lemma": "Experiment",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Experimente",
+			"gloss": "experiment",
+			"example": {
+				"de": "Das Experiment war ein Erfolg.",
+				"en": "The experiment was a success."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "erfindung",
+			"lemma": "Erfindung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Erfindungen",
+			"gloss": "invention",
+			"example": {
+				"de": "Das Telefon war eine wichtige Erfindung.",
+				"en": "The telephone was an important invention."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "technik",
+			"lemma": "Technik",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Techniken",
+			"gloss": "technology / technique",
+			"example": {
+				"de": "Die moderne Technik hilft uns im Alltag.",
+				"en": "Modern technology helps us in everyday life."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "maschine",
+			"lemma": "Maschine",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Maschinen",
+			"gloss": "machine",
+			"example": {
+				"de": "Die Maschine läuft seit Stunden.",
+				"en": "The machine has been running for hours."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "strom",
+			"lemma": "Strom",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Ströme",
+			"gloss": "electricity / current",
+			"example": {
+				"de": "Der Strom ist ausgefallen.",
+				"en": "The power has gone out."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "weltraum",
+			"lemma": "Weltraum",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "outer space",
+			"example": {
+				"de": "Der Astronaut fliegt in den Weltraum.",
+				"en": "The astronaut flies into space."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "entdeckung",
+			"lemma": "Entdeckung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Entdeckungen",
+			"gloss": "discovery",
+			"example": {
+				"de": "Die Entdeckung veränderte die Medizin.",
+				"en": "The discovery changed medicine."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "kenntnisse",
+			"lemma": "Kenntnisse",
+			"pos": "other",
+			"gloss": "knowledge / skills",
+			"example": {
+				"de": "Gute Deutschkenntnisse sind Voraussetzung.",
+				"en": "Good German skills are a requirement."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "beweis",
+			"lemma": "Beweis",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Beweise",
+			"gloss": "proof / evidence",
+			"example": {
+				"de": "Dafür gibt es keinen Beweis.",
+				"en": "There is no proof of that."
+			},
+			"reviewed": false
+		}
+	]
+}
