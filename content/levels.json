@@ -124,6 +124,9 @@
 				"modals-past",
 				"time-prepositions"
 			]
+		},
+		"B1": {
+			"decks": ["linking"]
 		}
 	}
 }

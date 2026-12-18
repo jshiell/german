@@ -1,0 +1,127 @@
+{
+	"level": "B1",
+	"topic": "linking",
+	"words": [
+		{
+			"id": "obwohl",
+			"lemma": "obwohl",
+			"pos": "other",
+			"gloss": "although (verb last)",
+			"example": {
+				"de": "Obwohl es regnet, gehen wir spazieren.",
+				"en": "Although it is raining, we are going for a walk."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "damit",
+			"lemma": "damit",
+			"pos": "other",
+			"gloss": "so that (verb last)",
+			"example": {
+				"de": "Ich spreche langsam, damit du mich verstehst.",
+				"en": "I speak slowly so that you understand me."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "waehrend",
+			"lemma": "während",
+			"pos": "other",
+			"gloss": "while / during",
+			"example": {
+				"de": "Während ich koche, hört er Musik.",
+				"en": "While I cook, he listens to music."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "bevor",
+			"lemma": "bevor",
+			"pos": "other",
+			"gloss": "before (verb last)",
+			"example": {
+				"de": "Bevor du gehst, schließ bitte das Fenster.",
+				"en": "Before you go, please close the window."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "nachdem",
+			"lemma": "nachdem",
+			"pos": "other",
+			"gloss": "after (verb last)",
+			"example": {
+				"de": "Nachdem wir gegessen hatten, machten wir einen Spaziergang.",
+				"en": "After we had eaten, we went for a walk."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "falls",
+			"lemma": "falls",
+			"pos": "other",
+			"gloss": "in case / if (verb last)",
+			"example": {
+				"de": "Falls du Hilfe brauchst, ruf mich an.",
+				"en": "If you need help, call me."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sobald",
+			"lemma": "sobald",
+			"pos": "other",
+			"gloss": "as soon as (verb last)",
+			"example": {
+				"de": "Ich rufe dich an, sobald ich zu Hause bin.",
+				"en": "I will call you as soon as I am home."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "solange",
+			"lemma": "solange",
+			"pos": "other",
+			"gloss": "as long as (verb last)",
+			"example": {
+				"de": "Solange es regnet, bleiben wir im Haus.",
+				"en": "As long as it rains, we are staying in."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "trotz",
+			"lemma": "trotz",
+			"pos": "other",
+			"gloss": "despite (+ genitive)",
+			"example": {
+				"de": "Trotz des Regens gehen wir spazieren.",
+				"en": "Despite the rain we are going for a walk."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "wegen",
+			"lemma": "wegen",
+			"pos": "other",
+			"gloss": "because of (+ genitive)",
+			"example": {
+				"de": "Wegen des Staus kam er zu spät.",
+				"en": "Because of the traffic jam he was late."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "indem",
+			"lemma": "indem",
+			"pos": "other",
+			"gloss": "by (doing something) (verb last)",
+			"example": {
+				"de": "Er spart Geld, indem er selbst kocht.",
+				"en": "He saves money by cooking himself."
+			},
+			"reviewed": false
+		}
+	]
+}
