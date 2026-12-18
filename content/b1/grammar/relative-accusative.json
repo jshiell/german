@@ -1,0 +1,72 @@
+{
+	"id": "relative-accusative",
+	"level": "B1",
+	"title": "Relative clauses: accusative",
+	"explanation": "When the noun is the object of the relative clause, the pronoun is in the accusative. Only the masculine changes: den. Feminine, neuter and plural stay die, das, die.\n\nGender and number still come from the noun, the case from its job in the clause: Der Film, den ich gestern gesehen habe, war toll.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "relative-accusative-film",
+			"type": "choice",
+			"sentence": "Der Film, ___ ich gestern gesehen habe, war toll.",
+			"translation": "The film that I saw yesterday was great.",
+			"accepted": ["den"],
+			"distractors": ["der", "dem", "das"],
+			"noun": {
+				"word": "Film",
+				"gender": "masculine"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "relative-accusative-mann",
+			"type": "typed",
+			"sentence": "Der Mann, ___ ich gestern getroffen habe, ist Arzt. (relative pronoun)",
+			"translation": "The man whom I met yesterday is a doctor.",
+			"accepted": ["den"],
+			"noun": {
+				"word": "Mann",
+				"gender": "masculine"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "relative-accusative-jacke",
+			"type": "choice",
+			"sentence": "Die Jacke, ___ ich gekauft habe, ist warm.",
+			"translation": "The jacket that I bought is warm.",
+			"accepted": ["die"],
+			"distractors": ["den", "der", "das"],
+			"noun": {
+				"word": "Jacke",
+				"gender": "feminine"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "relative-accusative-buch",
+			"type": "choice",
+			"sentence": "Das Buch, ___ du mir geliehen hast, ist spannend.",
+			"translation": "The book that you lent me is exciting.",
+			"accepted": ["das"],
+			"distractors": ["den", "die", "dem"],
+			"noun": {
+				"word": "Buch",
+				"gender": "neuter"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "relative-accusative-freunde",
+			"type": "typed",
+			"sentence": "Die Freunde, ___ ich eingeladen habe, kommen später. (relative pronoun)",
+			"translation": "The friends whom I invited are coming later.",
+			"accepted": ["die"],
+			"noun": {
+				"word": "Freunde",
+				"gender": "plural"
+			},
+			"reviewed": false
+		}
+	]
+}
