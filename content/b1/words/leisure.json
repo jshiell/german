@@ -1,0 +1,148 @@
+{
+	"level": "B1",
+	"topic": "leisure",
+	"words": [
+		{
+			"id": "freizeit",
+			"lemma": "Freizeit",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "free time",
+			"example": {
+				"de": "In meiner Freizeit lese ich viel.",
+				"en": "In my free time I read a lot."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "veranstaltung",
+			"lemma": "Veranstaltung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Veranstaltungen",
+			"gloss": "event",
+			"example": {
+				"de": "Die Veranstaltung beginnt um 19 Uhr.",
+				"en": "The event starts at 7 p.m."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "eintrittskarte",
+			"lemma": "Eintrittskarte",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Eintrittskarten",
+			"gloss": "admission ticket",
+			"example": {
+				"de": "Die Eintrittskarte kostet zehn Euro.",
+				"en": "The admission ticket costs ten euros."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "mitglied",
+			"lemma": "Mitglied",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Mitglieder",
+			"gloss": "member",
+			"example": {
+				"de": "Er ist Mitglied in einem Sportverein.",
+				"en": "He is a member of a sports club."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "wettbewerb",
+			"lemma": "Wettbewerb",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Wettbewerbe",
+			"gloss": "competition",
+			"example": {
+				"de": "Sie hat den Wettbewerb gewonnen.",
+				"en": "She won the competition."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ausruestung",
+			"lemma": "Ausrüstung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Ausrüstungen",
+			"gloss": "equipment",
+			"example": {
+				"de": "Die Ausrüstung für das Zelten ist teuer.",
+				"en": "The equipment for camping is expensive."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "fitnessstudio",
+			"lemma": "Fitnessstudio",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Fitnessstudios",
+			"gloss": "gym",
+			"alternatives": ["das Fitness-Studio"],
+			"example": {
+				"de": "Ich gehe dreimal pro Woche ins Fitnessstudio.",
+				"en": "I go to the gym three times a week."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "spaziergang",
+			"lemma": "Spaziergang",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Spaziergänge",
+			"gloss": "walk / stroll",
+			"example": {
+				"de": "Nach dem Essen machen wir einen Spaziergang.",
+				"en": "After the meal we go for a walk."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "radtour",
+			"lemma": "Radtour",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Radtouren",
+			"gloss": "cycling trip",
+			"example": {
+				"de": "Am Sonntag machen wir eine Radtour.",
+				"en": "On Sunday we are going on a cycling trip."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "camping",
+			"lemma": "Camping",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "camping",
+			"example": {
+				"de": "Camping ist im Sommer sehr beliebt.",
+				"en": "Camping is very popular in summer."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ehrenamt",
+			"lemma": "Ehrenamt",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Ehrenämter",
+			"gloss": "voluntary work",
+			"example": {
+				"de": "Sie engagiert sich in einem Ehrenamt.",
+				"en": "She is involved in voluntary work."
+			},
+			"reviewed": false
+		}
+	]
+}
