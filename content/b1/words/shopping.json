@@ -8,7 +8,7 @@
 			"pos": "noun",
 			"article": "der",
 			"plural": "Preisnachlässe",
-			"gloss": "discount",
+			"gloss": "price reduction",
 			"example": {
 				"de": "Bei Barzahlung gibt es einen Preisnachlass.",
 				"en": "There is a discount for cash payment."
@@ -86,7 +86,7 @@
 			"pos": "noun",
 			"article": "der",
 			"plural": "Kassenbons",
-			"gloss": "receipt",
+			"gloss": "till receipt",
 			"alternatives": ["der Kassenzettel"],
 			"example": {
 				"de": "Bitte behalten Sie den Kassenbon.",
