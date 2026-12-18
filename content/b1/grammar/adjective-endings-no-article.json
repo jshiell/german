@@ -1,0 +1,52 @@
+{
+	"id": "adjective-endings-no-article",
+	"level": "B1",
+	"title": "Adjective endings without an article",
+	"explanation": "With no article the adjective carries the gender ending itself: masculine -er, feminine -e, neuter -es, plural -e. In the accusative the masculine is -en: Ich trinke starken Kaffee.\n\nExamples: frisches Brot, kalte Milch, gute Ideen. This builds on A2 adjective endings after an article, where the article shows the case.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "adjective-endings-no-article-kaffee",
+			"type": "typed",
+			"sentence": "Ich trinke gern ___ Kaffee. (stark, accusative)",
+			"translation": "I like drinking strong coffee.",
+			"accepted": ["starken"],
+			"reviewed": false
+		},
+		{
+			"id": "adjective-endings-no-article-brot",
+			"type": "choice",
+			"sentence": "Wir kaufen ___ Brot.",
+			"translation": "We buy fresh bread.",
+			"accepted": ["frisches"],
+			"distractors": ["frische", "frischen", "frischer"],
+			"reviewed": false
+		},
+		{
+			"id": "adjective-endings-no-article-ideen",
+			"type": "choice",
+			"sentence": "Sie hat ___ Ideen.",
+			"translation": "She has good ideas.",
+			"accepted": ["gute"],
+			"distractors": ["guten", "gutes", "guter"],
+			"reviewed": false
+		},
+		{
+			"id": "adjective-endings-no-article-wasser",
+			"type": "typed",
+			"sentence": "Im Sommer trinke ich ___ Wasser. (kalt, accusative)",
+			"translation": "In summer I drink cold water.",
+			"accepted": ["kaltes"],
+			"reviewed": false
+		},
+		{
+			"id": "adjective-endings-no-article-milch",
+			"type": "choice",
+			"sentence": "___ Milch ist gesund.",
+			"translation": "Fresh milk is healthy.",
+			"accepted": ["Frische"],
+			"distractors": ["Frisches", "Frischer", "Frischen"],
+			"reviewed": false
+		}
+	]
+}
