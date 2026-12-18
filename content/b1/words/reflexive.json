@@ -123,6 +123,30 @@
 				"en": "I caught a cold in the rain."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "sich-konzentrieren",
+			"lemma": "sich konzentrieren",
+			"pos": "verb",
+			"gloss": "to concentrate (oneself)",
+			"alternatives": ["sich konzentrieren auf"],
+			"example": {
+				"de": "Ich konzentriere mich auf die Arbeit.",
+				"en": "I concentrate on my work."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sich-bedanken",
+			"lemma": "sich bedanken",
+			"pos": "verb",
+			"gloss": "to say thank you",
+			"alternatives": ["sich bedanken bei"],
+			"example": {
+				"de": "Er hat sich bei mir für das Geschenk bedankt.",
+				"en": "He thanked me for the present."
+			},
+			"reviewed": false
 		}
 	]
 }
