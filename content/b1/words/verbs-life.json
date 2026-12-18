@@ -1,0 +1,94 @@
+{
+	"level": "B1",
+	"topic": "verbs-life",
+	"words": [
+		{
+			"id": "leihen",
+			"lemma": "leihen",
+			"pos": "verb",
+			"gloss": "to lend / to borrow",
+			"example": {
+				"de": "Er lieh mir sein Fahrrad.",
+				"en": "He lent me his bicycle."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "vermieten",
+			"lemma": "vermieten",
+			"pos": "verb",
+			"gloss": "to rent out",
+			"example": {
+				"de": "Sie vermietet eine Wohnung im Zentrum.",
+				"en": "She rents out a flat in the centre."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "kuendigen",
+			"lemma": "kündigen",
+			"pos": "verb",
+			"gloss": "to cancel / to give notice",
+			"example": {
+				"de": "Ich habe meinen Vertrag gekündigt.",
+				"en": "I have cancelled my contract."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zunehmen",
+			"lemma": "zunehmen",
+			"pos": "verb",
+			"gloss": "to increase / to gain weight",
+			"example": {
+				"de": "Der Verkehr nimmt jedes Jahr zu.",
+				"en": "Traffic increases every year."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "abnehmen",
+			"lemma": "abnehmen",
+			"pos": "verb",
+			"gloss": "to decrease / to lose weight",
+			"example": {
+				"de": "Im Winter nimmt die Zahl der Touristen ab.",
+				"en": "In winter the number of tourists decreases."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "wachsen",
+			"lemma": "wachsen",
+			"pos": "verb",
+			"gloss": "to grow",
+			"example": {
+				"de": "Letzten Sommer wuchs er zehn Zentimeter.",
+				"en": "Last summer he grew ten centimetres."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sterben",
+			"lemma": "sterben",
+			"pos": "verb",
+			"gloss": "to die",
+			"example": {
+				"de": "Seine Oma ist letztes Jahr gestorben.",
+				"en": "His grandma died last year."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gelingen",
+			"lemma": "gelingen",
+			"pos": "verb",
+			"gloss": "to succeed / to manage (+ dative)",
+			"example": {
+				"de": "Es gelang ihr, die Prüfung zu bestehen.",
+				"en": "She managed to pass the exam."
+			},
+			"reviewed": false
+		}
+	]
+}
