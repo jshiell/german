@@ -1,0 +1,146 @@
+{
+	"level": "B1",
+	"topic": "environment",
+	"words": [
+		{
+			"id": "umwelt",
+			"lemma": "Umwelt",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "environment",
+			"example": {
+				"de": "Wir müssen die Umwelt schützen.",
+				"en": "We have to protect the environment."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "klima",
+			"lemma": "Klima",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Klimas",
+			"gloss": "climate",
+			"example": {
+				"de": "Das Klima ändert sich.",
+				"en": "The climate is changing."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "energie",
+			"lemma": "Energie",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Energien",
+			"gloss": "energy",
+			"example": {
+				"de": "Solaranlagen erzeugen saubere Energie.",
+				"en": "Solar panels produce clean energy."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verschmutzung",
+			"lemma": "Verschmutzung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Verschmutzungen",
+			"gloss": "pollution",
+			"example": {
+				"de": "Die Verschmutzung der Flüsse nimmt ab.",
+				"en": "The pollution of the rivers is decreasing."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "abfall",
+			"lemma": "Abfall",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Abfälle",
+			"gloss": "waste / rubbish",
+			"example": {
+				"de": "Den Abfall trennt man in der Küche.",
+				"en": "You separate the waste in the kitchen."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ressource",
+			"lemma": "Ressource",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Ressourcen",
+			"gloss": "resource",
+			"example": {
+				"de": "Wasser ist eine wichtige Ressource.",
+				"en": "Water is an important resource."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "treibhauseffekt",
+			"lemma": "Treibhauseffekt",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "greenhouse effect",
+			"example": {
+				"de": "Der Treibhauseffekt erwärmt die Erde.",
+				"en": "The greenhouse effect warms the earth."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "erde",
+			"lemma": "Erde",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "earth",
+			"example": {
+				"de": "Die Erde dreht sich um die Sonne.",
+				"en": "The earth revolves around the sun."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "pflanze",
+			"lemma": "Pflanze",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Pflanzen",
+			"gloss": "plant",
+			"example": {
+				"de": "Diese Pflanze braucht viel Licht.",
+				"en": "This plant needs a lot of light."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "katastrophe",
+			"lemma": "Katastrophe",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Katastrophen",
+			"gloss": "disaster",
+			"example": {
+				"de": "Die Katastrophe forderte viele Opfer.",
+				"en": "The disaster claimed many victims."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ueberschwemmung",
+			"lemma": "Überschwemmung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Überschwemmungen",
+			"gloss": "flood",
+			"example": {
+				"de": "Die Überschwemmung zerstörte viele Häuser.",
+				"en": "The flood destroyed many houses."
+			},
+			"reviewed": false
+		}
+	]
+}
