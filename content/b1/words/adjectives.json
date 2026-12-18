@@ -1,0 +1,127 @@
+{
+	"level": "B1",
+	"topic": "adjectives",
+	"words": [
+		{
+			"id": "wahrscheinlich",
+			"lemma": "wahrscheinlich",
+			"pos": "adjective",
+			"gloss": "probable",
+			"example": {
+				"de": "Das ist sehr wahrscheinlich.",
+				"en": "That is very probable."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "moeglich",
+			"lemma": "möglich",
+			"pos": "adjective",
+			"gloss": "possible",
+			"example": {
+				"de": "Ist das wirklich möglich?",
+				"en": "Is that really possible?"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "unmoeglich",
+			"lemma": "unmöglich",
+			"pos": "adjective",
+			"gloss": "impossible",
+			"example": {
+				"de": "Das ist völlig unmöglich.",
+				"en": "That is completely impossible."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "notwendig",
+			"lemma": "notwendig",
+			"pos": "adjective",
+			"gloss": "necessary",
+			"example": {
+				"de": "Ist das wirklich notwendig?",
+				"en": "Is that really necessary?"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "nuetzlich",
+			"lemma": "nützlich",
+			"pos": "adjective",
+			"gloss": "useful",
+			"example": {
+				"de": "Dieses Werkzeug ist sehr nützlich.",
+				"en": "This tool is very useful."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "aehnlich",
+			"lemma": "ähnlich",
+			"pos": "adjective",
+			"gloss": "similar",
+			"example": {
+				"de": "Die beiden Bilder sind sich ähnlich.",
+				"en": "The two pictures are similar to each other."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verschieden",
+			"lemma": "verschieden",
+			"pos": "adjective",
+			"gloss": "different (various)",
+			"example": {
+				"de": "Wir haben verschiedene Meinungen.",
+				"en": "We have different opinions."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "bekannt",
+			"lemma": "bekannt",
+			"pos": "adjective",
+			"gloss": "well known",
+			"example": {
+				"de": "Sie ist eine bekannte Autorin.",
+				"en": "She is a well-known author."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "beruehmt",
+			"lemma": "berühmt",
+			"pos": "adjective",
+			"gloss": "famous",
+			"example": {
+				"de": "Die Stadt ist für ihren Dom berühmt.",
+				"en": "The city is famous for its cathedral."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "bereit",
+			"lemma": "bereit",
+			"pos": "adjective",
+			"gloss": "ready / willing",
+			"example": {
+				"de": "Ich bin bereit, dir zu helfen.",
+				"en": "I am ready to help you."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sicher",
+			"lemma": "sicher",
+			"pos": "adjective",
+			"gloss": "sure / safe",
+			"example": {
+				"de": "Bist du dir ganz sicher?",
+				"en": "Are you quite sure?"
+			},
+			"reviewed": false
+		}
+	]
+}
