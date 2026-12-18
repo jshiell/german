@@ -152,7 +152,8 @@
 				"city",
 				"appliances",
 				"personality",
-				"opinions"
+				"opinions",
+				"abstract"
 			]
 		}
 	}

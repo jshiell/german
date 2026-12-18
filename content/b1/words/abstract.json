@@ -1,0 +1,148 @@
+{
+	"level": "B1",
+	"topic": "abstract",
+	"words": [
+		{
+			"id": "erfolg",
+			"lemma": "Erfolg",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Erfolge",
+			"gloss": "success",
+			"example": {
+				"de": "Wir wünschen dir viel Erfolg!",
+				"en": "We wish you a lot of success!"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gefahr",
+			"lemma": "Gefahr",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Gefahren",
+			"gloss": "danger",
+			"example": {
+				"de": "Hier besteht Gefahr für Kinder.",
+				"en": "There is danger for children here."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sicherheit",
+			"lemma": "Sicherheit",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "safety / security",
+			"example": {
+				"de": "Die Sicherheit der Kinder ist am wichtigsten.",
+				"en": "The children's safety is most important."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "wahrheit",
+			"lemma": "Wahrheit",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Wahrheiten",
+			"gloss": "truth",
+			"example": {
+				"de": "Sag mir bitte die Wahrheit.",
+				"en": "Please tell me the truth."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "luege",
+			"lemma": "Lüge",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Lügen",
+			"gloss": "lie",
+			"example": {
+				"de": "Das war eine Lüge.",
+				"en": "That was a lie."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ziel",
+			"lemma": "Ziel",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Ziele",
+			"gloss": "goal / aim",
+			"example": {
+				"de": "Mein Ziel ist es, Deutsch zu lernen.",
+				"en": "My goal is to learn German."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zufall",
+			"lemma": "Zufall",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Zufälle",
+			"gloss": "coincidence",
+			"example": {
+				"de": "Das war reiner Zufall.",
+				"en": "That was pure coincidence."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "muehe",
+			"lemma": "Mühe",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Mühen",
+			"gloss": "effort",
+			"example": {
+				"de": "Er gibt sich große Mühe.",
+				"en": "He is making a great effort."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "absicht",
+			"lemma": "Absicht",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Absichten",
+			"gloss": "intention",
+			"example": {
+				"de": "Das war keine Absicht.",
+				"en": "That was not intentional."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "geheimnis",
+			"lemma": "Geheimnis",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Geheimnisse",
+			"gloss": "secret",
+			"example": {
+				"de": "Kannst du ein Geheimnis für dich behalten?",
+				"en": "Can you keep a secret?"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "fortschritt",
+			"lemma": "Fortschritt",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Fortschritte",
+			"gloss": "progress",
+			"example": {
+				"de": "Du machst gute Fortschritte.",
+				"en": "You are making good progress."
+			},
+			"reviewed": false
+		}
+	]
+}
