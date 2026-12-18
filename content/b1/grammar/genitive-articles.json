@@ -1,0 +1,64 @@
+{
+	"id": "genitive-articles",
+	"level": "B1",
+	"title": "Genitive articles",
+	"explanation": "The genitive shows who owns something: das Auto der Lehrerin. The article is der for feminine and plural nouns, and des for masculine and neuter nouns, which also add -s or -es: das Fahrrad des Mannes.\n\nIn speech von + dative is common (das Auto von meinem Vater). The genitive follows the noun it belongs to; it is more usual in writing.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "genitive-articles-lehrerin",
+			"type": "choice",
+			"sentence": "Das ist das Auto ___ Lehrerin.",
+			"translation": "That is the teacher's car.",
+			"accepted": ["der"],
+			"distractors": ["die", "dem", "den"],
+			"noun": {
+				"word": "Lehrerin",
+				"gender": "feminine"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "genitive-articles-stadt",
+			"type": "typed",
+			"sentence": "Der Name ___ Stadt ist Bonn. (genitive article)",
+			"translation": "The name of the city is Bonn.",
+			"accepted": ["der"],
+			"noun": {
+				"word": "Stadt",
+				"gender": "feminine"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "genitive-articles-autos",
+			"type": "typed",
+			"sentence": "Die Farbe ___ Autos gefällt mir. (genitive article)",
+			"translation": "I like the colour of the cars.",
+			"accepted": ["der"],
+			"noun": {
+				"word": "Autos",
+				"gender": "plural"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "genitive-articles-mann",
+			"type": "choice",
+			"sentence": "Das ist das Fahrrad ___. (the man)",
+			"translation": "That is the man's bicycle.",
+			"accepted": ["des Mannes"],
+			"distractors": ["dem Mann", "den Mann", "der Mann"],
+			"reviewed": false
+		},
+		{
+			"id": "genitive-articles-haus",
+			"type": "choice",
+			"sentence": "Das Dach ___ ist rot. (the house)",
+			"translation": "The roof of the house is red.",
+			"accepted": ["des Hauses"],
+			"distractors": ["dem Haus", "das Haus", "der Haus"],
+			"reviewed": false
+		}
+	]
+}
