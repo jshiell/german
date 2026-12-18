@@ -1,0 +1,151 @@
+{
+	"level": "B1",
+	"topic": "arts",
+	"words": [
+		{
+			"id": "literatur",
+			"lemma": "Literatur",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "literature",
+			"example": {
+				"de": "Sie studiert deutsche Literatur.",
+				"en": "She studies German literature."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "kuenstler",
+			"lemma": "Künstler",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Künstler",
+			"gloss": "artist",
+			"alternatives": ["die Künstlerin"],
+			"example": {
+				"de": "Der Künstler stellt seine Bilder aus.",
+				"en": "The artist is exhibiting his pictures."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "schauspieler",
+			"lemma": "Schauspieler",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Schauspieler",
+			"gloss": "actor",
+			"alternatives": ["die Schauspielerin"],
+			"example": {
+				"de": "Der Schauspieler ist sehr berühmt.",
+				"en": "The actor is very famous."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "buehne",
+			"lemma": "Bühne",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Bühnen",
+			"gloss": "stage",
+			"example": {
+				"de": "Die Sängerin betritt die Bühne.",
+				"en": "The singer steps onto the stage."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "autor",
+			"lemma": "Autor",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Autoren",
+			"gloss": "author",
+			"alternatives": ["die Autorin"],
+			"example": {
+				"de": "Der Autor liest aus seinem Buch.",
+				"en": "The author reads from his book."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "orchester",
+			"lemma": "Orchester",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Orchester",
+			"gloss": "orchestra",
+			"example": {
+				"de": "Das Orchester spielt Beethoven.",
+				"en": "The orchestra plays Beethoven."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "oper",
+			"lemma": "Oper",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Opern",
+			"gloss": "opera",
+			"example": {
+				"de": "Wir gehen heute Abend in die Oper.",
+				"en": "We are going to the opera tonight."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "publikum",
+			"lemma": "Publikum",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "audience",
+			"example": {
+				"de": "Das Publikum klatscht begeistert.",
+				"en": "The audience applauds enthusiastically."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "vorstellung",
+			"lemma": "Vorstellung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Vorstellungen",
+			"gloss": "performance (show)",
+			"example": {
+				"de": "Die Vorstellung beginnt um acht Uhr.",
+				"en": "The performance starts at eight o'clock."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "kunstwerk",
+			"lemma": "Kunstwerk",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Kunstwerke",
+			"gloss": "work of art",
+			"example": {
+				"de": "Dieses Kunstwerk ist sehr wertvoll.",
+				"en": "This work of art is very valuable."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "saenger",
+			"lemma": "Sänger",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Sänger",
+			"gloss": "singer",
+			"alternatives": ["die Sängerin"],
+			"example": {
+				"de": "Der Sänger hat eine tolle Stimme.",
+				"en": "The singer has a great voice."
+			},
+			"reviewed": false
+		}
+	]
+}
