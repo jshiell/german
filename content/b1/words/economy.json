@@ -12,7 +12,7 @@
 				"de": "Die Wirtschaft wächst langsam.",
 				"en": "The economy is growing slowly."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "industrie",
@@ -25,7 +25,7 @@
 				"de": "In dieser Region gibt es viel Industrie.",
 				"en": "There is a lot of industry in this region."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "steuer",
@@ -38,7 +38,7 @@
 				"de": "Jeder muss Steuern zahlen.",
 				"en": "Everyone has to pay taxes."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "einkommen",
@@ -51,7 +51,7 @@
 				"de": "Sein Einkommen ist sehr niedrig.",
 				"en": "His income is very low."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schulden",
@@ -62,7 +62,7 @@
 				"de": "Sie hat hohe Schulden bei der Bank.",
 				"en": "She has large debts at the bank."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "versicherung",
@@ -75,7 +75,7 @@
 				"de": "Die Versicherung zahlt den Schaden.",
 				"en": "The insurance pays for the damage."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vermoegen",
@@ -88,7 +88,7 @@
 				"de": "Er hat ein großes Vermögen geerbt.",
 				"en": "He inherited a large fortune."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gewinn",
@@ -101,7 +101,7 @@
 				"de": "Die Firma macht jedes Jahr Gewinn.",
 				"en": "The company makes a profit every year."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nachfrage",
@@ -113,7 +113,7 @@
 				"de": "Die Nachfrage nach Elektroautos steigt.",
 				"en": "The demand for electric cars is rising."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kredit",
@@ -126,7 +126,7 @@
 				"de": "Wir haben einen Kredit für das Haus aufgenommen.",
 				"en": "We took out a loan for the house."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "arbeitslosigkeit",
@@ -138,7 +138,7 @@
 				"de": "Die Arbeitslosigkeit ist gesunken.",
 				"en": "Unemployment has fallen."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

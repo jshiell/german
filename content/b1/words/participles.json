@@ -11,7 +11,7 @@
 				"de": "Die Kinder sind vom Zirkus begeistert.",
 				"en": "The children are enthusiastic about the circus."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "enttaeuscht",
@@ -22,7 +22,7 @@
 				"de": "Ich war vom Ergebnis enttäuscht.",
 				"en": "I was disappointed with the result."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "erschoepft",
@@ -33,7 +33,7 @@
 				"de": "Nach der Wanderung war er völlig erschöpft.",
 				"en": "After the hike he was completely exhausted."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "beliebt",
@@ -44,7 +44,7 @@
 				"de": "Das Café ist bei Studenten sehr beliebt.",
 				"en": "The café is very popular with students."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gelungen",
@@ -55,7 +55,7 @@
 				"de": "Das Fest war wirklich gelungen.",
 				"en": "The party was really a success."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gespannt",
@@ -66,7 +66,7 @@
 				"de": "Ich bin gespannt auf das Ergebnis.",
 				"en": "I am eager to see the result."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "entspannt",
@@ -77,7 +77,7 @@
 				"de": "Nach dem Urlaub war sie sehr entspannt.",
 				"en": "After the holiday she was very relaxed."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gestresst",
@@ -88,7 +88,7 @@
 				"de": "Er wirkt in letzter Zeit gestresst.",
 				"en": "He has seemed stressed lately."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "erfahren",
@@ -99,7 +99,7 @@
 				"de": "Der Arzt ist sehr erfahren.",
 				"en": "The doctor is very experienced."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "angestellt",
@@ -110,7 +110,7 @@
 				"de": "Sie ist bei einer Bank angestellt.",
 				"en": "She is employed at a bank."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gebildet",
@@ -121,7 +121,7 @@
 				"de": "Er ist ein sehr gebildeter Mann.",
 				"en": "He is a very educated man."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

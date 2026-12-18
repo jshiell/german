@@ -12,7 +12,7 @@
 				"de": "Gesundheit ist wichtiger als Geld.",
 				"en": "Health is more important than money."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "krankheit",
@@ -25,7 +25,7 @@
 				"de": "Die Krankheit dauerte drei Wochen.",
 				"en": "The illness lasted three weeks."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verletzung",
@@ -38,7 +38,7 @@
 				"de": "Er hat eine Verletzung am Fuß.",
 				"en": "He has an injury to his foot."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "operation",
@@ -51,7 +51,7 @@
 				"de": "Die Operation verlief gut.",
 				"en": "The operation went well."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "behandlung",
@@ -64,7 +64,7 @@
 				"de": "Die Behandlung dauert mehrere Wochen.",
 				"en": "The treatment lasts several weeks."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "notfall",
@@ -77,7 +77,7 @@
 				"de": "Im Notfall rufen Sie bitte die 112 an.",
 				"en": "In an emergency please call 112."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "krankenwagen",
@@ -91,7 +91,7 @@
 				"de": "Der Krankenwagen war schnell da.",
 				"en": "The ambulance was there quickly."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ernaehrung",
@@ -103,7 +103,7 @@
 				"de": "Eine gesunde Ernährung ist wichtig.",
 				"en": "A healthy diet is important."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vitamin",
@@ -116,7 +116,7 @@
 				"de": "Obst enthält viele Vitamine.",
 				"en": "Fruit contains a lot of vitamins."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "uebergewicht",
@@ -128,7 +128,7 @@
 				"de": "Übergewicht kann der Gesundheit schaden.",
 				"en": "Being overweight can harm your health."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "stress",
@@ -140,7 +140,7 @@
 				"de": "Im Moment habe ich viel Stress.",
 				"en": "I am under a lot of stress at the moment."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

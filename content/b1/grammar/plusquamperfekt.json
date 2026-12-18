@@ -3,7 +3,7 @@
 	"level": "B1",
 	"title": "Past perfect (Plusquamperfekt)",
 	"explanation": "The past perfect says that something happened before another past event. Use hatte or war (Präteritum) + past participle at the end: Wir hatten schon bezahlt, als die Musik begann. Sie war gegangen, bevor wir kamen.\n\nThe auxiliary is the same as in the Perfekt: haben for most verbs, sein for movement and change of state.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "plusquamperfekt-hatte",
@@ -12,7 +12,7 @@
 			"translation": "I had already eaten when he called.",
 			"accepted": ["hatte"],
 			"distractors": ["habe", "hätte", "hat"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "plusquamperfekt-waren",
@@ -20,7 +20,7 @@
 			"sentence": "Wir ___ schon abgefahren, als der Regen begann. (sein)",
 			"translation": "We had already left when the rain began.",
 			"accepted": ["waren"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "plusquamperfekt-gesehen",
@@ -29,7 +29,7 @@
 			"translation": "She did not recognise him, because she had never seen him before.",
 			"accepted": ["hatte"],
 			"distractors": ["war", "hat", "wurde"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "plusquamperfekt-geschlafen",
@@ -37,7 +37,7 @@
 			"sentence": "Er war müde, weil er die ganze Nacht nicht ___ hatte. (schlafen)",
 			"translation": "He was tired because he had not slept all night.",
 			"accepted": ["geschlafen"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "plusquamperfekt-begonnen",
@@ -46,7 +46,7 @@
 			"translation": "When I arrived, the film had already begun.",
 			"accepted": ["hatte"],
 			"distractors": ["war", "wurde", "hat"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

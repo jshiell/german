@@ -11,7 +11,7 @@
 				"de": "Die Nebenkosten sind in der Miete nicht enthalten.",
 				"en": "The additional costs are not included in the rent."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kaution",
@@ -24,7 +24,7 @@
 				"de": "Die Kaution beträgt drei Monatsmieten.",
 				"en": "The deposit is three months' rent."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "mietvertrag",
@@ -37,7 +37,7 @@
 				"de": "Ich habe den Mietvertrag unterschrieben.",
 				"en": "I have signed the rental agreement."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "hausmeister",
@@ -51,7 +51,7 @@
 				"de": "Der Hausmeister repariert die Tür.",
 				"en": "The caretaker is repairing the door."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "mieter",
@@ -65,7 +65,7 @@
 				"de": "Die Mieter zahlen die Miete am Monatsanfang.",
 				"en": "The tenants pay the rent at the start of the month."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "umzug",
@@ -78,7 +78,7 @@
 				"de": "Der Umzug war sehr anstrengend.",
 				"en": "The move was very tiring."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nachbarschaft",
@@ -91,7 +91,7 @@
 				"de": "Wir haben eine nette Nachbarschaft.",
 				"en": "We have a nice neighbourhood."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "renovierung",
@@ -104,7 +104,7 @@
 				"de": "Die Renovierung der Wohnung dauert zwei Monate.",
 				"en": "The renovation of the flat takes two months."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "heizung",
@@ -117,7 +117,7 @@
 				"de": "Die Heizung funktioniert nicht.",
 				"en": "The heating is not working."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "dach",
@@ -130,7 +130,7 @@
 				"de": "Das Dach muss repariert werden.",
 				"en": "The roof has to be repaired."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gegend",
@@ -143,7 +143,7 @@
 				"de": "Wir wohnen in einer ruhigen Gegend.",
 				"en": "We live in a quiet area."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

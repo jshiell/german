@@ -13,7 +13,7 @@
 				"de": "Die Gesellschaft verändert sich schnell.",
 				"en": "Society is changing quickly."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gesetz",
@@ -26,7 +26,7 @@
 				"de": "Das neue Gesetz tritt im Januar in Kraft.",
 				"en": "The new law comes into force in January."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "regierung",
@@ -39,7 +39,7 @@
 				"de": "Die Regierung plant neue Steuern.",
 				"en": "The government is planning new taxes."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wahl",
@@ -52,7 +52,7 @@
 				"de": "Die Wahl findet im Herbst statt.",
 				"en": "The election takes place in autumn."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "politik",
@@ -64,7 +64,7 @@
 				"de": "Er interessiert sich für Politik.",
 				"en": "He is interested in politics."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "staat",
@@ -77,7 +77,7 @@
 				"de": "Der Staat zahlt einen Teil der Kosten.",
 				"en": "The state pays part of the costs."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "buerger",
@@ -91,7 +91,7 @@
 				"de": "Die Bürger dürfen abstimmen.",
 				"en": "The citizens are allowed to vote."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "recht",
@@ -104,7 +104,7 @@
 				"de": "Jeder hat das Recht auf Bildung.",
 				"en": "Everyone has the right to education."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "freiheit",
@@ -117,7 +117,7 @@
 				"de": "Freiheit ist ihm sehr wichtig.",
 				"en": "Freedom is very important to him."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "demonstration",
@@ -130,7 +130,7 @@
 				"de": "Die Demonstration ging durch die ganze Stadt.",
 				"en": "The demonstration went through the whole city."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verantwortung",
@@ -142,7 +142,7 @@
 				"de": "Eltern tragen die Verantwortung für ihre Kinder.",
 				"en": "Parents bear the responsibility for their children."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

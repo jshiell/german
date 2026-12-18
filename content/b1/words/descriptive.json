@@ -11,7 +11,7 @@
 				"de": "Die Straße ist sehr breit.",
 				"en": "The street is very wide."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "eng",
@@ -22,7 +22,7 @@
 				"de": "Die Gasse ist eng.",
 				"en": "The alley is narrow."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "tief",
@@ -33,7 +33,7 @@
 				"de": "Der See ist hier tief.",
 				"en": "The lake is deep here."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "steil",
@@ -44,7 +44,7 @@
 				"de": "Der Weg ist ziemlich steil.",
 				"en": "The path is quite steep."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "weich",
@@ -55,7 +55,7 @@
 				"de": "Das Sofa ist schön weich.",
 				"en": "The sofa is nice and soft."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "hart",
@@ -66,7 +66,7 @@
 				"de": "Das Brot ist schon hart.",
 				"en": "The bread is already hard."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "scharf",
@@ -77,7 +77,7 @@
 				"de": "Die Suppe ist mir zu scharf.",
 				"en": "The soup is too spicy for me."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "trocken",
@@ -88,7 +88,7 @@
 				"de": "Die Wäsche ist schon trocken.",
 				"en": "The washing is already dry."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "frisch",
@@ -99,7 +99,7 @@
 				"de": "Das Brot ist ganz frisch.",
 				"en": "The bread is really fresh."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "rund",
@@ -110,7 +110,7 @@
 				"de": "Wir haben einen runden Tisch.",
 				"en": "We have a round table."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "glatt",
@@ -121,7 +121,7 @@
 				"de": "Vorsicht, die Straße ist glatt!",
 				"en": "Careful, the road is slippery!"
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

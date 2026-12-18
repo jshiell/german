@@ -12,7 +12,7 @@
 				"de": "Wir müssen die Umwelt schützen.",
 				"en": "We have to protect the environment."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "klima",
@@ -25,7 +25,7 @@
 				"de": "Das Klima ändert sich.",
 				"en": "The climate is changing."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "energie",
@@ -38,7 +38,7 @@
 				"de": "Solaranlagen erzeugen saubere Energie.",
 				"en": "Solar panels produce clean energy."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verschmutzung",
@@ -51,7 +51,7 @@
 				"de": "Die Verschmutzung der Flüsse nimmt ab.",
 				"en": "The pollution of the rivers is decreasing."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "abfall",
@@ -65,7 +65,7 @@
 				"de": "Bitte trennen Sie den Abfall.",
 				"en": "Please separate your waste."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ressource",
@@ -78,7 +78,7 @@
 				"de": "Wasser ist eine wichtige Ressource.",
 				"en": "Water is an important resource."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "treibhauseffekt",
@@ -90,7 +90,7 @@
 				"de": "Der Treibhauseffekt erwärmt die Erde.",
 				"en": "The greenhouse effect warms the earth."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "erde",
@@ -102,7 +102,7 @@
 				"de": "Die Erde dreht sich um die Sonne.",
 				"en": "The earth revolves around the sun."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "pflanze",
@@ -115,7 +115,7 @@
 				"de": "Diese Pflanze braucht viel Licht.",
 				"en": "This plant needs a lot of light."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "katastrophe",
@@ -128,7 +128,7 @@
 				"de": "Die Katastrophe forderte viele Opfer.",
 				"en": "The disaster claimed many victims."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ueberschwemmung",
@@ -141,7 +141,7 @@
 				"de": "Die Überschwemmung zerstörte viele Häuser.",
 				"en": "The flood destroyed many houses."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

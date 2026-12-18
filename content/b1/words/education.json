@@ -13,7 +13,7 @@
 				"de": "Sie studiert an der Universität in Wien.",
 				"en": "She studies at the university in Vienna."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "studium",
@@ -25,7 +25,7 @@
 				"de": "Nach dem Studium sucht er eine Stelle.",
 				"en": "After his studies he is looking for a job."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "student",
@@ -39,7 +39,7 @@
 				"de": "Der Student schreibt eine Hausarbeit.",
 				"en": "The student is writing an essay."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "abschluss",
@@ -52,7 +52,7 @@
 				"de": "Mit diesem Abschluss findet man leicht Arbeit.",
 				"en": "With this qualification it is easy to find work."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ausbildung",
@@ -65,7 +65,7 @@
 				"de": "Er macht eine Ausbildung zum Mechaniker.",
 				"en": "He is training to be a mechanic."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fach",
@@ -78,7 +78,7 @@
 				"de": "Mathe ist für mich ein schwieriges Fach.",
 				"en": "Maths is a difficult subject for me."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "note",
@@ -91,7 +91,7 @@
 				"de": "Ich habe in Deutsch eine gute Note bekommen.",
 				"en": "I got a good grade in German."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "stipendium",
@@ -104,7 +104,7 @@
 				"de": "Sie bekommt ein Stipendium für ihr Studium.",
 				"en": "She gets a scholarship for her studies."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vorlesung",
@@ -117,7 +117,7 @@
 				"de": "Die Vorlesung beginnt um neun Uhr.",
 				"en": "The lecture starts at nine o'clock."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "seminar",
@@ -130,7 +130,7 @@
 				"de": "Im Seminar diskutieren wir den Text.",
 				"en": "In the seminar we discuss the text."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "referat",
@@ -143,7 +143,7 @@
 				"de": "Morgen halte ich ein Referat über Berlin.",
 				"en": "Tomorrow I am giving a presentation about Berlin."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

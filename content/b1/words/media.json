@@ -13,7 +13,7 @@
 				"de": "Das ist eine gute Nachricht.",
 				"en": "That is good news."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zeitschrift",
@@ -26,7 +26,7 @@
 				"de": "Sie liest gern Zeitschriften über Reisen.",
 				"en": "She likes reading travel magazines."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zuschauer",
@@ -40,7 +40,7 @@
 				"de": "Die Zuschauer klatschen laut.",
 				"en": "The spectators applaud loudly."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sendung",
@@ -53,7 +53,7 @@
 				"de": "Die Sendung läuft jeden Abend um acht.",
 				"en": "The programme is on every evening at eight."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "werbung",
@@ -65,7 +65,7 @@
 				"de": "Im Fernsehen gibt es zu viel Werbung.",
 				"en": "There is too much advertising on television."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "artikel",
@@ -78,7 +78,7 @@
 				"de": "Ich habe einen interessanten Artikel gelesen.",
 				"en": "I read an interesting article."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schlagzeile",
@@ -91,7 +91,7 @@
 				"de": "Die Schlagzeile steht auf der ersten Seite.",
 				"en": "The headline is on the front page."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "journalist",
@@ -105,7 +105,7 @@
 				"de": "Der Journalist schreibt für eine Tageszeitung.",
 				"en": "The journalist writes for a daily paper."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "interview",
@@ -118,7 +118,7 @@
 				"de": "Das Interview wurde gestern gesendet.",
 				"en": "The interview was broadcast yesterday."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kritik",
@@ -131,7 +131,7 @@
 				"de": "Der Film hat gute Kritiken bekommen.",
 				"en": "The film got good reviews."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bericht",
@@ -144,7 +144,7 @@
 				"de": "Der Bericht war sehr lang.",
 				"en": "The report was very long."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

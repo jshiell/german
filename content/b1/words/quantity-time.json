@@ -13,7 +13,7 @@
 				"de": "Wir brauchen eine große Menge Wasser.",
 				"en": "We need a large amount of water."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "anzahl",
@@ -25,7 +25,7 @@
 				"de": "Die Anzahl der Plätze ist begrenzt.",
 				"en": "The number of places is limited."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "haelfte",
@@ -38,7 +38,7 @@
 				"de": "Die Hälfte der Klasse fehlt heute.",
 				"en": "Half of the class is missing today."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "prozent",
@@ -50,7 +50,7 @@
 				"de": "Zwanzig Prozent der Gäste kamen zu spät.",
 				"en": "Twenty per cent of the guests came late."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "durchschnitt",
@@ -62,7 +62,7 @@
 				"de": "Im Durchschnitt schlafe ich sieben Stunden.",
 				"en": "On average I sleep seven hours."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zeitraum",
@@ -75,7 +75,7 @@
 				"de": "In diesem Zeitraum gab es viel Regen.",
 				"en": "In this period there was a lot of rain."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "dauer",
@@ -87,7 +87,7 @@
 				"de": "Die Dauer des Kurses beträgt sechs Wochen.",
 				"en": "The duration of the course is six weeks."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "mehrheit",
@@ -100,7 +100,7 @@
 				"de": "Die Mehrheit hat dafür gestimmt.",
 				"en": "The majority voted for it."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "minderheit",
@@ -113,7 +113,7 @@
 				"de": "Nur eine Minderheit war dagegen.",
 				"en": "Only a minority was against it."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zukunft",
@@ -125,7 +125,7 @@
 				"de": "Was möchtest du in Zukunft machen?",
 				"en": "What would you like to do in the future?"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vergangenheit",
@@ -137,7 +137,7 @@
 				"de": "In der Vergangenheit war alles anders.",
 				"en": "In the past everything was different."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

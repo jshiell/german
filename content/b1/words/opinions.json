@@ -13,7 +13,7 @@
 				"de": "Dieses Argument überzeugt mich nicht.",
 				"en": "This argument does not convince me."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vorteil",
@@ -26,7 +26,7 @@
 				"de": "Ein Vorteil der Stadt ist die gute Anbindung.",
 				"en": "One advantage of the city is the good transport links."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nachteil",
@@ -39,7 +39,7 @@
 				"de": "Ein Nachteil ist der hohe Preis.",
 				"en": "One disadvantage is the high price."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "grund",
@@ -52,7 +52,7 @@
 				"de": "Was ist der Grund für die Verspätung?",
 				"en": "What is the reason for the delay?"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ergebnis",
@@ -65,7 +65,7 @@
 				"de": "Das Ergebnis der Prüfung kommt morgen.",
 				"en": "The result of the exam comes tomorrow."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "unterschied",
@@ -78,7 +78,7 @@
 				"de": "Was ist der Unterschied zwischen den beiden?",
 				"en": "What is the difference between the two?"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "aehnlichkeit",
@@ -91,7 +91,7 @@
 				"de": "Zwischen den Brüdern gibt es eine große Ähnlichkeit.",
 				"en": "There is a great similarity between the brothers."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vorschlag",
@@ -104,7 +104,7 @@
 				"de": "Das ist ein guter Vorschlag.",
 				"en": "That is a good suggestion."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "entscheidung",
@@ -117,7 +117,7 @@
 				"de": "Die Entscheidung ist mir nicht leichtgefallen.",
 				"en": "The decision was not easy for me."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "einfluss",
@@ -130,7 +130,7 @@
 				"de": "Die Medien haben großen Einfluss.",
 				"en": "The media have great influence."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "moeglichkeit",
@@ -143,7 +143,7 @@
 				"de": "Es gibt mehrere Möglichkeiten.",
 				"en": "There are several possibilities."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

@@ -13,7 +13,7 @@
 				"de": "Für den Kuchen brauchst du fünf Zutaten.",
 				"en": "For the cake you need five ingredients."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "portion",
@@ -26,7 +26,7 @@
 				"de": "Eine Portion reicht für zwei Personen.",
 				"en": "One portion is enough for two people."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gewuerz",
@@ -39,7 +39,7 @@
 				"de": "Dieses Gewürz kommt aus Indien.",
 				"en": "This spice comes from India."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sosse",
@@ -53,7 +53,7 @@
 				"de": "Die Soße schmeckt sehr gut.",
 				"en": "The sauce tastes very good."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nudel",
@@ -66,7 +66,7 @@
 				"de": "Ich koche gern Nudeln mit Tomatensoße.",
 				"en": "I like cooking pasta with tomato sauce."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zwiebel",
@@ -79,7 +79,7 @@
 				"de": "Schneide bitte die Zwiebel klein.",
 				"en": "Please chop the onion finely."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "knoblauch",
@@ -91,7 +91,7 @@
 				"de": "Knoblauch gehört in diese Soße.",
 				"en": "Garlic belongs in this sauce."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "braten",
@@ -102,7 +102,7 @@
 				"de": "Ich brate das Fleisch in der Pfanne.",
 				"en": "I fry the meat in the pan."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "backen",
@@ -113,7 +113,7 @@
 				"de": "Am Wochenende backe ich einen Kuchen.",
 				"en": "At the weekend I bake a cake."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schneiden",
@@ -124,7 +124,7 @@
 				"de": "Schneide das Brot in Scheiben.",
 				"en": "Cut the bread into slices."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wuerzen",
@@ -135,7 +135,7 @@
 				"de": "Würzen Sie die Suppe mit Pfeffer.",
 				"en": "Season the soup with pepper."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

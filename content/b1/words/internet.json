@@ -14,7 +14,7 @@
 				"de": "Die Webseite lädt sehr langsam.",
 				"en": "The web page loads very slowly."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "app",
@@ -27,7 +27,7 @@
 				"de": "Ich nutze eine App für den Fahrplan.",
 				"en": "I use an app for the timetable."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nutzer",
@@ -41,7 +41,7 @@
 				"de": "Die Nutzer können ihr Passwort ändern.",
 				"en": "The users can change their password."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "netzwerk",
@@ -54,7 +54,7 @@
 				"de": "Das Netzwerk ist heute gestört.",
 				"en": "The network is down today."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "herunterladen",
@@ -65,7 +65,7 @@
 				"de": "Ich lade das Programm herunter.",
 				"en": "I am downloading the program."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "speichern",
@@ -76,7 +76,7 @@
 				"de": "Vergiss nicht, die Datei zu speichern.",
 				"en": "Do not forget to save the file."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "suchmaschine",
@@ -89,7 +89,7 @@
 				"de": "Er benutzt eine andere Suchmaschine.",
 				"en": "He uses a different search engine."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "anmeldung",
@@ -102,7 +102,7 @@
 				"de": "Die Anmeldung dauert nur eine Minute.",
 				"en": "The registration only takes a minute."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "software",
@@ -114,7 +114,7 @@
 				"de": "Die Software muss aktualisiert werden.",
 				"en": "The software has to be updated."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "akku",
@@ -127,7 +127,7 @@
 				"de": "Der Akku ist schon wieder leer.",
 				"en": "The battery is empty again."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verbindung",
@@ -140,7 +140,7 @@
 				"de": "Die Verbindung ist leider sehr schlecht.",
 				"en": "The connection is unfortunately very poor."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

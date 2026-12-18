@@ -3,7 +3,7 @@
 	"level": "B1",
 	"title": "Advice and possibility (Konjunktiv II)",
 	"explanation": "Sollte, könnte and müsste soften advice and suggestions: Du solltest mehr schlafen. Du könntest morgen früher kommen. Ich an deiner Stelle würde warten. The modal form is the same for ich and er; add -st for du, -n for wir and sie, and -t for ihr.\n\nSollte is advice, könnte is a suggestion, and müsste says something really ought to happen, although it may not.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "konjunktiv2-advice-solltest",
@@ -11,7 +11,7 @@
 			"sentence": "Du ___ mehr Wasser trinken. (sollen, Konjunktiv II)",
 			"translation": "You should drink more water.",
 			"accepted": ["solltest"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "konjunktiv2-advice-koenntest",
@@ -19,7 +19,7 @@
 			"sentence": "Du ___ den Arzt anrufen. (können, Konjunktiv II)",
 			"translation": "You could call the doctor.",
 			"accepted": ["könntest"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "konjunktiv2-advice-an-deiner-stelle",
@@ -28,7 +28,7 @@
 			"translation": "In your place I would set off earlier.",
 			"accepted": ["würde"],
 			"distractors": ["werde", "wurde", "würden"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "konjunktiv2-advice-muesste",
@@ -37,7 +37,7 @@
 			"translation": "Someone really ought to solve the problem at last.",
 			"accepted": ["müsste"],
 			"distractors": ["muss", "musste", "müssten"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "konjunktiv2-advice-sollten",
@@ -46,7 +46,7 @@
 			"translation": "You should not go to bed so late.",
 			"accepted": ["solltet"],
 			"distractors": ["sollt", "sollten", "sollst"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

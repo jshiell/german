@@ -3,7 +3,7 @@
 	"level": "B1",
 	"title": "Relative clauses: dative",
 	"explanation": "Use the dative when the pronoun is the indirect object, or follows a dative verb (helfen) or a dative preposition (mit): dem (masculine), der (feminine), dem (neuter), denen (plural).\n\nThe preposition stands before the pronoun: Der Kollege, mit dem ich Tennis spiele, ist neu.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "relative-dative-mann",
@@ -16,7 +16,7 @@
 				"word": "Mann",
 				"gender": "masculine"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "relative-dative-frau",
@@ -28,7 +28,7 @@
 				"word": "Frau",
 				"gender": "feminine"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "relative-dative-kind",
@@ -41,7 +41,7 @@
 				"word": "Kind",
 				"gender": "neuter"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "relative-dative-freunde",
@@ -53,7 +53,7 @@
 				"word": "Freunde",
 				"gender": "plural"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "relative-dative-kollegin",
@@ -66,7 +66,7 @@
 				"word": "Kollegin",
 				"gender": "feminine"
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

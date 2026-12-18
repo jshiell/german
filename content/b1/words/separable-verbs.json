@@ -11,7 +11,7 @@
 				"de": "Er schließt die Tür immer ab.",
 				"en": "He always locks the door."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "durchfuehren",
@@ -22,7 +22,7 @@
 				"de": "Die Firma führt eine Umfrage durch.",
 				"en": "The company is carrying out a survey."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "festlegen",
@@ -33,7 +33,7 @@
 				"de": "Wir müssen einen Termin festlegen.",
 				"en": "We have to fix a date."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "aufgeben",
@@ -44,7 +44,7 @@
 				"de": "Gib nicht so schnell auf!",
 				"en": "Do not give up so quickly!"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vorhaben",
@@ -55,7 +55,7 @@
 				"de": "Was hast du am Wochenende vor?",
 				"en": "What are you planning for the weekend?"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "stattfinden",
@@ -66,7 +66,7 @@
 				"de": "Das Konzert findet im Park statt.",
 				"en": "The concert takes place in the park."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ausgeben",
@@ -77,7 +77,7 @@
 				"de": "Sie gibt viel Geld für Kleidung aus.",
 				"en": "She spends a lot of money on clothes."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ausfuellen",
@@ -88,7 +88,7 @@
 				"de": "Bitte füllen Sie das Formular aus.",
 				"en": "Please fill in the form."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zurueckgeben",
@@ -99,7 +99,7 @@
 				"de": "Ich muss das Buch morgen zurückgeben.",
 				"en": "I have to give the book back tomorrow."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "auspacken",
@@ -110,7 +110,7 @@
 				"de": "Wir packen die Koffer im Hotel aus.",
 				"en": "We unpack the suitcases at the hotel."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nachdenken",
@@ -121,7 +121,7 @@
 				"de": "Ich muss noch darüber nachdenken.",
 				"en": "I still have to think about it."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

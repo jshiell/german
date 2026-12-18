@@ -13,7 +13,7 @@
 				"de": "Unser Reiseziel ist Griechenland.",
 				"en": "Our destination is Greece."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "reisebuero",
@@ -26,7 +26,7 @@
 				"de": "Wir haben die Reise im Reisebüro gebucht.",
 				"en": "We booked the trip at the travel agency."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zoll",
@@ -38,7 +38,7 @@
 				"de": "Am Zoll mussten wir die Koffer öffnen.",
 				"en": "At customs we had to open the suitcases."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "grenze",
@@ -51,7 +51,7 @@
 				"de": "Die Grenze ist nachts geschlossen.",
 				"en": "The border is closed at night."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "visum",
@@ -64,7 +64,7 @@
 				"de": "Für diese Reise brauchst du ein Visum.",
 				"en": "You need a visa for this trip."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ausland",
@@ -76,7 +76,7 @@
 				"de": "Sie arbeitet im Ausland.",
 				"en": "She works abroad."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "unterkunft",
@@ -89,7 +89,7 @@
 				"de": "Wir suchen eine günstige Unterkunft.",
 				"en": "We are looking for cheap accommodation."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "jugendherberge",
@@ -102,7 +102,7 @@
 				"de": "Wir übernachten in einer Jugendherberge.",
 				"en": "We are staying overnight in a youth hostel."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "mietwagen",
@@ -116,7 +116,7 @@
 				"de": "Wir haben einen Mietwagen genommen.",
 				"en": "We took a rental car."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "pauschalreise",
@@ -129,7 +129,7 @@
 				"de": "Eine Pauschalreise ist oft günstiger.",
 				"en": "A package holiday is often cheaper."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kreuzfahrt",
@@ -142,7 +142,7 @@
 				"de": "Sie träumt von einer Kreuzfahrt.",
 				"en": "She dreams of a cruise."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

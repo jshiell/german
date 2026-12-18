@@ -13,7 +13,7 @@
 				"de": "Sie haben eine gute Beziehung zueinander.",
 				"en": "They have a good relationship with each other."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ehe",
@@ -26,7 +26,7 @@
 				"de": "Ihre Ehe hält schon dreißig Jahre.",
 				"en": "Their marriage has lasted thirty years."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "scheidung",
@@ -39,7 +39,7 @@
 				"de": "Die Scheidung war für alle schwer.",
 				"en": "The divorce was hard for everyone."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "familienmitglied",
@@ -52,7 +52,7 @@
 				"de": "Alle Familienmitglieder kommen zur Feier.",
 				"en": "All the family members are coming to the celebration."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "partner",
@@ -66,7 +66,7 @@
 				"de": "Mein Partner arbeitet im Ausland.",
 				"en": "My partner works abroad."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "streit",
@@ -78,7 +78,7 @@
 				"de": "Der Streit begann wegen einer Kleinigkeit.",
 				"en": "The argument started over something trivial."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "freundschaft",
@@ -91,7 +91,7 @@
 				"de": "Unsere Freundschaft ist sehr alt.",
 				"en": "Our friendship is very old."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verlobung",
@@ -104,7 +104,7 @@
 				"de": "Wir feiern morgen ihre Verlobung.",
 				"en": "Tomorrow we are celebrating their engagement."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "trennung",
@@ -117,7 +117,7 @@
 				"de": "Die Trennung fiel ihr schwer.",
 				"en": "The separation was hard for her."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "einladung",
@@ -130,7 +130,7 @@
 				"de": "Vielen Dank für die Einladung!",
 				"en": "Thank you very much for the invitation!"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gastgeber",
@@ -144,7 +144,7 @@
 				"de": "Der Gastgeber begrüßt alle Gäste.",
 				"en": "The host welcomes all the guests."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

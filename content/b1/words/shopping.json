@@ -13,7 +13,7 @@
 				"de": "Bei Barzahlung gibt es einen Preisnachlass.",
 				"en": "There is a discount for cash payment."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "umtausch",
@@ -25,7 +25,7 @@
 				"de": "Ein Umtausch ist nur mit Kassenbon möglich.",
 				"en": "An exchange is only possible with a receipt."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "garantie",
@@ -38,7 +38,7 @@
 				"de": "Auf das Gerät haben Sie zwei Jahre Garantie.",
 				"en": "The appliance has a two-year guarantee."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kundendienst",
@@ -52,7 +52,7 @@
 				"de": "Rufen Sie bitte den Kundendienst an.",
 				"en": "Please call customer service."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verpackung",
@@ -65,7 +65,7 @@
 				"de": "Die Verpackung war beschädigt.",
 				"en": "The packaging was damaged."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sonderangebot",
@@ -78,7 +78,7 @@
 				"de": "Die Jacke ist im Sonderangebot.",
 				"en": "The jacket is on special offer."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kassenbon",
@@ -92,7 +92,7 @@
 				"de": "Bitte behalten Sie den Kassenbon.",
 				"en": "Please keep the receipt."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ware",
@@ -105,7 +105,7 @@
 				"de": "Die Ware wird morgen geliefert.",
 				"en": "The goods will be delivered tomorrow."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "einkaufszentrum",
@@ -118,7 +118,7 @@
 				"de": "Am Samstag gehen wir ins Einkaufszentrum.",
 				"en": "On Saturday we are going to the shopping centre."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schaufenster",
@@ -131,7 +131,7 @@
 				"de": "Im Schaufenster hängt ein schönes Kleid.",
 				"en": "A beautiful dress is hanging in the shop window."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bestellung",
@@ -144,7 +144,7 @@
 				"de": "Ihre Bestellung ist unterwegs.",
 				"en": "Your order is on its way."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

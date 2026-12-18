@@ -13,7 +13,7 @@
 				"de": "Das Fahrrad ist mein liebstes Verkehrsmittel.",
 				"en": "The bicycle is my favourite means of transport."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "umleitung",
@@ -26,7 +26,7 @@
 				"de": "Wegen der Baustelle gibt es eine Umleitung.",
 				"en": "Because of the roadworks there is a diversion."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "streik",
@@ -39,7 +39,7 @@
 				"de": "Wegen des Streiks fahren keine Züge.",
 				"en": "Because of the strike no trains are running."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "monatskarte",
@@ -52,7 +52,7 @@
 				"de": "Ich kaufe mir eine Monatskarte.",
 				"en": "I am buying a monthly ticket."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fahrgast",
@@ -65,7 +65,7 @@
 				"de": "Die Fahrgäste müssen aussteigen.",
 				"en": "The passengers have to get off."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "linie",
@@ -78,7 +78,7 @@
 				"de": "Welche Linie fährt zum Bahnhof?",
 				"en": "Which line goes to the station?"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "rolltreppe",
@@ -91,7 +91,7 @@
 				"de": "Die Rolltreppe ist leider kaputt.",
 				"en": "The escalator is unfortunately broken."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fahrkartenautomat",
@@ -104,7 +104,7 @@
 				"de": "Der Fahrkartenautomat nimmt nur Münzen.",
 				"en": "The ticket machine only takes coins."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kontrolle",
@@ -117,7 +117,7 @@
 				"de": "Bei der Kontrolle hatte er keinen Fahrschein.",
 				"en": "At the inspection he had no ticket."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sperrung",
@@ -130,7 +130,7 @@
 				"de": "Die Sperrung der Brücke dauert zwei Wochen.",
 				"en": "The closure of the bridge lasts two weeks."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fussgaengerzone",
@@ -143,7 +143,7 @@
 				"de": "In der Fußgängerzone gibt es viele Geschäfte.",
 				"en": "There are many shops in the pedestrian zone."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

@@ -3,7 +3,7 @@
 	"level": "B1",
 	"title": "Weak masculine nouns",
 	"explanation": "A group of masculine nouns ends in -n or -en in every case except the nominative singular: der Junge, den Jungen, dem Jungen, des Jungen. Others are der Student, der Kollege, der Mensch, der Herr (Herrn).\n\nThe plural usually has the same form: die Jungen. Herr is different: den Herrn, but plural die Herren. The noun carries the case ending, so the article rules do not change.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "n-declension-junge",
@@ -11,7 +11,7 @@
 			"sentence": "Ich sehe den ___ dort. (der Junge)",
 			"translation": "I see the boy there.",
 			"accepted": ["Jungen"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "n-declension-student",
@@ -19,7 +19,7 @@
 			"sentence": "Sie hilft dem ___. (der Student)",
 			"translation": "She helps the student.",
 			"accepted": ["Studenten"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "n-declension-mensch",
@@ -27,7 +27,7 @@
 			"sentence": "Das Wohl des ___ steht im Mittelpunkt. (der Mensch)",
 			"translation": "Human welfare is the main concern.",
 			"accepted": ["Menschen"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "n-declension-kollege",
@@ -36,7 +36,7 @@
 			"translation": "I asked the colleague.",
 			"accepted": ["Kollegen"],
 			"distractors": ["Kollege", "Kolleges", "Kollegens"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "n-declension-herr",
@@ -45,7 +45,7 @@
 			"translation": "He writes an email to the gentleman.",
 			"accepted": ["Herrn"],
 			"distractors": ["Herr", "Herren", "Herrens"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

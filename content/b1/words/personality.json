@@ -12,7 +12,7 @@
 				"de": "Sie ist schon sehr selbstständig.",
 				"en": "She is already very independent."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "geduldig",
@@ -23,7 +23,7 @@
 				"de": "Der Lehrer ist sehr geduldig.",
 				"en": "The teacher is very patient."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ungeduldig",
@@ -34,7 +34,7 @@
 				"de": "Warum bist du so ungeduldig?",
 				"en": "Why are you so impatient?"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "neugierig",
@@ -45,7 +45,7 @@
 				"de": "Kinder sind oft neugierig.",
 				"en": "Children are often curious."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schuechtern",
@@ -56,7 +56,7 @@
 				"de": "Er war als Kind sehr schüchtern.",
 				"en": "He was very shy as a child."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "mutig",
@@ -67,7 +67,7 @@
 				"de": "Das war ein mutiger Schritt.",
 				"en": "That was a brave step."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "eifersuechtig",
@@ -78,7 +78,7 @@
 				"de": "Sie ist eifersüchtig auf ihre Schwester.",
 				"en": "She is jealous of her sister."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "grosszuegig",
@@ -89,7 +89,7 @@
 				"de": "Er ist immer sehr großzügig.",
 				"en": "He is always very generous."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sparsam",
@@ -100,7 +100,7 @@
 				"de": "Meine Oma ist sehr sparsam.",
 				"en": "My grandmother is very thrifty."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "offen",
@@ -111,7 +111,7 @@
 				"de": "Sie ist ein offener Mensch.",
 				"en": "She is an open-minded person."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vorsichtig",
@@ -122,7 +122,7 @@
 				"de": "Sei vorsichtig auf der Straße!",
 				"en": "Be careful on the road!"
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

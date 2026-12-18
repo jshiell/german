@@ -13,7 +13,7 @@
 				"de": "Das Knie ist das größte Gelenk des Körpers.",
 				"en": "The knee is the largest joint in the body."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "lunge",
@@ -26,7 +26,7 @@
 				"de": "Rauchen schadet der Lunge.",
 				"en": "Smoking harms the lungs."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nerv",
@@ -39,7 +39,7 @@
 				"de": "Der Zahnarzt hat den Nerv getroffen.",
 				"en": "The dentist hit the nerve."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "haut",
@@ -52,7 +52,7 @@
 				"de": "Meine Haut ist sehr trocken.",
 				"en": "My skin is very dry."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "knochen",
@@ -65,7 +65,7 @@
 				"de": "Er hat sich einen Knochen gebrochen.",
 				"en": "He has broken a bone."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "muskel",
@@ -78,7 +78,7 @@
 				"de": "Nach dem Training tun mir die Muskeln weh.",
 				"en": "After training my muscles hurt."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gehirn",
@@ -91,7 +91,7 @@
 				"de": "Das Gehirn steuert den ganzen Körper.",
 				"en": "The brain controls the whole body."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "blut",
@@ -103,7 +103,7 @@
 				"de": "Das Blut wird im Labor untersucht.",
 				"en": "The blood is examined in the laboratory."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "organ",
@@ -116,7 +116,7 @@
 				"de": "Die Leber ist ein wichtiges Organ.",
 				"en": "The liver is an important organ."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wirbelsaeule",
@@ -129,7 +129,7 @@
 				"de": "Er hat Probleme mit der Wirbelsäule.",
 				"en": "He has problems with his spine."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "atmung",
@@ -141,7 +141,7 @@
 				"de": "Seine Atmung ist ruhig und regelmäßig.",
 				"en": "His breathing is calm and regular."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

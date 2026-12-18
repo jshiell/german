@@ -11,7 +11,7 @@
 				"de": "Ich bereite mich auf die Prüfung vor.",
 				"en": "I am preparing for the exam."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-bewerben",
@@ -22,7 +22,7 @@
 				"de": "Sie bewirbt sich um eine Stelle als Ärztin.",
 				"en": "She is applying for a job as a doctor."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-verabreden",
@@ -33,7 +33,7 @@
 				"de": "Wir verabreden uns für Samstag.",
 				"en": "We are arranging to meet on Saturday."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-unterhalten",
@@ -44,7 +44,7 @@
 				"de": "Die beiden unterhalten sich über das Wetter.",
 				"en": "The two of them are chatting about the weather."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-streiten",
@@ -56,7 +56,7 @@
 				"de": "Die Kinder streiten sich schon wieder.",
 				"en": "The children are arguing again."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-verletzen",
@@ -67,7 +67,7 @@
 				"de": "Er hat sich beim Fußball am Knie verletzt.",
 				"en": "He injured his knee playing football."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-verspaeten",
@@ -78,7 +78,7 @@
 				"de": "Der Zug verspätet sich um zehn Minuten.",
 				"en": "The train is ten minutes late."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-entscheiden",
@@ -89,7 +89,7 @@
 				"de": "Ich kann mich nicht entscheiden.",
 				"en": "I cannot decide."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-beschweren",
@@ -100,7 +100,7 @@
 				"de": "Die Gäste beschweren sich über das Essen.",
 				"en": "The guests are complaining about the food."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-vorstellen",
@@ -111,7 +111,7 @@
 				"de": "Darf ich mich vorstellen? Ich heiße Anna.",
 				"en": "May I introduce myself? My name is Anna."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-erkaelten",
@@ -122,7 +122,7 @@
 				"de": "Ich habe mich im Regen erkältet.",
 				"en": "I caught a cold in the rain."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

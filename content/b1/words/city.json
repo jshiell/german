@@ -14,7 +14,7 @@
 				"de": "Die Innenstadt ist am Samstag sehr voll.",
 				"en": "The city centre is very busy on Saturday."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vorort",
@@ -27,7 +27,7 @@
 				"de": "Sie wohnen in einem Vorort von Hamburg.",
 				"en": "They live in a suburb of Hamburg."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "einwohner",
@@ -41,7 +41,7 @@
 				"de": "Die Stadt hat zwei Millionen Einwohner.",
 				"en": "The city has two million inhabitants."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "stadtplan",
@@ -54,7 +54,7 @@
 				"de": "Ich brauche einen Stadtplan.",
 				"en": "I need a city map."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "denkmal",
@@ -67,7 +67,7 @@
 				"de": "Das Denkmal steht auf dem Marktplatz.",
 				"en": "The monument stands on the market square."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "hochhaus",
@@ -80,7 +80,7 @@
 				"de": "Er wohnt im zehnten Stock eines Hochhauses.",
 				"en": "He lives on the tenth floor of a high-rise."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "buergersteig",
@@ -94,7 +94,7 @@
 				"de": "Kinder sollen auf dem Bürgersteig gehen.",
 				"en": "Children should walk on the pavement."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gebaeude",
@@ -107,7 +107,7 @@
 				"de": "Das Gebäude ist über hundert Jahre alt.",
 				"en": "The building is over a hundred years old."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kreisverkehr",
@@ -120,7 +120,7 @@
 				"de": "Im Kreisverkehr nehmen Sie die zweite Ausfahrt.",
 				"en": "At the roundabout take the second exit."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bezirk",
@@ -133,7 +133,7 @@
 				"de": "Der Bezirk plant einen neuen Park.",
 				"en": "The borough is planning a new park."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "stadtteil",
@@ -146,7 +146,7 @@
 				"de": "Dieser Stadtteil ist bei Studenten beliebt.",
 				"en": "This part of town is popular with students."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

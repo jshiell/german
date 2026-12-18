@@ -13,7 +13,7 @@
 				"de": "Der Staubsauger ist sehr laut.",
 				"en": "The vacuum cleaner is very loud."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "geschirrspueler",
@@ -27,7 +27,7 @@
 				"de": "Der Geschirrspüler läuft schon.",
 				"en": "The dishwasher is already running."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "mikrowelle",
@@ -40,7 +40,7 @@
 				"de": "Ich wärme das Essen in der Mikrowelle auf.",
 				"en": "I warm up the food in the microwave."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "steckdose",
@@ -53,7 +53,7 @@
 				"de": "Es gibt keine Steckdose in diesem Zimmer.",
 				"en": "There is no socket in this room."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kabel",
@@ -66,7 +66,7 @@
 				"de": "Das Kabel ist zu kurz.",
 				"en": "The cable is too short."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "batterie",
@@ -79,7 +79,7 @@
 				"de": "Die Batterien in der Fernbedienung sind leer.",
 				"en": "The batteries in the remote control are empty."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gluehbirne",
@@ -92,7 +92,7 @@
 				"de": "Ich muss die Glühbirne wechseln.",
 				"en": "I have to change the light bulb."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "reparatur",
@@ -105,7 +105,7 @@
 				"de": "Die Reparatur kostet fünfzig Euro.",
 				"en": "The repair costs fifty euros."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "werkzeug",
@@ -118,7 +118,7 @@
 				"de": "Mein Werkzeug liegt im Keller.",
 				"en": "My tools are in the cellar."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "hammer",
@@ -131,7 +131,7 @@
 				"de": "Gib mir bitte den Hammer.",
 				"en": "Please give me the hammer."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "leiter",
@@ -144,7 +144,7 @@
 				"de": "Ohne Leiter komme ich nicht aufs Dach.",
 				"en": "Without a ladder I cannot get onto the roof."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

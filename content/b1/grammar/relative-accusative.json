@@ -3,7 +3,7 @@
 	"level": "B1",
 	"title": "Relative clauses: accusative",
 	"explanation": "When the relative pronoun is the object of its clause, it is in the accusative. Only the masculine changes: den. Feminine, neuter and plural stay die, das, die.\n\nGender and number still come from the noun, the case from its job in the clause: Der Kaffee, den er bestellt hat, ist kalt.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "relative-accusative-film",
@@ -16,7 +16,7 @@
 				"word": "Film",
 				"gender": "masculine"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "relative-accusative-mann",
@@ -28,7 +28,7 @@
 				"word": "Mann",
 				"gender": "masculine"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "relative-accusative-jacke",
@@ -41,7 +41,7 @@
 				"word": "Jacke",
 				"gender": "feminine"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "relative-accusative-buch",
@@ -54,7 +54,7 @@
 				"word": "Buch",
 				"gender": "neuter"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "relative-accusative-freunde",
@@ -66,7 +66,7 @@
 				"word": "Freunde",
 				"gender": "plural"
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

@@ -3,7 +3,7 @@
 	"level": "B1",
 	"title": "Verbs with fixed prepositions",
 	"explanation": "Many verbs need one particular preposition. Von, aus and mit are always followed by the dative, um and für by the accusative, and auf and über here nearly always by the accusative.\n\nWith an the case depends on the verb: teilnehmen an + dative, but sich gewöhnen an + accusative.\n\nLearn the verb together with its preposition: it is not always the one English uses, for example hoffen auf and achten auf.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "verbs-with-prepositions-warten",
@@ -12,7 +12,7 @@
 			"translation": "I am waiting for the doctor.",
 			"accepted": ["den Arzt"],
 			"distractors": ["dem Arzt", "der Arzt", "des Arztes"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verbs-with-prepositions-denken",
@@ -20,7 +20,7 @@
 			"sentence": "Sie denkt oft ___ ihre Familie. (preposition)",
 			"translation": "She often thinks of her family.",
 			"accepted": ["an"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verbs-with-prepositions-aergern",
@@ -29,7 +29,7 @@
 			"translation": "We are annoyed about the noise.",
 			"accepted": ["über"],
 			"distractors": ["auf", "für", "an"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verbs-with-prepositions-traeumen",
@@ -37,7 +37,7 @@
 			"sentence": "Er träumt ___ einem Urlaub am Meer. (preposition)",
 			"translation": "He dreams of a holiday by the sea.",
 			"accepted": ["von"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verbs-with-prepositions-kuemmern",
@@ -46,7 +46,7 @@
 			"translation": "I look after my grandmother.",
 			"accepted": ["um"],
 			"distractors": ["für", "an", "auf"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

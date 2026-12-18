@@ -13,7 +13,7 @@
 				"de": "Die Temperatur fällt unter null Grad.",
 				"en": "The temperature falls below zero degrees."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "hitze",
@@ -25,7 +25,7 @@
 				"de": "Bei dieser Hitze kann ich nicht schlafen.",
 				"en": "In this heat I cannot sleep."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kaelte",
@@ -37,7 +37,7 @@
 				"de": "Die Kälte macht mir nichts aus.",
 				"en": "The cold does not bother me."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nebel",
@@ -50,7 +50,7 @@
 				"de": "Bei dichtem Nebel fahren keine Fähren.",
 				"en": "In thick fog no ferries run."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sturm",
@@ -63,7 +63,7 @@
 				"de": "Der Sturm hat Bäume umgeworfen.",
 				"en": "The storm knocked down trees."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "blitz",
@@ -76,7 +76,7 @@
 				"de": "Der Blitz schlug in den Baum ein.",
 				"en": "Lightning struck the tree."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "donner",
@@ -88,7 +88,7 @@
 				"de": "Der Donner war sehr laut.",
 				"en": "The thunder was very loud."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "frost",
@@ -101,7 +101,7 @@
 				"de": "Heute Nacht gibt es Frost.",
 				"en": "There will be frost tonight."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "glatteis",
@@ -113,7 +113,7 @@
 				"de": "Vorsicht, auf den Straßen ist Glatteis!",
 				"en": "Careful, there is black ice on the roads!"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "hochwasser",
@@ -125,7 +125,7 @@
 				"de": "Der Fluss führt Hochwasser.",
 				"en": "The river is in flood."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vorhersage",
@@ -139,7 +139,7 @@
 				"de": "Die Vorhersage für morgen ist gut.",
 				"en": "The forecast for tomorrow is good."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

@@ -3,7 +3,7 @@
 	"level": "B1",
 	"title": "Da-compounds",
 	"explanation": "To replace preposition + a thing, use da- + the preposition: Ich habe Angst vor dem Test. Ich habe Angst davor. Before a vowel it becomes dar-: darauf, daran, darüber.\n\nFor a person use the preposition with a pronoun: Ich warte auf meine Schwester. Ich warte auf sie. Da-compounds also introduce dass-clauses: Ich warte darauf, dass er anruft.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "da-compounds-ueber",
@@ -12,7 +12,7 @@
 			"translation": "I am annoyed about the noise. I am annoyed about it.",
 			"accepted": ["darüber"],
 			"distractors": ["daran", "davon", "dafür"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "da-compounds-warten",
@@ -20,7 +20,7 @@
 			"sentence": "Wir warten auf den Zug. Wir warten ___. (da + preposition)",
 			"translation": "We are waiting for the train. We are waiting for it.",
 			"accepted": ["darauf"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "da-compounds-denken",
@@ -28,7 +28,7 @@
 			"sentence": "Er denkt an die Prüfung. Er denkt ___. (da + preposition)",
 			"translation": "He is thinking about the exam. He is thinking about it.",
 			"accepted": ["daran"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "da-compounds-freuen",
@@ -37,7 +37,7 @@
 			"translation": "She looks forward to the trip. She looks forward to it.",
 			"accepted": ["darauf"],
 			"distractors": ["daran", "darüber", "davon"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "da-compounds-person",
@@ -46,7 +46,7 @@
 			"translation": "Do you think of your brother? Yes, I often think of him.",
 			"accepted": ["ihn"],
 			"distractors": ["daran", "es", "ihm"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

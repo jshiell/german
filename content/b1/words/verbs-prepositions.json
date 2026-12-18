@@ -11,7 +11,7 @@
 				"de": "Ich warte auf den Bus.",
 				"en": "I am waiting for the bus."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-gewoehnen-an",
@@ -22,7 +22,7 @@
 				"de": "Ich gewöhne mich langsam an das Wetter.",
 				"en": "I am slowly getting used to the weather."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-aergern-ueber",
@@ -33,7 +33,7 @@
 				"de": "Er ärgert sich über den Lärm.",
 				"en": "He is annoyed about the noise."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-kuemmern-um",
@@ -44,7 +44,7 @@
 				"de": "Sie kümmert sich um ihre Großmutter.",
 				"en": "She takes care of her grandmother."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "denken-an",
@@ -55,7 +55,7 @@
 				"de": "Ich denke oft an unseren Urlaub.",
 				"en": "I often think of our holiday."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "teilnehmen-an",
@@ -66,7 +66,7 @@
 				"de": "Wir nehmen am Kurs teil.",
 				"en": "We are taking part in the course."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "traeumen-von",
@@ -77,7 +77,7 @@
 				"de": "Sie träumt von einem eigenen Haus.",
 				"en": "She dreams of a house of her own."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "hoffen-auf",
@@ -88,7 +88,7 @@
 				"de": "Wir hoffen auf besseres Wetter.",
 				"en": "We are hoping for better weather."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bestehen-aus",
@@ -99,7 +99,7 @@
 				"de": "Das Frühstück besteht aus Brot und Käse.",
 				"en": "The breakfast consists of bread and cheese."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-verlieben-in",
@@ -110,7 +110,7 @@
 				"de": "Er hat sich in sie verliebt.",
 				"en": "He fell in love with her."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "achten-auf",
@@ -121,7 +121,7 @@
 				"de": "Bitte achte auf die Uhrzeit.",
 				"en": "Please keep an eye on the time."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

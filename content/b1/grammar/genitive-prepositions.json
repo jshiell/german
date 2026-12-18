@@ -3,7 +3,7 @@
 	"level": "B1",
 	"title": "Prepositions with the genitive",
 	"explanation": "Wegen (because of), trotz (despite) and während (during) take the genitive: wegen des Streiks, trotz des Staus, während der Fahrt. Masculine and neuter nouns add -s or -es after des.\n\nIn everyday speech the dative is often heard (wegen dem Wetter), but the genitive is correct in writing. Trotzdem and deshalb are adverbs, not prepositions, so they need no case.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "genitive-prepositions-wegen-wetter",
@@ -12,7 +12,7 @@
 			"translation": "Because of the bad weather we stay at home.",
 			"accepted": ["Wegen"],
 			"distractors": ["Mit", "Nach", "Seit"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "genitive-prepositions-waehrend",
@@ -21,7 +21,7 @@
 			"translation": "During the holidays we go to Italy.",
 			"accepted": ["Während"],
 			"distractors": ["Wegen", "Trotz", "Seit"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "genitive-prepositions-trotz",
@@ -29,7 +29,7 @@
 			"sentence": "___ des Regens gehen wir spazieren. (despite)",
 			"translation": "Despite the rain we go for a walk.",
 			"accepted": ["Trotz"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "genitive-prepositions-wegen-kaelte",
@@ -37,7 +37,7 @@
 			"sentence": "Er bleibt ___ der Kälte im Bett. (because of)",
 			"translation": "He stays in bed because of the cold.",
 			"accepted": ["wegen"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "genitive-prepositions-film",
@@ -46,7 +46,7 @@
 			"translation": "You may not phone during the film.",
 			"accepted": ["des Films"],
 			"distractors": ["dem Film", "den Film", "der Film"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

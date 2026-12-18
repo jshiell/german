@@ -3,7 +3,7 @@
 	"level": "B1",
 	"title": "Present passive",
 	"explanation": "The passive puts the action first and the doer in the background. Use werden + past participle at the end: Das Haus wird gebaut. Die Briefe werden geschickt. Werden agrees with the subject.\n\nName the doer with von + dative if needed: Der Kuchen wird von meiner Mutter gebacken. Dort wird viel gelacht means people laugh a lot there.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "passive-present-wird",
@@ -12,7 +12,7 @@
 			"translation": "The car is washed every day.",
 			"accepted": ["wird"],
 			"distractors": ["werden", "wirst", "ist"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "passive-present-briefe",
@@ -20,7 +20,7 @@
 			"sentence": "Das Paket ___ morgen geschickt. (werden)",
 			"translation": "The parcel will be sent tomorrow.",
 			"accepted": ["wird"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "passive-present-hier",
@@ -28,7 +28,7 @@
 			"sentence": "Hier ___ Deutsch gesprochen. (werden, present)",
 			"translation": "German is spoken here.",
 			"accepted": ["wird"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "passive-present-gekocht",
@@ -37,7 +37,7 @@
 			"translation": "The food is cooked by my father.",
 			"accepted": ["gekocht"],
 			"distractors": ["kochen", "kocht", "gekochte"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "passive-present-fenster",
@@ -46,7 +46,7 @@
 			"translation": "The windows are cleaned every Saturday.",
 			"accepted": ["werden"],
 			"distractors": ["wird", "werdet", "sind"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

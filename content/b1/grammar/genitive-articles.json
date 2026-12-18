@@ -3,7 +3,7 @@
 	"level": "B1",
 	"title": "Genitive articles",
 	"explanation": "The genitive shows who owns something: das Haus der Nachbarin. The article is der for feminine and plural nouns, and des for masculine and neuter nouns, which also add -s or -es: das Büro des Chefs.\n\nEin follows the same pattern: eines Mannes, einer Frau. Names take -s with no apostrophe: Annas Auto.\n\nIn speech von + dative is common (das Auto von meinem Vater). The genitive follows the noun it belongs to; it is more usual in writing.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "genitive-articles-lehrerin",
@@ -16,7 +16,7 @@
 				"word": "Lehrerin",
 				"gender": "feminine"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "genitive-articles-stadt",
@@ -28,7 +28,7 @@
 				"word": "Stadt",
 				"gender": "feminine"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "genitive-articles-autos",
@@ -40,7 +40,7 @@
 				"word": "Autos",
 				"gender": "plural"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "genitive-articles-mann",
@@ -49,7 +49,7 @@
 			"translation": "That is the man's bicycle.",
 			"accepted": ["des Mannes"],
 			"distractors": ["dem Mann", "den Mann", "der Mann"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "genitive-articles-haus",
@@ -58,7 +58,7 @@
 			"translation": "The roof of the house is red.",
 			"accepted": ["des Hauses"],
 			"distractors": ["dem Haus", "das Haus", "der Haus"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

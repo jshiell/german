@@ -3,7 +3,7 @@
 	"level": "B1",
 	"title": "Purpose: damit and um ... zu",
 	"explanation": "Both say what something is for. If the subjects differ, you need damit, with the verb last: Ich rufe dich an, damit du nicht warten musst.\n\nIf the subject is the same, um ... zu + infinitive is usual: Ich lerne Deutsch, um in Berlin zu arbeiten. With a separable verb zu goes inside: um früh aufzustehen.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "damit-um-zu-damit-subjekt",
@@ -12,7 +12,7 @@
 			"translation": "I explain it to you so that you understand it.",
 			"accepted": ["damit"],
 			"distractors": ["um", "weil", "obwohl"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "damit-um-zu-um-zu",
@@ -21,7 +21,7 @@
 			"translation": "He saves money in order to buy a car.",
 			"accepted": ["um"],
 			"distractors": ["damit", "weil", "dass"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "damit-um-zu-damit-verb",
@@ -29,7 +29,7 @@
 			"sentence": "Sie spricht langsam, damit er alles ___. (verstehen)",
 			"translation": "She speaks slowly so that he understands everything.",
 			"accepted": ["versteht"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "damit-um-zu-um-zu-typed",
@@ -37,7 +37,7 @@
 			"sentence": "Ich gehe zum Bahnhof, um meine Mutter ___. (abholen, with zu)",
 			"translation": "I go to the station to pick up my mother.",
 			"accepted": ["abzuholen"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "damit-um-zu-zu-eingeschoben",
@@ -45,7 +45,7 @@
 			"sentence": "Wir stehen früh auf, um den Zug nicht ___ verpassen. (the missing word)",
 			"translation": "We get up early so as not to miss the train.",
 			"accepted": ["zu"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

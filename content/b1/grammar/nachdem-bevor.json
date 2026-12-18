@@ -3,7 +3,7 @@
 	"level": "B1",
 	"title": "Nachdem and bevor",
 	"explanation": "Nachdem (after) and bevor (before) start subordinate clauses with the verb last. After nachdem the earlier action is in the past perfect: Nachdem sie gegessen hatte, ging sie nach Hause. In the present, use the Perfekt: Nachdem er gegessen hat, geht er nach Hause.\n\nBevor takes the same tense as the main clause: Bevor wir gehen, essen wir noch etwas. Both clauses can be swapped: Er liest, bevor er einschläft.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "nachdem-bevor-nachdem",
@@ -12,7 +12,7 @@
 			"translation": "After I had eaten, I went for a walk.",
 			"accepted": ["Nachdem"],
 			"distractors": ["Bevor", "Während", "Obwohl"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nachdem-bevor-bevor",
@@ -21,7 +21,7 @@
 			"translation": "I brush my teeth before I go to bed.",
 			"accepted": ["bevor"],
 			"distractors": ["nachdem", "während", "seit"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nachdem-bevor-gelesen",
@@ -29,7 +29,7 @@
 			"sentence": "Nachdem er den Brief ___ hatte, rief er an. (lesen)",
 			"translation": "After he had read the letter, he called.",
 			"accepted": ["gelesen"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nachdem-bevor-gehen",
@@ -37,7 +37,7 @@
 			"sentence": "Bevor er zur Arbeit ___, trinkt er einen Kaffee. (gehen)",
 			"translation": "Before he goes to work he drinks a coffee.",
 			"accepted": ["geht"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nachdem-bevor-angekommen",
@@ -46,7 +46,7 @@
 			"translation": "After she had arrived, she called her mother.",
 			"accepted": ["war"],
 			"distractors": ["hatte", "wurde", "hat"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

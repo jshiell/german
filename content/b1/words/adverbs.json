@@ -11,7 +11,7 @@
 				"de": "Eigentlich wollte ich heute zu Hause bleiben.",
 				"en": "Actually, I wanted to stay at home today."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "besonders",
@@ -22,7 +22,7 @@
 				"de": "Ich mag Obst, besonders Äpfel.",
 				"en": "I like fruit, especially apples."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ungefaehr",
@@ -34,7 +34,7 @@
 				"de": "Die Reise dauert ungefähr drei Stunden.",
 				"en": "The journey takes approximately three hours."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "allerdings",
@@ -45,7 +45,7 @@
 				"de": "Das Essen war gut, allerdings etwas teuer.",
 				"en": "The food was good, but rather expensive, admittedly."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ploetzlich",
@@ -56,7 +56,7 @@
 				"de": "Plötzlich ging das Licht aus.",
 				"en": "Suddenly the light went out."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "normalerweise",
@@ -67,7 +67,7 @@
 				"de": "Normalerweise stehe ich um sieben Uhr auf.",
 				"en": "Normally I get up at seven o'clock."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "jedenfalls",
@@ -78,7 +78,7 @@
 				"de": "Ich weiß nicht, wo er ist. Im Büro ist er jedenfalls nicht.",
 				"en": "I do not know where he is. He is not in the office, at any rate."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "tatsaechlich",
@@ -89,7 +89,7 @@
 				"de": "Er hat tatsächlich gewonnen.",
 				"en": "He really did win."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "mindestens",
@@ -101,7 +101,7 @@
 				"de": "Du solltest mindestens acht Stunden schlafen.",
 				"en": "You should sleep at least eight hours."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "hoffentlich",
@@ -112,7 +112,7 @@
 				"de": "Hoffentlich scheint morgen die Sonne.",
 				"en": "Hopefully the sun will shine tomorrow."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "uebrigens",
@@ -123,7 +123,7 @@
 				"de": "Übrigens habe ich morgen Geburtstag.",
 				"en": "By the way, it is my birthday tomorrow."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

@@ -12,7 +12,7 @@
 				"de": "In meiner Freizeit lese ich viel.",
 				"en": "In my free time I read a lot."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "veranstaltung",
@@ -25,7 +25,7 @@
 				"de": "Die Veranstaltung beginnt um 19 Uhr.",
 				"en": "The event starts at 7 p.m."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "eintrittskarte",
@@ -38,7 +38,7 @@
 				"de": "Die Eintrittskarte kostet zehn Euro.",
 				"en": "The admission ticket costs ten euros."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "mitglied",
@@ -51,7 +51,7 @@
 				"de": "Er ist Mitglied in einem Sportverein.",
 				"en": "He is a member of a sports club."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wettbewerb",
@@ -64,7 +64,7 @@
 				"de": "Sie hat den Wettbewerb gewonnen.",
 				"en": "She won the competition."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ausruestung",
@@ -77,7 +77,7 @@
 				"de": "Die Ausrüstung für das Zelten ist teuer.",
 				"en": "The equipment for camping is expensive."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fitnessstudio",
@@ -91,7 +91,7 @@
 				"de": "Ich gehe dreimal pro Woche ins Fitnessstudio.",
 				"en": "I go to the gym three times a week."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "spaziergang",
@@ -104,7 +104,7 @@
 				"de": "Nach dem Essen machen wir einen Spaziergang.",
 				"en": "After the meal we go for a walk."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "radtour",
@@ -118,7 +118,7 @@
 				"de": "Am Sonntag machen wir eine Radtour.",
 				"en": "On Sunday we are going on a cycling trip."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "camping",
@@ -130,7 +130,7 @@
 				"de": "Camping ist im Sommer sehr beliebt.",
 				"en": "Camping is very popular in summer."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ehrenamt",
@@ -143,7 +143,7 @@
 				"de": "Sie hat ein Ehrenamt im Sportverein.",
 				"en": "She does voluntary work at the sports club."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

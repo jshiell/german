@@ -11,7 +11,7 @@
 				"de": "Das ist sehr wahrscheinlich.",
 				"en": "That is very probable."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "moeglich",
@@ -22,7 +22,7 @@
 				"de": "Ist das wirklich möglich?",
 				"en": "Is that really possible?"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "unmoeglich",
@@ -33,7 +33,7 @@
 				"de": "Das ist völlig unmöglich.",
 				"en": "That is completely impossible."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "notwendig",
@@ -45,7 +45,7 @@
 				"de": "Ist das wirklich notwendig?",
 				"en": "Is that really necessary?"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nuetzlich",
@@ -56,7 +56,7 @@
 				"de": "Dieses Werkzeug ist sehr nützlich.",
 				"en": "This tool is very useful."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "aehnlich",
@@ -67,7 +67,7 @@
 				"de": "Die beiden Bilder sind sich ähnlich.",
 				"en": "The two pictures are similar to each other."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verschieden",
@@ -78,7 +78,7 @@
 				"de": "Wir haben verschiedene Meinungen.",
 				"en": "We have different opinions."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bekannt",
@@ -89,7 +89,7 @@
 				"de": "Sie ist eine bekannte Autorin.",
 				"en": "She is a well-known author."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "beruehmt",
@@ -100,7 +100,7 @@
 				"de": "Die Stadt ist für ihren Dom berühmt.",
 				"en": "The city is famous for its cathedral."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bereit",
@@ -111,7 +111,7 @@
 				"de": "Ich bin bereit, dir zu helfen.",
 				"en": "I am ready to help you."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sicher",
@@ -122,7 +122,7 @@
 				"de": "Bist du dir ganz sicher?",
 				"en": "Are you quite sure?"
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

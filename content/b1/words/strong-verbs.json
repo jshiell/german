@@ -12,7 +12,7 @@
 				"de": "Der Unterricht begann um acht Uhr.",
 				"en": "The lesson began at eight o'clock."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "beschreiben",
@@ -23,7 +23,7 @@
 				"de": "Sie hat den Mann genau beschrieben.",
 				"en": "She described the man in detail."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vergleichen",
@@ -34,7 +34,7 @@
 				"de": "Wir haben die Preise verglichen.",
 				"en": "We compared the prices."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verbinden",
@@ -45,7 +45,7 @@
 				"de": "Die Brücke verband früher beide Ufer.",
 				"en": "The bridge used to connect both banks."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "erfinden",
@@ -56,7 +56,7 @@
 				"de": "Wer hat das Telefon erfunden?",
 				"en": "Who invented the telephone?"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ziehen",
@@ -67,7 +67,7 @@
 				"de": "Er zog an der Tür, aber sie ging nicht auf.",
 				"en": "He pulled at the door, but it did not open."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schliessen",
@@ -79,7 +79,7 @@
 				"de": "Das Geschäft schloss um sechs Uhr.",
 				"en": "The shop closed at six o'clock."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "entstehen",
@@ -90,7 +90,7 @@
 				"de": "Hier entstand ein neues Wohnviertel.",
 				"en": "A new residential district was built here."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "anbieten",
@@ -101,7 +101,7 @@
 				"de": "Sie bot mir einen Kaffee an.",
 				"en": "She offered me a coffee."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "halten",
@@ -112,7 +112,7 @@
 				"de": "Der Zug hielt nur in großen Städten.",
 				"en": "The train only stopped in big cities."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "steigen",
@@ -123,7 +123,7 @@
 				"de": "Die Preise sind wieder gestiegen.",
 				"en": "Prices have risen again."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

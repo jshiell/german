@@ -13,7 +13,7 @@
 				"de": "Ich habe ein gutes Gefühl bei diesem Plan.",
 				"en": "I have a good feeling about this plan."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sorge",
@@ -26,7 +26,7 @@
 				"de": "Ich mache mir Sorgen um meinen Bruder.",
 				"en": "I am worried about my brother."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "hoffnung",
@@ -39,7 +39,7 @@
 				"de": "Es gibt noch Hoffnung.",
 				"en": "There is still hope."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "erleichterung",
@@ -51,7 +51,7 @@
 				"de": "Zu meiner Erleichterung war nichts passiert.",
 				"en": "To my relief nothing had happened."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vertrauen",
@@ -63,7 +63,7 @@
 				"de": "Zwischen uns gibt es viel Vertrauen.",
 				"en": "There is a lot of trust between us."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "mut",
@@ -75,7 +75,7 @@
 				"de": "Es braucht Mut, das zu sagen.",
 				"en": "It takes courage to say that."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "stimmung",
@@ -88,7 +88,7 @@
 				"de": "Die Stimmung auf der Party war toll.",
 				"en": "The atmosphere at the party was great."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wut",
@@ -100,7 +100,7 @@
 				"de": "Er schrie vor Wut.",
 				"en": "He screamed with rage."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "aerger",
@@ -112,7 +112,7 @@
 				"de": "Ich habe Ärger mit meinem Chef.",
 				"en": "I am in trouble with my boss."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "langeweile",
@@ -124,7 +124,7 @@
 				"de": "Aus Langeweile sah er fern.",
 				"en": "He watched television out of boredom."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "heimweh",
@@ -136,7 +136,7 @@
 				"de": "Im Ausland hatte sie oft Heimweh.",
 				"en": "Abroad she often felt homesick."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

@@ -13,7 +13,7 @@
 				"de": "Die Wissenschaft hat große Fortschritte gemacht.",
 				"en": "Science has made great progress."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "forschung",
@@ -26,7 +26,7 @@
 				"de": "Die Forschung braucht viel Geld.",
 				"en": "Research needs a lot of money."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "experiment",
@@ -39,7 +39,7 @@
 				"de": "Das Experiment war ein Erfolg.",
 				"en": "The experiment was a success."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "erfindung",
@@ -52,7 +52,7 @@
 				"de": "Das Telefon war eine wichtige Erfindung.",
 				"en": "The telephone was an important invention."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "technik",
@@ -65,7 +65,7 @@
 				"de": "Die moderne Technik hilft uns im Alltag.",
 				"en": "Modern technology helps us in everyday life."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "maschine",
@@ -78,7 +78,7 @@
 				"de": "Die Maschine läuft seit Stunden.",
 				"en": "The machine has been running for hours."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "strom",
@@ -90,7 +90,7 @@
 				"de": "Der Strom ist ausgefallen.",
 				"en": "The power has gone out."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "weltraum",
@@ -102,7 +102,7 @@
 				"de": "Der Astronaut fliegt in den Weltraum.",
 				"en": "The astronaut flies into space."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "entdeckung",
@@ -115,7 +115,7 @@
 				"de": "Die Entdeckung veränderte die Medizin.",
 				"en": "The discovery changed medicine."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kenntnisse",
@@ -126,7 +126,7 @@
 				"de": "Für die Stelle braucht man gute Kenntnisse in Englisch.",
 				"en": "You need a good knowledge of English for the job."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "beweis",
@@ -139,7 +139,7 @@
 				"de": "Dafür gibt es keinen Beweis.",
 				"en": "There is no proof of that."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

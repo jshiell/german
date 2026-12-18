@@ -3,7 +3,7 @@
 	"level": "B1",
 	"title": "Clauses with obwohl",
 	"explanation": "Obwohl means although. It starts a subordinate clause, so the verb goes to the end: Ich gehe spazieren, obwohl es regnet. The result is the opposite of what you would expect.\n\nIf the obwohl clause comes first, the main clause begins with its verb: Obwohl es regnet, gehe ich spazieren. Trotzdem gives the same idea in a main clause: Es regnet, trotzdem gehe ich spazieren.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "obwohl-clauses-obwohl",
@@ -12,7 +12,7 @@
 			"translation": "I go to work although I am ill.",
 			"accepted": ["obwohl"],
 			"distractors": ["weil", "damit", "trotzdem"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "obwohl-clauses-trotzdem-vs",
@@ -21,7 +21,7 @@
 			"translation": "The hotel was expensive. Nevertheless the room was dirty.",
 			"accepted": ["Trotzdem"],
 			"distractors": ["Obwohl", "Weil", "Damit"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "obwohl-clauses-verb-last",
@@ -29,7 +29,7 @@
 			"sentence": "Er kauft das Auto, obwohl es sehr teuer ___. (sein)",
 			"translation": "He buys the car although it is very expensive.",
 			"accepted": ["ist"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "obwohl-clauses-verb-last-werden",
@@ -37,7 +37,7 @@
 			"sentence": "Wir bleiben draußen, obwohl es kalt ___. (werden)",
 			"translation": "We stay outside although it is getting cold.",
 			"accepted": ["wird"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "obwohl-clauses-verb-second",
@@ -45,7 +45,7 @@
 			"sentence": "Obwohl er müde ist, ___ er noch Hausaufgaben. (machen)",
 			"translation": "Although he is tired, he still does homework.",
 			"accepted": ["macht"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

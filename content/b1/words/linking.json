@@ -11,7 +11,7 @@
 				"de": "Obwohl es regnet, gehen wir spazieren.",
 				"en": "Although it is raining, we are going for a walk."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "damit",
@@ -22,7 +22,7 @@
 				"de": "Ich spreche langsam, damit du mich verstehst.",
 				"en": "I speak slowly so that you understand me."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "waehrend",
@@ -33,7 +33,7 @@
 				"de": "Während ich koche, hört er Musik.",
 				"en": "While I cook, he listens to music."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bevor",
@@ -44,7 +44,7 @@
 				"de": "Bevor du gehst, schließ bitte das Fenster.",
 				"en": "Before you go, please close the window."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nachdem",
@@ -55,7 +55,7 @@
 				"de": "Nachdem wir gegessen hatten, machten wir einen Spaziergang.",
 				"en": "After we had eaten, we went for a walk."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "falls",
@@ -66,7 +66,7 @@
 				"de": "Falls du Hilfe brauchst, ruf mich an.",
 				"en": "If you need help, call me."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sobald",
@@ -77,7 +77,7 @@
 				"de": "Ich rufe dich an, sobald ich zu Hause bin.",
 				"en": "I will call you as soon as I am home."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "solange",
@@ -88,7 +88,7 @@
 				"de": "Solange es regnet, bleiben wir im Haus.",
 				"en": "As long as it rains, we are staying in."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "trotz",
@@ -99,7 +99,7 @@
 				"de": "Trotz der hohen Miete gefällt mir die Wohnung.",
 				"en": "Despite the high rent I like the flat."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wegen",
@@ -110,7 +110,7 @@
 				"de": "Wegen des Staus kam er zu spät.",
 				"en": "Because of the traffic jam he was late."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "indem",
@@ -121,7 +121,7 @@
 				"de": "Er spart Geld, indem er selbst kocht.",
 				"en": "He saves money by doing his own cooking."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

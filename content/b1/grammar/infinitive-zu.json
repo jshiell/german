@@ -3,7 +3,7 @@
 	"level": "B1",
 	"title": "Infinitive with zu",
 	"explanation": "After many verbs and phrases, a second verb is an infinitive with zu at the end: Er versucht, Deutsch zu lernen. Es ist schön, hier zu wohnen.\n\nA comma is required before an infinitive group that depends on a verb, an adjective or a noun, and always before one that opens the sentence. None is used with sein, haben, brauchen, scheinen or pflegen: Er scheint zu schlafen.\n\nWith a separable verb zu goes between the prefix and the verb: aufzuräumen. After modal verbs there is no zu: Sie kann gut schwimmen.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "infinitive-zu-arbeiten",
@@ -12,7 +12,7 @@
 			"translation": "I do not feel like working today.",
 			"accepted": ["zu arbeiten"],
 			"distractors": ["arbeiten", "gearbeitet", "zu arbeite"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "infinitive-zu-sein",
@@ -20,7 +20,7 @@
 			"sentence": "Es ist wichtig, pünktlich ___ sein. (the missing word)",
 			"translation": "It is important to be on time.",
 			"accepted": ["zu"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "infinitive-zu-abschliessen",
@@ -28,7 +28,7 @@
 			"sentence": "Er hat vergessen, die Tür ___. (abschließen, with zu)",
 			"translation": "He forgot to lock the door.",
 			"accepted": ["abzuschließen"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "infinitive-zu-wiedersehen",
@@ -37,7 +37,7 @@
 			"translation": "I hope to see you again soon.",
 			"accepted": ["wiederzusehen"],
 			"distractors": ["zu wiedersehen", "wiedersehen zu", "wiedersehen"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "infinitive-zu-modal",
@@ -46,7 +46,7 @@
 			"translation": "I have to get up early today.",
 			"accepted": ["aufstehen"],
 			"distractors": ["aufzustehen", "zu aufstehen", "aufgestanden"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

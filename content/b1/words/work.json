@@ -14,7 +14,7 @@
 				"de": "Mein Arbeitgeber zahlt gut.",
 				"en": "My employer pays well."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "arbeitnehmer",
@@ -28,7 +28,7 @@
 				"de": "Die Arbeitnehmer haben Anspruch auf Urlaub.",
 				"en": "Employees are entitled to holiday."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "stelle",
@@ -42,7 +42,7 @@
 				"de": "Die Firma hat eine Stelle frei.",
 				"en": "The company has a vacancy."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "erfahrung",
@@ -55,7 +55,7 @@
 				"de": "Haben Sie Erfahrung in diesem Beruf?",
 				"en": "Do you have experience in this profession?"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "praktikum",
@@ -68,7 +68,7 @@
 				"de": "Sie macht ein Praktikum bei einer Zeitung.",
 				"en": "She is doing an internship at a newspaper."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kuendigung",
@@ -81,7 +81,7 @@
 				"de": "Er hat die Kündigung erhalten.",
 				"en": "He has received his notice."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zeugnis",
@@ -94,7 +94,7 @@
 				"de": "Bitte schicken Sie Ihre Zeugnisse mit.",
 				"en": "Please send your certificates with it."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "abteilung",
@@ -107,7 +107,7 @@
 				"de": "In unserer Abteilung arbeiten zehn Leute.",
 				"en": "Ten people work in our department."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ueberstunde",
@@ -120,7 +120,7 @@
 				"de": "Diese Woche habe ich zehn Überstunden gemacht.",
 				"en": "This week I did ten hours of overtime."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "teilzeit",
@@ -132,7 +132,7 @@
 				"de": "Sie arbeitet in Teilzeit.",
 				"en": "She works part-time."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "arbeitsplatz",
@@ -145,7 +145,7 @@
 				"de": "Mein Arbeitsplatz ist in der Innenstadt.",
 				"en": "My workplace is in the city centre."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
