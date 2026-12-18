@@ -1,0 +1,149 @@
+{
+	"level": "B1",
+	"topic": "home-life",
+	"words": [
+		{
+			"id": "nebenkosten",
+			"lemma": "Nebenkosten",
+			"pos": "other",
+			"gloss": "additional costs (utilities)",
+			"example": {
+				"de": "Die Nebenkosten sind in der Miete nicht enthalten.",
+				"en": "The additional costs are not included in the rent."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "kaution",
+			"lemma": "Kaution",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Kautionen",
+			"gloss": "deposit",
+			"example": {
+				"de": "Die Kaution beträgt drei Monatsmieten.",
+				"en": "The deposit is three months' rent."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "mietvertrag",
+			"lemma": "Mietvertrag",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Mietverträge",
+			"gloss": "rental agreement",
+			"example": {
+				"de": "Ich habe den Mietvertrag unterschrieben.",
+				"en": "I have signed the rental agreement."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "hausmeister",
+			"lemma": "Hausmeister",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Hausmeister",
+			"gloss": "caretaker",
+			"alternatives": ["die Hausmeisterin"],
+			"example": {
+				"de": "Der Hausmeister repariert die Tür.",
+				"en": "The caretaker is repairing the door."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "mieter",
+			"lemma": "Mieter",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Mieter",
+			"gloss": "tenant",
+			"alternatives": ["die Mieterin"],
+			"example": {
+				"de": "Die Mieter zahlen die Miete am Monatsanfang.",
+				"en": "The tenants pay the rent at the start of the month."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "umzug",
+			"lemma": "Umzug",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Umzüge",
+			"gloss": "move (house)",
+			"example": {
+				"de": "Der Umzug war sehr anstrengend.",
+				"en": "The move was very tiring."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "nachbarschaft",
+			"lemma": "Nachbarschaft",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Nachbarschaften",
+			"gloss": "neighbourhood (neighbours)",
+			"example": {
+				"de": "Wir haben eine nette Nachbarschaft.",
+				"en": "We have a nice neighbourhood."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "renovierung",
+			"lemma": "Renovierung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Renovierungen",
+			"gloss": "renovation",
+			"example": {
+				"de": "Die Renovierung der Wohnung dauert zwei Monate.",
+				"en": "The renovation of the flat takes two months."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "heizung",
+			"lemma": "Heizung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Heizungen",
+			"gloss": "heating",
+			"example": {
+				"de": "Die Heizung funktioniert nicht.",
+				"en": "The heating is not working."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "dach",
+			"lemma": "Dach",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Dächer",
+			"gloss": "roof",
+			"example": {
+				"de": "Das Dach muss repariert werden.",
+				"en": "The roof has to be repaired."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gegend",
+			"lemma": "Gegend",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Gegenden",
+			"gloss": "area / region",
+			"example": {
+				"de": "Wir wohnen in einer ruhigen Gegend.",
+				"en": "We live in a quiet area."
+			},
+			"reviewed": false
+		}
+	]
+}
