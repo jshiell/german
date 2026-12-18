@@ -1,0 +1,142 @@
+{
+	"level": "B1",
+	"topic": "emotions",
+	"words": [
+		{
+			"id": "gefuehl",
+			"lemma": "Gefühl",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Gefühle",
+			"gloss": "feeling",
+			"example": {
+				"de": "Ich habe ein gutes Gefühl bei diesem Plan.",
+				"en": "I have a good feeling about this plan."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sorge",
+			"lemma": "Sorge",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Sorgen",
+			"gloss": "worry",
+			"example": {
+				"de": "Ich mache mir Sorgen um meinen Bruder.",
+				"en": "I am worried about my brother."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "hoffnung",
+			"lemma": "Hoffnung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Hoffnungen",
+			"gloss": "hope",
+			"example": {
+				"de": "Es gibt noch Hoffnung.",
+				"en": "There is still hope."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "erleichterung",
+			"lemma": "Erleichterung",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "relief",
+			"example": {
+				"de": "Zu meiner Erleichterung war nichts passiert.",
+				"en": "To my relief nothing had happened."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "vertrauen",
+			"lemma": "Vertrauen",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "trust",
+			"example": {
+				"de": "Zwischen uns gibt es viel Vertrauen.",
+				"en": "There is a lot of trust between us."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "mut",
+			"lemma": "Mut",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "courage",
+			"example": {
+				"de": "Es braucht Mut, das zu sagen.",
+				"en": "It takes courage to say that."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "stimmung",
+			"lemma": "Stimmung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Stimmungen",
+			"gloss": "mood / atmosphere",
+			"example": {
+				"de": "Die Stimmung auf der Party war toll.",
+				"en": "The atmosphere at the party was great."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "wut",
+			"lemma": "Wut",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "rage",
+			"example": {
+				"de": "Er schrie vor Wut.",
+				"en": "He screamed with rage."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "aerger",
+			"lemma": "Ärger",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "annoyance / trouble",
+			"example": {
+				"de": "Ich habe Ärger mit meinem Chef.",
+				"en": "I am in trouble with my boss."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "langeweile",
+			"lemma": "Langeweile",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "boredom",
+			"example": {
+				"de": "Aus Langeweile sah er fern.",
+				"en": "He watched television out of boredom."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "heimweh",
+			"lemma": "Heimweh",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "homesickness",
+			"example": {
+				"de": "Im Ausland hatte sie oft Heimweh.",
+				"en": "Abroad she often felt homesick."
+			},
+			"reviewed": false
+		}
+	]
+}
