@@ -1,0 +1,72 @@
+{
+	"id": "relative-nominative",
+	"level": "B1",
+	"title": "Relative clauses: nominative",
+	"explanation": "A relative clause adds information about a noun. The relative pronoun has the gender and number of that noun: der (masculine), die (feminine), das (neuter), die (plural). The clause is set off by commas and the verb goes last.\n\nIn the nominative the pronoun is the subject of the clause: Der Mann, der dort steht, ist mein Lehrer.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "relative-nominative-der",
+			"type": "choice",
+			"sentence": "Der Mann, ___ dort steht, ist mein Lehrer.",
+			"translation": "The man who is standing there is my teacher.",
+			"accepted": ["der"],
+			"distractors": ["die", "das", "den"],
+			"noun": {
+				"word": "Mann",
+				"gender": "masculine"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "relative-nominative-die",
+			"type": "choice",
+			"sentence": "Die Frau, ___ neben mir wohnt, ist Ärztin.",
+			"translation": "The woman who lives next to me is a doctor.",
+			"accepted": ["die"],
+			"distractors": ["der", "das", "dem"],
+			"noun": {
+				"word": "Frau",
+				"gender": "feminine"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "relative-nominative-das",
+			"type": "typed",
+			"sentence": "Das Kind, ___ im Garten spielt, heißt Tim. (relative pronoun)",
+			"translation": "The child who is playing in the garden is called Tim.",
+			"accepted": ["das"],
+			"noun": {
+				"word": "Kind",
+				"gender": "neuter"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "relative-nominative-plural",
+			"type": "typed",
+			"sentence": "Die Kinder, ___ im Garten spielen, sind meine Nichten. (relative pronoun)",
+			"translation": "The children who are playing in the garden are my nieces.",
+			"accepted": ["die"],
+			"noun": {
+				"word": "Kinder",
+				"gender": "plural"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "relative-nominative-mitten",
+			"type": "choice",
+			"sentence": "Ich kenne einen Mann, ___ fünf Sprachen spricht.",
+			"translation": "I know a man who speaks five languages.",
+			"accepted": ["der"],
+			"distractors": ["die", "das", "den"],
+			"noun": {
+				"word": "Mann",
+				"gender": "masculine"
+			},
+			"reviewed": false
+		}
+	]
+}

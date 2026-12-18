@@ -71,7 +71,7 @@ describe('seed content', () => {
 	const DETERMINER_ITEMS: [string, number][] = [
 		['A1', 24],
 		['A2', 14],
-		['B1', 0],
+		['B1', 5],
 		['B2', 0]
 	];
 
