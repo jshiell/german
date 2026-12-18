@@ -122,6 +122,111 @@
 				"en": "He saves money by doing his own cooking."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "entweder-oder",
+			"lemma": "entweder ... oder",
+			"pos": "other",
+			"gloss": "either ... or",
+			"alternatives": ["entweder … oder", "entweder oder"],
+			"example": {
+				"de": "Entweder kommst du mit, oder du bleibst hier.",
+				"en": "Either you come along or you stay here."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "weder-noch",
+			"lemma": "weder ... noch",
+			"pos": "other",
+			"gloss": "neither ... nor",
+			"alternatives": ["weder … noch", "weder noch"],
+			"example": {
+				"de": "Er hat weder Zeit noch Geld.",
+				"en": "He has neither time nor money."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sowohl-als-auch",
+			"lemma": "sowohl ... als auch",
+			"pos": "other",
+			"gloss": "both ... and",
+			"alternatives": ["sowohl … als auch", "sowohl als auch", "sowohl ... wie auch"],
+			"example": {
+				"de": "Sie spricht sowohl Deutsch als auch Englisch.",
+				"en": "She speaks both German and English."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "seitdem",
+			"lemma": "seitdem",
+			"pos": "other",
+			"gloss": "since (verb last)",
+			"alternatives": ["seit"],
+			"example": {
+				"de": "Seitdem ich in Berlin wohne, fahre ich mehr Rad.",
+				"en": "Since I moved to Berlin, I have been cycling more."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sodass",
+			"lemma": "sodass",
+			"pos": "other",
+			"gloss": "so that (result)",
+			"alternatives": ["so dass"],
+			"example": {
+				"de": "Es regnete stark, sodass wir zu Hause blieben.",
+				"en": "It rained hard, so we stayed at home."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "statt",
+			"lemma": "statt",
+			"pos": "other",
+			"gloss": "instead of (+ genitive)",
+			"alternatives": ["anstatt"],
+			"example": {
+				"de": "Statt eines Autos kauft er ein Fahrrad.",
+				"en": "Instead of a car he buys a bicycle."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "innerhalb",
+			"lemma": "innerhalb",
+			"pos": "other",
+			"gloss": "within (+ genitive)",
+			"example": {
+				"de": "Innerhalb einer Woche bekommst du eine Antwort.",
+				"en": "Within a week you will get an answer."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ausserhalb",
+			"lemma": "außerhalb",
+			"pos": "other",
+			"gloss": "outside of (+ genitive)",
+			"example": {
+				"de": "Außerhalb der Stadt ist es ruhig.",
+				"en": "Outside the city it is quiet."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gegenueber",
+			"lemma": "gegenüber",
+			"pos": "other",
+			"gloss": "opposite (+ dative)",
+			"example": {
+				"de": "Gegenüber dem Bahnhof gibt es ein Café.",
+				"en": "Opposite the station there is a café."
+			},
+			"reviewed": false
 		}
 	]
 }
