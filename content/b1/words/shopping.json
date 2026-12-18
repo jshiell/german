@@ -1,0 +1,150 @@
+{
+	"level": "B1",
+	"topic": "shopping",
+	"words": [
+		{
+			"id": "preisnachlass",
+			"lemma": "Preisnachlass",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Preisnachlässe",
+			"gloss": "discount",
+			"example": {
+				"de": "Bei Barzahlung gibt es einen Preisnachlass.",
+				"en": "There is a discount for cash payment."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "umtausch",
+			"lemma": "Umtausch",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Umtausche",
+			"gloss": "exchange (of goods)",
+			"example": {
+				"de": "Ein Umtausch ist nur mit Kassenbon möglich.",
+				"en": "An exchange is only possible with a receipt."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "garantie",
+			"lemma": "Garantie",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Garantien",
+			"gloss": "guarantee",
+			"example": {
+				"de": "Auf das Gerät haben Sie zwei Jahre Garantie.",
+				"en": "The appliance has a two-year guarantee."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "kundendienst",
+			"lemma": "Kundendienst",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Kundendienste",
+			"gloss": "customer service",
+			"example": {
+				"de": "Rufen Sie bitte den Kundendienst an.",
+				"en": "Please call customer service."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verpackung",
+			"lemma": "Verpackung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Verpackungen",
+			"gloss": "packaging",
+			"example": {
+				"de": "Die Verpackung war beschädigt.",
+				"en": "The packaging was damaged."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sonderangebot",
+			"lemma": "Sonderangebot",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Sonderangebote",
+			"gloss": "special offer",
+			"example": {
+				"de": "Die Jacke ist ein Sonderangebot.",
+				"en": "The jacket is a special offer."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "kassenbon",
+			"lemma": "Kassenbon",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Kassenbons",
+			"gloss": "receipt",
+			"alternatives": ["der Kassenzettel"],
+			"example": {
+				"de": "Bitte behalten Sie den Kassenbon.",
+				"en": "Please keep the receipt."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ware",
+			"lemma": "Ware",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Waren",
+			"gloss": "goods",
+			"example": {
+				"de": "Die Ware wird morgen geliefert.",
+				"en": "The goods will be delivered tomorrow."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "einkaufszentrum",
+			"lemma": "Einkaufszentrum",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Einkaufszentren",
+			"gloss": "shopping centre",
+			"example": {
+				"de": "Am Samstag gehen wir ins Einkaufszentrum.",
+				"en": "On Saturday we are going to the shopping centre."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "schaufenster",
+			"lemma": "Schaufenster",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Schaufenster",
+			"gloss": "shop window",
+			"example": {
+				"de": "Im Schaufenster liegt ein schönes Kleid.",
+				"en": "There is a beautiful dress in the shop window."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "bestellung",
+			"lemma": "Bestellung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Bestellungen",
+			"gloss": "order (purchase)",
+			"example": {
+				"de": "Ihre Bestellung ist unterwegs.",
+				"en": "Your order is on its way."
+			},
+			"reviewed": false
+		}
+	]
+}
