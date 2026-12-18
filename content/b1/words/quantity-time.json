@@ -1,0 +1,144 @@
+{
+	"level": "B1",
+	"topic": "quantity-time",
+	"words": [
+		{
+			"id": "menge",
+			"lemma": "Menge",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Mengen",
+			"gloss": "amount",
+			"example": {
+				"de": "Wir brauchen eine große Menge Wasser.",
+				"en": "We need a large amount of water."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "anzahl",
+			"lemma": "Anzahl",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "number (quantity)",
+			"example": {
+				"de": "Die Anzahl der Plätze ist begrenzt.",
+				"en": "The number of places is limited."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "haelfte",
+			"lemma": "Hälfte",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Hälften",
+			"gloss": "half",
+			"example": {
+				"de": "Die Hälfte der Klasse fehlt heute.",
+				"en": "Half of the class is missing today."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "prozent",
+			"lemma": "Prozent",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Prozent",
+			"gloss": "per cent",
+			"example": {
+				"de": "Zwanzig Prozent der Gäste kamen zu spät.",
+				"en": "Twenty per cent of the guests came late."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "durchschnitt",
+			"lemma": "Durchschnitt",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "average",
+			"example": {
+				"de": "Im Durchschnitt schlafe ich sieben Stunden.",
+				"en": "On average I sleep seven hours."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zeitraum",
+			"lemma": "Zeitraum",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Zeiträume",
+			"gloss": "period of time",
+			"example": {
+				"de": "In diesem Zeitraum gab es viel Regen.",
+				"en": "In this period there was a lot of rain."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "dauer",
+			"lemma": "Dauer",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "duration",
+			"example": {
+				"de": "Die Dauer des Kurses beträgt sechs Wochen.",
+				"en": "The duration of the course is six weeks."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "mehrheit",
+			"lemma": "Mehrheit",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Mehrheiten",
+			"gloss": "majority",
+			"example": {
+				"de": "Die Mehrheit hat dafür gestimmt.",
+				"en": "The majority voted for it."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "minderheit",
+			"lemma": "Minderheit",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Minderheiten",
+			"gloss": "minority",
+			"example": {
+				"de": "Nur eine Minderheit war dagegen.",
+				"en": "Only a minority was against it."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zukunft",
+			"lemma": "Zukunft",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "future",
+			"example": {
+				"de": "Was möchtest du in Zukunft machen?",
+				"en": "What would you like to do in future?"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "vergangenheit",
+			"lemma": "Vergangenheit",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "past",
+			"example": {
+				"de": "In der Vergangenheit war alles anders.",
+				"en": "In the past everything was different."
+			},
+			"reviewed": false
+		}
+	]
+}

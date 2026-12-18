@@ -153,7 +153,8 @@
 				"appliances",
 				"personality",
 				"opinions",
-				"abstract"
+				"abstract",
+				"quantity-time"
 			]
 		}
 	}
