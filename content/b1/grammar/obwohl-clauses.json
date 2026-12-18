@@ -2,13 +2,13 @@
 	"id": "obwohl-clauses",
 	"level": "B1",
 	"title": "Clauses with obwohl",
-	"explanation": "Obwohl means although. It starts a subordinate clause, so the verb goes to the end: Ich gehe spazieren, obwohl es regnet. The result is the opposite of what you would expect.\n\nIf the obwohl clause comes first, the main clause begins with its verb: Obwohl es regnet, gehe ich spazieren. A2 deshalb and trotzdem give the same idea in main clauses.",
+	"explanation": "Obwohl means although. It starts a subordinate clause, so the verb goes to the end: Ich gehe spazieren, obwohl es regnet. The result is the opposite of what you would expect.\n\nIf the obwohl clause comes first, the main clause begins with its verb: Obwohl es regnet, gehe ich spazieren. Trotzdem gives the same idea in a main clause: Es regnet, trotzdem gehe ich spazieren.",
 	"reviewed": false,
 	"items": [
 		{
 			"id": "obwohl-clauses-obwohl",
 			"type": "choice",
-			"sentence": "Ich gehe zur Arbeit, ___ ich krank bin.",
+			"sentence": "Ich gehe zur Arbeit, ___ ich krank bin. (although)",
 			"translation": "I go to work although I am ill.",
 			"accepted": ["obwohl"],
 			"distractors": ["weil", "damit", "trotzdem"],
@@ -17,8 +17,8 @@
 		{
 			"id": "obwohl-clauses-trotzdem-vs",
 			"type": "choice",
-			"sentence": "Ich bin krank. ___ gehe ich zur Arbeit.",
-			"translation": "I am ill. Nevertheless I go to work.",
+			"sentence": "Das Hotel war teuer. ___ war das Zimmer schmutzig.",
+			"translation": "The hotel was expensive. Nevertheless the room was dirty.",
 			"accepted": ["Trotzdem"],
 			"distractors": ["Obwohl", "Weil", "Damit"],
 			"reviewed": false
