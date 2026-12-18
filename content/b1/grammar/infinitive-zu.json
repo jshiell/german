@@ -1,0 +1,52 @@
+{
+	"id": "infinitive-zu",
+	"level": "B1",
+	"title": "Infinitive with zu",
+	"explanation": "After many verbs and phrases, a second verb is an infinitive with zu at the end: Ich habe keine Lust, heute zu arbeiten. Es ist wichtig, pünktlich zu sein. A comma often separates the parts.\n\nWith a separable verb zu goes between the prefix and the verb: abzuschließen. After modal verbs there is no zu: Ich muss früh aufstehen.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "infinitive-zu-arbeiten",
+			"type": "choice",
+			"sentence": "Ich habe keine Lust, heute ___. (arbeiten)",
+			"translation": "I do not feel like working today.",
+			"accepted": ["zu arbeiten"],
+			"distractors": ["arbeiten zu", "zu arbeit", "arbeitet zu"],
+			"reviewed": false
+		},
+		{
+			"id": "infinitive-zu-sein",
+			"type": "typed",
+			"sentence": "Es ist wichtig, pünktlich ___ sein. (the missing word)",
+			"translation": "It is important to be on time.",
+			"accepted": ["zu"],
+			"reviewed": false
+		},
+		{
+			"id": "infinitive-zu-abschliessen",
+			"type": "typed",
+			"sentence": "Er hat vergessen, die Tür ___. (abschließen, with zu)",
+			"translation": "He forgot to lock the door.",
+			"accepted": ["abzuschließen"],
+			"reviewed": false
+		},
+		{
+			"id": "infinitive-zu-wiedersehen",
+			"type": "choice",
+			"sentence": "Ich hoffe, dich bald ___. (wiedersehen)",
+			"translation": "I hope to see you again soon.",
+			"accepted": ["wiederzusehen"],
+			"distractors": ["zu wiedersehen", "wiedersehen zu", "wiedersehen"],
+			"reviewed": false
+		},
+		{
+			"id": "infinitive-zu-modal",
+			"type": "choice",
+			"sentence": "Ich muss heute früh ___. (aufstehen)",
+			"translation": "I have to get up early today.",
+			"accepted": ["aufstehen"],
+			"distractors": ["aufzustehen", "zu aufstehen", "aufstehn"],
+			"reviewed": false
+		}
+	]
+}
