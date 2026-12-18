@@ -1,0 +1,52 @@
+{
+	"id": "futur-i",
+	"level": "B1",
+	"title": "Future with werden",
+	"explanation": "The future is werden + infinitive at the end: Morgen wird es regnen. Ich werde Spanisch lernen. Werden is irregular in the present: ich werde, du wirst, er wird, wir werden.\n\nFor plans a present-tense verb with a time word is more usual: Morgen fahre ich nach Berlin. Werden also guesses: Er wird wohl krank sein.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "futur-i-wird",
+			"type": "choice",
+			"sentence": "Morgen ___ es regnen.",
+			"translation": "It will rain tomorrow.",
+			"accepted": ["wird"],
+			"distractors": ["werden", "wurde", "würde"],
+			"reviewed": false
+		},
+		{
+			"id": "futur-i-werde",
+			"type": "typed",
+			"sentence": "Nächstes Jahr ___ ich Spanisch lernen. (werden)",
+			"translation": "Next year I will learn Spanish.",
+			"accepted": ["werde"],
+			"reviewed": false
+		},
+		{
+			"id": "futur-i-werden",
+			"type": "typed",
+			"sentence": "Wir ___ bald umziehen. (werden)",
+			"translation": "We will move soon.",
+			"accepted": ["werden"],
+			"reviewed": false
+		},
+		{
+			"id": "futur-i-anrufen",
+			"type": "choice",
+			"sentence": "Ich werde dich morgen ___.",
+			"translation": "I will call you tomorrow.",
+			"accepted": ["anrufen"],
+			"distractors": ["angerufen", "anzurufen", "rufe an"],
+			"reviewed": false
+		},
+		{
+			"id": "futur-i-wirst",
+			"type": "choice",
+			"sentence": "Du ___ sicher bald eine neue Arbeit finden.",
+			"translation": "You will surely find a new job soon.",
+			"accepted": ["wirst"],
+			"distractors": ["wird", "werde", "werden"],
+			"reviewed": false
+		}
+	]
+}
