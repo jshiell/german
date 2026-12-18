@@ -1,0 +1,127 @@
+{
+	"level": "B1",
+	"topic": "verbs-change",
+	"words": [
+		{
+			"id": "entwickeln",
+			"lemma": "entwickeln",
+			"pos": "verb",
+			"gloss": "to develop",
+			"example": {
+				"de": "Die Firma entwickelt neue Software.",
+				"en": "The company develops new software."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verbessern",
+			"lemma": "verbessern",
+			"pos": "verb",
+			"gloss": "to improve",
+			"example": {
+				"de": "Ich möchte mein Deutsch verbessern.",
+				"en": "I want to improve my German."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "loesen",
+			"lemma": "lösen",
+			"pos": "verb",
+			"gloss": "to solve",
+			"example": {
+				"de": "Kannst du das Problem lösen?",
+				"en": "Can you solve the problem?"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "unterstuetzen",
+			"lemma": "unterstützen",
+			"pos": "verb",
+			"gloss": "to support",
+			"example": {
+				"de": "Meine Eltern unterstützen mich.",
+				"en": "My parents support me."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "schuetzen",
+			"lemma": "schützen",
+			"pos": "verb",
+			"gloss": "to protect",
+			"example": {
+				"de": "Eine Mütze schützt vor der Kälte.",
+				"en": "A hat protects against the cold."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "stoeren",
+			"lemma": "stören",
+			"pos": "verb",
+			"gloss": "to disturb",
+			"example": {
+				"de": "Entschuldigung, störe ich gerade?",
+				"en": "Excuse me, am I disturbing you?"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "fehlen",
+			"lemma": "fehlen",
+			"pos": "verb",
+			"gloss": "to be missing",
+			"example": {
+				"de": "Auf dem Foto fehlt mein Bruder.",
+				"en": "My brother is missing from the photo."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "geniessen",
+			"lemma": "genießen",
+			"pos": "verb",
+			"gloss": "to enjoy",
+			"example": {
+				"de": "Er genoss den Abend im Garten.",
+				"en": "He enjoyed the evening in the garden."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verhindern",
+			"lemma": "verhindern",
+			"pos": "verb",
+			"gloss": "to prevent",
+			"example": {
+				"de": "Der Fahrer konnte den Unfall nicht verhindern.",
+				"en": "The driver could not prevent the accident."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verbrauchen",
+			"lemma": "verbrauchen",
+			"pos": "verb",
+			"gloss": "to use up",
+			"example": {
+				"de": "Das Auto verbraucht viel Benzin.",
+				"en": "The car uses a lot of petrol."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "loeschen",
+			"lemma": "löschen",
+			"pos": "verb",
+			"gloss": "to delete / to extinguish",
+			"example": {
+				"de": "Ich habe die Datei versehentlich gelöscht.",
+				"en": "I deleted the file by mistake."
+			},
+			"reviewed": false
+		}
+	]
+}
