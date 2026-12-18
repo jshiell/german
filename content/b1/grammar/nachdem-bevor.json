@@ -1,0 +1,52 @@
+{
+	"id": "nachdem-bevor",
+	"level": "B1",
+	"title": "Nachdem and bevor",
+	"explanation": "Nachdem (after) and bevor (before) start subordinate clauses with the verb last. After nachdem the earlier action is in the past perfect: Nachdem ich gegessen hatte, ging ich spazieren.\n\nBevor takes the same tense as the main clause: Bevor wir gehen, essen wir noch etwas. Both clauses can be swapped: Ich putze die Zähne, bevor ich ins Bett gehe.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "nachdem-bevor-nachdem",
+			"type": "choice",
+			"sentence": "___ ich gegessen hatte, ging ich spazieren.",
+			"translation": "After I had eaten, I went for a walk.",
+			"accepted": ["Nachdem"],
+			"distractors": ["Bevor", "Während", "Obwohl"],
+			"reviewed": false
+		},
+		{
+			"id": "nachdem-bevor-bevor",
+			"type": "choice",
+			"sentence": "Ich putze die Zähne, ___ ich ins Bett gehe.",
+			"translation": "I brush my teeth before I go to bed.",
+			"accepted": ["bevor"],
+			"distractors": ["nachdem", "während", "seit"],
+			"reviewed": false
+		},
+		{
+			"id": "nachdem-bevor-gelesen",
+			"type": "typed",
+			"sentence": "Nachdem er den Brief ___ hatte, rief er an. (lesen)",
+			"translation": "After he had read the letter, he called.",
+			"accepted": ["gelesen"],
+			"reviewed": false
+		},
+		{
+			"id": "nachdem-bevor-gehen",
+			"type": "typed",
+			"sentence": "Bevor wir ___, essen wir noch etwas. (gehen)",
+			"translation": "Before we go, we eat something.",
+			"accepted": ["gehen"],
+			"reviewed": false
+		},
+		{
+			"id": "nachdem-bevor-angekommen",
+			"type": "choice",
+			"sentence": "Nachdem sie angekommen ___, rief sie ihre Mutter an.",
+			"translation": "After she had arrived, she called her mother.",
+			"accepted": ["war"],
+			"distractors": ["hatte", "wurde", "hat"],
+			"reviewed": false
+		}
+	]
+}
