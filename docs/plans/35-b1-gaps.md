@@ -44,6 +44,99 @@ Adds the words and grammar points that section 5 of `docs/b1-review.md` lists as
 
 After cycle 15: audit the commits against this plan and report drift. Merge when the user asks: rebase onto main, `git merge --ff-only`, delete the branch.
 
+## Word lists
+
+Checked by the scratchpad clash script against all A1, A2 and B1 lemmas, alternatives, ids and glosses (split on " / "): 0 clashes. Format: lemma (article, plural) – gloss; alternatives; example. Decks appended to are marked (append).
+
+
+### linking (append)
+
+- `entweder-oder` entweder ... oder [other] – either ... or; alt: entweder … oder, entweder oder; "Entweder kommst du mit, oder du bleibst hier." / "Either you come along or you stay here."
+- `weder-noch` weder ... noch [other] – neither ... nor; alt: weder … noch, weder noch; "Er hat weder Zeit noch Geld." / "He has neither time nor money."
+- `sowohl-als-auch` sowohl ... als auch [other] – both ... and; alt: sowohl … als auch, sowohl als auch; "Sie spricht sowohl Deutsch als auch Englisch." / "She speaks both German and English."
+- `seitdem` seitdem [other] – since (verb last); "Seitdem ich in Berlin wohne, fahre ich Rad." / "Since I have lived in Berlin, I ride a bike."
+- `sodass` sodass [other] – so that (result); alt: so dass; "Es regnete stark, sodass wir zu Hause blieben." / "It rained hard, so we stayed at home."
+- `statt` statt [other] – instead of (+ genitive); alt: anstatt; "Statt eines Autos kauft er ein Fahrrad." / "Instead of a car he buys a bicycle."
+- `innerhalb` innerhalb [other] – within (+ genitive); "Innerhalb einer Woche bekommst du eine Antwort." / "Within a week you will get an answer."
+- `ausserhalb` außerhalb [other] – outside of (+ genitive); "Außerhalb der Stadt ist es ruhig." / "Outside the city it is quiet."
+- `gegenueber` gegenüber [other] – opposite (+ dative); "Gegenüber dem Bahnhof gibt es ein Café." / "Opposite the station there is a café."
+
+### adverbs (append)
+
+- `sogar` sogar [adverb] – even; "Sogar mein Opa spielt Computerspiele." / "Even my grandad plays computer games."
+- `fast` fast [adverb] – almost; "Ich habe fast alles vergessen." / "I have forgotten almost everything."
+- `inzwischen` inzwischen [adverb] – by now / meanwhile; "Inzwischen ist es dunkel geworden." / "It has got dark by now."
+- `jedoch` jedoch [adverb] – yet (contrast); "Das Hotel war schön, das Essen jedoch schlecht." / "The hotel was nice, but the food was bad."
+
+### reflexive (append)
+
+- `sich-konzentrieren` sich konzentrieren [verb] – to concentrate (oneself); alt: sich konzentrieren auf; "Ich konzentriere mich auf die Arbeit." / "I concentrate on my work."
+- `sich-bedanken` sich bedanken [verb] – to say thank you; alt: sich bedanken bei; "Ich bedanke mich bei dir für die Hilfe." / "I thank you for the help."
+
+### internet (append)
+
+- `daten` Daten (die) [other] – data; "Die Daten sind auf dem Server gespeichert." / "The data is stored on the server."
+
+### discussion
+
+- `meinung` Meinung (die, Meinungen) [noun] – opinion; "Meiner Meinung nach ist das richtig." / "In my opinion that is right."
+- `ueberzeugen` überzeugen [verb] – to convince; alt: überzeugen von; "Er hat mich von seiner Idee überzeugt." / "He convinced me of his idea."
+- `diskutieren` diskutieren [verb] – to discuss; "Wir diskutieren oft über Politik." / "We often discuss politics."
+- `zustimmen` zustimmen [verb] – to agree; "Ich stimme dir zu." / "I agree with you."
+- `ablehnen` ablehnen [verb] – to reject; "Sie hat das Angebot abgelehnt." / "She rejected the offer."
+- `behaupten` behaupten [verb] – to claim; "Er behauptet, dass er nichts gesehen hat." / "He claims that he saw nothing."
+- `loesung` Lösung (die, Lösungen) [noun] – solution; "Wir suchen eine Lösung für das Problem." / "We are looking for a solution to the problem."
+- `eindruck` Eindruck (der, Eindrücke) [noun] – impression; "Ich habe einen guten Eindruck von ihr." / "I have a good impression of her."
+- `gewohnheit` Gewohnheit (die, Gewohnheiten) [noun] – habit; "Rauchen ist eine schlechte Gewohnheit." / "Smoking is a bad habit."
+- `verhalten` Verhalten (das) [noun] – behaviour; "Sein Verhalten war nicht höflich." / "His behaviour was not polite."
+
+### verbs-change
+
+- `entwickeln` entwickeln [verb] – to develop; "Die Firma entwickelt neue Software." / "The company develops new software."
+- `verbessern` verbessern [verb] – to improve; "Ich möchte mein Deutsch verbessern." / "I want to improve my German."
+- `loesen` lösen [verb] – to solve; "Kannst du das Problem lösen?" / "Can you solve the problem?"
+- `unterstuetzen` unterstützen [verb] – to support; "Meine Eltern unterstützen mich." / "My parents support me."
+- `schuetzen` schützen [verb] – to protect; "Eine Mütze schützt vor der Kälte." / "A hat protects against the cold."
+- `stoeren` stören [verb] – to disturb; "Entschuldigung, störe ich gerade?" / "Excuse me, am I disturbing you?"
+- `fehlen` fehlen [verb] – to be missing; "Mir fehlt die Zeit." / "I lack the time."
+- `geniessen` genießen [verb] – to enjoy; "Er genoss den Abend im Garten." / "He enjoyed the evening in the garden."
+- `verhindern` verhindern [verb] – to prevent; "Wir wollen einen Unfall verhindern." / "We want to prevent an accident."
+- `verbrauchen` verbrauchen [verb] – to use up; "Das Auto verbraucht viel Benzin." / "The car uses a lot of petrol."
+- `loeschen` löschen [verb] – to delete / to extinguish; "Ich habe die Datei versehentlich gelöscht." / "I deleted the file by mistake."
+
+### verbs-life
+
+- `leihen` leihen [verb] – to lend / to borrow; "Er lieh mir sein Fahrrad." / "He lent me his bicycle."
+- `vermieten` vermieten [verb] – to rent out; "Sie vermietet eine Wohnung im Zentrum." / "She rents out a flat in the centre."
+- `kuendigen` kündigen [verb] – to cancel / to give notice; "Ich habe meinen Vertrag gekündigt." / "I have cancelled my contract."
+- `zunehmen` zunehmen [verb] – to increase / to gain weight; "Der Verkehr nimmt jedes Jahr zu." / "Traffic increases every year."
+- `abnehmen` abnehmen [verb] – to decrease / to lose weight; "Im Winter nimmt die Zahl der Touristen ab." / "In winter the number of tourists decreases."
+- `wachsen` wachsen [verb] – to grow; "Er ist in einem Jahr zehn Zentimeter gewachsen." / "He grew ten centimetres in a year."
+- `sterben` sterben [verb] – to die; "Seine Oma ist letztes Jahr gestorben." / "His grandma died last year."
+- `gelingen` gelingen [verb] – to succeed (+ dative); "Der Kuchen ist mir gut gelungen." / "The cake turned out well for me."
+
+### offices
+
+- `amt` Amt (das, Ämter) [noun] – public office; "Ich muss morgen zum Amt gehen." / "I have to go to the office tomorrow."
+- `behoerde` Behörde (die, Behörden) [noun] – authority; "Die Behörde antwortet in zwei Wochen." / "The authority will reply in two weeks."
+- `antrag` Antrag (der, Anträge) [noun] – application (form); "Ich habe einen Antrag auf Wohngeld gestellt." / "I have submitted an application for housing benefit."
+- `unterschrift` Unterschrift (die, Unterschriften) [noun] – signature; "Hier fehlt noch Ihre Unterschrift." / "Your signature is still missing here."
+- `frist` Frist (die, Fristen) [noun] – deadline; "Die Frist endet am Freitag." / "The deadline ends on Friday."
+- `gebuehr` Gebühr (die, Gebühren) [noun] – fee; "Die Gebühr beträgt zehn Euro." / "The fee is ten euros."
+- `waehlen` wählen [verb] – to vote / to dial; "Wir wählen im September ein neues Parlament." / "We elect a new parliament in September."
+- `partei` Partei (die, Parteien) [noun] – political party; "Die Partei hat viele junge Mitglieder." / "The party has many young members."
+- `strafe` Strafe (die, Strafen) [noun] – punishment; "Die Strafe für zu schnelles Fahren ist hoch." / "The penalty for driving too fast is high."
+- `dieb` Dieb (der, Diebe) [noun] – thief; alt: die Diebin; "Der Dieb ist mit dem Handy weggelaufen." / "The thief ran away with the phone."
+
+### qualities
+
+- `einfach` einfach [adjective] – simple / plain; "Die Aufgabe ist ganz einfach." / "The task is very simple."
+- `zuverlaessig` zuverlässig [adjective] – reliable; "Mein Bruder ist sehr zuverlässig." / "My brother is very reliable."
+- `gerecht` gerecht [adjective] – fair; "Der Lehrer ist streng, aber gerecht." / "The teacher is strict but fair."
+- `peinlich` peinlich [adjective] – embarrassing; "Das ist mir wirklich peinlich." / "I am really embarrassed about that."
+- `glueck` Glück (das) [noun] – luck; "Viel Glück bei der Prüfung!" / "Good luck in the exam!"
+- `liebe` Liebe (die) [noun] – love; "Die Liebe zur Musik verbindet uns." / "The love of music connects us."
+
 ## Tests touched by user-visible text
 
 None. No test pins B1 content strings or counts, except `DETERMINER_ITEMS` (B1 stays 17 unless a point commit adds a determiner item) and the order-coverage test (satisfied by decision 8). The B1 typed-cue guard and the explanation-length test run on the new points.
