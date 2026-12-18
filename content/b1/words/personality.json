@@ -1,0 +1,128 @@
+{
+	"level": "B1",
+	"topic": "personality",
+	"words": [
+		{
+			"id": "selbststaendig",
+			"lemma": "selbstständig",
+			"pos": "adjective",
+			"gloss": "independent",
+			"alternatives": ["selbständig"],
+			"example": {
+				"de": "Sie ist schon sehr selbstständig.",
+				"en": "She is already very independent."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "geduldig",
+			"lemma": "geduldig",
+			"pos": "adjective",
+			"gloss": "patient",
+			"example": {
+				"de": "Der Lehrer ist sehr geduldig.",
+				"en": "The teacher is very patient."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ungeduldig",
+			"lemma": "ungeduldig",
+			"pos": "adjective",
+			"gloss": "impatient",
+			"example": {
+				"de": "Warum bist du so ungeduldig?",
+				"en": "Why are you so impatient?"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "neugierig",
+			"lemma": "neugierig",
+			"pos": "adjective",
+			"gloss": "curious (nosy)",
+			"example": {
+				"de": "Kinder sind oft neugierig.",
+				"en": "Children are often curious."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "schuechtern",
+			"lemma": "schüchtern",
+			"pos": "adjective",
+			"gloss": "shy",
+			"example": {
+				"de": "Er war als Kind sehr schüchtern.",
+				"en": "He was very shy as a child."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "mutig",
+			"lemma": "mutig",
+			"pos": "adjective",
+			"gloss": "brave",
+			"example": {
+				"de": "Das war ein mutiger Schritt.",
+				"en": "That was a brave step."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "eifersuechtig",
+			"lemma": "eifersüchtig",
+			"pos": "adjective",
+			"gloss": "jealous",
+			"example": {
+				"de": "Sie ist eifersüchtig auf ihre Schwester.",
+				"en": "She is jealous of her sister."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "grosszuegig",
+			"lemma": "großzügig",
+			"pos": "adjective",
+			"gloss": "generous",
+			"example": {
+				"de": "Er ist immer sehr großzügig.",
+				"en": "He is always very generous."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sparsam",
+			"lemma": "sparsam",
+			"pos": "adjective",
+			"gloss": "thrifty",
+			"example": {
+				"de": "Meine Oma ist sehr sparsam.",
+				"en": "My grandmother is very thrifty."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "offen",
+			"lemma": "offen",
+			"pos": "adjective",
+			"gloss": "frank / open-minded",
+			"example": {
+				"de": "Sie ist ein offener Mensch.",
+				"en": "She is an open-minded person."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "vorsichtig",
+			"lemma": "vorsichtig",
+			"pos": "adjective",
+			"gloss": "careful / cautious",
+			"example": {
+				"de": "Sei vorsichtig auf der Straße!",
+				"en": "Be careful on the road!"
+			},
+			"reviewed": false
+		}
+	]
+}
