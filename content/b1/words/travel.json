@@ -1,0 +1,147 @@
+{
+	"level": "B1",
+	"topic": "travel",
+	"words": [
+		{
+			"id": "reiseziel",
+			"lemma": "Reiseziel",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Reiseziele",
+			"gloss": "destination",
+			"example": {
+				"de": "Unser Reiseziel ist Griechenland.",
+				"en": "Our destination is Greece."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "reisebuero",
+			"lemma": "Reisebüro",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Reisebüros",
+			"gloss": "travel agency",
+			"example": {
+				"de": "Wir haben die Reise im Reisebüro gebucht.",
+				"en": "We booked the trip at the travel agency."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zoll",
+			"lemma": "Zoll",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "customs",
+			"example": {
+				"de": "Am Zoll mussten wir die Koffer öffnen.",
+				"en": "At customs we had to open the suitcases."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "grenze",
+			"lemma": "Grenze",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Grenzen",
+			"gloss": "border",
+			"example": {
+				"de": "Die Grenze ist nachts geschlossen.",
+				"en": "The border is closed at night."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "visum",
+			"lemma": "Visum",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Visa",
+			"gloss": "visa",
+			"example": {
+				"de": "Für diese Reise brauchst du ein Visum.",
+				"en": "You need a visa for this trip."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ausland",
+			"lemma": "Ausland",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "abroad (foreign countries)",
+			"example": {
+				"de": "Sie arbeitet im Ausland.",
+				"en": "She works abroad."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "unterkunft",
+			"lemma": "Unterkunft",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Unterkünfte",
+			"gloss": "accommodation",
+			"example": {
+				"de": "Wir suchen eine günstige Unterkunft.",
+				"en": "We are looking for cheap accommodation."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "jugendherberge",
+			"lemma": "Jugendherberge",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Jugendherbergen",
+			"gloss": "youth hostel",
+			"example": {
+				"de": "Wir übernachten in einer Jugendherberge.",
+				"en": "We are staying overnight in a youth hostel."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "mietwagen",
+			"lemma": "Mietwagen",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Mietwagen",
+			"gloss": "rental car",
+			"example": {
+				"de": "Wir haben einen Mietwagen genommen.",
+				"en": "We took a rental car."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "pauschalreise",
+			"lemma": "Pauschalreise",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Pauschalreisen",
+			"gloss": "package holiday",
+			"example": {
+				"de": "Eine Pauschalreise ist oft günstiger.",
+				"en": "A package holiday is often cheaper."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "kreuzfahrt",
+			"lemma": "Kreuzfahrt",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Kreuzfahrten",
+			"gloss": "cruise",
+			"example": {
+				"de": "Sie träumt von einer Kreuzfahrt.",
+				"en": "She dreams of a cruise."
+			},
+			"reviewed": false
+		}
+	]
+}
