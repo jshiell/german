@@ -1,0 +1,52 @@
+{
+	"id": "passive-present",
+	"level": "B1",
+	"title": "Present passive",
+	"explanation": "The passive puts the action first and the doer in the background. Use werden + past participle at the end: Das Auto wird gewaschen. Die Briefe werden geschickt. Werden agrees with the subject.\n\nName the doer with von + dative if needed: Das Essen wird von meinem Vater gekocht. Hier wird Deutsch gesprochen means German is spoken here.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "passive-present-wird",
+			"type": "choice",
+			"sentence": "Das Auto ___ jeden Tag gewaschen.",
+			"translation": "The car is washed every day.",
+			"accepted": ["wird"],
+			"distractors": ["werden", "wurde", "ist"],
+			"reviewed": false
+		},
+		{
+			"id": "passive-present-briefe",
+			"type": "typed",
+			"sentence": "Die Briefe ___ morgen geschickt. (werden)",
+			"translation": "The letters will be sent tomorrow.",
+			"accepted": ["werden"],
+			"reviewed": false
+		},
+		{
+			"id": "passive-present-hier",
+			"type": "typed",
+			"sentence": "Hier ___ Deutsch gesprochen. (werden)",
+			"translation": "German is spoken here.",
+			"accepted": ["wird"],
+			"reviewed": false
+		},
+		{
+			"id": "passive-present-gekocht",
+			"type": "choice",
+			"sentence": "Das Essen wird von meinem Vater ___.",
+			"translation": "The food is cooked by my father.",
+			"accepted": ["gekocht"],
+			"distractors": ["kochen", "kocht", "gekochte"],
+			"reviewed": false
+		},
+		{
+			"id": "passive-present-fenster",
+			"type": "choice",
+			"sentence": "Die Fenster ___ jeden Samstag geputzt.",
+			"translation": "The windows are cleaned every Saturday.",
+			"accepted": ["werden"],
+			"distractors": ["wird", "wurden", "sind"],
+			"reviewed": false
+		}
+	]
+}
