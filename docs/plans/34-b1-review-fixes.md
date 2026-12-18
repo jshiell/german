@@ -67,5 +67,9 @@
 - `da-compounds`: 53762ae put a thing example under the "for a person" paragraph; 11164af corrects it.
 - Cycle 9: the validator accepted every alternative in the section 4 table; none were dropped.
 - Cycle 10: `empfehlen` is unchanged (Decision 18). `spaziergang` and the other rain examples under "Variety and level" were not touched beyond `trotz`.
+- Cycle 0 wrote no results back; the checks passed (all word ids found, `glossclash` run per changed deck, no clashes).
+- Cycle 7 (dc46e3c) overwrote the `ziehen` example that Decision 19 fixed; the follow-up commit restores "Er zog an der Tür, aber sie ging nicht auf."
+- `infinitive-zu` comma rule (7b36f0f, and the follow-up): the text says a comma is required before a group depending on a verb, an adjective or a noun, and before one opening the sentence. The GfdS page (re-read in cycle 6) lists noun dependency as an old rule and does not mention "extended" groups, so "extended" is dropped and "participle" is covered by "adjective or participle" only loosely; the user should confirm the wording.
+- `gebiet` (dc46e3c): the example's English says "area" (gloss stays "territory"); `adjective-endings-no-article` (cafeaf2) uses "mit warmer Milch" so the example does not echo the `frisch`/`Milch` items.
 - Cycle 11: `npm run verify` passes (440 unit, 238 e2e). `content-report`: A1 and A2 fully reviewed and released; B1 words 0/407, points 20, items 0/100 reviewed, not released.
 
