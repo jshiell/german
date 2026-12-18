@@ -1,0 +1,127 @@
+{
+	"level": "B1",
+	"topic": "reflexive",
+	"words": [
+		{
+			"id": "sich-vorbereiten",
+			"lemma": "sich vorbereiten",
+			"pos": "verb",
+			"gloss": "to prepare (oneself)",
+			"example": {
+				"de": "Ich bereite mich auf die Prüfung vor.",
+				"en": "I am preparing for the exam."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sich-bewerben",
+			"lemma": "sich bewerben",
+			"pos": "verb",
+			"gloss": "to apply (for a job)",
+			"example": {
+				"de": "Sie bewirbt sich um eine Stelle als Ärztin.",
+				"en": "She is applying for a job as a doctor."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sich-verabreden",
+			"lemma": "sich verabreden",
+			"pos": "verb",
+			"gloss": "to arrange to meet",
+			"example": {
+				"de": "Wir verabreden uns für Samstag.",
+				"en": "We are arranging to meet on Saturday."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sich-unterhalten",
+			"lemma": "sich unterhalten",
+			"pos": "verb",
+			"gloss": "to chat / to talk",
+			"example": {
+				"de": "Die beiden unterhalten sich über das Wetter.",
+				"en": "The two of them are chatting about the weather."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sich-streiten",
+			"lemma": "sich streiten",
+			"pos": "verb",
+			"gloss": "to argue",
+			"example": {
+				"de": "Die Kinder streiten sich schon wieder.",
+				"en": "The children are arguing again."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sich-verletzen",
+			"lemma": "sich verletzen",
+			"pos": "verb",
+			"gloss": "to injure oneself",
+			"example": {
+				"de": "Er hat sich beim Fußball am Knie verletzt.",
+				"en": "He injured his knee playing football."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sich-verspaeten",
+			"lemma": "sich verspäten",
+			"pos": "verb",
+			"gloss": "to be late",
+			"example": {
+				"de": "Der Zug verspätet sich um zehn Minuten.",
+				"en": "The train is ten minutes late."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sich-entscheiden",
+			"lemma": "sich entscheiden",
+			"pos": "verb",
+			"gloss": "to decide",
+			"example": {
+				"de": "Ich kann mich nicht entscheiden.",
+				"en": "I cannot decide."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sich-beschweren",
+			"lemma": "sich beschweren",
+			"pos": "verb",
+			"gloss": "to complain",
+			"example": {
+				"de": "Die Gäste beschweren sich über das Essen.",
+				"en": "The guests are complaining about the food."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sich-vorstellen",
+			"lemma": "sich vorstellen",
+			"pos": "verb",
+			"gloss": "to introduce oneself",
+			"example": {
+				"de": "Darf ich mich vorstellen? Ich heiße Anna.",
+				"en": "May I introduce myself? My name is Anna."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sich-erkaelten",
+			"lemma": "sich erkälten",
+			"pos": "verb",
+			"gloss": "to catch a cold",
+			"example": {
+				"de": "Ich habe mich bei dem Regen erkältet.",
+				"en": "I caught a cold in the rain."
+			},
+			"reviewed": false
+		}
+	]
+}
