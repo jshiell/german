@@ -49,6 +49,70 @@ Content for level B1: about 400 words in about 36 decks and 20 grammar points of
 12. **Guard commands for every content cycle:** `npm run format`, `lint`, `check`, `test`, `validate-content`; `npm run verify` after the first deck, the last commit and each flip.
 13. **Roadmap note:** plan 1's "B2 passive" example is overridden: Passiv Präsens is B1 here, so a later B2 plan covers only passive beyond the present (Perfekt, with modals). **Out of scope:** UI, new exercise types, word-order items, B2 grammar (Konjunktiv I, Partizipialsätze), any change to A1 or A2.
 
+## Word lists
+
+37 decks, 407 words (11 each). Lemmas are final; ids are the lemma lower-cased, with ae/oe/ue/ss for umlauts and ß and spaces as hyphens. The scratchpad script checks lemma, alternatives and id against all 809 A1 and A2 words and within B1: 0 clashes. Homographs swapped out: Kosten (A1 kosten) became Vermögen; Wissen (A1 wissen) became Kenntnisse. Second review (cycle 0) swaps: entscheiden and vorbereiten dropped from verbs (they are in reflexive); sich freuen auf dropped (A2 sich-freuen); A1/A2-level words replaced in separable-verbs, participles, body, media, adverbs and others; Verwandte and Bekannte replaced (adjectival nouns); Erlaubnis, Enttäuschung, Meinung, Hobbyraum, Land and Angebot dropped; four more A2 clashes (vorschlagen, Rabatt, überrascht, Verein) replaced.
+
+Conventions, recorded as decisions:
+
+- **Preposition:** a verb with a fixed preposition has it in the lemma (warten auf, id warten-auf) and a typed answer includes it. A2 instead keeps it in the gloss (sich interessieren, to be interested (in: für)); B1 differs on purpose, and only the verbs-prepositions deck uses it. A reflexive verb with a usual preposition (sich bewerben, sich beschweren) sits in reflexive without it; the rule is: the preposition is in the lemma only in the verbs-prepositions deck.
+- **Reflexive:** sich stays in the lemma; a reflexive verb may not also appear plain in B1.
+- **Person nouns** (Student, Journalist, Bürger, Nutzer, Mieter, Künstler, Schauspieler, Sänger, Autor, Fahrgast, Gastgeber, Arbeitgeber, Arbeitnehmer, Einwohner, Hausmeister, Partner): the masculine form is the lemma; a common feminine form goes in alternatives with its own article (die Studentin).
+- **Alternatives named now:** selbstständig/selbständig, Webseite/Website, Soße/Sauce, Geschirrspüler/Spülmaschine, Kassenbon/Kassenzettel, Fitnessstudio/Fitness-Studio; others are added in the deck commit where natural.
+- **Plural-only and plural lemmas** (Schulden, Nebenkosten, Kenntnisse, Nudel) use pos other and no article, per decision 10.
+- **Glosses** are written in each deck commit and checked tree-wide for clashes, not listed here (see Deviations). Senses are pinned in the gloss for sich vorstellen, ziehen, halten, Vorstellung, damit, sicher, Steuer and Note. Clash-prone pairs are told apart in the gloss: Stelle (job, position) and Arbeitsplatz (workplace); Gesetz (a law) and Recht (the law, right); Wut (rage) and Ärger (annoyance); Bezirk (administrative district) and Stadtteil (part of town); Akku (rechargeable battery) and Batterie (battery); Hochwasser (high water) and Überschwemmung (flood); Gegend (area, region) and Gebiet (territory); während is one card (while, during).
+- **Stem collisions:** one card per stem where the cards would clash: verletzt left out of participles; sich verletzen, Verletzung and the like are kept apart by gloss.
+- **Overlap with grammar points** in linking (obwohl, damit, bevor, nachdem, trotz, wegen) is intended: the deck teaches the word, the point teaches the structure.
+- **Deck order:** order.B1.decks puts the core themes first so the home study link starts with them: work, health, travel, public-transport, home-life, shopping, relationships, emotions; the rest follow. Each deck commit inserts its entry at that position.
+
+### Batch A (7 decks)
+
+- linking: obwohl, damit, während, bevor, nachdem, falls, sobald, solange, trotz, wegen, indem
+- adverbs: eigentlich, besonders, ungefähr, allerdings, plötzlich, normalerweise, jedenfalls, tatsächlich, mindestens, hoffentlich, übrigens
+- verbs-prepositions: warten auf, sich gewöhnen an, sich ärgern über, sich kümmern um, denken an, teilnehmen an, träumen von, hoffen auf, bestehen aus, sich verlieben in, achten auf
+- verbs: vermeiden, versuchen, empfehlen, passieren, bedeuten, benutzen, erreichen, erlauben, verbieten, ändern, folgen
+- strong-verbs: beginnen, beschreiben, vergleichen, verbinden, erfinden, ziehen, schließen, entstehen, anbieten, halten, steigen
+- separable-verbs: abschließen, durchführen, festlegen, aufgeben, vorhaben, stattfinden, ausgeben, ausfüllen, zurückgeben, auspacken, nachdenken
+- reflexive: sich vorbereiten, sich bewerben, sich verabreden, sich unterhalten, sich streiten, sich verletzen, sich verspäten, sich entscheiden, sich beschweren, sich vorstellen, sich erkälten
+### Batch B (7 decks)
+
+- work: Arbeitgeber, Arbeitnehmer, Stelle, Erfahrung, Praktikum, Kündigung, Zeugnis, Abteilung, Überstunde, Teilzeit, Arbeitsplatz
+- education: Universität, Studium, Student, Abschluss, Ausbildung, Fach, Note, Stipendium, Vorlesung, Seminar, Referat
+- media: Nachricht, Zeitschrift, Zuschauer, Sendung, Werbung, Artikel, Schlagzeile, Journalist, Interview, Kritik, Bericht
+- internet: Webseite, App, Nutzer, Netzwerk, herunterladen, speichern, Suchmaschine, Anmeldung, Software, Akku, Verbindung
+- society: Gesellschaft, Gesetz, Regierung, Wahl, Politik, Staat, Bürger, Recht, Freiheit, Demonstration, Verantwortung
+- economy: Wirtschaft, Industrie, Steuer, Einkommen, Schulden, Versicherung, Vermögen, Gewinn, Nachfrage, Kredit, Arbeitslosigkeit
+- environment: Umwelt, Klima, Energie, Verschmutzung, Abfall, Treibhauseffekt, Erde, Ressource, Pflanze, Katastrophe, Überschwemmung
+### Batch C (8 decks)
+
+- health: Gesundheit, Krankheit, Verletzung, Operation, Behandlung, Notfall, Krankenwagen, Ernährung, Vitamin, Übergewicht, Stress
+- body: Gelenk, Lunge, Nerv, Haut, Knochen, Muskel, Gehirn, Blut, Organ, Wirbelsäule, Atmung
+- travel: Reiseziel, Reisebüro, Zoll, Grenze, Visum, Ausland, Unterkunft, Jugendherberge, Mietwagen, Pauschalreise, Kreuzfahrt
+- public-transport: Verkehrsmittel, Umleitung, Streik, Monatskarte, Fahrgast, Linie, Rolltreppe, Fahrkartenautomat, Kontrolle, Sperrung, Fußgängerzone
+- home-life: Nebenkosten, Kaution, Mietvertrag, Hausmeister, Mieter, Umzug, Nachbarschaft, Renovierung, Heizung, Dach, Gegend
+- city: Innenstadt, Vorort, Einwohner, Stadtplan, Denkmal, Hochhaus, Bürgersteig, Gebäude, Kreisverkehr, Bezirk, Stadtteil
+- appliances: Staubsauger, Geschirrspüler, Mikrowelle, Steckdose, Kabel, Batterie, Glühbirne, Reparatur, Werkzeug, Hammer, Leiter
+- shopping: Preisnachlass, Umtausch, Garantie, Kundendienst, Verpackung, Sonderangebot, Kassenbon, Ware, Einkaufszentrum, Schaufenster, Bestellung
+### Batch D (9 decks)
+
+- emotions: Gefühl, Sorge, Hoffnung, Erleichterung, Vertrauen, Mut, Stimmung, Wut, Ärger, Langeweile, Heimweh
+- personality: selbstständig, geduldig, ungeduldig, neugierig, schüchtern, mutig, eifersüchtig, großzügig, sparsam, offen, vorsichtig
+- relationships: Beziehung, Ehe, Scheidung, Familienmitglied, Partner, Streit, Freundschaft, Verlobung, Trennung, Einladung, Gastgeber
+- opinions: Argument, Vorteil, Nachteil, Grund, Ergebnis, Unterschied, Ähnlichkeit, Vorschlag, Entscheidung, Einfluss, Möglichkeit
+- abstract: Erfolg, Gefahr, Sicherheit, Wahrheit, Lüge, Ziel, Zufall, Mühe, Absicht, Geheimnis, Fortschritt
+- quantity-time: Menge, Anzahl, Hälfte, Prozent, Durchschnitt, Zeitraum, Dauer, Mehrheit, Minderheit, Zukunft, Vergangenheit
+- adjectives: wahrscheinlich, möglich, unmöglich, notwendig, nützlich, ähnlich, verschieden, bekannt, berühmt, bereit, sicher
+- descriptive: breit, eng, tief, steil, weich, hart, scharf, trocken, frisch, rund, glatt
+- participles: begeistert, enttäuscht, erschöpft, beliebt, gelungen, gespannt, entspannt, gestresst, erfahren, angestellt, gebildet
+### Batch E (6 decks)
+
+- leisure: Freizeit, Veranstaltung, Eintrittskarte, Mitglied, Wettbewerb, Ausrüstung, Fitnessstudio, Spaziergang, Radtour, Camping, Ehrenamt
+- arts: Literatur, Künstler, Schauspieler, Bühne, Autor, Orchester, Oper, Publikum, Vorstellung, Kunstwerk, Sänger
+- cooking: Zutat, Portion, Gewürz, Soße, Nudel, Zwiebel, Knoblauch, braten, backen, schneiden, würzen
+- geography: Landschaft, Hauptstadt, Kontinent, Krieg, Frieden, Jahrhundert, Mauer, Gebiet, Küste, Gebirge, Bevölkerung
+- science: Wissenschaft, Forschung, Experiment, Erfindung, Technik, Maschine, Strom, Weltraum, Entdeckung, Kenntnisse, Beweis
+- weather: Temperatur, Hitze, Kälte, Nebel, Sturm, Blitz, Donner, Frost, Glatteis, Hochwasser, Vorhersage
+
 ## Cycles (one commit each, suite green at every commit)
 
 Files are under `content/` unless noted. Content cycles are guards, not red tests: the validator and seed tests can already fail.
@@ -72,3 +136,5 @@ Files are under `content/` unless noted. Content cycles are guards, not red test
 None change in meaning. `seed.test.ts` `DETERMINER_ITEMS` B1 count is bumped in each commit that adds determiner items (relative points, genitive-articles, and any other point with such an item). The other seed tests already loop over `LEVELS` and need no edit. No test pins B1 German text or counts.
 
 ## Deviations
+
+- Cycle 0: the lists name lemmas only (as plan 21 did); glosses are written and checked for in-deck uniqueness in each deck commit, not listed here. Kosten and Wissen replaced (homographs of A1 verbs); the second review changed about 35 words (see Word lists).
