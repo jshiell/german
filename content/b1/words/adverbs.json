@@ -8,8 +8,8 @@
 			"pos": "adverb",
 			"gloss": "actually / really",
 			"example": {
-				"de": "Eigentlich wollte ich heute früh ins Bett gehen.",
-				"en": "Actually, I wanted to go to bed early today."
+				"de": "Eigentlich wollte ich heute zu Hause bleiben.",
+				"en": "Actually, I wanted to stay at home today."
 			},
 			"reviewed": false
 		},
@@ -72,10 +72,10 @@
 			"id": "jedenfalls",
 			"lemma": "jedenfalls",
 			"pos": "adverb",
-			"gloss": "in any case",
+			"gloss": "at any rate / in any case",
 			"example": {
-				"de": "Ich komme jedenfalls pünktlich.",
-				"en": "I will be on time in any case."
+				"de": "Ich weiß nicht, wo er ist. Im Büro ist er jedenfalls nicht.",
+				"en": "I do not know where he is. He is not in the office, at any rate."
 			},
 			"reviewed": false
 		},

@@ -75,8 +75,8 @@
 			"plural": "Sonderangebote",
 			"gloss": "special offer",
 			"example": {
-				"de": "Die Jacke ist ein Sonderangebot.",
-				"en": "The jacket is a special offer."
+				"de": "Die Jacke ist im Sonderangebot.",
+				"en": "The jacket is on special offer."
 			},
 			"reviewed": false
 		},
@@ -128,8 +128,8 @@
 			"plural": "Schaufenster",
 			"gloss": "shop window",
 			"example": {
-				"de": "Im Schaufenster liegt ein schönes Kleid.",
-				"en": "There is a beautiful dress in the shop window."
+				"de": "Im Schaufenster hängt ein schönes Kleid.",
+				"en": "A beautiful dress is hanging in the shop window."
 			},
 			"reviewed": false
 		},

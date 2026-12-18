@@ -76,8 +76,8 @@
 			"plural": "Fächer",
 			"gloss": "subject",
 			"example": {
-				"de": "Mein Lieblingsfach ist Geschichte, aber Mathe ist ein schwieriges Fach.",
-				"en": "My favourite subject is history, but maths is a difficult subject."
+				"de": "Mathe ist für mich ein schwieriges Fach.",
+				"en": "Maths is a difficult subject for me."
 			},
 			"reviewed": false
 		},
