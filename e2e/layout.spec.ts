@@ -160,6 +160,21 @@ test.describe('controls at 375px', () => {
 	});
 });
 
+test('the stored level is bold and underlined in the home list', async ({ page }) => {
+	await page.goto('/settings');
+	await page.getByRole('group', { name: 'Level' }).getByRole('radio', { name: 'A2' }).check();
+	await expect(page.getByText('Level saved')).toBeVisible();
+	await page.goto('/');
+	await expect(page.getByTestId('dashboard')).toBeVisible();
+
+	const current = page.locator('.levels li', { hasText: 'A2' });
+	const other = page.locator('.levels li', { hasText: 'A1' });
+	await expect(current).toHaveCSS('font-weight', '700');
+	await expect(current).toHaveCSS('text-decoration-line', 'underline');
+	await expect(other).toHaveCSS('font-weight', '400');
+	await expect(other).toHaveCSS('text-decoration-line', 'none');
+});
+
 test.describe('home links at 375px', () => {
 	test.use({ viewport: { width: 375, height: 800 } });
 
