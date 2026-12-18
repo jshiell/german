@@ -1,0 +1,127 @@
+{
+	"level": "B1",
+	"topic": "verbs-prepositions",
+	"words": [
+		{
+			"id": "warten-auf",
+			"lemma": "warten auf",
+			"pos": "verb",
+			"gloss": "to wait for",
+			"example": {
+				"de": "Ich warte auf den Bus.",
+				"en": "I am waiting for the bus."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sich-gewoehnen-an",
+			"lemma": "sich gewöhnen an",
+			"pos": "verb",
+			"gloss": "to get used to",
+			"example": {
+				"de": "Ich gewöhne mich langsam an das Wetter.",
+				"en": "I am slowly getting used to the weather."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sich-aergern-ueber",
+			"lemma": "sich ärgern über",
+			"pos": "verb",
+			"gloss": "to be annoyed about",
+			"example": {
+				"de": "Er ärgert sich über den Lärm.",
+				"en": "He is annoyed about the noise."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sich-kuemmern-um",
+			"lemma": "sich kümmern um",
+			"pos": "verb",
+			"gloss": "to take care of",
+			"example": {
+				"de": "Sie kümmert sich um ihre Großmutter.",
+				"en": "She takes care of her grandmother."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "denken-an",
+			"lemma": "denken an",
+			"pos": "verb",
+			"gloss": "to think of",
+			"example": {
+				"de": "Ich denke oft an unseren Urlaub.",
+				"en": "I often think of our holiday."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "teilnehmen-an",
+			"lemma": "teilnehmen an",
+			"pos": "verb",
+			"gloss": "to take part in",
+			"example": {
+				"de": "Wir nehmen an dem Kurs teil.",
+				"en": "We are taking part in the course."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "traeumen-von",
+			"lemma": "träumen von",
+			"pos": "verb",
+			"gloss": "to dream of",
+			"example": {
+				"de": "Sie träumt von einem eigenen Haus.",
+				"en": "She dreams of a house of her own."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "hoffen-auf",
+			"lemma": "hoffen auf",
+			"pos": "verb",
+			"gloss": "to hope for",
+			"example": {
+				"de": "Wir hoffen auf besseres Wetter.",
+				"en": "We are hoping for better weather."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "bestehen-aus",
+			"lemma": "bestehen aus",
+			"pos": "verb",
+			"gloss": "to consist of",
+			"example": {
+				"de": "Das Frühstück besteht aus Brot und Käse.",
+				"en": "The breakfast consists of bread and cheese."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sich-verlieben-in",
+			"lemma": "sich verlieben in",
+			"pos": "verb",
+			"gloss": "to fall in love with",
+			"example": {
+				"de": "Er hat sich in sie verliebt.",
+				"en": "He fell in love with her."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "achten-auf",
+			"lemma": "achten auf",
+			"pos": "verb",
+			"gloss": "to pay attention to",
+			"example": {
+				"de": "Bitte achte auf die Uhrzeit.",
+				"en": "Please keep an eye on the time."
+			},
+			"reviewed": false
+		}
+	]
+}
