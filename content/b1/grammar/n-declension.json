@@ -2,7 +2,7 @@
 	"id": "n-declension",
 	"level": "B1",
 	"title": "Weak masculine nouns",
-	"explanation": "A group of masculine nouns ends in -n or -en in every case except the nominative singular: der Junge, den Jungen, dem Jungen, des Jungen. Others are der Student, der Kollege, der Mensch, der Herr (Herrn).\n\nThe plural is the same form: die Jungen. The noun carries the case ending, so the article rules do not change.",
+	"explanation": "A group of masculine nouns ends in -n or -en in every case except the nominative singular: der Junge, den Jungen, dem Jungen, des Jungen. Others are der Student, der Kollege, der Mensch, der Herr (Herrn).\n\nThe plural usually has the same form: die Jungen. Herr is different: den Herrn, but plural die Herren. The noun carries the case ending, so the article rules do not change.",
 	"reviewed": false,
 	"items": [
 		{
@@ -25,7 +25,7 @@
 			"id": "n-declension-mensch",
 			"type": "typed",
 			"sentence": "Das Wohl des ___ steht im Mittelpunkt. (der Mensch)",
-			"translation": "The welfare of the person is the focus.",
+			"translation": "Human welfare is the main concern.",
 			"accepted": ["Menschen"],
 			"reviewed": false
 		},
