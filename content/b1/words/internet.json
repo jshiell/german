@@ -141,6 +141,18 @@
 				"en": "The connection is unfortunately very poor."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "daten",
+			"lemma": "Daten",
+			"pos": "other",
+			"article": "die",
+			"gloss": "data (information)",
+			"example": {
+				"de": "Die Daten sind auf dem Server gespeichert.",
+				"en": "The data is stored on the server."
+			},
+			"reviewed": false
 		}
 	]
 }
