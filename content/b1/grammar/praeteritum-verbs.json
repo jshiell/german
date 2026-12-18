@@ -2,7 +2,7 @@
 	"id": "praeteritum-verbs",
 	"level": "B1",
 	"title": "Simple past of full verbs",
-	"explanation": "The simple past (Präteritum) is common in writing and stories. Regular verbs add -te: arbeiten, arbeitete. Irregular verbs change the stem: fahren, fuhr; schreiben, schrieb. Wir and sie add -(e)n: wir fuhren.\n\nIn speech the Perfekt is usual. A2 covered sein and haben; this point covers other verbs.",
+	"explanation": "The simple past (Präteritum) is common in writing and stories. Regular verbs add -te: arbeiten, arbeitete. Irregular verbs change the stem: fahren, fuhr; schreiben, schrieb. Wir and sie add -(e)n: wir lachten.\n\nIch and er have the same form, and irregular verbs add no ending there: ich blieb, er blieb. Some verbs change the stem and add -te: denken, dachte; bringen, brachte.\n\nIn speech the Perfekt is usual.",
 	"reviewed": false,
 	"items": [
 		{
@@ -16,8 +16,8 @@
 		{
 			"id": "praeteritum-verbs-fuhren",
 			"type": "typed",
-			"sentence": "Wir ___ am Wochenende nach Hamburg. (fahren)",
-			"translation": "We drove to Hamburg at the weekend.",
+			"sentence": "Letztes Wochenende ___ wir nach Hamburg. (fahren)",
+			"translation": "Last weekend we drove to Hamburg.",
 			"accepted": ["fuhren"],
 			"reviewed": false
 		},
@@ -33,18 +33,18 @@
 		{
 			"id": "praeteritum-verbs-parkte",
 			"type": "choice",
-			"sentence": "Sie ___ das Auto vor dem Haus.",
-			"translation": "She parked the car in front of the house.",
+			"sentence": "Gestern ___ er das Auto vor dem Haus. (parken)",
+			"translation": "Yesterday he parked the car in front of the house.",
 			"accepted": ["parkte"],
 			"distractors": ["parkt", "parkten", "geparkt"],
 			"reviewed": false
 		},
 		{
-			"id": "praeteritum-verbs-spielte",
+			"id": "praeteritum-verbs-kam",
 			"type": "typed",
-			"sentence": "Als ich jung war, ___ ich viel Fußball. (spielen)",
-			"translation": "When I was young, I played a lot of football.",
-			"accepted": ["spielte"],
+			"sentence": "Er ___ gestern sehr spät nach Hause. (kommen)",
+			"translation": "He came home very late yesterday.",
+			"accepted": ["kam"],
 			"reviewed": false
 		}
 	]
