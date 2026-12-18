@@ -164,7 +164,8 @@
 				"geography",
 				"science",
 				"weather"
-			]
+			],
+			"points": ["konjunktiv2-unreal"]
 		}
 	}
 }

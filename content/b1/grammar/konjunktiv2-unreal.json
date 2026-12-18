@@ -1,0 +1,52 @@
+{
+	"id": "konjunktiv2-unreal",
+	"level": "B1",
+	"title": "Unreal wishes and conditions (Konjunktiv II)",
+	"explanation": "Konjunktiv II says what is not true now: Wenn ich Zeit hätte, würde ich reisen. Use wäre and hätte as they are. For most other verbs use würde + infinitive at the end.\n\nThe same forms express wishes: Wenn ich nur mehr Geld hätte! Both clauses can use the form: Wenn ich reich wäre, würde ich ein Haus kaufen.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "konjunktiv2-unreal-wenn-haette",
+			"type": "choice",
+			"sentence": "Wenn ich mehr Zeit ___, würde ich öfter reisen.",
+			"translation": "If I had more time, I would travel more often.",
+			"accepted": ["hätte"],
+			"distractors": ["habe", "hatte", "haben"],
+			"reviewed": false
+		},
+		{
+			"id": "konjunktiv2-unreal-wenn-waere",
+			"type": "typed",
+			"sentence": "Wenn ich reich ___, würde ich ein Haus kaufen. (sein)",
+			"translation": "If I were rich, I would buy a house.",
+			"accepted": ["wäre"],
+			"reviewed": false
+		},
+		{
+			"id": "konjunktiv2-unreal-wuerde-kaufen",
+			"type": "typed",
+			"sentence": "Wenn ich Geld hätte, ___ ich ein Auto kaufen. (werden, unreal)",
+			"translation": "If I had money, I would buy a car.",
+			"accepted": ["würde"],
+			"reviewed": false
+		},
+		{
+			"id": "konjunktiv2-unreal-wunsch-waere",
+			"type": "choice",
+			"sentence": "Wenn es doch nur schon Sommer ___!",
+			"translation": "If only it were summer already!",
+			"accepted": ["wäre"],
+			"distractors": ["ist", "war", "sein"],
+			"reviewed": false
+		},
+		{
+			"id": "konjunktiv2-unreal-wuerde-fahren",
+			"type": "choice",
+			"sentence": "Wenn das Wetter besser wäre, ___ wir ans Meer fahren.",
+			"translation": "If the weather were better, we would drive to the sea.",
+			"accepted": ["würden"],
+			"distractors": ["würdet", "werden", "wurden"],
+			"reviewed": false
+		}
+	]
+}
