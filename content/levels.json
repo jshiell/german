@@ -126,7 +126,14 @@
 			]
 		},
 		"B1": {
-			"decks": ["linking", "adverbs", "verbs-prepositions", "verbs", "strong-verbs"]
+			"decks": [
+				"linking",
+				"adverbs",
+				"verbs-prepositions",
+				"verbs",
+				"strong-verbs",
+				"separable-verbs"
+			]
 		}
 	}
 }

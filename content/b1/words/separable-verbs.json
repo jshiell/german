@@ -1,0 +1,127 @@
+{
+	"level": "B1",
+	"topic": "separable-verbs",
+	"words": [
+		{
+			"id": "abschliessen",
+			"lemma": "abschließen",
+			"pos": "verb",
+			"gloss": "to lock / to complete",
+			"example": {
+				"de": "Er schließt die Tür immer ab.",
+				"en": "He always locks the door."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "durchfuehren",
+			"lemma": "durchführen",
+			"pos": "verb",
+			"gloss": "to carry out",
+			"example": {
+				"de": "Die Firma führt eine Umfrage durch.",
+				"en": "The company is carrying out a survey."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "festlegen",
+			"lemma": "festlegen",
+			"pos": "verb",
+			"gloss": "to fix / to determine",
+			"example": {
+				"de": "Wir müssen einen Termin festlegen.",
+				"en": "We have to fix a date."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "aufgeben",
+			"lemma": "aufgeben",
+			"pos": "verb",
+			"gloss": "to give up",
+			"example": {
+				"de": "Gib nicht so schnell auf!",
+				"en": "Do not give up so quickly!"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "vorhaben",
+			"lemma": "vorhaben",
+			"pos": "verb",
+			"gloss": "to plan / to intend",
+			"example": {
+				"de": "Was hast du am Wochenende vor?",
+				"en": "What are you planning for the weekend?"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "stattfinden",
+			"lemma": "stattfinden",
+			"pos": "verb",
+			"gloss": "to take place",
+			"example": {
+				"de": "Das Konzert findet im Park statt.",
+				"en": "The concert takes place in the park."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ausgeben",
+			"lemma": "ausgeben",
+			"pos": "verb",
+			"gloss": "to spend (money)",
+			"example": {
+				"de": "Sie gibt viel Geld für Kleidung aus.",
+				"en": "She spends a lot of money on clothes."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ausfuellen",
+			"lemma": "ausfüllen",
+			"pos": "verb",
+			"gloss": "to fill in (a form)",
+			"example": {
+				"de": "Bitte füllen Sie das Formular aus.",
+				"en": "Please fill in the form."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zurueckgeben",
+			"lemma": "zurückgeben",
+			"pos": "verb",
+			"gloss": "to give back",
+			"example": {
+				"de": "Ich muss das Buch morgen zurückgeben.",
+				"en": "I have to give the book back tomorrow."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "auspacken",
+			"lemma": "auspacken",
+			"pos": "verb",
+			"gloss": "to unpack",
+			"example": {
+				"de": "Wir packen die Koffer im Hotel aus.",
+				"en": "We unpack the suitcases at the hotel."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "nachdenken",
+			"lemma": "nachdenken",
+			"pos": "verb",
+			"gloss": "to think about / to reflect",
+			"example": {
+				"de": "Ich muss noch darüber nachdenken.",
+				"en": "I still have to think about it."
+			},
+			"reviewed": false
+		}
+	]
+}
