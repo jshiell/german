@@ -1,0 +1,52 @@
+{
+	"id": "time-clauses",
+	"level": "B1",
+	"title": "Time clauses with seit, bis, während, sobald",
+	"explanation": "Seit(dem) (since), bis (until), während (while) and sobald (as soon as) can open a clause, with the verb last: Bis der Film beginnt, essen wir. Sobald es regnet, gehen wir heim.\n\nFor something that still goes on, use the present: Seitdem sie Pilotin ist, reist sie viel (she has been a pilot since...). Seit, bis and während are also prepositions, without a verb of their own.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "time-clauses-bis",
+			"type": "choice",
+			"sentence": "Ich warte hier, ___ du zurückkommst. (until)",
+			"translation": "I am waiting here until you come back.",
+			"accepted": ["bis"],
+			"distractors": ["sobald", "während", "seit"],
+			"reviewed": false
+		},
+		{
+			"id": "time-clauses-waehrend",
+			"type": "choice",
+			"sentence": "___ der Film läuft, essen wir Popcorn. (while)",
+			"translation": "While the film is on, we eat popcorn.",
+			"accepted": ["Während"],
+			"distractors": ["Bis", "Sobald", "Seit"],
+			"reviewed": false
+		},
+		{
+			"id": "time-clauses-sobald",
+			"type": "choice",
+			"sentence": "Ruf mich an, ___ du angekommen bist. (as soon as)",
+			"translation": "Call me as soon as you have arrived.",
+			"accepted": ["sobald"],
+			"distractors": ["bis", "während", "seit"],
+			"reviewed": false
+		},
+		{
+			"id": "time-clauses-seit",
+			"type": "typed",
+			"sentence": "Seit er hier ___, kennt er viele Leute. (wohnen)",
+			"translation": "Since he has lived here, he knows many people.",
+			"accepted": ["wohnt"],
+			"reviewed": false
+		},
+		{
+			"id": "time-clauses-ankommen",
+			"type": "typed",
+			"sentence": "Bis der Zug ___, trinken wir einen Kaffee. (ankommen)",
+			"translation": "Until the train arrives, we have a coffee.",
+			"accepted": ["ankommt"],
+			"reviewed": false
+		}
+	]
+}
