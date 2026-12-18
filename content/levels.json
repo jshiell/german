@@ -126,7 +126,7 @@
 			]
 		},
 		"B1": {
-			"decks": ["linking", "adverbs", "verbs-prepositions", "verbs"]
+			"decks": ["linking", "adverbs", "verbs-prepositions", "verbs", "strong-verbs"]
 		}
 	}
 }

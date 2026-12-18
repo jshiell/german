@@ -1,0 +1,127 @@
+{
+	"level": "B1",
+	"topic": "strong-verbs",
+	"words": [
+		{
+			"id": "beginnen",
+			"lemma": "beginnen",
+			"pos": "verb",
+			"gloss": "to begin (beginnt, begann)",
+			"example": {
+				"de": "Der Film beginnt um acht Uhr.",
+				"en": "The film begins at eight o'clock."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "beschreiben",
+			"lemma": "beschreiben",
+			"pos": "verb",
+			"gloss": "to describe (beschrieb)",
+			"example": {
+				"de": "Kannst du den Mann beschreiben?",
+				"en": "Can you describe the man?"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "vergleichen",
+			"lemma": "vergleichen",
+			"pos": "verb",
+			"gloss": "to compare (verglich)",
+			"example": {
+				"de": "Man sollte die Preise vergleichen.",
+				"en": "You should compare the prices."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verbinden",
+			"lemma": "verbinden",
+			"pos": "verb",
+			"gloss": "to connect / to link (verband)",
+			"example": {
+				"de": "Die Brücke verbindet beide Ufer.",
+				"en": "The bridge connects both banks."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "erfinden",
+			"lemma": "erfinden",
+			"pos": "verb",
+			"gloss": "to invent (erfand)",
+			"example": {
+				"de": "Wer hat das Telefon erfunden?",
+				"en": "Who invented the telephone?"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ziehen",
+			"lemma": "ziehen",
+			"pos": "verb",
+			"gloss": "to pull (zog)",
+			"example": {
+				"de": "Bitte ziehen Sie die Tür.",
+				"en": "Please pull the door."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "schliessen",
+			"lemma": "schließen",
+			"pos": "verb",
+			"gloss": "to close / to shut (schloss)",
+			"example": {
+				"de": "Das Geschäft schließt um sechs Uhr.",
+				"en": "The shop closes at six o'clock."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "entstehen",
+			"lemma": "entstehen",
+			"pos": "verb",
+			"gloss": "to come into being (entstand)",
+			"example": {
+				"de": "Hier entsteht ein neues Wohnviertel.",
+				"en": "A new residential district is being built here."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "anbieten",
+			"lemma": "anbieten",
+			"pos": "verb",
+			"gloss": "to offer (bot an)",
+			"example": {
+				"de": "Darf ich Ihnen einen Kaffee anbieten?",
+				"en": "May I offer you a coffee?"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "halten",
+			"lemma": "halten",
+			"pos": "verb",
+			"gloss": "to hold / to stop (hielt)",
+			"example": {
+				"de": "Der Zug hält nur in großen Städten.",
+				"en": "The train only stops in big cities."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "steigen",
+			"lemma": "steigen",
+			"pos": "verb",
+			"gloss": "to rise / to climb (stieg)",
+			"example": {
+				"de": "Die Preise steigen jedes Jahr.",
+				"en": "Prices rise every year."
+			},
+			"reviewed": false
+		}
+	]
+}
