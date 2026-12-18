@@ -4,7 +4,7 @@
 	import content from 'virtual:content';
 	import { deckSlug } from '#lib/flashcards/decks.ts';
 	import { plural } from '#lib/plural.ts';
-	import { LEVELS } from '#lib/levels.ts';
+	import { LEVELS, type Level } from '#lib/levels.ts';
 	import { getProgressStore } from '#lib/progress/browser.ts';
 	import { extraToday } from '#lib/scheduling/allowance.ts';
 	import { studyCounts, type StudyCounts } from '#lib/stats/due.ts';
@@ -21,6 +21,7 @@
 	let streak = $state(0);
 	let summary = $state<Summary | null>(null);
 	let storeError = $state<string | null>(null);
+	let storedLevel = $state<Level | null>(null);
 
 	onMount(async () => {
 		try {
@@ -31,6 +32,7 @@
 				store.listReviewLog(),
 				store.getAllowance()
 			]);
+			storedLevel = level;
 			const now = systemClock.now();
 			streak = currentStreak(log, now);
 			if (level !== null) {
@@ -63,7 +65,7 @@
 
 <ul class="levels" role="list">
 	{#each LEVELS as level (level)}
-		<li>{level}</li>
+		<li aria-current={level === storedLevel ? 'true' : undefined}>{level}</li>
 	{/each}
 </ul>
 

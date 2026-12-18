@@ -39,6 +39,27 @@ test('home page shows the title and the four levels', async ({ page }) => {
 	await expect(page.getByRole('listitem')).toHaveText(['A1', 'A2', 'B1', 'B2']);
 });
 
+test.describe('the level list', () => {
+	test('marks only the stored level', async ({ page }) => {
+		await chooseLevel(page, 'A2');
+		await page.goto('/');
+		await expect(page.getByTestId('dashboard')).toBeVisible();
+
+		const items = page.getByRole('listitem');
+		await expect(items.filter({ hasText: 'A2' })).toHaveAttribute('aria-current', 'true');
+		for (const other of ['A1', 'B1', 'B2']) {
+			await expect(items.filter({ hasText: other })).not.toHaveAttribute('aria-current');
+		}
+	});
+
+	test('marks nothing when no level is stored', async ({ page }) => {
+		await page.goto('/');
+		await expect(page.getByTestId('dashboard')).toBeVisible();
+
+		await expect(page.locator('.levels [aria-current]')).toHaveCount(0);
+	});
+});
+
 const DAY = 24 * 60 * 60 * 1000;
 
 async function reviewHaben(page: Page) {
