@@ -1,0 +1,150 @@
+{
+	"level": "B1",
+	"topic": "relationships",
+	"words": [
+		{
+			"id": "beziehung",
+			"lemma": "Beziehung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Beziehungen",
+			"gloss": "relationship",
+			"example": {
+				"de": "Sie haben eine gute Beziehung zueinander.",
+				"en": "They have a good relationship with each other."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ehe",
+			"lemma": "Ehe",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Ehen",
+			"gloss": "marriage",
+			"example": {
+				"de": "Ihre Ehe hält schon dreißig Jahre.",
+				"en": "Their marriage has lasted thirty years."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "scheidung",
+			"lemma": "Scheidung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Scheidungen",
+			"gloss": "divorce",
+			"example": {
+				"de": "Die Scheidung war für alle schwer.",
+				"en": "The divorce was hard for everyone."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "familienmitglied",
+			"lemma": "Familienmitglied",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Familienmitglieder",
+			"gloss": "family member",
+			"example": {
+				"de": "Alle Familienmitglieder kommen zur Feier.",
+				"en": "All the family members are coming to the celebration."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "partner",
+			"lemma": "Partner",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Partner",
+			"gloss": "partner",
+			"alternatives": ["die Partnerin"],
+			"example": {
+				"de": "Mein Partner arbeitet im Ausland.",
+				"en": "My partner works abroad."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "streit",
+			"lemma": "Streit",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "argument",
+			"example": {
+				"de": "Der Streit begann wegen einer Kleinigkeit.",
+				"en": "The argument began over a trifle."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "freundschaft",
+			"lemma": "Freundschaft",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Freundschaften",
+			"gloss": "friendship",
+			"example": {
+				"de": "Unsere Freundschaft ist sehr alt.",
+				"en": "Our friendship is very old."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verlobung",
+			"lemma": "Verlobung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Verlobungen",
+			"gloss": "engagement",
+			"example": {
+				"de": "Wir feiern morgen ihre Verlobung.",
+				"en": "Tomorrow we are celebrating their engagement."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "trennung",
+			"lemma": "Trennung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Trennungen",
+			"gloss": "separation",
+			"example": {
+				"de": "Die Trennung fiel ihr schwer.",
+				"en": "The separation was hard for her."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "einladung",
+			"lemma": "Einladung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Einladungen",
+			"gloss": "invitation",
+			"example": {
+				"de": "Vielen Dank für die Einladung!",
+				"en": "Thank you very much for the invitation!"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gastgeber",
+			"lemma": "Gastgeber",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Gastgeber",
+			"gloss": "host",
+			"alternatives": ["die Gastgeberin"],
+			"example": {
+				"de": "Der Gastgeber begrüßt alle Gäste.",
+				"en": "The host welcomes all the guests."
+			},
+			"reviewed": false
+		}
+	]
+}
