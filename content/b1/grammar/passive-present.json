@@ -2,7 +2,7 @@
 	"id": "passive-present",
 	"level": "B1",
 	"title": "Present passive",
-	"explanation": "The passive puts the action first and the doer in the background. Use werden + past participle at the end: Das Auto wird gewaschen. Die Briefe werden geschickt. Werden agrees with the subject.\n\nName the doer with von + dative if needed: Das Essen wird von meinem Vater gekocht. Hier wird Deutsch gesprochen means German is spoken here.",
+	"explanation": "The passive puts the action first and the doer in the background. Use werden + past participle at the end: Das Haus wird gebaut. Die Briefe werden geschickt. Werden agrees with the subject.\n\nName the doer with von + dative if needed: Der Kuchen wird von meiner Mutter gebacken. Dort wird viel gelacht means people laugh a lot there.",
 	"reviewed": false,
 	"items": [
 		{
@@ -11,7 +11,7 @@
 			"sentence": "Das Auto ___ jeden Tag gewaschen.",
 			"translation": "The car is washed every day.",
 			"accepted": ["wird"],
-			"distractors": ["werden", "wurde", "ist"],
+			"distractors": ["werden", "wirst", "ist"],
 			"reviewed": false
 		},
 		{
@@ -25,7 +25,7 @@
 		{
 			"id": "passive-present-hier",
 			"type": "typed",
-			"sentence": "Hier ___ Deutsch gesprochen. (werden)",
+			"sentence": "Hier ___ Deutsch gesprochen. (werden, present)",
 			"translation": "German is spoken here.",
 			"accepted": ["wird"],
 			"reviewed": false
@@ -45,7 +45,7 @@
 			"sentence": "Die Fenster ___ jeden Samstag geputzt.",
 			"translation": "The windows are cleaned every Saturday.",
 			"accepted": ["werden"],
-			"distractors": ["wird", "wurden", "sind"],
+			"distractors": ["wird", "werdet", "sind"],
 			"reviewed": false
 		}
 	]
