@@ -1,0 +1,146 @@
+{
+	"level": "B1",
+	"topic": "internet",
+	"words": [
+		{
+			"id": "webseite",
+			"lemma": "Webseite",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Webseiten",
+			"gloss": "web page",
+			"alternatives": ["die Website"],
+			"example": {
+				"de": "Die Webseite lädt sehr langsam.",
+				"en": "The web page loads very slowly."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "app",
+			"lemma": "App",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Apps",
+			"gloss": "app",
+			"example": {
+				"de": "Ich nutze eine App für den Fahrplan.",
+				"en": "I use an app for the timetable."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "nutzer",
+			"lemma": "Nutzer",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Nutzer",
+			"gloss": "user",
+			"alternatives": ["die Nutzerin"],
+			"example": {
+				"de": "Die Nutzer können ihr Passwort ändern.",
+				"en": "The users can change their password."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "netzwerk",
+			"lemma": "Netzwerk",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Netzwerke",
+			"gloss": "network",
+			"example": {
+				"de": "Das Netzwerk ist heute gestört.",
+				"en": "The network is down today."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "herunterladen",
+			"lemma": "herunterladen",
+			"pos": "verb",
+			"gloss": "to download",
+			"example": {
+				"de": "Ich lade das Programm herunter.",
+				"en": "I am downloading the program."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "speichern",
+			"lemma": "speichern",
+			"pos": "verb",
+			"gloss": "to save (data)",
+			"example": {
+				"de": "Vergiss nicht, die Datei zu speichern.",
+				"en": "Do not forget to save the file."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "suchmaschine",
+			"lemma": "Suchmaschine",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Suchmaschinen",
+			"gloss": "search engine",
+			"example": {
+				"de": "Er benutzt eine andere Suchmaschine.",
+				"en": "He uses a different search engine."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "anmeldung",
+			"lemma": "Anmeldung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Anmeldungen",
+			"gloss": "login / registration",
+			"example": {
+				"de": "Die Anmeldung dauert nur eine Minute.",
+				"en": "The registration only takes a minute."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "software",
+			"lemma": "Software",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "software",
+			"example": {
+				"de": "Die Software muss aktualisiert werden.",
+				"en": "The software has to be updated."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "akku",
+			"lemma": "Akku",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Akkus",
+			"gloss": "rechargeable battery",
+			"example": {
+				"de": "Der Akku ist schon wieder leer.",
+				"en": "The battery is empty again."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verbindung",
+			"lemma": "Verbindung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Verbindungen",
+			"gloss": "connection",
+			"example": {
+				"de": "Die Verbindung ist leider sehr schlecht.",
+				"en": "The connection is unfortunately very poor."
+			},
+			"reviewed": false
+		}
+	]
+}
