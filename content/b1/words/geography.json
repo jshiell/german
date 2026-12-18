@@ -1,0 +1,148 @@
+{
+	"level": "B1",
+	"topic": "geography",
+	"words": [
+		{
+			"id": "landschaft",
+			"lemma": "Landschaft",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Landschaften",
+			"gloss": "landscape",
+			"example": {
+				"de": "Die Landschaft im Süden ist wunderschön.",
+				"en": "The landscape in the south is beautiful."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "hauptstadt",
+			"lemma": "Hauptstadt",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Hauptstädte",
+			"gloss": "capital city",
+			"example": {
+				"de": "Berlin ist die Hauptstadt von Deutschland.",
+				"en": "Berlin is the capital of Germany."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "kontinent",
+			"lemma": "Kontinent",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Kontinente",
+			"gloss": "continent",
+			"example": {
+				"de": "Afrika ist ein großer Kontinent.",
+				"en": "Africa is a large continent."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "krieg",
+			"lemma": "Krieg",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Kriege",
+			"gloss": "war",
+			"example": {
+				"de": "Der Krieg dauerte vier Jahre.",
+				"en": "The war lasted four years."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "frieden",
+			"lemma": "Frieden",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "peace",
+			"example": {
+				"de": "Alle wünschen sich Frieden.",
+				"en": "Everyone wants peace."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "jahrhundert",
+			"lemma": "Jahrhundert",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Jahrhunderte",
+			"gloss": "century",
+			"example": {
+				"de": "Das Schloss stammt aus dem 18. Jahrhundert.",
+				"en": "The castle dates from the 18th century."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "mauer",
+			"lemma": "Mauer",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Mauern",
+			"gloss": "wall (outdoor)",
+			"example": {
+				"de": "Die Berliner Mauer fiel 1989.",
+				"en": "The Berlin Wall fell in 1989."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gebiet",
+			"lemma": "Gebiet",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Gebiete",
+			"gloss": "territory",
+			"example": {
+				"de": "Dieses Gebiet ist ein Naturschutzgebiet.",
+				"en": "This territory is a nature reserve."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "kueste",
+			"lemma": "Küste",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Küsten",
+			"gloss": "coast",
+			"example": {
+				"de": "Wir fahren im Sommer an die Küste.",
+				"en": "We are going to the coast in summer."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gebirge",
+			"lemma": "Gebirge",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Gebirge",
+			"gloss": "mountain range",
+			"example": {
+				"de": "Das Gebirge ist im Winter verschneit.",
+				"en": "The mountain range is snowy in winter."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "bevoelkerung",
+			"lemma": "Bevölkerung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Bevölkerungen",
+			"gloss": "population",
+			"example": {
+				"de": "Die Bevölkerung wächst jedes Jahr.",
+				"en": "The population grows every year."
+			},
+			"reviewed": false
+		}
+	]
+}
