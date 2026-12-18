@@ -2,13 +2,13 @@
 	"id": "nachdem-bevor",
 	"level": "B1",
 	"title": "Nachdem and bevor",
-	"explanation": "Nachdem (after) and bevor (before) start subordinate clauses with the verb last. After nachdem the earlier action is in the past perfect: Nachdem ich gegessen hatte, ging ich spazieren.\n\nBevor takes the same tense as the main clause: Bevor wir gehen, essen wir noch etwas. Both clauses can be swapped: Ich putze die Zähne, bevor ich ins Bett gehe.",
+	"explanation": "Nachdem (after) and bevor (before) start subordinate clauses with the verb last. After nachdem the earlier action is in the past perfect: Nachdem sie gegessen hatte, ging sie nach Hause. In the present, use the Perfekt: Nachdem er gegessen hat, geht er nach Hause.\n\nBevor takes the same tense as the main clause: Bevor wir gehen, essen wir noch etwas. Both clauses can be swapped: Er liest, bevor er einschläft.",
 	"reviewed": false,
 	"items": [
 		{
 			"id": "nachdem-bevor-nachdem",
 			"type": "choice",
-			"sentence": "___ ich gegessen hatte, ging ich spazieren.",
+			"sentence": "___ ich gegessen hatte, ging ich spazieren. (after)",
 			"translation": "After I had eaten, I went for a walk.",
 			"accepted": ["Nachdem"],
 			"distractors": ["Bevor", "Während", "Obwohl"],
@@ -17,7 +17,7 @@
 		{
 			"id": "nachdem-bevor-bevor",
 			"type": "choice",
-			"sentence": "Ich putze die Zähne, ___ ich ins Bett gehe.",
+			"sentence": "Ich putze mir die Zähne, ___ ich ins Bett gehe. (before)",
 			"translation": "I brush my teeth before I go to bed.",
 			"accepted": ["bevor"],
 			"distractors": ["nachdem", "während", "seit"],
