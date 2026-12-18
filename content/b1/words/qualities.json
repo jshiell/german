@@ -1,0 +1,74 @@
+{
+	"level": "B1",
+	"topic": "qualities",
+	"words": [
+		{
+			"id": "einfach",
+			"lemma": "einfach",
+			"pos": "adjective",
+			"gloss": "simple / plain",
+			"example": {
+				"de": "Das Rezept ist ganz einfach.",
+				"en": "The recipe is really simple."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zuverlaessig",
+			"lemma": "zuverlässig",
+			"pos": "adjective",
+			"gloss": "reliable",
+			"example": {
+				"de": "Mein Bruder ist sehr zuverlässig.",
+				"en": "My brother is very reliable."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gerecht",
+			"lemma": "gerecht",
+			"pos": "adjective",
+			"gloss": "fair",
+			"example": {
+				"de": "Der Lehrer ist streng, aber gerecht.",
+				"en": "The teacher is strict but fair."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "peinlich",
+			"lemma": "peinlich",
+			"pos": "adjective",
+			"gloss": "embarrassing",
+			"example": {
+				"de": "Das ist mir wirklich peinlich.",
+				"en": "I am really embarrassed about that."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "glueck",
+			"lemma": "Glück",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "luck",
+			"example": {
+				"de": "Viel Glück bei der Prüfung!",
+				"en": "Good luck in the exam!"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "liebe",
+			"lemma": "Liebe",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "love",
+			"example": {
+				"de": "Die Liebe zur Musik verbindet uns.",
+				"en": "Our love of music unites us."
+			},
+			"reviewed": false
+		}
+	]
+}
