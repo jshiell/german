@@ -1,0 +1,52 @@
+{
+	"id": "als-wenn",
+	"level": "B1",
+	"title": "Als or wenn",
+	"explanation": "Both mean when. Use als for one event in the past: Als ich ein Kind war, wohnte ich in Köln. Als wir ankamen, regnete es.\n\nUse wenn for anything that repeats, in the past too (every time), and for the present and future: Wenn ich Zeit habe, lese ich. Immer wenn er anrief, war ich müde. The verb goes to the end in both.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "als-wenn-als-einmal",
+			"type": "choice",
+			"sentence": "___ ich gestern nach Hause kam, war niemand da.",
+			"translation": "When I came home yesterday, nobody was there.",
+			"accepted": ["Als"],
+			"distractors": ["Wenn", "Wann", "Ob"],
+			"reviewed": false
+		},
+		{
+			"id": "als-wenn-wenn-immer",
+			"type": "choice",
+			"sentence": "Immer ___ es regnet, bleibe ich zu Hause.",
+			"translation": "Whenever it rains, I stay at home.",
+			"accepted": ["wenn"],
+			"distractors": ["als", "wann", "ob"],
+			"reviewed": false
+		},
+		{
+			"id": "als-wenn-wenn-zukunft",
+			"type": "typed",
+			"sentence": "___ du morgen kommst, bringe ich Kuchen mit. (als or wenn)",
+			"translation": "If/when you come tomorrow, I will bring cake.",
+			"accepted": ["Wenn"],
+			"reviewed": false
+		},
+		{
+			"id": "als-wenn-als-kind",
+			"type": "typed",
+			"sentence": "___ ich klein war, spielte ich oft draußen. (als or wenn)",
+			"translation": "When I was small, I often played outside.",
+			"accepted": ["Als"],
+			"reviewed": false
+		},
+		{
+			"id": "als-wenn-wenn-wiederholt",
+			"type": "choice",
+			"sentence": "Jedes Mal, ___ wir Oma besuchten, gab es Kuchen.",
+			"translation": "Every time we visited Grandma, there was cake.",
+			"accepted": ["wenn"],
+			"distractors": ["als", "wann", "weil"],
+			"reviewed": false
+		}
+	]
+}

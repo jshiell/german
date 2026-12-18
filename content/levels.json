@@ -165,7 +165,13 @@
 				"science",
 				"weather"
 			],
-			"points": ["konjunktiv2-unreal", "konjunktiv2-advice", "obwohl-clauses", "damit-um-zu"]
+			"points": [
+				"konjunktiv2-unreal",
+				"konjunktiv2-advice",
+				"obwohl-clauses",
+				"damit-um-zu",
+				"als-wenn"
+			]
 		}
 	}
 }
