@@ -6,7 +6,7 @@
 			"id": "warten-auf",
 			"lemma": "warten auf",
 			"pos": "verb",
-			"gloss": "to wait for",
+			"gloss": "to wait for (+ acc.)",
 			"example": {
 				"de": "Ich warte auf den Bus.",
 				"en": "I am waiting for the bus."
@@ -17,7 +17,7 @@
 			"id": "sich-gewoehnen-an",
 			"lemma": "sich gewöhnen an",
 			"pos": "verb",
-			"gloss": "to get used to",
+			"gloss": "to get used to (+ acc.)",
 			"example": {
 				"de": "Ich gewöhne mich langsam an das Wetter.",
 				"en": "I am slowly getting used to the weather."
@@ -28,7 +28,7 @@
 			"id": "sich-aergern-ueber",
 			"lemma": "sich ärgern über",
 			"pos": "verb",
-			"gloss": "to be annoyed about",
+			"gloss": "to be annoyed about (+ acc.)",
 			"example": {
 				"de": "Er ärgert sich über den Lärm.",
 				"en": "He is annoyed about the noise."
@@ -39,7 +39,7 @@
 			"id": "sich-kuemmern-um",
 			"lemma": "sich kümmern um",
 			"pos": "verb",
-			"gloss": "to take care of",
+			"gloss": "to take care of (+ acc.)",
 			"example": {
 				"de": "Sie kümmert sich um ihre Großmutter.",
 				"en": "She takes care of her grandmother."
@@ -50,7 +50,7 @@
 			"id": "denken-an",
 			"lemma": "denken an",
 			"pos": "verb",
-			"gloss": "to think of",
+			"gloss": "to think of (+ acc.)",
 			"example": {
 				"de": "Ich denke oft an unseren Urlaub.",
 				"en": "I often think of our holiday."
@@ -61,7 +61,7 @@
 			"id": "teilnehmen-an",
 			"lemma": "teilnehmen an",
 			"pos": "verb",
-			"gloss": "to take part in",
+			"gloss": "to take part in (+ dat.)",
 			"example": {
 				"de": "Wir nehmen am Kurs teil.",
 				"en": "We are taking part in the course."
@@ -72,7 +72,7 @@
 			"id": "traeumen-von",
 			"lemma": "träumen von",
 			"pos": "verb",
-			"gloss": "to dream of",
+			"gloss": "to dream of (+ dat.)",
 			"example": {
 				"de": "Sie träumt von einem eigenen Haus.",
 				"en": "She dreams of a house of her own."
@@ -83,7 +83,7 @@
 			"id": "hoffen-auf",
 			"lemma": "hoffen auf",
 			"pos": "verb",
-			"gloss": "to hope for",
+			"gloss": "to hope for (+ acc.)",
 			"example": {
 				"de": "Wir hoffen auf besseres Wetter.",
 				"en": "We are hoping for better weather."
@@ -94,7 +94,7 @@
 			"id": "bestehen-aus",
 			"lemma": "bestehen aus",
 			"pos": "verb",
-			"gloss": "to consist of",
+			"gloss": "to consist of (+ dat.)",
 			"example": {
 				"de": "Das Frühstück besteht aus Brot und Käse.",
 				"en": "The breakfast consists of bread and cheese."
@@ -105,7 +105,7 @@
 			"id": "sich-verlieben-in",
 			"lemma": "sich verlieben in",
 			"pos": "verb",
-			"gloss": "to fall in love with",
+			"gloss": "to fall in love with (+ acc.)",
 			"example": {
 				"de": "Er hat sich in sie verliebt.",
 				"en": "He fell in love with her."
@@ -116,7 +116,7 @@
 			"id": "achten-auf",
 			"lemma": "achten auf",
 			"pos": "verb",
-			"gloss": "to pay attention to",
+			"gloss": "to pay attention to (+ acc.)",
 			"example": {
 				"de": "Bitte achte auf die Uhrzeit.",
 				"en": "Please keep an eye on the time."

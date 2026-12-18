@@ -120,10 +120,10 @@
 			"lemma": "Hochwasser",
 			"pos": "noun",
 			"article": "das",
-			"gloss": "high water",
+			"gloss": "high water (river in flood)",
 			"example": {
 				"de": "Der Fluss führt Hochwasser.",
-				"en": "The river is at high water."
+				"en": "The river is in flood."
 			},
 			"reviewed": false
 		},

@@ -6,7 +6,7 @@
 			"id": "selbststaendig",
 			"lemma": "selbstständig",
 			"pos": "adjective",
-			"gloss": "independent",
+			"gloss": "independent / self-employed",
 			"alternatives": ["selbständig"],
 			"example": {
 				"de": "Sie ist schon sehr selbstständig.",
@@ -40,7 +40,7 @@
 			"id": "neugierig",
 			"lemma": "neugierig",
 			"pos": "adjective",
-			"gloss": "curious (nosy)",
+			"gloss": "curious / nosy",
 			"example": {
 				"de": "Kinder sind oft neugierig.",
 				"en": "Children are often curious."
