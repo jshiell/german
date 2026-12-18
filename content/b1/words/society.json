@@ -1,0 +1,148 @@
+{
+	"level": "B1",
+	"topic": "society",
+	"words": [
+		{
+			"id": "gesellschaft",
+			"lemma": "Gesellschaft",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Gesellschaften",
+			"gloss": "society",
+			"example": {
+				"de": "Die Gesellschaft verändert sich schnell.",
+				"en": "Society is changing quickly."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gesetz",
+			"lemma": "Gesetz",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Gesetze",
+			"gloss": "a law (statute)",
+			"example": {
+				"de": "Das neue Gesetz tritt im Januar in Kraft.",
+				"en": "The new law comes into force in January."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "regierung",
+			"lemma": "Regierung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Regierungen",
+			"gloss": "government",
+			"example": {
+				"de": "Die Regierung plant neue Steuern.",
+				"en": "The government is planning new taxes."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "wahl",
+			"lemma": "Wahl",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Wahlen",
+			"gloss": "election / choice",
+			"example": {
+				"de": "Die Wahl findet im Herbst statt.",
+				"en": "The election takes place in autumn."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "politik",
+			"lemma": "Politik",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "politics / policy",
+			"example": {
+				"de": "Er interessiert sich für Politik.",
+				"en": "He is interested in politics."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "staat",
+			"lemma": "Staat",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Staaten",
+			"gloss": "state",
+			"example": {
+				"de": "Der Staat zahlt einen Teil der Kosten.",
+				"en": "The state pays part of the costs."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "buerger",
+			"lemma": "Bürger",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Bürger",
+			"gloss": "citizen",
+			"alternatives": ["die Bürgerin"],
+			"example": {
+				"de": "Die Bürger dürfen abstimmen.",
+				"en": "The citizens may vote."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "recht",
+			"lemma": "Recht",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Rechte",
+			"gloss": "right / the law",
+			"example": {
+				"de": "Jeder hat das Recht auf Bildung.",
+				"en": "Everyone has the right to education."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "freiheit",
+			"lemma": "Freiheit",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Freiheiten",
+			"gloss": "freedom",
+			"example": {
+				"de": "Freiheit ist ihm sehr wichtig.",
+				"en": "Freedom is very important to him."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "demonstration",
+			"lemma": "Demonstration",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Demonstrationen",
+			"gloss": "demonstration (protest)",
+			"example": {
+				"de": "Die Demonstration ging durch die ganze Stadt.",
+				"en": "The demonstration went through the whole city."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verantwortung",
+			"lemma": "Verantwortung",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "responsibility",
+			"example": {
+				"de": "Eltern tragen die Verantwortung für ihre Kinder.",
+				"en": "Parents bear the responsibility for their children."
+			},
+			"reviewed": false
+		}
+	]
+}
