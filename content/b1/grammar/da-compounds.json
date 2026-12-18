@@ -1,0 +1,52 @@
+{
+	"id": "da-compounds",
+	"level": "B1",
+	"title": "Da-compounds",
+	"explanation": "To replace preposition + a thing, use da- + the preposition: Ich warte auf den Bus. Ich warte darauf. Before a vowel it becomes dar-: darauf, daran, darüber.\n\nFor a person use the preposition with a pronoun: Ich denke an meinen Bruder. Ich denke an ihn. Da-compounds also introduce dass-clauses: Ich warte darauf, dass er anruft.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "da-compounds-ueber",
+			"type": "choice",
+			"sentence": "Ich ärgere mich über den Lärm. Ich ärgere mich ___.",
+			"translation": "I am annoyed about the noise. I am annoyed about it.",
+			"accepted": ["darüber"],
+			"distractors": ["über ihn", "davon", "dafür"],
+			"reviewed": false
+		},
+		{
+			"id": "da-compounds-warten",
+			"type": "typed",
+			"sentence": "Wir warten auf den Zug. Wir warten ___. (da + preposition)",
+			"translation": "We are waiting for the train. We are waiting for it.",
+			"accepted": ["darauf"],
+			"reviewed": false
+		},
+		{
+			"id": "da-compounds-denken",
+			"type": "typed",
+			"sentence": "Er denkt an die Prüfung. Er denkt ___. (da + preposition)",
+			"translation": "He is thinking about the exam. He is thinking about it.",
+			"accepted": ["daran"],
+			"reviewed": false
+		},
+		{
+			"id": "da-compounds-freuen",
+			"type": "choice",
+			"sentence": "Sie freut sich auf die Reise. Sie freut sich ___.",
+			"translation": "She looks forward to the trip. She looks forward to it.",
+			"accepted": ["darauf"],
+			"distractors": ["daran", "darüber", "davon"],
+			"reviewed": false
+		},
+		{
+			"id": "da-compounds-person",
+			"type": "choice",
+			"sentence": "Denkst du an deinen Bruder? Ja, ich denke oft an ___.",
+			"translation": "Do you think of your brother? Yes, I often think of him.",
+			"accepted": ["ihn"],
+			"distractors": ["daran", "es", "ihm"],
+			"reviewed": false
+		}
+	]
+}
