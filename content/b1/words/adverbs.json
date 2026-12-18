@@ -124,6 +124,52 @@
 				"en": "By the way, it is my birthday tomorrow."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "sogar",
+			"lemma": "sogar",
+			"pos": "adverb",
+			"gloss": "even",
+			"example": {
+				"de": "Sogar mein Opa spielt Computerspiele.",
+				"en": "Even my grandad plays computer games."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "fast",
+			"lemma": "fast",
+			"pos": "adverb",
+			"gloss": "almost",
+			"alternatives": ["beinahe"],
+			"example": {
+				"de": "Ich habe fast alles vergessen.",
+				"en": "I have forgotten almost everything."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "inzwischen",
+			"lemma": "inzwischen",
+			"pos": "adverb",
+			"gloss": "by now / meanwhile",
+			"alternatives": ["mittlerweile"],
+			"example": {
+				"de": "Inzwischen ist es dunkel geworden.",
+				"en": "It has got dark by now."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "jedoch",
+			"lemma": "jedoch",
+			"pos": "adverb",
+			"gloss": "however (formal)",
+			"example": {
+				"de": "Er wollte kommen, er hatte jedoch keine Zeit.",
+				"en": "He wanted to come; however, he had no time."
+			},
+			"reviewed": false
 		}
 	]
 }
