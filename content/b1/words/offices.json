@@ -1,0 +1,135 @@
+{
+	"level": "B1",
+	"topic": "offices",
+	"words": [
+		{
+			"id": "amt",
+			"lemma": "Amt",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Ämter",
+			"gloss": "government office",
+			"example": {
+				"de": "Ich muss morgen zum Amt gehen.",
+				"en": "I have to go to the council office tomorrow."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "behoerde",
+			"lemma": "Behörde",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Behörden",
+			"gloss": "authority",
+			"example": {
+				"de": "Die Behörden antworten in zwei Wochen.",
+				"en": "The authorities will reply in two weeks."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "antrag",
+			"lemma": "Antrag",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Anträge",
+			"gloss": "application (to an authority)",
+			"example": {
+				"de": "Ich habe einen Antrag auf Wohngeld gestellt.",
+				"en": "I have submitted an application for housing benefit."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "unterschrift",
+			"lemma": "Unterschrift",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Unterschriften",
+			"gloss": "signature",
+			"example": {
+				"de": "Hier fehlt noch Ihre Unterschrift.",
+				"en": "Your signature is still missing here."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "frist",
+			"lemma": "Frist",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Fristen",
+			"gloss": "deadline",
+			"example": {
+				"de": "Die Frist läuft am Freitag ab.",
+				"en": "The deadline is on Friday."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gebuehr",
+			"lemma": "Gebühr",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Gebühren",
+			"gloss": "fee",
+			"example": {
+				"de": "Die Gebühr beträgt zehn Euro.",
+				"en": "The fee is ten euros."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "waehlen",
+			"lemma": "wählen",
+			"pos": "verb",
+			"gloss": "to vote / to elect",
+			"example": {
+				"de": "Wir wählen im September ein neues Parlament.",
+				"en": "We elect a new parliament in September."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "partei",
+			"lemma": "Partei",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Parteien",
+			"gloss": "political party",
+			"example": {
+				"de": "Die Partei hat viele junge Mitglieder.",
+				"en": "The party has many young members."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "strafe",
+			"lemma": "Strafe",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Strafen",
+			"gloss": "punishment / penalty",
+			"example": {
+				"de": "Die Strafe für zu schnelles Fahren ist hoch.",
+				"en": "The penalty for driving too fast is high."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "dieb",
+			"lemma": "Dieb",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Diebe",
+			"gloss": "thief",
+			"alternatives": ["die Diebin"],
+			"example": {
+				"de": "Der Dieb ist mit dem Handy weggelaufen.",
+				"en": "The thief ran away with the phone."
+			},
+			"reviewed": false
+		}
+	]
+}
