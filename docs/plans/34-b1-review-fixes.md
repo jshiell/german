@@ -61,3 +61,11 @@
 
 ## Deviations
 
+- Decision 12: `passive-present-gekocht` keeps its `von` agent, a deliberate departure from plan 33 decision 7 (commit f4c2ec2 leaves it unchanged).
+- Decision 20: the strong-verbs guard is stricter than the plan text: no `(` in any gloss of the B1 `strong-verbs` deck (`seed.test.ts`, commit f406e4f).
+- Commit 323ceaa (genitive-prepositions): its first version carried only the `seed.test.ts` pin change (the content edit failed on the multi-line `noun` block), so the B1 determiner test was red. The helper script printed "GATE OK" despite the failing test. I amended it before any later commit, so no red commit remains in history, and the script now stops on a failed test.
+- `da-compounds`: 53762ae put a thing example under the "for a person" paragraph; 11164af corrects it.
+- Cycle 9: the validator accepted every alternative in the section 4 table; none were dropped.
+- Cycle 10: `empfehlen` is unchanged (Decision 18). `spaziergang` and the other rain examples under "Variety and level" were not touched beyond `trotz`.
+- Cycle 11: `npm run verify` passes (440 unit, 238 e2e). `content-report`: A1 and A2 fully reviewed and released; B1 words 0/407, points 20, items 0/100 reviewed, not released.
+
