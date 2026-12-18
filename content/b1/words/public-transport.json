@@ -1,0 +1,149 @@
+{
+	"level": "B1",
+	"topic": "public-transport",
+	"words": [
+		{
+			"id": "verkehrsmittel",
+			"lemma": "Verkehrsmittel",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Verkehrsmittel",
+			"gloss": "means of transport",
+			"example": {
+				"de": "Das Fahrrad ist mein liebstes Verkehrsmittel.",
+				"en": "The bicycle is my favourite means of transport."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "umleitung",
+			"lemma": "Umleitung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Umleitungen",
+			"gloss": "diversion",
+			"example": {
+				"de": "Wegen der Baustelle gibt es eine Umleitung.",
+				"en": "Because of the roadworks there is a diversion."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "streik",
+			"lemma": "Streik",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Streiks",
+			"gloss": "strike",
+			"example": {
+				"de": "Wegen des Streiks fahren keine Züge.",
+				"en": "Because of the strike no trains are running."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "monatskarte",
+			"lemma": "Monatskarte",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Monatskarten",
+			"gloss": "monthly ticket",
+			"example": {
+				"de": "Ich kaufe mir eine Monatskarte.",
+				"en": "I am buying a monthly ticket."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "fahrgast",
+			"lemma": "Fahrgast",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Fahrgäste",
+			"gloss": "passenger (public transport)",
+			"example": {
+				"de": "Die Fahrgäste müssen aussteigen.",
+				"en": "The passengers have to get off."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "linie",
+			"lemma": "Linie",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Linien",
+			"gloss": "line / route",
+			"example": {
+				"de": "Welche Linie fährt zum Bahnhof?",
+				"en": "Which line goes to the station?"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "rolltreppe",
+			"lemma": "Rolltreppe",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Rolltreppen",
+			"gloss": "escalator",
+			"example": {
+				"de": "Die Rolltreppe ist leider kaputt.",
+				"en": "The escalator is unfortunately broken."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "fahrkartenautomat",
+			"lemma": "Fahrkartenautomat",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Fahrkartenautomaten",
+			"gloss": "ticket machine",
+			"example": {
+				"de": "Der Fahrkartenautomat nimmt nur Münzen.",
+				"en": "The ticket machine only takes coins."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "kontrolle",
+			"lemma": "Kontrolle",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Kontrollen",
+			"gloss": "inspection / check",
+			"example": {
+				"de": "Bei der Kontrolle hatte er keinen Fahrschein.",
+				"en": "At the inspection he had no ticket."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sperrung",
+			"lemma": "Sperrung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Sperrungen",
+			"gloss": "closure",
+			"example": {
+				"de": "Die Sperrung der Brücke dauert zwei Wochen.",
+				"en": "The closure of the bridge lasts two weeks."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "fussgaengerzone",
+			"lemma": "Fußgängerzone",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Fußgängerzonen",
+			"gloss": "pedestrian zone",
+			"example": {
+				"de": "In der Fußgängerzone gibt es viele Geschäfte.",
+				"en": "There are many shops in the pedestrian zone."
+			},
+			"reviewed": false
+		}
+	]
+}
