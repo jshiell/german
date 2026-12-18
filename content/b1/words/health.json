@@ -1,0 +1,145 @@
+{
+	"level": "B1",
+	"topic": "health",
+	"words": [
+		{
+			"id": "gesundheit",
+			"lemma": "Gesundheit",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "health",
+			"example": {
+				"de": "Gesundheit ist wichtiger als Geld.",
+				"en": "Health is more important than money."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "krankheit",
+			"lemma": "Krankheit",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Krankheiten",
+			"gloss": "illness",
+			"example": {
+				"de": "Die Krankheit dauerte drei Wochen.",
+				"en": "The illness lasted three weeks."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verletzung",
+			"lemma": "Verletzung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Verletzungen",
+			"gloss": "injury",
+			"example": {
+				"de": "Er hat eine Verletzung am Fuß.",
+				"en": "He has an injury to his foot."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "operation",
+			"lemma": "Operation",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Operationen",
+			"gloss": "operation (surgery)",
+			"example": {
+				"de": "Die Operation verlief gut.",
+				"en": "The operation went well."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "behandlung",
+			"lemma": "Behandlung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Behandlungen",
+			"gloss": "treatment",
+			"example": {
+				"de": "Die Behandlung dauert mehrere Wochen.",
+				"en": "The treatment lasts several weeks."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "notfall",
+			"lemma": "Notfall",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Notfälle",
+			"gloss": "emergency",
+			"example": {
+				"de": "Im Notfall rufen Sie bitte die 112 an.",
+				"en": "In an emergency please call 112."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "krankenwagen",
+			"lemma": "Krankenwagen",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Krankenwagen",
+			"gloss": "ambulance",
+			"example": {
+				"de": "Der Krankenwagen war schnell da.",
+				"en": "The ambulance was there quickly."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ernaehrung",
+			"lemma": "Ernährung",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "diet / nutrition",
+			"example": {
+				"de": "Eine gesunde Ernährung ist wichtig.",
+				"en": "A healthy diet is important."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "vitamin",
+			"lemma": "Vitamin",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Vitamine",
+			"gloss": "vitamin",
+			"example": {
+				"de": "Obst enthält viele Vitamine.",
+				"en": "Fruit contains a lot of vitamins."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "uebergewicht",
+			"lemma": "Übergewicht",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "excess weight",
+			"example": {
+				"de": "Übergewicht kann der Gesundheit schaden.",
+				"en": "Being overweight can harm your health."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "stress",
+			"lemma": "Stress",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "stress",
+			"example": {
+				"de": "Im Moment habe ich viel Stress.",
+				"en": "I am under a lot of stress at the moment."
+			},
+			"reviewed": false
+		}
+	]
+}
