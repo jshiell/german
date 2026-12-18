@@ -37,3 +37,7 @@ The home page lists A1 to B2 as plain muted text, so it looks like navigation bu
 - `layout.spec.ts`: new case only.
 
 ## Deviations
+
+### Final results
+
+`npm run verify`: exit 0, 438 unit tests, 238 e2e tests.
