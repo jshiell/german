@@ -1,0 +1,149 @@
+{
+	"level": "B1",
+	"topic": "opinions",
+	"words": [
+		{
+			"id": "argument",
+			"lemma": "Argument",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Argumente",
+			"gloss": "argument (reasoning)",
+			"example": {
+				"de": "Dieses Argument überzeugt mich nicht.",
+				"en": "This argument does not convince me."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "vorteil",
+			"lemma": "Vorteil",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Vorteile",
+			"gloss": "advantage",
+			"example": {
+				"de": "Ein Vorteil der Stadt ist die gute Anbindung.",
+				"en": "One advantage of the city is the good connections."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "nachteil",
+			"lemma": "Nachteil",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Nachteile",
+			"gloss": "disadvantage",
+			"example": {
+				"de": "Ein Nachteil ist der hohe Preis.",
+				"en": "One disadvantage is the high price."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "grund",
+			"lemma": "Grund",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Gründe",
+			"gloss": "reason",
+			"example": {
+				"de": "Was ist der Grund für die Verspätung?",
+				"en": "What is the reason for the delay?"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ergebnis",
+			"lemma": "Ergebnis",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Ergebnisse",
+			"gloss": "result",
+			"example": {
+				"de": "Das Ergebnis der Prüfung kommt morgen.",
+				"en": "The result of the exam comes tomorrow."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "unterschied",
+			"lemma": "Unterschied",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Unterschiede",
+			"gloss": "difference",
+			"example": {
+				"de": "Was ist der Unterschied zwischen den beiden?",
+				"en": "What is the difference between the two?"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "aehnlichkeit",
+			"lemma": "Ähnlichkeit",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Ähnlichkeiten",
+			"gloss": "similarity",
+			"example": {
+				"de": "Zwischen den Brüdern gibt es eine große Ähnlichkeit.",
+				"en": "There is a great similarity between the brothers."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "vorschlag",
+			"lemma": "Vorschlag",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Vorschläge",
+			"gloss": "suggestion",
+			"example": {
+				"de": "Das ist ein guter Vorschlag.",
+				"en": "That is a good suggestion."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "entscheidung",
+			"lemma": "Entscheidung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Entscheidungen",
+			"gloss": "decision",
+			"example": {
+				"de": "Die Entscheidung ist mir nicht leichtgefallen.",
+				"en": "The decision was not easy for me."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "einfluss",
+			"lemma": "Einfluss",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Einflüsse",
+			"gloss": "influence",
+			"example": {
+				"de": "Die Medien haben großen Einfluss.",
+				"en": "The media have great influence."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "moeglichkeit",
+			"lemma": "Möglichkeit",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Möglichkeiten",
+			"gloss": "possibility",
+			"example": {
+				"de": "Es gibt mehrere Möglichkeiten.",
+				"en": "There are several possibilities."
+			},
+			"reviewed": false
+		}
+	]
+}

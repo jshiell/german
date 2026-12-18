@@ -151,7 +151,8 @@
 				"body",
 				"city",
 				"appliances",
-				"personality"
+				"personality",
+				"opinions"
 			]
 		}
 	}
