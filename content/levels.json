@@ -146,7 +146,8 @@
 				"economy",
 				"environment",
 				"body",
-				"city"
+				"city",
+				"appliances"
 			]
 		}
 	}

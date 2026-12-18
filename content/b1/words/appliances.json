@@ -1,0 +1,150 @@
+{
+	"level": "B1",
+	"topic": "appliances",
+	"words": [
+		{
+			"id": "staubsauger",
+			"lemma": "Staubsauger",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Staubsauger",
+			"gloss": "vacuum cleaner",
+			"example": {
+				"de": "Der Staubsauger ist sehr laut.",
+				"en": "The vacuum cleaner is very loud."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "geschirrspueler",
+			"lemma": "Geschirrspüler",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Geschirrspüler",
+			"gloss": "dishwasher",
+			"alternatives": ["die Spülmaschine"],
+			"example": {
+				"de": "Der Geschirrspüler läuft schon.",
+				"en": "The dishwasher is already running."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "mikrowelle",
+			"lemma": "Mikrowelle",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Mikrowellen",
+			"gloss": "microwave",
+			"example": {
+				"de": "Ich wärme das Essen in der Mikrowelle auf.",
+				"en": "I warm up the food in the microwave."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "steckdose",
+			"lemma": "Steckdose",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Steckdosen",
+			"gloss": "socket",
+			"example": {
+				"de": "Es gibt keine Steckdose in diesem Zimmer.",
+				"en": "There is no socket in this room."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "kabel",
+			"lemma": "Kabel",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Kabel",
+			"gloss": "cable",
+			"example": {
+				"de": "Das Kabel ist zu kurz.",
+				"en": "The cable is too short."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "batterie",
+			"lemma": "Batterie",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Batterien",
+			"gloss": "battery (disposable)",
+			"example": {
+				"de": "Die Batterien in der Fernbedienung sind leer.",
+				"en": "The batteries in the remote control are empty."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gluehbirne",
+			"lemma": "Glühbirne",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Glühbirnen",
+			"gloss": "light bulb",
+			"example": {
+				"de": "Ich muss die Glühbirne wechseln.",
+				"en": "I have to change the light bulb."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "reparatur",
+			"lemma": "Reparatur",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Reparaturen",
+			"gloss": "repair",
+			"example": {
+				"de": "Die Reparatur kostet fünfzig Euro.",
+				"en": "The repair costs fifty euros."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "werkzeug",
+			"lemma": "Werkzeug",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Werkzeuge",
+			"gloss": "tool",
+			"example": {
+				"de": "Mein Werkzeug liegt im Keller.",
+				"en": "My tools are in the cellar."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "hammer",
+			"lemma": "Hammer",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Hämmer",
+			"gloss": "hammer",
+			"example": {
+				"de": "Gib mir bitte den Hammer.",
+				"en": "Please give me the hammer."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "leiter",
+			"lemma": "Leiter",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Leitern",
+			"gloss": "ladder",
+			"example": {
+				"de": "Ohne Leiter komme ich nicht aufs Dach.",
+				"en": "Without a ladder I cannot get onto the roof."
+			},
+			"reviewed": false
+		}
+	]
+}
