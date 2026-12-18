@@ -1,0 +1,127 @@
+{
+	"level": "B1",
+	"topic": "descriptive",
+	"words": [
+		{
+			"id": "breit",
+			"lemma": "breit",
+			"pos": "adjective",
+			"gloss": "wide",
+			"example": {
+				"de": "Die Straße ist sehr breit.",
+				"en": "The street is very wide."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "eng",
+			"lemma": "eng",
+			"pos": "adjective",
+			"gloss": "narrow / tight",
+			"example": {
+				"de": "Die Gasse ist eng.",
+				"en": "The alley is narrow."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "tief",
+			"lemma": "tief",
+			"pos": "adjective",
+			"gloss": "deep",
+			"example": {
+				"de": "Der See ist hier tief.",
+				"en": "The lake is deep here."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "steil",
+			"lemma": "steil",
+			"pos": "adjective",
+			"gloss": "steep",
+			"example": {
+				"de": "Der Weg ist ziemlich steil.",
+				"en": "The path is quite steep."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "weich",
+			"lemma": "weich",
+			"pos": "adjective",
+			"gloss": "soft",
+			"example": {
+				"de": "Das Sofa ist schön weich.",
+				"en": "The sofa is nice and soft."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "hart",
+			"lemma": "hart",
+			"pos": "adjective",
+			"gloss": "hard (firm)",
+			"example": {
+				"de": "Das Brot ist schon hart.",
+				"en": "The bread is already hard."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "scharf",
+			"lemma": "scharf",
+			"pos": "adjective",
+			"gloss": "sharp / spicy",
+			"example": {
+				"de": "Die Suppe ist mir zu scharf.",
+				"en": "The soup is too spicy for me."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "trocken",
+			"lemma": "trocken",
+			"pos": "adjective",
+			"gloss": "dry",
+			"example": {
+				"de": "Die Wäsche ist schon trocken.",
+				"en": "The washing is already dry."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "frisch",
+			"lemma": "frisch",
+			"pos": "adjective",
+			"gloss": "fresh",
+			"example": {
+				"de": "Das Brot ist ganz frisch.",
+				"en": "The bread is quite fresh."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "rund",
+			"lemma": "rund",
+			"pos": "adjective",
+			"gloss": "round",
+			"example": {
+				"de": "Wir haben einen runden Tisch.",
+				"en": "We have a round table."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "glatt",
+			"lemma": "glatt",
+			"pos": "adjective",
+			"gloss": "smooth / slippery",
+			"example": {
+				"de": "Vorsicht, die Straße ist glatt!",
+				"en": "Careful, the road is slippery!"
+			},
+			"reviewed": false
+		}
+	]
+}
