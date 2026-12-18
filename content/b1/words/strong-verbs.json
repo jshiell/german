@@ -6,10 +6,10 @@
 			"id": "beginnen",
 			"lemma": "beginnen",
 			"pos": "verb",
-			"gloss": "to begin (beginnt, begann)",
+			"gloss": "to begin / to start",
 			"example": {
-				"de": "Der Film beginnt um acht Uhr.",
-				"en": "The film begins at eight o'clock."
+				"de": "Der Unterricht begann um acht Uhr.",
+				"en": "The lesson began at eight o'clock."
 			},
 			"reviewed": false
 		},
@@ -17,10 +17,10 @@
 			"id": "beschreiben",
 			"lemma": "beschreiben",
 			"pos": "verb",
-			"gloss": "to describe (beschrieb)",
+			"gloss": "to describe",
 			"example": {
-				"de": "Kannst du den Mann beschreiben?",
-				"en": "Can you describe the man?"
+				"de": "Sie hat den Mann genau beschrieben.",
+				"en": "She described the man in detail."
 			},
 			"reviewed": false
 		},
@@ -28,10 +28,10 @@
 			"id": "vergleichen",
 			"lemma": "vergleichen",
 			"pos": "verb",
-			"gloss": "to compare (verglich)",
+			"gloss": "to compare",
 			"example": {
-				"de": "Man sollte die Preise vergleichen.",
-				"en": "You should compare the prices."
+				"de": "Wir haben die Preise verglichen.",
+				"en": "We compared the prices."
 			},
 			"reviewed": false
 		},
@@ -39,10 +39,10 @@
 			"id": "verbinden",
 			"lemma": "verbinden",
 			"pos": "verb",
-			"gloss": "to connect / to link (verband)",
+			"gloss": "to connect / to link",
 			"example": {
-				"de": "Die Brücke verbindet beide Ufer.",
-				"en": "The bridge connects both banks."
+				"de": "Die Brücke verband früher beide Ufer.",
+				"en": "The bridge used to connect both banks."
 			},
 			"reviewed": false
 		},
@@ -50,7 +50,7 @@
 			"id": "erfinden",
 			"lemma": "erfinden",
 			"pos": "verb",
-			"gloss": "to invent (erfand)",
+			"gloss": "to invent",
 			"example": {
 				"de": "Wer hat das Telefon erfunden?",
 				"en": "Who invented the telephone?"
@@ -61,10 +61,10 @@
 			"id": "ziehen",
 			"lemma": "ziehen",
 			"pos": "verb",
-			"gloss": "to pull (zog)",
+			"gloss": "to pull",
 			"example": {
-				"de": "Bitte ziehen Sie die Tür.",
-				"en": "Please pull the door."
+				"de": "Er zog an der Tür, aber sie ging nicht auf.",
+				"en": "He pulled at the door, but it did not open."
 			},
 			"reviewed": false
 		},
@@ -72,10 +72,10 @@
 			"id": "schliessen",
 			"lemma": "schließen",
 			"pos": "verb",
-			"gloss": "to close / to shut (schloss)",
+			"gloss": "to close / to shut",
 			"example": {
-				"de": "Das Geschäft schließt um sechs Uhr.",
-				"en": "The shop closes at six o'clock."
+				"de": "Das Geschäft schloss um sechs Uhr.",
+				"en": "The shop closed at six o'clock."
 			},
 			"reviewed": false
 		},
@@ -83,10 +83,10 @@
 			"id": "entstehen",
 			"lemma": "entstehen",
 			"pos": "verb",
-			"gloss": "to come into being (entstand)",
+			"gloss": "to come into being",
 			"example": {
-				"de": "Hier entsteht ein neues Wohnviertel.",
-				"en": "A new residential district is being built here."
+				"de": "Hier entstand ein neues Wohnviertel.",
+				"en": "A new residential district was built here."
 			},
 			"reviewed": false
 		},
@@ -94,10 +94,10 @@
 			"id": "anbieten",
 			"lemma": "anbieten",
 			"pos": "verb",
-			"gloss": "to offer (bot an)",
+			"gloss": "to offer",
 			"example": {
-				"de": "Darf ich Ihnen einen Kaffee anbieten?",
-				"en": "May I offer you a coffee?"
+				"de": "Sie bot mir einen Kaffee an.",
+				"en": "She offered me a coffee."
 			},
 			"reviewed": false
 		},
@@ -105,10 +105,10 @@
 			"id": "halten",
 			"lemma": "halten",
 			"pos": "verb",
-			"gloss": "to hold / to stop (hielt)",
+			"gloss": "to hold / to stop",
 			"example": {
-				"de": "Der Zug hält nur in großen Städten.",
-				"en": "The train only stops in big cities."
+				"de": "Der Zug hielt nur in großen Städten.",
+				"en": "The train only stopped in big cities."
 			},
 			"reviewed": false
 		},
@@ -116,10 +116,10 @@
 			"id": "steigen",
 			"lemma": "steigen",
 			"pos": "verb",
-			"gloss": "to rise / to climb (stieg)",
+			"gloss": "to rise / to climb",
 			"example": {
-				"de": "Die Preise steigen jedes Jahr.",
-				"en": "Prices rise every year."
+				"de": "Die Preise sind wieder gestiegen.",
+				"en": "Prices have risen again."
 			},
 			"reviewed": false
 		}

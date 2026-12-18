@@ -70,6 +70,14 @@ describe('seed content', () => {
 		expect(offenders).toEqual([]);
 	});
 
+	it('keeps the past form out of the B1 strong-verbs glosses, so the en-de card does not give it away', () => {
+		const deck = content.decks.find((d) => d.level === 'B1' && d.topic === 'strong-verbs');
+		const offenders = (deck?.words ?? []).filter((w) => w.gloss.includes('(')).map((w) => w.id);
+
+		expect(deck?.words.length).toBeGreaterThan(0);
+		expect(offenders).toEqual([]);
+	});
+
 	// Items whose gap is a determiner turn on the gender of the noun beside it.
 	const DETERMINERS = new Set(
 		(
