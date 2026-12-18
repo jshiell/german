@@ -1,0 +1,147 @@
+{
+	"level": "B1",
+	"topic": "body",
+	"words": [
+		{
+			"id": "gelenk",
+			"lemma": "Gelenk",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Gelenke",
+			"gloss": "joint",
+			"example": {
+				"de": "Mein Knie ist ein empfindliches Gelenk.",
+				"en": "My knee is a sensitive joint."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "lunge",
+			"lemma": "Lunge",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Lungen",
+			"gloss": "lung",
+			"example": {
+				"de": "Rauchen schadet der Lunge.",
+				"en": "Smoking harms the lungs."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "nerv",
+			"lemma": "Nerv",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Nerven",
+			"gloss": "nerve",
+			"example": {
+				"de": "Der Zahnarzt hat den Nerv getroffen.",
+				"en": "The dentist hit the nerve."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "haut",
+			"lemma": "Haut",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Häute",
+			"gloss": "skin",
+			"example": {
+				"de": "Meine Haut ist sehr trocken.",
+				"en": "My skin is very dry."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "knochen",
+			"lemma": "Knochen",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Knochen",
+			"gloss": "bone",
+			"example": {
+				"de": "Er hat sich einen Knochen gebrochen.",
+				"en": "He has broken a bone."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "muskel",
+			"lemma": "Muskel",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Muskeln",
+			"gloss": "muscle",
+			"example": {
+				"de": "Nach dem Training tun mir die Muskeln weh.",
+				"en": "After training my muscles hurt."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gehirn",
+			"lemma": "Gehirn",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Gehirne",
+			"gloss": "brain",
+			"example": {
+				"de": "Das Gehirn steuert den ganzen Körper.",
+				"en": "The brain controls the whole body."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "blut",
+			"lemma": "Blut",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "blood",
+			"example": {
+				"de": "Das Blut wird im Labor untersucht.",
+				"en": "The blood is examined in the laboratory."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "organ",
+			"lemma": "Organ",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Organe",
+			"gloss": "organ",
+			"example": {
+				"de": "Die Leber ist ein wichtiges Organ.",
+				"en": "The liver is an important organ."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "wirbelsaeule",
+			"lemma": "Wirbelsäule",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Wirbelsäulen",
+			"gloss": "spine",
+			"example": {
+				"de": "Er hat Probleme mit der Wirbelsäule.",
+				"en": "He has problems with his spine."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "atmung",
+			"lemma": "Atmung",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "breathing",
+			"example": {
+				"de": "Seine Atmung ist ruhig und regelmäßig.",
+				"en": "His breathing is calm and regular."
+			},
+			"reviewed": false
+		}
+	]
+}
