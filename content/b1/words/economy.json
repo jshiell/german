@@ -1,0 +1,144 @@
+{
+	"level": "B1",
+	"topic": "economy",
+	"words": [
+		{
+			"id": "wirtschaft",
+			"lemma": "Wirtschaft",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "economy",
+			"example": {
+				"de": "Die Wirtschaft wächst langsam.",
+				"en": "The economy is growing slowly."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "industrie",
+			"lemma": "Industrie",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Industrien",
+			"gloss": "industry",
+			"example": {
+				"de": "In dieser Region gibt es viel Industrie.",
+				"en": "There is a lot of industry in this region."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "steuer",
+			"lemma": "Steuer",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Steuern",
+			"gloss": "tax",
+			"example": {
+				"de": "Jeder muss Steuern zahlen.",
+				"en": "Everyone has to pay taxes."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "einkommen",
+			"lemma": "Einkommen",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Einkommen",
+			"gloss": "income",
+			"example": {
+				"de": "Sein Einkommen ist sehr niedrig.",
+				"en": "His income is very low."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "schulden",
+			"lemma": "Schulden",
+			"pos": "other",
+			"gloss": "debts",
+			"example": {
+				"de": "Sie hat hohe Schulden bei der Bank.",
+				"en": "She has large debts at the bank."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "versicherung",
+			"lemma": "Versicherung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Versicherungen",
+			"gloss": "insurance",
+			"example": {
+				"de": "Die Versicherung zahlt den Schaden.",
+				"en": "The insurance pays for the damage."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "vermoegen",
+			"lemma": "Vermögen",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Vermögen",
+			"gloss": "wealth / fortune",
+			"example": {
+				"de": "Er hat ein großes Vermögen geerbt.",
+				"en": "He inherited a large fortune."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gewinn",
+			"lemma": "Gewinn",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Gewinne",
+			"gloss": "profit / winnings",
+			"example": {
+				"de": "Die Firma macht jedes Jahr Gewinn.",
+				"en": "The company makes a profit every year."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "nachfrage",
+			"lemma": "Nachfrage",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "demand",
+			"example": {
+				"de": "Die Nachfrage nach Elektroautos steigt.",
+				"en": "The demand for electric cars is rising."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "kredit",
+			"lemma": "Kredit",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Kredite",
+			"gloss": "loan / credit",
+			"example": {
+				"de": "Wir haben einen Kredit für das Haus aufgenommen.",
+				"en": "We took out a loan for the house."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "arbeitslosigkeit",
+			"lemma": "Arbeitslosigkeit",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "unemployment",
+			"example": {
+				"de": "Die Arbeitslosigkeit ist gesunken.",
+				"en": "Unemployment has fallen."
+			},
+			"reviewed": false
+		}
+	]
+}
