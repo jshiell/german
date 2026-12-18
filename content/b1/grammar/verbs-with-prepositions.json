@@ -2,16 +2,16 @@
 	"id": "verbs-with-prepositions",
 	"level": "B1",
 	"title": "Verbs with fixed prepositions",
-	"explanation": "Many verbs need one particular preposition, and the case after it depends on the verb: warten auf + accusative, denken an + accusative, träumen von + dative, sich ärgern über + accusative, sich kümmern um + accusative.\n\nLearn the verb together with its preposition: it is not always the one English uses. This builds on A2 sich freuen auf and sich interessieren für.",
+	"explanation": "Many verbs need one particular preposition. Von, aus and mit are always followed by the dative, um and für by the accusative, and auf and über here nearly always by the accusative.\n\nWith an the case depends on the verb: teilnehmen an + dative, but sich gewöhnen an + accusative.\n\nLearn the verb together with its preposition: it is not always the one English uses, for example hoffen auf and achten auf.",
 	"reviewed": false,
 	"items": [
 		{
 			"id": "verbs-with-prepositions-warten",
 			"type": "choice",
-			"sentence": "Ich warte ___ den Bus.",
-			"translation": "I am waiting for the bus.",
-			"accepted": ["auf"],
-			"distractors": ["für", "an", "um"],
+			"sentence": "Ich warte auf ___. (the doctor)",
+			"translation": "I am waiting for the doctor.",
+			"accepted": ["den Arzt"],
+			"distractors": ["dem Arzt", "der Arzt", "des Arztes"],
 			"reviewed": false
 		},
 		{
