@@ -2,7 +2,7 @@
 	"id": "infinitive-zu",
 	"level": "B1",
 	"title": "Infinitive with zu",
-	"explanation": "After many verbs and phrases, a second verb is an infinitive with zu at the end: Ich habe keine Lust, heute zu arbeiten. Es ist wichtig, pünktlich zu sein. A comma often separates the parts.\n\nWith a separable verb zu goes between the prefix and the verb: abzuschließen. After modal verbs there is no zu: Ich muss früh aufstehen.",
+	"explanation": "After many verbs and phrases, a second verb is an infinitive with zu at the end: Er versucht, Deutsch zu lernen. Es ist schön, hier zu wohnen.\n\nA comma is required before an infinitive group that depends on a verb, an adjective or a noun. None is used with sein, haben, brauchen, scheinen or pflegen: Er scheint zu schlafen.\n\nWith a separable verb zu goes between the prefix and the verb: aufzuräumen. After modal verbs there is no zu: Sie kann gut schwimmen.",
 	"reviewed": false,
 	"items": [
 		{
@@ -11,7 +11,7 @@
 			"sentence": "Ich habe keine Lust, heute ___. (arbeiten)",
 			"translation": "I do not feel like working today.",
 			"accepted": ["zu arbeiten"],
-			"distractors": ["arbeiten zu", "zu arbeit", "arbeitet zu"],
+			"distractors": ["arbeiten", "gearbeitet", "zu arbeite"],
 			"reviewed": false
 		},
 		{
@@ -45,7 +45,7 @@
 			"sentence": "Ich muss heute früh ___. (aufstehen)",
 			"translation": "I have to get up early today.",
 			"accepted": ["aufstehen"],
-			"distractors": ["aufzustehen", "zu aufstehen", "aufstehn"],
+			"distractors": ["aufzustehen", "zu aufstehen", "aufgestanden"],
 			"reviewed": false
 		}
 	]
