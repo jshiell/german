@@ -26,9 +26,9 @@
 		{
 			"id": "damit-um-zu-damit-verb",
 			"type": "typed",
-			"sentence": "Sie spricht langsam, damit wir alles ___. (verstehen)",
-			"translation": "She speaks slowly so that we understand everything.",
-			"accepted": ["verstehen"],
+			"sentence": "Sie spricht langsam, damit er alles ___. (verstehen)",
+			"translation": "She speaks slowly so that he understands everything.",
+			"accepted": ["versteht"],
 			"reviewed": false
 		},
 		{

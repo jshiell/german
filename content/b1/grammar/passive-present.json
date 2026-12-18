@@ -17,9 +17,9 @@
 		{
 			"id": "passive-present-briefe",
 			"type": "typed",
-			"sentence": "Die Briefe ___ morgen geschickt. (werden)",
-			"translation": "The letters will be sent tomorrow.",
-			"accepted": ["werden"],
+			"sentence": "Das Paket ___ morgen geschickt. (werden)",
+			"translation": "The parcel will be sent tomorrow.",
+			"accepted": ["wird"],
 			"reviewed": false
 		},
 		{

@@ -34,9 +34,9 @@
 		{
 			"id": "nachdem-bevor-gehen",
 			"type": "typed",
-			"sentence": "Bevor wir ___, essen wir noch etwas. (gehen)",
-			"translation": "Before we go, we eat something.",
-			"accepted": ["gehen"],
+			"sentence": "Bevor er zur Arbeit ___, trinkt er einen Kaffee. (gehen)",
+			"translation": "Before he goes to work he drinks a coffee.",
+			"accepted": ["geht"],
 			"reviewed": false
 		},
 		{

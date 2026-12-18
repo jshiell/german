@@ -52,6 +52,24 @@ describe('seed content', () => {
 		}
 	);
 
+	it('does not let a typed B1 answer repeat the first word of its bracketed cue', () => {
+		const offenders = content.grammar
+			.filter((p) => p.level === 'B1')
+			.flatMap((p) => p.items)
+			.filter((item) => item.type === 'typed')
+			.filter((item) => {
+				const cue = /\(([^()]*)\)$/
+					.exec(item.sentence)?.[1]
+					?.split(',')[0]
+					?.trim()
+					.normalize('NFC');
+				return cue !== undefined && item.accepted.some((answer) => answer.normalize('NFC') === cue);
+			})
+			.map((item) => item.id);
+
+		expect(offenders).toEqual([]);
+	});
+
 	// Items whose gap is a determiner turn on the gender of the noun beside it.
 	const DETERMINERS = new Set(
 		(
