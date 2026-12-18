@@ -1,0 +1,126 @@
+{
+	"level": "B1",
+	"topic": "discussion",
+	"words": [
+		{
+			"id": "meinung",
+			"lemma": "Meinung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Meinungen",
+			"gloss": "opinion",
+			"example": {
+				"de": "Meiner Meinung nach ist das richtig.",
+				"en": "In my opinion that is right."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ueberzeugen",
+			"lemma": "überzeugen",
+			"pos": "verb",
+			"gloss": "to convince",
+			"alternatives": ["überzeugen von"],
+			"example": {
+				"de": "Er hat mich von seiner Idee überzeugt.",
+				"en": "He convinced me of his idea."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "diskutieren",
+			"lemma": "diskutieren",
+			"pos": "verb",
+			"gloss": "to discuss",
+			"example": {
+				"de": "Wir diskutieren oft über Politik.",
+				"en": "We often discuss politics."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zustimmen",
+			"lemma": "zustimmen",
+			"pos": "verb",
+			"gloss": "to agree",
+			"example": {
+				"de": "Ich stimme dir zu.",
+				"en": "I agree with you."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ablehnen",
+			"lemma": "ablehnen",
+			"pos": "verb",
+			"gloss": "to reject",
+			"example": {
+				"de": "Sie hat das Angebot abgelehnt.",
+				"en": "She rejected the offer."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "behaupten",
+			"lemma": "behaupten",
+			"pos": "verb",
+			"gloss": "to claim",
+			"example": {
+				"de": "Er behauptet, dass er nichts gesehen hat.",
+				"en": "He claims that he saw nothing."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "loesung",
+			"lemma": "Lösung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Lösungen",
+			"gloss": "solution",
+			"example": {
+				"de": "Wir suchen eine Lösung für das Problem.",
+				"en": "We are looking for a solution to the problem."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "eindruck",
+			"lemma": "Eindruck",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Eindrücke",
+			"gloss": "impression",
+			"example": {
+				"de": "Ich habe einen guten Eindruck von ihr.",
+				"en": "I have a good impression of her."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gewohnheit",
+			"lemma": "Gewohnheit",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Gewohnheiten",
+			"gloss": "habit",
+			"example": {
+				"de": "Rauchen ist eine schlechte Gewohnheit.",
+				"en": "Smoking is a bad habit."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verhalten",
+			"lemma": "Verhalten",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "behaviour",
+			"example": {
+				"de": "Sein Verhalten war nicht höflich.",
+				"en": "His behaviour was not polite."
+			},
+			"reviewed": false
+		}
+	]
+}
