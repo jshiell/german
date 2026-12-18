@@ -1,6 +1,6 @@
 # Plan 34: Resolve the B1 language review
 
-`docs/b2-review.md` (committed `b77db44`) reviews the unreleased B1 content at `974914a`: 37 decks and 20 points. Despite the file name it is about B1; there is no B2 content. It finds items that mark correct German wrong, four false explanations, word errors and polish. This plan applies sections 1 to 4. Implement on a new branch `34-b1-review-fixes` created from `33-b1-content`. It lands before the user's review of B1 in plan 33 cycle 10 (user's answer), so the fixed content is what gets reviewed and flipped. Merge order: plan 33 (after its cycles 10 and 11), then this branch is rebased and fast-forwarded.
+`docs/b1-review.md` (committed `docs/b2-review.md` at the time; renamed later; committed `b77db44`) reviews the unreleased B1 content at `974914a`: 37 decks and 20 points. It is about B1; there is no B2 content. It finds items that mark correct German wrong, four false explanations, word errors and polish. This plan applies sections 1 to 4. Implement on a new branch `34-b1-review-fixes` created from `33-b1-content`. It lands before the user's review of B1 in plan 33 cycle 10 (user's answer), so the fixed content is what gets reviewed and flipped. Merge order: plan 33 (after its cycles 10 and 11), then this branch is rebased and fast-forwarded.
 
 ## Problem
 
