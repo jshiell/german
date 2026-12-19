@@ -1,0 +1,141 @@
+{
+	"level": "B2",
+	"topic": "psychology",
+	"words": [
+		{
+			"id": "psyche",
+			"lemma": "Psyche",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "psyche",
+			"example": {
+				"de": "Dauerhafter Stress kann die Psyche eines Menschen stark belasten.",
+				"en": "Constant stress can put a heavy strain on a person's psyche."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gedaechtnis",
+			"lemma": "Gedächtnis",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Gedächtnisse",
+			"gloss": "memory (faculty)",
+			"example": {
+				"de": "Im Alter lässt das Gedächtnis oft nach, vor allem für Namen.",
+				"en": "With age the memory often declines, especially for names."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "bewusstsein",
+			"lemma": "Bewusstsein",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "consciousness",
+			"example": {
+				"de": "Nach dem Unfall verlor er für mehrere Minuten das Bewusstsein.",
+				"en": "After the accident he lost consciousness for several minutes."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "selbstbewusstsein",
+			"lemma": "Selbstbewusstsein",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "self-confidence",
+			"example": {
+				"de": "Ein gutes Selbstbewusstsein hilft dir, bei Bewerbungsgesprächen ruhig zu bleiben.",
+				"en": "Good self-confidence helps you stay calm in job interviews."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "erinnerung",
+			"lemma": "Erinnerung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Erinnerungen",
+			"gloss": "recollection",
+			"example": {
+				"de": "An meine erste Schulzeit habe ich nur noch wenige Erinnerungen.",
+				"en": "I have only a few recollections left of my first years at school."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "motivation",
+			"lemma": "Motivation",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Motivationen",
+			"gloss": "motivation",
+			"example": {
+				"de": "Ohne genug Motivation fällt es schwer, ein schwieriges Ziel zu erreichen.",
+				"en": "Without enough motivation it is hard to reach a difficult goal."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "beduerfnis",
+			"lemma": "Bedürfnis",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Bedürfnisse",
+			"gloss": "need",
+			"example": {
+				"de": "Jedes Kind hat das Bedürfnis nach Nähe und Sicherheit.",
+				"en": "Every child has a need for closeness and security."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verdraengen",
+			"lemma": "verdrängen",
+			"pos": "verb",
+			"gloss": "to repress",
+			"example": {
+				"de": "Er versucht, die peinliche Szene zu verdrängen, aber sie kehrt immer wieder zurück.",
+				"en": "He tries to repress the embarrassing scene, but it keeps coming back."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "beeinflussen",
+			"lemma": "beeinflussen",
+			"pos": "verb",
+			"gloss": "to influence",
+			"example": {
+				"de": "Werbung kann unsere Kaufentscheidungen stärker beeinflussen, als wir glauben.",
+				"en": "Advertising can influence our buying decisions more than we think."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "persoenlichkeit",
+			"lemma": "Persönlichkeit",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Persönlichkeiten",
+			"gloss": "personality",
+			"example": {
+				"de": "Ihre starke Persönlichkeit beeindruckte schon beim ersten Treffen alle im Raum.",
+				"en": "Her strong personality impressed everyone in the room at the very first meeting."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "unterbewusstsein",
+			"lemma": "Unterbewusstsein",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "subconscious",
+			"example": {
+				"de": "Manche Träume zeigen Wünsche, die tief im Unterbewusstsein verborgen liegen.",
+				"en": "Some dreams show wishes that lie hidden deep in the subconscious."
+			},
+			"reviewed": false
+		}
+	]
+}
