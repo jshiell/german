@@ -52,23 +52,28 @@ describe('seed content', () => {
 		}
 	);
 
-	it('does not let a typed B1 answer repeat the first word of its bracketed cue', () => {
-		const offenders = content.grammar
-			.filter((p) => p.level === 'B1')
-			.flatMap((p) => p.items)
-			.filter((item) => item.type === 'typed')
-			.filter((item) => {
-				const cue = /\(([^()]*)\)$/
-					.exec(item.sentence)?.[1]
-					?.split(',')[0]
-					?.trim()
-					.normalize('NFC');
-				return cue !== undefined && item.accepted.some((answer) => answer.normalize('NFC') === cue);
-			})
-			.map((item) => item.id);
+	it.each(['B1', 'B2'])(
+		'does not let a typed %s answer repeat the first word of its bracketed cue',
+		(level) => {
+			const offenders = content.grammar
+				.filter((p) => p.level === level)
+				.flatMap((p) => p.items)
+				.filter((item) => item.type === 'typed')
+				.filter((item) => {
+					const cue = /\(([^()]*)\)$/
+						.exec(item.sentence)?.[1]
+						?.split(',')[0]
+						?.trim()
+						.normalize('NFC');
+					return (
+						cue !== undefined && item.accepted.some((answer) => answer.normalize('NFC') === cue)
+					);
+				})
+				.map((item) => item.id);
 
-		expect(offenders).toEqual([]);
-	});
+			expect(offenders).toEqual([]);
+		}
+	);
 
 	it('keeps the past form out of the B1 strong-verbs glosses, so the en-de card does not give it away', () => {
 		const deck = content.decks.find((d) => d.level === 'B1' && d.topic === 'strong-verbs');
