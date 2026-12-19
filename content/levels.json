@@ -198,7 +198,16 @@
 			]
 		},
 		"B2": {
-			"decks": ["politics", "law", "finance", "business", "careers", "research", "social-issues"],
+			"decks": [
+				"politics",
+				"law",
+				"finance",
+				"business",
+				"careers",
+				"research",
+				"social-issues",
+				"migration"
+			],
 			"points": []
 		}
 	}
