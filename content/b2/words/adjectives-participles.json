@@ -1,0 +1,127 @@
+{
+	"level": "B2",
+	"topic": "adjectives-participles",
+	"words": [
+		{
+			"id": "ausgebildet",
+			"lemma": "ausgebildet",
+			"pos": "adjective",
+			"gloss": "trained",
+			"example": {
+				"de": "Sie ist eine gut ausgebildete Krankenschwester mit zehn Jahren Erfahrung.",
+				"en": "She is a well-trained nurse with ten years of experience."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "begabt",
+			"lemma": "begabt",
+			"pos": "adjective",
+			"gloss": "gifted",
+			"example": {
+				"de": "Der Junge ist musikalisch sehr begabt und spielt drei Instrumente.",
+				"en": "The boy is very gifted musically and plays three instruments."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "entschlossen",
+			"lemma": "entschlossen",
+			"pos": "adjective",
+			"gloss": "determined",
+			"example": {
+				"de": "Nach langer Überlegung war sie entschlossen, die Stadt zu verlassen.",
+				"en": "After long deliberation, she was determined to leave the city."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ueberzeugt",
+			"lemma": "überzeugt",
+			"pos": "adjective",
+			"gloss": "convinced",
+			"example": {
+				"de": "Ich bin fest davon überzeugt, dass der Plan funktioniert.",
+				"en": "I am firmly convinced that the plan will work."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verpflichtet",
+			"lemma": "verpflichtet",
+			"pos": "adjective",
+			"gloss": "obliged",
+			"example": {
+				"de": "Als Mieter ist man verpflichtet, die Miete pünktlich zu zahlen.",
+				"en": "As a tenant, one is obliged to pay the rent on time."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "betroffen",
+			"lemma": "betroffen",
+			"pos": "adjective",
+			"gloss": "affected",
+			"example": {
+				"de": "Von der Sperrung der Straße sind vor allem die Anwohner betroffen.",
+				"en": "The residents in particular are affected by the closure of the street."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "angespannt",
+			"lemma": "angespannt",
+			"pos": "adjective",
+			"gloss": "tense",
+			"example": {
+				"de": "Vor dem Spiel war die Stimmung im Team ziemlich angespannt.",
+				"en": "Before the match, the mood in the team was rather tense."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "begrenzt",
+			"lemma": "begrenzt",
+			"pos": "adjective",
+			"gloss": "limited",
+			"example": {
+				"de": "Die Zahl der Plätze im Kurs ist leider begrenzt.",
+				"en": "The number of places in the course is unfortunately limited."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verbreitet",
+			"lemma": "verbreitet",
+			"pos": "adjective",
+			"gloss": "widespread",
+			"example": {
+				"de": "Diese Pflanze ist in ganz Südeuropa weit verbreitet.",
+				"en": "This plant is widespread throughout southern Europe."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gefragt",
+			"lemma": "gefragt",
+			"pos": "adjective",
+			"gloss": "in demand",
+			"example": {
+				"de": "Gut ausgebildete Elektriker sind auf dem Arbeitsmarkt derzeit sehr gefragt.",
+				"en": "Well-trained electricians are currently very much in demand on the job market."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "bestuerzt",
+			"lemma": "bestürzt",
+			"pos": "adjective",
+			"gloss": "dismayed",
+			"example": {
+				"de": "Die Nachbarn waren bestürzt über die Nachricht vom Brand.",
+				"en": "The neighbours were dismayed by the news of the fire."
+			},
+			"reviewed": false
+		}
+	]
+}
