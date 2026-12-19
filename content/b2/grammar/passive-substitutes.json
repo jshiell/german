@@ -1,0 +1,52 @@
+{
+	"id": "passive-substitutes",
+	"level": "B2",
+	"title": "Ways to avoid the passive",
+	"explanation": "Three patterns replace werden + Partizip II. Sich lassen + infinitive means it can be done: Das Problem lässt sich lösen. A word with -bar means it can be done: Das Wasser ist trinkbar. Sein + zu + infinitive means it can or must be done: Der Antrag ist bis Freitag einzureichen.\n\nAll three can express possibility. Only sein + zu can also express a duty.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "passive-substitutes-frist",
+			"type": "choice",
+			"sentence": "Der Antrag ist bis Freitag ___.",
+			"translation": "The application must be submitted by Friday.",
+			"accepted": ["einzureichen"],
+			"distractors": ["einreichen", "einzureichend", "einzureicht"],
+			"reviewed": false
+		},
+		{
+			"id": "passive-substitutes-fenster",
+			"type": "typed",
+			"sentence": "Das Fenster ___ sich nicht mehr öffnen. (lassen)",
+			"translation": "The window can no longer be opened.",
+			"accepted": ["lässt"],
+			"reviewed": false
+		},
+		{
+			"id": "passive-substitutes-pilze",
+			"type": "typed",
+			"sentence": "Die Pilze in diesem Wald sind ___. (essen, -bar)",
+			"translation": "The mushrooms in this forest are edible.",
+			"accepted": ["essbar"],
+			"reviewed": false
+		},
+		{
+			"id": "passive-substitutes-brunnen",
+			"type": "choice",
+			"sentence": "Das Wasser aus dem Brunnen ist nicht mehr ___.",
+			"translation": "The water from the well is no longer drinkable.",
+			"accepted": ["trinkbar"],
+			"distractors": ["trinkend", "trinklich", "trinken"],
+			"reviewed": false
+		},
+		{
+			"id": "passive-substitutes-problem",
+			"type": "choice",
+			"sentence": "Das Problem ___ sich leicht lösen.",
+			"translation": "The problem can easily be solved.",
+			"accepted": ["lässt"],
+			"distractors": ["lassen", "lasst", "lasse"],
+			"reviewed": false
+		}
+	]
+}

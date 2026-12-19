@@ -240,7 +240,13 @@
 				"connectors-adverbs",
 				"fixed-phrases"
 			],
-			"points": ["konjunktiv2-past", "konjunktiv1-indirect", "passive-perfekt", "zustandspassiv"]
+			"points": [
+				"konjunktiv2-past",
+				"konjunktiv1-indirect",
+				"passive-perfekt",
+				"zustandspassiv",
+				"passive-substitutes"
+			]
 		}
 	}
 }
