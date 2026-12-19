@@ -34,7 +34,7 @@
 		{
 			"id": "two-part-connectors-je",
 			"type": "typed",
-			"sentence": "Je früher wir fahren, ___ weniger Verkehr gibt es. (je ... desto)",
+			"sentence": "Je früher wir fahren, ___ weniger Verkehr gibt es. (the ... the)",
 			"translation": "The earlier we leave, the less traffic there is.",
 			"accepted": ["desto", "umso"],
 			"reviewed": true
