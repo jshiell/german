@@ -1,0 +1,127 @@
+{
+	"level": "B2",
+	"topic": "verbs-prefix",
+	"words": [
+		{
+			"id": "anerkennen",
+			"lemma": "anerkennen",
+			"pos": "verb",
+			"gloss": "to recognise",
+			"example": {
+				"de": "Der Verband erkennt die neuen Regeln offiziell an.",
+				"en": "The association officially recognises the new rules."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ueberpruefen",
+			"lemma": "überprüfen",
+			"pos": "verb",
+			"gloss": "to check",
+			"example": {
+				"de": "Bitte überprüfen Sie die Zahlen noch einmal, bevor Sie den Bericht abschicken.",
+				"en": "Please check the figures once more before you send the report."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "durchsetzen",
+			"lemma": "durchsetzen",
+			"pos": "verb",
+			"gloss": "to enforce",
+			"example": {
+				"de": "Die Gewerkschaft konnte ihre Forderung nach höheren Löhnen durchsetzen.",
+				"en": "The union was able to enforce its demand for higher wages."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "umsetzen",
+			"lemma": "umsetzen",
+			"pos": "verb",
+			"gloss": "to implement",
+			"example": {
+				"de": "Der Verein will die Pläne für den neuen Garten bis Mai umsetzen.",
+				"en": "The club wants to implement the plans for the new garden by May."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "widerlegen",
+			"lemma": "widerlegen",
+			"pos": "verb",
+			"gloss": "to refute",
+			"example": {
+				"de": "Mit zwei Beispielen widerlegte die Forscherin die Behauptung ihres Kollegen.",
+				"en": "With two examples, the researcher refuted her colleague's claim."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "unterlassen",
+			"lemma": "unterlassen",
+			"pos": "verb",
+			"gloss": "to refrain from",
+			"example": {
+				"de": "Bitte unterlassen Sie es, im Treppenhaus zu rauchen.",
+				"en": "Please refrain from smoking in the stairwell."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "uebernehmen",
+			"lemma": "übernehmen",
+			"pos": "verb",
+			"gloss": "to take over",
+			"example": {
+				"de": "Nach dem Urlaub übernimmt Anna die Leitung der Abteilung.",
+				"en": "After the holiday, Anna will take over the management of the department."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "vorsehen",
+			"lemma": "vorsehen",
+			"pos": "verb",
+			"gloss": "to provide for",
+			"example": {
+				"de": "Der Vertrag sieht eine Probezeit von drei Monaten vor.",
+				"en": "The contract provides for a probation period of three months."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "aufbauen",
+			"lemma": "aufbauen",
+			"pos": "verb",
+			"gloss": "to build up",
+			"example": {
+				"de": "Mit viel Mühe baute er in zehn Jahren ein kleines Unternehmen auf.",
+				"en": "With a lot of effort, he built up a small business in ten years."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ableiten",
+			"lemma": "ableiten",
+			"pos": "verb",
+			"gloss": "to derive",
+			"example": {
+				"de": "Aus diesen Beobachtungen lässt sich eine allgemeine Regel ableiten.",
+				"en": "A general rule can be derived from these observations."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "anstreben",
+			"lemma": "anstreben",
+			"pos": "verb",
+			"gloss": "to strive for",
+			"example": {
+				"de": "Sie strebt eine Stelle in der Forschung an.",
+				"en": "She is striving for a position in research."
+			},
+			"reviewed": false
+		}
+	]
+}
