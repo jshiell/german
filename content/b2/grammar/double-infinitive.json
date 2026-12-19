@@ -1,0 +1,52 @@
+{
+	"id": "double-infinitive",
+	"level": "B2",
+	"title": "Double infinitive",
+	"explanation": "In the Perfekt a modal verb with another verb does not use a Partizip II. Both verbs stand in the infinitive at the end: Ich habe gehen müssen. Lassen, sehen and hören work the same way: Ich habe ihn kommen hören.\n\nIn a subordinate clause the auxiliary comes before the two infinitives: Er sagt, dass er hat gehen müssen. A modal on its own has a normal participle: Ich habe es nicht gewollt.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "double-infinitive-kommen",
+			"type": "typed",
+			"sentence": "Er hat gestern nicht ___. (kommen, können)",
+			"translation": "He could not come yesterday.",
+			"accepted": ["kommen können"],
+			"reviewed": false
+		},
+		{
+			"id": "double-infinitive-warten",
+			"type": "typed",
+			"sentence": "Wir haben lange ___. (warten, müssen)",
+			"translation": "We had to wait a long time.",
+			"accepted": ["warten müssen"],
+			"reviewed": false
+		},
+		{
+			"id": "double-infinitive-aufstehen",
+			"type": "choice",
+			"sentence": "Gestern habe ich früh aufstehen ___.",
+			"translation": "Yesterday I had to get up early.",
+			"accepted": ["müssen"],
+			"distractors": ["gemusst", "muss", "musste"],
+			"reviewed": false
+		},
+		{
+			"id": "double-infinitive-haare",
+			"type": "choice",
+			"sentence": "Er hat sich die Haare schneiden ___.",
+			"translation": "He had his hair cut.",
+			"accepted": ["lassen"],
+			"distractors": ["lässt", "ließ", "lasse"],
+			"reviewed": false
+		},
+		{
+			"id": "double-infinitive-party",
+			"type": "choice",
+			"sentence": "Sie war traurig, weil sie nicht zur Party ___.",
+			"translation": "She was sad because she could not come to the party.",
+			"accepted": ["hat kommen können"],
+			"distractors": ["kommen können hat", "kommen hat können", "hat gekonnt kommen"],
+			"reviewed": false
+		}
+	]
+}
