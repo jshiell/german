@@ -1,0 +1,144 @@
+{
+	"level": "B2",
+	"topic": "literature",
+	"words": [
+		{
+			"id": "handlung",
+			"lemma": "Handlung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Handlungen",
+			"gloss": "plot",
+			"example": {
+				"de": "Die Handlung des Romans spielt in einer kleinen Stadt während des Krieges.",
+				"en": "The plot of the novel is set in a small town during the war."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "figur",
+			"lemma": "Figur",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Figuren",
+			"gloss": "character",
+			"example": {
+				"de": "Welche Figur im Roman hat dir am besten gefallen?",
+				"en": "Which character in the novel did you like best?"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "erzaehler",
+			"lemma": "Erzähler",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Erzähler",
+			"gloss": "narrator",
+			"alternatives": ["die Erzählerin"],
+			"example": {
+				"de": "Der Erzähler berichtet die Ereignisse aus der Sicht eines kleinen Jungen.",
+				"en": "The narrator reports the events from the point of view of a small boy."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "kapitel",
+			"lemma": "Kapitel",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Kapitel",
+			"gloss": "chapter",
+			"example": {
+				"de": "Im letzten Kapitel löst sich endlich das Geheimnis um den verschwundenen Brief.",
+				"en": "In the last chapter the mystery of the missing letter is finally solved."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "maerchen",
+			"lemma": "Märchen",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Märchen",
+			"gloss": "fairy tale",
+			"example": {
+				"de": "Meine Großmutter erzählte uns abends oft ein Märchen vor dem Einschlafen.",
+				"en": "My grandmother often told us a fairy tale in the evening before we fell asleep."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zitat",
+			"lemma": "Zitat",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Zitate",
+			"gloss": "quotation",
+			"example": {
+				"de": "In seinem Aufsatz verwendet er ein Zitat von Goethe als Einstieg.",
+				"en": "In his essay he uses a quotation from Goethe as an opening."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "uebersetzung",
+			"lemma": "Übersetzung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Übersetzungen",
+			"gloss": "translation",
+			"example": {
+				"de": "Die deutsche Übersetzung des Romans ist erst letztes Jahr erschienen.",
+				"en": "The German translation of the novel was only published last year."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verfassen",
+			"lemma": "verfassen",
+			"pos": "verb",
+			"gloss": "to write (formal)",
+			"example": {
+				"de": "Die Autorin verfasste ihren ersten Roman innerhalb von nur sechs Monaten.",
+				"en": "The author wrote her first novel in only six months."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "uebersetzen",
+			"lemma": "übersetzen",
+			"pos": "verb",
+			"gloss": "to translate",
+			"example": {
+				"de": "Kannst du mir helfen, diesen schwierigen Brief ins Englische zu übersetzen?",
+				"en": "Can you help me translate this difficult letter into English?"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zitieren",
+			"lemma": "zitieren",
+			"pos": "verb",
+			"gloss": "to quote",
+			"example": {
+				"de": "Beim wissenschaftlichen Arbeiten muss man alle Quellen genau zitieren.",
+				"en": "In academic work you have to quote all sources precisely."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "lektuere",
+			"lemma": "Lektüre",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Lektüren",
+			"gloss": "reading matter",
+			"example": {
+				"de": "Für die lange Zugfahrt habe ich genug Lektüre dabei.",
+				"en": "I have enough reading matter with me for the long train journey."
+			},
+			"reviewed": false
+		}
+	]
+}
