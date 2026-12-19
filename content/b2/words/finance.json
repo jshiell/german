@@ -1,0 +1,144 @@
+{
+	"level": "B2",
+	"topic": "finance",
+	"words": [
+		{
+			"id": "hypothek",
+			"lemma": "Hypothek",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Hypotheken",
+			"gloss": "mortgage",
+			"example": {
+				"de": "Wir zahlen die Hypothek für unser Haus noch zwanzig Jahre lang ab.",
+				"en": "We will be paying off the mortgage on our house for another twenty years."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zins",
+			"lemma": "Zins",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Zinsen",
+			"gloss": "interest (on money)",
+			"example": {
+				"de": "Bei diesem Kredit liegt der Zins im ersten Jahr deutlich niedriger.",
+				"en": "With this loan, the interest rate is considerably lower in the first year."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "boerse",
+			"lemma": "Börse",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Börsen",
+			"gloss": "stock exchange",
+			"example": {
+				"de": "An der Börse fielen die Kurse nach der überraschenden Nachricht kräftig.",
+				"en": "On the stock exchange, prices fell sharply after the surprising news."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "aktie",
+			"lemma": "Aktie",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Aktien",
+			"gloss": "share (stock)",
+			"example": {
+				"de": "Er hat vor Jahren eine Aktie des Energiekonzerns geerbt.",
+				"en": "Years ago he inherited a share in the energy corporation."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "rente",
+			"lemma": "Rente",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Renten",
+			"gloss": "pension",
+			"example": {
+				"de": "Meine Großmutter lebt von einer kleinen Rente und etwas Erspartem.",
+				"en": "My grandmother lives on a small pension and a little savings."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "inflation",
+			"lemma": "Inflation",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "inflation",
+			"example": {
+				"de": "Die Inflation hat im letzten Jahr die Lebensmittelpreise stark erhöht.",
+				"en": "Inflation raised food prices sharply last year."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "haushalt",
+			"lemma": "Haushalt",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Haushalte",
+			"gloss": "budget (public)",
+			"example": {
+				"de": "Der Haushalt der Stadt sieht mehr Geld für Schulen und Kitas vor.",
+				"en": "The city's budget provides more money for schools and nurseries."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "investition",
+			"lemma": "Investition",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Investitionen",
+			"gloss": "investment",
+			"example": {
+				"de": "Die Investition in neue Maschinen zahlte sich schon nach zwei Jahren aus.",
+				"en": "The investment in new machines paid off after only two years."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "investieren",
+			"lemma": "investieren",
+			"pos": "verb",
+			"gloss": "to invest",
+			"example": {
+				"de": "Viele junge Leute möchten ihr Erspartes lieber in Fonds investieren.",
+				"en": "Many young people would rather invest their savings in funds."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "finanzieren",
+			"lemma": "finanzieren",
+			"pos": "verb",
+			"gloss": "to finance",
+			"example": {
+				"de": "Sie finanziert ihr Studium durch einen Nebenjob und ein Stipendium.",
+				"en": "She finances her studies through a part-time job and a scholarship."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "defizit",
+			"lemma": "Defizit",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Defizite",
+			"gloss": "deficit",
+			"example": {
+				"de": "Das Defizit der Gemeinde wuchs trotz aller Sparmaßnahmen weiter an.",
+				"en": "The municipality's deficit kept growing despite all the savings measures."
+			},
+			"reviewed": false
+		}
+	]
+}
