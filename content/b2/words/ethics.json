@@ -1,0 +1,142 @@
+{
+	"level": "B2",
+	"topic": "ethics",
+	"words": [
+		{
+			"id": "ethik",
+			"lemma": "Ethik",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "ethics",
+			"example": {
+				"de": "Ethik fragt danach, was gutes Handeln ausmacht und wie man es begründen kann.",
+				"en": "Ethics asks what makes good action and how it can be justified."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "moral",
+			"lemma": "Moral",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "morals",
+			"example": {
+				"de": "Politiker sollten nicht nur von Moral reden, sondern auch danach handeln.",
+				"en": "Politicians should not just talk about morals but also act accordingly."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gewissen",
+			"lemma": "Gewissen",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "conscience",
+			"example": {
+				"de": "Er hatte ein schlechtes Gewissen, weil er seine Freundin belogen hatte.",
+				"en": "He had a guilty conscience because he had lied to his girlfriend."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "glaube",
+			"lemma": "Glaube",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "belief",
+			"example": {
+				"de": "Der Glaube an eine bessere Zukunft gab den Menschen Kraft.",
+				"en": "The belief in a better future gave people strength."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "religion",
+			"lemma": "Religion",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Religionen",
+			"gloss": "religion",
+			"example": {
+				"de": "Religion spielt im Alltag vieler Familien weiterhin eine wichtige Rolle.",
+				"en": "Religion continues to play an important role in the everyday life of many families."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "toleranz",
+			"lemma": "Toleranz",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "tolerance",
+			"example": {
+				"de": "Zusammenleben in einer vielfältigen Gesellschaft braucht gegenseitige Toleranz und Respekt.",
+				"en": "Living together in a diverse society requires mutual tolerance and respect."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "wert",
+			"lemma": "Wert",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Werte",
+			"gloss": "value",
+			"example": {
+				"de": "Für mich hat Ehrlichkeit einen höheren Wert als schneller Erfolg.",
+				"en": "For me, honesty has a higher value than quick success."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "wuerde",
+			"lemma": "Würde",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "dignity",
+			"example": {
+				"de": "Die Würde des Menschen ist unantastbar, so steht es im Grundgesetz.",
+				"en": "Human dignity is inviolable, as it says in the Basic Law."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "pflicht",
+			"lemma": "Pflicht",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Pflichten",
+			"gloss": "duty",
+			"example": {
+				"de": "Es ist die Pflicht jedes Arztes, Verletzten sofort zu helfen.",
+				"en": "It is every doctor's duty to help the injured immediately."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "dilemma",
+			"lemma": "Dilemma",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Dilemmas",
+			"gloss": "dilemma",
+			"example": {
+				"de": "Die Ärztin stand vor einem Dilemma, denn beide Entscheidungen hatten schlimme Folgen.",
+				"en": "The doctor faced a dilemma, because both decisions had terrible consequences."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "mitgefuehl",
+			"lemma": "Mitgefühl",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "compassion",
+			"example": {
+				"de": "Mit großem Mitgefühl hörte sie dem weinenden Nachbarn zu.",
+				"en": "She listened to the crying neighbour with great compassion."
+			},
+			"reviewed": false
+		}
+	]
+}
