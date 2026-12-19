@@ -196,6 +196,10 @@
 				"passive-modal-past",
 				"time-clauses"
 			]
+		},
+		"B2": {
+			"decks": ["politics"],
+			"points": []
 		}
 	}
 }

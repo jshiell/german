@@ -1,0 +1,150 @@
+{
+	"level": "B2",
+	"topic": "politics",
+	"words": [
+		{
+			"id": "parlament",
+			"lemma": "Parlament",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Parlamente",
+			"gloss": "parliament",
+			"example": {
+				"de": "Das Parlament hat gestern lange über das neue Klimagesetz diskutiert.",
+				"en": "Parliament debated the new climate law at length yesterday."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "abgeordnete",
+			"lemma": "Abgeordnete",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Abgeordneten",
+			"gloss": "member of parliament",
+			"example": {
+				"de": "Der Abgeordnete beantwortete im Wahlkreis geduldig die Fragen der Bürger.",
+				"en": "The member of parliament patiently answered the citizens' questions in his constituency."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "waehler",
+			"lemma": "Wähler",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Wähler",
+			"gloss": "voter",
+			"alternatives": ["die Wählerin"],
+			"example": {
+				"de": "Viele Wähler waren mit dem Wahlprogramm der Regierung nicht zufrieden.",
+				"en": "Many voters were not satisfied with the government's manifesto."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "opposition",
+			"lemma": "Opposition",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "opposition",
+			"example": {
+				"de": "Die Opposition kritisierte den Haushaltsentwurf als unrealistisch und ungerecht.",
+				"en": "The opposition criticised the draft budget as unrealistic and unfair."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "minister",
+			"lemma": "Minister",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Minister",
+			"gloss": "minister",
+			"alternatives": ["die Ministerin"],
+			"example": {
+				"de": "Der Minister kündigte auf der Pressekonferenz eine umfassende Reform an.",
+				"en": "The minister announced a comprehensive reform at the press conference."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verfassung",
+			"lemma": "Verfassung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Verfassungen",
+			"gloss": "constitution",
+			"example": {
+				"de": "Die Verfassung schützt die Grundrechte jedes einzelnen Menschen im Land.",
+				"en": "The constitution protects the fundamental rights of every individual in the country."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "demokratie",
+			"lemma": "Demokratie",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Demokratien",
+			"gloss": "democracy",
+			"example": {
+				"de": "In einer Demokratie dürfen die Bürger ihre Regierung frei wählen.",
+				"en": "In a democracy, citizens may freely choose their government."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "buendnis",
+			"lemma": "Bündnis",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Bündnisse",
+			"gloss": "alliance",
+			"example": {
+				"de": "Die beiden Parteien schlossen vor der Wahl ein überraschendes Bündnis.",
+				"en": "The two parties formed a surprising alliance before the election."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "beschluss",
+			"lemma": "Beschluss",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Beschlüsse",
+			"gloss": "resolution",
+			"example": {
+				"de": "Der Stadtrat fasste nach hitziger Debatte einen einstimmigen Beschluss.",
+				"en": "After a heated debate, the city council passed a unanimous resolution."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "abstimmung",
+			"lemma": "Abstimmung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Abstimmungen",
+			"gloss": "vote",
+			"example": {
+				"de": "Bei der Abstimmung im Bundestag fehlten mehrere Abgeordnete der Koalition.",
+				"en": "Several coalition members were missing from the vote in the Bundestag."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "amtszeit",
+			"lemma": "Amtszeit",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Amtszeiten",
+			"gloss": "term of office",
+			"example": {
+				"de": "Während ihrer Amtszeit baute die Bürgermeisterin zahlreiche neue Radwege.",
+				"en": "During her term of office, the mayor built numerous new cycle paths."
+			},
+			"reviewed": false
+		}
+	]
+}
