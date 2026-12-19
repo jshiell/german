@@ -1,0 +1,145 @@
+{
+	"level": "B2",
+	"topic": "careers",
+	"words": [
+		{
+			"id": "vorstellungsgespraech",
+			"lemma": "Vorstellungsgespräch",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Vorstellungsgespräche",
+			"gloss": "job interview",
+			"example": {
+				"de": "Zum Vorstellungsgespräch sollten Sie pünktlich und gut vorbereitet erscheinen.",
+				"en": "You should arrive on time and well prepared for the job interview."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "befoerderung",
+			"lemma": "Beförderung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Beförderungen",
+			"gloss": "promotion",
+			"example": {
+				"de": "Nach fünf Jahren bekam sie endlich die ersehnte Beförderung zur Abteilungsleiterin.",
+				"en": "After five years she finally got the longed-for promotion to head of department."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "vorgesetzte",
+			"lemma": "Vorgesetzte",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Vorgesetzten",
+			"gloss": "superior",
+			"example": {
+				"de": "Mein Vorgesetzter lobt mich selten, aber er hört mir immer aufmerksam zu.",
+				"en": "My superior rarely praises me, but he always listens to me attentively."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "fortbildung",
+			"lemma": "Fortbildung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Fortbildungen",
+			"gloss": "further training",
+			"alternatives": ["die Weiterbildung"],
+			"example": {
+				"de": "Die Firma bezahlt jedem Mitarbeiter im Jahr eine Fortbildung zum Thema Datenschutz.",
+				"en": "The company pays for each employee to take a further training course on data protection every year."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "betrieb",
+			"lemma": "Betrieb",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Betriebe",
+			"gloss": "firm",
+			"example": {
+				"de": "Der Betrieb stellt seit Jahrzehnten Werkzeuge für Handwerker in der Region her.",
+				"en": "The firm has been making tools for tradespeople in the region for decades."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "karriere",
+			"lemma": "Karriere",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Karrieren",
+			"gloss": "career",
+			"example": {
+				"de": "Für ihre Karriere zog sie von Leipzig nach München.",
+				"en": "She moved from Leipzig to Munich for her career."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "einstellen",
+			"lemma": "einstellen",
+			"pos": "verb",
+			"gloss": "to hire",
+			"example": {
+				"de": "Im Herbst will das Krankenhaus zwanzig neue Pflegekräfte einstellen.",
+				"en": "In the autumn the hospital wants to hire twenty new nursing staff."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "entlassen",
+			"lemma": "entlassen",
+			"pos": "verb",
+			"gloss": "to dismiss",
+			"example": {
+				"de": "Der Chef musste wegen der schlechten Auftragslage mehrere Angestellte entlassen.",
+				"en": "The boss had to dismiss several employees because of the poor order situation."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "aufstieg",
+			"lemma": "Aufstieg",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Aufstiege",
+			"gloss": "advancement",
+			"example": {
+				"de": "Ein Studium ist heute oft die Voraussetzung für den beruflichen Aufstieg.",
+				"en": "A degree is often the prerequisite for career advancement today."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "berufserfahrung",
+			"lemma": "Berufserfahrung",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "work experience",
+			"example": {
+				"de": "Für diese Stelle brauchen Sie mindestens drei Jahre Berufserfahrung im Vertrieb.",
+				"en": "For this position you need at least three years of work experience in sales."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "arbeitsverhaeltnis",
+			"lemma": "Arbeitsverhältnis",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Arbeitsverhältnisse",
+			"gloss": "employment relationship",
+			"example": {
+				"de": "Das Arbeitsverhältnis endet nach Ablauf der Probezeit automatisch, falls niemand verlängert.",
+				"en": "The employment relationship ends automatically after the probation period unless someone extends it."
+			},
+			"reviewed": false
+		}
+	]
+}
