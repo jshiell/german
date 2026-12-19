@@ -1,0 +1,141 @@
+{
+	"level": "B2",
+	"topic": "tourism",
+	"words": [
+		{
+			"id": "tourismus",
+			"lemma": "Tourismus",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "tourism",
+			"example": {
+				"de": "Der Tourismus ist für die Küstenregion die wichtigste Einnahmequelle.",
+				"en": "Tourism is the most important source of income for the coastal region."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "reiseveranstalter",
+			"lemma": "Reiseveranstalter",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Reiseveranstalter",
+			"gloss": "tour operator",
+			"example": {
+				"de": "Der Reiseveranstalter hat die Pauschalreise wegen des Sturms kurzfristig abgesagt.",
+				"en": "The tour operator cancelled the package holiday at short notice because of the storm."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "fernweh",
+			"lemma": "Fernweh",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "wanderlust",
+			"example": {
+				"de": "Im Winter überkommt mich oft das Fernweh nach warmen, fremden Ländern.",
+				"en": "In winter I am often overcome by wanderlust for warm, faraway countries."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "hochsaison",
+			"lemma": "Hochsaison",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "peak season",
+			"example": {
+				"de": "In der Hochsaison sind die Hotels am Meer meist schon Monate vorher ausgebucht.",
+				"en": "In peak season the hotels by the sea are usually booked up months in advance."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "aufenthalt",
+			"lemma": "Aufenthalt",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Aufenthalte",
+			"gloss": "stay",
+			"example": {
+				"de": "Während ihres Aufenthalts in Wien besuchte sie jeden Tag ein anderes Museum.",
+				"en": "During her stay in Vienna she visited a different museum every day."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "rundreise",
+			"lemma": "Rundreise",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Rundreisen",
+			"gloss": "tour (several stops)",
+			"example": {
+				"de": "Wir buchen eine Rundreise durch Schottland mit sieben Stationen.",
+				"en": "We are booking a tour of Scotland with seven stops."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verreisen",
+			"lemma": "verreisen",
+			"pos": "verb",
+			"gloss": "to go away",
+			"example": {
+				"de": "Meine Eltern verreisen im Herbst gern, weil dann weniger Touristen unterwegs sind.",
+				"en": "My parents like to go away in autumn because there are fewer tourists around then."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "nebensaison",
+			"lemma": "Nebensaison",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "off-season",
+			"example": {
+				"de": "Wer in der Nebensaison reist, zahlt oft deutlich weniger für die Unterkunft.",
+				"en": "Anyone who travels in the off-season often pays much less for accommodation."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "urlaubsort",
+			"lemma": "Urlaubsort",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Urlaubsorte",
+			"gloss": "holiday resort",
+			"example": {
+				"de": "Dieser kleine Urlaubsort an der Ostsee ist besonders bei Familien beliebt.",
+				"en": "This small holiday resort on the Baltic Sea is especially popular with families."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "anreise",
+			"lemma": "Anreise",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Anreisen",
+			"gloss": "journey there",
+			"example": {
+				"de": "Die Anreise mit dem Zug dauerte wegen der Bauarbeiten fast zehn Stunden.",
+				"en": "The journey there by train took almost ten hours because of the roadworks."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "erkunden",
+			"lemma": "erkunden",
+			"pos": "verb",
+			"gloss": "to explore",
+			"example": {
+				"de": "Am ersten Tag wollen wir die Altstadt zu Fuß erkunden.",
+				"en": "On the first day we want to explore the old town on foot."
+			},
+			"reviewed": false
+		}
+	]
+}
