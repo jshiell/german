@@ -1,0 +1,146 @@
+{
+	"level": "B2",
+	"topic": "sport",
+	"words": [
+		{
+			"id": "sieg",
+			"lemma": "Sieg",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Siege",
+			"gloss": "victory",
+			"example": {
+				"de": "Der überraschende Sieg im Finale machte die Spieler über Nacht berühmt.",
+				"en": "The surprising victory in the final made the players famous overnight."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "niederlage",
+			"lemma": "Niederlage",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Niederlagen",
+			"gloss": "defeat",
+			"example": {
+				"de": "Nach der bitteren Niederlage blieb die Mannschaft lange schweigend in der Kabine.",
+				"en": "After the bitter defeat the team stayed in the changing room in silence for a long time."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "schiedsrichter",
+			"lemma": "Schiedsrichter",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Schiedsrichter",
+			"gloss": "referee",
+			"alternatives": ["die Schiedsrichterin"],
+			"example": {
+				"de": "Der Schiedsrichter zeigte dem Verteidiger wegen eines groben Fouls die rote Karte.",
+				"en": "The referee showed the defender a red card for a serious foul."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "meister",
+			"lemma": "Meister",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Meister",
+			"gloss": "champion",
+			"alternatives": ["die Meisterin"],
+			"example": {
+				"de": "Der FC Bayern wurde zum zehnten Mal in Folge deutscher Meister.",
+				"en": "FC Bayern became German champions for the tenth time in a row."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "doping",
+			"lemma": "Doping",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "doping",
+			"example": {
+				"de": "Wegen Dopings wurde der Radfahrer für vier Jahre gesperrt.",
+				"en": "The cyclist was banned for four years because of doping."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ehrgeiz",
+			"lemma": "Ehrgeiz",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "ambition",
+			"example": {
+				"de": "Mit großem Ehrgeiz trainierte die junge Schwimmerin jeden Morgen vor der Schule.",
+				"en": "With great ambition the young swimmer trained every morning before school."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "meisterschaft",
+			"lemma": "Meisterschaft",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Meisterschaften",
+			"gloss": "championship",
+			"example": {
+				"de": "Bei der Meisterschaft gewann sie überraschend zwei Goldmedaillen.",
+				"en": "At the championship she surprisingly won two gold medals."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "turnier",
+			"lemma": "Turnier",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Turniere",
+			"gloss": "tournament",
+			"example": {
+				"de": "Zum Turnier im Juli haben sich über zweihundert Teams angemeldet.",
+				"en": "More than two hundred teams have registered for the tournament in July."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "antreten",
+			"lemma": "antreten",
+			"pos": "verb",
+			"gloss": "to compete",
+			"example": {
+				"de": "Unsere Mannschaft muss am Samstag gegen den Tabellenführer antreten.",
+				"en": "Our team has to compete against the league leaders on Saturday."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "spitzensport",
+			"lemma": "Spitzensport",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "elite sport",
+			"example": {
+				"de": "Im Spitzensport entscheiden oft winzige Unterschiede über Erfolg oder Misserfolg.",
+				"en": "In elite sport, tiny differences often decide between success and failure."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "rekord",
+			"lemma": "Rekord",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Rekorde",
+			"gloss": "record",
+			"example": {
+				"de": "Sie brach den alten Rekord über hundert Meter um zwei Zehntelsekunden.",
+				"en": "She broke the old hundred-metre record by two tenths of a second."
+			},
+			"reviewed": false
+		}
+	]
+}
