@@ -1,0 +1,144 @@
+{
+	"level": "B2",
+	"topic": "nouns-prepositions",
+	"words": [
+		{
+			"id": "lust",
+			"lemma": "Lust",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "desire / feeling like (doing)",
+			"example": {
+				"de": "Nach dem langen Tag hatte niemand mehr Lust auf einen Spaziergang.",
+				"en": "After the long day, nobody felt like going for a walk any more."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "interesse",
+			"lemma": "Interesse",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Interessen",
+			"gloss": "interest (in)",
+			"example": {
+				"de": "Sie zeigt großes Interesse an moderner Architektur.",
+				"en": "She shows great interest in modern architecture."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "hinweis",
+			"lemma": "Hinweis",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Hinweise",
+			"gloss": "hint / notice (of)",
+			"example": {
+				"de": "Der Hinweis auf die Gefahr kam leider zu spät.",
+				"en": "The warning about the danger unfortunately came too late."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "abhaengigkeit",
+			"lemma": "Abhängigkeit",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "dependence (on)",
+			"example": {
+				"de": "Die Abhängigkeit von Gas ist für viele Länder ein Problem.",
+				"en": "Dependence on gas is a problem for many countries."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zustimmung",
+			"lemma": "Zustimmung",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "approval (of)",
+			"example": {
+				"de": "Der Vorstand gab seine Zustimmung zu dem neuen Konzept.",
+				"en": "The board gave its approval of the new concept."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "beteiligung",
+			"lemma": "Beteiligung",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "participation (in)",
+			"example": {
+				"de": "Die Beteiligung an der Wahl lag diesmal bei siebzig Prozent.",
+				"en": "Participation in the election was seventy percent this time."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "wunsch",
+			"lemma": "Wunsch",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Wünsche",
+			"gloss": "wish (for)",
+			"example": {
+				"de": "Sein Wunsch nach etwas Ruhe war nach der Reise verständlich.",
+				"en": "His wish for some peace and quiet was understandable after the trip."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sehnsucht",
+			"lemma": "Sehnsucht",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Sehnsüchte",
+			"gloss": "longing (for)",
+			"example": {
+				"de": "Sie spürte eine tiefe Sehnsucht nach dem Meer.",
+				"en": "She felt a deep longing for the sea."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "neigung",
+			"lemma": "Neigung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Neigungen",
+			"gloss": "inclination (towards)",
+			"example": {
+				"de": "Er hat eine Neigung zu übertriebener Vorsicht.",
+				"en": "He has an inclination towards excessive caution."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "bereitschaft",
+			"lemma": "Bereitschaft",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "willingness (to)",
+			"example": {
+				"de": "Auf beiden Seiten fehlt die Bereitschaft zu Kompromissen.",
+				"en": "On both sides there is no willingness to compromise."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "faehigkeit",
+			"lemma": "Fähigkeit",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Fähigkeiten",
+			"gloss": "ability (to)",
+			"example": {
+				"de": "Die Fähigkeit zur Selbstkritik ist im Beruf sehr wertvoll.",
+				"en": "The ability to be self-critical is very valuable at work."
+			},
+			"reviewed": false
+		}
+	]
+}
