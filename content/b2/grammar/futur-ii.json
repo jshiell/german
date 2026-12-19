@@ -1,0 +1,52 @@
+{
+	"id": "futur-ii",
+	"level": "B2",
+	"title": "Future perfect (Futur II)",
+	"explanation": "Futur II is werden + Partizip II + haben or sein. It expresses a guess about the past: Er wird den Bus verpasst haben. It also says that something will be finished by a point in the future: Bis Freitag werden wir umgezogen sein.\n\nUse sein for verbs that take sein in the Perfekt. Wohl or sicher often goes with the guess.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "futur-ii-buch",
+			"type": "choice",
+			"sentence": "Bis nächste Woche ___ ich das Buch gelesen haben.",
+			"translation": "By next week I will have read the book.",
+			"accepted": ["werde"],
+			"distractors": ["wird", "werden", "wurde"],
+			"reviewed": false
+		},
+		{
+			"id": "futur-ii-schwester",
+			"type": "choice",
+			"sentence": "Seine Schwester ___ bestimmt schon nach Hause gegangen sein.",
+			"translation": "His sister has surely gone home by now.",
+			"accepted": ["wird"],
+			"distractors": ["werden", "wirst", "wurde"],
+			"reviewed": false
+		},
+		{
+			"id": "futur-ii-projekt",
+			"type": "choice",
+			"sentence": "Bis Montag werden wir das Projekt beendet ___.",
+			"translation": "By Monday we will have finished the project.",
+			"accepted": ["haben"],
+			"distractors": ["sein", "werden", "worden"],
+			"reviewed": false
+		},
+		{
+			"id": "futur-ii-verpassen",
+			"type": "typed",
+			"sentence": "Er wird wohl den Zug ___ haben. (verpassen)",
+			"translation": "He has probably missed the train.",
+			"accepted": ["verpasst"],
+			"reviewed": false
+		},
+		{
+			"id": "futur-ii-abreisen",
+			"type": "typed",
+			"sentence": "Bis morgen werden die Gäste schon ___ sein. (abreisen)",
+			"translation": "By tomorrow the guests will already have left.",
+			"accepted": ["abgereist"],
+			"reviewed": false
+		}
+	]
+}
