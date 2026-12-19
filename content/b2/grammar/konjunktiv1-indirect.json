@@ -2,13 +2,13 @@
 	"id": "konjunktiv1-indirect",
 	"level": "B2",
 	"title": "Indirect speech (Konjunktiv I)",
-	"explanation": "Konjunktiv I reports what someone else said: Sie sagt, er sei krank. It uses the stem + -e: er habe, sie komme, er sei. Where it looks like the indicative (sie gehen), use Konjunktiv II: Die Gäste sagten, sie gingen früh.\n\nIn speech the indicative is common. Konjunktiv I is typical of news and reports.",
+	"explanation": "Konjunktiv I reports what someone else said: Sie sagt, er sei krank. It uses the stem + -e: er habe, sie komme (sein is irregular: er sei). Where it looks like the indicative (sie gehen), use Konjunktiv II: Die Gäste sagten, sie kämen später.\n\nFor the past use habe or sei + Partizip II (hätten where habe would look like the indicative): Er sagt, er habe sie nicht gesehen. In speech the indicative is common; Konjunktiv I is typical of news.",
 	"reviewed": false,
 	"items": [
 		{
 			"id": "konjunktiv1-indirect-suchen",
 			"type": "typed",
-			"sentence": "Der Sprecher sagte, die Firma ___ im Moment keine neuen Mitarbeiter. (suchen)",
+			"sentence": "Der Sprecher sagte, die Firma ___ im Moment keine neuen Mitarbeiter. (suchen, Konjunktiv I)",
 			"translation": "The spokesman said the company was not looking for new employees at the moment.",
 			"accepted": ["suche"],
 			"reviewed": false
@@ -16,7 +16,7 @@
 		{
 			"id": "konjunktiv1-indirect-arbeiten",
 			"type": "typed",
-			"sentence": "Sie berichtet, ihr Bruder ___ in München. (arbeiten)",
+			"sentence": "Sie berichtet, ihr Bruder ___ in München. (arbeiten, Konjunktiv I)",
 			"translation": "She reports that her brother works in Munich.",
 			"accepted": ["arbeite"],
 			"reviewed": false
@@ -33,8 +33,8 @@
 		{
 			"id": "konjunktiv1-indirect-hoeren",
 			"type": "choice",
-			"sentence": "Die Nachbarn sagten, sie ___ den Lärm nicht gehört.",
-			"translation": "The neighbours said they had not heard the noise.",
+			"sentence": "Die Nachbarn sagten, die Kinder ___ den Lärm nicht gehört.",
+			"translation": "The neighbours said the children had not heard the noise.",
 			"accepted": ["hätten"],
 			"distractors": ["hätte", "hättest", "hättet"],
 			"reviewed": false

@@ -45,7 +45,7 @@
 			"sentence": "Bevor die Gäste kamen, ___ das Essen schon vorbereitet worden.",
 			"translation": "Before the guests arrived, the food had already been prepared.",
 			"accepted": ["war"],
-			"distractors": ["ist", "wurde", "wird"],
+			"distractors": ["hatte", "wurde", "wird"],
 			"reviewed": false
 		}
 	]

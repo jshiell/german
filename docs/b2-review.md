@@ -81,3 +81,34 @@ No wrong articles, plurals or verb forms were found. All 88 examples contain the
 - Taste: 16
 
 Articles, plurals (including n-declension `Lieferant`/`Migrant`, `Zins`/`Zinsen`, adjectival `Abgeordneten`/`Vorgesetzten`), verb forms (`schlussfolgerte` is the regular Präteritum) and all alternatives are correct.
+
+## Batch F (points)
+
+Language review of `content/b2/grammar/` (konjunktiv2-past, konjunktiv1-indirect, passive-perfekt, zustandspassiv, passive-substitutes; 25 items) at commit `71f11ca`, against decisions 6 and 7 of plan 36. The translation is shown only after the answer (`GrammarPractice.svelte`), so it cannot rule out a distractor. Run the echo and cue scripts on every suggested sentence before applying it.
+
+| Point / item id | Field | Current | Suggested | Confidence | Reason |
+| --- | --- | --- | --- | --- | --- |
+| `konjunktiv1-indirect-hoeren` | sentence | Die Nachbarn sagten, sie ___ den Lärm nicht gehört. | Die Nachbarn sagten, die Kinder ___ den Lärm nicht gehört. / The neighbours said the children had not heard the noise. | certain | `sie` is the subject of the gapped verb (decision 7 forbids this), and with `sie` = "she" the distractor `hätte` is also correct. A plural noun subject rules out `hätte`. |
+| `konjunktiv2-past` | explanation | Verbs of movement or change take wäre; most others take hätte. | Use wäre where the Perfekt uses ist (movement, change, sein, bleiben); otherwise use hätte. | likely | The `krank` item uses `gewesen wäre`, but `sein` is neither movement nor change. Pointing to the Perfekt auxiliary covers it. |
+| `konjunktiv2-past` | explanation | There is no würde form for the past. | Do not use würde for the past. Use hätte or wäre. | likely | `würde` + perfect infinitive (`ich würde gekommen sein`) exists, though it is rare and clumsy. The current sentence is false as written. |
+| `konjunktiv1-indirect` | explanation | It uses the stem + -e: er habe, sie komme, er sei. | It uses the stem + -e: er habe, sie komme. Sein is irregular: er sei. | likely | `sei` has no `-e`, so it is a poor example of the rule it follows. |
+| `konjunktiv1-indirect` | explanation | …use Konjunktiv II: Die Gäste sagten, sie gingen früh. | …use Konjunktiv II: Die Gäste sagten, sie kämen später. | likely | `gingen` is also the indicative Präteritum, so the example does not show a distinct form. With a weak or ambiguous Konjunktiv II, grammars use `würden gehen`. `kämen` is unambiguous. |
+| `konjunktiv1-indirect` | explanation | (nothing on the past) | Add: For the past use habe or sei + Partizip II (hätten where habe would look like the indicative): Er sagt, er habe sie nicht gesehen. | likely | The `hoeren` item tests a past form (`hätten … gehört`), but the explanation teaches only present forms. Keep the paragraph at 300 characters or fewer. |
+| `konjunktiv1-indirect-suchen` | cue | (suchen) | (suchen, Konjunktiv I) | likely | The indicative `sucht`, which the explanation calls common, and the Konjunktiv II `suchte` are also correct here. The B1 `konjunktiv2-advice` items name the mood in the cue the same way. |
+| `konjunktiv1-indirect-arbeiten` | cue | (arbeiten) | (arbeiten, Konjunktiv I) | likely | Same issue: `arbeitet` is also correct and would be marked wrong. |
+| `passive-perfekt-essen` | distractors | ist | hatte | likely | After `bevor` the order of events is already clear, so the Perfekt `ist … vorbereitet worden` is acceptable, and it is common in speech. `hatte` is a real learner error, because the passive takes sein. |
+| `passive-substitutes` | explanation | Sich lassen + infinitive means it can be done: Das Problem lässt sich lösen. | …: Der Fehler lässt sich beheben. | likely | Near-echo of the item `problem` (`Das Problem lässt sich leicht lösen`), which gives away its answer. The echo script misses it because of `leicht`. |
+| `passive-substitutes` | explanation | A word with -bar means it can be done: Das Wasser ist trinkbar. | …: Die Schrift ist kaum lesbar. | likely | Near-echo of the item `brunnen` (`Das Wasser aus dem Brunnen ist nicht mehr trinkbar`), same noun and same answer. |
+| `passive-substitutes-problem` | distractors | lasse | lass | likely | `lasse` is Konjunktiv I and correct in reported speech (`Das Problem lasse sich leicht lösen, so die Ministerin`). This batch teaches that form. |
+| `passive-perfekt-vertrag` | sentence | Der Vertrag ist gestern unterschrieben ___. (werden) | Der Vertrag war schon vor der Sitzung unterschrieben ___. (werden) / The contract had already been signed before the meeting. | taste | It tests the same thing as `fenster` (`ist … ___` → `worden`). A Plusquamperfekt frame adds variety. |
+| `passive-perfekt-gebaeude` | sentence | Das Gebäude war schon vor dem Krieg ___ worden. (zerstören) | Das Gebäude war schon vor dem Krieg ___ worden. (abreißen), answer `abgerissen` / …had already been demolished before the war. | taste | Buildings are usually destroyed in a war, not before it, so `zerstört` reads oddly with `vor dem Krieg`. |
+| `passive-substitutes` | explanation | A word with -bar | An adjective in -bar | taste | More precise. |
+| `passive-substitutes-problem` | sentence | Das Problem ___ sich leicht lösen. (lässt; lassen, lasst, lasse) | Die Probleme ___ sich leicht lösen. (lassen; lässt, lasst, lass) / The problems can easily be solved. | taste | `fenster` (typed) and `problem` both test `lässt`. A plural tests `lassen`, which must be a choice item because it equals the cue verb. It also removes the explanation echo. |
+
+No other problems. Every other sentence is grammatical and natural, every other translation matches, and every other distractor is wrong for its sentence and cue. The Zustand cues (`state: …`, `action: …`) settle the `gerade gesperrt` and `verkauft` items. All typed answers are the only correct form for their cue.
+
+### Batch F summary
+
+- Certain: 1 (`konjunktiv1-indirect-hoeren`)
+- Likely: 11 (`konjunktiv2-past` explanation ×2, `konjunktiv1-indirect` explanation ×3, `suchen` and `arbeiten` cues, `passive-perfekt-essen`, `passive-substitutes` explanation ×2, `passive-substitutes-problem` distractor)
+- Taste: 4
