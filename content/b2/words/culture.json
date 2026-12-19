@@ -1,0 +1,131 @@
+{
+	"level": "B2",
+	"topic": "culture",
+	"words": [
+		{
+			"id": "erbe",
+			"lemma": "Erbe",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "heritage",
+			"example": {
+				"de": "Die Stadt will das kulturelle Erbe der Altstadt für kommende Generationen bewahren.",
+				"en": "The city wants to preserve the old town's cultural heritage for future generations."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "auffuehrung",
+			"lemma": "Aufführung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Aufführungen",
+			"gloss": "performance",
+			"example": {
+				"de": "Die Aufführung im Stadttheater dauerte fast drei Stunden und war komplett ausverkauft.",
+				"en": "The performance at the municipal theatre lasted almost three hours and was completely sold out."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "festival",
+			"lemma": "Festival",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Festivals",
+			"gloss": "festival",
+			"example": {
+				"de": "Jedes Jahr im Sommer zieht das Festival tausende Musikfans in die kleine Gemeinde.",
+				"en": "Every summer the festival draws thousands of music fans to the small town."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "kultur",
+			"lemma": "Kultur",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Kulturen",
+			"gloss": "culture",
+			"example": {
+				"de": "In einer fremden Kultur fallen einem zuerst die alltäglichen Gesten und Gewohnheiten auf.",
+				"en": "In an unfamiliar culture, you first notice the everyday gestures and habits."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "auffuehren",
+			"lemma": "aufführen",
+			"pos": "verb",
+			"gloss": "to perform",
+			"example": {
+				"de": "Die Schulklasse möchte am Jahresende ein selbst geschriebenes Theaterstück aufführen.",
+				"en": "The class would like to perform a play they wrote themselves at the end of the year."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ausstellen",
+			"lemma": "ausstellen",
+			"pos": "verb",
+			"gloss": "to exhibit",
+			"example": {
+				"de": "Das Museum will im Herbst mehrere unbekannte Gemälde des Malers ausstellen.",
+				"en": "The museum wants to exhibit several unknown paintings by the artist in autumn."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "brauch",
+			"lemma": "Brauch",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Bräuche",
+			"gloss": "custom",
+			"example": {
+				"de": "Es ist ein alter Brauch in unserem Dorf, im Frühling einen Baum zu schmücken.",
+				"en": "It is an old custom in our village to decorate a tree in spring."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "skulptur",
+			"lemma": "Skulptur",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Skulpturen",
+			"gloss": "sculpture",
+			"example": {
+				"de": "Vor dem Rathaus steht eine große Skulptur aus rostigem Stahl.",
+				"en": "In front of the town hall stands a large sculpture made of rusty steel."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "kulisse",
+			"lemma": "Kulisse",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Kulissen",
+			"gloss": "backdrop",
+			"example": {
+				"de": "Als Kulisse des Theaterstücks dienten bemalte Holzplatten und ein paar alte Möbel.",
+				"en": "Painted wooden panels and a few old pieces of furniture served as the backdrop of the play."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ensemble",
+			"lemma": "Ensemble",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Ensembles",
+			"gloss": "ensemble",
+			"example": {
+				"de": "Das Ensemble probt seit Wochen für die Premiere des neuen Stücks.",
+				"en": "The ensemble has been rehearsing for weeks for the premiere of the new play."
+			},
+			"reviewed": false
+		}
+	]
+}
