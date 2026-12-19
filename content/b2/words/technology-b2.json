@@ -1,0 +1,142 @@
+{
+	"level": "B2",
+	"topic": "technology-b2",
+	"words": [
+		{
+			"id": "entwicklung",
+			"lemma": "Entwicklung",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "development",
+			"example": {
+				"de": "Die Entwicklung des neuen Motors hat fast sieben Jahre gedauert.",
+				"en": "The development of the new engine took almost seven years."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "schnittstelle",
+			"lemma": "Schnittstelle",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Schnittstellen",
+			"gloss": "interface",
+			"example": {
+				"de": "Über eine offene Schnittstelle können andere Programme auf die Daten zugreifen.",
+				"en": "Other programs can access the data through an open interface."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "datenschutz",
+			"lemma": "Datenschutz",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "data protection",
+			"example": {
+				"de": "Beim Datenschutz gelten in Europa deutlich strengere Regeln als in den USA.",
+				"en": "When it comes to data protection, much stricter rules apply in Europe than in the USA."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "datenbank",
+			"lemma": "Datenbank",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Datenbanken",
+			"gloss": "database",
+			"example": {
+				"de": "Alle Kundendaten werden in einer zentralen Datenbank auf einem Server gespeichert.",
+				"en": "All customer data is stored in a central database on a server."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "algorithmus",
+			"lemma": "Algorithmus",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Algorithmen",
+			"gloss": "algorithm",
+			"example": {
+				"de": "Ein komplizierter Algorithmus entscheidet, welche Beiträge zuerst angezeigt werden.",
+				"en": "A complicated algorithm decides which posts are shown first."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "roboter",
+			"lemma": "Roboter",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Roboter",
+			"gloss": "robot",
+			"example": {
+				"de": "In der Fabrik schweißen Roboter die Karosserien rund um die Uhr zusammen.",
+				"en": "In the factory, robots weld the car bodies together around the clock."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "automatisierung",
+			"lemma": "Automatisierung",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "automation",
+			"example": {
+				"de": "Durch die Automatisierung der Lager gehen viele einfache Arbeitsplätze verloren.",
+				"en": "Through the automation of warehouses, many simple jobs are lost."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verschluesselung",
+			"lemma": "Verschlüsselung",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "encryption",
+			"example": {
+				"de": "Ohne Verschlüsselung könnte jeder die Nachrichten auf dem Weg mitlesen.",
+				"en": "Without encryption, anyone could read the messages along the way."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "programmieren",
+			"lemma": "programmieren",
+			"pos": "verb",
+			"gloss": "to program",
+			"example": {
+				"de": "Meine Schwester hat als Kind angefangen, kleine Spiele zu programmieren.",
+				"en": "As a child my sister started to program small games."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "digitalisierung",
+			"lemma": "Digitalisierung",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "digitalisation",
+			"example": {
+				"de": "Die Digitalisierung der Verwaltung kommt in vielen Städten nur langsam voran.",
+				"en": "The digitalisation of the administration is progressing only slowly in many cities."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "anwendung",
+			"lemma": "Anwendung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Anwendungen",
+			"gloss": "application (software)",
+			"example": {
+				"de": "Diese Anwendung läuft auf dem Handy genauso zuverlässig wie am Computer.",
+				"en": "This application runs as reliably on the phone as on the computer."
+			},
+			"reviewed": false
+		}
+	]
+}
