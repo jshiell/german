@@ -1,0 +1,145 @@
+{
+	"level": "B2",
+	"topic": "history",
+	"words": [
+		{
+			"id": "revolution",
+			"lemma": "Revolution",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Revolutionen",
+			"gloss": "revolution",
+			"example": {
+				"de": "Die Französische Revolution veränderte die politische Ordnung in ganz Europa.",
+				"en": "The French Revolution changed the political order across Europe."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "reich",
+			"lemma": "Reich",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Reiche",
+			"gloss": "empire",
+			"example": {
+				"de": "Das Römische Reich erstreckte sich zeitweise über weite Teile Europas und Nordafrikas.",
+				"en": "At times the Roman Empire stretched across large parts of Europe and North Africa."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "koenig",
+			"lemma": "König",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Könige",
+			"gloss": "king",
+			"alternatives": ["die Königin"],
+			"example": {
+				"de": "Der König ließ im 18. Jahrhundert ein prächtiges Schloss am Fluss bauen.",
+				"en": "In the 18th century the king had a magnificent palace built by the river."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "epoche",
+			"lemma": "Epoche",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Epochen",
+			"gloss": "epoch",
+			"example": {
+				"de": "Die Epoche der Aufklärung prägte das Denken vieler europäischer Länder.",
+				"en": "The Age of Enlightenment shaped the thinking of many European countries."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "besatzung",
+			"lemma": "Besatzung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Besatzungen",
+			"gloss": "occupation (military)",
+			"example": {
+				"de": "Nach dem Krieg stand die Stadt mehrere Jahre unter alliierter Besatzung.",
+				"en": "After the war the city was under Allied occupation for several years."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zeitzeuge",
+			"lemma": "Zeitzeuge",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Zeitzeugen",
+			"gloss": "eyewitness of the time",
+			"alternatives": ["die Zeitzeugin"],
+			"example": {
+				"de": "Ein Zeitzeuge berichtete den Schülern vom Alltag in der geteilten Stadt.",
+				"en": "An eyewitness of the period told the pupils about everyday life in the divided city."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "mittelalter",
+			"lemma": "Mittelalter",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "Middle Ages",
+			"example": {
+				"de": "Im Mittelalter reisten die meisten Menschen ihr Leben lang kaum aus der Heimat hinaus.",
+				"en": "In the Middle Ages most people hardly ever left their home region in their whole lives."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "erobern",
+			"lemma": "erobern",
+			"pos": "verb",
+			"gloss": "to conquer",
+			"example": {
+				"de": "Die Truppen versuchten mehrmals vergeblich, die befestigte Stadt zu erobern.",
+				"en": "The troops tried several times in vain to conquer the fortified city."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gruenden",
+			"lemma": "gründen",
+			"pos": "verb",
+			"gloss": "to found",
+			"example": {
+				"de": "Mehrere Kaufleute gründeten im Jahr 1650 eine Handelsgesellschaft am Hafen.",
+				"en": "Several merchants founded a trading company at the harbour in 1650."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "herrschaft",
+			"lemma": "Herrschaft",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "rule",
+			"example": {
+				"de": "Unter der Herrschaft des Kaisers stiegen die Steuern von Jahr zu Jahr.",
+				"en": "Under the emperor's rule, taxes rose from year to year."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "aufstand",
+			"lemma": "Aufstand",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Aufstände",
+			"gloss": "uprising",
+			"example": {
+				"de": "Der Aufstand der Bauern wurde nach wenigen Monaten blutig niedergeschlagen.",
+				"en": "The peasants' uprising was bloodily crushed after a few months."
+			},
+			"reviewed": false
+		}
+	]
+}
