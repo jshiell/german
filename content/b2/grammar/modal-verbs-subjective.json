@@ -1,0 +1,52 @@
+{
+	"id": "modal-verbs-subjective",
+	"level": "B2",
+	"title": "Modal verbs for assumptions and reports",
+	"explanation": "A modal verb can judge whether something is true. Müssen shows a strong presumption: Er muss krank sein. Dürfte and könnte show probability and possibility. Sollen says that others report it: Er soll reich sein. Wollen says that the subject claims it: Sie will das gewusst haben.\n\nFor the past use the perfect infinitive: Er muss gestern hier gewesen sein.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "modal-verbs-subjective-minister",
+			"type": "choice",
+			"sentence": "Laut Zeitung ___ der Minister zurücktreten. (others report it)",
+			"translation": "According to the newspaper the minister is said to be resigning.",
+			"accepted": ["soll"],
+			"distractors": ["will", "muss", "darf"],
+			"reviewed": false
+		},
+		{
+			"id": "modal-verbs-subjective-zeuge",
+			"type": "choice",
+			"sentence": "Er behauptet, er ___ den Täter gesehen haben. (the subject claims it)",
+			"translation": "He claims to have seen the culprit.",
+			"accepted": ["will"],
+			"distractors": ["soll", "muss", "kann"],
+			"reviewed": false
+		},
+		{
+			"id": "modal-verbs-subjective-licht",
+			"type": "choice",
+			"sentence": "Das Licht ist an, also ___ er zu Hause sein. (strong presumption)",
+			"translation": "The light is on, so he must be at home.",
+			"accepted": ["muss"],
+			"distractors": ["soll", "will", "darf"],
+			"reviewed": false
+		},
+		{
+			"id": "modal-verbs-subjective-schwester",
+			"type": "typed",
+			"sentence": "Seine Schwester ___ gestern in Berlin gewesen sein, aber ich habe sie nicht gesehen. (sollen, others say so)",
+			"translation": "His sister is said to have been in Berlin yesterday, but I did not see her.",
+			"accepted": ["soll"],
+			"reviewed": false
+		},
+		{
+			"id": "modal-verbs-subjective-geld",
+			"type": "typed",
+			"sentence": "Der Nachbar ___ viel Geld verdient haben, so wie er lebt. (müssen, strong presumption)",
+			"translation": "The neighbour must have earned a lot of money, judging by how he lives.",
+			"accepted": ["muss"],
+			"reviewed": false
+		}
+	]
+}
