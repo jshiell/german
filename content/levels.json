@@ -229,7 +229,8 @@
 				"comparison",
 				"time-sequence",
 				"attitudes",
-				"behaviour"
+				"behaviour",
+				"communication"
 			],
 			"points": []
 		}

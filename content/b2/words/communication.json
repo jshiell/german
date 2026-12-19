@@ -1,0 +1,142 @@
+{
+	"level": "B2",
+	"topic": "communication",
+	"words": [
+		{
+			"id": "verstaendigung",
+			"lemma": "Verständigung",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "communication",
+			"example": {
+				"de": "Die Verständigung im Ausland klappte trotz der Sprachbarriere erstaunlich gut.",
+				"en": "Communication abroad worked surprisingly well despite the language barrier."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "missverstaendnis",
+			"lemma": "Missverständnis",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Missverständnisse",
+			"gloss": "misunderstanding",
+			"example": {
+				"de": "Das Missverständnis entstand durch eine unklare E-Mail.",
+				"en": "The misunderstanding arose from an unclear email."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "aussage",
+			"lemma": "Aussage",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Aussagen",
+			"gloss": "statement",
+			"example": {
+				"de": "Die Aussage des Zeugen widersprach den Angaben des Angeklagten.",
+				"en": "The witness's statement contradicted the defendant's account."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "einwand",
+			"lemma": "Einwand",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Einwände",
+			"gloss": "objection",
+			"example": {
+				"de": "Gegen den Vorschlag gab es einen berechtigten Einwand.",
+				"en": "There was a justified objection to the proposal."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ansicht",
+			"lemma": "Ansicht",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Ansichten",
+			"gloss": "view",
+			"example": {
+				"de": "Ich bin anderer Ansicht als du, was das Budget betrifft.",
+				"en": "I am of a different view from you as far as the budget is concerned."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ausdruck",
+			"lemma": "Ausdruck",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Ausdrücke",
+			"gloss": "expression",
+			"example": {
+				"de": "Dieser Ausdruck ist in der Umgangssprache sehr verbreitet.",
+				"en": "This expression is very common in colloquial speech."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "auskunft",
+			"lemma": "Auskunft",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Auskünfte",
+			"gloss": "information",
+			"example": {
+				"de": "Am Schalter bekam sie freundlich Auskunft über die Verbindungen.",
+				"en": "At the counter she was kindly given information about the connections."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gespraech",
+			"lemma": "Gespräch",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Gespräche",
+			"gloss": "conversation",
+			"example": {
+				"de": "Nach dem langen Gespräch fühlte er sich deutlich besser.",
+				"en": "After the long conversation he felt much better."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "erwaehnen",
+			"lemma": "erwähnen",
+			"pos": "verb",
+			"gloss": "to mention",
+			"example": {
+				"de": "In seiner Rede erwähnte er auch die Arbeit der Freiwilligen.",
+				"en": "In his speech he also mentioned the work of the volunteers."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "betonen",
+			"lemma": "betonen",
+			"pos": "verb",
+			"gloss": "to stress",
+			"example": {
+				"de": "Die Ministerin betonte, wie wichtig eine schnelle Lösung sei.",
+				"en": "The minister stressed how important a quick solution was."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "einwenden",
+			"lemma": "einwenden",
+			"pos": "verb",
+			"gloss": "to object",
+			"example": {
+				"de": "Der Kollege wandte ein, dass der Zeitplan zu knapp sei.",
+				"en": "The colleague objected that the schedule was too tight."
+			},
+			"reviewed": false
+		}
+	]
+}
