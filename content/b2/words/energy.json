@@ -1,0 +1,140 @@
+{
+	"level": "B2",
+	"topic": "energy",
+	"words": [
+		{
+			"id": "kraftwerk",
+			"lemma": "Kraftwerk",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Kraftwerke",
+			"gloss": "power plant",
+			"example": {
+				"de": "Das alte Kraftwerk am Fluss versorgt noch immer die halbe Stadt mit Strom.",
+				"en": "The old power plant on the river still supplies half the city with electricity."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "windkraft",
+			"lemma": "Windkraft",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "wind power",
+			"example": {
+				"de": "An der Küste wird die Windkraft schon seit Jahrzehnten intensiv genutzt.",
+				"en": "On the coast, wind power has been used intensively for decades."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "solaranlage",
+			"lemma": "Solaranlage",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Solaranlagen",
+			"gloss": "solar installation",
+			"example": {
+				"de": "Auf dem Dach unserer Schule steht seit letztem Jahr eine große Solaranlage.",
+				"en": "For the last year there has been a large solar installation on the roof of our school."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "atomkraft",
+			"lemma": "Atomkraft",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "nuclear power",
+			"example": {
+				"de": "Über die Atomkraft wird in vielen Ländern immer noch heftig gestritten.",
+				"en": "Nuclear power is still hotly disputed in many countries."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "brennstoff",
+			"lemma": "Brennstoff",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Brennstoffe",
+			"gloss": "fuel",
+			"example": {
+				"de": "Als Brennstoff für die Heizung verwendet der Betrieb jetzt Holzpellets.",
+				"en": "The company now uses wood pellets as fuel for the heating."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verbrauch",
+			"lemma": "Verbrauch",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "consumption",
+			"example": {
+				"de": "Der Verbrauch meines neuen Autos liegt bei nur fünf Litern auf hundert Kilometer.",
+				"en": "The consumption of my new car is only five litres per hundred kilometres."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "kohle",
+			"lemma": "Kohle",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "coal",
+			"example": {
+				"de": "Bis 2038 soll in Deutschland kein Strom mehr aus Kohle erzeugt werden.",
+				"en": "By 2038 no more electricity is supposed to be generated from coal in Germany."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "erdoel",
+			"lemma": "Erdöl",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "crude oil",
+			"example": {
+				"de": "Viele Länder im Nahen Osten verdienen ihr Geld hauptsächlich mit Erdöl.",
+				"en": "Many countries in the Middle East earn their money mainly from crude oil."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "wasserkraft",
+			"lemma": "Wasserkraft",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "hydropower",
+			"example": {
+				"de": "In den Alpen liefert die Wasserkraft einen großen Teil des Stroms.",
+				"en": "In the Alps, hydropower supplies a large share of the electricity."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "einsparen",
+			"lemma": "einsparen",
+			"pos": "verb",
+			"gloss": "to save (cut consumption)",
+			"example": {
+				"de": "Mit besserer Dämmung lässt sich jedes Jahr viel Heizenergie einsparen.",
+				"en": "With better insulation a lot of heating energy can be saved every year."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ausstoss",
+			"lemma": "Ausstoß",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "emissions",
+			"example": {
+				"de": "Der Ausstoß von Kohlendioxid muss in den nächsten Jahren deutlich sinken.",
+				"en": "The emission of carbon dioxide must fall significantly in the coming years."
+			},
+			"reviewed": false
+		}
+	]
+}
