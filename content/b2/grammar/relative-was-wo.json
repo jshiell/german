@@ -1,0 +1,51 @@
+{
+	"id": "relative-was-wo",
+	"level": "B2",
+	"title": "Relative clauses with was and wo",
+	"explanation": "Use was after alles, etwas, nichts, vieles and a neuter superlative, and to refer to a whole clause: Das ist alles, was ich weiß. Use wo for a place or a time: Das ist die Stadt, wo ich geboren wurde.\n\nAfter a preposition, was becomes wo(r)-: Das ist etwas, worüber ich nachdenke. Use wor- before a vowel: woran, worauf, worüber.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "relative-was-wo-alles",
+			"type": "choice",
+			"sentence": "Das ist alles, ___ ich dir sagen kann.",
+			"translation": "That is all I can tell you.",
+			"accepted": ["was"],
+			"distractors": ["das", "dass", "wo"],
+			"reviewed": false
+		},
+		{
+			"id": "relative-was-wo-rennen",
+			"type": "choice",
+			"sentence": "Er hat das Rennen gewonnen, ___ alle überrascht hat.",
+			"translation": "He won the race, which surprised everyone.",
+			"accepted": ["was"],
+			"distractors": ["wer", "wo", "wie"],
+			"reviewed": false
+		},
+		{
+			"id": "relative-was-wo-beste",
+			"type": "typed",
+			"sentence": "Das ist das Beste, ___ mir passieren konnte. (what)",
+			"translation": "That is the best thing that could happen to me.",
+			"accepted": ["was"],
+			"reviewed": false
+		},
+		{
+			"id": "relative-was-wo-dorf",
+			"type": "typed",
+			"sentence": "Das Dorf, ___ ich aufgewachsen bin, liegt im Norden. (where, one word)",
+			"translation": "The village where I grew up is in the north.",
+			"accepted": ["wo"],
+			"reviewed": false
+		},
+		{
+			"id": "relative-was-wo-denken",
+			"type": "typed",
+			"sentence": "Das ist etwas, ___ ich oft denke. (wo- + an)",
+			"translation": "That is something I often think about.",
+			"accepted": ["woran"],
+			"reviewed": false
+		}
+	]
+}
