@@ -1,0 +1,146 @@
+{
+	"level": "B2",
+	"topic": "agriculture",
+	"words": [
+		{
+			"id": "landwirtschaft",
+			"lemma": "Landwirtschaft",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "agriculture",
+			"example": {
+				"de": "Die Landwirtschaft beschäftigt in dieser Region immer weniger Menschen als früher.",
+				"en": "Agriculture employs fewer and fewer people in this region than it used to."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "landwirt",
+			"lemma": "Landwirt",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Landwirte",
+			"gloss": "farmer",
+			"alternatives": ["die Landwirtin"],
+			"example": {
+				"de": "Der Landwirt steht jeden Morgen um fünf Uhr auf und füttert die Kühe.",
+				"en": "The farmer gets up at five every morning and feeds the cows."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ernte",
+			"lemma": "Ernte",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Ernten",
+			"gloss": "harvest",
+			"example": {
+				"de": "Wegen des Regens fiel die Ernte in diesem Sommer deutlich schlechter aus.",
+				"en": "Because of the rain the harvest turned out much worse this summer."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "boden",
+			"lemma": "Boden",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Böden",
+			"gloss": "soil",
+			"example": {
+				"de": "Auf einem fruchtbaren Boden wachsen Kartoffeln und Rüben besonders gut.",
+				"en": "Potatoes and beets grow especially well in fertile soil."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "duenger",
+			"lemma": "Dünger",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Dünger",
+			"gloss": "fertiliser",
+			"example": {
+				"de": "Zu viel Dünger belastet langfristig das Grundwasser in der Umgebung.",
+				"en": "Too much fertiliser pollutes the groundwater in the surrounding area in the long term."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "getreide",
+			"lemma": "Getreide",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "grain",
+			"example": {
+				"de": "Weizen und Roggen sind die wichtigsten Getreide, die hier angebaut werden.",
+				"en": "Wheat and rye are the most important grains grown here."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "viehzucht",
+			"lemma": "Viehzucht",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "livestock farming",
+			"example": {
+				"de": "Im Allgäu spielt die Viehzucht seit Jahrhunderten eine wichtige Rolle.",
+				"en": "In the Allgäu, livestock farming has played an important role for centuries."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "bauernhof",
+			"lemma": "Bauernhof",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Bauernhöfe",
+			"gloss": "farm",
+			"example": {
+				"de": "Meine Großeltern leben auf einem kleinen Bauernhof mit Hühnern und Schafen.",
+				"en": "My grandparents live on a small farm with chickens and sheep."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "duerre",
+			"lemma": "Dürre",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Dürren",
+			"gloss": "drought",
+			"example": {
+				"de": "Nach der langen Dürre waren viele Felder völlig ausgetrocknet.",
+				"en": "After the long drought many fields were completely dried out."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "pestizid",
+			"lemma": "Pestizid",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Pestizide",
+			"gloss": "pesticide",
+			"example": {
+				"de": "Dieses Pestizid ist in der Europäischen Union seit zwei Jahren verboten.",
+				"en": "This pesticide has been banned in the European Union for two years."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "bio-landwirtschaft",
+			"lemma": "Bio-Landwirtschaft",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "organic farming",
+			"example": {
+				"de": "Die Bio-Landwirtschaft verzichtet auf chemische Mittel und setzt auf natürliche Kreisläufe.",
+				"en": "Organic farming does without chemical agents and relies on natural cycles."
+			},
+			"reviewed": false
+		}
+	]
+}
