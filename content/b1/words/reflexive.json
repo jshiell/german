@@ -134,7 +134,7 @@
 				"de": "Ich konzentriere mich auf die Arbeit.",
 				"en": "I concentrate on my work."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-bedanken",
@@ -146,7 +146,7 @@
 				"de": "Er hat sich bei mir für das Geschenk bedankt.",
 				"en": "He thanked me for the present."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

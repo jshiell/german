@@ -134,7 +134,7 @@
 				"de": "Sogar mein Opa spielt Computerspiele.",
 				"en": "Even my grandad plays computer games."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fast",
@@ -146,7 +146,7 @@
 				"de": "Ich habe fast alles vergessen.",
 				"en": "I have forgotten almost everything."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "inzwischen",
@@ -158,7 +158,7 @@
 				"de": "Inzwischen ist es dunkel geworden.",
 				"en": "It has got dark by now."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "jedoch",
@@ -169,7 +169,7 @@
 				"de": "Er wollte kommen, er hatte jedoch keine Zeit.",
 				"en": "He wanted to come; however, he had no time."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

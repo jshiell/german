@@ -133,7 +133,7 @@
 				"de": "Entweder kommst du mit, oder du bleibst hier.",
 				"en": "Either you come along or you stay here."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "weder-noch",
@@ -145,7 +145,7 @@
 				"de": "Er hat weder Zeit noch Geld.",
 				"en": "He has neither time nor money."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sowohl-als-auch",
@@ -157,7 +157,7 @@
 				"de": "Sie spricht sowohl Deutsch als auch Englisch.",
 				"en": "She speaks both German and English."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "seitdem",
@@ -169,7 +169,7 @@
 				"de": "Seitdem ich in Berlin wohne, fahre ich mehr Rad.",
 				"en": "Since I moved to Berlin, I have been cycling more."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sodass",
@@ -181,7 +181,7 @@
 				"de": "Es regnete stark, sodass wir zu Hause blieben.",
 				"en": "It rained hard, so we stayed at home."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "statt",
@@ -193,7 +193,7 @@
 				"de": "Statt eines Autos kauft er ein Fahrrad.",
 				"en": "Instead of a car he buys a bicycle."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "innerhalb",
@@ -204,7 +204,7 @@
 				"de": "Innerhalb einer Woche bekommst du eine Antwort.",
 				"en": "Within a week you will get an answer."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ausserhalb",
@@ -215,7 +215,7 @@
 				"de": "Außerhalb der Stadt ist es ruhig.",
 				"en": "Outside the city it is quiet."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gegenueber",
@@ -226,7 +226,7 @@
 				"de": "Gegenüber dem Bahnhof gibt es ein Café.",
 				"en": "Opposite the station there is a café."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
