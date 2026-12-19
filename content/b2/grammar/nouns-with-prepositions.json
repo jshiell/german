@@ -1,0 +1,52 @@
+{
+	"id": "nouns-with-prepositions",
+	"level": "B2",
+	"title": "Nouns with fixed prepositions",
+	"explanation": "Many nouns need one fixed preposition, often the same as the related verb: die Angst vor, das Interesse an, die Hoffnung auf, die Verantwortung für, der Ärger über.\n\nLearn the preposition with the noun: die Angst vor dem Test, das Interesse an Musik.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "nouns-with-prepositions-spinnen",
+			"type": "typed",
+			"sentence": "Sie hat große Angst ___ Spinnen. (preposition)",
+			"translation": "She is very afraid of spiders.",
+			"accepted": ["vor"],
+			"reviewed": false
+		},
+		{
+			"id": "nouns-with-prepositions-geschichte",
+			"type": "typed",
+			"sentence": "Sein Interesse ___ Geschichte ist groß. (preposition)",
+			"translation": "His interest in history is great.",
+			"accepted": ["an"],
+			"reviewed": false
+		},
+		{
+			"id": "nouns-with-prepositions-kinder",
+			"type": "choice",
+			"sentence": "Die Eltern tragen die Verantwortung ___ ihre Kinder.",
+			"translation": "The parents bear the responsibility for their children.",
+			"accepted": ["für"],
+			"distractors": ["von", "an", "zu"],
+			"reviewed": false
+		},
+		{
+			"id": "nouns-with-prepositions-einigung",
+			"type": "choice",
+			"sentence": "Wir haben die Hoffnung ___ eine Einigung nicht aufgegeben.",
+			"translation": "We have not given up hope of an agreement.",
+			"accepted": ["auf"],
+			"distractors": ["über", "an", "mit"],
+			"reviewed": false
+		},
+		{
+			"id": "nouns-with-prepositions-verspaetung",
+			"type": "choice",
+			"sentence": "Sein Ärger ___ die Verspätung war groß.",
+			"translation": "His annoyance at the delay was great.",
+			"accepted": ["über"],
+			"distractors": ["an", "vor", "mit"],
+			"reviewed": false
+		}
+	]
+}
