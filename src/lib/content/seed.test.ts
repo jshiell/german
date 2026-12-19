@@ -103,7 +103,7 @@ describe('seed content', () => {
 		['A1', 24],
 		['A2', 14],
 		['B1', 17],
-		['B2', 0]
+		['B2', 4]
 	];
 
 	it.each(DETERMINER_ITEMS)('names the noun of every %s determiner gap', (level, count) => {

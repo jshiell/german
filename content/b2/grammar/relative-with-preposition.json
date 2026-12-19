@@ -1,0 +1,68 @@
+{
+	"id": "relative-with-preposition",
+	"level": "B2",
+	"title": "Relative pronouns after a preposition",
+	"explanation": "After a preposition the relative pronoun takes the case that the preposition needs. Its gender and number come from the noun it refers to: Das ist der Ort, an dem wir uns trafen (an + dative).\n\nThe preposition stands directly before the pronoun. The plural dative is denen: Das sind Freunde, mit denen ich reise.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "relative-with-preposition-kollege",
+			"type": "typed",
+			"sentence": "Der Kollege, mit ___ ich arbeite, ist nett. (colleague, masculine)",
+			"translation": "The colleague I work with is nice.",
+			"accepted": ["dem"],
+			"noun": {
+				"word": "Kollege",
+				"gender": "masculine"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "relative-with-preposition-frau",
+			"type": "typed",
+			"sentence": "Die Frau, für ___ ich das Geschenk kaufe, ist meine Tante. (woman)",
+			"translation": "The woman I am buying the present for is my aunt.",
+			"accepted": ["die"],
+			"noun": {
+				"word": "Frau",
+				"gender": "feminine"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "relative-with-preposition-haus",
+			"type": "choice",
+			"sentence": "Das Haus, in ___ wir wohnen, ist sehr alt.",
+			"translation": "The house we live in is very old.",
+			"accepted": ["dem"],
+			"distractors": ["das", "den", "der"],
+			"noun": {
+				"word": "Haus",
+				"gender": "neuter"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "relative-with-preposition-kinder",
+			"type": "choice",
+			"sentence": "Die Kinder, mit ___ er spielt, sind seine Nichten.",
+			"translation": "The children he is playing with are his nieces.",
+			"accepted": ["denen"],
+			"distractors": ["dem", "den", "die"],
+			"reviewed": false
+		},
+		{
+			"id": "relative-with-preposition-park",
+			"type": "choice",
+			"sentence": "Der Park, durch ___ wir gehen, ist groß.",
+			"translation": "The park we are walking through is large.",
+			"accepted": ["den"],
+			"distractors": ["dem", "der", "denen"],
+			"noun": {
+				"word": "Park",
+				"gender": "masculine"
+			},
+			"reviewed": false
+		}
+	]
+}
