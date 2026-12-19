@@ -1,0 +1,143 @@
+{
+	"level": "B2",
+	"topic": "comparison",
+	"words": [
+		{
+			"id": "vergleich",
+			"lemma": "Vergleich",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Vergleiche",
+			"gloss": "comparison",
+			"example": {
+				"de": "Im Vergleich zum Vorjahr ist der Umsatz deutlich gestiegen.",
+				"en": "Compared with the previous year, sales have risen significantly."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verhaeltnis",
+			"lemma": "Verhältnis",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Verhältnisse",
+			"gloss": "ratio",
+			"example": {
+				"de": "Das Verhältnis von Preis und Leistung stimmt bei diesem Gerät.",
+				"en": "The ratio of price to performance is right for this device."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "anteil",
+			"lemma": "Anteil",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Anteile",
+			"gloss": "share",
+			"example": {
+				"de": "Der Anteil der Frauen im Vorstand liegt bei vierzig Prozent.",
+				"en": "The share of women on the board is forty percent."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "mass",
+			"lemma": "Maß",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Maße",
+			"gloss": "measure",
+			"example": {
+				"de": "Bevor wir das Regal bestellen, nehmen wir das genaue Maß der Wand.",
+				"en": "Before we order the shelf, we will take the exact measurement of the wall."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sich-unterscheiden",
+			"lemma": "sich unterscheiden",
+			"pos": "verb",
+			"gloss": "to differ",
+			"example": {
+				"de": "Die beiden Brüder unterscheiden sich in ihrem Humor stark voneinander.",
+				"en": "The two brothers differ greatly from each other in their sense of humour."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ueberwiegen",
+			"lemma": "überwiegen",
+			"pos": "verb",
+			"gloss": "to predominate",
+			"example": {
+				"de": "Bei dieser Umfrage überwiegen die positiven Antworten klar.",
+				"en": "In this survey, the positive answers clearly predominate."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "entsprechen",
+			"lemma": "entsprechen",
+			"pos": "verb",
+			"gloss": "to correspond to",
+			"example": {
+				"de": "Das Ergebnis entspricht nicht ganz unseren Erwartungen.",
+				"en": "The result does not quite correspond to our expectations."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gegenpol",
+			"lemma": "Gegenpol",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Gegenpole",
+			"gloss": "opposite pole",
+			"example": {
+				"de": "Die ruhige Insel bildet den Gegenpol zur lauten Hauptstadt.",
+				"en": "The quiet island forms the opposite pole to the noisy capital."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gemeinsamkeit",
+			"lemma": "Gemeinsamkeit",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Gemeinsamkeiten",
+			"gloss": "commonality",
+			"example": {
+				"de": "Trotz aller Unterschiede haben die beiden Städte einige Gemeinsamkeiten.",
+				"en": "Despite all the differences, the two cities have some things in common."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "massstab",
+			"lemma": "Maßstab",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Maßstäbe",
+			"gloss": "yardstick",
+			"example": {
+				"de": "Für die Bewertung setzt die Schule hohe Maßstäbe.",
+				"en": "The school sets high standards for the assessment."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "abweichung",
+			"lemma": "Abweichung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Abweichungen",
+			"gloss": "deviation",
+			"example": {
+				"de": "Kleine Abweichungen vom Plan sind bei einem Bauprojekt normal.",
+				"en": "Small deviations from the plan are normal in a building project."
+			},
+			"reviewed": false
+		}
+	]
+}
