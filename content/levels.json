@@ -240,7 +240,7 @@
 				"connectors-adverbs",
 				"fixed-phrases"
 			],
-			"points": ["konjunktiv2-past"]
+			"points": ["konjunktiv2-past", "konjunktiv1-indirect"]
 		}
 	}
 }
