@@ -3,7 +3,7 @@
 	"level": "B1",
 	"title": "Passive with a modal and in the past",
 	"explanation": "With a modal verb the passive ends in participle + werden: Die Rechnung muss bezahlt werden. The modal carries the person and tense; werden stays an infinitive at the end.\n\nIn the past, use wurde (singular) or wurden (plural) + participle: Das Haus wurde 1900 gebaut. Sein + participle is different: it describes a state, not an action.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "passive-modal-past-hausaufgaben",
@@ -12,7 +12,7 @@
 			"translation": "The homework has to be done today.",
 			"accepted": ["werden"],
 			"distractors": ["worden", "geworden", "wurden", "wird"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "passive-modal-past-muell",
@@ -20,7 +20,7 @@
 			"sentence": "Der Müll kann hier nicht ___ werden. (recyceln)",
 			"translation": "The rubbish cannot be recycled here.",
 			"accepted": ["recycelt"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "passive-modal-past-auto",
@@ -29,7 +29,7 @@
 			"translation": "Yesterday the car was repaired.",
 			"accepted": ["wurde"],
 			"distractors": ["wurden", "wird", "worden"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "passive-modal-past-bruecken",
@@ -37,7 +37,7 @@
 			"sentence": "Letztes Jahr ___ viele alte Brücken saniert. (werden, plural)",
 			"translation": "Last year many old bridges were renovated.",
 			"accepted": ["wurden"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "passive-modal-past-brief",
@@ -45,7 +45,7 @@
 			"sentence": "Der Brief wurde gestern ___. (schreiben)",
 			"translation": "The letter was written yesterday.",
 			"accepted": ["geschrieben"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

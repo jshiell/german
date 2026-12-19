@@ -3,7 +3,7 @@
 	"level": "B1",
 	"title": "Two-part connectors",
 	"explanation": "Some connectors come in pairs: entweder ... oder (either ... or), weder ... noch (neither ... nor), sowohl ... als auch (both ... and). They join words or whole clauses of equal rank.\n\nIn je ... desto (the more ... the more) the je-clause has the verb last and the desto-clause has it second: Je älter er wird, desto ruhiger wird er. Umso can replace desto.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "two-part-connectors-weder",
@@ -12,7 +12,7 @@
 			"translation": "Neither Tom nor Anna is coming to the party.",
 			"accepted": ["Weder"],
 			"distractors": ["Entweder", "Sowohl", "Je"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "two-part-connectors-entweder",
@@ -21,7 +21,7 @@
 			"translation": "Either you take the bus or you walk.",
 			"accepted": ["Entweder"],
 			"distractors": ["Weder", "Sowohl", "Je"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "two-part-connectors-sowohl",
@@ -29,7 +29,7 @@
 			"sentence": "Er spielt sowohl Gitarre ___ auch Klavier. (both ... and)",
 			"translation": "He plays both guitar and piano.",
 			"accepted": ["als", "wie"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "two-part-connectors-je",
@@ -37,7 +37,7 @@
 			"sentence": "Je früher wir fahren, ___ weniger Verkehr gibt es. (je ... desto)",
 			"translation": "The earlier we leave, the less traffic there is.",
 			"accepted": ["desto", "umso"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "two-part-connectors-noch",
@@ -45,7 +45,7 @@
 			"sentence": "Ich mag weder Käse ___ Wurst. (neither ... nor)",
 			"translation": "I like neither cheese nor sausage.",
 			"accepted": ["noch"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
