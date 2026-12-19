@@ -1,0 +1,139 @@
+{
+	"level": "B2",
+	"topic": "press",
+	"words": [
+		{
+			"id": "meldung",
+			"lemma": "Meldung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Meldungen",
+			"gloss": "news item",
+			"example": {
+				"de": "Die Meldung über den Brand erschien schon am Morgen auf allen Nachrichtenseiten.",
+				"en": "The news item about the fire appeared on all the news sites early in the morning."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "kommentar",
+			"lemma": "Kommentar",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Kommentare",
+			"gloss": "commentary",
+			"example": {
+				"de": "Der Kommentar der Chefredakteurin zur Wahl wurde im Netz viel diskutiert.",
+				"en": "The editor-in-chief's commentary on the election was widely discussed online."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zensur",
+			"lemma": "Zensur",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "censorship",
+			"example": {
+				"de": "In manchen Ländern findet eine strenge Zensur statt, und kritische Artikel verschwinden.",
+				"en": "In some countries strict censorship takes place, and critical articles disappear."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "berichterstattung",
+			"lemma": "Berichterstattung",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "coverage",
+			"example": {
+				"de": "Viele Leser waren mit der einseitigen Berichterstattung des Senders unzufrieden.",
+				"en": "Many viewers were dissatisfied with the broadcaster's one-sided coverage."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "quelle",
+			"lemma": "Quelle",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Quellen",
+			"gloss": "source",
+			"example": {
+				"de": "Eine Journalistin darf den Namen ihrer Quelle niemals ohne Erlaubnis verraten.",
+				"en": "A journalist must never reveal the name of her source without permission."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "oeffentlichkeit",
+			"lemma": "Öffentlichkeit",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "the public",
+			"example": {
+				"de": "Erst nach Wochen wurde der Skandal der Öffentlichkeit bekannt.",
+				"en": "Only after weeks did the scandal become known to the public."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "presse",
+			"lemma": "Presse",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "press",
+			"example": {
+				"de": "Der Minister traf sich nach der Sitzung kurz mit der Presse vor dem Gebäude.",
+				"en": "After the meeting the minister briefly met the press outside the building."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "auflage",
+			"lemma": "Auflage",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Auflagen",
+			"gloss": "circulation",
+			"example": {
+				"de": "Die Auflage der Tageszeitung ist in den letzten zehn Jahren stark gesunken.",
+				"en": "The circulation of the daily newspaper has fallen sharply over the last ten years."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "berichten",
+			"lemma": "berichten",
+			"pos": "verb",
+			"gloss": "to report",
+			"example": {
+				"de": "Mehrere Zeitungen berichten heute ausführlich über die Verhandlungen in Brüssel.",
+				"en": "Several newspapers report in detail today on the negotiations in Brussels."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "veroeffentlichen",
+			"lemma": "veröffentlichen",
+			"pos": "verb",
+			"gloss": "to publish",
+			"example": {
+				"de": "Die Redaktion will den Bericht erst morgen früh online veröffentlichen.",
+				"en": "The editorial team wants to publish the report online only tomorrow morning."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "recherchieren",
+			"lemma": "recherchieren",
+			"pos": "verb",
+			"gloss": "to research (a story)",
+			"example": {
+				"de": "Der Reporter musste monatelang recherchieren, bevor er die Geschichte schreiben konnte.",
+				"en": "The reporter had to research for months before he could write the story."
+			},
+			"reviewed": false
+		}
+	]
+}
