@@ -1,0 +1,144 @@
+{
+	"level": "B2",
+	"topic": "development",
+	"words": [
+		{
+			"id": "wandel",
+			"lemma": "Wandel",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "change",
+			"example": {
+				"de": "Die Stadt befindet sich seit Jahren in einem tiefgreifenden Wandel.",
+				"en": "The city has been undergoing profound change for years."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "wachstum",
+			"lemma": "Wachstum",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "growth",
+			"example": {
+				"de": "Das Wachstum der Wirtschaft verlangsamte sich im letzten Quartal.",
+				"en": "The growth of the economy slowed down in the last quarter."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "rueckgang",
+			"lemma": "Rückgang",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Rückgänge",
+			"gloss": "decline",
+			"example": {
+				"de": "Ein Rückgang der Besucherzahlen bereitet dem Museum Sorgen.",
+				"en": "A decline in visitor numbers is worrying the museum."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "anstieg",
+			"lemma": "Anstieg",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Anstiege",
+			"gloss": "rise",
+			"example": {
+				"de": "Der plötzliche Anstieg der Preise überraschte alle Kunden.",
+				"en": "The sudden rise in prices surprised all the customers."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "uebergang",
+			"lemma": "Übergang",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Übergänge",
+			"gloss": "transition",
+			"example": {
+				"de": "Der Übergang von der Schule in den Beruf fällt vielen schwer.",
+				"en": "The transition from school to work is hard for many people."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "fortsetzung",
+			"lemma": "Fortsetzung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Fortsetzungen",
+			"gloss": "continuation",
+			"example": {
+				"de": "Die Fortsetzung des Romans erscheint erst im nächsten Frühjahr.",
+				"en": "The continuation of the novel will not appear until next spring."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "umbruch",
+			"lemma": "Umbruch",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Umbrüche",
+			"gloss": "upheaval",
+			"example": {
+				"de": "Nach dem Umbruch mussten viele Menschen ganz neu anfangen.",
+				"en": "After the upheaval, many people had to start over completely."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verbesserung",
+			"lemma": "Verbesserung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Verbesserungen",
+			"gloss": "improvement",
+			"example": {
+				"de": "Die neue Software bringt eine spürbare Verbesserung im Arbeitsalltag.",
+				"en": "The new software brings a noticeable improvement to everyday work."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verschlechterung",
+			"lemma": "Verschlechterung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Verschlechterungen",
+			"gloss": "deterioration",
+			"example": {
+				"de": "Der Arzt befürchtet eine Verschlechterung ihres Gesundheitszustands.",
+				"en": "The doctor fears a deterioration in her state of health."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sich-veraendern",
+			"lemma": "sich verändern",
+			"pos": "verb",
+			"gloss": "to change",
+			"example": {
+				"de": "Seit dem Umzug hat sich mein Alltag stark verändert.",
+				"en": "My daily life has changed a lot since the move."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "stagnation",
+			"lemma": "Stagnation",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "stagnation",
+			"example": {
+				"de": "Die Firma kämpft seit zwei Jahren mit Stagnation beim Umsatz.",
+				"en": "The company has been struggling with stagnating sales for two years."
+			},
+			"reviewed": false
+		}
+	]
+}
