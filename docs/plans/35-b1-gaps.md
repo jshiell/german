@@ -142,3 +142,9 @@ Checked by the scratchpad clash script against all A1, A2 and B1 lemmas, alterna
 None. No test pins B1 content strings or counts, except `DETERMINER_ITEMS` (B1 stays 17 unless a point commit adds a determiner item) and the order-coverage test (satisfied by decision 8). The B1 typed-cue guard and the explanation-length test run on the new points.
 
 ## Deviations
+
+- Cycle 0 took two commits: `ed6f969` drafted the lists and `c832e0f` folded the word-list review (examples, glosses, alternatives). The user approved the lists after the second.
+- `jedoch` is glossed "however (formal)" and `allerdings` was left as it was (`c832e0f`, Decision 9 amended there).
+- Cycles 2 to 6 and 11 to 14 matched the plan. The `damit` re-gloss (`37c6102`) is the separate commit Decision 9 announced.
+- The `wo-compounds` explanation example and the `passive-modal-past` explanation example were changed before their commits, because the echo check found copies of an item and of the `home-life` example `Das Dach muss repariert werden`.
+- Cycle 15 as four flip commits (J `b6ce3a1`, K `993cea6`, M `f2bc8ec`, L `eb5ce82`) after the user wrote "Reviewed, no changes", then re-release `d1b18fc`. Totals: B1 468/468 words, 24 points, 120/120 items reviewed, released; 440 unit and 238 e2e tests pass. `DETERMINER_ITEMS` stayed 17.
