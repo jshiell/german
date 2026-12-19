@@ -1,0 +1,127 @@
+{
+	"level": "B2",
+	"topic": "adjectives-formal",
+	"words": [
+		{
+			"id": "erheblich",
+			"lemma": "erheblich",
+			"pos": "adjective",
+			"gloss": "considerable",
+			"example": {
+				"de": "Der Schaden am Dach war nach dem Sturm erheblich.",
+				"en": "The damage to the roof was considerable after the storm."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "unerlaesslich",
+			"lemma": "unerlässlich",
+			"pos": "adjective",
+			"gloss": "indispensable",
+			"example": {
+				"de": "Für diese Arbeit ist gute Kommunikation unerlässlich.",
+				"en": "Good communication is indispensable for this job."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "bedenklich",
+			"lemma": "bedenklich",
+			"pos": "adjective",
+			"gloss": "questionable",
+			"example": {
+				"de": "Der Zustand der alten Brücke ist ziemlich bedenklich.",
+				"en": "The condition of the old bridge is rather questionable."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "umstritten",
+			"lemma": "umstritten",
+			"pos": "adjective",
+			"gloss": "controversial",
+			"example": {
+				"de": "Das neue Gesetz bleibt in der Bevölkerung weiterhin umstritten.",
+				"en": "The new law remains controversial among the population."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "vergleichbar",
+			"lemma": "vergleichbar",
+			"pos": "adjective",
+			"gloss": "comparable",
+			"example": {
+				"de": "Die beiden Autos sind in Größe und Preis gut vergleichbar.",
+				"en": "The two cars are quite comparable in size and price."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ausreichend",
+			"lemma": "ausreichend",
+			"pos": "adjective",
+			"gloss": "sufficient",
+			"example": {
+				"de": "Die vorhandenen Mittel sind für das Projekt nicht ausreichend.",
+				"en": "The available funds are not sufficient for the project."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "offensichtlich",
+			"lemma": "offensichtlich",
+			"pos": "adjective",
+			"gloss": "obvious",
+			"example": {
+				"de": "Es war offensichtlich, dass er die Frage nicht verstanden hatte.",
+				"en": "It was obvious that he had not understood the question."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zulaessig",
+			"lemma": "zulässig",
+			"pos": "adjective",
+			"gloss": "permissible",
+			"example": {
+				"de": "Eine Verlängerung der Frist ist nur in Ausnahmefällen zulässig.",
+				"en": "An extension of the deadline is only permissible in exceptional cases."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "vorlaeufig",
+			"lemma": "vorläufig",
+			"pos": "adjective",
+			"gloss": "provisional",
+			"example": {
+				"de": "Das Ergebnis der Zählung ist noch vorläufig und kann sich ändern.",
+				"en": "The result of the count is still provisional and may change."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "grundsaetzlich",
+			"lemma": "grundsätzlich",
+			"pos": "adjective",
+			"gloss": "fundamental / in principle",
+			"example": {
+				"de": "Ich bin grundsätzlich bereit zu helfen, aber nicht heute.",
+				"en": "In principle I am willing to help, but not today."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "angemessen",
+			"lemma": "angemessen",
+			"pos": "adjective",
+			"gloss": "appropriate",
+			"example": {
+				"de": "Seine Kleidung war für das Vorstellungsgespräch nicht ganz angemessen.",
+				"en": "His clothing was not quite appropriate for the job interview."
+			},
+			"reviewed": false
+		}
+	]
+}
