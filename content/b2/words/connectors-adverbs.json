@@ -1,0 +1,128 @@
+{
+	"level": "B2",
+	"topic": "connectors-adverbs",
+	"words": [
+		{
+			"id": "demnach",
+			"lemma": "demnach",
+			"pos": "adverb",
+			"gloss": "accordingly",
+			"example": {
+				"de": "Demnach soll die Straße bis Ende des Jahres wieder offen sein.",
+				"en": "According to this, the road is supposed to be open again by the end of the year."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "folglich",
+			"lemma": "folglich",
+			"pos": "adverb",
+			"gloss": "consequently",
+			"example": {
+				"de": "Der Zug fiel aus, und folglich kamen wir zu spät zum Termin.",
+				"en": "The train was cancelled, and consequently we arrived late for the appointment."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "dagegen",
+			"lemma": "dagegen",
+			"pos": "adverb",
+			"gloss": "on the other hand",
+			"example": {
+				"de": "Mein Bruder liebt die Hitze, ich dagegen mag den Winter lieber.",
+				"en": "My brother loves the heat, whereas I prefer the winter."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ohnehin",
+			"lemma": "ohnehin",
+			"pos": "adverb",
+			"gloss": "anyway",
+			"example": {
+				"de": "Ich habe heute ohnehin keine Zeit, also sage ich gern ab.",
+				"en": "I have no time today anyway, so I am happy to cancel."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "somit",
+			"lemma": "somit",
+			"pos": "adverb",
+			"gloss": "thus",
+			"example": {
+				"de": "Die Firma hat ihre Kosten gesenkt und somit den Gewinn erhöht.",
+				"en": "The company reduced its costs and thus increased its profit."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "keineswegs",
+			"lemma": "keineswegs",
+			"pos": "adverb",
+			"gloss": "in no way",
+			"alternatives": ["keinesfalls"],
+			"example": {
+				"de": "Das war keineswegs meine Absicht, und es tut mir leid.",
+				"en": "That was by no means my intention, and I am sorry."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ausgerechnet",
+			"lemma": "ausgerechnet",
+			"pos": "adverb",
+			"gloss": "of all things",
+			"example": {
+				"de": "Ausgerechnet am Tag der Prüfung fiel im ganzen Haus der Strom aus.",
+				"en": "Of all days, the power went out in the whole building on the day of the exam."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "beispielsweise",
+			"lemma": "beispielsweise",
+			"pos": "adverb",
+			"gloss": "for example",
+			"example": {
+				"de": "Viele Städte, beispielsweise Münster, fördern den Radverkehr besonders stark.",
+				"en": "Many cities, for example Münster, promote cycling particularly strongly."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "insbesondere",
+			"lemma": "insbesondere",
+			"pos": "adverb",
+			"gloss": "in particular",
+			"example": {
+				"de": "Ich lese gern Krimis, insbesondere die von skandinavischen Autoren.",
+				"en": "I enjoy reading crime novels, particularly those by Scandinavian authors."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zudem",
+			"lemma": "zudem",
+			"pos": "adverb",
+			"gloss": "moreover",
+			"example": {
+				"de": "Das Hotel liegt zentral und bietet zudem ein gutes Frühstück.",
+				"en": "The hotel is centrally located and moreover offers a good breakfast."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zunaechst",
+			"lemma": "zunächst",
+			"pos": "adverb",
+			"gloss": "first of all",
+			"example": {
+				"de": "Zunächst möchte ich mich bei allen Gästen für ihr Kommen bedanken.",
+				"en": "First of all, I would like to thank all the guests for coming."
+			},
+			"reviewed": false
+		}
+	]
+}
