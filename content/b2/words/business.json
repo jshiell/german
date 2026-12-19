@@ -62,8 +62,8 @@
 			"plural": "Angebote",
 			"gloss": "offer",
 			"example": {
-				"de": "Das Angebot des Händlers war günstiger als alle anderen Preise.",
-				"en": "The dealer's offer was cheaper than all the other prices."
+				"de": "Das Angebot des Händlers war günstiger als alle anderen.",
+				"en": "The dealer's offer was cheaper than all the others."
 			},
 			"reviewed": false
 		},
@@ -99,7 +99,7 @@
 			"pos": "noun",
 			"article": "die",
 			"plural": "Filialen",
-			"gloss": "branch",
+			"gloss": "branch (of a bank or shop)",
 			"example": {
 				"de": "Die Bank schließt im nächsten Jahr ihre Filiale am Marktplatz.",
 				"en": "The bank is closing its branch on the market square next year."

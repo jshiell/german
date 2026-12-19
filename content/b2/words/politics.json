@@ -37,8 +37,8 @@
 			"gloss": "voter",
 			"alternatives": ["die Wählerin"],
 			"example": {
-				"de": "Viele Wähler waren mit dem Wahlprogramm der Regierung nicht zufrieden.",
-				"en": "Many voters were not satisfied with the government's manifesto."
+				"de": "Viele Wähler waren mit der Politik der Regierung nicht zufrieden.",
+				"en": "Many voters were not satisfied with the government's policies."
 			},
 			"reviewed": false
 		},

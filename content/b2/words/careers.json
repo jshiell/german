@@ -61,7 +61,7 @@
 			"pos": "noun",
 			"article": "der",
 			"plural": "Betriebe",
-			"gloss": "firm",
+			"gloss": "business (workplace)",
 			"example": {
 				"de": "Der Betrieb stellt seit Jahrzehnten Werkzeuge für Handwerker in der Region her.",
 				"en": "The firm has been making tools for tradespeople in the region for decades."
@@ -98,8 +98,8 @@
 			"pos": "verb",
 			"gloss": "to dismiss",
 			"example": {
-				"de": "Der Chef musste wegen der schlechten Auftragslage mehrere Angestellte entlassen.",
-				"en": "The boss had to dismiss several employees because of the poor order situation."
+				"de": "Wegen der schlechten Auftragslage entlässt der Chef mehrere Angestellte.",
+				"en": "Because of the poor order situation, the boss is dismissing several employees."
 			},
 			"reviewed": false
 		},
@@ -136,8 +136,8 @@
 			"plural": "Arbeitsverhältnisse",
 			"gloss": "employment relationship",
 			"example": {
-				"de": "Das Arbeitsverhältnis endet nach Ablauf der Probezeit automatisch, falls niemand verlängert.",
-				"en": "The employment relationship ends automatically after the probation period unless someone extends it."
+				"de": "Das befristete Arbeitsverhältnis endet automatisch nach zwei Jahren, wenn es nicht verlängert wird.",
+				"en": "The fixed-term employment relationship ends automatically after two years unless it is extended."
 			},
 			"reviewed": false
 		}

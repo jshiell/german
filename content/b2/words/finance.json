@@ -63,7 +63,7 @@
 			"gloss": "pension",
 			"example": {
 				"de": "Meine Großmutter lebt von einer kleinen Rente und etwas Erspartem.",
-				"en": "My grandmother lives on a small pension and a little savings."
+				"en": "My grandmother lives on a small pension and some savings."
 			},
 			"reviewed": false
 		},
@@ -74,8 +74,8 @@
 			"article": "die",
 			"gloss": "inflation",
 			"example": {
-				"de": "Die Inflation hat im letzten Jahr die Lebensmittelpreise stark erhöht.",
-				"en": "Inflation raised food prices sharply last year."
+				"de": "Wegen der hohen Inflation sind die Lebensmittelpreise im letzten Jahr stark gestiegen.",
+				"en": "Because of high inflation, food prices rose sharply last year."
 			},
 			"reviewed": false
 		},
@@ -136,7 +136,7 @@
 			"gloss": "deficit",
 			"example": {
 				"de": "Das Defizit der Gemeinde wuchs trotz aller Sparmaßnahmen weiter an.",
-				"en": "The municipality's deficit kept growing despite all the savings measures."
+				"en": "The municipality's deficit kept growing despite all the cost-cutting measures."
 			},
 			"reviewed": false
 		}
