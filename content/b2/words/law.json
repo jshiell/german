@@ -1,0 +1,149 @@
+{
+	"level": "B2",
+	"topic": "law",
+	"words": [
+		{
+			"id": "gericht",
+			"lemma": "Gericht",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Gerichte",
+			"gloss": "court (of law)",
+			"example": {
+				"de": "Das Gericht verschob die Verhandlung wegen der Erkrankung des Angeklagten.",
+				"en": "The court postponed the hearing because of the defendant's illness."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "richter",
+			"lemma": "Richter",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Richter",
+			"gloss": "judge",
+			"alternatives": ["die Richterin"],
+			"example": {
+				"de": "Der Richter hörte sich zuerst in Ruhe die Argumente beider Seiten an.",
+				"en": "The judge first calmly listened to the arguments of both sides."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "anwalt",
+			"lemma": "Anwalt",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Anwälte",
+			"gloss": "lawyer",
+			"alternatives": ["die Anwältin"],
+			"example": {
+				"de": "Meine Anwältin rät mir, den Vertrag nicht ohne Prüfung zu unterschreiben.",
+				"en": "My lawyer advises me not to sign the contract without having it checked."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zeuge",
+			"lemma": "Zeuge",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Zeugen",
+			"gloss": "witness",
+			"alternatives": ["die Zeugin"],
+			"example": {
+				"de": "Ein Zeuge hatte den Unfall von seinem Balkon aus genau beobachtet.",
+				"en": "A witness had watched the accident closely from his balcony."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "urteil",
+			"lemma": "Urteil",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Urteile",
+			"gloss": "verdict",
+			"example": {
+				"de": "Das Urteil wurde am Freitagmorgen im vollen Gerichtssaal verkündet.",
+				"en": "The verdict was announced on Friday morning in the packed courtroom."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verbrechen",
+			"lemma": "Verbrechen",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Verbrechen",
+			"gloss": "crime",
+			"example": {
+				"de": "Die Polizei konnte das Verbrechen innerhalb weniger Tage aufklären.",
+				"en": "The police were able to solve the crime within a few days."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "taeter",
+			"lemma": "Täter",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Täter",
+			"gloss": "offender",
+			"alternatives": ["die Täterin"],
+			"example": {
+				"de": "Die Täter flohen mit einem gestohlenen Auto in Richtung Autobahn.",
+				"en": "The offenders fled towards the motorway in a stolen car."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "opfer",
+			"lemma": "Opfer",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Opfer",
+			"gloss": "victim",
+			"example": {
+				"de": "Das Opfer erstattete noch in der Nacht Anzeige bei der Polizei.",
+				"en": "The victim reported the matter to the police that very night."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "klage",
+			"lemma": "Klage",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Klagen",
+			"gloss": "lawsuit",
+			"example": {
+				"de": "Die Mieter reichten gegen die erhebliche Mieterhöhung eine Klage ein.",
+				"en": "The tenants filed a lawsuit against the substantial rent increase."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verurteilen",
+			"lemma": "verurteilen",
+			"pos": "verb",
+			"gloss": "to convict",
+			"example": {
+				"de": "Das Landgericht verurteilte den Betrüger zu drei Jahren Haft.",
+				"en": "The regional court convicted the fraudster and sentenced him to three years in prison."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "beweisen",
+			"lemma": "beweisen",
+			"pos": "verb",
+			"gloss": "to prove",
+			"example": {
+				"de": "Der Staatsanwalt konnte die Schuld des Mannes nicht eindeutig beweisen.",
+				"en": "The public prosecutor could not clearly prove the man's guilt."
+			},
+			"reviewed": false
+		}
+	]
+}
