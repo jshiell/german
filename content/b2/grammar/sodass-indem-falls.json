@@ -1,0 +1,52 @@
+{
+	"id": "sodass-indem-falls",
+	"level": "B2",
+	"title": "Result, means and condition: sodass, indem, falls",
+	"explanation": "Sodass gives a result: Es regnete stark, sodass die Straße überflutet wurde. Indem gives the means: Er sparte Geld, indem er weniger aß. Falls and sofern give a condition: Falls du Hilfe brauchst, ruf mich an.\n\nThe verb goes to the end in all three clauses. Sofern is more formal than falls.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "sodass-indem-falls-loesen",
+			"type": "choice",
+			"sentence": "Er hat die Aufgabe gelöst, ___ er lange nachgedacht hat.",
+			"translation": "He solved the task by thinking for a long time.",
+			"accepted": ["indem"],
+			"distractors": ["sodass", "falls", "damit"],
+			"reviewed": false
+		},
+		{
+			"id": "sodass-indem-falls-verspaetung",
+			"type": "choice",
+			"sentence": "Der Zug hatte Verspätung, ___ wir den Anschluss verpasst haben.",
+			"translation": "The train was late, so we missed the connection.",
+			"accepted": ["sodass"],
+			"distractors": ["indem", "falls", "sofern"],
+			"reviewed": false
+		},
+		{
+			"id": "sodass-indem-falls-schnee",
+			"type": "choice",
+			"sentence": "___ es morgen schneit, bleiben wir zu Hause.",
+			"translation": "If it snows tomorrow, we will stay at home.",
+			"accepted": ["Falls"],
+			"distractors": ["Indem", "Sodass", "Obwohl"],
+			"reviewed": false
+		},
+		{
+			"id": "sodass-indem-falls-zeit",
+			"type": "typed",
+			"sentence": "Falls du morgen Zeit ___, ruf mich an. (haben)",
+			"translation": "If you have time tomorrow, call me.",
+			"accepted": ["hast"],
+			"reviewed": false
+		},
+		{
+			"id": "sodass-indem-falls-ueben",
+			"type": "typed",
+			"sentence": "Er hat Erfolg, indem er jeden Tag ___. (üben)",
+			"translation": "He succeeds by practising every day.",
+			"accepted": ["übt"],
+			"reviewed": false
+		}
+	]
+}
