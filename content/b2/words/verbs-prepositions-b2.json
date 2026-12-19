@@ -1,0 +1,127 @@
+{
+	"level": "B2",
+	"topic": "verbs-prepositions-b2",
+	"words": [
+		{
+			"id": "beruhen-auf",
+			"lemma": "beruhen auf",
+			"pos": "verb",
+			"gloss": "to be based on",
+			"example": {
+				"de": "Die Studie beruht auf Daten, die über mehrere Jahre gesammelt wurden.",
+				"en": "The study is based on data that was collected over several years."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verzichten-auf",
+			"lemma": "verzichten auf",
+			"pos": "verb",
+			"gloss": "to do without",
+			"example": {
+				"de": "Wegen der hohen Preise verzichten viele Familien auf ein eigenes Auto.",
+				"en": "Because of the high prices, many families do without a car of their own."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "abhaengen-von",
+			"lemma": "abhängen von",
+			"pos": "verb",
+			"gloss": "to depend on",
+			"example": {
+				"de": "Ob wir grillen können, hängt vom Wetter am Samstag ab.",
+				"en": "Whether we can have a barbecue depends on the weather on Saturday."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "bestehen-auf",
+			"lemma": "bestehen auf",
+			"pos": "verb",
+			"gloss": "to insist on",
+			"example": {
+				"de": "Der Kunde besteht auf einer schriftlichen Bestätigung des Vertrags.",
+				"en": "The customer insists on a written confirmation of the contract."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "hinweisen-auf",
+			"lemma": "hinweisen auf",
+			"pos": "verb",
+			"gloss": "to point out",
+			"example": {
+				"de": "Der Lehrer weist die Schüler auf einen Fehler in der Aufgabe hin.",
+				"en": "The teacher points out a mistake in the exercise to the students."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sich-beziehen-auf",
+			"lemma": "sich beziehen auf",
+			"pos": "verb",
+			"gloss": "to refer to",
+			"example": {
+				"de": "Ich beziehe mich in meiner Antwort auf Ihre E-Mail vom letzten Montag.",
+				"en": "In my reply I am referring to your email from last Monday."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sich-handeln-um",
+			"lemma": "sich handeln um",
+			"pos": "verb",
+			"gloss": "to be about",
+			"example": {
+				"de": "In dem Roman handelt es sich um eine Familie im Krieg.",
+				"en": "The novel is about a family in wartime."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "fuehren-zu",
+			"lemma": "führen zu",
+			"pos": "verb",
+			"gloss": "to lead to",
+			"example": {
+				"de": "Ständiger Lärm führt auf Dauer zu ernsten Schlafproblemen.",
+				"en": "Constant noise leads to serious sleep problems in the long run."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "leiden-unter",
+			"lemma": "leiden unter",
+			"pos": "verb",
+			"gloss": "to suffer from",
+			"example": {
+				"de": "Viele ältere Menschen leiden unter der Einsamkeit in großen Städten.",
+				"en": "Many older people suffer from loneliness in big cities."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sich-ergeben-aus",
+			"lemma": "sich ergeben aus",
+			"pos": "verb",
+			"gloss": "to result from",
+			"example": {
+				"de": "Aus den Gesprächen ergeben sich neue Möglichkeiten für die Zusammenarbeit.",
+				"en": "New opportunities for cooperation result from the talks."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zweifeln-an",
+			"lemma": "zweifeln an",
+			"pos": "verb",
+			"gloss": "to doubt",
+			"example": {
+				"de": "Ich zweifle an seiner Aussage, weil sie nicht zu den Fakten passt.",
+				"en": "I doubt his statement because it does not fit the facts."
+			},
+			"reviewed": false
+		}
+	]
+}
