@@ -1,0 +1,144 @@
+{
+	"level": "B2",
+	"topic": "infrastructure",
+	"words": [
+		{
+			"id": "infrastruktur",
+			"lemma": "Infrastruktur",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Infrastrukturen",
+			"gloss": "infrastructure",
+			"example": {
+				"de": "Ohne gute Infrastruktur können sich ländliche Regionen wirtschaftlich kaum entwickeln.",
+				"en": "Without good infrastructure, rural regions can hardly develop economically."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verkehrsnetz",
+			"lemma": "Verkehrsnetz",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Verkehrsnetze",
+			"gloss": "transport network",
+			"example": {
+				"de": "Das Verkehrsnetz der Hauptstadt umfasst Busse, Straßenbahnen und mehrere U-Bahn-Linien.",
+				"en": "The capital's transport network includes buses, trams and several underground lines."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "baustelle",
+			"lemma": "Baustelle",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Baustellen",
+			"gloss": "building site",
+			"example": {
+				"de": "Wegen der Baustelle auf der Hauptstraße müssen Autofahrer einen Umweg nehmen.",
+				"en": "Because of the building site on the main road, drivers have to take a detour."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "tunnel",
+			"lemma": "Tunnel",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Tunnel",
+			"gloss": "tunnel",
+			"example": {
+				"de": "Der neue Tunnel verkürzt die Fahrt durch die Alpen um fast eine Stunde.",
+				"en": "The new tunnel shortens the journey through the Alps by almost an hour."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gueterverkehr",
+			"lemma": "Güterverkehr",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "freight transport",
+			"example": {
+				"de": "Politiker wollen den Güterverkehr stärker von der Straße auf die Schiene verlagern.",
+				"en": "Politicians want to shift more freight transport from the road to the rail."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "leitung",
+			"lemma": "Leitung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Leitungen",
+			"gloss": "pipe / line (utility)",
+			"example": {
+				"de": "Bei den Bauarbeiten wurde versehentlich eine Leitung beschädigt, und das Wasser fiel aus.",
+				"en": "A pipe was accidentally damaged during the construction work, and the water supply failed."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "stromnetz",
+			"lemma": "Stromnetz",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Stromnetze",
+			"gloss": "power grid",
+			"example": {
+				"de": "Das Stromnetz ist an heißen Sommertagen manchmal stark überlastet.",
+				"en": "The power grid is sometimes heavily overloaded on hot summer days."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ausbauen",
+			"lemma": "ausbauen",
+			"pos": "verb",
+			"gloss": "to expand",
+			"example": {
+				"de": "Bis 2030 will der Bund das Glasfasernetz in allen Gemeinden ausbauen.",
+				"en": "By 2030 the federal government wants to expand the fibre-optic network in all municipalities."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "erschliessen",
+			"lemma": "erschließen",
+			"pos": "verb",
+			"gloss": "to open up",
+			"example": {
+				"de": "Das neue Gewerbegebiet wird durch eine zweispurige Straße erschlossen.",
+				"en": "The new industrial estate is being opened up by a two-lane road."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verkehrsknotenpunkt",
+			"lemma": "Verkehrsknotenpunkt",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Verkehrsknotenpunkte",
+			"gloss": "transport hub",
+			"example": {
+				"de": "Der Hauptbahnhof ist ein wichtiger Verkehrsknotenpunkt für ganz Norddeutschland.",
+				"en": "The main station is an important transport hub for the whole of northern Germany."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "anbindung",
+			"lemma": "Anbindung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Anbindungen",
+			"gloss": "connection (transport)",
+			"example": {
+				"de": "Das Dorf hat leider keine gute Anbindung an den öffentlichen Nahverkehr.",
+				"en": "Unfortunately the village has no good connection to public transport."
+			},
+			"reviewed": false
+		}
+	]
+}
