@@ -1,0 +1,52 @@
+{
+	"id": "concessive-connectors",
+	"level": "B2",
+	"title": "Concession: obgleich, wenngleich, zwar ... aber",
+	"explanation": "Obgleich and wenngleich are formal forms of obwohl. They send the verb to the end: Obgleich es regnete, gingen wir spazieren. Zwar ... aber admits one point and then contrasts it: Der Film ist zwar lang, aber spannend.\n\nAfter zwar ... aber, the word order does not change. Wenngleich is more literary than obgleich.",
+	"reviewed": false,
+	"items": [
+		{
+			"id": "concessive-connectors-anfang",
+			"type": "choice",
+			"sentence": "___ er erst zwanzig war, leitete er bereits die Abteilung.",
+			"translation": "Although he was only twenty, he already ran the department.",
+			"accepted": ["Obgleich"],
+			"distractors": ["Weil", "Damit", "Falls"],
+			"reviewed": false
+		},
+		{
+			"id": "concessive-connectors-zwar",
+			"type": "choice",
+			"sentence": "Das Essen war ___ teuer, aber es hat sehr gut geschmeckt.",
+			"translation": "The food was expensive, but it tasted very good.",
+			"accepted": ["zwar"],
+			"distractors": ["denn", "falls", "damit"],
+			"reviewed": false
+		},
+		{
+			"id": "concessive-connectors-wetter",
+			"type": "typed",
+			"sentence": "Wenngleich das Wetter schlecht ___, kamen viele Besucher. (sein, past)",
+			"translation": "Although the weather was bad, many visitors came.",
+			"accepted": ["war"],
+			"reviewed": false
+		},
+		{
+			"id": "concessive-connectors-aber",
+			"type": "typed",
+			"sentence": "Er ist zwar sehr jung, ___ er hat schon viel Erfahrung. (but)",
+			"translation": "He is very young, but he already has a lot of experience.",
+			"accepted": ["aber", "doch"],
+			"reviewed": false
+		},
+		{
+			"id": "concessive-connectors-pruefung",
+			"type": "choice",
+			"sentence": "Sie hat die Prüfung bestanden, ___ sie kaum gelernt hatte.",
+			"translation": "She passed the exam, although she had hardly studied.",
+			"accepted": ["wenngleich"],
+			"distractors": ["weil", "sodass", "falls"],
+			"reviewed": false
+		}
+	]
+}
