@@ -11,7 +11,7 @@
 				"de": "Er lieh mir sein Fahrrad.",
 				"en": "He lent me his bicycle."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vermieten",
@@ -22,7 +22,7 @@
 				"de": "Sie vermietet eine Wohnung im Zentrum.",
 				"en": "She rents out a flat in the centre."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kuendigen",
@@ -33,7 +33,7 @@
 				"de": "Ich habe meinen Vertrag gekündigt.",
 				"en": "I have cancelled my contract."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zunehmen",
@@ -44,7 +44,7 @@
 				"de": "Der Verkehr nimmt jedes Jahr zu.",
 				"en": "Traffic increases every year."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "abnehmen",
@@ -55,7 +55,7 @@
 				"de": "Im Winter nimmt die Zahl der Touristen ab.",
 				"en": "In winter the number of tourists decreases."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wachsen",
@@ -66,7 +66,7 @@
 				"de": "Letzten Sommer wuchs er zehn Zentimeter.",
 				"en": "Last summer he grew ten centimetres."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sterben",
@@ -77,7 +77,7 @@
 				"de": "Seine Oma ist letztes Jahr gestorben.",
 				"en": "His grandma died last year."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gelingen",
@@ -88,7 +88,7 @@
 				"de": "Es gelang ihr, die Prüfung zu bestehen.",
 				"en": "She managed to pass the exam."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

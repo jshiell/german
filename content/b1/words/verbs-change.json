@@ -11,7 +11,7 @@
 				"de": "Die Firma entwickelt neue Software.",
 				"en": "The company develops new software."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verbessern",
@@ -22,7 +22,7 @@
 				"de": "Ich möchte mein Deutsch verbessern.",
 				"en": "I want to improve my German."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "loesen",
@@ -33,7 +33,7 @@
 				"de": "Kannst du das Problem lösen?",
 				"en": "Can you solve the problem?"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "unterstuetzen",
@@ -44,7 +44,7 @@
 				"de": "Meine Eltern unterstützen mich.",
 				"en": "My parents support me."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schuetzen",
@@ -55,7 +55,7 @@
 				"de": "Eine Mütze schützt vor der Kälte.",
 				"en": "A hat protects against the cold."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "stoeren",
@@ -66,7 +66,7 @@
 				"de": "Entschuldigung, störe ich gerade?",
 				"en": "Excuse me, am I disturbing you?"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fehlen",
@@ -77,7 +77,7 @@
 				"de": "Auf dem Foto fehlt mein Bruder.",
 				"en": "My brother is missing from the photo."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "geniessen",
@@ -88,7 +88,7 @@
 				"de": "Er genoss den Abend im Garten.",
 				"en": "He enjoyed the evening in the garden."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verhindern",
@@ -99,7 +99,7 @@
 				"de": "Der Fahrer konnte den Unfall nicht verhindern.",
 				"en": "The driver could not prevent the accident."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verbrauchen",
@@ -110,7 +110,7 @@
 				"de": "Das Auto verbraucht viel Benzin.",
 				"en": "The car uses a lot of petrol."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "loeschen",
@@ -121,7 +121,7 @@
 				"de": "Ich habe die Datei versehentlich gelöscht.",
 				"en": "I deleted the file by mistake."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

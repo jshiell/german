@@ -13,7 +13,7 @@
 				"de": "Meiner Meinung nach ist das richtig.",
 				"en": "In my opinion that is right."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ueberzeugen",
@@ -25,7 +25,7 @@
 				"de": "Er hat mich von seiner Idee überzeugt.",
 				"en": "He convinced me of his idea."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "diskutieren",
@@ -36,7 +36,7 @@
 				"de": "Wir diskutieren oft über Politik.",
 				"en": "We often discuss politics."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zustimmen",
@@ -47,7 +47,7 @@
 				"de": "Ich stimme dir zu.",
 				"en": "I agree with you."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ablehnen",
@@ -58,7 +58,7 @@
 				"de": "Sie hat das Angebot abgelehnt.",
 				"en": "She rejected the offer."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "behaupten",
@@ -69,7 +69,7 @@
 				"de": "Er behauptet, dass er nichts gesehen hat.",
 				"en": "He claims that he saw nothing."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "loesung",
@@ -82,7 +82,7 @@
 				"de": "Wir suchen eine Lösung für das Problem.",
 				"en": "We are looking for a solution to the problem."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "eindruck",
@@ -95,7 +95,7 @@
 				"de": "Ich habe einen guten Eindruck von ihr.",
 				"en": "I have a good impression of her."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gewohnheit",
@@ -108,7 +108,7 @@
 				"de": "Rauchen ist eine schlechte Gewohnheit.",
 				"en": "Smoking is a bad habit."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verhalten",
@@ -120,7 +120,7 @@
 				"de": "Sein Verhalten war nicht höflich.",
 				"en": "His behaviour was not polite."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
