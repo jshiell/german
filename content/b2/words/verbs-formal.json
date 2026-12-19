@@ -1,0 +1,127 @@
+{
+	"level": "B2",
+	"topic": "verbs-formal",
+	"words": [
+		{
+			"id": "beantragen",
+			"lemma": "beantragen",
+			"pos": "verb",
+			"gloss": "to apply for",
+			"example": {
+				"de": "Wir müssen rechtzeitig ein Visum für die Reise beantragen.",
+				"en": "We have to apply for a visa for the trip in good time."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "genehmigen",
+			"lemma": "genehmigen",
+			"pos": "verb",
+			"gloss": "to approve",
+			"example": {
+				"de": "Die Stadt hat den Bau des neuen Spielplatzes genehmigt.",
+				"en": "The city has approved the construction of the new playground."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gewaehren",
+			"lemma": "gewähren",
+			"pos": "verb",
+			"gloss": "to grant",
+			"example": {
+				"de": "Die Bank gewährt jungen Unternehmern einen günstigen Kredit.",
+				"en": "The bank grants young entrepreneurs a low-interest loan."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "veranlassen",
+			"lemma": "veranlassen",
+			"pos": "verb",
+			"gloss": "to arrange",
+			"example": {
+				"de": "Der Chef veranlasste, dass alle Rechnungen sofort geprüft werden.",
+				"en": "The boss arranged for all invoices to be checked immediately."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "erfordern",
+			"lemma": "erfordern",
+			"pos": "verb",
+			"gloss": "to require",
+			"example": {
+				"de": "Diese Arbeit erfordert viel Geduld und genaue Planung.",
+				"en": "This work requires a lot of patience and careful planning."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "beruecksichtigen",
+			"lemma": "berücksichtigen",
+			"pos": "verb",
+			"gloss": "to take into account",
+			"example": {
+				"de": "Bei der Auswahl sollte man alle Wünsche der Mitarbeiter berücksichtigen.",
+				"en": "When choosing, one should take all the employees' wishes into account."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "voraussetzen",
+			"lemma": "voraussetzen",
+			"pos": "verb",
+			"gloss": "to presuppose",
+			"example": {
+				"de": "Dieses Projekt setzt voraus, dass alle Beteiligten offen miteinander reden.",
+				"en": "This project presupposes that everyone involved talks openly with each other."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "beanstanden",
+			"lemma": "beanstanden",
+			"pos": "verb",
+			"gloss": "to complain about",
+			"example": {
+				"de": "Der Gast beanstandete, dass das Zimmer nicht gereinigt worden war.",
+				"en": "The guest complained that the room had not been cleaned."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "erledigen",
+			"lemma": "erledigen",
+			"pos": "verb",
+			"gloss": "to deal with",
+			"example": {
+				"de": "Ich muss heute noch einige wichtige Behördengänge erledigen.",
+				"en": "I still have to take care of some important errands at the authorities today."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "einreichen",
+			"lemma": "einreichen",
+			"pos": "verb",
+			"gloss": "to submit",
+			"example": {
+				"de": "Bis Freitag müssen die Unterlagen beim Amt eingereicht werden.",
+				"en": "The documents must be submitted to the office by Friday."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verlaengern",
+			"lemma": "verlängern",
+			"pos": "verb",
+			"gloss": "to extend",
+			"example": {
+				"de": "Können Sie den Mietvertrag um ein weiteres Jahr verlängern?",
+				"en": "Can you extend the rental agreement by another year?"
+			},
+			"reviewed": false
+		}
+	]
+}
