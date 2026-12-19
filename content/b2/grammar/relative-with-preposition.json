@@ -2,18 +2,18 @@
 	"id": "relative-with-preposition",
 	"level": "B2",
 	"title": "Relative pronouns after a preposition",
-	"explanation": "After a preposition the relative pronoun takes the case that the preposition needs. Its gender and number come from the noun it refers to: Das ist der Ort, an dem wir uns trafen (an + dative).\n\nThe preposition stands directly before the pronoun. The plural dative is denen: Das sind Freunde, mit denen ich reise.",
+	"explanation": "After a preposition the relative pronoun takes the case that the preposition needs. Its gender and number come from the noun it refers to: Das ist die Stadt, in die wir ziehen (in + accusative).\n\nThe preposition stands directly before the pronoun. For a possessor use dessen or deren: Der Nachbar, dessen Hund bellt, ist verreist.",
 	"reviewed": false,
 	"items": [
 		{
-			"id": "relative-with-preposition-kollege",
+			"id": "relative-with-preposition-thema",
 			"type": "typed",
-			"sentence": "Der Kollege, mit ___ ich arbeite, ist nett. (colleague, masculine)",
-			"translation": "The colleague I work with is nice.",
-			"accepted": ["dem"],
+			"sentence": "Das Thema, über ___ wir sprachen, ist wichtig. (topic, neuter)",
+			"translation": "The topic we talked about is important.",
+			"accepted": ["das"],
 			"noun": {
-				"word": "Kollege",
-				"gender": "masculine"
+				"word": "Thema",
+				"gender": "neuter"
 			},
 			"reviewed": false
 		},
@@ -30,25 +30,25 @@
 			"reviewed": false
 		},
 		{
-			"id": "relative-with-preposition-haus",
+			"id": "relative-with-preposition-bruecke",
 			"type": "choice",
-			"sentence": "Das Haus, in ___ wir wohnen, ist sehr alt.",
-			"translation": "The house we live in is very old.",
-			"accepted": ["dem"],
+			"sentence": "Die Brücke, über ___ wir fahren, ist alt.",
+			"translation": "The bridge we are driving over is old.",
+			"accepted": ["die"],
 			"distractors": ["das", "den", "der"],
 			"noun": {
-				"word": "Haus",
-				"gender": "neuter"
+				"word": "Brücke",
+				"gender": "feminine"
 			},
 			"reviewed": false
 		},
 		{
-			"id": "relative-with-preposition-kinder",
+			"id": "relative-with-preposition-autor",
 			"type": "choice",
-			"sentence": "Die Kinder, mit ___ er spielt, sind seine Nichten.",
-			"translation": "The children he is playing with are his nieces.",
-			"accepted": ["denen"],
-			"distractors": ["dem", "den", "die"],
+			"sentence": "Der Autor, ___ Roman ich gerade lese, ist sehr bekannt.",
+			"translation": "The author whose novel I am reading is very famous.",
+			"accepted": ["dessen"],
+			"distractors": ["deren", "dem", "den"],
 			"reviewed": false
 		},
 		{

@@ -28,10 +28,10 @@
 			"id": "bedenklich",
 			"lemma": "bedenklich",
 			"pos": "adjective",
-			"gloss": "questionable",
+			"gloss": "worrying (questionable)",
 			"example": {
 				"de": "Der Zustand der alten Brücke ist ziemlich bedenklich.",
-				"en": "The condition of the old bridge is rather questionable."
+				"en": "The condition of the old bridge is rather worrying."
 			},
 			"reviewed": false
 		},

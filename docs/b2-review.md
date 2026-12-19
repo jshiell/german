@@ -112,3 +112,142 @@ No other problems. Every other sentence is grammatical and natural, every other 
 - Certain: 1 (`konjunktiv1-indirect-hoeren`)
 - Likely: 11 (`konjunktiv2-past` explanation ×2, `konjunktiv1-indirect` explanation ×3, `suchen` and `arbeiten` cues, `passive-perfekt-essen`, `passive-substitutes` explanation ×2, `passive-substitutes-problem` distractor)
 - Taste: 4
+
+## Batches B to E (decks) and G to I (points)
+
+Language review of the remaining B2 content at commit `c7954ca`: deck batches B to E (32 decks, 351 words) and point batches G, H and I (15 points, 75 items). Same classes as above. Rows that cite a decision refer to plan 36. Run the clash, echo and cue scripts on every suggested sentence or gloss before applying it.
+
+### Batch B (press, technology-b2, medicine, psychology, lifestyle, energy, agriculture, ecology)
+
+| File | Id | Problem | Suggested fix | Class |
+| --- | --- | --- | --- | --- |
+| `press.json` | `berichterstattung` | _Leser_ is "readers", but a _Sender_ has viewers, and the English says "viewers". | Viele Zuschauer waren mit der einseitigen Berichterstattung des Senders unzufrieden. (en unchanged) | likely |
+| `press.json` | `veroeffentlichen` | "wants to publish the report online only tomorrow morning" is not idiomatic English. | The editorial team does not want to publish the report online until tomorrow morning. | taste |
+| `technology-b2.json` | `entwicklung` | No `plural`, but _Entwicklungen_ is common. Decision 10 says nouns carry a plural where one exists. | Add `"plural": "Entwicklungen"`. | likely |
+| `medicine.json` | `vorsorge` | The gloss "prevention" suggests _Prävention_ or _Vorbeugung_. _Vorsorge_ is preventive care or check-ups, and the example's English already says "preventive care". | gloss `preventive care` | likely |
+| `medicine.json` | `eingriff` | "carried out as an outpatient": the procedure is not the outpatient. | …is carried out on an outpatient basis under local anaesthetic. | likely |
+| `psychology.json` | `erinnerung` | _An meine erste Schulzeit_ reads oddly. | An meine ersten Schuljahre habe ich nur noch wenige Erinnerungen. (en unchanged) | taste |
+| `psychology.json` | `selbstbewusstsein` | _ein gutes Selbstbewusstsein_ is less usual than _ein gesundes Selbstbewusstsein_. | Ein gesundes Selbstbewusstsein hilft dir, … / Healthy self-confidence helps you… | taste |
+| `energy.json` | `ausstoss` | The gloss "emissions" is plural for a singular mass noun, and the English example has "The emission of", which is unidiomatic. | gloss `output (of emissions)`; en: Carbon dioxide emissions must fall significantly in the coming years. | likely |
+| `agriculture.json` | `getreide` | _die wichtigsten Getreide_ uses a rare plural. _Getreidearten_ is what people say. | Weizen und Roggen sind die wichtigsten Getreidearten, die hier angebaut werden. (en unchanged) | likely |
+| `agriculture.json` | `bio-landwirtschaft` | The typed card accepts only the hyphenated spelling. The closed compound _Biolandwirtschaft_ is also standard and likely to be typed. | Add `"alternatives": ["die Biolandwirtschaft"]`. | taste |
+| `ecology.json` | `nachhaltigkeit` | "advertise with sustainability" is a calque. | Many companies use sustainability in their advertising today without really changing anything. | likely |
+| `ecology.json` | `lebensraum` | _Feldhamster_ is translated only as "the hamster". | …the European hamster is losing… | taste |
+
+### Batch C (culture, literature, history, ethics, tourism, urban-planning, infrastructure, sport)
+
+| File | Id | Problem | Suggested fix | Class |
+| --- | --- | --- | --- | --- |
+| `literature.json` | `zitieren` | You _cite_ sources and do not quote them all. German also uses _Quellen angeben_ here, so the example does not show _zitieren_ in its core sense. | In ihrer Rede zitierte die Ministerin einen bekannten Satz von Kant. / In her speech the minister quoted a well-known sentence by Kant. | likely |
+| `literature.json` | `erzaehler` | _berichtet die Ereignisse_ is stiff. _erzählt_ or _berichtet von_ is usual. | Der Erzähler erzählt die Ereignisse aus der Sicht eines kleinen Jungen. / The narrator tells the events… | taste |
+| `history.json` | `zeitzeuge` | "eyewitness of the time" is not an English term. The standard translation is "contemporary witness". | gloss `contemporary witness`; en: A contemporary witness told the pupils… | likely |
+| `history.json` | `epoche` | "the thinking of many European countries": countries do not think. | …prägte das Denken in vielen europäischen Ländern. / …shaped thinking in many European countries. | taste |
+| `history.json` | `mittelalter` | _reisten … aus der Heimat hinaus_ is clumsy. | Im Mittelalter kamen die meisten Menschen ihr Leben lang kaum aus ihrem Dorf heraus. (en: …hardly ever left their village…) | taste |
+| `ethics.json` | `toleranz` | The subject _Zusammenleben_ needs its article. | Das Zusammenleben in einer vielfältigen Gesellschaft braucht… | likely |
+| `ethics.json` | `dilemma` | Before the choice is made, the options' consequences are hypothetical, so _hatten_ is off. | …denn beide Entscheidungen hätten schlimme Folgen gehabt. / …because either decision would have had terrible consequences. | taste |
+| `tourism.json` | `anreise` | The journey is by train, but the English says "roadworks". | …because of the engineering works. | likely |
+| `urban-planning.json` | `abreissen` | The example has only the infinitive. _abreißen_ is irregular (_riss ab_, _abgerissen_), and decision 10 asks for the Perfekt where that is the point. | Man hat die leerstehende Fabrik abgerissen und dort neue Wohnungen gebaut. / They demolished the empty factory and built new flats there. | taste |
+| `urban-planning.json` | `verdichtung` | "Densification is meant to use up less land" makes densification the subject of the consuming. | Densification is meant to ensure that less land is used up for new flats. | taste |
+| `infrastructure.json` | `baustelle` | "the building site on the main road" is unidiomatic. On a road it is roadworks. Keep the gloss. | en: Because of the roadworks on the main road, drivers have to take a detour. | likely |
+| `infrastructure.json` | `gueterverkehr` | "from the road to the rail" is unidiomatic. | …to shift more freight transport from road to rail. | likely |
+| `sport.json` | `schiedsrichter` | The card is spelt with a capital in the fixed term: _die Rote Karte_ (Duden). | …die Rote Karte. | likely |
+| `sport.json` | `antreten` | Stem-changing (_tritt an_), but the example has only the infinitive (decision 10). | Am Samstag tritt unsere Mannschaft gegen den Tabellenführer an. / On Saturday our team competes against the league leaders. | likely |
+
+### Batch D (abstract-nouns, development, cause-effect, comparison, time-sequence, attitudes, behaviour, communication)
+
+| File | Id | Problem | Suggested fix | Class |
+| --- | --- | --- | --- | --- |
+| `abstract-nouns.json` | `voraussetzung` | No `plural`, though _Voraussetzungen_ is very common (decision 10). | Add `"plural": "Voraussetzungen"`. | likely |
+| `abstract-nouns.json` | `anspruch` | "has a claim to at least four weeks of leave" is unidiomatic. | Every employee is entitled to at least four weeks of leave. Consider the gloss `claim / entitlement` (check for clashes). | likely |
+| `abstract-nouns.json` | `tendenz` | "have shown a rising tendency" is stiff. | Rents have been trending upwards for years. | taste |
+| `development.json` | `fortsetzung` | The continuation of a novel that "appears" is a sequel. | en: The sequel to the novel will not appear until next spring. Or change the example to a non-book continuation (_Fortsetzung der Gespräche_) to match the gloss. | likely |
+| `comparison.json` | `mass` | _das genaue Maß der Wand nehmen_ is odd (one _nimmt Maß_ or _misst die Wand aus_), and the English uses "measurement", not the gloss "measure". | Der Erfolg hängt in hohem Maß von der Vorbereitung ab. / Success depends to a large degree on preparation. Gloss `degree / measure`. | likely |
+| `comparison.json` | `verhaeltnis` | "The ratio of price to performance is right" is a calque of _Preis-Leistungs-Verhältnis_. | en: This device offers good value for money (the ratio of price to performance is right). Or use a plain ratio: Das Verhältnis von Lehrern zu Schülern liegt bei eins zu zwanzig. | taste |
+| `comparison.json` | `massstab` | The gloss is "yardstick" but the example's English says "standards". | gloss `standard (yardstick)` (check for clashes) | taste |
+| `time-sequence.json` | `rhythmus` | "got into everyone's blood" is a literal calque. The English idiom means something else. | The rhythm of the song got everyone moving straight away. | likely |
+| `behaviour.json` | `benehmen` | "bad conduct at the table" is unidiomatic. | His bad table manners embarrassed everyone. | likely |
+| `behaviour.json` | `zuverlaessigkeit` | "convinces above all through its reliability" is a calque of _überzeugt durch_. | The courier service impresses above all with its reliability. | likely |
+| `behaviour.json` | `nachgeben` | Stem-changing (_gibt nach_), but the example has only the infinitive (decision 10). | Im Streit um das Budget gibt keiner nach. / In the dispute over the budget, nobody gives in. | likely |
+| `cause-effect.json` | `bewirken` | "bring about more than with pressure" is clumsy. | With kind words you can often achieve more than with pressure. | taste |
+| several | `gespraech`, `auskunft`, `bedeutung`, `ursache`, `folge` (and E: `wunsch`, `interesse`, `lust`, `erledigen`; C: `kultur`, `festival`, `koenig`, `maerchen`, `kapitel`, `sieg`) | CEFR fit: these are A1 to A2 core words. They are absent from A1 to B1 content, so B2 fills a gap, but they make easy B2 cards. | Keep them, or move them to a later lower-level plan (out of scope here, decision 14). | taste |
+
+### Batch E (verbs-prepositions-b2, nouns-prepositions, verbs-formal, verbs-prefix, adjectives-formal, adjectives-participles, connectors-adverbs, fixed-phrases)
+
+| File | Id | Problem | Suggested fix | Class |
+| --- | --- | --- | --- | --- |
+| `verbs-prepositions-b2.json` | `sich-handeln-um` | _In dem Roman handelt es sich um eine Familie_ blends _Der Roman handelt von_ with _es handelt sich um_ ("it is a matter of"). This is a common learner error. The gloss "to be about" invites _handeln von_. | Bei dem Anrufer handelte es sich um einen alten Schulfreund. / The caller turned out to be an old school friend. Gloss `to be a matter of / to concern`. | likely |
+| `verbs-prepositions-b2.json` | `sich-ergeben-aus` | The example nearly repeats `cause-effect` `sich-ergeben` (_Aus den Gesprächen ergaben sich mehrere neue Möglichkeiten_). The glosses "to result" and "to result from" also make the two en-de cards hard to tell apart. | Die hohen Kosten ergeben sich vor allem aus den teuren Materialien. / The high costs result mainly from the expensive materials. | likely |
+| `nouns-prepositions.json` | `hinweis` | The gloss "hint / notice (of)" fits neither the example ("warning about") nor _Hinweis auf_ ("indication of"). | gloss `indication (of) / hint` (check for clashes) | taste |
+| `nouns-prepositions.json` | `beteiligung` | "Participation in the election" is usually "turnout". | en: Turnout in the election was seventy percent this time. | taste |
+| `nouns-prepositions.json` | `zustimmung` | "gave its approval of" is unidiomatic, and _zu dem neuen_ would contract. | Der Vorstand gab seine Zustimmung zum neuen Konzept. / The board gave its approval for the new concept. | taste |
+| `nouns-prepositions.json` | `abhaengigkeit` | No `plural`. _Abhängigkeiten_ exists. | Add `"plural": "Abhängigkeiten"`. | taste |
+| `verbs-formal.json` | `erledigen` | "take care of some important errands at the authorities" is clumsy. | I still have to sort out some important paperwork at the council offices today. | taste |
+| `verbs-prefix.json` | `durchsetzen` | You do not "enforce" a demand. _eine Forderung durchsetzen_ is to push it through. | gloss `to push through / to enforce`; en: The union managed to push through its demand for higher wages. | likely |
+| `verbs-prefix.json` | `unterlassen` | Stem-changing (_unterlässt_), but the example has only the imperative or infinitive (decision 10). | Er unterlässt es seit dem Streit, seine Nachbarin zu grüßen. / Since the argument he refrains from greeting his neighbour. | likely |
+| `adjectives-formal.json` | `bedenklich` | For a bridge's condition, "questionable" is wrong in English. It means "worrying". | gloss `worrying (questionable)`; en: The condition of the old bridge is rather worrying. | likely |
+| `adjectives-participles.json` | `gefragt` | Its example repeats _gut ausgebildete_, the `ausgebildet` card's lemma and collocation. | Erfahrene Elektriker sind auf dem Arbeitsmarkt derzeit sehr gefragt. / Experienced electricians… | taste |
+| `connectors-adverbs.json` | `demnach` | The gloss "accordingly" fits _dementsprechend_. _demnach_ is "according to that / so", as the example's English shows. | gloss `according to that` (check for clashes) | likely |
+| `connectors-adverbs.json` | `ohnehin` | _also sage ich gern ab_ is odd: why would one be glad to cancel? | Du musst mich nicht abholen, ich fahre ohnehin in die Stadt. / You don't have to pick me up, I'm going into town anyway. | taste |
+| `fixed-phrases.json` | `einen-fehler-begehen` | `einen Fehler machen` and `Fehler begehen` are accepted, but bare `Fehler machen` is not, so the pattern is inconsistent. Teaching _begehen_ with the gloss "to make a mistake" also invites _machen_. | Gloss `to commit an error`, and keep or drop the `machen` alternatives consistently (add `Fehler machen` if they stay). | likely |
+| `fixed-phrases.json` | `verantwortung-uebernehmen` | A learner may type _die Verantwortung übernehmen_, which is common and correct. | Add the alternative `die Verantwortung übernehmen`. | taste |
+
+### Batch G (points)
+
+| File | Id | Problem | Suggested fix | Class |
+| --- | --- | --- | --- | --- |
+| `nominalisation.json` | explanation | "the conjunction becomes a preposition with the genitive: nach, trotz, wegen, bei" is false: _nach_ and _bei_ take the dative. The second paragraph itself shows _Nach dem Wachstum_. | …becomes a preposition: wegen and trotz take the genitive, nach and bei the dative. | certain |
+| `nominalisation.json` | `nominalisation-wegen` | The explanation example _wegen seiner Verspätung_ is the item with the answer filled in (an echo, decision 7; a case-sensitive check misses it). | Explanation: _Weil es stark regnete_ becomes _wegen des starken Regens_. | likely |
+| `nominalisation.json` | `nominalisation-wegen`, `nominalisation-waehrend` | Both re-drill B1 `genitive-prepositions` (same cues "because of" and "during") and do not test nominalisation. The `waehrend` cue "(while)" is a conjunction gloss for a preposition. | Gap the noun instead, as in `einfuehrung`: Wegen der ___ des Zuges kamen wir zu spät. (verspäten), answer `Verspätung`; or at least cue `(during)`. | likely |
+| `genitive-prepositions-b2.json` | explanation | _dank der Hilfe_ is the example of the genitive, but feminine _der_ is also the dative form, so it shows neither case. | dank seines Einsatzes (genitive), dank seinem Einsatz (dative). | likely |
+| `genitive-prepositions-b2.json` | `genitive-prepositions-b2-innerhalb` | The typed cue "(within)" also fits _binnen_ (formal, B2), which would be marked wrong. The explanation contains _innerhalb einer Woche_, the item's filled phrase, and B1 `linking` `innerhalb` has the same phrase. | Accept `binnen`; change the item to _innerhalb eines Monats_ or the explanation to _innerhalb der Stadt_. | likely |
+| `concessive-connectors.json` | explanation | _Obgleich es regnete, gingen wir spazieren_ nearly copies the B1 `linking` `obwohl` example (_Obwohl es regnet, gehen wir spazieren_). | Obgleich er müde war, arbeitete er weiter. | likely |
+| `concessive-connectors.json` | `concessive-connectors-aber` | A typed conjunction gap. Decision 7 says conjunction gaps are choice items and typed items gap the verb or _zu_. | Make it a choice item (`aber`; distractors `denn`, `sondern`, `oder`), or gap a verb. If it stays typed, `jedoch` (coordinating, no inversion) is also correct, though rare. | likely |
+| `concessive-connectors.json` | explanation | "Wenngleich is more literary than obgleich": Duden marks both as gehoben, so the contrast is shaky. "After zwar ... aber, the word order does not change" is vague (a front _zwar_ does invert). | Obgleich and wenngleich are formal. … Aber takes no position: the verb comes second after the subject, as in aber er hat. | taste |
+| `sodass-indem-falls.json` | explanation | _Es regnete stark, sodass…_ and _Er sparte Geld, indem…_ nearly copy B1 `linking` (_Es regnete stark, sodass wir zu Hause blieben_; _Er spart Geld, indem er selbst kocht_). The plan lists these cards for the echo check. | Der Akku war leer, sodass das Handy ausging. / Sie lernte Vokabeln, indem sie Karten schrieb. | likely |
+| `sodass-indem-falls.json` | `sodass-indem-falls-zeit` | _Falls du morgen Zeit ___, ruf mich an_ nearly copies B1 `linking` `falls` (_Falls du Hilfe brauchst, ruf mich an_). | Falls du morgen Zeit ___, können wir zusammen kochen. (haben) | taste |
+| `sodass-indem-falls.json` | `sodass-indem-falls-loesen` | _indem_ expresses a simultaneous means. A Perfekt _indem er lange nachgedacht hat_ is less natural. | …, indem er lange nachdachte. | taste |
+| `ohne-statt-zu.json` | `ohne-statt-zu-raum`, `ohne-statt-zu-fernsehen` | The distractor `um` is grammatical (_um ein Wort zu sagen_, _um für die Prüfung zu lernen_), and only the meaning is odd. Decision 7 requires that a distractor is never correct. | Replace `um` with `dass` in both. | likely |
+| `ohne-statt-zu.json` | `ohne-statt-zu-gegangen`, `ohne-statt-zu-dieb` | Two items and the explanation all use _ohne dass jemand/die Nachbarn es …_. _jemand es_ is also less natural than _es jemand_. | Vary one: Er nahm das Geld, ohne dass seine Eltern davon ___. (wissen, past), answer `wussten`. Use _ohne dass es jemand…_. | taste |
+| `ohne-statt-zu.json` | `ohne-statt-zu-fernsehen` | _Er schaut Fernsehen_ is regional. Standard is _sieht fern_. | Er sieht fern, ___ für die Prüfung zu lernen. | taste |
+
+### Batch H (points)
+
+| File | Id | Problem | Suggested fix | Class |
+| --- | --- | --- | --- | --- |
+| `relative-with-preposition.json` | point | Against decision 2 (H): three of five items (`kollege` _mit dem_, `haus` _in dem_, `kinder` _mit denen_) and the explanation's two examples are the dative after a preposition, which B1 `relative-dative` already drills. There are no _über die_ / _an das_, no _dessen_/_deren_ and no _wo(r)-_ items. `kollege` nearly copies B1 _Die Kollegin, mit ___ ich arbeite_, and the explanation's _Freunde, mit denen ich reise_ is B1's _Die Freunde, mit ___ ich reise_ with its answer. | Rework toward the plan: _Das Thema, über ___ wir sprachen_ (`das`), _Die Brücke, über ___ wir fahren_ (`die`), _Der Autor, ___ Roman ich lese_ (`dessen`, choice), _Das Problem, ___ wir sprachen_ (`worüber`, cue `wo(r)- + über`). Keep `frau` and `park`. Explanation examples without _mit_ + dative. | certain |
+| `relative-was-wo.json` | explanation | "Use wo for a place or a time" states time-_wo_ plainly. Decision 2 says it is taught only as colloquial. | Use wo for a place: … (For a time, wo is colloquial; in writing use als or an dem.) | likely |
+| `relative-was-wo.json` | explanation | _Use wor- before a vowel: woran, worauf, worüber_ copies B1 `wo-compounds` (_Before a vowel it becomes wor-: woran, worauf, worüber_). | As in wo-compounds (B1), use wor- before a vowel. | taste |
+| `relative-was-wo.json` | `relative-was-wo-dorf` | The cue "(where, one word)" excludes _in dem_, but _worin_ is also one word and grammatical, though dated. | Cue `(where)` with accepted `wo` only, which still excludes _in dem_ as two words; or accept `worin`. | taste |
+| `adjectives-as-nouns.json` | explanation | The examples _etwas Neues_ and _nichts Besonderes_ are the answers to `neues` (_etwas ___ gehört_) and `besonderes` (_nichts ___ für mich_). The explanation's _die Angestellten_ also answers `angestellte`. | Use _etwas Gutes_, _nichts Wichtiges_ and _der Deutsche_ / _die Deutschen_ in the explanation. | likely |
+| `adjectives-as-nouns.json` | explanation | Listing _alles_ with _etwas Neues, nichts Besonderes_ implies a strong ending (_alles Neues_). After _alles_ the ending is weak: _alles Gute_. | …after etwas, nichts and viel: etwas Gutes; after alles the weak ending: alles Gute. | likely |
+| `partizip-attributes.json` | point | All five items are bare single participles (_die lachenden Kinder_), which is B1-level. B2's core is the extended attribute (_die seit Jahren steigenden Preise_). | Extend one or two items, e.g. Die seit Jahren ___ Preise machen vielen Sorgen. (steigen, Partizip I) | taste |
+| `double-infinitive.json` | `double-infinitive-party` | The distractor `kommen hat können` is the regional (Austrian and southern German) order, recognised by Duden as a variant, so it is not plainly wrong. | Replace it with `hat kommen gekonnt`. | likely |
+| `double-infinitive.json` | point | Decision 2 says the point owns _hätte kommen sollen_ (_wir hätten kommen sollen_), but no item or explanation sentence has the Konjunktiv II form. | Add it to the explanation, or change one typed item: Wir hätten früher ___. (losfahren, sollen), answer `losfahren sollen`. | likely |
+| `double-infinitive.json` | explanation | "Lassen, sehen and hören work the same way" overstates: with _sehen_ and _hören_ the participle (_kommen gehört_) is also standard. | …and usually with lassen, sehen and hören. | taste |
+| `double-infinitive.json` | `double-infinitive-haare` | Same pattern and same distractors as `lassen-causative-dach` (Perfekt + `lassen`; `lässt`, `ließ`, `lasse`). `gelassen` is the real learner error. | Distractors `gelassen`, `lässt`, `ließ`. See also `lassen-causative-dach`. | taste |
+
+### Batch I (points)
+
+| File | Id | Problem | Suggested fix | Class |
+| --- | --- | --- | --- | --- |
+| `verbs-with-prepositions-b2.json` | `verbs-with-prepositions-b2-kunden` | _sich beschweren über_ takes the accusative. _über den langen Wartezeiten_ is dative and ungrammatical. _sich beschweren über_ is also a B1 `reflexive` card. | Die Kunden beschweren sich ___ die langen Wartezeiten. Better, use a B2-only verb: Die Ministerin ging in ihrer Rede nicht ___ die Kritik ein. (`auf`; distractors `über`, `an`, `für`). | certain |
+| `nouns-with-prepositions.json` | `nouns-with-prepositions-geschichte` | _Interesse für_ is also standard (Duden: Interesse an, für), so a correct typed answer is marked wrong. | Accept `für` as well, or make it a choice item without `für`. | certain |
+| `nouns-with-prepositions.json` | explanation | All five item pairs (_Angst vor_, _Interesse an_, _Verantwortung für_, _Hoffnung auf_, _Ärger über_) are listed in the explanation, which shows on the point page and in feedback, so it gives every answer. "Often the same as the related verb" is contradicted by its own example (_Interesse an_, but _sich interessieren für_). | Explanation pairs that are not drilled (_die Freude an_, _die Suche nach_, _der Zweifel an_), and note that the noun's preposition may differ from the verb's (_Interesse an_, _sich interessieren für_). | likely |
+| `verbs-with-prepositions-b2.json` | explanation | Same issue: the five listed verbs are exactly the five items. The second paragraph re-teaches B1 `wo-compounds`. | List undrilled verbs (_bestehen auf, sich beziehen auf, leiden unter_), and refer to wo-compounds (B1) instead of re-explaining it. | likely |
+| `modal-verbs-subjective.json` | `modal-verbs-subjective-zeuge` | _Er behauptet, er will … gesehen haben_ marks the claim twice and is unnatural. After _behauptet_ the clause would use Konjunktiv I (_wolle_) at most. | Der Zeuge ___ den Täter genau gesehen haben, aber niemand glaubt ihm. (the subject claims it); answer `will`, distractors unchanged. | likely |
+| `modal-verbs-subjective.json` | `modal-verbs-subjective-minister` | Without a perfect infinitive, the objective `will` (_the minister wants to resign_) and `muss` are natural sentences. Only the cue rules them out. | Laut Zeitung ___ der Minister von dem Skandal gewusst haben. (others report it) | taste |
+| `futur-ii.json` | `futur-ii-verpassen` | The explanation example _Er wird den Bus verpasst haben_ is the item (_Er wird wohl den Zug ___ haben_) with its answer: a near-echo, like the batch F `passive-substitutes` rows. | Explanation: Sie wird den Termin vergessen haben. | likely |
+| `lassen-causative.json` | `lassen-causative-mutter`, `lassen-causative-handy` | The explanation's _Ich lasse mein Auto reparieren_ and _Ich habe das Auto reparieren lassen_ give away `handy` (_muss ich es ___ lassen_, answer `reparieren`) and nearly copy `mutter` (_ihr Auto … reparieren_). | Explanation: Ich lasse mir die Haare schneiden. Er lässt den Hund draußen laufen. Or change `mutter` to another object (_ihre Fenster putzen_). | likely |
+| `lassen-causative.json` | `lassen-causative-dach` | Decision 2 says _hat … lassen_ (the double infinitive) belongs to `double-infinitive` only. `double-infinitive-haare` already tests the same pattern with the same distractors. | Replace it with a present-tense choice item: Wir ___ das Dach nächste Woche neu decken. (`lassen`; `lässt`, `lasst`, `lasse`). Drop the Perfekt sentence from this explanation. | likely |
+| `lassen-causative.json` | explanation | "The person who does the work is not named, or is added with von or durch": with _lassen_ the doer is usually an accusative object (_Ich lasse den Mechaniker kommen_), as in the `arzt` item, and _durch_ is rare. | …is often not named. If named, it is an accusative object (Er ließ den Arzt kommen) or added with von. | likely |
+| `lassen-causative.json` | `lassen-causative-arzt` | "had the doctor come" is understandable but stiff. | Yesterday he sent for the doctor. | taste |
+| `nouns-with-prepositions.json` | `nouns-with-prepositions-kinder` | The id says _kinder_, but the sentence is about _die Klasse_. It has not shipped yet. | Rename the id to `nouns-with-prepositions-klasse`. | taste |
+| `nouns-with-prepositions.json` | point | _Angst vor_ and _Interesse an_ are A2 to B1 collocations. | Swap one typed item for a B2 noun: _die Abhängigkeit von_, _die Bereitschaft zu_ (both in the B2 deck; check for echoes). | taste |
+
+No other problems. All other articles, plurals, verb forms and alternatives are correct, and so are the n-declension plurals (_Zeitzeuge_, _Algorithmus_ → _Algorithmen_, _Rhythmus_ → _Rhythmen_), the _der Glaube_ lemma and the adjectival _Beamter_. Every other distractor is wrong for its sentence and cue, and every other typed answer is the only correct form for its cue.
+
+### Batches B to E and G to I summary
+
+- Certain: 4 (`nominalisation` explanation, `relative-with-preposition` point scope and echoes, `verbs-with-prepositions-b2-kunden`, `nouns-with-prepositions-geschichte`)
+- Likely: 50 (decks 30, points 20)
+- Taste: 38 (decks 24, points 14)

@@ -2,7 +2,7 @@
 	"id": "concessive-connectors",
 	"level": "B2",
 	"title": "Concession: obgleich, wenngleich, zwar ... aber",
-	"explanation": "Obgleich and wenngleich are formal forms of obwohl. They send the verb to the end: Obgleich es regnete, gingen wir spazieren. Zwar ... aber admits one point and then contrasts it: Der Film ist zwar lang, aber spannend.\n\nAfter zwar ... aber, the word order does not change. Wenngleich is more literary than obgleich.",
+	"explanation": "Obgleich and wenngleich are formal forms of obwohl. They send the verb to the end: Obgleich er müde war, arbeitete er weiter. Zwar ... aber admits one point and then contrasts it: Der Film ist zwar lang, aber spannend.\n\nAber is a coordinating conjunction, so it does not change the word order.",
 	"reviewed": false,
 	"items": [
 		{
@@ -33,11 +33,12 @@
 		},
 		{
 			"id": "concessive-connectors-aber",
-			"type": "typed",
-			"sentence": "Er ist zwar sehr jung, ___ er hat schon viel Erfahrung. (but)",
+			"type": "choice",
+			"sentence": "Er ist zwar sehr jung, ___ er hat schon viel Erfahrung.",
 			"translation": "He is very young, but he already has a lot of experience.",
-			"accepted": ["aber", "doch"],
-			"reviewed": false
+			"accepted": ["aber"],
+			"reviewed": false,
+			"distractors": ["denn", "sondern", "oder"]
 		},
 		{
 			"id": "concessive-connectors-pruefung",

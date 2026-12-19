@@ -37,7 +37,7 @@
 			"gloss": "building site",
 			"example": {
 				"de": "Wegen der Baustelle auf der Hauptstraße müssen Autofahrer einen Umweg nehmen.",
-				"en": "Because of the building site on the main road, drivers have to take a detour."
+				"en": "Because of the roadworks on the main road, drivers have to take a detour."
 			},
 			"reviewed": false
 		},
@@ -62,7 +62,7 @@
 			"gloss": "freight transport",
 			"example": {
 				"de": "Politiker wollen den Güterverkehr stärker von der Straße auf die Schiene verlagern.",
-				"en": "Politicians want to shift more freight transport from the road to the rail."
+				"en": "Politicians want to shift more freight transport from road to rail."
 			},
 			"reviewed": false
 		},

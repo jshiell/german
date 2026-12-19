@@ -74,11 +74,11 @@
 			"pos": "noun",
 			"article": "der",
 			"plural": "Zeitzeugen",
-			"gloss": "eyewitness of the time",
+			"gloss": "contemporary witness",
 			"alternatives": ["die Zeitzeugin"],
 			"example": {
 				"de": "Ein Zeitzeuge berichtete den Schülern vom Alltag in der geteilten Stadt.",
-				"en": "An eyewitness of the period told the pupils about everyday life in the divided city."
+				"en": "A contemporary witness told the pupils about everyday life in the divided city."
 			},
 			"reviewed": false
 		},

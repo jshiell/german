@@ -11,16 +11,16 @@
 			"sentence": "Sie verließ den Raum, ___ ein Wort zu sagen.",
 			"translation": "She left the room without saying a word.",
 			"accepted": ["ohne"],
-			"distractors": ["um", "damit", "weil"],
+			"distractors": ["dass", "damit", "weil"],
 			"reviewed": false
 		},
 		{
 			"id": "ohne-statt-zu-fernsehen",
 			"type": "choice",
-			"sentence": "Er schaut Fernsehen, ___ für die Prüfung zu lernen.",
+			"sentence": "Er sieht fern, ___ für die Prüfung zu lernen.",
 			"translation": "He watches television instead of studying for the exam.",
 			"accepted": ["anstatt"],
-			"distractors": ["um", "damit", "weil"],
+			"distractors": ["dass", "damit", "weil"],
 			"reviewed": false
 		},
 		{

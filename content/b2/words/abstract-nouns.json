@@ -7,6 +7,7 @@
 			"lemma": "Voraussetzung",
 			"pos": "noun",
 			"article": "die",
+			"plural": "Voraussetzungen",
 			"gloss": "prerequisite",
 			"example": {
 				"de": "Gute Deutschkenntnisse sind eine wichtige Voraussetzung für das Studium.",
@@ -85,10 +86,10 @@
 			"pos": "noun",
 			"article": "der",
 			"plural": "Ansprüche",
-			"gloss": "claim",
+			"gloss": "claim / entitlement",
 			"example": {
 				"de": "Jeder Arbeitnehmer hat Anspruch auf mindestens vier Wochen Urlaub.",
-				"en": "Every employee has a claim to at least four weeks of leave."
+				"en": "Every employee is entitled to at least four weeks of leave."
 			},
 			"reviewed": false
 		},

@@ -2,7 +2,7 @@
 	"id": "nouns-with-prepositions",
 	"level": "B2",
 	"title": "Nouns with fixed prepositions",
-	"explanation": "Many nouns need one fixed preposition, often the same as the related verb: die Angst vor, das Interesse an, die Hoffnung auf, die Verantwortung für, der Ärger über.\n\nLearn the preposition with the noun: die Angst vor dem Test, das Interesse an Musik.",
+	"explanation": "Many nouns need one fixed preposition: die Suche nach, der Zweifel an, die Lust auf. Learn the preposition with the noun: die Suche nach dem Schlüssel.\n\nThe noun does not always take the preposition of the related verb: die Freude an, but sich freuen über.",
 	"reviewed": false,
 	"items": [
 		{
@@ -18,11 +18,11 @@
 			"type": "typed",
 			"sentence": "Sein Interesse ___ Geschichte ist groß. (preposition)",
 			"translation": "His interest in history is great.",
-			"accepted": ["an"],
+			"accepted": ["an", "für"],
 			"reviewed": false
 		},
 		{
-			"id": "nouns-with-prepositions-kinder",
+			"id": "nouns-with-prepositions-klasse",
 			"type": "choice",
 			"sentence": "Die Lehrerin trägt die Verantwortung ___ die Klasse.",
 			"translation": "The teacher bears the responsibility for the class.",

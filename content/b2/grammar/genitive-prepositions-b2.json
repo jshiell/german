@@ -2,7 +2,7 @@
 	"id": "genitive-prepositions-b2",
 	"level": "B2",
 	"title": "More genitive prepositions",
-	"explanation": "These prepositions take the genitive: aufgrund des Regens, infolge eines Unfalls, angesichts der Lage, innerhalb einer Woche. Dank usually takes the genitive in writing (dank der Hilfe), but the dative is also correct.\n\nAufgrund and infolge give a cause. Angesichts gives a cause in view of a situation. Innerhalb names a span of time or a place.",
+	"explanation": "These prepositions take the genitive: aufgrund des Regens, infolge eines Unfalls, angesichts der Lage, innerhalb der Stadt. Dank usually takes the genitive in writing (dank seines Einsatzes), but the dative is also correct (dank seinem Einsatz).\n\nAufgrund and infolge give a cause. Angesichts gives a cause in view of a situation. Innerhalb names a span of time or a place.",
 	"reviewed": false,
 	"items": [
 		{
@@ -45,7 +45,7 @@
 			"type": "typed",
 			"sentence": "Das Ergebnis liegt ___ einer Woche vor. (within)",
 			"translation": "The result will be available within a week.",
-			"accepted": ["innerhalb"],
+			"accepted": ["innerhalb", "binnen"],
 			"reviewed": false
 		}
 	]

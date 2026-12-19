@@ -72,10 +72,10 @@
 			"id": "sich-handeln-um",
 			"lemma": "sich handeln um",
 			"pos": "verb",
-			"gloss": "to be about",
+			"gloss": "to be a matter of / to concern",
 			"example": {
-				"de": "In dem Roman handelt es sich um eine Familie im Krieg.",
-				"en": "The novel is about a family in wartime."
+				"de": "Bei dem Anrufer handelte es sich um einen alten Schulfreund.",
+				"en": "The caller turned out to be an old school friend."
 			},
 			"reviewed": false
 		},
@@ -107,8 +107,8 @@
 			"pos": "verb",
 			"gloss": "to result from",
 			"example": {
-				"de": "Aus den Gesprächen ergeben sich neue Möglichkeiten für die Zusammenarbeit.",
-				"en": "New opportunities for cooperation result from the talks."
+				"de": "Die hohen Kosten ergeben sich vor allem aus den teuren Materialien.",
+				"en": "The high costs result mainly from the expensive materials."
 			},
 			"reviewed": false
 		},

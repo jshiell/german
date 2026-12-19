@@ -2,7 +2,7 @@
 	"id": "sodass-indem-falls",
 	"level": "B2",
 	"title": "Result, means and condition: sodass, indem, falls",
-	"explanation": "Sodass gives a result: Es regnete stark, sodass die Straße überflutet wurde. Indem gives the means: Er sparte Geld, indem er weniger aß. Falls and sofern give a condition: Falls der Zug ausfällt, nehmen wir ein Taxi.\n\nThe verb goes to the end in all three clauses. Sofern is more formal than falls.",
+	"explanation": "Sodass gives a result: Der Akku war leer, sodass das Handy ausging. Indem gives the means: Sie lernte Vokabeln, indem sie Karten schrieb. Falls and sofern give a condition: Falls der Zug ausfällt, nehmen wir ein Taxi.\n\nThe verb goes to the end in all three clauses. Sofern is more formal than falls.",
 	"reviewed": false,
 	"items": [
 		{
@@ -35,7 +35,7 @@
 		{
 			"id": "sodass-indem-falls-zeit",
 			"type": "typed",
-			"sentence": "Falls du morgen Zeit ___, ruf mich an. (haben)",
+			"sentence": "Falls du morgen Zeit ___, können wir zusammen kochen. (haben)",
 			"translation": "If you have time tomorrow, call me.",
 			"accepted": ["hast"],
 			"reviewed": false

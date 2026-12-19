@@ -2,7 +2,7 @@
 	"id": "verbs-with-prepositions-b2",
 	"level": "B2",
 	"title": "Verbs with fixed prepositions (B2)",
-	"explanation": "Many verbs need one fixed preposition: verzichten auf, sich beschweren über, abhängen von, beruhen auf, sich fürchten vor. The preposition belongs to the verb, so learn them together.\n\nTo ask, use a wo(r)- word for things (Worauf verzichtest du?) or the preposition + wen for people (Auf wen wartest du?).",
+	"explanation": "Many verbs need one fixed preposition: bestehen auf, sich beziehen auf, teilnehmen an. The preposition belongs to the verb, so learn them together.\n\nTo ask, use a wo(r)- word for things (see the wo-compounds in B1) or the preposition + wen for people: Auf wen wartest du?",
 	"reviewed": false,
 	"items": [
 		{
@@ -22,12 +22,12 @@
 			"reviewed": false
 		},
 		{
-			"id": "verbs-with-prepositions-b2-kunden",
+			"id": "verbs-with-prepositions-b2-laerm",
 			"type": "choice",
-			"sentence": "Die Kunden beschweren sich ___ den langen Wartezeiten.",
-			"translation": "The customers complain about the long waiting times.",
-			"accepted": ["über"],
-			"distractors": ["für", "an", "mit"],
+			"sentence": "Viele Menschen leiden ___ dem Lärm der Stadt.",
+			"translation": "Many people suffer from the noise of the city.",
+			"accepted": ["unter"],
+			"distractors": ["über", "vor", "mit"],
 			"reviewed": false
 		},
 		{

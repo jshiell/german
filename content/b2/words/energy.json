@@ -129,10 +129,10 @@
 			"lemma": "Ausstoß",
 			"pos": "noun",
 			"article": "der",
-			"gloss": "emissions",
+			"gloss": "output (of emissions)",
 			"example": {
 				"de": "Der Ausstoß von Kohlendioxid muss in den nächsten Jahren deutlich sinken.",
-				"en": "The emission of carbon dioxide must fall significantly in the coming years."
+				"en": "Carbon dioxide emissions must fall significantly in the coming years."
 			},
 			"reviewed": false
 		}

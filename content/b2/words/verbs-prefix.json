@@ -28,10 +28,10 @@
 			"id": "durchsetzen",
 			"lemma": "durchsetzen",
 			"pos": "verb",
-			"gloss": "to enforce",
+			"gloss": "to push through / to enforce",
 			"example": {
 				"de": "Die Gewerkschaft konnte ihre Forderung nach höheren Löhnen durchsetzen.",
-				"en": "The union was able to enforce its demand for higher wages."
+				"en": "The union managed to push through its demand for higher wages."
 			},
 			"reviewed": false
 		},
@@ -63,8 +63,8 @@
 			"pos": "verb",
 			"gloss": "to refrain from",
 			"example": {
-				"de": "Bitte unterlassen Sie es, im Treppenhaus zu rauchen.",
-				"en": "Please refrain from smoking in the stairwell."
+				"de": "Er unterlässt es seit dem Streit, seine Nachbarin zu grüßen.",
+				"en": "Since the argument he refrains from greeting his neighbour."
 			},
 			"reviewed": false
 		},

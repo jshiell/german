@@ -120,8 +120,8 @@
 			"id": "einen-fehler-begehen",
 			"lemma": "einen Fehler begehen",
 			"pos": "phrase",
-			"gloss": "to make a mistake",
-			"alternatives": ["einen Fehler machen", "Fehler begehen"],
+			"gloss": "to commit an error",
+			"alternatives": ["einen Fehler machen", "Fehler begehen", "Fehler machen"],
 			"example": {
 				"de": "Der Buchhalter hat bei der Abrechnung einen schweren Fehler begangen.",
 				"en": "The accountant made a serious mistake in the billing."

@@ -37,7 +37,7 @@
 			"gloss": "referee",
 			"alternatives": ["die Schiedsrichterin"],
 			"example": {
-				"de": "Der Schiedsrichter zeigte dem Verteidiger wegen eines groben Fouls die rote Karte.",
+				"de": "Der Schiedsrichter zeigte dem Verteidiger wegen eines groben Fouls die Rote Karte.",
 				"en": "The referee showed the defender a red card for a serious foul."
 			},
 			"reviewed": false
@@ -112,8 +112,8 @@
 			"pos": "verb",
 			"gloss": "to compete",
 			"example": {
-				"de": "Unsere Mannschaft muss am Samstag gegen den Tabellenführer antreten.",
-				"en": "Our team has to compete against the league leaders on Saturday."
+				"de": "Am Samstag tritt unsere Mannschaft gegen den Tabellenführer an.",
+				"en": "On Saturday our team competes against the league leaders."
 			},
 			"reviewed": false
 		},

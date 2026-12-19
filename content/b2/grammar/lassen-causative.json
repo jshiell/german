@@ -2,7 +2,7 @@
 	"id": "lassen-causative",
 	"level": "B2",
 	"title": "Lassen: have something done",
-	"explanation": "Lassen + infinitive means to have something done or to allow it: Ich lasse mein Auto reparieren. Er lässt den Hund draußen laufen. The person who does the work is not named, or is added with von or durch.\n\nIn the Perfekt lassen is a double infinitive: Ich habe das Auto reparieren lassen. With sich it can also mean can be done: Das lässt sich ändern.",
+	"explanation": "Lassen + infinitive means to have something done or to allow it: Ich lasse mir die Haare schneiden. Er lässt den Hund draußen laufen. The person who does the work is often not named. If named, it is an accusative object (Ich lasse den Mechaniker kommen) or is added with von.\n\nWith sich it can also mean can be done: Das lässt sich ändern.",
 	"reviewed": false,
 	"items": [
 		{
@@ -24,10 +24,10 @@
 		{
 			"id": "lassen-causative-dach",
 			"type": "choice",
-			"sentence": "Wir haben das Dach neu decken ___.",
-			"translation": "We had the roof re-covered.",
+			"sentence": "Wir ___ das Dach nächste Woche neu decken.",
+			"translation": "We are having the roof re-covered next week.",
 			"accepted": ["lassen"],
-			"distractors": ["lässt", "ließ", "lasse"],
+			"distractors": ["lässt", "lasst", "lasse"],
 			"reviewed": false
 		},
 		{

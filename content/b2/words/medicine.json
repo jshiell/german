@@ -71,7 +71,7 @@
 			"lemma": "Vorsorge",
 			"pos": "noun",
 			"article": "die",
-			"gloss": "prevention",
+			"gloss": "preventive care",
 			"example": {
 				"de": "Regelmäßige Vorsorge beim Hausarzt kann viele schwere Krankheiten verhindern.",
 				"en": "Regular preventive care at the family doctor's can stop many serious illnesses."
@@ -120,7 +120,7 @@
 			"gloss": "procedure",
 			"example": {
 				"de": "Der kleine Eingriff am Knie wird ambulant unter örtlicher Betäubung durchgeführt.",
-				"en": "The minor procedure on the knee is carried out as an outpatient under local anaesthetic."
+				"en": "The minor procedure on the knee is carried out on an outpatient basis under local anaesthetic."
 			},
 			"reviewed": false
 		},

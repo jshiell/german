@@ -10,7 +10,7 @@
 			"gloss": "conduct",
 			"example": {
 				"de": "Sein schlechtes Benehmen am Tisch war allen peinlich.",
-				"en": "His bad conduct at the table embarrassed everyone."
+				"en": "His bad table manners embarrassed everyone."
 			},
 			"reviewed": false
 		},
@@ -70,7 +70,7 @@
 			"gloss": "reliability",
 			"example": {
 				"de": "Der Kurierdienst überzeugt vor allem durch seine Zuverlässigkeit.",
-				"en": "The courier service convinces above all through its reliability."
+				"en": "The courier service impresses above all with its reliability."
 			},
 			"reviewed": false
 		},
@@ -125,8 +125,8 @@
 			"pos": "verb",
 			"gloss": "to give in",
 			"example": {
-				"de": "Im Streit um das Budget wollte keiner nachgeben.",
-				"en": "In the dispute over the budget, nobody wanted to give in."
+				"de": "Im Streit um das Budget gibt keiner nach.",
+				"en": "In the dispute over the budget, nobody gives in."
 			},
 			"reviewed": false
 		}
