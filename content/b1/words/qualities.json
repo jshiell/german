@@ -11,7 +11,7 @@
 				"de": "Das Rezept ist ganz einfach.",
 				"en": "The recipe is really simple."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zuverlaessig",
@@ -22,7 +22,7 @@
 				"de": "Mein Bruder ist sehr zuverlässig.",
 				"en": "My brother is very reliable."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gerecht",
@@ -33,7 +33,7 @@
 				"de": "Der Lehrer ist streng, aber gerecht.",
 				"en": "The teacher is strict but fair."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "peinlich",
@@ -44,7 +44,7 @@
 				"de": "Das ist mir wirklich peinlich.",
 				"en": "I am really embarrassed about that."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "glueck",
@@ -56,7 +56,7 @@
 				"de": "Viel Glück bei der Prüfung!",
 				"en": "Good luck in the exam!"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "liebe",
@@ -68,7 +68,7 @@
 				"de": "Die Liebe zur Musik verbindet uns.",
 				"en": "Our love of music unites us."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

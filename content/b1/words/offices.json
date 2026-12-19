@@ -13,7 +13,7 @@
 				"de": "Ich muss morgen zum Amt gehen.",
 				"en": "I have to go to the council office tomorrow."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "behoerde",
@@ -26,7 +26,7 @@
 				"de": "Die Behörden antworten in zwei Wochen.",
 				"en": "The authorities will reply in two weeks."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "antrag",
@@ -39,7 +39,7 @@
 				"de": "Ich habe einen Antrag auf Wohngeld gestellt.",
 				"en": "I have submitted an application for housing benefit."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "unterschrift",
@@ -52,7 +52,7 @@
 				"de": "Hier fehlt noch Ihre Unterschrift.",
 				"en": "Your signature is still missing here."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "frist",
@@ -65,7 +65,7 @@
 				"de": "Die Frist läuft am Freitag ab.",
 				"en": "The deadline is on Friday."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gebuehr",
@@ -78,7 +78,7 @@
 				"de": "Die Gebühr beträgt zehn Euro.",
 				"en": "The fee is ten euros."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "waehlen",
@@ -89,7 +89,7 @@
 				"de": "Wir wählen im September ein neues Parlament.",
 				"en": "We elect a new parliament in September."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "partei",
@@ -102,7 +102,7 @@
 				"de": "Die Partei hat viele junge Mitglieder.",
 				"en": "The party has many young members."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "strafe",
@@ -115,7 +115,7 @@
 				"de": "Die Strafe für zu schnelles Fahren ist hoch.",
 				"en": "The penalty for driving too fast is high."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "dieb",
@@ -129,7 +129,7 @@
 				"de": "Der Dieb ist mit dem Handy weggelaufen.",
 				"en": "The thief ran away with the phone."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
