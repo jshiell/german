@@ -1,0 +1,139 @@
+{
+	"level": "B2",
+	"topic": "lifestyle",
+	"words": [
+		{
+			"id": "gleichgewicht",
+			"lemma": "Gleichgewicht",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "balance",
+			"example": {
+				"de": "Zwischen Arbeit und Freizeit sollte man immer ein gesundes Gleichgewicht halten.",
+				"en": "One should always keep a healthy balance between work and leisure."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ausgleich",
+			"lemma": "Ausgleich",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "counterbalance",
+			"example": {
+				"de": "Als Ausgleich zum Bürojob geht sie dreimal pro Woche schwimmen.",
+				"en": "As a counterbalance to her office job she goes swimming three times a week."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "fitness",
+			"lemma": "Fitness",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "fitness",
+			"example": {
+				"de": "Für seine Fitness fährt er jeden Morgen mit dem Rad zur Arbeit.",
+				"en": "For his fitness he cycles to work every morning."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "entspannung",
+			"lemma": "Entspannung",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "relaxation",
+			"example": {
+				"de": "Nach dem langen Tag brauche ich einfach etwas Entspannung auf dem Sofa.",
+				"en": "After the long day I simply need some relaxation on the sofa."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verzicht",
+			"lemma": "Verzicht",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "renunciation",
+			"example": {
+				"de": "Der Verzicht auf Zucker fiel ihm in den ersten Wochen sehr schwer.",
+				"en": "Going without sugar was very hard for him in the first weeks."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "genuss",
+			"lemma": "Genuss",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Genüsse",
+			"gloss": "pleasure",
+			"example": {
+				"de": "Ein Stück dunkle Schokolade ist für mich ein echter Genuss am Abend.",
+				"en": "A piece of dark chocolate is a real pleasure for me in the evening."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "achtsamkeit",
+			"lemma": "Achtsamkeit",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "mindfulness",
+			"example": {
+				"de": "Mit etwas Achtsamkeit nimmt man die kleinen Dinge im Alltag bewusster wahr.",
+				"en": "With a little mindfulness one notices the small things in daily life more consciously."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sucht",
+			"lemma": "Sucht",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Süchte",
+			"gloss": "addiction",
+			"example": {
+				"de": "Eine Sucht beginnt oft ganz harmlos und wird dann zum ernsten Problem.",
+				"en": "An addiction often begins quite harmlessly and then becomes a serious problem."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "lebensstil",
+			"lemma": "Lebensstil",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Lebensstile",
+			"gloss": "lifestyle",
+			"example": {
+				"de": "Ein ungesunder Lebensstil erhöht langfristig das Risiko für Herzkrankheiten.",
+				"en": "An unhealthy lifestyle raises the long-term risk of heart disease."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sich-entspannen",
+			"lemma": "sich entspannen",
+			"pos": "verb",
+			"gloss": "to relax",
+			"example": {
+				"de": "Am Wochenende möchte ich mich im Garten ein bisschen entspannen.",
+				"en": "At the weekend I would like to relax a bit in the garden."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sich-ernaehren",
+			"lemma": "sich ernähren",
+			"pos": "verb",
+			"gloss": "to feed oneself / to eat (healthily)",
+			"example": {
+				"de": "Wer sich gesund ernähren will, sollte viel Gemüse und wenig Fleisch essen.",
+				"en": "Anyone who wants to eat healthily should eat a lot of vegetables and little meat."
+			},
+			"reviewed": false
+		}
+	]
+}
