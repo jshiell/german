@@ -1,0 +1,134 @@
+{
+	"level": "B2",
+	"topic": "behaviour",
+	"words": [
+		{
+			"id": "benehmen",
+			"lemma": "Benehmen",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "conduct",
+			"example": {
+				"de": "Sein schlechtes Benehmen am Tisch war allen peinlich.",
+				"en": "His bad conduct at the table embarrassed everyone."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ruecksicht",
+			"lemma": "Rücksicht",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "consideration",
+			"example": {
+				"de": "Im Treppenhaus sollte man Rücksicht auf die Nachbarn nehmen.",
+				"en": "In the stairwell you should show consideration for the neighbours."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "hoeflichkeit",
+			"lemma": "Höflichkeit",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "politeness",
+			"example": {
+				"de": "Aus Höflichkeit bot er der älteren Dame seinen Platz an.",
+				"en": "Out of politeness he offered the elderly lady his seat."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "respekt",
+			"lemma": "Respekt",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "respect",
+			"example": {
+				"de": "Die Schüler begegnen ihrer Lehrerin mit großem Respekt.",
+				"en": "The pupils treat their teacher with great respect."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ehrlichkeit",
+			"lemma": "Ehrlichkeit",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "honesty",
+			"example": {
+				"de": "Ehrlichkeit ist ihm in einer Freundschaft wichtiger als alles andere.",
+				"en": "In a friendship, honesty matters more to him than anything else."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zuverlaessigkeit",
+			"lemma": "Zuverlässigkeit",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "reliability",
+			"example": {
+				"de": "Der Kurierdienst überzeugt vor allem durch seine Zuverlässigkeit.",
+				"en": "The courier service convinces above all through its reliability."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "disziplin",
+			"lemma": "Disziplin",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "discipline",
+			"example": {
+				"de": "Für ein Marathontraining braucht man viel Disziplin.",
+				"en": "You need a lot of discipline for marathon training."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sich-benehmen",
+			"lemma": "sich benehmen",
+			"pos": "verb",
+			"gloss": "to behave oneself",
+			"example": {
+				"de": "Auf der Hochzeit hat sich der Junge vorbildlich benommen.",
+				"en": "At the wedding the boy behaved in an exemplary way."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sich-anpassen",
+			"lemma": "sich anpassen",
+			"pos": "verb",
+			"gloss": "to adapt",
+			"example": {
+				"de": "Neue Kollegen müssen sich schnell an die Abläufe anpassen.",
+				"en": "New colleagues have to adapt quickly to the procedures."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sich-beherrschen",
+			"lemma": "sich beherrschen",
+			"pos": "verb",
+			"gloss": "to control oneself",
+			"example": {
+				"de": "Trotz der Provokation konnte er sich gerade noch beherrschen.",
+				"en": "Despite the provocation he was just able to control himself."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "nachgeben",
+			"lemma": "nachgeben",
+			"pos": "verb",
+			"gloss": "to give in",
+			"example": {
+				"de": "Im Streit um das Budget wollte keiner nachgeben.",
+				"en": "In the dispute over the budget, nobody wanted to give in."
+			},
+			"reviewed": false
+		}
+	]
+}

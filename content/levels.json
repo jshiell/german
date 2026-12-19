@@ -228,7 +228,8 @@
 				"cause-effect",
 				"comparison",
 				"time-sequence",
-				"attitudes"
+				"attitudes",
+				"behaviour"
 			],
 			"points": []
 		}
