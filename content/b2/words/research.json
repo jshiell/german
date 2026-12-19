@@ -1,0 +1,144 @@
+{
+	"level": "B2",
+	"topic": "research",
+	"words": [
+		{
+			"id": "studie",
+			"lemma": "Studie",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Studien",
+			"gloss": "study (research)",
+			"example": {
+				"de": "Eine neue Studie belegt, dass Schlafmangel die Konzentration deutlich verschlechtert.",
+				"en": "A new study shows that lack of sleep clearly worsens concentration."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "theorie",
+			"lemma": "Theorie",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Theorien",
+			"gloss": "theory",
+			"example": {
+				"de": "Die Theorie des Forschers wurde lange von der Fachwelt abgelehnt.",
+				"en": "The researcher's theory was rejected by the scientific community for a long time."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "erkenntnis",
+			"lemma": "Erkenntnis",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Erkenntnisse",
+			"gloss": "insight",
+			"example": {
+				"de": "Aus den Experimenten gewannen die Forscher wichtige neue Erkenntnisse über das Gehirn.",
+				"en": "From the experiments the researchers gained important new insights into the brain."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "annahme",
+			"lemma": "Annahme",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Annahmen",
+			"gloss": "assumption",
+			"example": {
+				"de": "Die Annahme, dass Kinder früher mehr lasen, lässt sich nicht belegen.",
+				"en": "The assumption that children used to read more cannot be substantiated."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "methode",
+			"lemma": "Methode",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Methoden",
+			"gloss": "method",
+			"example": {
+				"de": "Für ihre Arbeit wählte sie eine qualitative Methode mit ausführlichen Interviews.",
+				"en": "For her work she chose a qualitative method with detailed interviews."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "wissenschaftler",
+			"lemma": "Wissenschaftler",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Wissenschaftler",
+			"gloss": "scientist",
+			"alternatives": ["die Wissenschaftlerin"],
+			"example": {
+				"de": "Die Wissenschaftlerin präsentierte ihre Ergebnisse auf einem internationalen Kongress in Wien.",
+				"en": "The scientist presented her results at an international congress in Vienna."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "umfrage",
+			"lemma": "Umfrage",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Umfragen",
+			"gloss": "survey",
+			"example": {
+				"de": "Laut einer aktuellen Umfrage sind die meisten Deutschen für ein Tempolimit.",
+				"en": "According to a recent survey, most Germans are in favour of a speed limit."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "statistik",
+			"lemma": "Statistik",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Statistiken",
+			"gloss": "statistics",
+			"example": {
+				"de": "Die Statistik zeigt, dass immer weniger Menschen auf dem Land wohnen.",
+				"en": "The statistics show that fewer and fewer people live in the countryside."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "erforschen",
+			"lemma": "erforschen",
+			"pos": "verb",
+			"gloss": "to research",
+			"example": {
+				"de": "Ein Team der Universität erforscht, wie sich Bienen im Dunkeln orientieren.",
+				"en": "A university team is researching how bees find their way in the dark."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "nachweisen",
+			"lemma": "nachweisen",
+			"pos": "verb",
+			"gloss": "to demonstrate",
+			"example": {
+				"de": "Den Zusammenhang zwischen Ernährung und Stimmung konnten die Forscher eindeutig nachweisen.",
+				"en": "The researchers were able to clearly demonstrate the connection between diet and mood."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "schlussfolgern",
+			"lemma": "schlussfolgern",
+			"pos": "verb",
+			"gloss": "to conclude",
+			"example": {
+				"de": "Aus den Messwerten schlussfolgerte der Ingenieur, dass die Brücke repariert werden muss.",
+				"en": "From the measurements the engineer concluded that the bridge must be repaired."
+			},
+			"reviewed": false
+		}
+	]
+}
