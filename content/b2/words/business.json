@@ -1,0 +1,145 @@
+{
+	"level": "B2",
+	"topic": "business",
+	"words": [
+		{
+			"id": "konzern",
+			"lemma": "Konzern",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Konzerne",
+			"gloss": "corporation",
+			"example": {
+				"de": "Der internationale Konzern beschäftigt weltweit mehr als hunderttausend Menschen.",
+				"en": "The international corporation employs more than a hundred thousand people worldwide."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verlust",
+			"lemma": "Verlust",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Verluste",
+			"gloss": "loss",
+			"example": {
+				"de": "Trotz hoher Verluste im Ausland will die Firma weiter expandieren.",
+				"en": "Despite heavy losses abroad, the company wants to keep expanding."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "umsatz",
+			"lemma": "Umsatz",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Umsätze",
+			"gloss": "turnover",
+			"example": {
+				"de": "Der Umsatz des Online-Shops stieg im Weihnachtsgeschäft um ein Drittel.",
+				"en": "The online shop's turnover rose by a third in the Christmas season."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "branche",
+			"lemma": "Branche",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Branchen",
+			"gloss": "sector",
+			"example": {
+				"de": "In dieser Branche werden dringend gut ausgebildete Fachkräfte gesucht.",
+				"en": "Well-trained specialists are urgently sought in this sector."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "angebot",
+			"lemma": "Angebot",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Angebote",
+			"gloss": "offer",
+			"example": {
+				"de": "Das Angebot des Händlers war günstiger als alle anderen Preise.",
+				"en": "The dealer's offer was cheaper than all the other prices."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "produktion",
+			"lemma": "Produktion",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "production",
+			"example": {
+				"de": "Die Produktion wurde wegen fehlender Bauteile für eine Woche gestoppt.",
+				"en": "Production was halted for a week because of missing components."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "lieferant",
+			"lemma": "Lieferant",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Lieferanten",
+			"gloss": "supplier",
+			"alternatives": ["die Lieferantin"],
+			"example": {
+				"de": "Unser Lieferant hat die Ware leider erst nach drei Wochen geschickt.",
+				"en": "Unfortunately, our supplier only sent the goods after three weeks."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "filiale",
+			"lemma": "Filiale",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Filialen",
+			"gloss": "branch",
+			"example": {
+				"de": "Die Bank schließt im nächsten Jahr ihre Filiale am Marktplatz.",
+				"en": "The bank is closing its branch on the market square next year."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "herstellen",
+			"lemma": "herstellen",
+			"pos": "verb",
+			"gloss": "to manufacture",
+			"example": {
+				"de": "Diese Firma stellt hochwertige Möbel aus nachhaltigem Holz her.",
+				"en": "This company manufactures high-quality furniture from sustainable wood."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verhandeln",
+			"lemma": "verhandeln",
+			"pos": "verb",
+			"gloss": "to negotiate",
+			"example": {
+				"de": "Die Gewerkschaft verhandelt seit Wochen mit den Arbeitgebern über höhere Löhne.",
+				"en": "The union has been negotiating with the employers about higher wages for weeks."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "bilanz",
+			"lemma": "Bilanz",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Bilanzen",
+			"gloss": "balance sheet",
+			"example": {
+				"de": "Die Bilanz des Unternehmens zeigt erstmals seit Jahren einen kleinen Gewinn.",
+				"en": "The company's balance sheet shows a small profit for the first time in years."
+			},
+			"reviewed": false
+		}
+	]
+}
