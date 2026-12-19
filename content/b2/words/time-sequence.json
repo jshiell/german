@@ -1,0 +1,139 @@
+{
+	"level": "B2",
+	"topic": "time-sequence",
+	"words": [
+		{
+			"id": "augenblick",
+			"lemma": "Augenblick",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Augenblicke",
+			"gloss": "moment",
+			"example": {
+				"de": "Im letzten Augenblick erreichte sie noch den Zug nach Hamburg.",
+				"en": "At the last moment she still caught the train to Hamburg."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zeitpunkt",
+			"lemma": "Zeitpunkt",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Zeitpunkte",
+			"gloss": "point in time",
+			"example": {
+				"de": "Zu diesem Zeitpunkt wusste noch niemand von den Problemen.",
+				"en": "At that point in time nobody yet knew about the problems."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "reihenfolge",
+			"lemma": "Reihenfolge",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Reihenfolgen",
+			"gloss": "order (sequence)",
+			"example": {
+				"de": "Bitte sortieren Sie die Karten in der richtigen Reihenfolge.",
+				"en": "Please sort the cards in the correct order."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "abschnitt",
+			"lemma": "Abschnitt",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Abschnitte",
+			"gloss": "section",
+			"example": {
+				"de": "Den letzten Abschnitt des Textes lesen wir morgen gemeinsam.",
+				"en": "We will read the last section of the text together tomorrow."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verschieben",
+			"lemma": "verschieben",
+			"pos": "verb",
+			"gloss": "to postpone",
+			"example": {
+				"de": "Wegen der Krankheit müssen wir das Treffen auf Montag verschieben.",
+				"en": "Because of the illness we have to postpone the meeting to Monday."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "vorverlegen",
+			"lemma": "vorverlegen",
+			"pos": "verb",
+			"gloss": "to bring forward",
+			"example": {
+				"de": "Die Firma hat den Beginn der Konferenz um eine Stunde vorverlegt.",
+				"en": "The company has brought the start of the conference forward by an hour."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "andauern",
+			"lemma": "andauern",
+			"pos": "verb",
+			"gloss": "to last",
+			"example": {
+				"de": "Die Verhandlungen dauern schon seit drei Wochen an.",
+				"en": "The negotiations have been going on for three weeks already."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sich-verzoegern",
+			"lemma": "sich verzögern",
+			"pos": "verb",
+			"gloss": "to be delayed",
+			"example": {
+				"de": "Wegen des Schnees verzögert sich die Lieferung um mehrere Tage.",
+				"en": "Because of the snow the delivery will be delayed by several days."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "laufzeit",
+			"lemma": "Laufzeit",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Laufzeiten",
+			"gloss": "duration (term)",
+			"example": {
+				"de": "Die Laufzeit des Vertrags beträgt zwei Jahre.",
+				"en": "The term of the contract is two years."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "rhythmus",
+			"lemma": "Rhythmus",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Rhythmen",
+			"gloss": "rhythm",
+			"example": {
+				"de": "Der Rhythmus des Liedes ging allen sofort ins Blut.",
+				"en": "The rhythm of the song got into everyone's blood immediately."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "vorangehen",
+			"lemma": "vorangehen",
+			"pos": "verb",
+			"gloss": "to precede",
+			"example": {
+				"de": "Dem Beschluss gingen lange und schwierige Diskussionen voran.",
+				"en": "Long and difficult discussions preceded the decision."
+			},
+			"reviewed": false
+		}
+	]
+}
