@@ -237,7 +237,8 @@
 				"verbs-prefix",
 				"adjectives-formal",
 				"adjectives-participles",
-				"connectors-adverbs"
+				"connectors-adverbs",
+				"fixed-phrases"
 			],
 			"points": []
 		}

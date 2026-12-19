@@ -1,0 +1,132 @@
+{
+	"level": "B2",
+	"topic": "fixed-phrases",
+	"words": [
+		{
+			"id": "eine-entscheidung-treffen",
+			"lemma": "eine Entscheidung treffen",
+			"pos": "phrase",
+			"gloss": "to make a decision",
+			"alternatives": ["Entscheidung treffen"],
+			"example": {
+				"de": "Nach langem Zögern konnte sie endlich eine Entscheidung treffen.",
+				"en": "After long hesitation, she was finally able to make a decision."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "einen-beitrag-leisten",
+			"lemma": "einen Beitrag leisten",
+			"pos": "phrase",
+			"gloss": "to make a contribution",
+			"alternatives": ["Beitrag leisten"],
+			"example": {
+				"de": "Jeder kann einen kleinen Beitrag zum Umweltschutz leisten.",
+				"en": "Everyone can make a small contribution to protecting the environment."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zur-verfuegung-stehen",
+			"lemma": "zur Verfügung stehen",
+			"pos": "phrase",
+			"gloss": "to be available",
+			"example": {
+				"de": "Im Gemeindehaus steht den Vereinen ein großer Saal zur Verfügung.",
+				"en": "A large hall is available to the clubs in the community centre."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "in-erwaegung-ziehen",
+			"lemma": "in Erwägung ziehen",
+			"pos": "phrase",
+			"gloss": "to consider",
+			"example": {
+				"de": "Wir ziehen in Erwägung, das Büro in eine andere Stadt zu verlegen.",
+				"en": "We are considering moving the office to another city."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "eine-rolle-spielen",
+			"lemma": "eine Rolle spielen",
+			"pos": "phrase",
+			"gloss": "to play a role",
+			"example": {
+				"de": "Bei der Wahl der Wohnung spielt die Lage eine große Rolle.",
+				"en": "When choosing a flat, the location plays a big role."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "in-kraft-treten",
+			"lemma": "in Kraft treten",
+			"pos": "phrase",
+			"gloss": "to come into force",
+			"example": {
+				"de": "Das neue Gesetz tritt am ersten Januar in Kraft.",
+				"en": "The new law comes into force on the first of January."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zur-sprache-bringen",
+			"lemma": "zur Sprache bringen",
+			"pos": "phrase",
+			"gloss": "to bring up",
+			"example": {
+				"de": "In der Sitzung brachte der Betriebsrat die Arbeitszeiten zur Sprache.",
+				"en": "In the meeting, the works council brought up the working hours."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "bescheid-geben",
+			"lemma": "Bescheid geben",
+			"pos": "phrase",
+			"gloss": "to let someone know",
+			"alternatives": ["Bescheid sagen"],
+			"example": {
+				"de": "Bitte geben Sie mir Bescheid, wenn die Lieferung angekommen ist.",
+				"en": "Please let me know when the delivery has arrived."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "in-frage-stellen",
+			"lemma": "in Frage stellen",
+			"pos": "phrase",
+			"gloss": "to question",
+			"alternatives": ["infrage stellen"],
+			"example": {
+				"de": "Mehrere Experten haben die Ergebnisse der Studie in Frage gestellt.",
+				"en": "Several experts have questioned the results of the study."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "verantwortung-uebernehmen",
+			"lemma": "Verantwortung übernehmen",
+			"pos": "phrase",
+			"gloss": "to take responsibility",
+			"example": {
+				"de": "Als Leiterin muss sie auch für schwierige Entscheidungen Verantwortung übernehmen.",
+				"en": "As manager, she also has to take responsibility for difficult decisions."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "einen-fehler-begehen",
+			"lemma": "einen Fehler begehen",
+			"pos": "phrase",
+			"gloss": "to make a mistake",
+			"alternatives": ["einen Fehler machen", "Fehler begehen"],
+			"example": {
+				"de": "Der Buchhalter hat bei der Abrechnung einen schweren Fehler begangen.",
+				"en": "The accountant made a serious mistake in the billing."
+			},
+			"reviewed": false
+		}
+	]
+}
