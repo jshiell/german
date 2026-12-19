@@ -1,0 +1,148 @@
+{
+	"level": "B2",
+	"topic": "abstract-nouns",
+	"words": [
+		{
+			"id": "voraussetzung",
+			"lemma": "Voraussetzung",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "prerequisite",
+			"example": {
+				"de": "Gute Deutschkenntnisse sind eine wichtige Voraussetzung für das Studium.",
+				"en": "Good German skills are an important prerequisite for the degree programme."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "bedeutung",
+			"lemma": "Bedeutung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Bedeutungen",
+			"gloss": "meaning",
+			"example": {
+				"de": "Viele Wörter ändern im Laufe der Zeit ihre Bedeutung.",
+				"en": "Many words change their meaning over time."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gegensatz",
+			"lemma": "Gegensatz",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Gegensätze",
+			"gloss": "contrast",
+			"example": {
+				"de": "Zwischen Theorie und Praxis besteht oft ein deutlicher Gegensatz.",
+				"en": "There is often a clear contrast between theory and practice."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "tendenz",
+			"lemma": "Tendenz",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Tendenzen",
+			"gloss": "tendency",
+			"example": {
+				"de": "Die Mieten zeigen seit Jahren eine steigende Tendenz.",
+				"en": "Rents have shown a rising tendency for years."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ursache",
+			"lemma": "Ursache",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Ursachen",
+			"gloss": "cause",
+			"example": {
+				"de": "Die Ursache des Stromausfalls war ein defektes Kabel.",
+				"en": "The cause of the power cut was a faulty cable."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "auswirkung",
+			"lemma": "Auswirkung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Auswirkungen",
+			"gloss": "effect",
+			"example": {
+				"de": "Der Klimawandel hat starke Auswirkungen auf die Landwirtschaft.",
+				"en": "Climate change has strong effects on agriculture."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "anspruch",
+			"lemma": "Anspruch",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Ansprüche",
+			"gloss": "claim",
+			"example": {
+				"de": "Jeder Arbeitnehmer hat Anspruch auf mindestens vier Wochen Urlaub.",
+				"en": "Every employee has a claim to at least four weeks of leave."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ausmass",
+			"lemma": "Ausmaß",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Ausmaße",
+			"gloss": "extent",
+			"example": {
+				"de": "Erst nach dem Sturm wurde das Ausmaß der Schäden sichtbar.",
+				"en": "Only after the storm did the extent of the damage become visible."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "grundlage",
+			"lemma": "Grundlage",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Grundlagen",
+			"gloss": "basis",
+			"example": {
+				"de": "Der Vertrag bildet die rechtliche Grundlage unserer Zusammenarbeit.",
+				"en": "The contract forms the legal basis of our cooperation."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "umstand",
+			"lemma": "Umstand",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Umstände",
+			"gloss": "circumstance",
+			"example": {
+				"de": "Unter diesen Umständen können wir den Termin nicht halten.",
+				"en": "Under these circumstances we cannot keep the appointment."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "aspekt",
+			"lemma": "Aspekt",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Aspekte",
+			"gloss": "aspect",
+			"example": {
+				"de": "Ein wichtiger Aspekt der Planung ist die Sicherheit der Gäste.",
+				"en": "An important aspect of the planning is the safety of the guests."
+			},
+			"reviewed": false
+		}
+	]
+}
