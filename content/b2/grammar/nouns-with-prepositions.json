@@ -24,8 +24,8 @@
 		{
 			"id": "nouns-with-prepositions-kinder",
 			"type": "choice",
-			"sentence": "Die Eltern tragen die Verantwortung ___ ihre Kinder.",
-			"translation": "The parents bear the responsibility for their children.",
+			"sentence": "Die Lehrerin trägt die Verantwortung ___ die Klasse.",
+			"translation": "The teacher bears the responsibility for the class.",
 			"accepted": ["für"],
 			"distractors": ["von", "an", "zu"],
 			"reviewed": false
