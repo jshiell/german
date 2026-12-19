@@ -1,0 +1,142 @@
+{
+	"level": "B2",
+	"topic": "social-issues",
+	"words": [
+		{
+			"id": "armut",
+			"lemma": "Armut",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "poverty",
+			"example": {
+				"de": "Armut ist in reichen Ländern oft weniger sichtbar als anderswo.",
+				"en": "Poverty is often less visible in rich countries than elsewhere."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gleichberechtigung",
+			"lemma": "Gleichberechtigung",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "equal rights",
+			"example": {
+				"de": "Die Gleichberechtigung von Frauen und Männern steht seit Jahrzehnten im Grundgesetz.",
+				"en": "Equal rights for women and men have been in the Basic Law for decades."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gerechtigkeit",
+			"lemma": "Gerechtigkeit",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "justice",
+			"example": {
+				"de": "Viele Demonstranten fordern mehr soziale Gerechtigkeit bei der Verteilung der Steuerlast.",
+				"en": "Many demonstrators demand more social justice in how the tax burden is distributed."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "vorurteil",
+			"lemma": "Vorurteil",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Vorurteile",
+			"gloss": "prejudice",
+			"example": {
+				"de": "Er kämpft seit Jahren gegen das Vorurteil, Jugendliche seien grundsätzlich unhöflich.",
+				"en": "For years he has fought against the prejudice that teenagers are rude by nature."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "diskriminierung",
+			"lemma": "Diskriminierung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Diskriminierungen",
+			"gloss": "discrimination",
+			"example": {
+				"de": "Die Diskriminierung bei der Wohnungssuche ist leider noch immer weit verbreitet.",
+				"en": "Discrimination in the search for housing is unfortunately still widespread."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "konflikt",
+			"lemma": "Konflikt",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Konflikte",
+			"gloss": "conflict",
+			"example": {
+				"de": "Der Konflikt zwischen Nachbarn eskalierte, als der Baum gefällt wurde.",
+				"en": "The conflict between the neighbours escalated when the tree was felled."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gewalt",
+			"lemma": "Gewalt",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "violence",
+			"example": {
+				"de": "Schulen sollten Kindern beibringen, Streit ohne Gewalt zu lösen.",
+				"en": "Schools should teach children to resolve disputes without violence."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "kluft",
+			"lemma": "Kluft",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Klüfte",
+			"gloss": "divide (gap)",
+			"example": {
+				"de": "Die Kluft zwischen Arm und Reich wird in vielen Städten größer.",
+				"en": "The divide between rich and poor is growing in many cities."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "generation",
+			"lemma": "Generation",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Generationen",
+			"gloss": "generation",
+			"example": {
+				"de": "Die junge Generation sorgt sich vor allem um den Klimawandel und steigende Mieten.",
+				"en": "The younger generation worries above all about climate change and rising rents."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "wohlstand",
+			"lemma": "Wohlstand",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "prosperity",
+			"example": {
+				"de": "Der Wohlstand des Landes beruht seit langem auf Industrie und Export.",
+				"en": "The country's prosperity has long been based on industry and exports."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "benachteiligen",
+			"lemma": "benachteiligen",
+			"pos": "verb",
+			"gloss": "to disadvantage",
+			"example": {
+				"de": "Das neue Schulsystem darf Kinder aus ärmeren Familien nicht benachteiligen.",
+				"en": "The new school system must not disadvantage children from poorer families."
+			},
+			"reviewed": false
+		}
+	]
+}

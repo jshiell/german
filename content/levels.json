@@ -198,7 +198,7 @@
 			]
 		},
 		"B2": {
-			"decks": ["politics", "law", "finance", "business", "careers", "research"],
+			"decks": ["politics", "law", "finance", "business", "careers", "research", "social-issues"],
 			"points": []
 		}
 	}
