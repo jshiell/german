@@ -1,0 +1,141 @@
+{
+	"level": "B2",
+	"topic": "attitudes",
+	"words": [
+		{
+			"id": "einstellung",
+			"lemma": "Einstellung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Einstellungen",
+			"gloss": "attitude",
+			"example": {
+				"de": "Eine positive Einstellung hilft bei schwierigen Aufgaben enorm.",
+				"en": "A positive attitude helps enormously with difficult tasks."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ueberzeugung",
+			"lemma": "Überzeugung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Überzeugungen",
+			"gloss": "conviction",
+			"example": {
+				"de": "Aus Überzeugung verzichtet er seit Jahren auf Fleisch.",
+				"en": "He has given up meat for years out of conviction."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "misstrauen",
+			"lemma": "Misstrauen",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "distrust",
+			"example": {
+				"de": "Das Misstrauen der Kunden wuchs nach dem Skandal weiter.",
+				"en": "The customers' distrust kept growing after the scandal."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "begeisterung",
+			"lemma": "Begeisterung",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "enthusiasm",
+			"example": {
+				"de": "Die Kinder sprangen voller Begeisterung ins kalte Wasser.",
+				"en": "The children jumped into the cold water full of enthusiasm."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "enttaeuschung",
+			"lemma": "Enttäuschung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Enttäuschungen",
+			"gloss": "disappointment",
+			"example": {
+				"de": "Die Niederlage war für das ganze Team eine große Enttäuschung.",
+				"en": "The defeat was a great disappointment for the whole team."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zweifel",
+			"lemma": "Zweifel",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Zweifel",
+			"gloss": "doubt",
+			"example": {
+				"de": "Ich habe keinen Zweifel daran, dass sie es schafft.",
+				"en": "I have no doubt that she will manage it."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zufriedenheit",
+			"lemma": "Zufriedenheit",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "satisfaction",
+			"example": {
+				"de": "Die Firma misst jedes Jahr die Zufriedenheit ihrer Mitarbeiter.",
+				"en": "The company measures its employees' satisfaction every year."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "neid",
+			"lemma": "Neid",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "envy",
+			"example": {
+				"de": "Sein Erfolg weckte bei den Kollegen großen Neid.",
+				"en": "His success aroused great envy among his colleagues."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "dankbarkeit",
+			"lemma": "Dankbarkeit",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "gratitude",
+			"example": {
+				"de": "Mit einem Blumenstrauß zeigte sie ihre Dankbarkeit für die Hilfe.",
+				"en": "With a bouquet of flowers she showed her gratitude for the help."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gelassenheit",
+			"lemma": "Gelassenheit",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "composure",
+			"example": {
+				"de": "Er reagierte mit erstaunlicher Gelassenheit auf die harsche Kritik.",
+				"en": "He reacted to the harsh criticism with astonishing composure."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "bedauern",
+			"lemma": "bedauern",
+			"pos": "verb",
+			"gloss": "to regret",
+			"example": {
+				"de": "Wir bedauern sehr, dass Sie so lange warten mussten.",
+				"en": "We very much regret that you had to wait so long."
+			},
+			"reviewed": false
+		}
+	]
+}
