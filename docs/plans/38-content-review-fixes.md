@@ -109,3 +109,7 @@ Content cycles have no new failing test: `validate-content` and `seed.test.ts` a
 - No other test reads `content/` text: e2e builds from `e2e/content`.
 
 ## Deviations
+
+- Cycle 4 (`6212f2e`): the `possessives` title became "Possessives (mein, dein, sein, ihr, unser, euer)"; the new `relative-with-preposition-autorin` item carries `noun` Autorin (feminine), as the item it replaced did.
+- Cycle 7 (`2364701`): the `adjective-endings` explanation is now three paragraphs (split so none exceeds 300 characters).
+- Cycle 10 (`21845be`): no cards exist for `aufmachen` or `zumachen`, so `öffnen`/`aufmachen` and `schließen`/`zumachen` are one-way alternatives (added in cycles 2 and 5). `student` already had `die Studentin`.

@@ -2,6 +2,8 @@
 
 Full read of `content/` at commit `af5df6a`: 1,716 words and 81 grammar points across A1, A2, B1 and B2. It covers the language only: German, English, glosses, answer keys, explanations and fit for level. No content has been changed.
 
+> **Status:** resolved by plan 38 (`docs/plans/38-content-review-fixes.md`). Every row of sections 1–5 is applied except Taste (section 6), the `abgeordnete`/`vorgesetzte` feminine forms, the `wie viele` card and the Lust/Wunsch moves (see the plan's Decisions).
+
 ## Verdict
 
 The content is good and mostly at the right level. I found **no wrong article, plural or verb form** in any level. What needs attention, in order:
