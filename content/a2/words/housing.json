@@ -19,6 +19,7 @@
 			"article": "der",
 			"plural": "Vermieter",
 			"gloss": "landlord",
+			"alternatives": ["die Vermieterin"],
 			"example": { "de": "Der Vermieter wohnt im Haus.", "en": "The landlord lives in the house." },
 			"reviewed": true
 		},
@@ -57,7 +58,7 @@
 			"pos": "noun",
 			"article": "der",
 			"gloss": "storey (im ersten Stock)",
-			"alternatives": ["die Etage"],
+			"alternatives": ["die Etage", "das Stockwerk"],
 			"example": { "de": "Wir wohnen im zweiten Stock.", "en": "We live on the second floor." },
 			"reviewed": true
 		},

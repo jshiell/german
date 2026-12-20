@@ -52,6 +52,7 @@
 			"article": "der",
 			"plural": "Spieler",
 			"gloss": "player",
+			"alternatives": ["die Spielerin"],
 			"example": { "de": "Der Spieler ist sehr schnell.", "en": "The player is very fast." },
 			"reviewed": true
 		},

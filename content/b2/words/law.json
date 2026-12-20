@@ -36,7 +36,7 @@
 			"article": "der",
 			"plural": "Anwälte",
 			"gloss": "lawyer",
-			"alternatives": ["die Anwältin"],
+			"alternatives": ["die Anwältin", "der Rechtsanwalt", "die Rechtsanwältin"],
 			"example": {
 				"de": "Mein Anwalt rät mir, den Vertrag nicht ohne Prüfung zu unterschreiben.",
 				"en": "My lawyer advises me not to sign the contract without having it checked."

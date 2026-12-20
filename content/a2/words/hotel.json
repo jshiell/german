@@ -99,7 +99,7 @@
 			"article": "die",
 			"plural": "Etagen",
 			"gloss": "floor (storey)",
-			"alternatives": ["der Stock"],
+			"alternatives": ["der Stock", "das Stockwerk"],
 			"example": { "de": "Mein Zimmer ist auf dieser Etage.", "en": "My room is on this floor." },
 			"reviewed": true
 		},
@@ -110,6 +110,7 @@
 			"article": "der",
 			"plural": "Ausweise",
 			"gloss": "ID card",
+			"alternatives": ["der Personalausweis"],
 			"example": { "de": "Haben Sie Ihren Ausweis?", "en": "Do you have your ID card?" },
 			"reviewed": true
 		}

@@ -60,6 +60,7 @@
 			"pos": "noun",
 			"article": "der",
 			"gloss": "peace",
+			"alternatives": ["der Friede"],
 			"example": {
 				"de": "Alle wünschen sich Frieden.",
 				"en": "Everyone wants peace."

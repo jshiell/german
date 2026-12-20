@@ -18,6 +18,7 @@
 			"lemma": "überprüfen",
 			"pos": "verb",
 			"gloss": "to check",
+			"alternatives": ["prüfen", "kontrollieren"],
 			"example": {
 				"de": "Bitte überprüfen Sie die Zahlen noch einmal, bevor Sie den Bericht abschicken.",
 				"en": "Please check the figures once more before you send the report."

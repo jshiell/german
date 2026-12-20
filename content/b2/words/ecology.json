@@ -21,6 +21,7 @@
 			"pos": "noun",
 			"article": "die",
 			"gloss": "biodiversity",
+			"alternatives": ["die Biodiversität"],
 			"example": {
 				"de": "Der Regenwald zeichnet sich durch eine unglaubliche Artenvielfalt aus.",
 				"en": "The rainforest is distinguished by an incredible biodiversity."
@@ -95,6 +96,7 @@
 			"pos": "noun",
 			"article": "die",
 			"gloss": "deforestation",
+			"alternatives": ["die Entwaldung"],
 			"example": {
 				"de": "Die illegale Abholzung bedroht im Amazonasgebiet riesige Waldflächen.",
 				"en": "Illegal deforestation threatens huge forest areas in the Amazon region."

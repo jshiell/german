@@ -29,6 +29,7 @@
 			"article": "das",
 			"plural": "Bäder",
 			"gloss": "bathroom",
+			"alternatives": ["das Badezimmer"],
 			"example": { "de": "Das Bad ist neu.", "en": "The bathroom is new." },
 			"reviewed": true
 		},

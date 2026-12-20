@@ -134,6 +134,7 @@
 			"lemma": "schlussfolgern",
 			"pos": "verb",
 			"gloss": "to conclude",
+			"alternatives": ["folgern"],
 			"example": {
 				"de": "Aus den Messwerten schlussfolgerte der Ingenieur, dass die Brücke repariert werden muss.",
 				"en": "From the measurements the engineer concluded that the bridge must be repaired."

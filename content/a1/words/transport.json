@@ -39,6 +39,7 @@
 			"article": "das",
 			"plural": "Fahrräder",
 			"gloss": "bicycle",
+			"alternatives": ["das Rad"],
 			"example": { "de": "Ich habe ein Fahrrad.", "en": "I have a bicycle." },
 			"reviewed": true
 		},
@@ -69,6 +70,7 @@
 			"article": "die",
 			"plural": "Straßenbahnen",
 			"gloss": "tram",
+			"alternatives": ["die Tram"],
 			"example": { "de": "Die Straßenbahn fährt zum Markt.", "en": "The tram goes to the market." },
 			"reviewed": true
 		},

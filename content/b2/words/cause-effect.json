@@ -9,6 +9,7 @@
 			"article": "die",
 			"plural": "Folgen",
 			"gloss": "consequence",
+			"alternatives": ["die Konsequenz"],
 			"example": {
 				"de": "Schlafmangel kann ernste Folgen für die Gesundheit haben.",
 				"en": "Lack of sleep can have serious consequences for health."

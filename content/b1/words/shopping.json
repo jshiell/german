@@ -9,6 +9,7 @@
 			"article": "der",
 			"plural": "Preisnachlässe",
 			"gloss": "price reduction",
+			"alternatives": ["der Rabatt"],
 			"example": {
 				"de": "Bei Barzahlung gibt es einen Preisnachlass.",
 				"en": "There is a discount for cash payment."

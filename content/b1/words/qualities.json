@@ -18,6 +18,7 @@
 			"lemma": "zuverlässig",
 			"pos": "adjective",
 			"gloss": "reliable",
+			"alternatives": ["verlässlich"],
 			"example": {
 				"de": "Mein Bruder ist sehr zuverlässig.",
 				"en": "My brother is very reliable."

@@ -15,6 +15,7 @@
 			"lemma": "anfangen",
 			"pos": "verb",
 			"gloss": "to begin",
+			"alternatives": ["beginnen"],
 			"example": {
 				"de": "Der Film fängt um acht Uhr an.",
 				"en": "The film begins at eight o'clock."

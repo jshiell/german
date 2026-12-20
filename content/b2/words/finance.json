@@ -86,6 +86,7 @@
 			"article": "der",
 			"plural": "Haushalte",
 			"gloss": "budget (public)",
+			"alternatives": ["das Budget", "der Etat"],
 			"example": {
 				"de": "Der Haushalt der Stadt sieht mehr Geld für Schulen und Kitas vor.",
 				"en": "The city's budget provides more money for schools and nurseries."

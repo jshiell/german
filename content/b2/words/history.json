@@ -48,6 +48,7 @@
 			"article": "die",
 			"plural": "Epochen",
 			"gloss": "epoch",
+			"alternatives": ["das Zeitalter"],
 			"example": {
 				"de": "Die Epoche der Aufklärung prägte das Denken in vielen europäischen Ländern.",
 				"en": "The Age of Enlightenment shaped thinking in many European countries."

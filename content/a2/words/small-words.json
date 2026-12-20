@@ -128,6 +128,7 @@
 			"lemma": "dort",
 			"pos": "adverb",
 			"gloss": "there",
+			"alternatives": ["da"],
 			"example": { "de": "Dort drüben ist die Haltestelle.", "en": "The stop is over there." },
 			"reviewed": true
 		},

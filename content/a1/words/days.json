@@ -62,6 +62,7 @@
 			"article": "der",
 			"plural": "Samstage",
 			"gloss": "Saturday",
+			"alternatives": ["der Sonnabend"],
 			"example": { "de": "Am Samstag schlafe ich lange.", "en": "On Saturday I sleep late." },
 			"reviewed": true
 		},

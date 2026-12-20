@@ -75,6 +75,7 @@
 			"article": "die",
 			"plural": "Quittungen",
 			"gloss": "receipt",
+			"alternatives": ["der Beleg"],
 			"example": { "de": "Ich brauche eine Quittung.", "en": "I need a receipt." },
 			"reviewed": true
 		},

@@ -99,6 +99,7 @@
 			"article": "das",
 			"plural": "Gespräche",
 			"gloss": "conversation",
+			"alternatives": ["die Unterhaltung"],
 			"example": {
 				"de": "Nach dem langen Gespräch fühlte er sich deutlich besser.",
 				"en": "After the long conversation he felt much better."

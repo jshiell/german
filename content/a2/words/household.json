@@ -91,6 +91,7 @@
 			"pos": "noun",
 			"article": "der",
 			"gloss": "rubbish",
+			"alternatives": ["der Abfall"],
 			"example": { "de": "Ich bringe den Müll raus.", "en": "I am taking the rubbish out." },
 			"reviewed": true
 		},

@@ -9,6 +9,7 @@
 			"article": "der",
 			"plural": "Augenblicke",
 			"gloss": "moment",
+			"alternatives": ["der Moment"],
 			"example": {
 				"de": "Im letzten Augenblick erreichte sie noch den Zug nach Hamburg.",
 				"en": "At the last moment she still caught the train to Hamburg."

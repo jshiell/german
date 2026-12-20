@@ -47,6 +47,7 @@
 			"lemma": "Tschüss",
 			"pos": "phrase",
 			"gloss": "bye (informal)",
+			"alternatives": ["Tschüs"],
 			"example": { "de": "Tschüss, bis morgen!", "en": "Bye, see you tomorrow!" },
 			"reviewed": true
 		},

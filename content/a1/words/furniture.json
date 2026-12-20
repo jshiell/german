@@ -39,6 +39,7 @@
 			"article": "das",
 			"plural": "Sofas",
 			"gloss": "sofa",
+			"alternatives": ["die Couch"],
 			"example": { "de": "Das Sofa ist grün.", "en": "The sofa is green." },
 			"reviewed": true
 		},

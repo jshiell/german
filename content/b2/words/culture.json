@@ -21,6 +21,7 @@
 			"article": "die",
 			"plural": "Aufführungen",
 			"gloss": "performance",
+			"alternatives": ["die Vorstellung"],
 			"example": {
 				"de": "Die Aufführung im Stadttheater dauerte fast drei Stunden und war komplett ausverkauft.",
 				"en": "The performance at the municipal theatre lasted almost three hours and was completely sold out."
@@ -82,6 +83,7 @@
 			"article": "der",
 			"plural": "Bräuche",
 			"gloss": "custom",
+			"alternatives": ["die Sitte"],
 			"example": {
 				"de": "Es ist ein alter Brauch in unserem Dorf, im Frühling einen Baum zu schmücken.",
 				"en": "It is an old custom in our village to decorate a tree in spring."

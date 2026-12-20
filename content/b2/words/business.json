@@ -111,6 +111,7 @@
 			"lemma": "herstellen",
 			"pos": "verb",
 			"gloss": "to manufacture",
+			"alternatives": ["produzieren"],
 			"example": {
 				"de": "Diese Firma stellt hochwertige Möbel aus nachhaltigem Holz her.",
 				"en": "This company manufactures high-quality furniture from sustainable wood."

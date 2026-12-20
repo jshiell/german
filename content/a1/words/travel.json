@@ -61,6 +61,7 @@
 			"article": "der",
 			"plural": "Reisepässe",
 			"gloss": "passport",
+			"alternatives": ["der Pass"],
 			"example": { "de": "Hast du deinen Reisepass?", "en": "Do you have your passport?" },
 			"reviewed": true
 		},
@@ -94,6 +95,7 @@
 			"article": "das",
 			"plural": "Meere",
 			"gloss": "sea",
+			"alternatives": ["die See"],
 			"example": { "de": "Wir fahren ans Meer.", "en": "We are going to the sea." },
 			"reviewed": true
 		},
@@ -104,6 +106,7 @@
 			"article": "die",
 			"plural": "Landkarten",
 			"gloss": "map",
+			"alternatives": ["die Karte"],
 			"example": { "de": "Ich brauche eine Landkarte.", "en": "I need a map." },
 			"reviewed": true
 		}

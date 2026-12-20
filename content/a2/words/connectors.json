@@ -68,6 +68,7 @@
 			"lemma": "danach",
 			"pos": "other",
 			"gloss": "afterwards",
+			"alternatives": ["nachher"],
 			"example": { "de": "Danach gehe ich schlafen.", "en": "Afterwards I go to sleep." },
 			"reviewed": true
 		},

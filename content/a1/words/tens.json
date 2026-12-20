@@ -91,6 +91,7 @@
 			"lemma": "hundert",
 			"pos": "other",
 			"gloss": "one hundred",
+			"alternatives": ["einhundert"],
 			"example": { "de": "Ich habe hundert Euro.", "en": "I have one hundred euros." },
 			"reviewed": true
 		}

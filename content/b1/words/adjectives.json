@@ -74,6 +74,7 @@
 			"lemma": "verschieden",
 			"pos": "adjective",
 			"gloss": "different (various)",
+			"alternatives": ["unterschiedlich"],
 			"example": {
 				"de": "Wir haben verschiedene Meinungen.",
 				"en": "We have different opinions."

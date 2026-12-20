@@ -8,6 +8,7 @@
 			"pos": "noun",
 			"article": "der",
 			"gloss": "change",
+			"alternatives": ["die Veränderung"],
 			"example": {
 				"de": "Die Stadt befindet sich seit Jahren in einem tiefgreifenden Wandel.",
 				"en": "The city has been undergoing profound change for years."
@@ -33,6 +34,7 @@
 			"article": "der",
 			"plural": "Rückgänge",
 			"gloss": "decline",
+			"alternatives": ["die Abnahme"],
 			"example": {
 				"de": "Ein Rückgang der Besucherzahlen bereitet dem Museum Sorgen.",
 				"en": "A decline in visitor numbers is worrying the museum."
@@ -46,6 +48,7 @@
 			"article": "der",
 			"plural": "Anstiege",
 			"gloss": "rise",
+			"alternatives": ["die Zunahme"],
 			"example": {
 				"de": "Der plötzliche Anstieg der Preise überraschte alle Kunden.",
 				"en": "The sudden rise in prices surprised all the customers."
@@ -122,6 +125,7 @@
 			"lemma": "sich verändern",
 			"pos": "verb",
 			"gloss": "to change",
+			"alternatives": ["sich ändern"],
 			"example": {
 				"de": "Seit dem Umzug hat sich mein Alltag stark verändert.",
 				"en": "My daily life has changed a lot since the move."

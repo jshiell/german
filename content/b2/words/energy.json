@@ -21,6 +21,7 @@
 			"pos": "noun",
 			"article": "die",
 			"gloss": "wind power",
+			"alternatives": ["die Windenergie"],
 			"example": {
 				"de": "An der Küste wird die Windkraft schon seit Jahrzehnten intensiv genutzt.",
 				"en": "On the coast, wind power has been used intensively for decades."
@@ -46,6 +47,7 @@
 			"pos": "noun",
 			"article": "die",
 			"gloss": "nuclear power",
+			"alternatives": ["die Kernkraft", "die Kernenergie", "die Atomenergie"],
 			"example": {
 				"de": "Über die Atomkraft wird in vielen Ländern immer noch heftig gestritten.",
 				"en": "Nuclear power is still hotly disputed in many countries."
@@ -95,6 +97,7 @@
 			"pos": "noun",
 			"article": "das",
 			"gloss": "crude oil",
+			"alternatives": ["das Rohöl"],
 			"example": {
 				"de": "Viele Länder im Nahen Osten verdienen ihr Geld hauptsächlich mit Erdöl.",
 				"en": "Many countries in the Middle East earn their money mainly from crude oil."

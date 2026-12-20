@@ -18,6 +18,7 @@
 			"lemma": "folglich",
 			"pos": "adverb",
 			"gloss": "consequently",
+			"alternatives": ["infolgedessen"],
 			"example": {
 				"de": "Der Zug fiel aus, und folglich kamen wir zu spät zum Termin.",
 				"en": "The train was cancelled, and consequently we arrived late for the appointment."
@@ -29,6 +30,7 @@
 			"lemma": "dagegen",
 			"pos": "adverb",
 			"gloss": "on the other hand",
+			"alternatives": ["hingegen"],
 			"example": {
 				"de": "Mein Bruder liebt die Hitze, ich dagegen mag den Winter lieber.",
 				"en": "My brother loves the heat, whereas I prefer the winter."
@@ -40,6 +42,7 @@
 			"lemma": "ohnehin",
 			"pos": "adverb",
 			"gloss": "anyway",
+			"alternatives": ["sowieso"],
 			"example": {
 				"de": "Du musst mich nicht abholen, ich fahre ohnehin in die Stadt.",
 				"en": "You don't have to pick me up, I'm going into town anyway."
@@ -97,6 +100,7 @@
 			"lemma": "insbesondere",
 			"pos": "adverb",
 			"gloss": "in particular",
+			"alternatives": ["besonders", "vor allem"],
 			"example": {
 				"de": "Ich lese gern Krimis, insbesondere die von skandinavischen Autoren.",
 				"en": "I enjoy reading crime novels, particularly those by Scandinavian authors."
@@ -108,6 +112,7 @@
 			"lemma": "zudem",
 			"pos": "adverb",
 			"gloss": "moreover",
+			"alternatives": ["außerdem", "darüber hinaus"],
 			"example": {
 				"de": "Das Hotel liegt zentral und bietet zudem ein gutes Frühstück.",
 				"en": "The hotel is centrally located and moreover offers a good breakfast."
@@ -119,6 +124,7 @@
 			"lemma": "zunächst",
 			"pos": "adverb",
 			"gloss": "first of all",
+			"alternatives": ["zuerst"],
 			"example": {
 				"de": "Zunächst möchte ich mich bei allen Gästen für ihr Kommen bedanken.",
 				"en": "First of all, I would like to thank all the guests for coming."

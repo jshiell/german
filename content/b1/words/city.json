@@ -142,6 +142,7 @@
 			"article": "der",
 			"plural": "Stadtteile",
 			"gloss": "part of town",
+			"alternatives": ["das Stadtviertel", "das Viertel"],
 			"example": {
 				"de": "Dieser Stadtteil ist bei Studenten beliebt.",
 				"en": "This part of town is popular with students."

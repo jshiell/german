@@ -35,6 +35,7 @@
 			"article": "der",
 			"plural": "Patienten",
 			"gloss": "patient",
+			"alternatives": ["die Patientin"],
 			"example": {
 				"de": "Der Arzt hat den Patienten gründlich untersucht.",
 				"en": "The doctor examined the patient thoroughly."
@@ -103,6 +104,7 @@
 			"article": "der",
 			"plural": "Zahnärzte",
 			"gloss": "dentist",
+			"alternatives": ["die Zahnärztin"],
 			"example": { "de": "Ich gehe zum Zahnarzt.", "en": "I am going to the dentist." },
 			"reviewed": true
 		},

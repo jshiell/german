@@ -66,6 +66,7 @@
 			"lemma": "gern",
 			"pos": "other",
 			"gloss": "gladly / like to",
+			"alternatives": ["gerne"],
 			"example": { "de": "Ich lese gern.", "en": "I like reading." },
 			"reviewed": true
 		}

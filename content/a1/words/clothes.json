@@ -99,6 +99,7 @@
 			"article": "der",
 			"plural": "Pullover",
 			"gloss": "jumper",
+			"alternatives": ["der Pulli"],
 			"example": { "de": "Der Pullover ist grau.", "en": "The jumper is grey." },
 			"reviewed": true
 		},

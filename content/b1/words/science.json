@@ -35,6 +35,7 @@
 			"article": "das",
 			"plural": "Experimente",
 			"gloss": "experiment",
+			"alternatives": ["der Versuch"],
 			"example": {
 				"de": "Das Experiment war ein Erfolg.",
 				"en": "The experiment was a success."
@@ -98,6 +99,7 @@
 			"pos": "noun",
 			"article": "der",
 			"gloss": "outer space",
+			"alternatives": ["das Weltall", "das All"],
 			"example": {
 				"de": "Der Astronaut fliegt in den Weltraum.",
 				"en": "The astronaut flies into space."

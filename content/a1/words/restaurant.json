@@ -19,6 +19,7 @@
 			"article": "die",
 			"plural": "Speisekarten",
 			"gloss": "menu",
+			"alternatives": ["die Karte"],
 			"example": { "de": "Die Speisekarte, bitte.", "en": "The menu, please." },
 			"reviewed": true
 		},
@@ -29,6 +30,7 @@
 			"article": "der",
 			"plural": "Kellner",
 			"gloss": "waiter",
+			"alternatives": ["die Kellnerin"],
 			"example": { "de": "Der Kellner bringt das Essen.", "en": "The waiter brings the food." },
 			"reviewed": true
 		},

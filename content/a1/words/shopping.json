@@ -9,6 +9,7 @@
 			"article": "das",
 			"plural": "Geschäfte",
 			"gloss": "shop",
+			"alternatives": ["der Laden"],
 			"example": { "de": "Das Geschäft ist heute offen.", "en": "The shop is open today." },
 			"reviewed": true
 		},
@@ -98,6 +99,7 @@
 			"lemma": "bezahlen",
 			"pos": "verb",
 			"gloss": "to pay",
+			"alternatives": ["zahlen"],
 			"example": { "de": "Wir bezahlen an der Kasse.", "en": "We pay at the checkout." },
 			"reviewed": true
 		}

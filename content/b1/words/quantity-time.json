@@ -21,6 +21,7 @@
 			"pos": "noun",
 			"article": "die",
 			"gloss": "number (quantity)",
+			"alternatives": ["die Zahl"],
 			"example": {
 				"de": "Die Anzahl der Plätze ist begrenzt.",
 				"en": "The number of places is limited."

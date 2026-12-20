@@ -22,6 +22,7 @@
 			"article": "der",
 			"plural": "Schüler",
 			"gloss": "pupil",
+			"alternatives": ["die Schülerin"],
 			"example": { "de": "Der Schüler hat ein Buch.", "en": "The pupil has a book." },
 			"reviewed": true
 		},
@@ -62,6 +63,7 @@
 			"article": "der",
 			"plural": "Stifte",
 			"gloss": "pen",
+			"alternatives": ["der Kugelschreiber"],
 			"example": { "de": "Ich brauche einen Stift.", "en": "I need a pen." },
 			"reviewed": true
 		},

@@ -42,6 +42,7 @@
 			"lemma": "in Erwägung ziehen",
 			"pos": "phrase",
 			"gloss": "to consider",
+			"alternatives": ["in Betracht ziehen", "erwägen"],
 			"example": {
 				"de": "Wir ziehen in Erwägung, das Büro in eine andere Stadt zu verlegen.",
 				"en": "We are considering moving the office to another city."

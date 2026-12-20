@@ -22,6 +22,7 @@
 			"article": "die",
 			"plural": "Zeitschriften",
 			"gloss": "magazine",
+			"alternatives": ["das Magazin"],
 			"example": {
 				"de": "Sie liest gern Zeitschriften über Reisen.",
 				"en": "She likes reading travel magazines."

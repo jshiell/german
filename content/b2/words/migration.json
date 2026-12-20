@@ -8,6 +8,7 @@
 			"pos": "noun",
 			"article": "die",
 			"gloss": "immigration",
+			"alternatives": ["die Zuwanderung", "die Immigration"],
 			"example": {
 				"de": "Die Einwanderung qualifizierter Fachkräfte soll künftig deutlich einfacher werden.",
 				"en": "The immigration of qualified skilled workers is supposed to become much easier in future."
@@ -84,6 +85,7 @@
 			"article": "die",
 			"plural": "Staatsbürgerschaften",
 			"gloss": "citizenship",
+			"alternatives": ["die Staatsangehörigkeit"],
 			"example": {
 				"de": "Für die deutsche Staatsbürgerschaft braucht man einen Sprachtest und einen Nachweis über Einkommen.",
 				"en": "For German citizenship you need a language test and proof of income."

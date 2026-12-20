@@ -114,6 +114,7 @@
 			"article": "die",
 			"plural": "Vorstellungen",
 			"gloss": "performance (show)",
+			"alternatives": ["die Aufführung"],
 			"example": {
 				"de": "Die Vorstellung beginnt um acht Uhr.",
 				"en": "The performance starts at eight o'clock."

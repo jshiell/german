@@ -21,7 +21,7 @@
 			"article": "der",
 			"plural": "Landwirte",
 			"gloss": "farmer",
-			"alternatives": ["die Landwirtin"],
+			"alternatives": ["die Landwirtin", "der Bauer", "die Bäuerin"],
 			"example": {
 				"de": "Der Landwirt steht jeden Morgen um fünf Uhr auf und füttert die Kühe.",
 				"en": "The farmer gets up at five every morning and feeds the cows."
@@ -111,6 +111,7 @@
 			"article": "die",
 			"plural": "Dürren",
 			"gloss": "drought",
+			"alternatives": ["die Trockenheit"],
 			"example": {
 				"de": "Nach der langen Dürre waren viele Felder völlig ausgetrocknet.",
 				"en": "After the long drought many fields were completely dried out."

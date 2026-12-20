@@ -22,6 +22,7 @@
 			"article": "die",
 			"plural": "Bibliotheken",
 			"gloss": "library",
+			"alternatives": ["die Bücherei"],
 			"example": {
 				"de": "Ich muss ein Buch in die Bibliothek zurückbringen.",
 				"en": "I have to take a book back to the library."

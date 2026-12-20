@@ -9,6 +9,7 @@
 			"article": "die",
 			"plural": "Universitäten",
 			"gloss": "university",
+			"alternatives": ["die Uni"],
 			"example": {
 				"de": "Sie studiert an der Universität in Wien.",
 				"en": "She studies at the university in Vienna."
@@ -139,6 +140,7 @@
 			"article": "das",
 			"plural": "Referate",
 			"gloss": "presentation (talk)",
+			"alternatives": ["der Vortrag", "die Präsentation"],
 			"example": {
 				"de": "Morgen halte ich ein Referat über Berlin.",
 				"en": "Tomorrow I am giving a presentation about Berlin."

@@ -19,6 +19,7 @@
 			"lemma": "Es tut mir leid",
 			"pos": "phrase",
 			"gloss": "I am sorry",
+			"alternatives": ["Tut mir leid"],
 			"example": { "de": "Es tut mir leid, ich bin zu spät.", "en": "I am sorry, I am late." },
 			"reviewed": true
 		},
@@ -54,6 +55,7 @@
 			"lemma": "Ich hätte gern",
 			"pos": "phrase",
 			"gloss": "I would like",
+			"alternatives": ["Ich hätte gerne"],
 			"example": {
 				"de": "Ich hätte gern ein Glas Wasser.",
 				"en": "I would like a glass of water."

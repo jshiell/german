@@ -79,6 +79,7 @@
 			"article": "der",
 			"plural": "Frühlinge",
 			"gloss": "spring",
+			"alternatives": ["das Frühjahr"],
 			"example": { "de": "Im Frühling blühen die Blumen.", "en": "In spring the flowers bloom." },
 			"reviewed": true
 		},

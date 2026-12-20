@@ -9,6 +9,7 @@
 			"article": "das",
 			"plural": "Krankenhäuser",
 			"gloss": "hospital",
+			"alternatives": ["die Klinik"],
 			"example": {
 				"de": "Meine Mutter ist im Krankenhaus.",
 				"en": "My mother is in hospital."
@@ -35,6 +36,7 @@
 			"article": "das",
 			"plural": "Medikamente",
 			"gloss": "medicine",
+			"alternatives": ["die Medizin"],
 			"example": { "de": "Ich brauche ein Medikament.", "en": "I need some medicine." },
 			"reviewed": true
 		},

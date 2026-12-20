@@ -35,6 +35,7 @@
 			"article": "der",
 			"plural": "Gegensätze",
 			"gloss": "contrast",
+			"alternatives": ["der Kontrast"],
 			"example": {
 				"de": "Zwischen Theorie und Praxis besteht oft ein deutlicher Gegensatz.",
 				"en": "There is often a clear contrast between theory and practice."
@@ -74,6 +75,7 @@
 			"article": "die",
 			"plural": "Auswirkungen",
 			"gloss": "effect",
+			"alternatives": ["die Wirkung", "der Effekt"],
 			"example": {
 				"de": "Der Klimawandel hat starke Auswirkungen auf die Landwirtschaft.",
 				"en": "Climate change has strong effects on agriculture."
@@ -113,6 +115,7 @@
 			"article": "die",
 			"plural": "Grundlagen",
 			"gloss": "basis",
+			"alternatives": ["die Basis"],
 			"example": {
 				"de": "Der Vertrag bildet die rechtliche Grundlage unserer Zusammenarbeit.",
 				"en": "The contract forms the legal basis of our cooperation."

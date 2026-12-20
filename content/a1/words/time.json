@@ -47,6 +47,7 @@
 			"lemma": "nie",
 			"pos": "adverb",
 			"gloss": "never",
+			"alternatives": ["niemals"],
 			"example": { "de": "Ich trinke nie Bier.", "en": "I never drink beer." },
 			"reviewed": true
 		},

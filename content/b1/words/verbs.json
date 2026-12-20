@@ -41,6 +41,7 @@
 			"lemma": "passieren",
 			"pos": "verb",
 			"gloss": "to happen",
+			"alternatives": ["geschehen"],
 			"example": {
 				"de": "Was ist gestern passiert?",
 				"en": "What happened yesterday?"

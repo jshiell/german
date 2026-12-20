@@ -18,6 +18,7 @@
 			"lemma": "begabt",
 			"pos": "adjective",
 			"gloss": "gifted",
+			"alternatives": ["talentiert"],
 			"example": {
 				"de": "Der Junge ist musikalisch sehr begabt und spielt drei Instrumente.",
 				"en": "The boy is very gifted musically and plays three instruments."

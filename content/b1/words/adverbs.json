@@ -85,6 +85,7 @@
 			"lemma": "tatsächlich",
 			"pos": "adverb",
 			"gloss": "really / in fact",
+			"alternatives": ["wirklich"],
 			"example": {
 				"de": "Er hat tatsächlich gewonnen.",
 				"en": "He really did win."

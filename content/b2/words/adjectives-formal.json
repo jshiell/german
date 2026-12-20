@@ -7,6 +7,7 @@
 			"lemma": "erheblich",
 			"pos": "adjective",
 			"gloss": "considerable",
+			"alternatives": ["beträchtlich"],
 			"example": {
 				"de": "Der Schaden am Dach war nach dem Sturm erheblich.",
 				"en": "The damage to the roof was considerable after the storm."

@@ -106,6 +106,7 @@
 			"article": "der",
 			"plural": "Fußgänger",
 			"gloss": "pedestrian",
+			"alternatives": ["die Fußgängerin"],
 			"example": {
 				"de": "Der Fußgänger wartet an der Ampel.",
 				"en": "The pedestrian waits at the traffic light."

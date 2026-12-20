@@ -63,6 +63,7 @@
 			"lemma": "mutig",
 			"pos": "adjective",
 			"gloss": "brave",
+			"alternatives": ["tapfer"],
 			"example": {
 				"de": "Das war ein mutiger Schritt.",
 				"en": "That was a brave step."

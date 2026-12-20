@@ -45,6 +45,7 @@
 			"pos": "noun",
 			"article": "die",
 			"gloss": "peak season",
+			"alternatives": ["die Hauptsaison"],
 			"example": {
 				"de": "In der Hochsaison sind die Hotels am Meer meist schon Monate vorher ausgebucht.",
 				"en": "In peak season the hotels by the sea are usually booked up months in advance."
