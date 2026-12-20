@@ -78,7 +78,7 @@
 			"id": "wie-viel",
 			"lemma": "wie viel",
 			"pos": "phrase",
-			"gloss": "how much / how many",
+			"gloss": "how much",
 			"example": { "de": "Wie viel kostet das?", "en": "How much does that cost?" },
 			"reviewed": true
 		}

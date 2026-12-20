@@ -42,7 +42,7 @@
 			"id": "modals-past-sollen",
 			"type": "choice",
 			"sentence": "Früher ___ er jeden Tag Klavier üben. (sollen)",
-			"translation": "Earlier he was supposed to practise piano every day.",
+			"translation": "In the past, he was supposed to practise the piano every day.",
 			"accepted": ["sollte"],
 			"distractors": ["soll", "sollen", "gesollt"],
 			"reviewed": true

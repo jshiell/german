@@ -11,7 +11,8 @@
 				"de": "Guten Tag, Frau Weber! Wie geht es Ihnen?",
 				"en": "Hello, Mrs Weber! How are you?"
 			},
-			"reviewed": true
+			"reviewed": true,
+			"alternatives": ["Wie geht es Ihnen?"]
 		},
 		{
 			"id": "es-tut-mir-leid",
@@ -68,7 +69,8 @@
 				"de": "Entschuldigung, könnten Sie mir bitte helfen?",
 				"en": "Excuse me, could you help me, please?"
 			},
-			"reviewed": true
+			"reviewed": true,
+			"alternatives": ["Könnten Sie mir bitte helfen?"]
 		},
 		{
 			"id": "koennen-sie-das-bitte-wiederholen",
@@ -79,7 +81,8 @@
 				"de": "Können Sie das bitte wiederholen? Ich habe es nicht verstanden.",
 				"en": "Can you repeat that, please? I did not understand it."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"alternatives": ["Können Sie das bitte wiederholen?"]
 		},
 		{
 			"id": "es-gibt",

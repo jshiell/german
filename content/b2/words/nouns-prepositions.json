@@ -33,10 +33,10 @@
 			"pos": "noun",
 			"article": "der",
 			"plural": "Hinweise",
-			"gloss": "indication (of) / hint",
+			"gloss": "hint / warning (about, auf + acc.)",
 			"example": {
 				"de": "Der Hinweis auf die Gefahr kam leider zu spät.",
-				"en": "The indication of the danger unfortunately came too late."
+				"en": "The warning about the danger unfortunately came too late."
 			},
 			"reviewed": true
 		},

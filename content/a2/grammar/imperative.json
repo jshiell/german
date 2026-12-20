@@ -35,7 +35,7 @@
 			"type": "typed",
 			"sentence": "Bitte ___ die Tür zu! (zumachen, du)",
 			"translation": "Please close the door!",
-			"accepted": ["mach"],
+			"accepted": ["mach", "mache"],
 			"reviewed": true
 		},
 		{
