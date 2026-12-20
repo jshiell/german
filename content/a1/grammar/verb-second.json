@@ -1,0 +1,52 @@
+{
+	"id": "verb-second",
+	"level": "A1",
+	"title": "Verb in second position",
+	"explanation": "In a statement the verb is the second element. The first element can be the subject or something else, such as a time: Ich gehe heute ins Kino. Heute gehe ich ins Kino.\n\nWhen something other than the subject comes first, the subject follows the verb: Am Samstag bleibt sie zu Hause.",
+	"reviewed": true,
+	"items": [
+		{
+			"id": "verb-second-heute",
+			"type": "choice",
+			"sentence": "Heute ___ nach Berlin.",
+			"translation": "Today I am going to Berlin.",
+			"accepted": ["fahre ich"],
+			"distractors": ["ich fahre", "ich fahren"],
+			"reviewed": true
+		},
+		{
+			"id": "verb-second-montag",
+			"type": "choice",
+			"sentence": "Am Montag ___ Fußball.",
+			"translation": "On Monday he plays football.",
+			"accepted": ["spielt er"],
+			"distractors": ["er spielt", "er spielen"],
+			"reviewed": true
+		},
+		{
+			"id": "verb-second-jetzt",
+			"type": "choice",
+			"sentence": "Jetzt ___ Deutsch.",
+			"translation": "Now we are learning German.",
+			"accepted": ["lernen wir"],
+			"distractors": ["wir lernen", "wir lernt"],
+			"reviewed": true
+		},
+		{
+			"id": "verb-second-abend",
+			"type": "typed",
+			"sentence": "Am Abend ___ er ein Buch. (lesen)",
+			"translation": "In the evening he reads a book.",
+			"accepted": ["liest"],
+			"reviewed": true
+		},
+		{
+			"id": "verb-second-morgen",
+			"type": "typed",
+			"sentence": "Morgen ___ er seine Oma. (besuchen)",
+			"translation": "Tomorrow he is visiting his grandmother.",
+			"accepted": ["besucht"],
+			"reviewed": true
+		}
+	]
+}

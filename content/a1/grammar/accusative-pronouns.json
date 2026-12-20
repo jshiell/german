@@ -1,0 +1,51 @@
+{
+	"id": "accusative-pronouns",
+	"level": "A1",
+	"title": "Accusative pronouns",
+	"explanation": "The direct object takes the accusative pronoun: ich → mich, du → dich, er → ihn, sie → sie, es → es, wir → uns, ihr → euch, sie/Sie → sie/Sie. Only ich, du, er, wir and ihr change: Ich sehe ihn. Er ruft mich an.\n\nA thing takes the pronoun of its gender: Der Tisch ist neu. Ich kaufe ihn.",
+	"reviewed": true,
+	"items": [
+		{
+			"id": "accusative-pronouns-ihn",
+			"type": "typed",
+			"sentence": "Ich sehe ___ jeden Tag. (er)",
+			"translation": "I see him every day.",
+			"accepted": ["ihn"],
+			"reviewed": true
+		},
+		{
+			"id": "accusative-pronouns-mich",
+			"type": "typed",
+			"sentence": "Er ruft ___ heute Abend an. (ich)",
+			"translation": "He is calling me this evening.",
+			"accepted": ["mich"],
+			"reviewed": true
+		},
+		{
+			"id": "accusative-pronouns-dich",
+			"type": "choice",
+			"sentence": "Wir besuchen ___ am Sonntag. (du)",
+			"translation": "We are visiting you on Sunday.",
+			"accepted": ["dich"],
+			"distractors": ["du", "dir", "dein"],
+			"reviewed": true
+		},
+		{
+			"id": "accusative-pronouns-kaffee",
+			"type": "choice",
+			"sentence": "Der Kaffee ist gut. Ich trinke ___ gern.",
+			"translation": "The coffee is good. I like drinking it.",
+			"accepted": ["ihn"],
+			"distractors": ["er", "es", "ihm"],
+			"reviewed": true
+		},
+		{
+			"id": "accusative-pronouns-uns",
+			"type": "typed",
+			"sentence": "Die Lehrerin fragt ___. (wir)",
+			"translation": "The teacher asks us.",
+			"accepted": ["uns"],
+			"reviewed": true
+		}
+	]
+}

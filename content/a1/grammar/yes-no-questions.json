@@ -1,0 +1,59 @@
+{
+	"id": "yes-no-questions",
+	"level": "A1",
+	"title": "Yes/no questions",
+	"explanation": "A question without a question word starts with the verb, then the subject: Trinkst du Tee? Answer with ja or nein.\n\nA separable prefix still goes to the end: Stehst du früh auf?",
+	"reviewed": true,
+	"items": [
+		{
+			"id": "yes-no-questions-kommst",
+			"type": "typed",
+			"sentence": "___ du aus Spanien? (kommen)",
+			"translation": "Do you come from Spain?",
+			"accepted": ["Kommst"],
+			"reviewed": true
+		},
+		{
+			"id": "yes-no-questions-sprechen",
+			"type": "choice",
+			"sentence": "___ Sie Englisch?",
+			"translation": "Do you speak English?",
+			"accepted": ["Sprechen"],
+			"distractors": ["Sprichst", "Spricht"],
+			"reviewed": true
+		},
+		{
+			"id": "yes-no-questions-hat",
+			"type": "typed",
+			"sentence": "___ er einen Bruder? (haben)",
+			"translation": "Has he got a brother?",
+			"accepted": ["Hat"],
+			"reviewed": true
+		},
+		{
+			"id": "yes-no-questions-habt",
+			"type": "choice",
+			"sentence": "___ ihr heute Zeit?",
+			"translation": "Have you got time today?",
+			"accepted": ["Habt"],
+			"distractors": ["Haben", "Hast"],
+			"reviewed": true
+		},
+		{
+			"id": "yes-no-questions-spielst",
+			"type": "typed",
+			"sentence": "___ du gern Tennis? (spielen)",
+			"translation": "Do you like playing tennis?",
+			"accepted": ["Spielst"],
+			"reviewed": true
+		},
+		{
+			"id": "yes-no-questions-an",
+			"type": "typed",
+			"sentence": "Rufst du mich morgen ___? (anrufen)",
+			"translation": "Will you call me tomorrow?",
+			"accepted": ["an"],
+			"reviewed": true
+		}
+	]
+}
