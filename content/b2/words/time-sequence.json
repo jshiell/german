@@ -13,7 +13,7 @@
 				"de": "Im letzten Augenblick erreichte sie noch den Zug nach Hamburg.",
 				"en": "At the last moment she still caught the train to Hamburg."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zeitpunkt",
@@ -26,7 +26,7 @@
 				"de": "Zu diesem Zeitpunkt wusste noch niemand von den Problemen.",
 				"en": "At that point in time nobody yet knew about the problems."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "reihenfolge",
@@ -39,7 +39,7 @@
 				"de": "Bitte sortieren Sie die Karten in der richtigen Reihenfolge.",
 				"en": "Please sort the cards in the correct order."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "abschnitt",
@@ -52,7 +52,7 @@
 				"de": "Den letzten Abschnitt des Textes lesen wir morgen gemeinsam.",
 				"en": "We will read the last section of the text together tomorrow."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verschieben",
@@ -63,7 +63,7 @@
 				"de": "Wegen der Krankheit müssen wir das Treffen auf Montag verschieben.",
 				"en": "Because of the illness we have to postpone the meeting to Monday."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vorverlegen",
@@ -74,7 +74,7 @@
 				"de": "Die Firma hat den Beginn der Konferenz um eine Stunde vorverlegt.",
 				"en": "The company has brought the start of the conference forward by an hour."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "andauern",
@@ -85,7 +85,7 @@
 				"de": "Die Verhandlungen dauern schon seit drei Wochen an.",
 				"en": "The negotiations have been going on for three weeks already."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-verzoegern",
@@ -96,7 +96,7 @@
 				"de": "Wegen des Schnees verzögert sich die Lieferung um mehrere Tage.",
 				"en": "Because of the snow the delivery will be delayed by several days."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "laufzeit",
@@ -109,7 +109,7 @@
 				"de": "Die Laufzeit des Vertrags beträgt zwei Jahre.",
 				"en": "The term of the contract is two years."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "rhythmus",
@@ -122,7 +122,7 @@
 				"de": "Der Rhythmus des Liedes ging allen sofort ins Blut.",
 				"en": "The rhythm of the song got everyone moving straight away."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vorangehen",
@@ -133,7 +133,7 @@
 				"de": "Dem Beschluss gingen lange und schwierige Diskussionen voran.",
 				"en": "Long and difficult discussions preceded the decision."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

@@ -12,7 +12,7 @@
 				"de": "Sein schlechtes Benehmen am Tisch war allen peinlich.",
 				"en": "His bad table manners embarrassed everyone."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ruecksicht",
@@ -24,7 +24,7 @@
 				"de": "Im Treppenhaus sollte man Rücksicht auf die Nachbarn nehmen.",
 				"en": "In the stairwell you should show consideration for the neighbours."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "hoeflichkeit",
@@ -36,7 +36,7 @@
 				"de": "Aus Höflichkeit bot er der älteren Dame seinen Platz an.",
 				"en": "Out of politeness he offered the elderly lady his seat."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "respekt",
@@ -48,7 +48,7 @@
 				"de": "Die Schüler begegnen ihrer Lehrerin mit großem Respekt.",
 				"en": "The pupils treat their teacher with great respect."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ehrlichkeit",
@@ -60,7 +60,7 @@
 				"de": "Ehrlichkeit ist ihm in einer Freundschaft wichtiger als alles andere.",
 				"en": "In a friendship, honesty matters more to him than anything else."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zuverlaessigkeit",
@@ -72,7 +72,7 @@
 				"de": "Der Kurierdienst überzeugt vor allem durch seine Zuverlässigkeit.",
 				"en": "The courier service impresses above all with its reliability."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "disziplin",
@@ -84,7 +84,7 @@
 				"de": "Für ein Marathontraining braucht man viel Disziplin.",
 				"en": "You need a lot of discipline for marathon training."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-benehmen",
@@ -95,7 +95,7 @@
 				"de": "Auf der Hochzeit hat sich der Junge vorbildlich benommen.",
 				"en": "At the wedding the boy behaved in an exemplary way."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-anpassen",
@@ -106,7 +106,7 @@
 				"de": "Neue Kollegen müssen sich schnell an die Abläufe anpassen.",
 				"en": "New colleagues have to adapt quickly to the procedures."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-beherrschen",
@@ -117,7 +117,7 @@
 				"de": "Trotz der Provokation konnte er sich gerade noch beherrschen.",
 				"en": "Despite the provocation he was just able to control himself."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nachgeben",
@@ -128,7 +128,7 @@
 				"de": "Im Streit um das Budget gibt keiner nach.",
 				"en": "In the dispute over the budget, nobody gives in."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

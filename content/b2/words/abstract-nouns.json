@@ -13,7 +13,7 @@
 				"de": "Gute Deutschkenntnisse sind eine wichtige Voraussetzung für das Studium.",
 				"en": "Good German skills are an important prerequisite for the degree programme."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bedeutung",
@@ -26,7 +26,7 @@
 				"de": "Viele Wörter ändern im Laufe der Zeit ihre Bedeutung.",
 				"en": "Many words change their meaning over time."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gegensatz",
@@ -39,7 +39,7 @@
 				"de": "Zwischen Theorie und Praxis besteht oft ein deutlicher Gegensatz.",
 				"en": "There is often a clear contrast between theory and practice."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "tendenz",
@@ -52,7 +52,7 @@
 				"de": "Die Mieten zeigen seit Jahren eine steigende Tendenz.",
 				"en": "Rents have shown a rising tendency for years."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ursache",
@@ -65,7 +65,7 @@
 				"de": "Die Ursache des Stromausfalls war ein defektes Kabel.",
 				"en": "The cause of the power cut was a faulty cable."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "auswirkung",
@@ -78,7 +78,7 @@
 				"de": "Der Klimawandel hat starke Auswirkungen auf die Landwirtschaft.",
 				"en": "Climate change has strong effects on agriculture."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "anspruch",
@@ -91,7 +91,7 @@
 				"de": "Jeder Arbeitnehmer hat Anspruch auf mindestens vier Wochen Urlaub.",
 				"en": "Every employee is entitled to at least four weeks of leave."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ausmass",
@@ -104,7 +104,7 @@
 				"de": "Erst nach dem Sturm wurde das Ausmaß der Schäden sichtbar.",
 				"en": "Only after the storm did the extent of the damage become visible."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "grundlage",
@@ -117,7 +117,7 @@
 				"de": "Der Vertrag bildet die rechtliche Grundlage unserer Zusammenarbeit.",
 				"en": "The contract forms the legal basis of our cooperation."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "umstand",
@@ -130,7 +130,7 @@
 				"de": "Unter diesen Umständen können wir den Termin nicht einhalten.",
 				"en": "Under these circumstances we cannot keep the appointment."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "aspekt",
@@ -143,7 +143,7 @@
 				"de": "Ein wichtiger Aspekt der Planung ist die Sicherheit der Gäste.",
 				"en": "An important aspect of the planning is the safety of the guests."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

@@ -13,7 +13,7 @@
 				"de": "Eine positive Einstellung hilft bei schwierigen Aufgaben enorm.",
 				"en": "A positive attitude helps enormously with difficult tasks."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ueberzeugung",
@@ -26,7 +26,7 @@
 				"de": "Aus Überzeugung verzichtet er seit Jahren auf Fleisch.",
 				"en": "He has given up meat for years out of conviction."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "misstrauen",
@@ -38,7 +38,7 @@
 				"de": "Das Misstrauen der Kunden wuchs nach dem Skandal weiter.",
 				"en": "The customers' distrust kept growing after the scandal."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "begeisterung",
@@ -50,7 +50,7 @@
 				"de": "Die Kinder sprangen voller Begeisterung ins kalte Wasser.",
 				"en": "The children jumped into the cold water full of enthusiasm."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "enttaeuschung",
@@ -63,7 +63,7 @@
 				"de": "Die Niederlage war für das ganze Team eine große Enttäuschung.",
 				"en": "The defeat was a great disappointment for the whole team."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zweifel",
@@ -76,7 +76,7 @@
 				"de": "Ich habe keinen Zweifel daran, dass sie es schafft.",
 				"en": "I have no doubt that she will manage it."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zufriedenheit",
@@ -88,7 +88,7 @@
 				"de": "Die Firma misst jedes Jahr die Zufriedenheit ihrer Mitarbeiter.",
 				"en": "The company measures its employees' satisfaction every year."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "neid",
@@ -100,7 +100,7 @@
 				"de": "Sein Erfolg weckte bei den Kollegen großen Neid.",
 				"en": "His success aroused great envy among his colleagues."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "dankbarkeit",
@@ -112,7 +112,7 @@
 				"de": "Mit einem Blumenstrauß zeigte sie ihre Dankbarkeit für die Hilfe.",
 				"en": "With a bouquet of flowers she showed her gratitude for the help."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gelassenheit",
@@ -124,7 +124,7 @@
 				"de": "Er reagierte mit erstaunlicher Gelassenheit auf die harsche Kritik.",
 				"en": "He reacted to the harsh criticism with astonishing composure."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bedauern",
@@ -135,7 +135,7 @@
 				"de": "Wir bedauern sehr, dass Sie so lange warten mussten.",
 				"en": "We very much regret that you had to wait so long."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

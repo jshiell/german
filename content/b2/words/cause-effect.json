@@ -13,7 +13,7 @@
 				"de": "Schlafmangel kann ernste Folgen für die Gesundheit haben.",
 				"en": "Lack of sleep can have serious consequences for health."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "anlass",
@@ -26,7 +26,7 @@
 				"de": "Anlass des Treffens war das zehnjährige Jubiläum der Firma.",
 				"en": "The occasion for the meeting was the company's tenth anniversary."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bedingung",
@@ -39,7 +39,7 @@
 				"de": "Sie nahm das Angebot unter der Bedingung an, flexibel arbeiten zu können.",
 				"en": "She accepted the offer on the condition that she could work flexibly."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "risiko",
@@ -52,7 +52,7 @@
 				"de": "Wer ohne Helm fährt, geht ein großes Risiko ein.",
 				"en": "Anyone who rides without a helmet takes a big risk."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zweck",
@@ -65,7 +65,7 @@
 				"de": "Der Zweck dieser Regel ist der Schutz der Mitarbeiter.",
 				"en": "The purpose of this rule is to protect the employees."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "motiv",
@@ -78,7 +78,7 @@
 				"de": "Die Polizei kennt das Motiv des Täters noch nicht.",
 				"en": "The police do not yet know the offender's motive."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verursachen",
@@ -89,7 +89,7 @@
 				"de": "Ein kleiner Fehler im System kann hohe Kosten verursachen.",
 				"en": "A small error in the system can cause high costs."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ausloesen",
@@ -100,7 +100,7 @@
 				"de": "Der Streit wurde durch eine unbedachte Bemerkung ausgelöst.",
 				"en": "The argument was triggered by a thoughtless remark."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bewirken",
@@ -111,7 +111,7 @@
 				"de": "Mit freundlichen Worten kann man oft mehr bewirken als mit Druck.",
 				"en": "With kind words you can often bring about more than with pressure."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "hervorrufen",
@@ -122,7 +122,7 @@
 				"de": "Seine Rede rief im Saal heftige Reaktionen hervor.",
 				"en": "His speech provoked fierce reactions in the hall."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-ergeben",
@@ -133,7 +133,7 @@
 				"de": "Aus den Gesprächen ergaben sich mehrere neue Möglichkeiten.",
 				"en": "Several new possibilities resulted from the talks."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

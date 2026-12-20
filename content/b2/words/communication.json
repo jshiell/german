@@ -12,7 +12,7 @@
 				"de": "Die Verständigung im Ausland klappte trotz der Sprachbarriere erstaunlich gut.",
 				"en": "Communication abroad worked surprisingly well despite the language barrier."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "missverstaendnis",
@@ -25,7 +25,7 @@
 				"de": "Das Missverständnis entstand durch eine unklare E-Mail.",
 				"en": "The misunderstanding arose from an unclear email."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "aussage",
@@ -38,7 +38,7 @@
 				"de": "Die Aussage des Zeugen widersprach den Angaben des Angeklagten.",
 				"en": "The witness's statement contradicted the defendant's account."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "einwand",
@@ -51,7 +51,7 @@
 				"de": "Gegen den Vorschlag gab es einen berechtigten Einwand.",
 				"en": "There was a justified objection to the proposal."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ansicht",
@@ -64,7 +64,7 @@
 				"de": "Ich bin anderer Ansicht als du, was das Budget betrifft.",
 				"en": "I am of a different view from you as far as the budget is concerned."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ausdruck",
@@ -77,7 +77,7 @@
 				"de": "Dieser Ausdruck ist in der Umgangssprache sehr verbreitet.",
 				"en": "This expression is very common in colloquial speech."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "auskunft",
@@ -90,7 +90,7 @@
 				"de": "Am Schalter bekam sie freundlich Auskunft über die Verbindungen.",
 				"en": "At the counter she was kindly given information about the connections."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gespraech",
@@ -103,7 +103,7 @@
 				"de": "Nach dem langen Gespräch fühlte er sich deutlich besser.",
 				"en": "After the long conversation he felt much better."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "erwaehnen",
@@ -114,7 +114,7 @@
 				"de": "In seiner Rede erwähnte er auch die Arbeit der Freiwilligen.",
 				"en": "In his speech he also mentioned the work of the volunteers."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "betonen",
@@ -125,7 +125,7 @@
 				"de": "Die Ministerin betonte, wie wichtig eine schnelle Lösung sei.",
 				"en": "The minister stressed how important a quick solution was."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "einwenden",
@@ -136,7 +136,7 @@
 				"de": "Der Kollege wandte ein, dass der Zeitplan zu knapp sei.",
 				"en": "The colleague objected that the schedule was too tight."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

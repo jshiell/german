@@ -13,7 +13,7 @@
 				"de": "Im Vergleich zum Vorjahr ist der Umsatz deutlich gestiegen.",
 				"en": "Compared with the previous year, sales have risen significantly."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verhaeltnis",
@@ -26,7 +26,7 @@
 				"de": "Das Verhältnis von Lehrern zu Schülern liegt bei eins zu zwanzig.",
 				"en": "The ratio of teachers to students is one to twenty."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "anteil",
@@ -39,7 +39,7 @@
 				"de": "Der Anteil der Frauen im Vorstand liegt bei vierzig Prozent.",
 				"en": "The share of women on the board is forty percent."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "mass",
@@ -52,7 +52,7 @@
 				"de": "Der Erfolg hängt in hohem Maß von der Vorbereitung ab.",
 				"en": "Success depends to a large degree on preparation."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-unterscheiden",
@@ -63,7 +63,7 @@
 				"de": "Die beiden Brüder unterscheiden sich in ihrem Humor stark voneinander.",
 				"en": "The two brothers differ greatly from each other in their sense of humour."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ueberwiegen",
@@ -74,7 +74,7 @@
 				"de": "Bei dieser Umfrage überwiegen die positiven Antworten klar.",
 				"en": "In this survey, the positive answers clearly predominate."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "entsprechen",
@@ -85,7 +85,7 @@
 				"de": "Das Ergebnis entspricht nicht ganz unseren Erwartungen.",
 				"en": "The result does not quite correspond to our expectations."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gegenpol",
@@ -98,7 +98,7 @@
 				"de": "Die ruhige Insel bildet den Gegenpol zur lauten Hauptstadt.",
 				"en": "The quiet island forms the opposite pole to the noisy capital."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gemeinsamkeit",
@@ -111,7 +111,7 @@
 				"de": "Trotz aller Unterschiede haben die beiden Städte einige Gemeinsamkeiten.",
 				"en": "Despite all the differences, the two cities have some things in common."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "massstab",
@@ -124,7 +124,7 @@
 				"de": "Für die Bewertung setzt die Schule hohe Maßstäbe.",
 				"en": "The school sets high standards for the assessment."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "abweichung",
@@ -137,7 +137,7 @@
 				"de": "Kleine Abweichungen vom Plan sind bei einem Bauprojekt normal.",
 				"en": "Small deviations from the plan are normal in a building project."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
