@@ -36,7 +36,7 @@
 			"sentence": "Er hat sich die Haare schneiden ___.",
 			"translation": "He had his hair cut.",
 			"accepted": ["lassen"],
-			"distractors": ["lässt", "ließ", "lasse"],
+			"distractors": ["gelassen", "lässt", "ließ"],
 			"reviewed": false
 		},
 		{

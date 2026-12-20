@@ -36,7 +36,7 @@
 			"gloss": "indication (of) / hint",
 			"example": {
 				"de": "Der Hinweis auf die Gefahr kam leider zu spät.",
-				"en": "The warning about the danger unfortunately came too late."
+				"en": "The indication of the danger unfortunately came too late."
 			},
 			"reviewed": false
 		},
@@ -60,8 +60,8 @@
 			"article": "die",
 			"gloss": "approval (of)",
 			"example": {
-				"de": "Der Vorstand gab seine Zustimmung zu dem neuen Konzept.",
-				"en": "The board gave its approval of the new concept."
+				"de": "Der Vorstand gab seine Zustimmung zum neuen Konzept.",
+				"en": "The board gave its approval for the new concept."
 			},
 			"reviewed": false
 		},

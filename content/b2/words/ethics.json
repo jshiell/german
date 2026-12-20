@@ -121,8 +121,8 @@
 			"plural": "Dilemmas",
 			"gloss": "dilemma",
 			"example": {
-				"de": "Die Ärztin stand vor einem Dilemma, denn beide Entscheidungen hatten schlimme Folgen.",
-				"en": "The doctor faced a dilemma, because both decisions had terrible consequences."
+				"de": "Die Ärztin stand vor einem Dilemma, denn beide Entscheidungen hätten schlimme Folgen gehabt.",
+				"en": "The doctor faced a dilemma, because either decision would have had terrible consequences."
 			},
 			"reviewed": false
 		},

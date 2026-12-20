@@ -34,9 +34,9 @@
 		{
 			"id": "passive-perfekt-gebaeude",
 			"type": "typed",
-			"sentence": "Das Gebäude war schon vor dem Krieg ___ worden. (zerstören)",
-			"translation": "The building had already been destroyed before the war.",
-			"accepted": ["zerstört"],
+			"sentence": "Das Gebäude war schon vor dem Krieg ___ worden. (abreißen)",
+			"translation": "The building had already been demolished before the war.",
+			"accepted": ["abgerissen"],
 			"reviewed": false
 		},
 		{

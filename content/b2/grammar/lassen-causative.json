@@ -17,7 +17,7 @@
 			"id": "lassen-causative-arzt",
 			"type": "typed",
 			"sentence": "Gestern ___ er den Arzt kommen. (lassen, past)",
-			"translation": "Yesterday he had the doctor come.",
+			"translation": "Yesterday he sent for the doctor.",
 			"accepted": ["ließ"],
 			"reviewed": false
 		},

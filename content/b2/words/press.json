@@ -120,7 +120,7 @@
 			"gloss": "to publish",
 			"example": {
 				"de": "Die Redaktion will den Bericht erst morgen früh online veröffentlichen.",
-				"en": "The editorial team wants to publish the report online only tomorrow morning."
+				"en": "The editorial team does not want to publish the report online until tomorrow morning."
 			},
 			"reviewed": false
 		},

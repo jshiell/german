@@ -98,8 +98,8 @@
 			"plural": "Aufenthaltserlaubnisse",
 			"gloss": "residence permit",
 			"example": {
-				"de": "Seine Aufenthaltserlaubnis läuft im März ab, deshalb muss er sie verlängern.",
-				"en": "His residence permit expires in March, so he has to renew it."
+				"de": "Seine Aufenthaltserlaubnis läuft im März ab, deshalb muss er sie verlängern lassen.",
+				"en": "His residence permit expires in March, so he has to have it renewed."
 			},
 			"reviewed": false
 		},
@@ -112,8 +112,8 @@
 			"gloss": "migrant",
 			"alternatives": ["die Migrantin"],
 			"example": {
-				"de": "Viele Migranten arbeiten in Berufen, die in der Statistik kaum auffallen.",
-				"en": "Many migrants work in jobs that hardly stand out in the statistics."
+				"de": "Viele Migranten arbeiten in der Pflege, auf dem Bau oder in der Gastronomie.",
+				"en": "Many migrants work in care, construction or catering."
 			},
 			"reviewed": false
 		},

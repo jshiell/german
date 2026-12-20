@@ -8,7 +8,7 @@
 		{
 			"id": "sodass-indem-falls-loesen",
 			"type": "choice",
-			"sentence": "Er hat die Aufgabe gelöst, ___ er lange nachgedacht hat.",
+			"sentence": "Er hat die Aufgabe gelöst, ___ er lange nachdachte.",
 			"translation": "He solved the task by thinking for a long time.",
 			"accepted": ["indem"],
 			"distractors": ["sodass", "falls", "damit"],

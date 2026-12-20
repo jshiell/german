@@ -23,8 +23,8 @@
 			"plural": "Zinsen",
 			"gloss": "interest (on money)",
 			"example": {
-				"de": "Bei diesem Kredit liegt der Zins im ersten Jahr deutlich niedriger.",
-				"en": "With this loan, the interest rate is considerably lower in the first year."
+				"de": "Bei diesem Kredit ist der Zins in den ersten fünf Jahren fest.",
+				"en": "With this loan, the interest rate is fixed for the first five years."
 			},
 			"reviewed": false
 		},
@@ -49,8 +49,8 @@
 			"plural": "Aktien",
 			"gloss": "share (stock)",
 			"example": {
-				"de": "Er hat vor Jahren eine Aktie des Energiekonzerns geerbt.",
-				"en": "Years ago he inherited a share in the energy corporation."
+				"de": "Er hat vor Jahren Aktien des Energiekonzerns geerbt.",
+				"en": "Years ago he inherited shares in the energy corporation."
 			},
 			"reviewed": false
 		},
