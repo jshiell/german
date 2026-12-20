@@ -650,3 +650,7 @@ Total: 439 words in 40 decks.
 
 ## Deviations
 
+- Drafting: `culture` has 10 words, so the total is 439. Deck examples were written by Sonnet sub-agents; the points were drafted by me, `relative-with-preposition` was reworked, and the `aber` item changed from typed to choice. The echo script misses near-echoes. Extra fix commits after the language review: `bdf21f9`, `bc9d48c`, `f9cb7ea`, `c7954ca`, `0620ae8`. Plan 37 (`docs/plans/37-b2-review-fixes.md`) then resolved the second review.
+- User review: batches A to I reviewed with no changes; one flip commit per batch ("Mark plan 36 batch X reviewed"), `3195c4b` to `57cbe66`.
+- Final results: B2 released. `npm run content-report`: B2 439/439 words reviewed, 20 points, 100/100 items reviewed, released. Gate: lint, check (0 errors), `npm test`, `validate-content` and 238 e2e tests pass. `npm run build` on the real `content/` includes B2, and `sirv build --single 200.html` served `/flashcards/b2-politics` and `/grammar/konjunktiv2-past` with 200. The browser smoke test of a deck, a study session and a point is left to you.
+
