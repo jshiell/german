@@ -11,7 +11,7 @@
 				"de": "Sie ist eine gut ausgebildete Krankenschwester mit zehn Jahren Erfahrung.",
 				"en": "She is a well-trained nurse with ten years of experience."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "begabt",
@@ -22,7 +22,7 @@
 				"de": "Der Junge ist musikalisch sehr begabt und spielt drei Instrumente.",
 				"en": "The boy is very gifted musically and plays three instruments."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "entschlossen",
@@ -33,7 +33,7 @@
 				"de": "Nach langer Überlegung war sie entschlossen, die Stadt zu verlassen.",
 				"en": "After long deliberation, she was determined to leave the city."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ueberzeugt",
@@ -44,7 +44,7 @@
 				"de": "Ich bin fest davon überzeugt, dass der Plan funktioniert.",
 				"en": "I am firmly convinced that the plan will work."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verpflichtet",
@@ -55,7 +55,7 @@
 				"de": "Als Mieter ist man verpflichtet, die Miete pünktlich zu zahlen.",
 				"en": "As a tenant, one is obliged to pay the rent on time."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "betroffen",
@@ -66,7 +66,7 @@
 				"de": "Von der Sperrung der Straße sind vor allem die Anwohner betroffen.",
 				"en": "The residents in particular are affected by the closure of the street."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "angespannt",
@@ -77,7 +77,7 @@
 				"de": "Vor dem Spiel war die Stimmung im Team ziemlich angespannt.",
 				"en": "Before the match, the mood in the team was rather tense."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "begrenzt",
@@ -88,7 +88,7 @@
 				"de": "Die Zahl der Plätze im Kurs ist leider begrenzt.",
 				"en": "The number of places in the course is unfortunately limited."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verbreitet",
@@ -99,7 +99,7 @@
 				"de": "Diese Pflanze ist in ganz Südeuropa weit verbreitet.",
 				"en": "This plant is widespread throughout southern Europe."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gefragt",
@@ -110,7 +110,7 @@
 				"de": "Gut ausgebildete Elektriker sind auf dem Arbeitsmarkt derzeit sehr gefragt.",
 				"en": "Well-trained electricians are currently very much in demand on the job market."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bestuerzt",
@@ -121,7 +121,7 @@
 				"de": "Die Nachbarn waren bestürzt über die Nachricht vom Brand.",
 				"en": "The neighbours were dismayed by the news of the fire."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

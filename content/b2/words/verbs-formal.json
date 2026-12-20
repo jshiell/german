@@ -11,7 +11,7 @@
 				"de": "Wir müssen rechtzeitig ein Visum für die Reise beantragen.",
 				"en": "We have to apply for a visa for the trip in good time."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "genehmigen",
@@ -22,7 +22,7 @@
 				"de": "Die Stadt hat den Bau des neuen Spielplatzes genehmigt.",
 				"en": "The city has approved the construction of the new playground."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gewaehren",
@@ -33,7 +33,7 @@
 				"de": "Die Bank gewährt jungen Unternehmern einen günstigen Kredit.",
 				"en": "The bank grants young entrepreneurs a low-interest loan."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "veranlassen",
@@ -44,7 +44,7 @@
 				"de": "Der Chef veranlasste, dass alle Rechnungen sofort geprüft werden.",
 				"en": "The boss arranged for all invoices to be checked immediately."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "erfordern",
@@ -55,7 +55,7 @@
 				"de": "Diese Arbeit erfordert viel Geduld und genaue Planung.",
 				"en": "This work requires a lot of patience and careful planning."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "beruecksichtigen",
@@ -66,7 +66,7 @@
 				"de": "Bei der Auswahl sollte man alle Wünsche der Mitarbeiter berücksichtigen.",
 				"en": "When choosing, one should take all the employees' wishes into account."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "voraussetzen",
@@ -77,7 +77,7 @@
 				"de": "Dieses Projekt setzt voraus, dass alle Beteiligten offen miteinander reden.",
 				"en": "This project presupposes that everyone involved talks openly with each other."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "beanstanden",
@@ -88,7 +88,7 @@
 				"de": "Der Gast beanstandete, dass das Zimmer nicht gereinigt worden war.",
 				"en": "The guest complained that the room had not been cleaned."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "erledigen",
@@ -99,7 +99,7 @@
 				"de": "Ich muss heute noch einige wichtige Behördengänge erledigen.",
 				"en": "I still have to sort out some important paperwork at the council offices today."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "einreichen",
@@ -110,7 +110,7 @@
 				"de": "Bis Freitag müssen die Unterlagen beim Amt eingereicht werden.",
 				"en": "The documents must be submitted to the office by Friday."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verlaengern",
@@ -121,7 +121,7 @@
 				"de": "Können Sie den Mietvertrag um ein weiteres Jahr verlängern?",
 				"en": "Can you extend the rental agreement by another year?"
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

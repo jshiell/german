@@ -11,7 +11,7 @@
 				"de": "Der Schaden am Dach war nach dem Sturm erheblich.",
 				"en": "The damage to the roof was considerable after the storm."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "unerlaesslich",
@@ -22,7 +22,7 @@
 				"de": "Für diese Arbeit ist gute Kommunikation unerlässlich.",
 				"en": "Good communication is indispensable for this job."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bedenklich",
@@ -33,7 +33,7 @@
 				"de": "Der Zustand der alten Brücke ist ziemlich bedenklich.",
 				"en": "The condition of the old bridge is rather worrying."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "umstritten",
@@ -44,7 +44,7 @@
 				"de": "Das neue Gesetz bleibt in der Bevölkerung weiterhin umstritten.",
 				"en": "The new law remains controversial among the population."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vergleichbar",
@@ -55,7 +55,7 @@
 				"de": "Die beiden Autos sind in Größe und Preis gut vergleichbar.",
 				"en": "The two cars are quite comparable in size and price."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ausreichend",
@@ -66,7 +66,7 @@
 				"de": "Die vorhandenen Mittel sind für das Projekt nicht ausreichend.",
 				"en": "The available funds are not sufficient for the project."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "offensichtlich",
@@ -77,7 +77,7 @@
 				"de": "Es war offensichtlich, dass er die Frage nicht verstanden hatte.",
 				"en": "It was obvious that he had not understood the question."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zulaessig",
@@ -88,7 +88,7 @@
 				"de": "Eine Verlängerung der Frist ist nur in Ausnahmefällen zulässig.",
 				"en": "An extension of the deadline is only permissible in exceptional cases."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vorlaeufig",
@@ -99,7 +99,7 @@
 				"de": "Das Ergebnis der Zählung ist noch vorläufig und kann sich ändern.",
 				"en": "The result of the count is still provisional and may change."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "grundsaetzlich",
@@ -110,7 +110,7 @@
 				"de": "Ich bin grundsätzlich bereit zu helfen, aber nicht heute.",
 				"en": "In principle I am willing to help, but not today."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "angemessen",
@@ -121,7 +121,7 @@
 				"de": "Seine Kleidung war für das Vorstellungsgespräch nicht ganz angemessen.",
 				"en": "His clothing was not quite appropriate for the job interview."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

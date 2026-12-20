@@ -12,7 +12,7 @@
 				"de": "Nach dem langen Tag hatte niemand mehr Lust auf einen Spaziergang.",
 				"en": "After the long day, nobody felt like going for a walk any more."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "interesse",
@@ -25,7 +25,7 @@
 				"de": "Sie zeigt großes Interesse an moderner Architektur.",
 				"en": "She shows great interest in modern architecture."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "hinweis",
@@ -38,7 +38,7 @@
 				"de": "Der Hinweis auf die Gefahr kam leider zu spät.",
 				"en": "The indication of the danger unfortunately came too late."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "abhaengigkeit",
@@ -50,7 +50,7 @@
 				"de": "Die Abhängigkeit von Gas ist für viele Länder ein Problem.",
 				"en": "Dependence on gas is a problem for many countries."
 			},
-			"reviewed": false,
+			"reviewed": true,
 			"plural": "Abhängigkeiten"
 		},
 		{
@@ -63,7 +63,7 @@
 				"de": "Der Vorstand gab seine Zustimmung zum neuen Konzept.",
 				"en": "The board gave its approval for the new concept."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "beteiligung",
@@ -75,7 +75,7 @@
 				"de": "Die Beteiligung an der Wahl lag diesmal bei siebzig Prozent.",
 				"en": "Participation in the election was seventy percent this time."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wunsch",
@@ -88,7 +88,7 @@
 				"de": "Sein Wunsch nach etwas Ruhe war nach der Reise verständlich.",
 				"en": "His wish for some peace and quiet was understandable after the trip."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sehnsucht",
@@ -101,7 +101,7 @@
 				"de": "Sie spürte eine tiefe Sehnsucht nach dem Meer.",
 				"en": "She felt a deep longing for the sea."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "neigung",
@@ -114,7 +114,7 @@
 				"de": "Er hat eine Neigung zu übertriebener Vorsicht.",
 				"en": "He has an inclination towards excessive caution."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bereitschaft",
@@ -126,7 +126,7 @@
 				"de": "Auf beiden Seiten fehlt die Bereitschaft zu Kompromissen.",
 				"en": "On both sides there is no willingness to compromise."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "faehigkeit",
@@ -139,7 +139,7 @@
 				"de": "Die Fähigkeit zur Selbstkritik ist im Beruf sehr wertvoll.",
 				"en": "The ability to be self-critical is very valuable at work."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

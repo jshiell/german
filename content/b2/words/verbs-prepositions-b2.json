@@ -11,7 +11,7 @@
 				"de": "Die Studie beruht auf Daten, die über mehrere Jahre gesammelt wurden.",
 				"en": "The study is based on data that was collected over several years."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verzichten-auf",
@@ -22,7 +22,7 @@
 				"de": "Wegen der hohen Preise verzichten viele Familien auf ein eigenes Auto.",
 				"en": "Because of the high prices, many families do without a car of their own."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "abhaengen-von",
@@ -33,7 +33,7 @@
 				"de": "Ob wir grillen können, hängt vom Wetter am Samstag ab.",
 				"en": "Whether we can have a barbecue depends on the weather on Saturday."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bestehen-auf",
@@ -44,7 +44,7 @@
 				"de": "Der Kunde besteht auf einer schriftlichen Bestätigung des Vertrags.",
 				"en": "The customer insists on a written confirmation of the contract."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "hinweisen-auf",
@@ -55,7 +55,7 @@
 				"de": "Der Lehrer weist die Schüler auf einen Fehler in der Aufgabe hin.",
 				"en": "The teacher points out a mistake in the exercise to the students."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-beziehen-auf",
@@ -66,7 +66,7 @@
 				"de": "Ich beziehe mich in meiner Antwort auf Ihre E-Mail vom letzten Montag.",
 				"en": "In my reply I am referring to your email from last Monday."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-handeln-um",
@@ -77,7 +77,7 @@
 				"de": "Bei dem Anrufer handelte es sich um einen alten Schulfreund.",
 				"en": "The caller turned out to be an old school friend."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fuehren-zu",
@@ -88,7 +88,7 @@
 				"de": "Ständiger Lärm führt auf Dauer zu ernsten Schlafproblemen.",
 				"en": "Constant noise leads to serious sleep problems in the long run."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "leiden-unter",
@@ -99,7 +99,7 @@
 				"de": "Viele ältere Menschen leiden unter der Einsamkeit in großen Städten.",
 				"en": "Many older people suffer from loneliness in big cities."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-ergeben-aus",
@@ -110,7 +110,7 @@
 				"de": "Die hohen Kosten ergeben sich vor allem aus den teuren Materialien.",
 				"en": "The high costs result mainly from the expensive materials."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zweifeln-an",
@@ -121,7 +121,7 @@
 				"de": "Ich zweifle an seiner Aussage, weil sie nicht zu den Fakten passt.",
 				"en": "I doubt his statement because it does not fit the facts."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

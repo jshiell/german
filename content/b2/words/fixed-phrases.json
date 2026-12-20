@@ -12,7 +12,7 @@
 				"de": "Nach langem Zögern konnte sie endlich eine Entscheidung treffen.",
 				"en": "After long hesitation, she was finally able to make a decision."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "einen-beitrag-leisten",
@@ -24,7 +24,7 @@
 				"de": "Jeder kann einen kleinen Beitrag zum Umweltschutz leisten.",
 				"en": "Everyone can make a small contribution to protecting the environment."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zur-verfuegung-stehen",
@@ -35,7 +35,7 @@
 				"de": "Im Gemeindehaus steht den Vereinen ein großer Saal zur Verfügung.",
 				"en": "A large hall is available to the clubs in the community centre."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "in-erwaegung-ziehen",
@@ -46,7 +46,7 @@
 				"de": "Wir ziehen in Erwägung, das Büro in eine andere Stadt zu verlegen.",
 				"en": "We are considering moving the office to another city."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "eine-rolle-spielen",
@@ -57,7 +57,7 @@
 				"de": "Bei der Wahl der Wohnung spielt die Lage eine große Rolle.",
 				"en": "When choosing a flat, the location plays a big role."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "in-kraft-treten",
@@ -68,7 +68,7 @@
 				"de": "Das neue Gesetz tritt am ersten Januar in Kraft.",
 				"en": "The new law comes into force on the first of January."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zur-sprache-bringen",
@@ -79,7 +79,7 @@
 				"de": "In der Sitzung brachte der Betriebsrat die Arbeitszeiten zur Sprache.",
 				"en": "In the meeting, the works council brought up the working hours."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bescheid-geben",
@@ -91,7 +91,7 @@
 				"de": "Bitte geben Sie mir Bescheid, wenn die Lieferung angekommen ist.",
 				"en": "Please let me know when the delivery has arrived."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "in-frage-stellen",
@@ -103,7 +103,7 @@
 				"de": "Mehrere Experten haben die Ergebnisse der Studie in Frage gestellt.",
 				"en": "Several experts have questioned the results of the study."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verantwortung-uebernehmen",
@@ -114,7 +114,7 @@
 				"de": "Als Leiterin muss sie auch für schwierige Entscheidungen die Verantwortung übernehmen.",
 				"en": "As manager, she also has to take responsibility for difficult decisions."
 			},
-			"reviewed": false,
+			"reviewed": true,
 			"alternatives": ["Verantwortung übernehmen"]
 		},
 		{
@@ -127,7 +127,7 @@
 				"de": "Der Buchhalter hat bei der Abrechnung einen schweren Fehler begangen.",
 				"en": "The accountant made a serious mistake in the billing."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

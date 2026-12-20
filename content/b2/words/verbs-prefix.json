@@ -11,7 +11,7 @@
 				"de": "Der Verband erkennt die neuen Regeln offiziell an.",
 				"en": "The association officially recognises the new rules."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ueberpruefen",
@@ -22,7 +22,7 @@
 				"de": "Bitte überprüfen Sie die Zahlen noch einmal, bevor Sie den Bericht abschicken.",
 				"en": "Please check the figures once more before you send the report."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "durchsetzen",
@@ -33,7 +33,7 @@
 				"de": "Die Gewerkschaft konnte ihre Forderung nach höheren Löhnen durchsetzen.",
 				"en": "The union managed to push through its demand for higher wages."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "umsetzen",
@@ -44,7 +44,7 @@
 				"de": "Der Verein will die Pläne für den neuen Garten bis Mai umsetzen.",
 				"en": "The club wants to implement the plans for the new garden by May."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "widerlegen",
@@ -55,7 +55,7 @@
 				"de": "Mit zwei Beispielen widerlegte die Forscherin die Behauptung ihres Kollegen.",
 				"en": "With two examples, the researcher refuted her colleague's claim."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "unterlassen",
@@ -66,7 +66,7 @@
 				"de": "Er unterlässt es seit dem Streit, seine Nachbarin zu grüßen.",
 				"en": "Since the argument he refrains from greeting his neighbour."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "uebernehmen",
@@ -77,7 +77,7 @@
 				"de": "Nach dem Urlaub übernimmt Anna die Leitung der Abteilung.",
 				"en": "After the holiday, Anna will take over the management of the department."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vorsehen",
@@ -88,7 +88,7 @@
 				"de": "Der Vertrag sieht eine Probezeit von drei Monaten vor.",
 				"en": "The contract provides for a probation period of three months."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "aufbauen",
@@ -99,7 +99,7 @@
 				"de": "Mit viel Mühe baute er in zehn Jahren ein kleines Unternehmen auf.",
 				"en": "With a lot of effort, he built up a small business in ten years."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ableiten",
@@ -110,7 +110,7 @@
 				"de": "Aus diesen Beobachtungen lässt sich eine allgemeine Regel ableiten.",
 				"en": "A general rule can be derived from these observations."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "anstreben",
@@ -121,7 +121,7 @@
 				"de": "Sie strebt eine Stelle in der Forschung an.",
 				"en": "She is striving for a position in research."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

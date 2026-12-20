@@ -11,7 +11,7 @@
 				"de": "Demnach soll die Straße bis Ende des Jahres wieder offen sein.",
 				"en": "According to this, the road is supposed to be open again by the end of the year."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "folglich",
@@ -22,7 +22,7 @@
 				"de": "Der Zug fiel aus, und folglich kamen wir zu spät zum Termin.",
 				"en": "The train was cancelled, and consequently we arrived late for the appointment."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "dagegen",
@@ -33,7 +33,7 @@
 				"de": "Mein Bruder liebt die Hitze, ich dagegen mag den Winter lieber.",
 				"en": "My brother loves the heat, whereas I prefer the winter."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ohnehin",
@@ -44,7 +44,7 @@
 				"de": "Du musst mich nicht abholen, ich fahre ohnehin in die Stadt.",
 				"en": "You don't have to pick me up, I'm going into town anyway."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "somit",
@@ -55,7 +55,7 @@
 				"de": "Die Firma hat ihre Kosten gesenkt und somit den Gewinn erhöht.",
 				"en": "The company reduced its costs and thus increased its profit."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "keineswegs",
@@ -67,7 +67,7 @@
 				"de": "Das war keineswegs meine Absicht, und es tut mir leid.",
 				"en": "That was by no means my intention, and I am sorry."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ausgerechnet",
@@ -78,7 +78,7 @@
 				"de": "Ausgerechnet am Tag der Prüfung fiel im ganzen Haus der Strom aus.",
 				"en": "Of all days, the power went out in the whole building on the day of the exam."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "beispielsweise",
@@ -89,7 +89,7 @@
 				"de": "Viele Städte, beispielsweise Münster, fördern den Radverkehr besonders stark.",
 				"en": "Many cities, for example Münster, promote cycling particularly strongly."
 			},
-			"reviewed": false,
+			"reviewed": true,
 			"alternatives": ["zum Beispiel"]
 		},
 		{
@@ -101,7 +101,7 @@
 				"de": "Ich lese gern Krimis, insbesondere die von skandinavischen Autoren.",
 				"en": "I enjoy reading crime novels, particularly those by Scandinavian authors."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zudem",
@@ -112,7 +112,7 @@
 				"de": "Das Hotel liegt zentral und bietet zudem ein gutes Frühstück.",
 				"en": "The hotel is centrally located and moreover offers a good breakfast."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zunaechst",
@@ -123,7 +123,7 @@
 				"de": "Zunächst möchte ich mich bei allen Gästen für ihr Kommen bedanken.",
 				"en": "First of all, I would like to thank all the guests for coming."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
