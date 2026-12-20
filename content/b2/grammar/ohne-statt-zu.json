@@ -3,7 +3,7 @@
 	"level": "B2",
 	"title": "Without and instead of: ohne zu, (an)statt zu",
 	"explanation": "Ohne zu + infinitive means without doing something: Er ging, ohne sich zu verabschieden. (An)statt zu means instead of doing something: Sie schlief, anstatt zu lernen. Both need the same subject in the two parts.\n\nIf the subjects differ, use ohne dass or (an)statt dass with a full clause: Sie fuhr ab, ohne dass die Nachbarn es hörten.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "ohne-statt-zu-raum",
@@ -12,7 +12,7 @@
 			"translation": "She left the room without saying a word.",
 			"accepted": ["ohne"],
 			"distractors": ["dass", "damit", "weil"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ohne-statt-zu-fernsehen",
@@ -21,7 +21,7 @@
 			"translation": "He watches television instead of studying for the exam.",
 			"accepted": ["anstatt"],
 			"distractors": ["dass", "damit", "weil"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ohne-statt-zu-gegangen",
@@ -30,7 +30,7 @@
 			"translation": "She left without anyone noticing.",
 			"accepted": ["dass"],
 			"distractors": ["zu", "um", "ob"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ohne-statt-zu-diskutieren",
@@ -38,7 +38,7 @@
 			"sentence": "Anstatt lange ___ diskutieren, sollten wir anfangen. (the missing word)",
 			"translation": "Instead of discussing for a long time, we should begin.",
 			"accepted": ["zu"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ohne-statt-zu-dieb",
@@ -46,7 +46,7 @@
 			"sentence": "Der Dieb verschwand, ohne dass jemand es ___. (merken, past)",
 			"translation": "The thief disappeared without anyone noticing.",
 			"accepted": ["merkte"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

@@ -3,7 +3,7 @@
 	"level": "B2",
 	"title": "Concession: obgleich, wenngleich, zwar ... aber",
 	"explanation": "Obgleich and wenngleich are formal forms of obwohl. They send the verb to the end: Obgleich er müde war, arbeitete er weiter. Zwar ... aber admits one point and then contrasts it: Der Film ist zwar lang, aber spannend.\n\nAber is a coordinating conjunction, so it does not change the word order.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "concessive-connectors-anfang",
@@ -12,7 +12,7 @@
 			"translation": "Although he was only twenty, he already ran the department.",
 			"accepted": ["Obgleich"],
 			"distractors": ["Weil", "Damit", "Falls"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "concessive-connectors-zwar",
@@ -21,7 +21,7 @@
 			"translation": "The food was expensive, but it tasted very good.",
 			"accepted": ["zwar"],
 			"distractors": ["denn", "falls", "damit"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "concessive-connectors-wetter",
@@ -29,7 +29,7 @@
 			"sentence": "Wenngleich das Wetter schlecht ___, kamen viele Besucher. (sein, past)",
 			"translation": "Although the weather was bad, many visitors came.",
 			"accepted": ["war"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "concessive-connectors-aber",
@@ -37,7 +37,7 @@
 			"sentence": "Er ist zwar sehr jung, ___ er hat schon viel Erfahrung.",
 			"translation": "He is very young, but he already has a lot of experience.",
 			"accepted": ["aber"],
-			"reviewed": false,
+			"reviewed": true,
 			"distractors": ["denn", "sondern", "oder"]
 		},
 		{
@@ -46,7 +46,7 @@
 			"sentence": "Sie hat die Prüfung bestanden, wenngleich sie kaum gelernt ___. (haben, past)",
 			"translation": "She passed the exam, although she had hardly studied.",
 			"accepted": ["hatte"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

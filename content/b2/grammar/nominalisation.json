@@ -3,7 +3,7 @@
 	"level": "B2",
 	"title": "Nominalisation: clause to noun phrase",
 	"explanation": "Formal writing often turns a clause into a noun phrase: Weil es stark regnete becomes wegen des starken Regens. The verb becomes a noun and the conjunction becomes a preposition: wegen and trotz take the genitive, nach and bei the dative.\n\nThe subject often becomes a genitive or a possessive: Nachdem der Zug angekommen war becomes nach der Ankunft des Zuges.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "nominalisation-wegen",
@@ -11,7 +11,7 @@
 			"sentence": "Wegen der ___ des Zuges begann das Treffen später. (sich verspäten)",
 			"translation": "Because of the train's delay the meeting started later.",
 			"accepted": ["Verspätung"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nominalisation-verarbeitung",
@@ -20,7 +20,7 @@
 			"translation": "Care is needed when processing the data.",
 			"accepted": ["Verarbeitung"],
 			"distractors": ["verarbeiten", "verarbeitet", "verarbeitend"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nominalisation-waehrend",
@@ -29,7 +29,7 @@
 			"translation": "During the renovation of the house we lived with friends.",
 			"accepted": ["Renovierung"],
 			"distractors": ["renovieren", "renoviert", "renovierend"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nominalisation-einfuehrung",
@@ -37,7 +37,7 @@
 			"sentence": "Nach der ___ des Gesetzes stiegen die Preise. (einführen)",
 			"translation": "After the introduction of the law, prices rose.",
 			"accepted": ["Einführung"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nominalisation-verschlechterung",
@@ -45,7 +45,7 @@
 			"sentence": "Trotz der ___ des Wetters fuhren sie los. (verschlechtern)",
 			"translation": "Despite the worsening of the weather they set off.",
 			"accepted": ["Verschlechterung"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
