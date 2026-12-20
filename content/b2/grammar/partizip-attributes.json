@@ -42,8 +42,8 @@
 		{
 			"id": "partizip-attributes-preise",
 			"type": "choice",
-			"sentence": "Die ___ Preise machen vielen Sorgen.",
-			"translation": "The rising prices worry many people.",
+			"sentence": "Die seit Jahren ___ Preise machen vielen Sorgen. (steigen, Partizip I)",
+			"translation": "Prices that have been rising for years worry many people.",
 			"accepted": ["steigenden"],
 			"distractors": ["steigende", "steigender", "steigendes"],
 			"reviewed": false

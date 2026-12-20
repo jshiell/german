@@ -14,11 +14,11 @@
 			"reviewed": false
 		},
 		{
-			"id": "double-infinitive-warten",
+			"id": "double-infinitive-anrufen",
 			"type": "typed",
-			"sentence": "Wir haben lange ___. (warten, müssen)",
-			"translation": "We had to wait a long time.",
-			"accepted": ["warten müssen"],
+			"sentence": "Du hättest mich ___. (anrufen, sollen)",
+			"translation": "You should have called me.",
+			"accepted": ["anrufen sollen"],
 			"reviewed": false
 		},
 		{

@@ -33,11 +33,11 @@
 			"reviewed": false
 		},
 		{
-			"id": "modal-verbs-subjective-schwester",
+			"id": "modal-verbs-subjective-verkehr",
 			"type": "typed",
-			"sentence": "Seine Schwester ___ gestern in Berlin gewesen sein, aber ich habe sie nicht gesehen. (sollen, others say so)",
-			"translation": "His sister is said to have been in Berlin yesterday, but I did not see her.",
-			"accepted": ["soll"],
+			"sentence": "Bei diesem Verkehr ___ er erst gegen acht ankommen. (dürfen, probability)",
+			"translation": "With this traffic he will probably not arrive until about eight.",
+			"accepted": ["dürfte"],
 			"reviewed": false
 		},
 		{
