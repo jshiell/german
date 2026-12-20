@@ -3,7 +3,7 @@
 	"level": "B2",
 	"title": "Relative pronouns after a preposition",
 	"explanation": "After a preposition the relative pronoun takes the case that the preposition needs. Its gender and number come from the noun it refers to: Das ist die Stadt, in die wir ziehen (in + accusative).\n\nThe preposition stands directly before the pronoun. For a possessor use dessen or deren: Der Nachbar, dessen Hund bellt, ist verreist.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "relative-with-preposition-thema",
@@ -15,7 +15,7 @@
 				"word": "Thema",
 				"gender": "neuter"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "relative-with-preposition-frau",
@@ -27,7 +27,7 @@
 				"word": "Frau",
 				"gender": "feminine"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "relative-with-preposition-bruecke",
@@ -40,7 +40,7 @@
 				"word": "Brücke",
 				"gender": "feminine"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "relative-with-preposition-autor",
@@ -49,7 +49,7 @@
 			"translation": "The author whose novel I am reading is very famous.",
 			"accepted": ["dessen"],
 			"distractors": ["deren", "dem", "den"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "relative-with-preposition-park",
@@ -62,7 +62,7 @@
 				"word": "Park",
 				"gender": "masculine"
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
