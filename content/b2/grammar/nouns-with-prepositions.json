@@ -3,7 +3,7 @@
 	"level": "B2",
 	"title": "Nouns with fixed prepositions",
 	"explanation": "Many nouns need one fixed preposition: die Suche nach, der Zweifel an, die Lust auf. Learn the preposition with the noun: die Suche nach dem Schlüssel.\n\nThe noun does not always share the preposition of the related verb, and the verb may take none at all: die Kritik an, but etwas kritisieren.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "nouns-with-prepositions-spinnen",
@@ -11,7 +11,7 @@
 			"sentence": "Sie hat große Angst ___ Spinnen. (preposition)",
 			"translation": "She is very afraid of spiders.",
 			"accepted": ["vor"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nouns-with-prepositions-geschichte",
@@ -19,7 +19,7 @@
 			"sentence": "Sein Interesse ___ Geschichte ist groß. (preposition)",
 			"translation": "His interest in history is great.",
 			"accepted": ["an", "für"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nouns-with-prepositions-klasse",
@@ -28,7 +28,7 @@
 			"translation": "The teacher bears the responsibility for the class.",
 			"accepted": ["für"],
 			"distractors": ["von", "an", "zu"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nouns-with-prepositions-einigung",
@@ -37,7 +37,7 @@
 			"translation": "We have not given up hope of an agreement.",
 			"accepted": ["auf"],
 			"distractors": ["über", "an", "mit"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nouns-with-prepositions-verspaetung",
@@ -46,7 +46,7 @@
 			"translation": "His annoyance at the delay was great.",
 			"accepted": ["über"],
 			"distractors": ["an", "vor", "mit"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

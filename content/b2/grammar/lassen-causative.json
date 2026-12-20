@@ -3,7 +3,7 @@
 	"level": "B2",
 	"title": "Lassen: have something done",
 	"explanation": "Lassen + infinitive means to have something done or to allow it: Ich lasse mir die Haare schneiden. Er lässt den Hund draußen laufen. The person who does the work is often not named. If named, it is an accusative object (Ich lasse den Mechaniker kommen) or is added with von.\n\nWith sich it can also mean can be done: Das lässt sich ändern.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "lassen-causative-mutter",
@@ -11,7 +11,7 @@
 			"sentence": "Meine Mutter ___ ihr Auto jedes Jahr reparieren. (lassen, present)",
 			"translation": "My mother has her car repaired every year.",
 			"accepted": ["lässt"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "lassen-causative-arzt",
@@ -19,7 +19,7 @@
 			"sentence": "Gestern ___ er den Arzt kommen. (lassen, past)",
 			"translation": "Yesterday he sent for the doctor.",
 			"accepted": ["ließ"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "lassen-causative-dach",
@@ -28,7 +28,7 @@
 			"translation": "We are having the roof re-covered next week.",
 			"accepted": ["lassen"],
 			"distractors": ["lässt", "lasst", "lasse"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "lassen-causative-kinder",
@@ -37,7 +37,7 @@
 			"translation": "My parents never let me play outside for long.",
 			"accepted": ["lassen"],
 			"distractors": ["lässt", "lasst", "ließ"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "lassen-causative-handy",
@@ -46,7 +46,7 @@
 			"translation": "The phone is broken, so I have to have it repaired.",
 			"accepted": ["reparieren"],
 			"distractors": ["repariere", "reparierte", "zu reparieren"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
