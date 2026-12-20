@@ -3,7 +3,7 @@
 	"level": "B2",
 	"title": "Statal passive (Zustandspassiv)",
 	"explanation": "The Zustandspassiv is sein + Partizip II and describes a result: Die Tür ist geöffnet means the door is open now. The action passive uses werden: Die Tür wird geöffnet means someone is opening it.\n\nFor a past result use war: Die Tür war geöffnet. There is no worden in the Zustandspassiv.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "zustandspassiv-geschaeft",
@@ -12,7 +12,7 @@
 			"translation": "The shop is closed.",
 			"accepted": ["ist"],
 			"distractors": ["wird", "wurde", "werden"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zustandspassiv-strasse",
@@ -21,7 +21,7 @@
 			"translation": "The road is being closed off at the moment.",
 			"accepted": ["wird"],
 			"distractors": ["ist", "war", "worden"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zustandspassiv-tisch",
@@ -29,7 +29,7 @@
 			"sentence": "Der Tisch war schon ___, als wir kamen. (decken)",
 			"translation": "The table was already laid when we arrived.",
 			"accepted": ["gedeckt"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zustandspassiv-plaetze",
@@ -37,7 +37,7 @@
 			"sentence": "Alle Plätze im Zug sind leider ___. (besetzen)",
 			"translation": "Unfortunately all seats on the train are taken.",
 			"accepted": ["besetzt"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zustandspassiv-haus",
@@ -46,7 +46,7 @@
 			"translation": "The house was sold yesterday evening.",
 			"accepted": ["wurde"],
 			"distractors": ["war", "ist", "wird"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

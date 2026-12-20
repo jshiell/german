@@ -3,7 +3,7 @@
 	"level": "B2",
 	"title": "Passive in the Perfekt and Plusquamperfekt",
 	"explanation": "The passive Perfekt is sein + Partizip II + worden: Der Brief ist gestern geschrieben worden. The Plusquamperfekt uses war: Der Brief war schon geschrieben worden. Write worden, not geworden: geworden belongs to werden as a full verb.\n\nThe form wurde + Partizip II is the Präteritum: Das Foto wurde gestern gemacht.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "passive-perfekt-fenster",
@@ -12,7 +12,7 @@
 			"translation": "The window was repaired this morning.",
 			"accepted": ["worden"],
 			"distractors": ["geworden", "wurde", "werden"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "passive-perfekt-ergebnisse",
@@ -21,7 +21,7 @@
 			"translation": "The results were published last week.",
 			"accepted": ["sind"],
 			"distractors": ["wurden", "werden", "wird"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "passive-perfekt-vertrag",
@@ -29,7 +29,7 @@
 			"sentence": "Der Vertrag ist gestern unterschrieben ___. (werden)",
 			"translation": "The contract was signed yesterday.",
 			"accepted": ["worden"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "passive-perfekt-gebaeude",
@@ -37,7 +37,7 @@
 			"sentence": "Das Gebäude war schon vor dem Krieg ___ worden. (abreißen)",
 			"translation": "The building had already been demolished before the war.",
 			"accepted": ["abgerissen"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "passive-perfekt-essen",
@@ -46,7 +46,7 @@
 			"translation": "Before the guests arrived, the food had already been prepared.",
 			"accepted": ["war"],
 			"distractors": ["hatte", "wurde", "wird"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

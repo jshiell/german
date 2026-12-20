@@ -3,7 +3,7 @@
 	"level": "B2",
 	"title": "Ways to avoid the passive",
 	"explanation": "Three patterns replace werden + Partizip II. Sich lassen + infinitive means it can be done: Der Fehler lässt sich beheben. An adjective in -bar means it can be done: Die Schrift ist kaum lesbar. Sein + zu + infinitive means it can or must be done: Die Rechnung ist sofort zu bezahlen.\n\nAll three can express possibility. Only sein + zu can also express a duty.",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "passive-substitutes-frist",
@@ -12,7 +12,7 @@
 			"translation": "The application must be submitted by Friday.",
 			"accepted": ["einzureichen"],
 			"distractors": ["einreichen", "einzureichend", "einzureicht"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "passive-substitutes-fenster",
@@ -20,7 +20,7 @@
 			"sentence": "Das Fenster ___ sich nicht mehr öffnen. (lassen, present)",
 			"translation": "The window can no longer be opened.",
 			"accepted": ["lässt"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "passive-substitutes-pilze",
@@ -28,7 +28,7 @@
 			"sentence": "Die Pilze in diesem Wald sind ___. (essen, -bar)",
 			"translation": "The mushrooms in this forest are edible.",
 			"accepted": ["essbar"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "passive-substitutes-brunnen",
@@ -37,7 +37,7 @@
 			"translation": "The water from the well is no longer drinkable.",
 			"accepted": ["trinkbar"],
 			"distractors": ["trinkend", "trinklich", "trinken"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "passive-substitutes-problem",
@@ -46,7 +46,7 @@
 			"translation": "The problem can easily be solved.",
 			"accepted": ["lässt"],
 			"distractors": ["lassen", "lasst", "lass"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

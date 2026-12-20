@@ -3,7 +3,7 @@
 	"level": "B2",
 	"title": "Unreal past (Konjunktiv II of the past)",
 	"explanation": "Konjunktiv II of the past says what did not happen. Use hätte or wäre + Partizip II: Wenn ich Zeit gehabt hätte, wäre ich gekommen. Use wäre where the Perfekt uses ist (movement, change, sein, bleiben); otherwise use hätte.\n\nDo not use würde for the past. Wishes about the past use the same pattern: Hätte ich das nur geahnt!",
-	"reviewed": false,
+	"reviewed": true,
 	"items": [
 		{
 			"id": "konjunktiv2-past-aufstehen",
@@ -12,7 +12,7 @@
 			"translation": "If I had got up earlier yesterday, I would have caught the bus.",
 			"accepted": ["wäre"],
 			"distractors": ["hätte", "würde", "wurde"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "konjunktiv2-past-wissen",
@@ -20,7 +20,7 @@
 			"sentence": "Hätte ich das gestern nur ___! (wissen)",
 			"translation": "If only I had known that yesterday!",
 			"accepted": ["gewusst"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "konjunktiv2-past-bestehen",
@@ -28,7 +28,7 @@
 			"sentence": "Ohne deine Hilfe hätte ich die Prüfung letztes Jahr nicht ___. (bestehen)",
 			"translation": "Without your help I would not have passed the exam last year.",
 			"accepted": ["bestanden"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "konjunktiv2-past-krank",
@@ -37,7 +37,7 @@
 			"translation": "If he had not been ill last week, he would have come along.",
 			"accepted": ["wäre"],
 			"distractors": ["hätte", "würde", "wurde"],
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "konjunktiv2-past-arbeiten",
@@ -46,7 +46,7 @@
 			"translation": "Back then I would rather have worked abroad for a year.",
 			"accepted": ["hätte"],
 			"distractors": ["wäre", "würde", "wurde"],
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
