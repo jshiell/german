@@ -147,6 +147,17 @@
 			"gloss": "down / below",
 			"example": { "de": "Unten wartet ein Taxi.", "en": "A taxi is waiting downstairs." },
 			"reviewed": true
+		},
+		{
+			"id": "man",
+			"lemma": "man",
+			"pos": "other",
+			"gloss": "one / you (in general)",
+			"example": {
+				"de": "Hier darf man nicht rauchen.",
+				"en": "You are not allowed to smoke here."
+			},
+			"reviewed": true
 		}
 	]
 }

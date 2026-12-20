@@ -69,6 +69,46 @@
 			"alternatives": ["gerne"],
 			"example": { "de": "Ich lese gern.", "en": "I like reading." },
 			"reviewed": true
+		},
+		{
+			"id": "name",
+			"lemma": "Name",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Namen",
+			"gloss": "name",
+			"example": { "de": "Mein Name ist Anna.", "en": "My name is Anna." },
+			"reviewed": true
+		},
+		{
+			"id": "telefon",
+			"lemma": "Telefon",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Telefone",
+			"gloss": "telephone / phone",
+			"example": { "de": "Das Telefon liegt auf dem Tisch.", "en": "The phone is on the table." },
+			"reviewed": true
+		},
+		{
+			"id": "telefonnummer",
+			"lemma": "Telefonnummer",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Telefonnummern",
+			"gloss": "phone number",
+			"example": { "de": "Wie ist deine Telefonnummer?", "en": "What is your phone number?" },
+			"reviewed": true
+		},
+		{
+			"id": "nummer",
+			"lemma": "Nummer",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Nummern",
+			"gloss": "number (house, room)",
+			"example": { "de": "Mein Zimmer hat die Nummer fünf.", "en": "My room is number five." },
+			"reviewed": true
 		}
 	]
 }

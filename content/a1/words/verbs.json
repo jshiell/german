@@ -161,6 +161,23 @@
 			"gloss": "to like",
 			"example": { "de": "Ich mag Kaffee.", "en": "I like coffee." },
 			"reviewed": true
+		},
+		{
+			"id": "leben",
+			"lemma": "leben",
+			"pos": "verb",
+			"gloss": "to live (be alive)",
+			"example": { "de": "Meine Großeltern leben noch.", "en": "My grandparents are still alive." },
+			"reviewed": true
+		},
+		{
+			"id": "oeffnen",
+			"lemma": "öffnen",
+			"pos": "verb",
+			"gloss": "to open",
+			"alternatives": ["aufmachen"],
+			"example": { "de": "Der Laden öffnet um neun Uhr.", "en": "The shop opens at nine o'clock." },
+			"reviewed": true
 		}
 	]
 }

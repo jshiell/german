@@ -139,6 +139,27 @@
 			"gloss": "rice",
 			"example": { "de": "Ich esse gern Reis.", "en": "I like eating rice." },
 			"reviewed": true
+		},
+		{
+			"id": "mittagessen",
+			"lemma": "Mittagessen",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "lunch",
+			"example": { "de": "Das Mittagessen ist um zwölf Uhr.", "en": "Lunch is at twelve o'clock." },
+			"reviewed": true
+		},
+		{
+			"id": "abendessen",
+			"lemma": "Abendessen",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "dinner / evening meal",
+			"example": {
+				"de": "Wir kochen das Abendessen zusammen.",
+				"en": "We are cooking dinner together."
+			},
+			"reviewed": true
 		}
 	]
 }
