@@ -1,0 +1,54 @@
+{
+	"id": "accusative-prepositions",
+	"level": "A2",
+	"title": "Accusative prepositions",
+	"explanation": "Für, ohne, gegen, durch and um always take the accusative: für den Mann, ohne die Frau, gegen das Auto. Only the masculine changes (der → den, ein → einen).\n\nWith a pronoun: für mich, ohne ihn.",
+	"reviewed": true,
+	"items": [
+		{
+			"id": "accusative-prepositions-vater",
+			"type": "typed",
+			"sentence": "Das Geschenk ist für ___ Vater. (mein)",
+			"translation": "The present is for my father.",
+			"accepted": ["meinen"],
+			"noun": { "word": "Vater", "gender": "masculine" },
+			"reviewed": true
+		},
+		{
+			"id": "accusative-prepositions-park",
+			"type": "choice",
+			"sentence": "Wir gehen durch ___ Park. (the)",
+			"translation": "We are walking through the park.",
+			"accepted": ["den"],
+			"distractors": ["der", "dem", "das"],
+			"noun": { "word": "Park", "gender": "masculine" },
+			"reviewed": true
+		},
+		{
+			"id": "accusative-prepositions-baum",
+			"type": "typed",
+			"sentence": "Er fährt gegen ___ Baum. (ein)",
+			"translation": "He drives into a tree.",
+			"accepted": ["einen"],
+			"noun": { "word": "Baum", "gender": "masculine" },
+			"reviewed": true
+		},
+		{
+			"id": "accusative-prepositions-ohne",
+			"type": "typed",
+			"sentence": "Ich komme nicht ___ dich. (without)",
+			"translation": "I am not coming without you.",
+			"accepted": ["ohne"],
+			"reviewed": true
+		},
+		{
+			"id": "accusative-prepositions-um",
+			"type": "choice",
+			"sentence": "Wir sitzen ___ den Tisch.",
+			"translation": "We sit around the table.",
+			"accepted": ["um"],
+			"distractors": ["mit", "bei", "aus"],
+			"reviewed": true
+		}
+	]
+}

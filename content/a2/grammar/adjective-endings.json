@@ -2,7 +2,7 @@
 	"id": "adjective-endings",
 	"level": "A2",
 	"title": "Adjective endings",
-	"explanation": "An adjective before a noun takes an ending. After ein-: masculine nominative -er (ein kleiner Hund), feminine -e (eine kleine Katze), neuter -es (ein neues Haus); masculine accusative -en (einen kleinen Hund).\n\nAfter der, die, das: -e in the nominative singular (der alte Mann, die kleine Katze) and -en in the masculine accusative (den blauen Mantel). In the dative and in the plural the ending is -en: mit dem alten Mann, die kleinen Hunde. Other cases are not covered here.",
+	"explanation": "An adjective before a noun takes an ending. After ein-: masculine nominative -er (ein kleiner Hund), feminine -e (eine kleine Katze), neuter -es (ein neues Haus); masculine accusative -en (einen kleinen Hund).\n\nAfter der, die, das: -e in the nominative singular (der alte Mann, die kleine Katze) and also in the feminine and neuter accusative (die kleine Katze, das neue Haus). The masculine accusative takes -en (den blauen Mantel).\n\nIn the dative and in the plural the ending is -en: mit dem alten Mann, die kleinen Hunde.",
 	"reviewed": true,
 	"items": [
 		{
@@ -61,6 +61,14 @@
 			"sentence": "Die ___ Kinder spielen im Garten. (klein)",
 			"translation": "The small children are playing in the garden.",
 			"accepted": ["kleinen"],
+			"reviewed": true
+		},
+		{
+			"id": "adjective-endings-das",
+			"type": "typed",
+			"sentence": "Wir kaufen das ___ Haus. (alt)",
+			"translation": "We are buying the old house.",
+			"accepted": ["alte"],
 			"reviewed": true
 		}
 	]

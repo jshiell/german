@@ -1,0 +1,56 @@
+{
+	"id": "dieser-welcher-jeder",
+	"level": "A2",
+	"title": "dieser, welcher, jeder",
+	"explanation": "Dieser (this), welcher (which) and jeder (every) take the same endings as der/die/das: dieser Rock, diese Jacke, dieses Hemd; accusative diesen Rock. Dative: diesem Mann, dieser Frau, diesem Kind, diesen Leuten.\n\nJeder is singular: jeder Tag, jede Woche, jedes Jahr. For the plural use alle.",
+	"reviewed": true,
+	"items": [
+		{
+			"id": "dieser-welcher-jeder-dieser",
+			"type": "typed",
+			"sentence": "___ Rock ist zu kurz. (this)",
+			"translation": "This skirt is too short.",
+			"accepted": ["Dieser"],
+			"noun": { "word": "Rock", "gender": "masculine" },
+			"reviewed": true
+		},
+		{
+			"id": "dieser-welcher-jeder-welchen",
+			"type": "choice",
+			"sentence": "___ Bus nimmst du?",
+			"translation": "Which bus do you take?",
+			"accepted": ["Welchen"],
+			"distractors": ["Welcher", "Welches", "Welchem"],
+			"noun": { "word": "Bus", "gender": "masculine" },
+			"reviewed": true
+		},
+		{
+			"id": "dieser-welcher-jeder-jeden",
+			"type": "typed",
+			"sentence": "Ich lerne ___ Tag Deutsch. (every)",
+			"translation": "I learn German every day.",
+			"accepted": ["jeden"],
+			"noun": { "word": "Tag", "gender": "masculine" },
+			"reviewed": true
+		},
+		{
+			"id": "dieser-welcher-jeder-jedes",
+			"type": "choice",
+			"sentence": "___ Kind bekommt ein Eis.",
+			"translation": "Every child gets an ice cream.",
+			"accepted": ["Jedes"],
+			"distractors": ["Jeder", "Jede", "Jeden"],
+			"noun": { "word": "Kind", "gender": "neuter" },
+			"reviewed": true
+		},
+		{
+			"id": "dieser-welcher-jeder-stadt",
+			"type": "typed",
+			"sentence": "In ___ Stadt wohne ich seit einem Jahr. (this)",
+			"translation": "I have lived in this city for a year.",
+			"accepted": ["dieser"],
+			"noun": { "word": "Stadt", "gender": "feminine" },
+			"reviewed": true
+		}
+	]
+}
