@@ -3,18 +3,6 @@
 	"topic": "leisure",
 	"words": [
 		{
-			"id": "freizeit",
-			"lemma": "Freizeit",
-			"pos": "noun",
-			"article": "die",
-			"gloss": "free time",
-			"example": {
-				"de": "In meiner Freizeit lese ich viel.",
-				"en": "In my free time I read a lot."
-			},
-			"reviewed": true
-		},
-		{
 			"id": "veranstaltung",
 			"lemma": "Veranstaltung",
 			"pos": "noun",

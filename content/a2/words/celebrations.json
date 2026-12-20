@@ -3,19 +3,6 @@
 	"topic": "celebrations",
 	"words": [
 		{
-			"id": "geburtstag",
-			"lemma": "Geburtstag",
-			"pos": "noun",
-			"article": "der",
-			"plural": "Geburtstage",
-			"gloss": "birthday",
-			"example": {
-				"de": "Ich habe ihm zum Geburtstag ein Buch geschenkt.",
-				"en": "I gave him a book for his birthday."
-			},
-			"reviewed": true
-		},
-		{
 			"id": "fest",
 			"lemma": "Fest",
 			"pos": "noun",

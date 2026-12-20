@@ -46,33 +46,6 @@
 			"reviewed": true
 		},
 		{
-			"id": "zeit",
-			"lemma": "Zeit",
-			"pos": "noun",
-			"article": "die",
-			"gloss": "time",
-			"example": { "de": "Hast du morgen Zeit?", "en": "Do you have time tomorrow?" },
-			"reviewed": true
-		},
-		{
-			"id": "hunger",
-			"lemma": "Hunger",
-			"pos": "noun",
-			"article": "der",
-			"gloss": "hunger",
-			"example": { "de": "Ich habe großen Hunger.", "en": "I am very hungry." },
-			"reviewed": true
-		},
-		{
-			"id": "durst",
-			"lemma": "Durst",
-			"pos": "noun",
-			"article": "der",
-			"gloss": "thirst",
-			"example": { "de": "Hast du Durst?", "en": "Are you thirsty?" },
-			"reviewed": true
-		},
-		{
 			"id": "hilfe",
 			"lemma": "Hilfe",
 			"pos": "noun",
@@ -148,6 +121,18 @@
 			"plural": "Daten",
 			"gloss": "date (calendar)",
 			"example": { "de": "Welches Datum haben wir heute?", "en": "What is the date today?" },
+			"reviewed": true
+		},
+		{
+			"id": "freizeit",
+			"lemma": "Freizeit",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "free time",
+			"example": {
+				"de": "In meiner Freizeit lese ich viel.",
+				"en": "In my free time I read a lot."
+			},
 			"reviewed": true
 		}
 	]

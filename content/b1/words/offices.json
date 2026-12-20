@@ -130,6 +130,17 @@
 				"en": "The thief ran away with the phone."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "verlaengern",
+			"lemma": "verlängern",
+			"pos": "verb",
+			"gloss": "to extend",
+			"example": {
+				"de": "Können Sie den Mietvertrag um ein weiteres Jahr verlängern?",
+				"en": "Can you extend the rental agreement by another year?"
+			},
+			"reviewed": true
 		}
 	]
 }

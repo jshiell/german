@@ -33,18 +33,6 @@
 			"reviewed": true
 		},
 		{
-			"id": "fruehstueck",
-			"lemma": "Frühstück",
-			"pos": "noun",
-			"article": "das",
-			"gloss": "breakfast",
-			"example": {
-				"de": "Das Frühstück ist um sieben Uhr.",
-				"en": "Breakfast is at seven o'clock."
-			},
-			"reviewed": true
-		},
-		{
 			"id": "reservierung",
 			"lemma": "Reservierung",
 			"pos": "noun",

@@ -3,17 +3,6 @@
 	"topic": "qualities",
 	"words": [
 		{
-			"id": "einfach",
-			"lemma": "einfach",
-			"pos": "adjective",
-			"gloss": "simple / plain",
-			"example": {
-				"de": "Das Rezept ist ganz einfach.",
-				"en": "The recipe is really simple."
-			},
-			"reviewed": true
-		},
-		{
 			"id": "zuverlaessig",
 			"lemma": "zuverlässig",
 			"pos": "adjective",

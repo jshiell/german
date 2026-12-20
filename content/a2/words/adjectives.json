@@ -109,6 +109,30 @@
 				"en": "The road is dangerous at night."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "einfach",
+			"lemma": "einfach",
+			"pos": "adjective",
+			"gloss": "simple / plain",
+			"example": { "de": "Das Rezept ist ganz einfach.", "en": "The recipe is really simple." },
+			"reviewed": true
+		},
+		{
+			"id": "frisch",
+			"lemma": "frisch",
+			"pos": "adjective",
+			"gloss": "fresh",
+			"example": { "de": "Das Brot ist ganz frisch.", "en": "The bread is really fresh." },
+			"reviewed": true
+		},
+		{
+			"id": "trocken",
+			"lemma": "trocken",
+			"pos": "adjective",
+			"gloss": "dry",
+			"example": { "de": "Die Wäsche ist schon trocken.", "en": "The washing is already dry." },
+			"reviewed": true
 		}
 	]
 }

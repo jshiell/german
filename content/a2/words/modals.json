@@ -11,17 +11,6 @@
 			"reviewed": true
 		},
 		{
-			"id": "koennen",
-			"lemma": "können",
-			"pos": "verb",
-			"gloss": "can / to be able to",
-			"example": {
-				"de": "Ich kann heute leider nicht kommen.",
-				"en": "Unfortunately I cannot come today."
-			},
-			"reviewed": true
-		},
-		{
 			"id": "wollen",
 			"lemma": "wollen",
 			"pos": "verb",
@@ -49,17 +38,6 @@
 			"pos": "verb",
 			"gloss": "to become / will",
 			"example": { "de": "Im Winter wird es früh dunkel.", "en": "In winter it gets dark early." },
-			"reviewed": true
-		},
-		{
-			"id": "moechten",
-			"lemma": "möchten",
-			"pos": "verb",
-			"gloss": "would like (to)",
-			"example": {
-				"de": "Ich möchte einen Kaffee, bitte.",
-				"en": "I would like a coffee, please."
-			},
 			"reviewed": true
 		}
 	]

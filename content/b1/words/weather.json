@@ -3,19 +3,6 @@
 	"topic": "weather",
 	"words": [
 		{
-			"id": "temperatur",
-			"lemma": "Temperatur",
-			"pos": "noun",
-			"article": "die",
-			"plural": "Temperaturen",
-			"gloss": "temperature",
-			"example": {
-				"de": "Die Temperatur fällt unter null Grad.",
-				"en": "The temperature falls below zero degrees."
-			},
-			"reviewed": true
-		},
-		{
 			"id": "hitze",
 			"lemma": "Hitze",
 			"pos": "noun",

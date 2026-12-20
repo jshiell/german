@@ -3,30 +3,6 @@
 	"topic": "two-way",
 	"words": [
 		{
-			"id": "in",
-			"lemma": "in",
-			"pos": "other",
-			"gloss": "in / into (+ acc. or dat.)",
-			"example": { "de": "Ich gehe in die Stadt.", "en": "I am going into town." },
-			"reviewed": true
-		},
-		{
-			"id": "an",
-			"lemma": "an",
-			"pos": "other",
-			"gloss": "at / on (vertical) (+ acc. or dat.)",
-			"example": { "de": "Das Bild hängt an der Wand.", "en": "The picture hangs on the wall." },
-			"reviewed": true
-		},
-		{
-			"id": "auf",
-			"lemma": "auf",
-			"pos": "other",
-			"gloss": "on (top of) (+ acc. or dat.)",
-			"example": { "de": "Das Buch liegt auf dem Tisch.", "en": "The book is lying on the table." },
-			"reviewed": true
-		},
-		{
 			"id": "vor",
 			"lemma": "vor",
 			"pos": "other",

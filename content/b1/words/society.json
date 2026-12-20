@@ -143,6 +143,45 @@
 				"en": "Parents bear the responsibility for their children."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "kultur",
+			"lemma": "Kultur",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Kulturen",
+			"gloss": "culture",
+			"example": {
+				"de": "In einer fremden Kultur fallen einem zuerst die alltäglichen Gesten und Gewohnheiten auf.",
+				"en": "In an unfamiliar culture, you first notice the everyday gestures and habits."
+			},
+			"reviewed": true
+		},
+		{
+			"id": "religion",
+			"lemma": "Religion",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Religionen",
+			"gloss": "religion",
+			"example": {
+				"de": "Religion spielt im Alltag vieler Familien weiterhin eine wichtige Rolle.",
+				"en": "Religion continues to play an important role in the everyday life of many families."
+			},
+			"reviewed": true
+		},
+		{
+			"id": "koenig",
+			"lemma": "König",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Könige",
+			"gloss": "king",
+			"example": {
+				"de": "Der König ließ im 18. Jahrhundert ein prächtiges Schloss am Fluss bauen.",
+				"en": "In the 18th century the king had a magnificent palace built by the river."
+			},
+			"reviewed": true
 		}
 	]
 }

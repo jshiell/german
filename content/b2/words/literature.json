@@ -56,19 +56,6 @@
 			"reviewed": true
 		},
 		{
-			"id": "maerchen",
-			"lemma": "Märchen",
-			"pos": "noun",
-			"article": "das",
-			"plural": "Märchen",
-			"gloss": "fairy tale",
-			"example": {
-				"de": "Meine Großmutter erzählte uns abends oft ein Märchen vor dem Einschlafen.",
-				"en": "My grandmother often told us a fairy tale in the evening before we fell asleep."
-			},
-			"reviewed": true
-		},
-		{
 			"id": "zitat",
 			"lemma": "Zitat",
 			"pos": "noun",
@@ -102,17 +89,6 @@
 			"example": {
 				"de": "Die Autorin verfasste ihren ersten Roman innerhalb von nur sechs Monaten.",
 				"en": "The author wrote her first novel in only six months."
-			},
-			"reviewed": true
-		},
-		{
-			"id": "uebersetzen",
-			"lemma": "übersetzen",
-			"pos": "verb",
-			"gloss": "to translate",
-			"example": {
-				"de": "Kannst du mir helfen, diesen schwierigen Brief ins Englische zu übersetzen?",
-				"en": "Can you help me translate this difficult letter into English?"
 			},
 			"reviewed": true
 		},

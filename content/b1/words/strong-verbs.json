@@ -3,18 +3,6 @@
 	"topic": "strong-verbs",
 	"words": [
 		{
-			"id": "beginnen",
-			"lemma": "beginnen",
-			"pos": "verb",
-			"gloss": "to begin / to start",
-			"alternatives": ["anfangen"],
-			"example": {
-				"de": "Der Unterricht begann um acht Uhr.",
-				"en": "The lesson began at eight o'clock."
-			},
-			"reviewed": true
-		},
-		{
 			"id": "beschreiben",
 			"lemma": "beschreiben",
 			"pos": "verb",
@@ -66,18 +54,6 @@
 			"example": {
 				"de": "Er zog an der Tür, aber sie ging nicht auf.",
 				"en": "He pulled at the door, but it did not open."
-			},
-			"reviewed": true
-		},
-		{
-			"id": "schliessen",
-			"lemma": "schließen",
-			"pos": "verb",
-			"gloss": "to close / to shut",
-			"alternatives": ["zumachen"],
-			"example": {
-				"de": "Das Geschäft schloss um sechs Uhr.",
-				"en": "The shop closed at six o'clock."
 			},
 			"reviewed": true
 		},

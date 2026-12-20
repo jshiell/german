@@ -82,6 +82,15 @@
 			"gloss": "early",
 			"example": { "de": "Ich stehe früh auf.", "en": "I get up early." },
 			"reviewed": true
+		},
+		{
+			"id": "zeit",
+			"lemma": "Zeit",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "time",
+			"example": { "de": "Hast du morgen Zeit?", "en": "Do you have time tomorrow?" },
+			"reviewed": true
 		}
 	]
 }

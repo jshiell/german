@@ -105,6 +105,19 @@
 			"gloss": "meadow",
 			"example": { "de": "Die Kuh steht auf der Wiese.", "en": "The cow stands in the meadow." },
 			"reviewed": true
+		},
+		{
+			"id": "temperatur",
+			"lemma": "Temperatur",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Temperaturen",
+			"gloss": "temperature",
+			"example": {
+				"de": "Die Temperatur fällt unter null Grad.",
+				"en": "The temperature falls below zero degrees."
+			},
+			"reviewed": true
 		}
 	]
 }

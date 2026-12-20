@@ -160,6 +160,49 @@
 				"en": "We are cooking dinner together."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "hunger",
+			"lemma": "Hunger",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "hunger",
+			"example": { "de": "Ich habe großen Hunger.", "en": "I am very hungry." },
+			"reviewed": true
+		},
+		{
+			"id": "durst",
+			"lemma": "Durst",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "thirst",
+			"example": { "de": "Hast du Durst?", "en": "Are you thirsty?" },
+			"reviewed": true
+		},
+		{
+			"id": "fruehstueck",
+			"lemma": "Frühstück",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "breakfast",
+			"example": {
+				"de": "Das Frühstück ist um sieben Uhr.",
+				"en": "Breakfast is at seven o'clock."
+			},
+			"reviewed": true
+		},
+		{
+			"id": "broetchen",
+			"lemma": "Brötchen",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Brötchen",
+			"gloss": "bread roll",
+			"example": {
+				"de": "Zum Frühstück esse ich zwei Brötchen.",
+				"en": "For breakfast I eat two bread rolls."
+			},
+			"reviewed": true
 		}
 	]
 }

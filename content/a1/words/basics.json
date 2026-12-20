@@ -109,6 +109,48 @@
 			"gloss": "number (house, room)",
 			"example": { "de": "Mein Zimmer hat die Nummer fünf.", "en": "My room is number five." },
 			"reviewed": true
+		},
+		{
+			"id": "hier",
+			"lemma": "hier",
+			"pos": "adverb",
+			"gloss": "here",
+			"example": { "de": "Ist hier noch ein Platz frei?", "en": "Is there a seat free here?" },
+			"reviewed": true
+		},
+		{
+			"id": "adresse",
+			"lemma": "Adresse",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Adressen",
+			"gloss": "address",
+			"example": { "de": "Wie ist deine Adresse?", "en": "What is your address?" },
+			"reviewed": true
+		},
+		{
+			"id": "in",
+			"lemma": "in",
+			"pos": "other",
+			"gloss": "in / into (+ acc. or dat.)",
+			"example": { "de": "Ich gehe in die Stadt.", "en": "I am going into town." },
+			"reviewed": true
+		},
+		{
+			"id": "an",
+			"lemma": "an",
+			"pos": "other",
+			"gloss": "at / on (vertical) (+ acc. or dat.)",
+			"example": { "de": "Das Bild hängt an der Wand.", "en": "The picture hangs on the wall." },
+			"reviewed": true
+		},
+		{
+			"id": "auf",
+			"lemma": "auf",
+			"pos": "other",
+			"gloss": "on (top of) (+ acc. or dat.)",
+			"example": { "de": "Das Buch liegt auf dem Tisch.", "en": "The book is lying on the table." },
+			"reviewed": true
 		}
 	]
 }

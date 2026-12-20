@@ -148,6 +148,32 @@
 				"en": "This part of town is popular with students."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "baustelle",
+			"lemma": "Baustelle",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Baustellen",
+			"gloss": "building site / roadworks",
+			"example": {
+				"de": "Wegen der Baustelle auf der Hauptstraße müssen Autofahrer einen Umweg nehmen.",
+				"en": "Because of the roadworks on the main road, drivers have to take a detour."
+			},
+			"reviewed": true
+		},
+		{
+			"id": "tunnel",
+			"lemma": "Tunnel",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Tunnel",
+			"gloss": "tunnel",
+			"example": {
+				"de": "Der neue Tunnel verkürzt die Fahrt durch die Alpen um fast eine Stunde.",
+				"en": "The new tunnel shortens the journey through the Alps by almost an hour."
+			},
+			"reviewed": true
 		}
 	]
 }

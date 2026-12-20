@@ -42,19 +42,6 @@
 			"reviewed": true
 		},
 		{
-			"id": "kultur",
-			"lemma": "Kultur",
-			"pos": "noun",
-			"article": "die",
-			"plural": "Kulturen",
-			"gloss": "culture",
-			"example": {
-				"de": "In einer fremden Kultur fallen einem zuerst die alltäglichen Gesten und Gewohnheiten auf.",
-				"en": "In an unfamiliar culture, you first notice the everyday gestures and habits."
-			},
-			"reviewed": true
-		},
-		{
 			"id": "auffuehren",
 			"lemma": "aufführen",
 			"pos": "verb",

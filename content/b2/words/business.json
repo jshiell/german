@@ -55,19 +55,6 @@
 			"reviewed": true
 		},
 		{
-			"id": "angebot",
-			"lemma": "Angebot",
-			"pos": "noun",
-			"article": "das",
-			"plural": "Angebote",
-			"gloss": "offer",
-			"example": {
-				"de": "Das Angebot des Händlers war günstiger als alle anderen.",
-				"en": "The dealer's offer was cheaper than all the others."
-			},
-			"reviewed": true
-		},
-		{
 			"id": "produktion",
 			"lemma": "Produktion",
 			"pos": "noun",

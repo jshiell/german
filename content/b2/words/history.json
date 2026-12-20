@@ -29,19 +29,6 @@
 			"reviewed": true
 		},
 		{
-			"id": "koenig",
-			"lemma": "König",
-			"pos": "noun",
-			"article": "der",
-			"plural": "Könige",
-			"gloss": "king",
-			"example": {
-				"de": "Der König ließ im 18. Jahrhundert ein prächtiges Schloss am Fluss bauen.",
-				"en": "In the 18th century the king had a magnificent palace built by the river."
-			},
-			"reviewed": true
-		},
-		{
 			"id": "epoche",
 			"lemma": "Epoche",
 			"pos": "noun",

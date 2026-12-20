@@ -80,28 +80,6 @@
 			"reviewed": true
 		},
 		{
-			"id": "trocken",
-			"lemma": "trocken",
-			"pos": "adjective",
-			"gloss": "dry",
-			"example": {
-				"de": "Die Wäsche ist schon trocken.",
-				"en": "The washing is already dry."
-			},
-			"reviewed": true
-		},
-		{
-			"id": "frisch",
-			"lemma": "frisch",
-			"pos": "adjective",
-			"gloss": "fresh",
-			"example": {
-				"de": "Das Brot ist ganz frisch.",
-				"en": "The bread is really fresh."
-			},
-			"reviewed": true
-		},
-		{
 			"id": "rund",
 			"lemma": "rund",
 			"pos": "adjective",

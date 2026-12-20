@@ -91,17 +91,6 @@
 			"reviewed": true
 		},
 		{
-			"id": "erledigen",
-			"lemma": "erledigen",
-			"pos": "verb",
-			"gloss": "to deal with",
-			"example": {
-				"de": "Ich muss heute noch einige wichtige Behördengänge erledigen.",
-				"en": "I still have to sort out some important paperwork at the council offices today."
-			},
-			"reviewed": true
-		},
-		{
 			"id": "einreichen",
 			"lemma": "einreichen",
 			"pos": "verb",
@@ -109,17 +98,6 @@
 			"example": {
 				"de": "Bis Freitag müssen die Unterlagen beim Amt eingereicht werden.",
 				"en": "The documents must be submitted to the office by Friday."
-			},
-			"reviewed": true
-		},
-		{
-			"id": "verlaengern",
-			"lemma": "verlängern",
-			"pos": "verb",
-			"gloss": "to extend",
-			"example": {
-				"de": "Können Sie den Mietvertrag um ein weiteres Jahr verlängern?",
-				"en": "Can you extend the rental agreement by another year?"
 			},
 			"reviewed": true
 		}

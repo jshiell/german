@@ -147,6 +147,19 @@
 				"en": "The singer has a great voice."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "maerchen",
+			"lemma": "Märchen",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Märchen",
+			"gloss": "fairy tale",
+			"example": {
+				"de": "Meine Großmutter erzählte uns abends oft ein Märchen vor dem Einschlafen.",
+				"en": "My grandmother often told us a fairy tale in the evening before we fell asleep."
+			},
+			"reviewed": true
 		}
 	]
 }

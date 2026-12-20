@@ -29,20 +29,6 @@
 			"reviewed": true
 		},
 		{
-			"id": "student",
-			"lemma": "Student",
-			"pos": "noun",
-			"article": "der",
-			"plural": "Studenten",
-			"gloss": "student (university)",
-			"alternatives": ["die Studentin"],
-			"example": {
-				"de": "Der Student schreibt eine Hausarbeit.",
-				"en": "The student is writing an essay."
-			},
-			"reviewed": true
-		},
-		{
 			"id": "abschluss",
 			"lemma": "Abschluss",
 			"pos": "noun",
@@ -144,6 +130,17 @@
 			"example": {
 				"de": "Morgen halte ich ein Referat über Berlin.",
 				"en": "Tomorrow I am giving a presentation about Berlin."
+			},
+			"reviewed": true
+		},
+		{
+			"id": "uebersetzen",
+			"lemma": "übersetzen",
+			"pos": "verb",
+			"gloss": "to translate",
+			"example": {
+				"de": "Kannst du mir helfen, diesen schwierigen Brief ins Englische zu übersetzen?",
+				"en": "Can you help me translate this difficult letter into English?"
 			},
 			"reviewed": true
 		}

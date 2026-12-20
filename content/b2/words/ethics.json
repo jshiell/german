@@ -51,19 +51,6 @@
 			"reviewed": true
 		},
 		{
-			"id": "religion",
-			"lemma": "Religion",
-			"pos": "noun",
-			"article": "die",
-			"plural": "Religionen",
-			"gloss": "religion",
-			"example": {
-				"de": "Religion spielt im Alltag vieler Familien weiterhin eine wichtige Rolle.",
-				"en": "Religion continues to play an important role in the everyday life of many families."
-			},
-			"reviewed": true
-		},
-		{
 			"id": "toleranz",
 			"lemma": "Toleranz",
 			"pos": "noun",

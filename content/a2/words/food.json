@@ -3,19 +3,6 @@
 	"topic": "food",
 	"words": [
 		{
-			"id": "broetchen",
-			"lemma": "Brötchen",
-			"pos": "noun",
-			"article": "das",
-			"plural": "Brötchen",
-			"gloss": "bread roll",
-			"example": {
-				"de": "Zum Frühstück esse ich zwei Brötchen.",
-				"en": "For breakfast I eat two bread rolls."
-			},
-			"reviewed": true
-		},
-		{
 			"id": "butter",
 			"lemma": "Butter",
 			"pos": "noun",
@@ -79,6 +66,32 @@
 			"article": "das",
 			"gloss": "salt",
 			"example": { "de": "Die Suppe braucht noch Salz.", "en": "The soup still needs salt." },
+			"reviewed": true
+		},
+		{
+			"id": "nudel",
+			"lemma": "Nudel",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Nudeln",
+			"gloss": "noodle / pasta",
+			"example": {
+				"de": "Ich koche gern Nudeln mit Tomatensoße.",
+				"en": "I like cooking pasta with tomato sauce."
+			},
+			"reviewed": true
+		},
+		{
+			"id": "zwiebel",
+			"lemma": "Zwiebel",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Zwiebeln",
+			"gloss": "onion",
+			"example": {
+				"de": "Schneide bitte die Zwiebel klein.",
+				"en": "Please chop the onion finely."
+			},
 			"reviewed": true
 		}
 	]

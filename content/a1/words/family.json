@@ -143,6 +143,39 @@
 			"gloss": "parents",
 			"example": { "de": "Meine Eltern wohnen in Wien.", "en": "My parents live in Vienna." },
 			"reviewed": true
+		},
+		{
+			"id": "junge",
+			"lemma": "Junge",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Jungen",
+			"gloss": "boy",
+			"example": {
+				"de": "Ich kenne den Jungen aus der Schule.",
+				"en": "I know the boy from school."
+			},
+			"reviewed": true
+		},
+		{
+			"id": "maedchen",
+			"lemma": "Mädchen",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Mädchen",
+			"gloss": "girl",
+			"example": { "de": "Das Mädchen liest ein Buch.", "en": "The girl is reading a book." },
+			"reviewed": true
+		},
+		{
+			"id": "freundin",
+			"lemma": "Freundin",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Freundinnen",
+			"gloss": "friend (female)",
+			"example": { "de": "Meine Freundin wohnt in Wien.", "en": "My friend lives in Vienna." },
+			"reviewed": true
 		}
 	]
 }

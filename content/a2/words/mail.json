@@ -45,16 +45,6 @@
 			"reviewed": true
 		},
 		{
-			"id": "adresse",
-			"lemma": "Adresse",
-			"pos": "noun",
-			"article": "die",
-			"plural": "Adressen",
-			"gloss": "address",
-			"example": { "de": "Wie ist deine Adresse?", "en": "What is your address?" },
-			"reviewed": true
-		},
-		{
 			"id": "e-mail",
 			"lemma": "E-Mail",
 			"pos": "noun",

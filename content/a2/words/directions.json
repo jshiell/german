@@ -3,25 +3,6 @@
 	"topic": "directions",
 	"words": [
 		{
-			"id": "links",
-			"lemma": "links",
-			"pos": "other",
-			"gloss": "left",
-			"example": {
-				"de": "Wenn du links gehst, siehst du das Hotel.",
-				"en": "If you go left, you will see the hotel."
-			},
-			"reviewed": true
-		},
-		{
-			"id": "rechts",
-			"lemma": "rechts",
-			"pos": "other",
-			"gloss": "right",
-			"example": { "de": "Gehen Sie nach rechts.", "en": "Turn right." },
-			"reviewed": true
-		},
-		{
 			"id": "geradeaus",
 			"lemma": "geradeaus",
 			"pos": "other",

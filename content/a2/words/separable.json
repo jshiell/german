@@ -3,14 +3,6 @@
 	"topic": "separable",
 	"words": [
 		{
-			"id": "anrufen",
-			"lemma": "anrufen",
-			"pos": "verb",
-			"gloss": "to call (by phone)",
-			"example": { "de": "Ich rufe dich heute Abend an.", "en": "I will call you this evening." },
-			"reviewed": true
-		},
-		{
 			"id": "anfangen",
 			"lemma": "anfangen",
 			"pos": "verb",
@@ -31,17 +23,6 @@
 			"reviewed": true
 		},
 		{
-			"id": "aufstehen",
-			"lemma": "aufstehen",
-			"pos": "verb",
-			"gloss": "to get up",
-			"example": {
-				"de": "Ich stehe jeden Tag um sieben Uhr auf.",
-				"en": "I get up at seven o'clock every day."
-			},
-			"reviewed": true
-		},
-		{
 			"id": "abholen",
 			"lemma": "abholen",
 			"pos": "verb",
@@ -49,17 +30,6 @@
 			"example": {
 				"de": "Ich hole dich um acht Uhr vom Bahnhof ab.",
 				"en": "I will pick you up from the station at eight o'clock."
-			},
-			"reviewed": true
-		},
-		{
-			"id": "einkaufen",
-			"lemma": "einkaufen",
-			"pos": "verb",
-			"gloss": "to do the shopping",
-			"example": {
-				"de": "Er kauft jeden Samstag auf dem Markt ein.",
-				"en": "He does the shopping at the market every Saturday."
 			},
 			"reviewed": true
 		},

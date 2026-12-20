@@ -178,6 +178,58 @@
 			"alternatives": ["aufmachen"],
 			"example": { "de": "Der Laden öffnet um neun Uhr.", "en": "The shop opens at nine o'clock." },
 			"reviewed": true
+		},
+		{
+			"id": "koennen",
+			"lemma": "können",
+			"pos": "verb",
+			"gloss": "can / to be able to",
+			"example": {
+				"de": "Ich kann heute leider nicht kommen.",
+				"en": "Unfortunately I cannot come today."
+			},
+			"reviewed": true
+		},
+		{
+			"id": "moechten",
+			"lemma": "möchten",
+			"pos": "verb",
+			"gloss": "would like (to)",
+			"example": {
+				"de": "Ich möchte einen Kaffee, bitte.",
+				"en": "I would like a coffee, please."
+			},
+			"reviewed": true
+		},
+		{
+			"id": "anrufen",
+			"lemma": "anrufen",
+			"pos": "verb",
+			"gloss": "to call (by phone)",
+			"example": { "de": "Ich rufe dich heute Abend an.", "en": "I will call you this evening." },
+			"reviewed": true
+		},
+		{
+			"id": "aufstehen",
+			"lemma": "aufstehen",
+			"pos": "verb",
+			"gloss": "to get up",
+			"example": {
+				"de": "Ich stehe jeden Tag um sieben Uhr auf.",
+				"en": "I get up at seven o'clock every day."
+			},
+			"reviewed": true
+		},
+		{
+			"id": "einkaufen",
+			"lemma": "einkaufen",
+			"pos": "verb",
+			"gloss": "to do the shopping",
+			"example": {
+				"de": "Er kauft jeden Samstag auf dem Markt ein.",
+				"en": "He does the shopping at the market every Saturday."
+			},
+			"reviewed": true
 		}
 	]
 }

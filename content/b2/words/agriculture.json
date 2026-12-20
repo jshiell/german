@@ -92,19 +92,6 @@
 			"reviewed": true
 		},
 		{
-			"id": "bauernhof",
-			"lemma": "Bauernhof",
-			"pos": "noun",
-			"article": "der",
-			"plural": "Bauernhöfe",
-			"gloss": "farm",
-			"example": {
-				"de": "Meine Großeltern leben auf einem kleinen Bauernhof mit Hühnern und Schafen.",
-				"en": "My grandparents live on a small farm with chickens and sheep."
-			},
-			"reviewed": true
-		},
-		{
 			"id": "duerre",
 			"lemma": "Dürre",
 			"pos": "noun",

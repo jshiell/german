@@ -116,14 +116,6 @@
 			"reviewed": true
 		},
 		{
-			"id": "hier",
-			"lemma": "hier",
-			"pos": "adverb",
-			"gloss": "here",
-			"example": { "de": "Ist hier noch ein Platz frei?", "en": "Is there a seat free here?" },
-			"reviewed": true
-		},
-		{
 			"id": "dort",
 			"lemma": "dort",
 			"pos": "adverb",

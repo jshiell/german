@@ -146,6 +146,28 @@
 				"en": "My workplace is in the city centre."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "verschieben",
+			"lemma": "verschieben",
+			"pos": "verb",
+			"gloss": "to postpone",
+			"example": {
+				"de": "Wegen der Krankheit müssen wir das Treffen auf Montag verschieben.",
+				"en": "Because of the illness we have to postpone the meeting to Monday."
+			},
+			"reviewed": true
+		},
+		{
+			"id": "erledigen",
+			"lemma": "erledigen",
+			"pos": "verb",
+			"gloss": "to deal with",
+			"example": {
+				"de": "Ich muss heute noch einige wichtige Behördengänge erledigen.",
+				"en": "I still have to sort out some important paperwork at the council offices today."
+			},
+			"reviewed": true
 		}
 	]
 }

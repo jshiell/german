@@ -56,17 +56,6 @@
 			"reviewed": true
 		},
 		{
-			"id": "verschieben",
-			"lemma": "verschieben",
-			"pos": "verb",
-			"gloss": "to postpone",
-			"example": {
-				"de": "Wegen der Krankheit müssen wir das Treffen auf Montag verschieben.",
-				"en": "Because of the illness we have to postpone the meeting to Monday."
-			},
-			"reviewed": true
-		},
-		{
 			"id": "vorverlegen",
 			"lemma": "vorverlegen",
 			"pos": "verb",
