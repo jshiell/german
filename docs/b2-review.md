@@ -1,5 +1,111 @@
 # B2 content review
 
+This document has two parts. **Current review** lists what to change now. **Earlier batch reviews** is the record of the first pass, most of which has been applied.
+
+# Current review
+
+Full review of `content/b2/` at commit `0620ae8`: 439 words in 40 decks and 100 items in 20 points. It covers correctness (German, English, glosses, answer keys) and fit for B2. No content has been changed.
+
+**Verdict:** good quality and at the right level overall, but fix the certain rows before release. No wrong article, plural or verb form was found. Three of the six certain rows are translations that were not updated when their sentences changed in the first-pass fixes.
+
+Classes: **certain** is an error, **likely** is a clear improvement, **taste** is optional. The judgements come from language knowledge; nothing was looked up in Duden for this pass. Glosses, missing lemmas, the typed/choice mix and most suggested German sentences were checked by script against A1 to B2. The suggested glosses, alternatives and lemma swap pass `validate-content` on a scratch copy. Run the clash and echo scripts again on the final wording.
+
+## Certain
+
+| File | Id | Problem | Suggested fix |
+| --- | --- | --- | --- |
+| `sodass-indem-falls.json` | `sodass-indem-falls-zeit` | The sentence ends _können wir zusammen kochen_, but the translation still says "call me". | If you have time tomorrow, we can cook together. |
+| `modal-verbs-subjective.json` | `modal-verbs-subjective-minister` | The sentence says _von dem Skandal gewusst haben_, but the translation says "is said to be resigning". | According to the newspaper, the minister is said to have known about the scandal. |
+| `modal-verbs-subjective.json` | `modal-verbs-subjective-zeuge` | The translation covers neither _der Zeuge_, _genau_ nor _aber niemand glaubt ihm_. | The witness claims to have seen the culprit clearly, but nobody believes him. |
+| `passive-substitutes.json` | `passive-substitutes-fenster` | The cue `(lassen)` sets no tense, so _Das Fenster ließ sich nicht mehr öffnen_ is also correct but is marked wrong. | Cue `(lassen, present)`. |
+| `lassen-causative.json` | `lassen-causative-mutter` | Same problem: _Meine Mutter ließ ihr Auto jedes Jahr reparieren_ is correct. | Cue `(lassen, present)`. This also matches `lassen-causative-arzt`, which says `(lassen, past)`. |
+| `history.json` | `koenig` | The alternative _die Königin_ means "queen", so the card for "king" accepts a wrong answer. This differs from neutral glosses such as "voter". | Remove the alternative. |
+
+## Likely: grammar points
+
+| File | Id | Problem | Suggested fix |
+| --- | --- | --- | --- |
+| `concessive-connectors.json` | point | Only one typed item is left since `aber` became a choice item. Plan 36, decision 7, asks for at least two. | Make `pruefung` typed: Sie hat die Prüfung bestanden, wenngleich sie kaum gelernt ___. (haben, past), answer `hatte`. |
+| `nominalisation.json` | `nominalisation-wegen`, `nominalisation-waehrend` | Both test B1 `genitive-prepositions`, not nominalisation. Only the cue was fixed in the first pass. | Gap the noun in at least one: Wegen der ___ des Zuges begann das Treffen später. (sich verspäten), answer `Verspätung`. / Because of the train's delay the meeting started later. |
+| `nominalisation.json` | explanation | _Nach dem Wachstum der Firma_ is not how anyone would say _nachdem die Firma gewachsen war_. It is a poor model sentence. | Nachdem der Zug angekommen war becomes nach der Ankunft des Zuges. |
+| `nouns-with-prepositions.json` | explanation | "die Freude an, but sich freuen über" misleads: _Freude über_ and _sich freuen an_ both exist, so it does not show a difference. | The related verb may take no preposition at all: die Kritik an, but etwas kritisieren. |
+
+## Likely: decks
+
+| File | Id | Problem | Suggested fix |
+| --- | --- | --- | --- |
+| `research.json` | `wissenschaftler` | The example shows only the feminine alternative, not the lemma. The same fault was fixed for `anwalt`. | Der Wissenschaftler präsentierte seine Ergebnisse … / The scientist presented his results … |
+| `agriculture.json` | `getreide` | Since the first-pass fix, the example contains only _Getreidearten_, never the word _Getreide_. | Auf diesen Feldern wird vor allem Getreide angebaut, zum Beispiel Weizen und Roggen. / These fields are mainly used to grow grain, for example wheat and rye. |
+| `agriculture.json` | `landwirtschaft` | _immer weniger … als früher_ mixes two patterns: _immer weniger_ and _weniger als früher_. | Die Landwirtschaft beschäftigt in dieser Region immer weniger Menschen. / Agriculture employs fewer and fewer people in this region. |
+| `agriculture.json` | `bio-landwirtschaft` | The closed spelling _Biolandwirtschaft_ is standard, but is marked wrong when typed. | Add `"alternatives": ["die Biolandwirtschaft"]`. |
+| `energy.json` | `kohle` | _Bis 2038 soll … kein Strom mehr_ can be read as "no electricity until 2038". | Deutschland will bis spätestens 2038 aus der Kohle aussteigen. / Germany wants to phase out coal by 2038 at the latest. |
+| `press.json` | `zensur` | Censorship does not _stattfinden_. The usual verb is _herrschen_. | In manchen Ländern herrscht strenge Zensur, und kritische Artikel verschwinden. / In some countries there is strict censorship, and critical articles disappear. |
+| `abstract-nouns.json` | `umstand` | _den Termin halten_ is the wrong collocation. | Unter diesen Umständen können wir den Termin nicht einhalten. (en unchanged) |
+| `cause-effect.json` | `bedingung` | _unter der Bedingung, flexibel zu arbeiten_ makes flexible work her obligation. The English says "could work flexibly". | Sie nahm das Angebot unter der Bedingung an, flexibel arbeiten zu können. (en unchanged) |
+| `history.json` | `mittelalter` | _aus der Heimat hinaus reisen_ is clumsy. | Im Mittelalter verließen die meisten Menschen ihr Leben lang kaum ihre Heimat. (en unchanged) |
+| `history.json` | `herrschaft` | Bare "rule" suggests _Regel_. | gloss `rule (reign)` |
+| `literature.json` | `erzaehler` | _berichtet die Ereignisse_ is stiff: _berichten_ normally takes _von_ or _über_. | Der Erzähler schildert die Ereignisse aus der Sicht eines kleinen Jungen. / The narrator describes the events … |
+| `ethics.json` | `ethik` | "what makes good action" is a calque of _was gutes Handeln ausmacht_. | Ethics asks what constitutes right action and how it can be justified. |
+| `lifestyle.json` | `verzicht` | "renunciation" is archaic, and the example's English uses "going without". | gloss `going without (abstinence)` |
+| `medicine.json` | `eingriff` | Bare "procedure" suggests _Verfahren_. | gloss `(surgical) procedure` |
+| `comparison.json` | `mass` | The new gloss "degree" is identical to the B1 gloss of _Abschluss_. | gloss `measure / degree (extent)` |
+| `time-sequence.json` | `andauern` | "to last" suggests A2 _dauern_ ("to last (take time)"). The example's English says "have been going on". | gloss `to go on (continue)` |
+| `communication.json` | `verstaendigung` | Bare "communication" suggests _Kommunikation_, which is marked wrong. | gloss `communication (making oneself understood)` |
+| `communication.json` | `auskunft` | Bare "information" suggests _Information_, which is marked wrong. | gloss `information (given on request)` |
+| `communication.json` | `ansicht` | Bare "view" suggests _Aussicht_ or _Blick_. | gloss `view (way of seeing it)` |
+| `connectors-adverbs.json` | `beispielsweise` | "for example" is the everyday _zum Beispiel_, which is correct but marked wrong. | Add `"alternatives": ["zum Beispiel"]`. |
+| `fixed-phrases.json` | `eine-entscheidung-treffen` | _eine Entscheidung fällen_ is equally correct but marked wrong. | Add the alternatives `eine Entscheidung fällen` and `Entscheidung fällen`. |
+| `fixed-phrases.json` | `verantwortung-uebernehmen` | _die Verantwortung übernehmen_ is equally correct but marked wrong. The validator rejects it as an alternative, because a phrase may not have one that starts with an article. | Swap the forms: lemma `die Verantwortung übernehmen`, alternative `Verantwortung übernehmen`. Example: … für schwierige Entscheidungen die Verantwortung übernehmen. (en unchanged) |
+| `fixed-phrases.json` | `zur-sprache-bringen` | "to bring up" also means raising children. | gloss `to bring up (a topic)` |
+
+## Taste
+
+| File | Id | Problem | Suggested fix |
+| --- | --- | --- | --- |
+| `sodass-indem-falls.json` | `sodass-indem-falls-schnee` | With the distractor `Obwohl` the sentence is grammatical and just about makes sense, and there is no cue. | Replace `Obwohl` with `Damit`. |
+| `genitive-prepositions-b2.json` | explanation | It never says what _dank_ means, though an item tests it. | Add: Dank gives a welcome cause. |
+| `relative-was-wo.json` | explanation | _das, was_ is missing, though plan 36, decision 2, lists it and it is very common. | Add _das_ to the list after _nichts_. |
+| `nominalisation.json` | `nominalisation-wegen` | "Because of his lateness" is stiff. Ignore this if the item is replaced. | Because he was late, he had to eat alone. |
+| `verbs-with-prepositions-b2.json` | `verbs-with-prepositions-b2-alkohol` | "has done without alcohol" is unusual. | He has gone without alcohol for years. |
+| `research.json` | `nachweisen` | The example's English says "demonstrate", the gloss says "establish (prove)". | The researchers were able to clearly establish the connection … |
+| `careers.json` | `betrieb` | The example's English says "firm", the gloss says "business (workplace)". | The business has been making tools … |
+| `press.json` | `berichten` | "report in detail today" should be continuous. | Several newspapers are reporting in detail today on … |
+| `agriculture.json` | `boden` | _Auf einem fruchtbaren Boden_ is better without the article. | Auf fruchtbarem Boden wachsen … (en unchanged) |
+| `ecology.json` | `artenvielfalt` | "distinguished by an incredible biodiversity" is unidiomatic. | The rainforest is notable for its incredible biodiversity. |
+| `urban-planning.json` | `bebauungsplan` | _keine Gebäude höher als fünf Stockwerke_ is clumsy. | … dürfen in diesem Viertel nur Gebäude mit höchstens fünf Stockwerken entstehen. / … only buildings of up to five storeys may be built in this district. |
+| `comparison.json` | `gemeinsamkeit` | "commonality" is stiff. | gloss `common feature` |
+| `verbs-formal.json` | `veranlassen` | _veranlasste …, dass … geprüft werden_ mixes past and present. | … dass alle Rechnungen sofort geprüft wurden. (en unchanged) |
+| `adjectives-participles.json` | `ausgebildet` | _Krankenschwester_ is still common, but is dated as a job title. | Sie ist eine gut ausgebildete Pflegefachkraft mit … (en unchanged) |
+| `connectors-adverbs.json` | `ausgerechnet` | "Of all days, the power went out … on the day of the exam" is awkward. | On the day of the exam, of all days, the power went out in the whole building. |
+
+## Level and appropriateness
+
+- **Themes and tone:** suitable for adult learners. The sensitive decks (`migration`, `social-issues`, `law`, `medicine`) are neutral, with no stereotypes. The one sentence to reconsider is `migrant` (below), because it is vague about a sensitive subject.
+- **Easy cards:** _Gespräch, König, Märchen, Kultur, Wunsch, Lust_ and similar are A2 to B1 words. They are missing from the lower levels, so keeping them does no harm. Move them when a lower level is next extended.
+- **Easy points:** `partizip-attributes` drills only single participles. The B2 skill is the extended attribute, so change one item: Die seit Jahren ___ Preise machen vielen Sorgen. (steigen, Partizip I), answer `steigenden`.
+- **Thin coverage:** `modal-verbs-subjective` explains _dürfte_ and _könnte_ but tests neither. `double-infinitive` explains _hätten … gehen sollen_ but has no item for it. Both are core B2 and worth one item each.
+
+## Optional rows still open from the first pass
+
+I read these again and still recommend the first group. The details are in the batch tables below.
+
+- **Worth applying:** `amtszeit`, `aktie`, `zins`, `migrant`, `aufenthaltserlaubnis`, `epoche`, `dilemma`, `verdichtung`, `verhaeltnis`, `ohnehin`, `zustimmung`, `erledigen`, `erinnerung`, `veroeffentlichen`, the `plural` of `abhaengigkeit`, the glosses of `vorgesetzte`, `hinweis` and `massstab`, and the items `passive-perfekt-gebaeude`, `sodass-indem-falls-loesen`, `double-infinitive-haare` and `lassen-causative-arzt`.
+- **Fine as they are:** the other unapplied taste rows.
+
+## Summary
+
+- Certain: 6
+- Likely: 27 (grammar 4, decks 23)
+- Taste: 15
+
+Suggested order: the certain rows, then the typed cards and glosses that reject or mislead correct learners, then the example sentences.
+
+# Earlier batch reviews
+
+The first pass, kept as the record. Most rows have been applied, and the current values it quotes are from the commits it names.
+
+## Batch A (decks)
+
 Language review of batch A word decks in `content/b2/words/` (politics, law, finance, business, careers, research, social-issues, migration; 88 words) at commit `43d6c58`. It checks articles, plurals, glosses, examples and their translations, and alternatives against the house rules in `docs/plans/36-b2-content.md`. No content has been changed.
 
 Confidence: **certain** is an error, **likely** is a clear improvement, **taste** is optional polish. Before applying a suggestion, run the gloss clash and echo checks. A new gloss must not clash with any A1 to B1 gloss, for example `company` (A2 `Firma`) or `election`.

@@ -8,7 +8,7 @@
 		{
 			"id": "lassen-causative-mutter",
 			"type": "typed",
-			"sentence": "Meine Mutter ___ ihr Auto jedes Jahr reparieren. (lassen)",
+			"sentence": "Meine Mutter ___ ihr Auto jedes Jahr reparieren. (lassen, present)",
 			"translation": "My mother has her car repaired every year.",
 			"accepted": ["lässt"],
 			"reviewed": false

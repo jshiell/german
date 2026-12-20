@@ -9,7 +9,7 @@
 			"id": "modal-verbs-subjective-minister",
 			"type": "choice",
 			"sentence": "Laut Zeitung ___ der Minister von dem Skandal gewusst haben. (others report it)",
-			"translation": "According to the newspaper the minister is said to be resigning.",
+			"translation": "According to the newspaper, the minister is said to have known about the scandal.",
 			"accepted": ["soll"],
 			"distractors": ["will", "muss", "darf"],
 			"reviewed": false
@@ -18,7 +18,7 @@
 			"id": "modal-verbs-subjective-zeuge",
 			"type": "choice",
 			"sentence": "Der Zeuge ___ den Täter genau gesehen haben, aber niemand glaubt ihm. (the subject claims it)",
-			"translation": "He claims to have seen the culprit.",
+			"translation": "The witness claims to have seen the culprit clearly, but nobody believes him.",
 			"accepted": ["will"],
 			"distractors": ["soll", "muss", "kann"],
 			"reviewed": false

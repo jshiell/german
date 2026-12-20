@@ -17,7 +17,7 @@
 		{
 			"id": "passive-substitutes-fenster",
 			"type": "typed",
-			"sentence": "Das Fenster ___ sich nicht mehr öffnen. (lassen)",
+			"sentence": "Das Fenster ___ sich nicht mehr öffnen. (lassen, present)",
 			"translation": "The window can no longer be opened.",
 			"accepted": ["lässt"],
 			"reviewed": false

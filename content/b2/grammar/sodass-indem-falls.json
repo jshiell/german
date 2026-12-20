@@ -36,7 +36,7 @@
 			"id": "sodass-indem-falls-zeit",
 			"type": "typed",
 			"sentence": "Falls du morgen Zeit ___, können wir zusammen kochen. (haben)",
-			"translation": "If you have time tomorrow, call me.",
+			"translation": "If you have time tomorrow, we can cook together.",
 			"accepted": ["hast"],
 			"reviewed": false
 		},
