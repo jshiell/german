@@ -46,6 +46,14 @@
 			"translation": "The train arrives at eight o'clock.",
 			"accepted": ["kommt"],
 			"reviewed": true
+		},
+		{
+			"id": "separable-verbs-anfangen",
+			"type": "typed",
+			"sentence": "Der Film fängt um neun Uhr ___. (anfangen)",
+			"translation": "The film starts at nine o'clock.",
+			"accepted": ["an"],
+			"reviewed": true
 		}
 	]
 }

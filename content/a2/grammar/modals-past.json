@@ -9,7 +9,7 @@
 			"id": "modals-past-muessen",
 			"type": "typed",
 			"sentence": "Gestern ___ ich lange arbeiten. (müssen)",
-			"translation": "Yesterday I had to work for a long time.",
+			"translation": "Yesterday I had to work late.",
 			"accepted": ["musste"],
 			"reviewed": true
 		},

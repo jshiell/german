@@ -11,10 +11,7 @@
 			"sentence": "Das Thema, über ___ wir sprachen, ist wichtig. (topic, neuter)",
 			"translation": "The topic we talked about is important.",
 			"accepted": ["das"],
-			"noun": {
-				"word": "Thema",
-				"gender": "neuter"
-			},
+			"noun": { "word": "Thema", "gender": "neuter" },
 			"reviewed": true
 		},
 		{
@@ -23,23 +20,17 @@
 			"sentence": "Die Frau, für ___ ich das Geschenk kaufe, ist meine Tante. (woman)",
 			"translation": "The woman I am buying the present for is my aunt.",
 			"accepted": ["die"],
-			"noun": {
-				"word": "Frau",
-				"gender": "feminine"
-			},
+			"noun": { "word": "Frau", "gender": "feminine" },
 			"reviewed": true
 		},
 		{
-			"id": "relative-with-preposition-bruecke",
+			"id": "relative-with-preposition-autorin",
 			"type": "choice",
-			"sentence": "Die Brücke, über ___ wir fahren, ist alt.",
-			"translation": "The bridge we are driving over is old.",
-			"accepted": ["die"],
-			"distractors": ["das", "den", "der"],
-			"noun": {
-				"word": "Brücke",
-				"gender": "feminine"
-			},
+			"sentence": "Die Autorin, für ___ Roman sich alle interessieren, kommt aus Wien.",
+			"translation": "The author whose novel everyone is interested in comes from Vienna.",
+			"accepted": ["deren"],
+			"distractors": ["dessen", "die", "der"],
+			"noun": { "word": "Autorin", "gender": "feminine" },
 			"reviewed": true
 		},
 		{
@@ -58,10 +49,7 @@
 			"translation": "The park we are walking through is large.",
 			"accepted": ["den"],
 			"distractors": ["dem", "der", "denen"],
-			"noun": {
-				"word": "Park",
-				"gender": "masculine"
-			},
+			"noun": { "word": "Park", "gender": "masculine" },
 			"reviewed": true
 		}
 	]

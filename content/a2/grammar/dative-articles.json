@@ -2,7 +2,7 @@
 	"id": "dative-articles",
 	"level": "A2",
 	"title": "Dative articles",
-	"explanation": "The dative follows mit, bei, nach, von, zu, aus and seit, and it marks the person who receives something. These prepositions always take the dative.\n\nDer and das become dem, die becomes der, and the plural die becomes den: mit dem Bus, bei der Frau, mit den Eltern. A plural noun adds -n, unless it already ends in -n or -s: mit den Kindern.\n\nWith ein-words: einem, einer. Zu, bei and von merge with dem and der: zu dem is zum, zu der is zur, bei dem is beim, von dem is vom.",
+	"explanation": "The dative follows mit, bei, nach, von, zu, aus and seit, and it marks the person who receives something. These prepositions always take the dative.\n\nDer and das become dem, die becomes der, and the plural die becomes den: mit dem Zug, bei der Frau, mit den Eltern. A plural noun adds -n, unless it already ends in -n or -s: mit den Kindern.\n\nWith ein-words: einem, einer. Zu, bei and von merge with dem and der: zu dem is zum, zu der is zur, bei dem is beim, von dem is vom.",
 	"reviewed": true,
 	"items": [
 		{
@@ -72,11 +72,11 @@
 		{
 			"id": "dative-articles-einem",
 			"type": "choice",
-			"sentence": "Ich gebe ___ Mann das Buch. (ein)",
-			"translation": "I give a man the book.",
-			"accepted": ["einem"],
-			"distractors": ["einen", "einer", "ein"],
-			"noun": { "word": "Mann", "gender": "masculine" },
+			"sentence": "Ich gebe ___ Freund das Buch. (mein)",
+			"translation": "I give my friend the book.",
+			"accepted": ["meinem"],
+			"distractors": ["meinen", "meiner", "mein"],
+			"noun": { "word": "Freund", "gender": "masculine" },
 			"reviewed": true
 		}
 	]

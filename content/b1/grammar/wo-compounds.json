@@ -17,7 +17,7 @@
 			"id": "wo-compounds-mit",
 			"type": "choice",
 			"sentence": "___ fährst du zur Arbeit? Mit dem Fahrrad.",
-			"translation": "What do you go to work with? With the bike.",
+			"translation": "How do you get to work? By bike.",
 			"accepted": ["Womit"],
 			"distractors": ["Wofür", "Wovon", "Woran"],
 			"reviewed": true

@@ -100,10 +100,10 @@ describe('seed content', () => {
 		'possessives-ihr'
 	]);
 	const DETERMINER_ITEMS: [string, number][] = [
-		['A1', 24],
+		['A1', 25],
 		['A2', 14],
 		['B1', 17],
-		['B2', 4]
+		['B2', 3]
 	];
 
 	it.each(DETERMINER_ITEMS)('names the noun of every %s determiner gap', (level, count) => {
