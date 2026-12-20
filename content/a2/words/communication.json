@@ -60,7 +60,7 @@
 			"id": "bitten",
 			"lemma": "bitten",
 			"pos": "verb",
-			"gloss": "to ask (for something)",
+			"gloss": "to ask (for something, um + acc.)",
 			"example": { "de": "Ich bitte sie um Hilfe.", "en": "I ask her for help." },
 			"reviewed": true
 		},

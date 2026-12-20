@@ -6,6 +6,7 @@
 			"id": "nebenkosten",
 			"lemma": "Nebenkosten",
 			"pos": "other",
+			"article": "die",
 			"gloss": "additional costs (utilities)",
 			"example": {
 				"de": "Die Nebenkosten sind in der Miete nicht enthalten.",

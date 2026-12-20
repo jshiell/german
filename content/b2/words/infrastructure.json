@@ -34,7 +34,7 @@
 			"pos": "noun",
 			"article": "die",
 			"plural": "Baustellen",
-			"gloss": "building site",
+			"gloss": "building site / roadworks",
 			"example": {
 				"de": "Wegen der Baustelle auf der Hauptstraße müssen Autofahrer einen Umweg nehmen.",
 				"en": "Because of the roadworks on the main road, drivers have to take a detour."
@@ -74,7 +74,7 @@
 			"plural": "Leitungen",
 			"gloss": "pipe / line (utility)",
 			"example": {
-				"de": "Bei den Bauarbeiten wurde versehentlich eine Leitung beschädigt, und das Wasser fiel aus.",
+				"de": "Bei den Bauarbeiten wurde versehentlich eine Leitung beschädigt, und die Wasserversorgung fiel aus.",
 				"en": "A pipe was accidentally damaged during the construction work, and the water supply failed."
 			},
 			"reviewed": true

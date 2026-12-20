@@ -57,6 +57,7 @@
 			"id": "schulden",
 			"lemma": "Schulden",
 			"pos": "other",
+			"article": "die",
 			"gloss": "debts",
 			"example": {
 				"de": "Sie hat hohe Schulden bei der Bank.",

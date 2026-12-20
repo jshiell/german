@@ -6,7 +6,7 @@
 			"id": "beruhen-auf",
 			"lemma": "beruhen auf",
 			"pos": "verb",
-			"gloss": "to be based on",
+			"gloss": "to be based on (+ dat.)",
 			"example": {
 				"de": "Die Studie beruht auf Daten, die über mehrere Jahre gesammelt wurden.",
 				"en": "The study is based on data that was collected over several years."
@@ -17,7 +17,7 @@
 			"id": "verzichten-auf",
 			"lemma": "verzichten auf",
 			"pos": "verb",
-			"gloss": "to do without",
+			"gloss": "to do without (+ acc.)",
 			"example": {
 				"de": "Wegen der hohen Preise verzichten viele Familien auf ein eigenes Auto.",
 				"en": "Because of the high prices, many families do without a car of their own."
@@ -28,7 +28,7 @@
 			"id": "abhaengen-von",
 			"lemma": "abhängen von",
 			"pos": "verb",
-			"gloss": "to depend on",
+			"gloss": "to depend on (+ dat.)",
 			"example": {
 				"de": "Ob wir grillen können, hängt vom Wetter am Samstag ab.",
 				"en": "Whether we can have a barbecue depends on the weather on Saturday."
@@ -39,7 +39,7 @@
 			"id": "bestehen-auf",
 			"lemma": "bestehen auf",
 			"pos": "verb",
-			"gloss": "to insist on",
+			"gloss": "to insist on (+ dat.)",
 			"example": {
 				"de": "Der Kunde besteht auf einer schriftlichen Bestätigung des Vertrags.",
 				"en": "The customer insists on a written confirmation of the contract."
@@ -50,7 +50,7 @@
 			"id": "hinweisen-auf",
 			"lemma": "hinweisen auf",
 			"pos": "verb",
-			"gloss": "to point out",
+			"gloss": "to point out (+ acc.)",
 			"example": {
 				"de": "Der Lehrer weist die Schüler auf einen Fehler in der Aufgabe hin.",
 				"en": "The teacher points out a mistake in the exercise to the students."
@@ -61,7 +61,7 @@
 			"id": "sich-beziehen-auf",
 			"lemma": "sich beziehen auf",
 			"pos": "verb",
-			"gloss": "to refer to",
+			"gloss": "to refer to (+ acc.)",
 			"example": {
 				"de": "Ich beziehe mich in meiner Antwort auf Ihre E-Mail vom letzten Montag.",
 				"en": "In my reply I am referring to your email from last Monday."
@@ -72,7 +72,7 @@
 			"id": "sich-handeln-um",
 			"lemma": "sich handeln um",
 			"pos": "verb",
-			"gloss": "to be a matter of / to concern",
+			"gloss": "to be a matter of (only with es, + acc.)",
 			"example": {
 				"de": "Bei dem Anrufer handelte es sich um einen alten Schulfreund.",
 				"en": "The caller turned out to be an old school friend."
@@ -83,7 +83,7 @@
 			"id": "fuehren-zu",
 			"lemma": "führen zu",
 			"pos": "verb",
-			"gloss": "to lead to",
+			"gloss": "to lead to (+ dat.)",
 			"example": {
 				"de": "Ständiger Lärm führt auf Dauer zu ernsten Schlafproblemen.",
 				"en": "Constant noise leads to serious sleep problems in the long run."
@@ -94,7 +94,7 @@
 			"id": "leiden-unter",
 			"lemma": "leiden unter",
 			"pos": "verb",
-			"gloss": "to suffer from",
+			"gloss": "to suffer from (+ dat.)",
 			"example": {
 				"de": "Viele ältere Menschen leiden unter der Einsamkeit in großen Städten.",
 				"en": "Many older people suffer from loneliness in big cities."
@@ -105,7 +105,7 @@
 			"id": "sich-ergeben-aus",
 			"lemma": "sich ergeben aus",
 			"pos": "verb",
-			"gloss": "to result from",
+			"gloss": "to result from (+ dat.)",
 			"example": {
 				"de": "Die hohen Kosten ergeben sich vor allem aus den teuren Materialien.",
 				"en": "The high costs result mainly from the expensive materials."
@@ -116,7 +116,7 @@
 			"id": "zweifeln-an",
 			"lemma": "zweifeln an",
 			"pos": "verb",
-			"gloss": "to doubt",
+			"gloss": "to doubt (+ dat.)",
 			"example": {
 				"de": "Ich zweifle an seiner Aussage, weil sie nicht zu den Fakten passt.",
 				"en": "I doubt his statement because it does not fit the facts."

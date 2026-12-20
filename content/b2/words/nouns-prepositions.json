@@ -7,7 +7,7 @@
 			"lemma": "Lust",
 			"pos": "noun",
 			"article": "die",
-			"gloss": "desire / feeling like (doing)",
+			"gloss": "desire / feeling like (doing) (auf + acc.)",
 			"example": {
 				"de": "Nach dem langen Tag hatte niemand mehr Lust auf einen Spaziergang.",
 				"en": "After the long day, nobody felt like going for a walk any more."
@@ -20,7 +20,7 @@
 			"pos": "noun",
 			"article": "das",
 			"plural": "Interessen",
-			"gloss": "interest (in)",
+			"gloss": "interest (in, an + dat.)",
 			"example": {
 				"de": "Sie zeigt großes Interesse an moderner Architektur.",
 				"en": "She shows great interest in modern architecture."
@@ -45,7 +45,7 @@
 			"lemma": "Abhängigkeit",
 			"pos": "noun",
 			"article": "die",
-			"gloss": "dependence (on)",
+			"gloss": "dependence (on, von + dat.)",
 			"example": {
 				"de": "Die Abhängigkeit von Gas ist für viele Länder ein Problem.",
 				"en": "Dependence on gas is a problem for many countries."
@@ -58,7 +58,7 @@
 			"lemma": "Zustimmung",
 			"pos": "noun",
 			"article": "die",
-			"gloss": "approval (of)",
+			"gloss": "approval (of, zu + dat.)",
 			"example": {
 				"de": "Der Vorstand gab seine Zustimmung zum neuen Konzept.",
 				"en": "The board gave its approval for the new concept."
@@ -70,7 +70,7 @@
 			"lemma": "Beteiligung",
 			"pos": "noun",
 			"article": "die",
-			"gloss": "participation (in)",
+			"gloss": "participation (in, an + dat.)",
 			"example": {
 				"de": "Die Beteiligung an der Wahl lag diesmal bei siebzig Prozent.",
 				"en": "Participation in the election was seventy percent this time."
@@ -83,7 +83,7 @@
 			"pos": "noun",
 			"article": "der",
 			"plural": "Wünsche",
-			"gloss": "wish (for)",
+			"gloss": "wish (for, nach + dat.)",
 			"example": {
 				"de": "Sein Wunsch nach etwas Ruhe war nach der Reise verständlich.",
 				"en": "His wish for some peace and quiet was understandable after the trip."
@@ -96,7 +96,7 @@
 			"pos": "noun",
 			"article": "die",
 			"plural": "Sehnsüchte",
-			"gloss": "longing (for)",
+			"gloss": "longing (for, nach + dat.)",
 			"example": {
 				"de": "Sie spürte eine tiefe Sehnsucht nach dem Meer.",
 				"en": "She felt a deep longing for the sea."
@@ -109,7 +109,7 @@
 			"pos": "noun",
 			"article": "die",
 			"plural": "Neigungen",
-			"gloss": "inclination (towards)",
+			"gloss": "inclination (towards, zu + dat.)",
 			"example": {
 				"de": "Er hat eine Neigung zu übertriebener Vorsicht.",
 				"en": "He has an inclination towards excessive caution."
@@ -121,7 +121,7 @@
 			"lemma": "Bereitschaft",
 			"pos": "noun",
 			"article": "die",
-			"gloss": "willingness (to)",
+			"gloss": "willingness (to, zu + dat.)",
 			"example": {
 				"de": "Auf beiden Seiten fehlt die Bereitschaft zu Kompromissen.",
 				"en": "On both sides there is no willingness to compromise."
@@ -134,7 +134,7 @@
 			"pos": "noun",
 			"article": "die",
 			"plural": "Fähigkeiten",
-			"gloss": "ability (to)",
+			"gloss": "ability (to, zu + dat.)",
 			"example": {
 				"de": "Die Fähigkeit zur Selbstkritik ist im Beruf sehr wertvoll.",
 				"en": "The ability to be self-critical is very valuable at work."
