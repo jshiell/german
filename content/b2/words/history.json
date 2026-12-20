@@ -13,7 +13,7 @@
 				"de": "Die Französische Revolution veränderte die politische Ordnung in ganz Europa.",
 				"en": "The French Revolution changed the political order across Europe."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "reich",
@@ -26,7 +26,7 @@
 				"de": "Das Römische Reich erstreckte sich zeitweise über weite Teile Europas und Nordafrikas.",
 				"en": "At times the Roman Empire stretched across large parts of Europe and North Africa."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "koenig",
@@ -39,7 +39,7 @@
 				"de": "Der König ließ im 18. Jahrhundert ein prächtiges Schloss am Fluss bauen.",
 				"en": "In the 18th century the king had a magnificent palace built by the river."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "epoche",
@@ -52,7 +52,7 @@
 				"de": "Die Epoche der Aufklärung prägte das Denken in vielen europäischen Ländern.",
 				"en": "The Age of Enlightenment shaped thinking in many European countries."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "besatzung",
@@ -65,7 +65,7 @@
 				"de": "Nach dem Krieg stand die Stadt mehrere Jahre unter alliierter Besatzung.",
 				"en": "After the war the city was under Allied occupation for several years."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zeitzeuge",
@@ -79,7 +79,7 @@
 				"de": "Ein Zeitzeuge berichtete den Schülern vom Alltag in der geteilten Stadt.",
 				"en": "A contemporary witness told the pupils about everyday life in the divided city."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "mittelalter",
@@ -91,7 +91,7 @@
 				"de": "Im Mittelalter verließen die meisten Menschen ihr Leben lang kaum ihre Heimat.",
 				"en": "In the Middle Ages most people hardly ever left their home region in their whole lives."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "erobern",
@@ -102,7 +102,7 @@
 				"de": "Die Truppen versuchten mehrmals vergeblich, die befestigte Stadt zu erobern.",
 				"en": "The troops tried several times in vain to conquer the fortified city."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gruenden",
@@ -113,7 +113,7 @@
 				"de": "Mehrere Kaufleute gründeten im Jahr 1650 eine Handelsgesellschaft am Hafen.",
 				"en": "Several merchants founded a trading company at the harbour in 1650."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "herrschaft",
@@ -125,7 +125,7 @@
 				"de": "Unter der Herrschaft des Kaisers stiegen die Steuern von Jahr zu Jahr.",
 				"en": "Under the emperor's rule, taxes rose from year to year."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "aufstand",
@@ -138,7 +138,7 @@
 				"de": "Der Aufstand der Bauern wurde nach wenigen Monaten blutig niedergeschlagen.",
 				"en": "The peasants' uprising was bloodily crushed after a few months."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

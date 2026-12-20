@@ -12,7 +12,7 @@
 				"de": "Moderne Stadtplanung muss Klimaschutz und bezahlbaren Wohnraum zugleich berücksichtigen.",
 				"en": "Modern urban planning has to take climate protection and affordable housing into account at the same time."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wohnungsnot",
@@ -24,7 +24,7 @@
 				"de": "Besonders junge Familien leiden unter der Wohnungsnot in den Großstädten.",
 				"en": "Young families in particular suffer from the housing shortage in the big cities."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "neubau",
@@ -37,7 +37,7 @@
 				"de": "Der Neubau am Hafen soll bis nächstes Jahr bezugsfertig sein.",
 				"en": "The new building at the harbour is supposed to be ready to move into by next year."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bebauungsplan",
@@ -50,7 +50,7 @@
 				"de": "Laut Bebauungsplan dürfen in diesem Viertel keine Gebäude höher als fünf Stockwerke entstehen.",
 				"en": "According to the zoning plan, no buildings taller than five storeys may be built in this district."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gruenflaeche",
@@ -63,7 +63,7 @@
 				"de": "Jede neue Siedlung sollte genug Grünflächen zum Spielen und Erholen enthalten.",
 				"en": "Every new housing estate should contain enough green spaces for play and relaxation."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sanieren",
@@ -74,7 +74,7 @@
 				"de": "Die Stadt lässt das alte Schulgebäude für mehrere Millionen Euro sanieren.",
 				"en": "The city is having the old school building refurbished for several million euros."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "abreissen",
@@ -85,7 +85,7 @@
 				"de": "Man will die leerstehende Fabrik abreißen und dort neue Wohnungen bauen.",
 				"en": "They want to demolish the empty factory and build new flats there."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "renovieren",
@@ -96,7 +96,7 @@
 				"de": "Wir renovieren im Sommer die Küche und streichen alle Wände neu.",
 				"en": "We are renovating the kitchen in summer and repainting all the walls."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wohnblock",
@@ -109,7 +109,7 @@
 				"de": "Der graue Wohnblock aus den Siebzigern wirkt auf viele Besucher abschreckend.",
 				"en": "The grey block of flats from the seventies looks off-putting to many visitors."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "stadtrand",
@@ -122,7 +122,7 @@
 				"de": "Am Stadtrand entstehen neue Einfamilienhäuser mit großen Gärten.",
 				"en": "New detached houses with large gardens are being built on the outskirts of the city."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verdichtung",
@@ -134,7 +134,7 @@
 				"de": "Durch Verdichtung soll weniger Fläche für neue Wohnungen verbraucht werden.",
 				"en": "Densification is meant to ensure that less land is used up for new flats."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

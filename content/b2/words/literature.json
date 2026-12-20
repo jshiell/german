@@ -13,7 +13,7 @@
 				"de": "Die Handlung des Romans spielt in einer kleinen Stadt während des Krieges.",
 				"en": "The plot of the novel is set in a small town during the war."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "figur",
@@ -26,7 +26,7 @@
 				"de": "Welche Figur im Roman hat dir am besten gefallen?",
 				"en": "Which character in the novel did you like best?"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "erzaehler",
@@ -40,7 +40,7 @@
 				"de": "Der Erzähler schildert die Ereignisse aus der Sicht eines kleinen Jungen.",
 				"en": "The narrator describes the events from the point of view of a small boy."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kapitel",
@@ -53,7 +53,7 @@
 				"de": "Im letzten Kapitel löst sich endlich das Geheimnis um den verschwundenen Brief.",
 				"en": "In the last chapter the mystery of the missing letter is finally solved."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "maerchen",
@@ -66,7 +66,7 @@
 				"de": "Meine Großmutter erzählte uns abends oft ein Märchen vor dem Einschlafen.",
 				"en": "My grandmother often told us a fairy tale in the evening before we fell asleep."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zitat",
@@ -79,7 +79,7 @@
 				"de": "In seinem Aufsatz verwendet er ein Zitat von Goethe als Einstieg.",
 				"en": "In his essay he uses a quotation from Goethe as an opening."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "uebersetzung",
@@ -92,7 +92,7 @@
 				"de": "Die deutsche Übersetzung des Romans ist erst letztes Jahr erschienen.",
 				"en": "The German translation of the novel was only published last year."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verfassen",
@@ -103,7 +103,7 @@
 				"de": "Die Autorin verfasste ihren ersten Roman innerhalb von nur sechs Monaten.",
 				"en": "The author wrote her first novel in only six months."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "uebersetzen",
@@ -114,7 +114,7 @@
 				"de": "Kannst du mir helfen, diesen schwierigen Brief ins Englische zu übersetzen?",
 				"en": "Can you help me translate this difficult letter into English?"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zitieren",
@@ -125,7 +125,7 @@
 				"de": "In ihrer Rede zitierte die Ministerin einen bekannten Satz von Kant.",
 				"en": "In her speech the minister quoted a well-known sentence by Kant."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "lektuere",
@@ -138,7 +138,7 @@
 				"de": "Für die lange Zugfahrt habe ich genug Lektüre dabei.",
 				"en": "I have enough reading matter with me for the long train journey."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

@@ -12,7 +12,7 @@
 				"de": "Ethik fragt danach, was gutes Handeln ausmacht und wie man es begründen kann.",
 				"en": "Ethics asks what constitutes right action and how it can be justified."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "moral",
@@ -24,7 +24,7 @@
 				"de": "Politiker sollten nicht nur von Moral reden, sondern auch danach handeln.",
 				"en": "Politicians should not just talk about morals but also act accordingly."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gewissen",
@@ -36,7 +36,7 @@
 				"de": "Er hatte ein schlechtes Gewissen, weil er seine Freundin belogen hatte.",
 				"en": "He had a guilty conscience because he had lied to his girlfriend."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "glaube",
@@ -48,7 +48,7 @@
 				"de": "Der Glaube an eine bessere Zukunft gab den Menschen Kraft.",
 				"en": "The belief in a better future gave people strength."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "religion",
@@ -61,7 +61,7 @@
 				"de": "Religion spielt im Alltag vieler Familien weiterhin eine wichtige Rolle.",
 				"en": "Religion continues to play an important role in the everyday life of many families."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "toleranz",
@@ -73,7 +73,7 @@
 				"de": "Das Zusammenleben in einer vielfältigen Gesellschaft braucht gegenseitige Toleranz und Respekt.",
 				"en": "Living together in a diverse society requires mutual tolerance and respect."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wert",
@@ -86,7 +86,7 @@
 				"de": "Für mich hat Ehrlichkeit einen höheren Wert als schneller Erfolg.",
 				"en": "For me, honesty has a higher value than quick success."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wuerde",
@@ -98,7 +98,7 @@
 				"de": "Die Würde des Menschen ist unantastbar, so steht es im Grundgesetz.",
 				"en": "Human dignity is inviolable, as it says in the Basic Law."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "pflicht",
@@ -111,7 +111,7 @@
 				"de": "Es ist die Pflicht jedes Arztes, Verletzten sofort zu helfen.",
 				"en": "It is every doctor's duty to help the injured immediately."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "dilemma",
@@ -124,7 +124,7 @@
 				"de": "Die Ärztin stand vor einem Dilemma, denn beide Entscheidungen hätten schlimme Folgen gehabt.",
 				"en": "The doctor faced a dilemma, because either decision would have had terrible consequences."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "mitgefuehl",
@@ -136,7 +136,7 @@
 				"de": "Mit großem Mitgefühl hörte sie dem weinenden Nachbarn zu.",
 				"en": "She listened to the crying neighbour with great compassion."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

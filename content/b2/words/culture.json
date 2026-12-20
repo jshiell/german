@@ -12,7 +12,7 @@
 				"de": "Die Stadt will das kulturelle Erbe der Altstadt für kommende Generationen bewahren.",
 				"en": "The city wants to preserve the old town's cultural heritage for future generations."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "auffuehrung",
@@ -25,7 +25,7 @@
 				"de": "Die Aufführung im Stadttheater dauerte fast drei Stunden und war komplett ausverkauft.",
 				"en": "The performance at the municipal theatre lasted almost three hours and was completely sold out."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "festival",
@@ -38,7 +38,7 @@
 				"de": "Jedes Jahr im Sommer zieht das Festival tausende Musikfans in die kleine Gemeinde.",
 				"en": "Every summer the festival draws thousands of music fans to the small town."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kultur",
@@ -51,7 +51,7 @@
 				"de": "In einer fremden Kultur fallen einem zuerst die alltäglichen Gesten und Gewohnheiten auf.",
 				"en": "In an unfamiliar culture, you first notice the everyday gestures and habits."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "auffuehren",
@@ -62,7 +62,7 @@
 				"de": "Die Schulklasse möchte am Jahresende ein selbst geschriebenes Theaterstück aufführen.",
 				"en": "The class would like to perform a play they wrote themselves at the end of the year."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ausstellen",
@@ -73,7 +73,7 @@
 				"de": "Das Museum will im Herbst mehrere unbekannte Gemälde des Malers ausstellen.",
 				"en": "The museum wants to exhibit several unknown paintings by the artist in autumn."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "brauch",
@@ -86,7 +86,7 @@
 				"de": "Es ist ein alter Brauch in unserem Dorf, im Frühling einen Baum zu schmücken.",
 				"en": "It is an old custom in our village to decorate a tree in spring."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "skulptur",
@@ -99,7 +99,7 @@
 				"de": "Vor dem Rathaus steht eine große Skulptur aus rostigem Stahl.",
 				"en": "In front of the town hall stands a large sculpture made of rusty steel."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kulisse",
@@ -112,7 +112,7 @@
 				"de": "Als Kulisse des Theaterstücks dienten bemalte Holzplatten und ein paar alte Möbel.",
 				"en": "Painted wooden panels and a few old pieces of furniture served as the backdrop of the play."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ensemble",
@@ -125,7 +125,7 @@
 				"de": "Das Ensemble probt seit Wochen für die Premiere des neuen Stücks.",
 				"en": "The ensemble has been rehearsing for weeks for the premiere of the new play."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

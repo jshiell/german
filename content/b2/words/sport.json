@@ -13,7 +13,7 @@
 				"de": "Der überraschende Sieg im Finale machte die Spieler über Nacht berühmt.",
 				"en": "The surprising victory in the final made the players famous overnight."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "niederlage",
@@ -26,7 +26,7 @@
 				"de": "Nach der bitteren Niederlage blieb die Mannschaft lange schweigend in der Kabine.",
 				"en": "After the bitter defeat the team stayed in the changing room in silence for a long time."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schiedsrichter",
@@ -40,7 +40,7 @@
 				"de": "Der Schiedsrichter zeigte dem Verteidiger wegen eines groben Fouls die Rote Karte.",
 				"en": "The referee showed the defender a red card for a serious foul."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "meister",
@@ -54,7 +54,7 @@
 				"de": "Der FC Bayern wurde zum zehnten Mal in Folge deutscher Meister.",
 				"en": "FC Bayern became German champions for the tenth time in a row."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "doping",
@@ -66,7 +66,7 @@
 				"de": "Wegen Dopings wurde der Radfahrer für vier Jahre gesperrt.",
 				"en": "The cyclist was banned for four years because of doping."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ehrgeiz",
@@ -78,7 +78,7 @@
 				"de": "Mit großem Ehrgeiz trainierte die junge Schwimmerin jeden Morgen vor der Schule.",
 				"en": "With great ambition the young swimmer trained every morning before school."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "meisterschaft",
@@ -91,7 +91,7 @@
 				"de": "Bei der Meisterschaft gewann sie überraschend zwei Goldmedaillen.",
 				"en": "At the championship she surprisingly won two gold medals."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "turnier",
@@ -104,7 +104,7 @@
 				"de": "Zum Turnier im Juli haben sich über zweihundert Teams angemeldet.",
 				"en": "More than two hundred teams have registered for the tournament in July."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "antreten",
@@ -115,7 +115,7 @@
 				"de": "Am Samstag tritt unsere Mannschaft gegen den Tabellenführer an.",
 				"en": "On Saturday our team competes against the league leaders."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "spitzensport",
@@ -127,7 +127,7 @@
 				"de": "Im Spitzensport entscheiden oft winzige Unterschiede über Erfolg oder Misserfolg.",
 				"en": "In elite sport, tiny differences often decide between success and failure."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "rekord",
@@ -140,7 +140,7 @@
 				"de": "Sie brach den alten Rekord über hundert Meter um zwei Zehntelsekunden.",
 				"en": "She broke the old hundred-metre record by two tenths of a second."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

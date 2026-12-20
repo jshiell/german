@@ -13,7 +13,7 @@
 				"de": "Ohne gute Infrastruktur können sich ländliche Regionen wirtschaftlich kaum entwickeln.",
 				"en": "Without good infrastructure, rural regions can hardly develop economically."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verkehrsnetz",
@@ -26,7 +26,7 @@
 				"de": "Das Verkehrsnetz der Hauptstadt umfasst Busse, Straßenbahnen und mehrere U-Bahn-Linien.",
 				"en": "The capital's transport network includes buses, trams and several underground lines."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "baustelle",
@@ -39,7 +39,7 @@
 				"de": "Wegen der Baustelle auf der Hauptstraße müssen Autofahrer einen Umweg nehmen.",
 				"en": "Because of the roadworks on the main road, drivers have to take a detour."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "tunnel",
@@ -52,7 +52,7 @@
 				"de": "Der neue Tunnel verkürzt die Fahrt durch die Alpen um fast eine Stunde.",
 				"en": "The new tunnel shortens the journey through the Alps by almost an hour."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gueterverkehr",
@@ -64,7 +64,7 @@
 				"de": "Politiker wollen den Güterverkehr stärker von der Straße auf die Schiene verlagern.",
 				"en": "Politicians want to shift more freight transport from road to rail."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "leitung",
@@ -77,7 +77,7 @@
 				"de": "Bei den Bauarbeiten wurde versehentlich eine Leitung beschädigt, und das Wasser fiel aus.",
 				"en": "A pipe was accidentally damaged during the construction work, and the water supply failed."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "stromnetz",
@@ -90,7 +90,7 @@
 				"de": "Das Stromnetz ist an heißen Sommertagen manchmal stark überlastet.",
 				"en": "The power grid is sometimes heavily overloaded on hot summer days."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ausbauen",
@@ -101,7 +101,7 @@
 				"de": "Bis 2030 will der Bund das Glasfasernetz in allen Gemeinden ausbauen.",
 				"en": "By 2030 the federal government wants to expand the fibre-optic network in all municipalities."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "erschliessen",
@@ -112,7 +112,7 @@
 				"de": "Das neue Gewerbegebiet wird durch eine zweispurige Straße erschlossen.",
 				"en": "The new industrial estate is being opened up by a two-lane road."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verkehrsknotenpunkt",
@@ -125,7 +125,7 @@
 				"de": "Der Hauptbahnhof ist ein wichtiger Verkehrsknotenpunkt für ganz Norddeutschland.",
 				"en": "The main station is an important transport hub for the whole of northern Germany."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "anbindung",
@@ -138,7 +138,7 @@
 				"de": "Das Dorf hat leider keine gute Anbindung an den öffentlichen Nahverkehr.",
 				"en": "Unfortunately the village has no good connection to public transport."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
