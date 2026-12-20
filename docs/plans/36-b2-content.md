@@ -651,6 +651,9 @@ Total: 439 words in 40 decks.
 ## Deviations
 
 - Drafting: `culture` has 10 words, so the total is 439. Deck examples were written by Sonnet sub-agents; the points were drafted by me, `relative-with-preposition` was reworked, and the `aber` item changed from typed to choice. The echo script misses near-echoes. Extra fix commits after the language review: `bdf21f9`, `bc9d48c`, `f9cb7ea`, `c7954ca`, `0620ae8`. Plan 37 (`docs/plans/37-b2-review-fixes.md`) then resolved the second review.
+- Four glosses differ from the Word lists as first committed: `oeffentlichkeit` ("the public", `f639c0a`), `besatzung` ("occupation (military)", `d43ec75`), `lust` and `hinweis` (`72e3987`). They disambiguate; no reason was given in the commit bodies.
+- The language review (cycle 11) and its fixes went in bundled commits, not one fix commit per theme: `0620ae8` adds the review and fixes batches G to I together, and the calibration commits `bdf21f9` and `f9cb7ea` do the same.
+- The `wo(r)-` relatives moved from `relative-with-preposition` (decision 2, batch H) to `relative-was-wo` in the `0620ae8` rework: the explanation covers `worüber` and the item uses `woran`. The choice options of `relative-with-preposition` are bare pronouns, not whole phrases (decision 7); the review's `worüber` item suggestion for that point was not applied.
 - User review: batches A to I reviewed with no changes; one flip commit per batch ("Mark plan 36 batch X reviewed"), `3195c4b` to `57cbe66`.
 - Final results: B2 released. `npm run content-report`: B2 439/439 words reviewed, 20 points, 100/100 items reviewed, released. Gate: lint, check (0 errors), `npm test`, `validate-content` and 238 e2e tests pass. `npm run build` on the real `content/` includes B2, and `sirv build --single 200.html` served `/flashcards/b2-politics` and `/grammar/konjunktiv2-past` with 200. The browser smoke test of a deck, a study session and a point is left to you.
 
