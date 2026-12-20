@@ -1,0 +1,51 @@
+{
+	"id": "passive-konjunktiv2",
+	"level": "B2",
+	"title": "Passive with Konjunktiv II",
+	"explanation": "The passive with Konjunktiv II says what would be done. Use würde + Partizip II + werden: Das Haus würde gebaut werden. With a modal, only the modal changes: Das Haus könnte gebaut werden.\n\nFor the past use wäre + Partizip II + worden: Das Haus wäre früher gebaut worden. With a modal use hätte + Partizip II + werden + modal: Es hätte früher gebaut werden können.",
+	"reviewed": true,
+	"items": [
+		{
+			"id": "passive-konjunktiv2-muessen",
+			"type": "typed",
+			"sentence": "Der Vertrag ___ eigentlich noch einmal geprüft werden. (müssen, Konjunktiv II)",
+			"translation": "The contract really ought to be checked once more.",
+			"accepted": ["müsste"],
+			"reviewed": true
+		},
+		{
+			"id": "passive-konjunktiv2-worden",
+			"type": "typed",
+			"sentence": "Ohne den Streik wäre das Paket gestern geliefert ___. (werden)",
+			"translation": "Without the strike the parcel would have been delivered yesterday.",
+			"accepted": ["worden"],
+			"reviewed": true
+		},
+		{
+			"id": "passive-konjunktiv2-konzert",
+			"type": "choice",
+			"sentence": "Bei besserem Wetter ___ das Konzert nicht abgesagt worden.",
+			"translation": "In better weather the concert would not have been cancelled.",
+			"accepted": ["wäre"],
+			"distractors": ["hätte", "würde", "wurde"],
+			"reviewed": true
+		},
+		{
+			"id": "passive-konjunktiv2-fehler",
+			"type": "choice",
+			"sentence": "Der Fehler hätte früher bemerkt werden ___.",
+			"translation": "The mistake should have been noticed earlier.",
+			"accepted": ["müssen"],
+			"distractors": ["gemusst", "musste", "müsste"],
+			"reviewed": true
+		},
+		{
+			"id": "passive-konjunktiv2-schule",
+			"type": "typed",
+			"sentence": "Mit mehr Geld ___ die Schule schon längst renoviert worden. (sein)",
+			"translation": "With more money the school would have been renovated long ago.",
+			"accepted": ["wäre"],
+			"reviewed": true
+		}
+	]
+}

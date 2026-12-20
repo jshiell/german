@@ -1,0 +1,51 @@
+{
+	"id": "als-ob",
+	"level": "B2",
+	"title": "als ob + Konjunktiv II",
+	"explanation": "Als ob (as if) introduces a comparison that is not true or not certain. The verb is in Konjunktiv II and goes to the end: Er redet, als ob er alles könnte.\n\nFor something earlier use hätte or wäre + Partizip II. Without ob, the verb follows als: Sie lächelt, als wäre nichts passiert.\n\nKonjunktiv I (sei, wisse, habe) is also correct here, but Konjunktiv II is more common.",
+	"reviewed": true,
+	"items": [
+		{
+			"id": "als-ob-sein",
+			"type": "typed",
+			"sentence": "Er tut so, als ob er reich ___. (sein)",
+			"translation": "He acts as if he were rich.",
+			"accepted": ["wäre", "sei"],
+			"reviewed": true
+		},
+		{
+			"id": "als-ob-wissen",
+			"type": "typed",
+			"sentence": "Sie redet, als ob sie alles ___. (wissen)",
+			"translation": "She talks as if she knew everything.",
+			"accepted": ["wüsste", "wisse"],
+			"reviewed": true
+		},
+		{
+			"id": "als-ob-regnen",
+			"type": "choice",
+			"sentence": "Es sieht aus, als ob es bald regnen ___.",
+			"translation": "It looks as if it will rain soon.",
+			"accepted": ["würde"],
+			"distractors": ["wäre", "hätte"],
+			"reviewed": true
+		},
+		{
+			"id": "als-ob-gearbeitet",
+			"type": "choice",
+			"sentence": "Er sieht aus, als ob er die ganze Nacht gearbeitet ___.",
+			"translation": "He looks as if he had worked all night.",
+			"accepted": ["hätte"],
+			"distractors": ["wäre", "würde", "wurde"],
+			"reviewed": true
+		},
+		{
+			"id": "als-ob-haben",
+			"type": "typed",
+			"sentence": "Sie tat so, als ___ sie nichts gehört. (haben)",
+			"translation": "She acted as if she had heard nothing.",
+			"accepted": ["hätte", "habe"],
+			"reviewed": true
+		}
+	]
+}
