@@ -13,7 +13,7 @@
 				"de": "Das Gericht verschob die Verhandlung wegen der Erkrankung des Angeklagten.",
 				"en": "The court postponed the hearing because of the defendant's illness."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "richter",
@@ -27,7 +27,7 @@
 				"de": "Der Richter hörte sich zuerst in Ruhe die Argumente beider Seiten an.",
 				"en": "The judge first calmly listened to the arguments of both sides."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "anwalt",
@@ -41,7 +41,7 @@
 				"de": "Mein Anwalt rät mir, den Vertrag nicht ohne Prüfung zu unterschreiben.",
 				"en": "My lawyer advises me not to sign the contract without having it checked."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zeuge",
@@ -55,7 +55,7 @@
 				"de": "Ein Zeuge hatte den Unfall von seinem Balkon aus genau beobachtet.",
 				"en": "A witness had watched the accident closely from his balcony."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "urteil",
@@ -68,7 +68,7 @@
 				"de": "Das Urteil wurde am Freitagmorgen im vollen Gerichtssaal verkündet.",
 				"en": "The verdict was announced on Friday morning in the packed courtroom."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verbrechen",
@@ -81,7 +81,7 @@
 				"de": "Die Polizei konnte das Verbrechen innerhalb weniger Tage aufklären.",
 				"en": "The police were able to solve the crime within a few days."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "taeter",
@@ -95,7 +95,7 @@
 				"de": "Die Täter flohen mit einem gestohlenen Auto in Richtung Autobahn.",
 				"en": "The offenders fled towards the motorway in a stolen car."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "opfer",
@@ -108,7 +108,7 @@
 				"de": "Das Opfer erstattete noch in der Nacht Anzeige bei der Polizei.",
 				"en": "The victim reported the matter to the police that very night."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "klage",
@@ -121,7 +121,7 @@
 				"de": "Die Mieter reichten gegen die erhebliche Mieterhöhung eine Klage ein.",
 				"en": "The tenants filed a lawsuit against the substantial rent increase."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verurteilen",
@@ -132,7 +132,7 @@
 				"de": "Das Landgericht verurteilte den Betrüger zu drei Jahren Haft.",
 				"en": "The regional court convicted the fraudster and sentenced him to three years in prison."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "beweisen",
@@ -143,7 +143,7 @@
 				"de": "Der Staatsanwalt konnte die Schuld des Mannes nicht eindeutig beweisen.",
 				"en": "The public prosecutor could not clearly prove the man's guilt."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

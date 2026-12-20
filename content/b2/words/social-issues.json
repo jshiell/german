@@ -12,7 +12,7 @@
 				"de": "Armut ist in reichen Ländern oft weniger sichtbar als anderswo.",
 				"en": "Poverty is often less visible in rich countries than elsewhere."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gleichberechtigung",
@@ -24,7 +24,7 @@
 				"de": "Die Gleichberechtigung von Frauen und Männern steht seit Jahrzehnten im Grundgesetz.",
 				"en": "Equal rights for women and men have been in the Basic Law for decades."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gerechtigkeit",
@@ -36,7 +36,7 @@
 				"de": "Viele Demonstranten fordern mehr soziale Gerechtigkeit bei der Verteilung der Steuerlast.",
 				"en": "Many demonstrators demand more social justice in how the tax burden is distributed."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vorurteil",
@@ -49,7 +49,7 @@
 				"de": "Er kämpft seit Jahren gegen das Vorurteil, Jugendliche seien grundsätzlich unhöflich.",
 				"en": "For years he has fought against the prejudice that teenagers are rude by nature."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "diskriminierung",
@@ -62,7 +62,7 @@
 				"de": "Die Diskriminierung bei der Wohnungssuche ist leider noch immer weit verbreitet.",
 				"en": "Discrimination in the search for housing is unfortunately still widespread."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "konflikt",
@@ -75,7 +75,7 @@
 				"de": "Der Konflikt zwischen den Nachbarn eskalierte, als der Baum gefällt wurde.",
 				"en": "The conflict between the neighbours escalated when the tree was felled."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gewalt",
@@ -87,7 +87,7 @@
 				"de": "Schulen sollten Kindern beibringen, Streit ohne Gewalt zu lösen.",
 				"en": "Schools should teach children to resolve disputes without violence."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kluft",
@@ -100,7 +100,7 @@
 				"de": "Die Kluft zwischen Arm und Reich wird in vielen Städten größer.",
 				"en": "The divide between rich and poor is growing in many cities."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "generation",
@@ -113,7 +113,7 @@
 				"de": "Die junge Generation sorgt sich vor allem um den Klimawandel und steigende Mieten.",
 				"en": "The younger generation worries above all about climate change and rising rents."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wohlstand",
@@ -125,7 +125,7 @@
 				"de": "Der Wohlstand des Landes beruht seit langem auf Industrie und Export.",
 				"en": "The country's prosperity has long been based on industry and exports."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "benachteiligen",
@@ -136,7 +136,7 @@
 				"de": "Das neue Schulsystem darf Kinder aus ärmeren Familien nicht benachteiligen.",
 				"en": "The new school system must not disadvantage children from poorer families."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

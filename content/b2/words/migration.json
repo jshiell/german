@@ -12,7 +12,7 @@
 				"de": "Die Einwanderung qualifizierter Fachkräfte soll künftig deutlich einfacher werden.",
 				"en": "The immigration of qualified skilled workers is supposed to become much easier in future."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fluechtling",
@@ -25,7 +25,7 @@
 				"de": "Der Flüchtling lernte in wenigen Monaten erstaunlich gut Deutsch.",
 				"en": "The refugee learned German surprisingly well within a few months."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "asyl",
@@ -37,7 +37,7 @@
 				"de": "Wer politisch verfolgt wird, kann in Deutschland Asyl beantragen.",
 				"en": "Anyone who is politically persecuted can apply for asylum in Germany."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "heimat",
@@ -49,7 +49,7 @@
 				"de": "Nach zwanzig Jahren im Ausland sehnte sie sich nach ihrer Heimat zurück.",
 				"en": "After twenty years abroad she longed to return to her home country."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "integration",
@@ -61,7 +61,7 @@
 				"de": "Gute Sprachkurse sind der wichtigste Schlüssel zur Integration neuer Nachbarn.",
 				"en": "Good language courses are the most important key to the integration of new neighbours."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "auslaender",
@@ -75,7 +75,7 @@
 				"de": "Als Ausländer muss man in vielen Ländern eine Arbeitserlaubnis beantragen.",
 				"en": "As a foreigner, in many countries you have to apply for a work permit."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "staatsbuergerschaft",
@@ -88,7 +88,7 @@
 				"de": "Für die deutsche Staatsbürgerschaft braucht man einen Sprachtest und einen Nachweis über Einkommen.",
 				"en": "For German citizenship you need a language test and proof of income."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "aufenthaltserlaubnis",
@@ -101,7 +101,7 @@
 				"de": "Seine Aufenthaltserlaubnis läuft im März ab, deshalb muss er sie verlängern lassen.",
 				"en": "His residence permit expires in March, so he has to have it renewed."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "migrant",
@@ -115,7 +115,7 @@
 				"de": "Viele Migranten arbeiten in der Pflege, auf dem Bau oder in der Gastronomie.",
 				"en": "Many migrants work in care, construction or catering."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "herkunft",
@@ -127,7 +127,7 @@
 				"de": "Die Herkunft eines Kindes sollte nicht über seinen Schulerfolg entscheiden.",
 				"en": "A child's origin should not determine their success at school."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "einbuergerung",
@@ -140,7 +140,7 @@
 				"de": "Nach acht Jahren im Land beantragte die Familie ihre Einbürgerung.",
 				"en": "After eight years in the country the family applied for naturalisation."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

@@ -13,7 +13,7 @@
 				"de": "Eine neue Studie belegt, dass Schlafmangel die Konzentration deutlich verschlechtert.",
 				"en": "A new study shows that lack of sleep clearly worsens concentration."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "theorie",
@@ -26,7 +26,7 @@
 				"de": "Die Theorie des Forschers wurde lange von der Fachwelt abgelehnt.",
 				"en": "The researcher's theory was rejected by the scientific community for a long time."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "erkenntnis",
@@ -39,7 +39,7 @@
 				"de": "Aus den Experimenten gewannen die Forscher wichtige neue Erkenntnisse über das Gehirn.",
 				"en": "From the experiments the researchers gained important new insights into the brain."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "annahme",
@@ -52,7 +52,7 @@
 				"de": "Die Annahme, dass Kinder früher mehr lasen, lässt sich nicht belegen.",
 				"en": "The assumption that children used to read more cannot be substantiated."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "methode",
@@ -65,7 +65,7 @@
 				"de": "Für ihre Arbeit wählte sie eine qualitative Methode mit ausführlichen Interviews.",
 				"en": "For her work she chose a qualitative method with detailed interviews."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wissenschaftler",
@@ -79,7 +79,7 @@
 				"de": "Der Wissenschaftler präsentierte seine Ergebnisse auf einem internationalen Kongress in Wien.",
 				"en": "The scientist presented his results at an international congress in Vienna."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "umfrage",
@@ -92,7 +92,7 @@
 				"de": "Laut einer aktuellen Umfrage sind die meisten Deutschen für ein Tempolimit.",
 				"en": "According to a recent survey, most Germans are in favour of a speed limit."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "statistik",
@@ -105,7 +105,7 @@
 				"de": "Die Statistik zeigt, dass immer weniger Menschen auf dem Land wohnen.",
 				"en": "The statistics show that fewer and fewer people live in the countryside."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "erforschen",
@@ -116,7 +116,7 @@
 				"de": "Ein Team der Universität erforscht, wie sich Bienen im Dunkeln orientieren.",
 				"en": "A university team is researching how bees find their way in the dark."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nachweisen",
@@ -127,7 +127,7 @@
 				"de": "Den Zusammenhang zwischen Ernährung und Stimmung konnten die Forscher eindeutig nachweisen.",
 				"en": "The researchers were able to clearly demonstrate the connection between diet and mood."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schlussfolgern",
@@ -138,7 +138,7 @@
 				"de": "Aus den Messwerten schlussfolgerte der Ingenieur, dass die Brücke repariert werden muss.",
 				"en": "From the measurements the engineer concluded that the bridge must be repaired."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

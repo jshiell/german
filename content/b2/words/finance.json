@@ -13,7 +13,7 @@
 				"de": "Wir zahlen die Hypothek für unser Haus noch zwanzig Jahre lang ab.",
 				"en": "We will be paying off the mortgage on our house for another twenty years."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zins",
@@ -26,7 +26,7 @@
 				"de": "Bei diesem Kredit ist der Zins in den ersten fünf Jahren fest.",
 				"en": "With this loan, the interest rate is fixed for the first five years."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "boerse",
@@ -39,7 +39,7 @@
 				"de": "An der Börse fielen die Kurse nach der überraschenden Nachricht kräftig.",
 				"en": "On the stock exchange, prices fell sharply after the surprising news."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "aktie",
@@ -52,7 +52,7 @@
 				"de": "Er hat vor Jahren Aktien des Energiekonzerns geerbt.",
 				"en": "Years ago he inherited shares in the energy corporation."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "rente",
@@ -65,7 +65,7 @@
 				"de": "Meine Großmutter lebt von einer kleinen Rente und etwas Erspartem.",
 				"en": "My grandmother lives on a small pension and some savings."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "inflation",
@@ -77,7 +77,7 @@
 				"de": "Wegen der hohen Inflation sind die Lebensmittelpreise im letzten Jahr stark gestiegen.",
 				"en": "Because of high inflation, food prices rose sharply last year."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "haushalt",
@@ -90,7 +90,7 @@
 				"de": "Der Haushalt der Stadt sieht mehr Geld für Schulen und Kitas vor.",
 				"en": "The city's budget provides more money for schools and nurseries."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "investition",
@@ -103,7 +103,7 @@
 				"de": "Die Investition in neue Maschinen zahlte sich schon nach zwei Jahren aus.",
 				"en": "The investment in new machines paid off after only two years."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "investieren",
@@ -114,7 +114,7 @@
 				"de": "Viele junge Leute möchten ihr Erspartes lieber in Fonds investieren.",
 				"en": "Many young people would rather invest their savings in funds."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "finanzieren",
@@ -125,7 +125,7 @@
 				"de": "Sie finanziert ihr Studium durch einen Nebenjob und ein Stipendium.",
 				"en": "She finances her studies through a part-time job and a scholarship."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "defizit",
@@ -138,7 +138,7 @@
 				"de": "Das Defizit der Gemeinde wuchs trotz aller Sparmaßnahmen weiter an.",
 				"en": "The municipality's deficit kept growing despite all the cost-cutting measures."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

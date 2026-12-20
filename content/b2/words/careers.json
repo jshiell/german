@@ -13,7 +13,7 @@
 				"de": "Zum Vorstellungsgespräch sollten Sie pünktlich und gut vorbereitet erscheinen.",
 				"en": "You should arrive on time and well prepared for the job interview."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "befoerderung",
@@ -26,7 +26,7 @@
 				"de": "Nach fünf Jahren bekam sie endlich die ersehnte Beförderung zur Abteilungsleiterin.",
 				"en": "After five years she finally got the longed-for promotion to head of department."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vorgesetzte",
@@ -39,7 +39,7 @@
 				"de": "Mein Vorgesetzter lobt mich selten, aber er hört mir immer aufmerksam zu.",
 				"en": "My superior rarely praises me, but he always listens to me attentively."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fortbildung",
@@ -53,7 +53,7 @@
 				"de": "Die Firma bezahlt jedem Mitarbeiter im Jahr eine Fortbildung zum Thema Datenschutz.",
 				"en": "The company pays for each employee to take a further training course on data protection every year."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "betrieb",
@@ -66,7 +66,7 @@
 				"de": "Der Betrieb stellt seit Jahrzehnten Werkzeuge für Handwerker in der Region her.",
 				"en": "The firm has been making tools for tradespeople in the region for decades."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "karriere",
@@ -79,7 +79,7 @@
 				"de": "Für ihre Karriere zog sie von Leipzig nach München.",
 				"en": "She moved from Leipzig to Munich for her career."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "einstellen",
@@ -90,7 +90,7 @@
 				"de": "Im Herbst will das Krankenhaus zwanzig neue Pflegekräfte einstellen.",
 				"en": "In the autumn the hospital wants to hire twenty new nursing staff."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "entlassen",
@@ -101,7 +101,7 @@
 				"de": "Wegen der schlechten Auftragslage entlässt der Chef mehrere Angestellte.",
 				"en": "Because of the poor order situation, the boss is dismissing several employees."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "aufstieg",
@@ -114,7 +114,7 @@
 				"de": "Ein Studium ist heute oft die Voraussetzung für den beruflichen Aufstieg.",
 				"en": "A degree is often the prerequisite for career advancement today."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "berufserfahrung",
@@ -126,7 +126,7 @@
 				"de": "Für diese Stelle brauchen Sie mindestens drei Jahre Berufserfahrung im Vertrieb.",
 				"en": "For this position you need at least three years of work experience in sales."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "arbeitsverhaeltnis",
@@ -139,7 +139,7 @@
 				"de": "Das befristete Arbeitsverhältnis endet automatisch nach zwei Jahren, wenn es nicht verlängert wird.",
 				"en": "The fixed-term employment relationship ends automatically after two years unless it is extended."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

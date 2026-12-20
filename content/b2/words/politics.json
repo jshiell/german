@@ -13,7 +13,7 @@
 				"de": "Das Parlament hat gestern lange über das neue Klimagesetz diskutiert.",
 				"en": "Parliament debated the new climate law at length yesterday."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "abgeordnete",
@@ -26,7 +26,7 @@
 				"de": "Der Abgeordnete beantwortete im Wahlkreis geduldig die Fragen der Bürger.",
 				"en": "The member of parliament patiently answered the citizens' questions in his constituency."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "waehler",
@@ -40,7 +40,7 @@
 				"de": "Viele Wähler waren mit der Politik der Regierung nicht zufrieden.",
 				"en": "Many voters were not satisfied with the government's policies."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "opposition",
@@ -52,7 +52,7 @@
 				"de": "Die Opposition kritisierte den Haushaltsentwurf als unrealistisch und ungerecht.",
 				"en": "The opposition criticised the draft budget as unrealistic and unfair."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "minister",
@@ -66,7 +66,7 @@
 				"de": "Der Minister kündigte auf der Pressekonferenz eine umfassende Reform an.",
 				"en": "The minister announced a comprehensive reform at the press conference."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verfassung",
@@ -79,7 +79,7 @@
 				"de": "Die Verfassung schützt die Grundrechte jedes einzelnen Menschen im Land.",
 				"en": "The constitution protects the fundamental rights of every individual in the country."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "demokratie",
@@ -92,7 +92,7 @@
 				"de": "In einer Demokratie dürfen die Bürger ihre Regierung frei wählen.",
 				"en": "In a democracy, citizens may freely choose their government."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "buendnis",
@@ -105,7 +105,7 @@
 				"de": "Die beiden Parteien schlossen vor der Wahl ein überraschendes Bündnis.",
 				"en": "The two parties formed a surprising alliance before the election."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "beschluss",
@@ -118,7 +118,7 @@
 				"de": "Der Stadtrat fasste nach hitziger Debatte einen einstimmigen Beschluss.",
 				"en": "After a heated debate, the city council passed a unanimous resolution."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "abstimmung",
@@ -131,7 +131,7 @@
 				"de": "Bei der Abstimmung im Bundestag fehlten mehrere Abgeordnete der Koalition.",
 				"en": "Several coalition members were missing from the vote in the Bundestag."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "amtszeit",
@@ -144,7 +144,7 @@
 				"de": "Während ihrer Amtszeit ließ die Bürgermeisterin zahlreiche neue Radwege bauen.",
 				"en": "During her term of office, the mayor had numerous new cycle paths built."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
