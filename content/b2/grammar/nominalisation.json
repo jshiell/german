@@ -2,16 +2,15 @@
 	"id": "nominalisation",
 	"level": "B2",
 	"title": "Nominalisation: clause to noun phrase",
-	"explanation": "Formal writing often turns a clause into a noun phrase: Weil es stark regnete becomes wegen des starken Regens. The verb becomes a noun and the conjunction becomes a preposition: wegen and trotz take the genitive, nach and bei the dative.\n\nThe subject often becomes a genitive or a possessive: Nachdem die Firma gewachsen war becomes Nach dem Wachstum der Firma.",
+	"explanation": "Formal writing often turns a clause into a noun phrase: Weil es stark regnete becomes wegen des starken Regens. The verb becomes a noun and the conjunction becomes a preposition: wegen and trotz take the genitive, nach and bei the dative.\n\nThe subject often becomes a genitive or a possessive: Nachdem der Zug angekommen war becomes nach der Ankunft des Zuges.",
 	"reviewed": false,
 	"items": [
 		{
 			"id": "nominalisation-wegen",
-			"type": "choice",
-			"sentence": "___ seiner Verspätung musste er allein essen. (because of)",
-			"translation": "Because of his lateness he had to eat alone.",
-			"accepted": ["Wegen"],
-			"distractors": ["Nach", "Trotz", "Während"],
+			"type": "typed",
+			"sentence": "Wegen der ___ des Zuges begann das Treffen später. (sich verspäten)",
+			"translation": "Because of the train's delay the meeting started later.",
+			"accepted": ["Verspätung"],
 			"reviewed": false
 		},
 		{
@@ -26,10 +25,10 @@
 		{
 			"id": "nominalisation-waehrend",
 			"type": "choice",
-			"sentence": "___ der Besprechung klingelte sein Handy. (during)",
-			"translation": "His phone rang during the meeting.",
-			"accepted": ["Während"],
-			"distractors": ["Trotz", "Wegen", "Statt"],
+			"sentence": "Während der ___ des Hauses wohnten wir bei Freunden.",
+			"translation": "During the renovation of the house we lived with friends.",
+			"accepted": ["Renovierung"],
+			"distractors": ["renovieren", "renoviert", "renovierend"],
 			"reviewed": false
 		},
 		{

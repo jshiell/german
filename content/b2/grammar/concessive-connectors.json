@@ -42,11 +42,10 @@
 		},
 		{
 			"id": "concessive-connectors-pruefung",
-			"type": "choice",
-			"sentence": "Sie hat die Prüfung bestanden, ___ sie kaum gelernt hatte.",
+			"type": "typed",
+			"sentence": "Sie hat die Prüfung bestanden, wenngleich sie kaum gelernt ___. (haben, past)",
 			"translation": "She passed the exam, although she had hardly studied.",
-			"accepted": ["wenngleich"],
-			"distractors": ["weil", "sodass", "falls"],
+			"accepted": ["hatte"],
 			"reviewed": false
 		}
 	]
