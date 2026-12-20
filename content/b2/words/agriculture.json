@@ -12,7 +12,7 @@
 				"de": "Die Landwirtschaft beschäftigt in dieser Region immer weniger Menschen.",
 				"en": "Agriculture employs fewer and fewer people in this region."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "landwirt",
@@ -26,7 +26,7 @@
 				"de": "Der Landwirt steht jeden Morgen um fünf Uhr auf und füttert die Kühe.",
 				"en": "The farmer gets up at five every morning and feeds the cows."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ernte",
@@ -39,7 +39,7 @@
 				"de": "Wegen des Regens fiel die Ernte in diesem Sommer deutlich schlechter aus.",
 				"en": "Because of the rain the harvest turned out much worse this summer."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "boden",
@@ -52,7 +52,7 @@
 				"de": "Auf einem fruchtbaren Boden wachsen Kartoffeln und Rüben besonders gut.",
 				"en": "Potatoes and beets grow especially well in fertile soil."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "duenger",
@@ -65,7 +65,7 @@
 				"de": "Zu viel Dünger belastet langfristig das Grundwasser in der Umgebung.",
 				"en": "Too much fertiliser pollutes the groundwater in the surrounding area in the long term."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "getreide",
@@ -77,7 +77,7 @@
 				"de": "Auf diesen Feldern wird vor allem Getreide angebaut, zum Beispiel Weizen und Roggen.",
 				"en": "These fields are mainly used to grow grain, for example wheat and rye."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "viehzucht",
@@ -89,7 +89,7 @@
 				"de": "Im Allgäu spielt die Viehzucht seit Jahrhunderten eine wichtige Rolle.",
 				"en": "In the Allgäu, livestock farming has played an important role for centuries."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bauernhof",
@@ -102,7 +102,7 @@
 				"de": "Meine Großeltern leben auf einem kleinen Bauernhof mit Hühnern und Schafen.",
 				"en": "My grandparents live on a small farm with chickens and sheep."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "duerre",
@@ -115,7 +115,7 @@
 				"de": "Nach der langen Dürre waren viele Felder völlig ausgetrocknet.",
 				"en": "After the long drought many fields were completely dried out."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "pestizid",
@@ -128,7 +128,7 @@
 				"de": "Dieses Pestizid ist in der Europäischen Union seit zwei Jahren verboten.",
 				"en": "This pesticide has been banned in the European Union for two years."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bio-landwirtschaft",
@@ -140,7 +140,7 @@
 				"de": "Die Bio-Landwirtschaft verzichtet auf chemische Mittel und setzt auf natürliche Kreisläufe.",
 				"en": "Organic farming does without chemical agents and relies on natural cycles."
 			},
-			"reviewed": false,
+			"reviewed": true,
 			"alternatives": ["die Biolandwirtschaft"]
 		}
 	]

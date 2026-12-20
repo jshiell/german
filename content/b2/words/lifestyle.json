@@ -12,7 +12,7 @@
 				"de": "Zwischen Arbeit und Freizeit sollte man immer ein gesundes Gleichgewicht halten.",
 				"en": "One should always keep a healthy balance between work and leisure."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ausgleich",
@@ -24,7 +24,7 @@
 				"de": "Als Ausgleich zum Bürojob geht sie dreimal pro Woche schwimmen.",
 				"en": "As a counterbalance to her office job she goes swimming three times a week."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fitness",
@@ -36,7 +36,7 @@
 				"de": "Für seine Fitness fährt er jeden Morgen mit dem Rad zur Arbeit.",
 				"en": "For his fitness he cycles to work every morning."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "entspannung",
@@ -48,7 +48,7 @@
 				"de": "Nach dem langen Tag brauche ich einfach etwas Entspannung auf dem Sofa.",
 				"en": "After the long day I simply need some relaxation on the sofa."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verzicht",
@@ -60,7 +60,7 @@
 				"de": "Der Verzicht auf Zucker fiel ihm in den ersten Wochen sehr schwer.",
 				"en": "Going without sugar was very hard for him in the first weeks."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "genuss",
@@ -73,7 +73,7 @@
 				"de": "Ein Stück dunkle Schokolade ist für mich ein echter Genuss am Abend.",
 				"en": "A piece of dark chocolate is a real pleasure for me in the evening."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "achtsamkeit",
@@ -85,7 +85,7 @@
 				"de": "Mit etwas Achtsamkeit nimmt man die kleinen Dinge im Alltag bewusster wahr.",
 				"en": "With a little mindfulness one notices the small things in daily life more consciously."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sucht",
@@ -98,7 +98,7 @@
 				"de": "Eine Sucht beginnt oft ganz harmlos und wird dann zum ernsten Problem.",
 				"en": "An addiction often begins quite harmlessly and then becomes a serious problem."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "lebensstil",
@@ -111,7 +111,7 @@
 				"de": "Ein ungesunder Lebensstil erhöht langfristig das Risiko für Herzkrankheiten.",
 				"en": "An unhealthy lifestyle raises the long-term risk of heart disease."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-entspannen",
@@ -122,7 +122,7 @@
 				"de": "Am Wochenende möchte ich mich im Garten ein bisschen entspannen.",
 				"en": "At the weekend I would like to relax a bit in the garden."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sich-ernaehren",
@@ -133,7 +133,7 @@
 				"de": "Wer sich gesund ernähren will, sollte viel Gemüse und wenig Fleisch essen.",
 				"en": "Anyone who wants to eat healthily should eat a lot of vegetables and little meat."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

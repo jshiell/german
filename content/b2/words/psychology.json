@@ -12,7 +12,7 @@
 				"de": "Dauerhafter Stress kann die Psyche eines Menschen stark belasten.",
 				"en": "Constant stress can put a heavy strain on a person's psyche."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gedaechtnis",
@@ -25,7 +25,7 @@
 				"de": "Im Alter lässt das Gedächtnis oft nach, vor allem für Namen.",
 				"en": "With age the memory often declines, especially for names."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bewusstsein",
@@ -37,7 +37,7 @@
 				"de": "Nach dem Unfall verlor er für mehrere Minuten das Bewusstsein.",
 				"en": "After the accident he lost consciousness for several minutes."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "selbstbewusstsein",
@@ -49,7 +49,7 @@
 				"de": "Ein gutes Selbstbewusstsein hilft dir, bei Bewerbungsgesprächen ruhig zu bleiben.",
 				"en": "Good self-confidence helps you stay calm in job interviews."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "erinnerung",
@@ -62,7 +62,7 @@
 				"de": "An meine ersten Schuljahre habe ich nur noch wenige Erinnerungen.",
 				"en": "I have only a few recollections left of my first years at school."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "motivation",
@@ -75,7 +75,7 @@
 				"de": "Ohne genug Motivation fällt es schwer, ein schwieriges Ziel zu erreichen.",
 				"en": "Without enough motivation it is hard to reach a difficult goal."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "beduerfnis",
@@ -88,7 +88,7 @@
 				"de": "Jedes Kind hat das Bedürfnis nach Nähe und Sicherheit.",
 				"en": "Every child has a need for closeness and security."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verdraengen",
@@ -99,7 +99,7 @@
 				"de": "Er versucht, die peinliche Szene zu verdrängen, aber sie kehrt immer wieder zurück.",
 				"en": "He tries to repress the embarrassing scene, but it keeps coming back."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "beeinflussen",
@@ -110,7 +110,7 @@
 				"de": "Werbung kann unsere Kaufentscheidungen stärker beeinflussen, als wir glauben.",
 				"en": "Advertising can influence our buying decisions more than we think."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "persoenlichkeit",
@@ -123,7 +123,7 @@
 				"de": "Ihre starke Persönlichkeit beeindruckte schon beim ersten Treffen alle im Raum.",
 				"en": "Her strong personality impressed everyone in the room at the very first meeting."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "unterbewusstsein",
@@ -135,7 +135,7 @@
 				"de": "Manche Träume zeigen Wünsche, die tief im Unterbewusstsein verborgen liegen.",
 				"en": "Some dreams show wishes that lie hidden deep in the subconscious."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

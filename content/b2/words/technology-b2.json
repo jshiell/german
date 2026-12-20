@@ -13,7 +13,7 @@
 				"de": "Die Entwicklung des neuen Motors hat fast sieben Jahre gedauert.",
 				"en": "The development of the new engine took almost seven years."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schnittstelle",
@@ -26,7 +26,7 @@
 				"de": "Über eine offene Schnittstelle können andere Programme auf die Daten zugreifen.",
 				"en": "Other programs can access the data through an open interface."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "datenschutz",
@@ -38,7 +38,7 @@
 				"de": "Beim Datenschutz gelten in Europa deutlich strengere Regeln als in den USA.",
 				"en": "When it comes to data protection, much stricter rules apply in Europe than in the USA."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "datenbank",
@@ -51,7 +51,7 @@
 				"de": "Alle Kundendaten werden in einer zentralen Datenbank auf einem Server gespeichert.",
 				"en": "All customer data is stored in a central database on a server."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "algorithmus",
@@ -64,7 +64,7 @@
 				"de": "Ein komplizierter Algorithmus entscheidet, welche Beiträge zuerst angezeigt werden.",
 				"en": "A complicated algorithm decides which posts are shown first."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "roboter",
@@ -77,7 +77,7 @@
 				"de": "In der Fabrik schweißen Roboter die Karosserien rund um die Uhr zusammen.",
 				"en": "In the factory, robots weld the car bodies together around the clock."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "automatisierung",
@@ -89,7 +89,7 @@
 				"de": "Durch die Automatisierung der Lager gehen viele einfache Arbeitsplätze verloren.",
 				"en": "Through the automation of warehouses, many simple jobs are lost."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verschluesselung",
@@ -101,7 +101,7 @@
 				"de": "Ohne Verschlüsselung könnte jeder die Nachrichten auf dem Weg mitlesen.",
 				"en": "Without encryption, anyone could read the messages along the way."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "programmieren",
@@ -112,7 +112,7 @@
 				"de": "Meine Schwester hat als Kind angefangen, kleine Spiele zu programmieren.",
 				"en": "As a child my sister started to program small games."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "digitalisierung",
@@ -124,7 +124,7 @@
 				"de": "Die Digitalisierung der Verwaltung kommt in vielen Städten nur langsam voran.",
 				"en": "The digitalisation of the administration is progressing only slowly in many cities."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "anwendung",
@@ -137,7 +137,7 @@
 				"de": "Diese Anwendung läuft auf dem Handy genauso zuverlässig wie am Computer.",
 				"en": "This application runs as reliably on the phone as on the computer."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

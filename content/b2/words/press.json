@@ -13,7 +13,7 @@
 				"de": "Die Meldung über den Brand erschien schon am Morgen auf allen Nachrichtenseiten.",
 				"en": "The news item about the fire appeared on all the news sites early in the morning."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kommentar",
@@ -26,7 +26,7 @@
 				"de": "Der Kommentar der Chefredakteurin zur Wahl wurde im Netz viel diskutiert.",
 				"en": "The editor-in-chief's commentary on the election was widely discussed online."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zensur",
@@ -38,7 +38,7 @@
 				"de": "In manchen Ländern herrscht strenge Zensur, und kritische Artikel verschwinden.",
 				"en": "In some countries there is strict censorship, and critical articles disappear."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "berichterstattung",
@@ -50,7 +50,7 @@
 				"de": "Viele Zuschauer waren mit der einseitigen Berichterstattung des Senders unzufrieden.",
 				"en": "Many viewers were dissatisfied with the broadcaster's one-sided coverage."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "quelle",
@@ -63,7 +63,7 @@
 				"de": "Eine Journalistin darf den Namen ihrer Quelle niemals ohne Erlaubnis verraten.",
 				"en": "A journalist must never reveal the name of her source without permission."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "oeffentlichkeit",
@@ -75,7 +75,7 @@
 				"de": "Erst nach Wochen wurde der Skandal der Öffentlichkeit bekannt.",
 				"en": "Only after weeks did the scandal become known to the public."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "presse",
@@ -87,7 +87,7 @@
 				"de": "Der Minister traf sich nach der Sitzung kurz mit der Presse vor dem Gebäude.",
 				"en": "After the meeting the minister briefly met the press outside the building."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "auflage",
@@ -100,7 +100,7 @@
 				"de": "Die Auflage der Tageszeitung ist in den letzten zehn Jahren stark gesunken.",
 				"en": "The circulation of the daily newspaper has fallen sharply over the last ten years."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "berichten",
@@ -111,7 +111,7 @@
 				"de": "Mehrere Zeitungen berichten heute ausführlich über die Verhandlungen in Brüssel.",
 				"en": "Several newspapers report in detail today on the negotiations in Brussels."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "veroeffentlichen",
@@ -122,7 +122,7 @@
 				"de": "Die Redaktion will den Bericht erst morgen früh online veröffentlichen.",
 				"en": "The editorial team does not want to publish the report online until tomorrow morning."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "recherchieren",
@@ -133,7 +133,7 @@
 				"de": "Der Reporter musste monatelang recherchieren, bevor er die Geschichte schreiben konnte.",
 				"en": "The reporter had to research for months before he could write the story."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

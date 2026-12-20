@@ -13,7 +13,7 @@
 				"de": "Nach den Untersuchungen stellte der Arzt die Diagnose Diabetes.",
 				"en": "After the examinations the doctor made the diagnosis of diabetes."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "therapie",
@@ -26,7 +26,7 @@
 				"de": "Die Therapie dauert mehrere Monate und wird von der Krankenkasse bezahlt.",
 				"en": "The therapy lasts several months and is paid for by the health insurer."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "symptom",
@@ -39,7 +39,7 @@
 				"de": "Fieber und Husten sind typische Symptome einer Grippe.",
 				"en": "Fever and a cough are typical symptoms of the flu."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nebenwirkung",
@@ -52,7 +52,7 @@
 				"de": "Auf dem Beipackzettel stehen mögliche Nebenwirkungen wie Müdigkeit oder Übelkeit.",
 				"en": "The package leaflet lists possible side effects such as tiredness or nausea."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "heilung",
@@ -64,7 +64,7 @@
 				"de": "Für diese seltene Krankheit gibt es bisher leider keine Heilung.",
 				"en": "Unfortunately there is no cure so far for this rare disease."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vorsorge",
@@ -76,7 +76,7 @@
 				"de": "Regelmäßige Vorsorge beim Hausarzt kann viele schwere Krankheiten verhindern.",
 				"en": "Regular preventive care at the family doctor's can stop many serious illnesses."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "behandeln",
@@ -87,7 +87,7 @@
 				"de": "Die Ärztin will den Patienten zunächst nur mit Medikamenten behandeln.",
 				"en": "The doctor wants to treat the patient with medication only at first."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "heilen",
@@ -98,7 +98,7 @@
 				"de": "Mit einer Salbe kann die entzündete Haut in wenigen Tagen heilen.",
 				"en": "With an ointment the inflamed skin can heal within a few days."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verschreiben",
@@ -109,7 +109,7 @@
 				"de": "Wegen der Schmerzen hat mir mein Hausarzt ein stärkeres Mittel verschrieben.",
 				"en": "Because of the pain my family doctor prescribed me a stronger medicine."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "eingriff",
@@ -122,7 +122,7 @@
 				"de": "Der kleine Eingriff am Knie wird ambulant unter örtlicher Betäubung durchgeführt.",
 				"en": "The minor procedure on the knee is carried out on an outpatient basis under local anaesthetic."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "genesung",
@@ -134,7 +134,7 @@
 				"de": "Wir wünschen Ihnen von Herzen eine schnelle und vollständige Genesung.",
 				"en": "We sincerely wish you a quick and complete recovery."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

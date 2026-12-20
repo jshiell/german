@@ -13,7 +13,7 @@
 				"de": "Ein Moor ist ein empfindliches Ökosystem, das nach Schäden Jahrzehnte zur Erholung braucht.",
 				"en": "A bog is a sensitive ecosystem that needs decades to recover after damage."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "artenvielfalt",
@@ -25,7 +25,7 @@
 				"de": "Der Regenwald zeichnet sich durch eine unglaubliche Artenvielfalt aus.",
 				"en": "The rainforest is distinguished by an incredible biodiversity."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "klimawandel",
@@ -37,7 +37,7 @@
 				"de": "Die Folgen des Klimawandels spüren wir schon heute in Form von Hitzewellen.",
 				"en": "We already feel the consequences of climate change today in the form of heat waves."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "treibhausgas",
@@ -50,7 +50,7 @@
 				"de": "Methan ist ein Treibhausgas, das die Erde viel stärker erwärmt als Kohlendioxid.",
 				"en": "Methane is a greenhouse gas that warms the earth much more than carbon dioxide."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "aussterben",
@@ -62,7 +62,7 @@
 				"de": "Wissenschaftler warnen vor dem Aussterben vieler Insektenarten in Mitteleuropa.",
 				"en": "Scientists warn of the extinction of many insect species in central Europe."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "lebensraum",
@@ -75,7 +75,7 @@
 				"de": "Durch den Straßenbau verliert der Feldhamster immer mehr von seinem Lebensraum.",
 				"en": "Because of road building the hamster is losing more and more of its habitat."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "naturschutz",
@@ -87,7 +87,7 @@
 				"de": "Der Naturschutz hat in den letzten Jahren in der Politik an Bedeutung gewonnen.",
 				"en": "Nature conservation has gained importance in politics in recent years."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "abholzung",
@@ -99,7 +99,7 @@
 				"de": "Die illegale Abholzung bedroht im Amazonasgebiet riesige Waldflächen.",
 				"en": "Illegal deforestation threatens huge forest areas in the Amazon region."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nachhaltigkeit",
@@ -111,7 +111,7 @@
 				"de": "Viele Firmen werben heute mit Nachhaltigkeit, ohne wirklich etwas zu ändern.",
 				"en": "Many companies use sustainability in their advertising today without really changing anything."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "recycling",
@@ -123,7 +123,7 @@
 				"de": "Dank konsequentem Recycling landet in unserer Gemeinde kaum noch Müll auf der Deponie.",
 				"en": "Thanks to consistent recycling, hardly any waste ends up in the landfill in our municipality."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "verschmutzen",
@@ -134,7 +134,7 @@
 				"de": "Die Fabrik soll jahrelang den Fluss mit giftigen Abwässern verschmutzt haben.",
 				"en": "The factory is said to have polluted the river with toxic waste water for years."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
