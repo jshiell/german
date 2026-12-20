@@ -2,7 +2,7 @@
 	"id": "two-part-connectors",
 	"level": "B1",
 	"title": "Two-part connectors",
-	"explanation": "Some connectors come in pairs: entweder ... oder (either ... or), weder ... noch (neither ... nor), sowohl ... als auch (both ... and). They join words or whole clauses of equal rank.\n\nIn je ... desto (the more ... the more) the je-clause has the verb last and the desto-clause has it second: Je älter er wird, desto ruhiger wird er. Umso can replace desto.",
+	"explanation": "Some connectors come in pairs: entweder ... oder (either ... or), weder ... noch (neither ... nor), sowohl ... als auch (both ... and). They join words or whole clauses of equal rank.\n\nIn je ... desto (the more ... the more) the je-clause has the verb last and the desto-clause has it second: Je älter er wird, desto ruhiger wird er. Umso can replace desto.\n\nNicht nur … sondern auch (not only … but also): Er ist nicht nur klug, sondern auch fleißig. Sondern does not change the verb order.\n\nEinerseits … andererseits (on the one hand … on the other): Einerseits möchte ich reisen, andererseits habe ich wenig Geld. Andererseits stands in first position, so the verb follows it.",
 	"reviewed": true,
 	"items": [
 		{
@@ -45,6 +45,23 @@
 			"sentence": "Ich mag weder Käse ___ Wurst. (neither ... nor)",
 			"translation": "I like neither cheese nor sausage.",
 			"accepted": ["noch"],
+			"reviewed": true
+		},
+		{
+			"id": "two-part-connectors-sondern",
+			"type": "choice",
+			"sentence": "Er ist nicht nur klug, ___ auch fleißig.",
+			"translation": "He is not only clever but also hard-working.",
+			"accepted": ["sondern"],
+			"distractors": ["als", "oder", "und"],
+			"reviewed": true
+		},
+		{
+			"id": "two-part-connectors-andererseits",
+			"type": "typed",
+			"sentence": "Einerseits möchte ich reisen, ___ habe ich wenig Geld. (on the other hand)",
+			"translation": "On the one hand I would like to travel; on the other hand I have little money.",
+			"accepted": ["andererseits", "anderseits", "andrerseits"],
 			"reviewed": true
 		}
 	]

@@ -2,7 +2,7 @@
 	"id": "genitive-articles",
 	"level": "B1",
 	"title": "Genitive articles",
-	"explanation": "The genitive shows who owns something: das Haus der Nachbarin. The article is der for feminine and plural nouns, and des for masculine and neuter nouns, which also add -s or -es: das Büro des Chefs.\n\nEin follows the same pattern: eines Mannes, einer Frau. Names take -s with no apostrophe: Annas Auto.\n\nIn speech von + dative is common (das Auto von meinem Vater). The genitive follows the noun it belongs to; it is more usual in writing.",
+	"explanation": "The genitive shows who owns something: das Haus der Nachbarin. The article is der for feminine and plural nouns, and des for masculine and neuter nouns, which also add -s or -es: das Büro des Chefs.\n\nEin follows the same pattern: eines Mannes, einer Frau. Names take -s with no apostrophe: Annas Auto.\n\nAfter a genitive article the adjective ends in -en: das Auto des neuen Lehrers, die Farbe der alten Tür.\n\nIn speech von + dative is common (das Auto von meinem Vater). The genitive follows the noun it belongs to; it is more usual in writing.",
 	"reviewed": true,
 	"items": [
 		{
@@ -58,6 +58,14 @@
 			"translation": "The roof of the house is red.",
 			"accepted": ["des Hauses"],
 			"distractors": ["dem Haus", "das Haus", "der Haus"],
+			"reviewed": true
+		},
+		{
+			"id": "genitive-articles-chef",
+			"type": "typed",
+			"sentence": "Das ist das Büro des ___ Chefs. (neu)",
+			"translation": "That is the new boss's office.",
+			"accepted": ["neuen"],
 			"reviewed": true
 		}
 	]
