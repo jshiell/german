@@ -89,7 +89,8 @@
 				"de": "Viele Städte, beispielsweise Münster, fördern den Radverkehr besonders stark.",
 				"en": "Many cities, for example Münster, promote cycling particularly strongly."
 			},
-			"reviewed": false
+			"reviewed": false,
+			"alternatives": ["zum Beispiel"]
 		},
 		{
 			"id": "insbesondere",

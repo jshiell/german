@@ -7,7 +7,7 @@
 			"lemma": "eine Entscheidung treffen",
 			"pos": "phrase",
 			"gloss": "to make a decision",
-			"alternatives": ["Entscheidung treffen"],
+			"alternatives": ["Entscheidung treffen", "eine Entscheidung fällen", "Entscheidung fällen"],
 			"example": {
 				"de": "Nach langem Zögern konnte sie endlich eine Entscheidung treffen.",
 				"en": "After long hesitation, she was finally able to make a decision."
@@ -74,7 +74,7 @@
 			"id": "zur-sprache-bringen",
 			"lemma": "zur Sprache bringen",
 			"pos": "phrase",
-			"gloss": "to bring up",
+			"gloss": "to bring up (a topic)",
 			"example": {
 				"de": "In der Sitzung brachte der Betriebsrat die Arbeitszeiten zur Sprache.",
 				"en": "In the meeting, the works council brought up the working hours."
@@ -107,14 +107,15 @@
 		},
 		{
 			"id": "verantwortung-uebernehmen",
-			"lemma": "Verantwortung übernehmen",
+			"lemma": "die Verantwortung übernehmen",
 			"pos": "phrase",
 			"gloss": "to take responsibility",
 			"example": {
-				"de": "Als Leiterin muss sie auch für schwierige Entscheidungen Verantwortung übernehmen.",
+				"de": "Als Leiterin muss sie auch für schwierige Entscheidungen die Verantwortung übernehmen.",
 				"en": "As manager, she also has to take responsibility for difficult decisions."
 			},
-			"reviewed": false
+			"reviewed": false,
+			"alternatives": ["Verantwortung übernehmen"]
 		},
 		{
 			"id": "einen-fehler-begehen",

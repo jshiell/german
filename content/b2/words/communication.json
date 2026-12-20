@@ -7,7 +7,7 @@
 			"lemma": "Verständigung",
 			"pos": "noun",
 			"article": "die",
-			"gloss": "communication",
+			"gloss": "communication (making oneself understood)",
 			"example": {
 				"de": "Die Verständigung im Ausland klappte trotz der Sprachbarriere erstaunlich gut.",
 				"en": "Communication abroad worked surprisingly well despite the language barrier."
@@ -59,7 +59,7 @@
 			"pos": "noun",
 			"article": "die",
 			"plural": "Ansichten",
-			"gloss": "view",
+			"gloss": "view (way of seeing it)",
 			"example": {
 				"de": "Ich bin anderer Ansicht als du, was das Budget betrifft.",
 				"en": "I am of a different view from you as far as the budget is concerned."
@@ -85,7 +85,7 @@
 			"pos": "noun",
 			"article": "die",
 			"plural": "Auskünfte",
-			"gloss": "information",
+			"gloss": "information (given on request)",
 			"example": {
 				"de": "Am Schalter bekam sie freundlich Auskunft über die Verbindungen.",
 				"en": "At the counter she was kindly given information about the connections."

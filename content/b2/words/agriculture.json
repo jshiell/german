@@ -140,7 +140,8 @@
 				"de": "Die Bio-Landwirtschaft verzichtet auf chemische Mittel und setzt auf natürliche Kreisläufe.",
 				"en": "Organic farming does without chemical agents and relies on natural cycles."
 			},
-			"reviewed": false
+			"reviewed": false,
+			"alternatives": ["die Biolandwirtschaft"]
 		}
 	]
 }
