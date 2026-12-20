@@ -76,8 +76,8 @@
 			"gloss": "scientist",
 			"alternatives": ["die Wissenschaftlerin"],
 			"example": {
-				"de": "Die Wissenschaftlerin präsentierte ihre Ergebnisse auf einem internationalen Kongress in Wien.",
-				"en": "The scientist presented her results at an international congress in Vienna."
+				"de": "Der Wissenschaftler präsentierte seine Ergebnisse auf einem internationalen Kongress in Wien.",
+				"en": "The scientist presented his results at an international congress in Vienna."
 			},
 			"reviewed": false
 		},

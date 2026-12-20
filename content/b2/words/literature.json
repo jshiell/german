@@ -37,8 +37,8 @@
 			"gloss": "narrator",
 			"alternatives": ["die Erzählerin"],
 			"example": {
-				"de": "Der Erzähler berichtet die Ereignisse aus der Sicht eines kleinen Jungen.",
-				"en": "The narrator reports the events from the point of view of a small boy."
+				"de": "Der Erzähler schildert die Ereignisse aus der Sicht eines kleinen Jungen.",
+				"en": "The narrator describes the events from the point of view of a small boy."
 			},
 			"reviewed": false
 		},

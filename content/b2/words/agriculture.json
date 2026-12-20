@@ -9,8 +9,8 @@
 			"article": "die",
 			"gloss": "agriculture",
 			"example": {
-				"de": "Die Landwirtschaft beschäftigt in dieser Region immer weniger Menschen als früher.",
-				"en": "Agriculture employs fewer and fewer people in this region than it used to."
+				"de": "Die Landwirtschaft beschäftigt in dieser Region immer weniger Menschen.",
+				"en": "Agriculture employs fewer and fewer people in this region."
 			},
 			"reviewed": false
 		},
@@ -74,8 +74,8 @@
 			"article": "das",
 			"gloss": "grain",
 			"example": {
-				"de": "Weizen und Roggen sind die wichtigsten Getreidearten, die hier angebaut werden.",
-				"en": "Wheat and rye are the most important grains grown here."
+				"de": "Auf diesen Feldern wird vor allem Getreide angebaut, zum Beispiel Weizen und Roggen.",
+				"en": "These fields are mainly used to grow grain, for example wheat and rye."
 			},
 			"reviewed": false
 		},
