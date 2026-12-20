@@ -1,5 +1,7 @@
 # B2 content review
 
+**Status:** the current review was resolved by plan 37 (`docs/plans/37-b2-review-fixes.md`); the taste rows it did not apply are listed in that plan's Deviations.
+
 This document has two parts. **Current review** lists what to change now. **Earlier batch reviews** is the record of the first pass, most of which has been applied.
 
 # Current review
