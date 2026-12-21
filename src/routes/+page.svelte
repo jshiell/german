@@ -7,6 +7,7 @@
 	import { LEVELS, type Level } from '#lib/levels.ts';
 	import { getProgressStore } from '#lib/progress/browser.ts';
 	import { extraToday } from '#lib/scheduling/allowance.ts';
+	import { unreadableScheduleCount } from '#lib/scheduling/schedule.ts';
 	import { studyCounts, type StudyCounts } from '#lib/stats/due.ts';
 	import { levelProgress, type LevelProgress } from '#lib/stats/progress.ts';
 	import { currentStreak } from '#lib/stats/streak.ts';
@@ -22,16 +23,19 @@
 	let summary = $state<Summary | null>(null);
 	let storeError = $state<string | null>(null);
 	let storedLevel = $state<Level | null>(null);
+	let unreadable = $state(0);
 
 	onMount(async () => {
 		try {
 			const store = await getProgressStore();
-			const [level, records, log, allowance] = await Promise.all([
+			const [level, records, log, allowance, skipped] = await Promise.all([
 				store.getLevel(),
 				store.listRecords(),
 				store.listReviewLog(),
-				store.getAllowance()
+				store.getAllowance(),
+				store.countSkippedRecords()
 			]);
+			unreadable = skipped + unreadableScheduleCount(records);
 			storedLevel = level;
 			const now = systemClock.now();
 			streak = currentStreak(log, now);
@@ -54,6 +58,11 @@
 		loaded = true;
 	});
 
+	const unreadableText = $derived(
+		unreadable === 1
+			? '1 saved item could not be read and was treated as new.'
+			: `${unreadable} saved items could not be read and were treated as new.`
+	);
 	const streakText = $derived(`Streak: ${streak} ${streak === 1 ? 'day' : 'days'}`);
 </script>
 
@@ -112,6 +121,9 @@
 			{/if}
 		{:else}
 			<p class="status">Choose a level to see your progress</p>
+		{/if}
+		{#if unreadable > 0}
+			<p class="status">{unreadableText}</p>
 		{/if}
 	</div>
 {/if}

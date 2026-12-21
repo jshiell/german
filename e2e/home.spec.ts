@@ -201,3 +201,51 @@ test.describe('after asking for more cards', () => {
 		);
 	});
 });
+
+test.describe('a saved card that cannot be read', () => {
+	async function importCard(page: Page, overrides: object) {
+		const record = {
+			key: 'card:e2e-brot:de-en',
+			kind: 'card',
+			itemId: 'e2e-brot',
+			direction: 'de-en',
+			suspended: false,
+			schedule: { nonsense: true },
+			updatedAt: 1,
+			...overrides
+		};
+		const data = {
+			schemaVersion: 1,
+			exportedAt: '2026-06-01T12:00:00Z',
+			settings: { level: 'A1' },
+			records: [record],
+			reviewLog: []
+		};
+		await page.goto('/settings');
+		await page.getByLabel('Import progress').setInputFiles({
+			name: 'progress.json',
+			mimeType: 'application/json',
+			buffer: Buffer.from(JSON.stringify(data))
+		});
+		await expect(page.getByText('Progress imported')).toBeVisible();
+		await page.goto('/');
+		await expect(page.getByTestId('dashboard')).toBeVisible();
+	}
+
+	test('is reported and treated as new', async ({ page }) => {
+		await importCard(page, {});
+
+		await expect(
+			page.getByText('1 saved item could not be read and was treated as new.')
+		).toBeVisible();
+		await expect(page.getByTestId('flashcards-progress')).toHaveText(
+			'Flashcards: 0 of 6 cards started, 6 to study'
+		);
+	});
+
+	test('is not reported for a suspended card that was never reviewed', async ({ page }) => {
+		await importCard(page, { schedule: {}, suspended: true });
+
+		await expect(page.getByText(/could not be read/)).toHaveCount(0);
+	});
+});
