@@ -60,3 +60,8 @@ Each commit ends with `npm run verify` green. A corrected claim that names an e2
 None. No app text changes. The audit may find `AGENTS.md` statements about pinned strings that are wrong; fixing them edits the doc, not the tests.
 
 ## Deviations
+
+- Audited, no change: Grammar, Dashboard, Verify gate, Layout, SvelteKit 3 names, Pins, Sandbox limits. `$app/env` holds: Kit's `app/environment` re-exports `app/env` and warns it is deprecated. Sandbox limits are environment claims, unverifiable from the code and left as is. The Vite 8 watch claim in Content is also unverifiable and left as is.
+- Cycles 4, 6, 7 and 9 landed as one commit per audited section (Content `508c270`, Marking and time `7a43f0b`, Flashcards `ffe6fbe`, Styling `bc83cf8`). Progress needed no change; the Marking agent covered lines 41-58 and its findings were all in Marking and time. Cycles 5 and 8 were dropped as clean.
+- The plan file itself was committed with cycle 1 (`d951edc`).
+- No code defect found, so no todo item for one.

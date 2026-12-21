@@ -4,7 +4,7 @@ Findings from an architecture read of the code, corrected after an independent r
 
 ## Worth changing
 
-4. **AGENTS.md drifts from the code.** The problem is wrong statements, not length (132 long lines). Much of the behaviour text is test-pin knowledge agents need (`following::` lookups, substring constraints, title format, Tab order). Prune section by section, fix stale claims (see "the progress panel now comes first"), and consider a check that factual claims match the code.
+4. **AGENTS.md names identifiers the code may have dropped.** Plan 42 audited every section by hand and added a check that each file path named in `AGENTS.md` exists. Still unchecked: identifiers, CSS selectors and test ids (`explanationParagraphs`, `data-testid="progress"`, `.levels [aria-current]`). Extend `src/lib/agents-doc.ts` to extract them and grep the source. Length pruning was not done either.
 
 5. **Content ships in one virtual module.** `vite-plugin.ts` inlines the whole `content/` tree with `JSON.stringify`, so every level is in the bundle though only the stored level is needed. The size is unmeasured: `content/` is 1.1 MB on disk as formatted JSON, so the minified and gzipped transfer will be much smaller. Measure the built chunk first. If it matters, per-level virtual modules loaded by dynamic `import()` would help, at the cost of making the stats and level screens async.
 
