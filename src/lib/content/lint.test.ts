@@ -34,6 +34,32 @@ function contentWith(parts: Partial<Content>): Content {
 	return { decks: [], grammar: [], released: [], ...parts };
 }
 
+describe('explanation paragraphs', () => {
+	const withExplanation = (explanation: string) =>
+		contentWith({ grammar: [{ ...point, explanation }] });
+	const order = { A1: { points: ['sein-present'] } };
+
+	it('flags a paragraph of 301 characters', () => {
+		expect(lintContent(withExplanation('x'.repeat(301)), order)).toEqual([
+			{
+				file: 'a1/grammar/sein-present.json',
+				path: 'explanation',
+				message: 'an explanation paragraph is 301 characters; the limit is 300'
+			}
+		]);
+	});
+
+	it('accepts 300 characters', () => {
+		expect(lintContent(withExplanation('x'.repeat(300)), order)).toEqual([]);
+	});
+
+	it('counts each paragraph on its own', () => {
+		const text = `${'x'.repeat(200)}\n\n${'y'.repeat(200)}`;
+
+		expect(lintContent(withExplanation(text), order)).toEqual([]);
+	});
+});
+
 describe('order', () => {
 	const food = { level: 'A1' as const, topic: 'food', words: [word] };
 

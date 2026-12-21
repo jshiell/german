@@ -1,4 +1,5 @@
-import type { Content, ContentError, ContentOrder } from '#lib/content/schema.ts';
+import { explanationParagraphs } from '#lib/grammar/explanation.ts';
+import type { Content, ContentError, ContentOrder, GrammarPoint } from '#lib/content/schema.ts';
 
 /**
  * Rules `validate-content` enforces on top of validation. The dev server and the build skip them,
@@ -6,7 +7,26 @@ import type { Content, ContentError, ContentOrder } from '#lib/content/schema.ts
  * which skips the order rule instead of reporting every deck as unlisted.
  */
 export function lintContent(content: Content, order: ContentOrder | undefined): ContentError[] {
-	return order === undefined ? [] : unlistedErrors(content, order);
+	return [
+		...(order === undefined ? [] : unlistedErrors(content, order)),
+		...content.grammar.flatMap(longParagraphErrors)
+	];
+}
+
+const MAX_PARAGRAPH = 300;
+
+function longParagraphErrors(point: GrammarPoint): ContentError[] {
+	return explanationParagraphs(point.explanation)
+		.filter((text) => text.length > MAX_PARAGRAPH)
+		.map((text) => ({
+			file: grammarFile(point),
+			path: 'explanation',
+			message: `an explanation paragraph is ${text.length} characters; the limit is ${MAX_PARAGRAPH}`
+		}));
+}
+
+function grammarFile(point: GrammarPoint): string {
+	return `${point.level.toLowerCase()}/grammar/${point.id}.json`;
 }
 
 function unlistedErrors(content: Content, order: ContentOrder): ContentError[] {
@@ -41,7 +61,7 @@ function unlistedErrors(content: Content, order: ContentOrder): ContentError[] {
 		),
 		...content.grammar.flatMap((point) =>
 			unlisted(
-				`${point.level.toLowerCase()}/grammar/${point.id}.json`,
+				grammarFile(point),
 				point.level,
 				'points',
 				'point',
