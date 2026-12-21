@@ -58,7 +58,7 @@ Text-only German review site (A1–B2): flashcards and grammar gap exercises. Ro
 
 ## Flashcards and scheduling
 
-- Scheduling is `ts-fsrs` in FSRS-6 mode, wrapped in `src/lib/scheduling/scheduler.ts`. `createScheduler()` is async; create it in `onMount`, not at module load. `grade(scheduler, schedule | null, gradeName, now)` returns the next `Schedule`. The library's exported `Card` type is the legacy shape, so the wrapper casts at the `review` boundary; keep the casts there.
+- Scheduling is `ts-fsrs` in FSRS-6 mode, wrapped in `src/lib/scheduling/scheduler.ts`. `createScheduler()` is async; create it in `onMount`, not at module load. `await grade(scheduler, schedule | null, gradeName, now)` returns the next `Schedule`. The library's exported `Card` type is the legacy shape, so the wrapper casts at the `review` boundary; keep the casts there.
 - A stored `schedule` is the JSON from `serialiseSchedule` (ISO strings for `dueAt` and `lastReviewAt`). `parseSchedule` revives the dates and returns `null` for anything it cannot read; a card with a `null` schedule or `state` 0 is new. The schema ignores unknown keys, so a library upgrade can add fields without a version bump.
 - The queue (`src/lib/flashcards/queue.ts`) is due cards by due time, then new cards in deck order, up to `NEW_CARDS_PER_DAY` (10) minus the cards first reviewed today. "Today" is counted from `card:` log keys only. Suspended cards are skipped. Card order is every `de-en` card in deck order, then every `en-de` card.
 - A session (`study/session.ts`) puts a graded card back at the end when it is due within 20 minutes, so a new card needs two Goods or one Easy to leave it. Repeats show immediately, with no timer.
