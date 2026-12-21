@@ -132,7 +132,7 @@ export async function openProgressStore({ name }: { name: string }): Promise<Pro
 				schemaVersion: CURRENT_SCHEMA_VERSION,
 				exportedAt,
 				settings: { level },
-				records,
+				records: validRecords(records),
 				reviewLog
 			};
 		},

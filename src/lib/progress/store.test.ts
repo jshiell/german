@@ -56,6 +56,16 @@ describe('a stored row that fails the record schema', () => {
 		store.close();
 	});
 
+	it('is left out of an export, which still imports', async () => {
+		const store = await storeWithBadRow(newName());
+
+		const data = await store.exportData('2026-01-01T00:00:00.000Z');
+
+		expect(data.records.map((record) => record.key)).toEqual([cardRecord('brot').key]);
+		expect(parseExport(JSON.stringify(data)).ok).toBe(true);
+		store.close();
+	});
+
 	it('is counted as skipped until a valid put replaces it', async () => {
 		const store = await storeWithBadRow(newName());
 		expect(await store.countSkippedRecords()).toBe(1);
