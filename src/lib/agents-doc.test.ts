@@ -1,3 +1,6 @@
+import { execFileSync } from 'node:child_process';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { agentsPaths, unresolvedPaths } from '#lib/agents-doc.ts';
 
@@ -14,6 +17,21 @@ describe('agentsPaths', () => {
 			'src/lib/time/day.ts',
 			'vite.config.ts'
 		]);
+	});
+});
+
+describe('AGENTS.md', () => {
+	it('names only files that exist', () => {
+		const root = join(import.meta.dirname, '..', '..');
+		const files = execFileSync('git', ['ls-files', '-co', '--exclude-standard'], {
+			cwd: root,
+			encoding: 'utf8'
+		})
+			.split('\n')
+			.filter(Boolean);
+		const text = readFileSync(join(root, 'AGENTS.md'), 'utf8');
+
+		expect(unresolvedPaths(agentsPaths(text), files)).toEqual([]);
 	});
 });
 
