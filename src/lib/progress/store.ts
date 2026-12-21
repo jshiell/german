@@ -6,6 +6,8 @@ export interface ProgressStore {
 	getRecord(key: string): Promise<ProgressRecord | undefined>;
 	putRecord(record: ProgressRecord): Promise<void>;
 	listRecords(): Promise<ProgressRecord[]>;
+	/** How many stored records fail the record schema and are left out of reads. */
+	countSkippedRecords(): Promise<number>;
 	saveReview(review: { record: ProgressRecord; entry: ReviewLogEntry }): Promise<void>;
 	listReviewLog(): Promise<ReviewLogEntry[]>;
 	exportData(exportedAt: string): Promise<ProgressExport>;

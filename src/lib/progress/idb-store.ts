@@ -76,6 +76,10 @@ export async function openProgressStore({ name }: { name: string }): Promise<Pro
 		async listRecords() {
 			return validRecords(await db.getAll('records'));
 		},
+		async countSkippedRecords() {
+			const rows = await db.getAll('records');
+			return rows.length - validRecords(rows).length;
+		},
 		async saveReview({ record, entry }) {
 			const valid = ProgressRecordSchema.parse(record);
 			await writeAtomically(db, ['records', 'reviewLog'], (tx, track) => {

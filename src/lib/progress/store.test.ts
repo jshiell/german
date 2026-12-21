@@ -55,6 +55,16 @@ describe('a stored row that fails the record schema', () => {
 		expect(await store.getRecord('card:trinken:de-en')).toBeUndefined();
 		store.close();
 	});
+
+	it('is counted as skipped until a valid put replaces it', async () => {
+		const store = await storeWithBadRow(newName());
+		expect(await store.countSkippedRecords()).toBe(1);
+
+		await store.putRecord(cardRecord('trinken'));
+
+		expect(await store.countSkippedRecords()).toBe(0);
+		store.close();
+	});
 });
 
 describe('a malformed stored allowance', () => {

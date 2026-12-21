@@ -223,6 +223,18 @@ export function runProgressStoreContract(name: string, makeHandle: () => StoreHa
 			});
 		});
 
+		describe('countSkippedRecords', () => {
+			it('is 0 for a new store and after valid puts', async () => {
+				const store = await makeHandle().open();
+				expect(await store.countSkippedRecords()).toBe(0);
+
+				await store.putRecord(cardRecord('essen'));
+
+				expect(await store.countSkippedRecords()).toBe(0);
+				store.close();
+			});
+		});
+
 		describe('hasProgress', () => {
 			it('is false for a new store, even with a level', async () => {
 				const store = await makeHandle().open();
