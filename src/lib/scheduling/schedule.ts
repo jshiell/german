@@ -26,6 +26,18 @@ export function serialiseSchedule(schedule: Schedule): Record<string, z.core.uti
 	);
 }
 
+/**
+ * How many records hold a schedule that is present but cannot be read. An empty schedule is
+ * absent (a suspended card never reviewed), not unreadable.
+ */
+export function unreadableScheduleCount(records: { schedule: unknown }[]): number {
+	return records.filter(
+		({ schedule }) =>
+			Object.keys(schedule as Record<string, unknown>).length > 0 &&
+			parseSchedule(schedule) === null
+	).length;
+}
+
 /** Returns `null` for anything that is not a stored schedule: that card is new. */
 export function parseSchedule(value: unknown): Schedule | null {
 	const parsed = StoredScheduleSchema.safeParse(value);
