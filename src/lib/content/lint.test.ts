@@ -1,0 +1,75 @@
+import { describe, expect, it } from 'vitest';
+import { lintContent } from '#lib/content/lint.ts';
+import type { Content, GrammarPoint } from '#lib/content/schema.ts';
+
+const word = {
+	id: 'brot',
+	lemma: 'Brot',
+	pos: 'noun' as const,
+	article: 'das' as const,
+	gloss: 'bread',
+	example: { de: 'Ich esse Brot.', en: 'I eat bread.' },
+	reviewed: true
+};
+
+const point: GrammarPoint = {
+	id: 'sein-present',
+	level: 'A1',
+	title: 'sein',
+	explanation: 'sein is irregular.',
+	reviewed: true,
+	items: [
+		{
+			id: 'sein-present-ich',
+			type: 'typed',
+			sentence: 'Ich ___ müde.',
+			translation: 'I am tired.',
+			accepted: ['bin'],
+			reviewed: true
+		}
+	]
+};
+
+function contentWith(parts: Partial<Content>): Content {
+	return { decks: [], grammar: [], released: [], ...parts };
+}
+
+describe('order', () => {
+	const food = { level: 'A1' as const, topic: 'food', words: [word] };
+
+	it('flags a deck of a level with no order entry', () => {
+		expect(lintContent(contentWith({ decks: [food] }), {})).toEqual([
+			{
+				file: 'a1/words/food.json',
+				path: 'order.A1.decks',
+				message: 'deck "food" is not listed in the order'
+			}
+		]);
+	});
+
+	it('flags a deck missing from a non-empty list', () => {
+		const errors = lintContent(contentWith({ decks: [food] }), { A1: { decks: ['drinks'] } });
+
+		expect(errors.map((e) => e.file)).toEqual(['a1/words/food.json']);
+	});
+
+	it('flags a point missing from the order', () => {
+		expect(lintContent(contentWith({ grammar: [point] }), { A1: { decks: ['food'] } })).toEqual([
+			{
+				file: 'a1/grammar/sein-present.json',
+				path: 'order.A1.points',
+				message: 'point "sein-present" is not listed in the order'
+			}
+		]);
+	});
+
+	it('accepts fully listed content', () => {
+		const order = { A1: { decks: ['food'], points: ['sein-present'] } };
+
+		expect(lintContent(contentWith({ decks: [food], grammar: [point] }), order)).toEqual([]);
+	});
+
+	it('skips the rule when levels.json was unreadable', () => {
+		expect(lintContent(contentWith({ decks: [food], grammar: [point] }), undefined)).toEqual([]);
+	});
+});

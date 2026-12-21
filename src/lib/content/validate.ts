@@ -17,11 +17,13 @@ type ParsedFile =
 export function validateContent(files: ContentFile[]): {
 	errors: ContentError[];
 	content: Content;
+	/** `undefined` when levels.json is missing or invalid. */
+	order: ContentOrder | undefined;
 } {
 	const errors: ContentError[] = [];
 	const parsedFiles: ParsedFile[] = [];
 	const released: Level[] = [];
-	let order: ContentOrder = {};
+	let order: ContentOrder | undefined;
 
 	for (const file of files) {
 		if (file.path === LEVELS_PATH) {
@@ -59,19 +61,20 @@ export function validateContent(files: ContentFile[]): {
 		else content.grammar.push(file.point);
 	}
 
-	errors.push(...orderErrors(order, new Set(files.map((file) => file.path))));
+	const listed = order ?? {};
+	errors.push(...orderErrors(listed, new Set(files.map((file) => file.path))));
 
 	content.decks = sortedByOrder(
 		content.decks,
-		(deck) => order[deck.level]?.decks,
+		(deck) => listed[deck.level]?.decks,
 		(deck) => deck.topic
 	);
 	content.grammar = sortedByOrder(
 		content.grammar,
-		(point) => order[point.level]?.points,
+		(point) => listed[point.level]?.points,
 		(point) => point.id
 	);
-	return { errors, content };
+	return { errors, content, order };
 }
 
 /**

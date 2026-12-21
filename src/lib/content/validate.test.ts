@@ -612,3 +612,21 @@ describe('word files', () => {
 		expect(errors).toEqual([]);
 	});
 });
+
+describe('order result', () => {
+	it('returns the order from levels.json, empty when the key is absent', () => {
+		const order = { A1: { decks: ['food'] } };
+
+		expect(validateContent([{ path: 'levels.json', data: { released: [], order } }]).order).toEqual(
+			order
+		);
+		expect(validateContent([{ path: 'levels.json', data: { released: [] } }]).order).toEqual({});
+	});
+
+	it('is undefined when levels.json is missing or invalid', () => {
+		expect(validateContent([]).order).toBeUndefined();
+		expect(
+			validateContent([{ path: 'levels.json', data: { released: 'no' } }]).order
+		).toBeUndefined();
+	});
+});
