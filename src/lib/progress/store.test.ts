@@ -35,6 +35,28 @@ describe('export as text', () => {
 	});
 });
 
+async function storeWithBadRow(name: string) {
+	const first = await openProgressStore({ name });
+	await first.putRecord(cardRecord('brot'));
+	first.close();
+	const raw = await openDB(name, 1);
+	await raw.put('records', cardRecord('essen', { key: 'card:trinken:de-en' }));
+	raw.close();
+	return openProgressStore({ name });
+}
+
+describe('a stored row that fails the record schema', () => {
+	it('is left out of the list and reads as absent', async () => {
+		const store = await storeWithBadRow(newName());
+
+		expect((await store.listRecords()).map((record) => record.key)).toEqual([
+			cardRecord('brot').key
+		]);
+		expect(await store.getRecord('card:trinken:de-en')).toBeUndefined();
+		store.close();
+	});
+});
+
 describe('a malformed stored allowance', () => {
 	it('reads as nothing granted', async () => {
 		const name = newName();

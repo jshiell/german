@@ -39,6 +39,14 @@ async function writeAtomically(
 	}
 }
 
+/** The rows that pass the record schema; a damaged row is left out, as if absent. */
+function validRecords(rows: unknown[]): ProgressRecord[] {
+	return rows.flatMap((row) => {
+		const parsed = ProgressRecordSchema.safeParse(row);
+		return parsed.success ? [parsed.data] : [];
+	});
+}
+
 function toLevel(value: unknown): Level | null {
 	return typeof value === 'string' && isLevel(value) ? value : null;
 }
@@ -58,11 +66,16 @@ export async function openProgressStore({ name }: { name: string }): Promise<Pro
 	});
 
 	return {
-		getRecord: (key) => db.get('records', key) as Promise<ProgressRecord | undefined>,
+		async getRecord(key) {
+			const parsed = ProgressRecordSchema.safeParse(await db.get('records', key));
+			return parsed.success ? parsed.data : undefined;
+		},
 		async putRecord(record) {
 			await db.put('records', ProgressRecordSchema.parse(record));
 		},
-		listRecords: () => db.getAll('records') as Promise<ProgressRecord[]>,
+		async listRecords() {
+			return validRecords(await db.getAll('records'));
+		},
 		async saveReview({ record, entry }) {
 			const valid = ProgressRecordSchema.parse(record);
 			await writeAtomically(db, ['records', 'reviewLog'], (tx, track) => {
