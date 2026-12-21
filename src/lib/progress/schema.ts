@@ -5,14 +5,17 @@ const DirectionSchema = z.enum(['de-en', 'en-de']);
 
 export type Direction = z.infer<typeof DirectionSchema>;
 
+/** The start of every record key and review-log key of each kind. */
+export const KEY_PREFIX = { card: 'card:', point: 'point:' } as const;
+
 export function recordKey(parts: {
 	kind: 'card' | 'point';
 	itemId: string;
 	direction?: Direction;
 }): string {
 	return parts.kind === 'card'
-		? `card:${parts.itemId}:${parts.direction}`
-		: `point:${parts.itemId}`;
+		? `${KEY_PREFIX.card}${parts.itemId}:${parts.direction}`
+		: `${KEY_PREFIX.point}${parts.itemId}`;
 }
 
 export const ProgressRecordSchema = z
