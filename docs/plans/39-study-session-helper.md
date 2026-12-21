@@ -60,3 +60,7 @@ No text changes. Specs pinning the moved markup (all must pass unchanged at cycl
 
 ## Deviations
 
+- Cycle 6 (abb5deb): the `interface Feedback` rename to `FeedbackState` landed here, not in cycle 8, because the page already declared the interface when the helper commit touched it; cycle 8 needed no rename.
+- Cycle 1 (fcd1d58): `storeError` was declared `const` to satisfy `prefer-const` until cycle 3 (641a2c2) added the internal `fail()`; cycle 4 (a731477) exposed it.
+- Cycle 3 (641a2c2): `more()` re-reads the allowance with `store.getAllowance()` instead of keeping the copy `load()` read.
+- Cycle 9 (e6b144d): the remaining todo items keep their numbers 2-8.
