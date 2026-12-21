@@ -1,5 +1,5 @@
 import type { FlashCard } from '#lib/flashcards/cards.ts';
-import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
+import { KEY_PREFIX, type ProgressRecord, type ReviewLogEntry } from '#lib/progress/schema.ts';
 import { buildKeyedQueue } from '#lib/scheduling/queue.ts';
 
 export const NEW_CARDS_PER_DAY = 10;
@@ -20,7 +20,7 @@ export function buildQueue({ cards, records, log, now, extra, timeZone }: QueueI
 		records,
 		log,
 		now,
-		keyPrefix: 'card:',
+		keyPrefix: KEY_PREFIX.card,
 		newPerDay: NEW_CARDS_PER_DAY,
 		extra,
 		timeZone

@@ -1,6 +1,6 @@
 import type { GrammarPoint } from '#lib/content/schema.ts';
 import { pointEntry, type PointEntry } from '#lib/grammar/points.ts';
-import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
+import { KEY_PREFIX, type ProgressRecord, type ReviewLogEntry } from '#lib/progress/schema.ts';
 import { buildKeyedQueue } from '#lib/scheduling/queue.ts';
 
 export const NEW_POINTS_PER_DAY = 5;
@@ -28,7 +28,7 @@ export function buildPointQueue({
 		records,
 		log,
 		now,
-		keyPrefix: 'point:',
+		keyPrefix: KEY_PREFIX.point,
 		newPerDay: NEW_POINTS_PER_DAY,
 		extra,
 		timeZone
