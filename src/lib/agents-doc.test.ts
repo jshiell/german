@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { agentsPaths } from '#lib/agents-doc.ts';
+import { agentsPaths, unresolvedPaths } from '#lib/agents-doc.ts';
 
 describe('agentsPaths', () => {
 	it('keeps file paths and resolves #lib/', () => {
@@ -13,6 +13,35 @@ describe('agentsPaths', () => {
 			'study/session.ts',
 			'src/lib/time/day.ts',
 			'vite.config.ts'
+		]);
+	});
+});
+
+describe('unresolvedPaths', () => {
+	const files = [
+		'vite.config.ts',
+		'src/lib/study/session.ts',
+		'src/lib/content/schema.ts',
+		'src/lib/progress/schema.ts'
+	];
+
+	it('matches a path by suffix on a directory boundary', () => {
+		expect(unresolvedPaths(['study/session.ts', 'src/lib/study/session.ts'], files)).toEqual([]);
+		expect(unresolvedPaths(['ession.ts', 'tudy/session.ts'], files)).toEqual([
+			'ession.ts',
+			'tudy/session.ts'
+		]);
+	});
+
+	it('accepts a bare name only when exactly one file has it', () => {
+		expect(unresolvedPaths(['vite.config.ts', 'session.ts'], files)).toEqual([]);
+		expect(unresolvedPaths(['schema.ts'], files)).toEqual(['schema.ts']);
+	});
+
+	it('returns a path no file has', () => {
+		expect(unresolvedPaths(['flashcards/session.ts', 'missing.ts'], files)).toEqual([
+			'flashcards/session.ts',
+			'missing.ts'
 		]);
 	});
 });
