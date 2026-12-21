@@ -14,8 +14,7 @@
 	} from '#lib/flashcards/session.ts';
 	import { markTyped, autoGrade, typedAvailable } from '#lib/flashcards/typed.ts';
 	import { plural } from '#lib/plural.ts';
-	import { ruleText } from '#lib/marking/rule-text.ts';
-	import WrongTyped from '#lib/marking/WrongTyped.svelte';
+	import Feedback from '#lib/marking/Feedback.svelte';
 	import type { MarkResult } from '#lib/marking/mark.ts';
 	import { CARDS_STEP } from '#lib/scheduling/allowance.ts';
 	import type { GradeName } from '#lib/scheduling/scheduler.ts';
@@ -130,16 +129,7 @@
 	<p id="card-front" class="prompt" data-testid="front">{card.front}</p>
 	<div role="status">
 		{#if feedback}
-			<p class="feedback" data-testid="feedback">
-				{#if feedback.result.outcome === 'wrong'}
-					<WrongTyped answer={feedback.answer} expected={feedback.result.expected} />
-				{:else if feedback.result.outcome === 'accepted-with-note'}
-					Correct, written with {feedback.result.rules.map(ruleText).join(', ')}. Expected {feedback
-						.result.expected}
-				{:else}
-					Correct
-				{/if}
-			</p>
+			<Feedback result={feedback.result} answer={feedback.answer} typed />
 		{/if}
 	</div>
 	{#if feedback}
