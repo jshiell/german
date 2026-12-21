@@ -2,7 +2,7 @@
 	import { onMount } from 'svelte';
 	import { focusOnMount } from '#lib/focus.ts';
 	import type { GrammarItem } from '#lib/content/schema.ts';
-	import { answer, currentCard, summary, type Session } from '#lib/study/session.ts';
+	import { answer, currentItem, summary, type Session } from '#lib/study/session.ts';
 	import Explanation from '#lib/grammar/Explanation.svelte';
 	import { genderNote } from '#lib/grammar/gender-note.ts';
 	import { fillGap, gapGrade, markGap } from '#lib/grammar/gap.ts';
@@ -56,7 +56,7 @@
 	let typedAnswer = $state('');
 	let feedback = $state<FeedbackState | null>(null);
 
-	const entry = $derived(study.session ? currentCard(study.session) : undefined);
+	const entry = $derived(study.session ? currentItem(study.session) : undefined);
 	const item = $derived(entry ? itemFor(entry.point, reps[entry.key] ?? 0) : undefined);
 
 	onMount(() => study.start());

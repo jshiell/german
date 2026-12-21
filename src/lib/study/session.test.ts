@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import {
 	SESSION_REPEAT_WINDOW_MS,
 	answer,
-	currentCard,
+	currentItem,
 	removeCurrent,
 	startSession,
 	summary
@@ -11,42 +11,42 @@ import {
 const now = 1_000_000;
 const MINUTE = 60_000;
 
-const card = (id: string) => ({ key: `card:${id}:de-en` });
+const item = (id: string) => ({ key: `card:${id}:de-en` });
 const keys = (session: ReturnType<typeof startSession>) => {
 	const out: string[] = [];
 	let rest = session;
-	while (currentCard(rest)) {
-		out.push(currentCard(rest)!.key);
+	while (currentItem(rest)) {
+		out.push(currentItem(rest)!.key);
 		rest = answer(rest, 'easy', now + 8 * 24 * 60 * MINUTE, now);
 	}
 	return out;
 };
 
 describe('session', () => {
-	const start = () => startSession([card('a'), card('b'), card('c')]);
+	const start = () => startSession([item('a'), item('b'), item('c')]);
 
-	it('starts at the first card', () => {
-		expect(currentCard(start())?.key).toBe('card:a:de-en');
+	it('starts at the first item', () => {
+		expect(currentItem(start())?.key).toBe('card:a:de-en');
 	});
 
-	it('re-appends a card due within the repeat window', () => {
+	it('re-appends an item due within the repeat window', () => {
 		const next = answer(start(), 'good', now + 10 * MINUTE, now);
 		expect(keys(next)).toEqual(['card:b:de-en', 'card:c:de-en', 'card:a:de-en']);
 	});
 
-	it('re-appends a card due exactly at the window edge', () => {
+	it('re-appends an item due exactly at the window edge', () => {
 		const next = answer(start(), 'again', now + SESSION_REPEAT_WINDOW_MS, now);
 		expect(keys(next)).toEqual(['card:b:de-en', 'card:c:de-en', 'card:a:de-en']);
 	});
 
-	it('drops a card due beyond the window', () => {
+	it('drops an item due beyond the window', () => {
 		const next = answer(start(), 'easy', now + SESSION_REPEAT_WINDOW_MS + 1, now);
 		expect(keys(next)).toEqual(['card:b:de-en', 'card:c:de-en']);
 	});
 
 	it('summarises a mixed run', () => {
 		const far = now + 8 * 24 * 60 * MINUTE;
-		let session = startSession([card('a'), card('b')]);
+		let session = startSession([item('a'), item('b')]);
 		expect(summary(session)).toEqual({
 			reviewed: 0,
 			counts: { again: 0, hard: 0, good: 0, easy: 0 },
@@ -62,12 +62,12 @@ describe('session', () => {
 		});
 	});
 
-	it('ends with no current card', () => {
-		const session = startSession([card('a')]);
-		expect(currentCard(answer(session, 'easy', now + 8 * 24 * 60 * MINUTE, now))).toBeUndefined();
+	it('ends with no current item', () => {
+		const session = startSession([item('a')]);
+		expect(currentItem(answer(session, 'easy', now + 8 * 24 * 60 * MINUTE, now))).toBeUndefined();
 	});
 
-	it('removes the current card without counting a grade', () => {
+	it('removes the current item without counting a grade', () => {
 		const after = removeCurrent(start());
 
 		expect(keys(after)).toEqual(['card:b:de-en', 'card:c:de-en']);

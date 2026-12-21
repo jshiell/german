@@ -5,7 +5,7 @@
 	import { cardDetails, cardsForDeck, type FlashCard } from '#lib/flashcards/cards.ts';
 	import { buildQueue } from '#lib/flashcards/queue.ts';
 	import { reviewCard, setSuspended } from '#lib/flashcards/review.ts';
-	import { answer, currentCard, removeCurrent, summary, type Session } from '#lib/study/session.ts';
+	import { answer, currentItem, removeCurrent, summary, type Session } from '#lib/study/session.ts';
 	import { markTyped, autoGrade, typedAvailable } from '#lib/flashcards/typed.ts';
 	import { plural } from '#lib/plural.ts';
 	import Feedback from '#lib/marking/Feedback.svelte';
@@ -29,7 +29,7 @@
 		null
 	);
 
-	const card = $derived(study.session ? currentCard(study.session) : undefined);
+	const card = $derived(study.session ? currentItem(study.session) : undefined);
 	const cardsLeft = $derived(study.session?.queue.length ?? 0);
 
 	onMount(() => study.start());

@@ -4,8 +4,6 @@ Findings from an architecture read of the code, corrected after an independent r
 
 ## Worth changing
 
-3. **`Session<T>` lives under `flashcards/`.** Grammar imports it from there, and `currentCard`, `answer` and `removeCurrent` are card-named. Move it to `scheduling/` or a neutral `session/` folder and rename the functions to be kind-neutral. Update the "Shared by flashcards and grammar" line in AGENTS.md in the same commit.
-
 4. **AGENTS.md drifts from the code.** The problem is wrong statements, not length (132 long lines). Much of the behaviour text is test-pin knowledge agents need (`following::` lookups, substring constraints, title format, Tab order). Prune section by section, fix stale claims (see "the progress panel now comes first"), and consider a check that factual claims match the code.
 
 5. **Content ships in one virtual module.** `vite-plugin.ts` inlines the whole `content/` tree with `JSON.stringify`, so every level is in the bundle though only the stored level is needed. The size is unmeasured: `content/` is 1.1 MB on disk as formatted JSON, so the minified and gzipped transfer will be much smaller. Measure the built chunk first. If it matters, per-level virtual modules loaded by dynamic `import()` would help, at the cost of making the stats and level screens async.

@@ -1,6 +1,6 @@
 import type { GradeName } from '#lib/scheduling/scheduler.ts';
 
-/** A card due sooner than this after grading comes round again in the same session. */
+/** An item due sooner than this after grading comes round again in the same session. */
 export const SESSION_REPEAT_WINDOW_MS = 20 * 60_000;
 
 export type GradeCounts = Record<GradeName, number>;
@@ -16,15 +16,15 @@ export interface SessionSummary {
 	done: boolean;
 }
 
-export function startSession<T extends { key: string }>(cards: T[]): Session<T> {
-	return { queue: cards, counts: { again: 0, hard: 0, good: 0, easy: 0 } };
+export function startSession<T extends { key: string }>(items: T[]): Session<T> {
+	return { queue: items, counts: { again: 0, hard: 0, good: 0, easy: 0 } };
 }
 
-export function currentCard<T extends { key: string }>(session: Session<T>): T | undefined {
+export function currentItem<T extends { key: string }>(session: Session<T>): T | undefined {
 	return session.queue[0];
 }
 
-/** Grades the current card; `nextDueAt` is when the scheduler wants it again. */
+/** Grades the current item; `nextDueAt` is when the scheduler wants it again. */
 export function answer<T extends { key: string }>(
 	session: Session<T>,
 	grade: GradeName,
@@ -40,7 +40,7 @@ export function answer<T extends { key: string }>(
 	};
 }
 
-/** Drops the current card without grading it, for a card that was suspended. */
+/** Drops the current item without grading it, for one that was suspended. */
 export function removeCurrent<T extends { key: string }>(session: Session<T>): Session<T> {
 	return { ...session, queue: session.queue.slice(1) };
 }
