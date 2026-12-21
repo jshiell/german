@@ -3,6 +3,7 @@ import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
 import type { ProgressStore } from '#lib/progress/store.ts';
 import { startSession, type Session } from '#lib/flashcards/session.ts';
 import { createScheduler, type Scheduler } from '#lib/scheduling/scheduler.ts';
+import { extraToday, moreAvailable as stepAddsItems } from '#lib/scheduling/allowance.ts';
 import { systemClock, type Clock } from '#lib/time/clock.ts';
 
 export interface StudySessionOptions<T extends { key: string }> {
@@ -15,6 +16,8 @@ export interface StudySessionOptions<T extends { key: string }> {
 	}) => T[];
 	openStore?: () => Promise<ProgressStore>;
 	makeScheduler?: () => Promise<Scheduler>;
+	/** New items added per "more" request; leave out where asking for more makes no sense. */
+	step?: number;
 	clock?: Clock;
 }
 
@@ -25,9 +28,12 @@ export interface StudySessionOptions<T extends { key: string }> {
 export function createStudySession<T extends { key: string }>(options: StudySessionOptions<T>) {
 	const { queueFor, openStore = getProgressStore, makeScheduler = createScheduler } = options;
 	const clock = options.clock ?? systemClock;
+	const extraFor = (stored: Parameters<typeof extraToday>[0], now: number) =>
+		options.step === undefined ? 0 : extraToday(stored, now)[options.kind];
 
 	let session = $state<Session<T> | null>(null);
 	let records = $state.raw<ProgressRecord[]>([]);
+	let canAskForMore = $state(false);
 	const storeError = $state<string | null>(null);
 	let store: ProgressStore | undefined;
 	let scheduler: Scheduler | undefined;
@@ -35,9 +41,17 @@ export function createStudySession<T extends { key: string }>(options: StudySess
 	/** Builds a fresh session from what is stored. */
 	async function load() {
 		if (!store) return;
-		const [storedRecords, log] = await Promise.all([store.listRecords(), store.listReviewLog()]);
+		const [storedRecords, log, stored] = await Promise.all([
+			store.listRecords(),
+			store.listReviewLog(),
+			store.getAllowance()
+		]);
+		const now = clock.now();
+		const queueWith = (extra: number) => queueFor({ records: storedRecords, log, now, extra });
+		const extra = extraFor(stored, now);
 		records = storedRecords;
-		session = startSession(queueFor({ records: storedRecords, log, now: clock.now(), extra: 0 }));
+		canAskForMore = options.step !== undefined && stepAddsItems(queueWith, extra, options.step);
+		session = startSession(queueWith(extra));
 	}
 
 	async function start() {
@@ -55,6 +69,9 @@ export function createStudySession<T extends { key: string }>(options: StudySess
 		},
 		get records() {
 			return records;
+		},
+		get moreAvailable() {
+			return canAskForMore;
 		},
 		get store() {
 			return store;
