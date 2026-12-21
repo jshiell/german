@@ -60,6 +60,47 @@ describe('explanation paragraphs', () => {
 	});
 });
 
+describe('sentence-start gaps', () => {
+	const order = { A1: { points: ['sein-present'] } };
+	const withItem = (item: Record<string, unknown>) =>
+		contentWith({
+			grammar: [{ ...point, items: [{ ...point.items[0], ...item } as GrammarPoint['items'][0]] }]
+		});
+
+	it('flags a lower-case accepted answer', () => {
+		const errors = lintContent(withItem({ sentence: '___ du müde?', accepted: ['bist'] }), order);
+
+		expect(errors).toEqual([
+			{
+				file: 'a1/grammar/sein-present.json',
+				path: 'items.0',
+				message: 'the gap starts the sentence, so every answer option starts with a capital'
+			}
+		]);
+	});
+
+	it('flags a lower-case distractor', () => {
+		const choice = {
+			type: 'choice',
+			sentence: '___ du müde?',
+			accepted: ['Bist'],
+			distractors: ['bin']
+		};
+
+		expect(lintContent(withItem(choice), order)).toHaveLength(1);
+	});
+
+	it('accepts capitalised options', () => {
+		expect(lintContent(withItem({ sentence: '___ du müde?', accepted: ['Bist'] }), order)).toEqual(
+			[]
+		);
+	});
+
+	it('allows lower case when the gap is mid-sentence', () => {
+		expect(lintContent(withItem({ accepted: ['bin'] }), order)).toEqual([]);
+	});
+});
+
 describe('order', () => {
 	const food = { level: 'A1' as const, topic: 'food', words: [word] };
 
