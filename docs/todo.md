@@ -4,19 +4,6 @@ Findings from an architecture read of the code, corrected after an independent r
 
 ## Worth changing
 
-1. **Study screens duplicate session logic.** `src/routes/flashcards/[deck]/study/+page.svelte` and `src/lib/grammar/GrammarPractice.svelte` both repeat:
-   - the `onMount` sequence (store, scheduler, load)
-   - `load()` (records, log, allowance, queue, session)
-   - the `studyMore` / `practiseMore` handler with its pending flag
-   - the `storeError` catch blocks
-   - the feedback rendering for correct, accepted-with-note and wrong
-
-   Extract a `createStudySession` in a `.svelte.ts` module that owns the store, scheduler, allowance, `more` state and error state, and takes a `queueFor` function. Constraints:
-   - The store opens only from `onMount` (AGENTS.md), so the helper exposes a `start()` that the page calls from `onMount`; it must not open anything when created.
-   - Grammar's `load` also builds a `reps` map from the records, so the helper must expose the records or take a hook.
-   - Flashcards has Suspend and a Reveal-then-self-grade flow, so one `grade` function does not cover both pages; keep grading in the pages.
-   - A shared `Feedback.svelte` needs a typed/choice flag (grammar uses `WrongTyped` only for typed items, "Wrong. Expected X" for choice). It must reproduce the markup exactly: e2e specs pin the text, `WrongTyped` keeps its `prettier-ignore`, and `gender-note` stays inside `role="status"` but outside the `feedback` paragraph.
-
 2. **Content rules are split between the validator and tests, and AGENTS.md is stale about it.** `seed.test.ts` holds rules `validate.ts` lacks: the 300-character paragraph limit, `noun` on determiner items, every deck and point listed in `order`, sentence-start capitalisation, typed answers repeating the bracketed cue, strong-verbs glosses and language names. A contributor can pass `validate-content` and still fail `npm test`.
    - The order check covers every level, not only A1; AGENTS.md says "every A1 deck" and is wrong.
    - Add a content-lint tier to the validator for the generic rules. `validate-content` also runs on `e2e/content`, so check that the fixtures pass before moving a rule.
