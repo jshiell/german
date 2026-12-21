@@ -112,4 +112,6 @@ Content cycles have no new failing test: `validate-content` and `seed.test.ts` a
 
 - Cycle 4 (`6212f2e`): the `possessives` title became "Possessives (mein, dein, sein, ihr, unser, euer)"; the new `relative-with-preposition-autorin` item carries `noun` Autorin (feminine), as the item it replaced did.
 - Cycle 7 (`2364701`): the `adjective-endings` explanation is now three paragraphs (split so none exceeds 300 characters).
-- Cycle 10 (`21845be`): no cards exist for `aufmachen` or `zumachen`, so `öffnen`/`aufmachen` and `schließen`/`zumachen` are one-way alternatives (added in cycles 2 and 5). `student` already had `die Studentin`.
+- Cycle 10 (`21845be`): no cards exist for `aufmachen` or `zumachen`, so `öffnen`/`aufmachen` and `schließen`/`zumachen` are one-way alternatives (`zumachen` was already on `schliessen` on main; `aufmachen` was added in cycle 5). `student` already had `die Studentin`.
+- Cycle 10 (`21845be`): moved words whose example is above the new level, kept as written: A1 `junge`, `geburtstag`, `links`; B1 `maerchen`, `baustelle`, `tunnel`, `kultur`, `religion`, `koenig`, `bauernhof`, `angebot`.
+- Follow-up: `absender` accepts `die Absenderin`, missed in cycle 2; the two new `two-part-connectors` paragraphs use `...` like the rest. Final `content-report`: A1 397, A2 431, B1 471, B2 426 words; 18/24/24/22 points.

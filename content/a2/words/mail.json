@@ -82,6 +82,7 @@
 			"article": "der",
 			"plural": "Absender",
 			"gloss": "sender",
+			"alternatives": ["die Absenderin"],
 			"example": {
 				"de": "Der Absender steht auf dem Brief.",
 				"en": "The sender's name is on the letter."
