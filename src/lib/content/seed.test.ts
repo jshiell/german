@@ -1,56 +1,15 @@
-import fs from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { loadContentDir } from '#lib/content/load.ts';
-import { explanationParagraphs } from '#lib/grammar/explanation.ts';
-import { LEVELS } from '#lib/levels.ts';
 
 const seedDir = path.join(import.meta.dirname, '..', '..', '..', 'content');
 
 describe('seed content', () => {
-	const { errors, content } = loadContentDir(seedDir);
+	const { errors, content } = loadContentDir(seedDir, { lint: true });
 
 	it('validates', () => {
 		expect(errors).toEqual([]);
 	});
-
-	it.each(LEVELS)('lists every %s deck and point in the order', (level) => {
-		const levels = JSON.parse(fs.readFileSync(path.join(seedDir, 'levels.json'), 'utf8'));
-		const listed = levels.order?.[level] ?? {};
-
-		const decks = content.decks.filter((d) => d.level === level).map((d) => d.topic);
-		const points = content.grammar.filter((p) => p.level === level).map((p) => p.id);
-
-		expect([...decks].sort()).toEqual([...(listed.decks ?? [])].sort());
-		expect([...points].sort()).toEqual([...(listed.points ?? [])].sort());
-	});
-
-	it.each(LEVELS)('keeps every %s explanation paragraph at 300 characters or fewer', (level) => {
-		const offenders = content.grammar
-			.filter((p) => p.level === level)
-			.filter((p) => explanationParagraphs(p.explanation).some((text) => text.length > 300))
-			.map((p) => p.id);
-
-		expect(offenders).toEqual([]);
-	});
-
-	it.each(LEVELS)(
-		'capitalises every %s answer option of a gap that starts the sentence',
-		(level) => {
-			const offenders = content.grammar
-				.filter((p) => p.level === level)
-				.flatMap((p) => p.items)
-				.filter((item) => item.sentence.startsWith('___'))
-				.filter((item) =>
-					[...item.accepted, ...('distractors' in item ? item.distractors : [])].some(
-						(option) => !/^\p{Lu}/u.test(option)
-					)
-				)
-				.map((item) => item.id);
-
-			expect(offenders).toEqual([]);
-		}
-	);
 
 	it.each(['B1', 'B2'])(
 		'does not let a typed %s answer repeat the first word of its bracketed cue',
