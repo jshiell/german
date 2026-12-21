@@ -9,8 +9,7 @@
 	import { choiceOptions } from '#lib/grammar/options.ts';
 	import { itemFor, type PointEntry } from '#lib/grammar/points.ts';
 	import { reviewPoint } from '#lib/grammar/review.ts';
-	import { ruleText } from '#lib/marking/rule-text.ts';
-	import WrongTyped from '#lib/marking/WrongTyped.svelte';
+	import Feedback from '#lib/marking/Feedback.svelte';
 	import type { MarkResult } from '#lib/marking/mark.ts';
 	import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
 	import { parseSchedule } from '#lib/scheduling/schedule.ts';
@@ -118,18 +117,11 @@
 {:else if entry && item}
 	<div role="status">
 		{#if feedback}
-			<p class="feedback" data-testid="feedback">
-				{#if feedback.result.outcome === 'wrong' && feedback.item.type === 'typed'}
-					<WrongTyped answer={feedback.answer} expected={feedback.result.expected} />
-				{:else if feedback.result.outcome === 'wrong'}
-					Wrong. Expected {feedback.result.expected}
-				{:else if feedback.result.outcome === 'accepted-with-note'}
-					Correct, written with {feedback.result.rules.map(ruleText).join(', ')}. Expected {feedback
-						.result.expected}
-				{:else}
-					Correct
-				{/if}
-			</p>
+			<Feedback
+				result={feedback.result}
+				answer={feedback.answer}
+				typed={feedback.item.type === 'typed'}
+			/>
 			{#if feedback.result.outcome === 'wrong' && genderNote(feedback.item)}
 				<p data-testid="gender-note">{genderNote(feedback.item)}</p>
 			{/if}
