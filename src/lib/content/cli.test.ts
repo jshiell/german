@@ -5,6 +5,7 @@ import { describe, expect, it } from 'vitest';
 const root = path.join(import.meta.dirname, '..', '..', '..');
 const fixtures = path.join(import.meta.dirname, 'fixtures');
 const good = path.join(fixtures, 'good');
+const unlisted = path.join(fixtures, 'lint');
 const bad = path.join(fixtures, 'bad');
 
 function run(script: string, ...args: string[]) {
@@ -43,6 +44,14 @@ describe('validate-content', () => {
 		expect(status).toBe(1);
 		expect(out).toContain('a1/words/food.json');
 		expect(out).toContain('words.0.article');
+	});
+
+	it('lints the content, naming the file and the order list', () => {
+		const { status, out } = run('validate-content.ts', unlisted);
+
+		expect(status).toBe(1);
+		expect(out).toContain('a1/words/food.json');
+		expect(out).toContain('order.A1.decks');
 	});
 
 	it('checks every directory it is given', () => {

@@ -1,1 +1,4 @@
-{ "released": [] }
+{
+	"released": [],
+	"order": { "A1": { "decks": ["food"], "points": ["e2e-haben", "e2e-sein"] } }
+}

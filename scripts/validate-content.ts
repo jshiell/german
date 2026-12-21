@@ -5,7 +5,7 @@ if (dirs.length === 0) dirs.push('content');
 
 let failed = false;
 for (const dir of dirs) {
-	const { errors } = loadContentDir(dir);
+	const { errors } = loadContentDir(dir, { lint: true });
 	for (const error of errors) {
 		const where = error.path === '' ? error.file : `${error.file} (${error.path})`;
 		console.error(`${dir}: ${where}: ${error.message}`);

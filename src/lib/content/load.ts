@@ -2,9 +2,13 @@ import fs from 'node:fs';
 import path from 'node:path';
 import type { Content, ContentError } from '#lib/content/schema.ts';
 import type { ContentFile } from '#lib/content/validate.ts';
+import { lintContent } from '#lib/content/lint.ts';
 import { validateContent } from '#lib/content/validate.ts';
 
-export function loadContentDir(dir: string): { errors: ContentError[]; content: Content } {
+export function loadContentDir(
+	dir: string,
+	options: { lint?: boolean } = {}
+): { errors: ContentError[]; content: Content } {
 	if (!fs.existsSync(dir)) {
 		return {
 			errors: [{ file: dir, path: '', message: 'content directory not found' }],
@@ -32,6 +36,7 @@ export function loadContentDir(dir: string): { errors: ContentError[]; content: 
 		readErrors.push({ file: 'levels.json', path: '', message: 'levels.json is required' });
 	}
 
-	const { errors, content } = validateContent(files);
-	return { errors: [...readErrors, ...errors], content };
+	const { errors, content, order } = validateContent(files);
+	const lintErrors = options.lint ? lintContent(content, order) : [];
+	return { errors: [...readErrors, ...errors, ...lintErrors], content };
 }

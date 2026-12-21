@@ -5,6 +5,7 @@ import { afterEach, describe, expect, it } from 'vitest';
 import { loadContentDir } from '#lib/content/load.ts';
 import { contentFor } from '#lib/content/vite-plugin.ts';
 
+const lintDir = path.join(import.meta.dirname, 'fixtures', 'lint');
 const goodDir = path.join(import.meta.dirname, 'fixtures', 'good');
 const tempDirs: string[] = [];
 
@@ -91,5 +92,16 @@ describe('content order in a build', () => {
 
 		expect(loaded.errors).toEqual([]);
 		expect(built.decks.map((d) => d.topic)).toEqual(['food', 'family']);
+	});
+
+	it('reports lint errors only when asked', () => {
+		expect(loadContentDir(lintDir).errors).toEqual([]);
+		expect(loadContentDir(lintDir, { lint: true }).errors).toEqual([
+			{
+				file: 'a1/words/food.json',
+				path: 'order.A1.decks',
+				message: 'deck "food" is not listed in the order'
+			}
+		]);
 	});
 });

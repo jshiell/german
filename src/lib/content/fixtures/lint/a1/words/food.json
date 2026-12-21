@@ -1,0 +1,16 @@
+{
+	"level": "A1",
+	"topic": "food",
+	"words": [
+		{
+			"id": "brot",
+			"lemma": "Brot",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Brote",
+			"gloss": "bread",
+			"example": { "de": "Ich esse Brot.", "en": "I eat bread." },
+			"reviewed": false
+		}
+	]
+}
