@@ -1,7 +1,7 @@
 import { getProgressStore } from '#lib/progress/browser.ts';
 import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
 import type { ProgressStore } from '#lib/progress/store.ts';
-import { startSession, type Session } from '#lib/flashcards/session.ts';
+import { startSession, type Session } from '#lib/study/session.ts';
 import { createScheduler, type Scheduler } from '#lib/scheduling/scheduler.ts';
 import {
 	extraToday,

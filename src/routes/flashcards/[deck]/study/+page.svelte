@@ -5,13 +5,7 @@
 	import { cardDetails, cardsForDeck, type FlashCard } from '#lib/flashcards/cards.ts';
 	import { buildQueue } from '#lib/flashcards/queue.ts';
 	import { reviewCard, setSuspended } from '#lib/flashcards/review.ts';
-	import {
-		answer,
-		currentCard,
-		removeCurrent,
-		summary,
-		type Session
-	} from '#lib/flashcards/session.ts';
+	import { answer, currentCard, removeCurrent, summary, type Session } from '#lib/study/session.ts';
 	import { markTyped, autoGrade, typedAvailable } from '#lib/flashcards/typed.ts';
 	import { plural } from '#lib/plural.ts';
 	import Feedback from '#lib/marking/Feedback.svelte';

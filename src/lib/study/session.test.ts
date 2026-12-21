@@ -1,5 +1,4 @@
 import { describe, expect, it } from 'vitest';
-import type { FlashCard } from '#lib/flashcards/cards.ts';
 import {
 	SESSION_REPEAT_WINDOW_MS,
 	answer,
@@ -7,12 +6,12 @@ import {
 	removeCurrent,
 	startSession,
 	summary
-} from '#lib/flashcards/session.ts';
+} from '#lib/study/session.ts';
 
 const now = 1_000_000;
 const MINUTE = 60_000;
 
-const card = (id: string) => ({ key: `card:${id}:de-en` }) as FlashCard;
+const card = (id: string) => ({ key: `card:${id}:de-en` });
 const keys = (session: ReturnType<typeof startSession>) => {
 	const out: string[] = [];
 	let rest = session;

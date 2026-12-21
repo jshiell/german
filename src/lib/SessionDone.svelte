@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
 	import { focusOnMount } from '#lib/focus.ts';
-	import type { SessionSummary } from '#lib/flashcards/session.ts';
+	import type { SessionSummary } from '#lib/study/session.ts';
 
 	/** Offers the next day's-worth step; absent when there is nothing more to offer. */
 	export interface More {
