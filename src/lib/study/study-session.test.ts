@@ -158,6 +158,45 @@ describe('more', () => {
 	});
 });
 
+describe('failures', () => {
+	it('start() resolves and reports when the store will not open', async () => {
+		const { session } = setup({ openStore: () => Promise.reject(new Error('blocked')) });
+
+		await expect(session.start()).resolves.toBeUndefined();
+
+		expect(session.storeError).toBe('blocked');
+	});
+
+	it('start() resolves and reports when the scheduler cannot be made', async () => {
+		const { session } = setup({ makeScheduler: () => Promise.reject(new Error('no fsrs')) });
+
+		await expect(session.start()).resolves.toBeUndefined();
+
+		expect(session.storeError).toBe('no fsrs');
+	});
+
+	it('start() resolves and reports when the records cannot be read', async () => {
+		const store = await freshStore();
+		const { session } = setup({
+			openStore: async () => ({ ...store, listRecords: () => Promise.reject(new Error('corrupt')) })
+		});
+
+		await expect(session.start()).resolves.toBeUndefined();
+
+		expect(session.storeError).toBe('corrupt');
+	});
+
+	it('fail() keeps an Error’s message and stringifies anything else', () => {
+		const { session } = setup();
+
+		session.fail(new Error('x'));
+		expect(session.storeError).toBe('x');
+
+		session.fail(42);
+		expect(session.storeError).toBe('42');
+	});
+});
+
 describe('start', () => {
 	it('opens nothing until start() is called', () => {
 		const { openStore } = setup();

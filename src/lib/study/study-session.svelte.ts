@@ -80,9 +80,13 @@ export function createStudySession<T extends { key: string }>(options: StudySess
 	}
 
 	async function start() {
-		store = await openStore();
-		scheduler = await makeScheduler();
-		await load();
+		try {
+			store = await openStore();
+			scheduler = await makeScheduler();
+			await load();
+		} catch (error) {
+			fail(error);
+		}
 	}
 
 	return {
@@ -111,6 +115,7 @@ export function createStudySession<T extends { key: string }>(options: StudySess
 			return storeError;
 		},
 		start,
+		fail,
 		more
 	};
 }
