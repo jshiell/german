@@ -8,9 +8,7 @@ Findings from an architecture read of the code, corrected after an independent r
 
 5. **Content ships in one virtual module.** `vite-plugin.ts` inlines the whole `content/` tree with `JSON.stringify`, so every level is in the bundle though only the stored level is needed. The size is unmeasured: `content/` is 1.1 MB on disk as formatted JSON, so the minified and gzipped transfer will be much smaller. Measure the built chunk first. If it matters, per-level virtual modules loaded by dynamic `import()` would help, at the cost of making the stats and level screens async.
 
-7. **`ProgressStore` is wide.** `store.ts` has 14 methods plus `close`. A type-level split would let the study pages take a narrower type. Corrected split: device state is only `lastExportAt` and `allowance` (not exported, survive an import). `level` is exported and replaced on import. `exportData` and `replaceAll` span all object stores in one transaction, so one implementation still backs the whole interface. Small payoff; do it only if item 1 makes the narrower type useful.
-
-8. **Stored records are not validated on read.** `listRecords` and `getRecord` in `idb-store.ts` cast without parsing. `parseSchedule` returns `null` for an unreadable schedule, so "absent" and "unreadable" both read as a new card, and a damaged or incompatible schedule resets silently. Fix without a version bump: parse records on read, make `parseSchedule` tell "absent" from "present but unreadable", surface the unreadable case (a count or warning), and add a store-contract test. Making `schedule` nullable would not fix this and would be the project's first migration on both version numbers (both are 1).
+7. **`ProgressStore` is wide.** `store.ts` has 15 methods plus `close`. A type-level split would let the study pages take a narrower type. Corrected split: device state is only `lastExportAt` and `allowance` (not exported, survive an import). `level` is exported and replaced on import. `exportData` and `replaceAll` span all object stores in one transaction, so one implementation still backs the whole interface. Small payoff; do it only if item 1 makes the narrower type useful.
 
 ## Leave alone
 
