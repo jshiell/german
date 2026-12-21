@@ -4,15 +4,9 @@ Findings from an architecture read of the code, corrected after an independent r
 
 ## Worth changing
 
-2. **Content rules are split between the validator and tests, and AGENTS.md is stale about it.** `seed.test.ts` holds rules `validate.ts` lacks: the 300-character paragraph limit, `noun` on determiner items, every deck and point listed in `order`, sentence-start capitalisation, typed answers repeating the bracketed cue, strong-verbs glosses and language names. A contributor can pass `validate-content` and still fail `npm test`.
-   - The order check covers every level, not only A1; AGENTS.md says "every A1 deck" and is wrong.
-   - Add a content-lint tier to the validator for the generic rules. `validate-content` also runs on `e2e/content`, so check that the fixtures pass before moving a rule.
-   - Keep checks that name specific decks or ids as tests.
-   - Keep the pinned determiner counts, or replace them with a `> 0` check: they guard against the detector silently matching nothing.
-
 3. **`Session<T>` lives under `flashcards/`.** Grammar imports it from there, and `currentCard`, `answer` and `removeCurrent` are card-named. Move it to `scheduling/` or a neutral `session/` folder and rename the functions to be kind-neutral. Update the "Shared by flashcards and grammar" line in AGENTS.md in the same commit.
 
-4. **AGENTS.md drifts from the code.** The problem is wrong statements, not length (132 long lines). Much of the behaviour text is test-pin knowledge agents need (`following::` lookups, substring constraints, title format, Tab order). Prune section by section, fix stale claims (see item 2 and "the progress panel now comes first"), and consider a check that factual claims match the code.
+4. **AGENTS.md drifts from the code.** The problem is wrong statements, not length (132 long lines). Much of the behaviour text is test-pin knowledge agents need (`following::` lookups, substring constraints, title format, Tab order). Prune section by section, fix stale claims (see "the progress panel now comes first"), and consider a check that factual claims match the code.
 
 5. **Content ships in one virtual module.** `vite-plugin.ts` inlines the whole `content/` tree with `JSON.stringify`, so every level is in the bundle though only the stored level is needed. The size is unmeasured: `content/` is 1.1 MB on disk as formatted JSON, so the minified and gzipped transfer will be much smaller. Measure the built chunk first. If it matters, per-level virtual modules loaded by dynamic `import()` would help, at the cost of making the stats and level screens async.
 
