@@ -96,6 +96,68 @@ describe('allowance', () => {
 	});
 });
 
+describe('more', () => {
+	it('stores a grant, reloads, and passes the larger extra to queueFor', async () => {
+		const store = await freshStore();
+		const queueFor = growingQueue(50);
+		const { session } = setup({ openStore: async () => store, step: 10, queueFor });
+		await session.start();
+
+		await session.more();
+
+		expect(await store.getAllowance()).toEqual({ day: dayKey(NOW), cards: 10, points: 0 });
+		expect(queueFor).toHaveBeenLastCalledWith(expect.objectContaining({ extra: 10 }));
+		expect(session.session?.queue).toHaveLength(12);
+		expect(session.morePending).toBe(false);
+	});
+
+	it('is pending while the grant is saved and ignores a second call', async () => {
+		const store = await freshStore();
+		const setAllowance = vi.fn(store.setAllowance.bind(store));
+		const { session } = setup({
+			openStore: async () => ({ ...store, setAllowance }),
+			step: 10,
+			queueFor: growingQueue(50)
+		});
+		await session.start();
+
+		const first = session.more();
+		expect(session.morePending).toBe(true);
+		await session.more();
+		await first;
+
+		expect(setAllowance).toHaveBeenCalledTimes(1);
+		expect(session.morePending).toBe(false);
+	});
+
+	it('reports a failed save and clears the pending flag', async () => {
+		const store = await freshStore();
+		const { session } = setup({
+			openStore: async () => ({
+				...store,
+				setAllowance: () => Promise.reject(new Error('disk full'))
+			}),
+			step: 10
+		});
+		await session.start();
+
+		await session.more();
+
+		expect(session.storeError).toBe('disk full');
+		expect(session.morePending).toBe(false);
+	});
+
+	it('does nothing without a step', async () => {
+		const store = await freshStore();
+		const { session } = setup({ openStore: async () => store });
+		await session.start();
+
+		await session.more();
+
+		expect(await store.getAllowance()).toBeNull();
+	});
+});
+
 describe('start', () => {
 	it('opens nothing until start() is called', () => {
 		const { openStore } = setup();
