@@ -36,6 +36,16 @@ describe('agentsNames', () => {
 			{ kind: 'identifier', name: 'FooBar' }
 		]);
 	});
+
+	it('extracts test ids written as data-testid', () => {
+		const text =
+			'Shows `<p data-testid="fooBaz">N left</p>` and `data-testid="qux-id"`, not `plain-id`.';
+
+		expect(agentsNames(text)).toEqual([
+			{ kind: 'testid', name: 'fooBaz' },
+			{ kind: 'testid', name: 'qux-id' }
+		]);
+	});
 });
 
 describe('AGENTS.md', () => {

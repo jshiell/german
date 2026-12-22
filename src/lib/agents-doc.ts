@@ -10,7 +10,7 @@ export function unresolvedPaths(paths: string[], files: string[]): string[] {
 	return paths.filter((path) => (path.includes('/') ? matches(path) === 0 : matches(path) !== 1));
 }
 
-export type DocName = { kind: 'identifier'; name: string };
+export type DocName = { kind: 'identifier' | 'testid'; name: string };
 
 const CAMEL = /^[A-Za-z_$]*[a-z][A-Z][\w$]*$/;
 const SCREAMING = /^[A-Z][A-Z0-9]*(_[A-Z0-9]+)+$/;
@@ -22,14 +22,26 @@ function identifierIn(token: string): string | undefined {
 	return BARE_CALL.exec(token)?.[1] ?? CAMEL_CALL.exec(token)?.[1];
 }
 
-/** Identifiers named in backticks, deduplicated, in order of appearance. */
+function namesIn(token: string): DocName[] {
+	const identifier = identifierIn(token);
+	return [
+		...(identifier === undefined ? [] : [{ kind: 'identifier' as const, name: identifier }]),
+		...[...token.matchAll(/data-testid="([^"]+)"/g)].map((match) => ({
+			kind: 'testid' as const,
+			name: match[1] ?? ''
+		}))
+	];
+}
+
+/** Names the doc puts in backticks, deduplicated, in order of appearance. */
 export function agentsNames(text: string): DocName[] {
 	const tokens = [...text.matchAll(/`([^`\n]+)`/g)].map((match) => match[1] ?? '');
-	const names = tokens.flatMap((token) => {
-		const name = identifierIn(token);
-		return name === undefined ? [] : [name];
+	const names = tokens.flatMap(namesIn);
+	const seen = new Set<string>();
+	return names.filter(({ kind, name }) => {
+		const key = `${kind}:${name}`;
+		return seen.has(key) ? false : (seen.add(key), true);
 	});
-	return [...new Set(names)].map((name) => ({ kind: 'identifier', name }));
 }
 
 /** File paths named in backticks, deduplicated, with `#lib/` resolved to `src/lib/`. */
