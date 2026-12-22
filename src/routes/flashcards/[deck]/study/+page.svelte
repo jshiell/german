@@ -94,7 +94,7 @@
 		<GermanText text={example.de} lang="de" data-testid="example-de" />
 		<p class="muted" data-testid="example-en">{example.en}</p>
 		{#if pluralForm}
-			<p lang="de" data-testid="plural">Plural: {pluralForm}</p>
+			<GermanText label="Plural: " text={pluralForm} lang="de" data-testid="plural" />
 		{/if}
 	</div>
 {/snippet}
@@ -121,7 +121,17 @@
 	/>
 {:else if card}
 	<p class="muted" data-testid="progress">{plural(cardsLeft, 'card')} left</p>
-	<p id="card-front" class="prompt" data-testid="front">{card.front}</p>
+	{#if card.direction === 'de-en'}
+		<GermanText
+			text={card.front}
+			clickable={revealed || feedback !== null}
+			id="card-front"
+			class="prompt"
+			data-testid="front"
+		/>
+	{:else}
+		<p id="card-front" class="prompt" data-testid="front">{card.front}</p>
+	{/if}
 	<div role="status">
 		{#if feedback}
 			<Feedback result={feedback.result} answer={feedback.answer} typed />
@@ -146,7 +156,11 @@
 			<button type="submit">Check</button>
 		</form>
 	{:else if revealed}
-		<p id="card-back" class="answer" data-testid="back">{card.back}</p>
+		{#if card.direction === 'en-de'}
+			<GermanText text={card.back} id="card-back" class="answer" data-testid="back" />
+		{:else}
+			<p id="card-back" class="answer" data-testid="back">{card.back}</p>
+		{/if}
 		{@render details(card)}
 		<div class="grades" role="group" aria-label="Grade">
 			{#each GRADES as { grade: name, label } (name)}

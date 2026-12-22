@@ -15,6 +15,7 @@
 		label = '',
 		gap = false,
 		answered = true,
+		clickable = true,
 		...attributes
 	}: HTMLAttributes<HTMLParagraphElement> & {
 		/** German text; each word with a definition can be clicked. */
@@ -25,17 +26,21 @@
 		gap?: boolean;
 		/** Whether the answer is out, so a definition may give article and base form. */
 		answered?: boolean;
+		/** False while a lookup could give the answer away. */
+		clickable?: boolean;
 	} = $props();
 
 	const segments = $derived(
 		splitWords(text, { gap }).map((segment) => ({
 			...segment,
-			found: segment.word ? dictionary.lookup(segment.text) : []
+			found: clickable && segment.word ? dictionary.lookup(segment.text) : []
 		}))
 	);
-	// Closes whenever the text changes, so a definition never carries over to another question.
+	// Closes whenever the text changes or stops being clickable, so a definition never carries
+	// over to another question, even to the same card coming straight back.
 	let open = $derived.by<number | null>(() => {
 		void text;
+		void clickable;
 		return null;
 	});
 	const shown = $derived(open === null ? undefined : segments[open]);

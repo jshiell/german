@@ -431,3 +431,56 @@ test('a word of the example shows its definition, and hides it on a second click
 	await word.click();
 	await expect(definitionUnder(page, 'example-de')).toHaveText('');
 });
+
+test('the German side of a card and its plural can be looked up once revealed', async ({
+	page
+}) => {
+	await page.goto('/flashcards/a1-food/study');
+	const front = page.getByTestId('front');
+	const reveal = page.getByRole('button', { name: 'Reveal' });
+	await expect(front).toHaveText('das Brot');
+	await expect(front.getByRole('button')).toHaveCount(0);
+
+	await reveal.click();
+	await front.getByRole('button', { name: 'Brot' }).click();
+	await expect(definitionUnder(page, 'front')).toHaveText('das Brot: bread');
+	await page.getByTestId('plural').getByRole('button', { name: 'Brote' }).click();
+	await expect(definitionUnder(page, 'plural')).toHaveText('das Brot (plural): bread');
+
+	for (const next of ['die Milch', 'trinken', 'bread']) {
+		await page.getByRole('button', { name: 'Easy' }).click();
+		await expect(front).toHaveText(next);
+		if (next !== 'bread') await reveal.click();
+	}
+	await expect(front.getByRole('button')).toHaveCount(0);
+	await reveal.click();
+	await page.getByTestId('back').getByRole('button', { name: 'Brot' }).click();
+	await expect(definitionUnder(page, 'back')).toHaveText('das Brot: bread');
+});
+
+test('an open definition closes when the same card comes straight back', async ({ page }) => {
+	await page.goto('/flashcards/a1-food/study');
+	const front = page.getByTestId('front');
+	const reveal = page.getByRole('button', { name: 'Reveal' });
+	await reveal.click();
+	await page.getByRole('button', { name: 'Again' }).click();
+	for (const left of ['6 cards left', '5 cards left', '4 cards left', '3 cards left']) {
+		await expect(page.getByTestId('progress')).toHaveText(left);
+		await reveal.click();
+		await page.getByRole('button', { name: 'Easy' }).click();
+	}
+	await expect(page.getByTestId('progress')).toHaveText('2 cards left');
+	await reveal.click();
+	await page.getByRole('button', { name: 'Easy' }).click();
+	await expect(page.getByTestId('progress')).toHaveText('1 card left');
+	await expect(front).toHaveText('das Brot');
+	await reveal.click();
+	await front.getByRole('button', { name: 'Brot' }).click();
+	await expect(definitionUnder(page, 'front')).toHaveText('das Brot: bread');
+
+	await page.getByRole('button', { name: 'Good' }).click();
+
+	await expect(reveal).toBeVisible();
+	await expect(front).toHaveText('das Brot');
+	await expect(definitionUnder(page, 'front')).toHaveText('');
+});
