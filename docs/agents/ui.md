@@ -7,6 +7,13 @@
 - The gender drill writes no log, so it does not extend the streak.
 - Days follow the device's current time zone, so travel can merge or split days. This is a documented limit, not a bug to fix.
 
+## Definitions
+
+- German sentences render through `GermanText.svelte`: each word with a definition is a button, and one line under the sentence shows it. It closes when the text changes or stops being clickable.
+- Nothing that could give an answer away is clickable: card and gender drill prompts before the answer, and the bracketed cue of a gap sentence. Before a gap is answered a definition gives the meaning only.
+- English text, grammar explanations, the `role="status"` region, choice options, gender buttons, deck titles and the Suspended list stay plain.
+- The definition line uses `aria-live="polite"`, not `role="status"`: specs find the one status region by role.
+
 ## Styling
 
 - Colour tokens are hex values, so computed colours come out as RGB, which `layout.spec.ts` relies on.
@@ -14,7 +21,7 @@
 - `.miss` and the stored level are underlined, so colour is not the only signal.
 - One global stylesheet, `src/app.css`: no framework, web fonts or images, and no theme toggle.
 - Never put `overflow-x: hidden` on `html`, `body` or `main`: it would hide the overflow `layout.spec.ts` looks for.
-- Controls are at least 44px high and prompts at least 24px. Inputs keep 16px text so iOS does not zoom.
+- Controls are at least 44px high (inline word buttons excepted) and prompts at least 24px. Inputs keep 16px text so iOS does not zoom.
 - A `<ul>` whose markers are removed gets `role="list"`, because WebKit drops list semantics from `list-style: none`.
 - The `.status` class is a muted note, not the `role="status"` live region.
 - Styling adds no `<li>`, heading or link text, and keeps DOM order, except that on home the progress panel comes before the study and practise links.

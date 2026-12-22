@@ -17,7 +17,7 @@ Read the file for an area before planning or changing it. More than one row can 
 | `content/`, `e2e/content/`, `src/lib/content/`, `scripts/`                                                                                                        | `docs/agents/content.md`              |
 | `src/lib/progress/`, `src/lib/marking/`, `src/lib/time/`, `src/routes/settings/`, or anything stored, exported, dated or marked                                   | `docs/agents/progress-and-marking.md` |
 | `src/lib/flashcards/`, `src/lib/grammar/`, `src/lib/study/`, `src/lib/scheduling/`, `src/lib/SessionDone.svelte`, `src/routes/flashcards/`, `src/routes/grammar/` | `docs/agents/study.md`                |
-| Any page or layout in `src/routes/` (including `src/routes/+page.svelte`), `src/lib/stats/`, `src/lib/focus.ts`, `src/app.css`, `e2e/`                            | `docs/agents/ui.md`                   |
+| Any page or layout in `src/routes/` (including `src/routes/+page.svelte`), `src/lib/stats/`, `src/lib/glossary/`, `src/lib/focus.ts`, `src/app.css`, `e2e/`       | `docs/agents/ui.md`                   |
 
 ## Rules that apply everywhere
 
