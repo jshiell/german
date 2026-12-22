@@ -113,6 +113,18 @@ describe('a stored log entry that fails the entry schema', () => {
 	});
 });
 
+describe('a stored log entry with a time out of range', () => {
+	it('is left out of the log', async () => {
+		const store = await storeWithBadEntries(newName(), [
+			{ ...goodEntry, at: 1e20 },
+			{ ...goodEntry, at: -1 }
+		]);
+
+		expect(await store.listReviewLog()).toEqual([goodEntry]);
+		store.close();
+	});
+});
+
 describe('a malformed stored allowance', () => {
 	it('reads as nothing granted', async () => {
 		const name = newName();

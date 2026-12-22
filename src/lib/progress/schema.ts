@@ -42,9 +42,12 @@ export const ProgressRecordSchema = z
 
 export type ProgressRecord = z.infer<typeof ProgressRecordSchema>;
 
+/** Far past any real review, and far inside what date formatting accepts. */
+const LATEST_REVIEW_AT = Date.UTC(9999, 0, 1);
+
 export const ReviewLogEntrySchema = z.strictObject({
 	key: z.string().min(1),
-	at: z.number(),
+	at: z.number().min(0).max(LATEST_REVIEW_AT),
 	grade: z.enum(['again', 'hard', 'good', 'easy'])
 });
 
