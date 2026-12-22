@@ -101,6 +101,12 @@ None: no app output changes. `src/readme.test.ts` pins that README links exist a
 | `progress-and-marking.md` | `markChoice` semantics | comment in `mark.ts` |
 | `progress-and-marking.md` | Wrong-answer message, diff algorithm, `prettier-ignore` reason | `WrongTyped.svelte` (markup and comment), `diff.ts`, `diff.test.ts` |
 | `progress-and-marking.md` | Day function descriptions | comments in `day.ts` |
+| `study.md` | Scheduler wrapper, casts, stored schedule format and unreadable counting | comments in `scheduler.ts` and `schedule.ts` |
+| `study.md` | Queue order, daily limits, suspended cards, repeat window | comments in the `queue.ts` files, `session.ts`, `cards.ts` |
+| `study.md` | "More" buttons, button focus, one-point page without cap | `SessionDone.svelte`, `GrammarPractice.svelte`, `allowance.ts` |
+| `study.md` | Back-to-home layouts, progress line, details markup, typed mode, gender drill | the two `+layout.svelte` files, the study page, `typed.ts` |
+| `study.md` | Route lists, shared-module list, `SessionDone` links | the route tree and imports; e2e rule in `AGENTS.md` |
+| `study.md` | Point scheduling, choice rotation, marking, explanation test id, gender note, `queueFor` | `options.ts`, `gap.ts`, `gender-note.ts`, `GrammarPractice.svelte` |
 
 ## Sizes
 
