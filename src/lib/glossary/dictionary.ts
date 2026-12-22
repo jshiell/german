@@ -52,3 +52,17 @@ export function createDictionary(content: Content): Dictionary {
 		}
 	};
 }
+
+function headword(word: string, { base, article, plural }: Definition): string {
+	if (article && base) return `${article} ${base}${plural ? ' (plural)' : ''}`;
+	if (!base) return word;
+	return lower(base) === lower(word) ? base : `${word} (${base})`;
+}
+
+/** What a click shows. Until the answer is out, nothing that could give it away. */
+export function definitionLines(word: string, found: Definition[], answered: boolean): string[] {
+	const lines = found.map(
+		(definition) => `${answered ? headword(word, definition) : word}: ${definition.meaning}`
+	);
+	return [...new Set(lines)];
+}

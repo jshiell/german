@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { Content, Word } from '#lib/content/schema.ts';
-import { createDictionary } from '#lib/glossary/dictionary.ts';
+import { createDictionary, definitionLines } from '#lib/glossary/dictionary.ts';
 
 function word(lemma: string, extra: Partial<Word> = {}): Word {
 	return {
@@ -70,5 +70,33 @@ describe('word-list lookup', () => {
 
 		expect(dictionary.lookup('Hause')).toEqual([]);
 		expect(dictionary.lookup('Tisch')).toEqual([]);
+	});
+});
+
+describe('definition lines', () => {
+	const apple = { base: 'Apfel', article: 'der', meaning: 'apple' };
+
+	it('give article, base form and plural once the answer is out', () => {
+		expect(
+			definitionLines('Brot', [{ base: 'Brot', article: 'das', meaning: 'bread' }], true)
+		).toEqual(['das Brot: bread']);
+		expect(definitionLines('Äpfel', [{ ...apple, plural: true }], true)).toEqual([
+			'der Apfel (plural): apple'
+		]);
+		expect(definitionLines('bin', [{ base: 'sein, ich form', meaning: 'am' }], true)).toEqual([
+			'bin (sein, ich form): am'
+		]);
+		expect(definitionLines('Esse', [{ meaning: 'chimney' }], true)).toEqual(['Esse: chimney']);
+		expect(definitionLines('Rot', [{ base: 'rot', meaning: 'red' }], true)).toEqual(['rot: red']);
+	});
+
+	it('give only the word and its meaning before the answer', () => {
+		expect(definitionLines('Äpfel', [{ ...apple, plural: true }], false)).toEqual(['Äpfel: apple']);
+	});
+
+	it('do not repeat a line', () => {
+		expect(definitionLines('Apfel', [apple, { ...apple, article: 'die' }], false)).toEqual([
+			'Apfel: apple'
+		]);
 	});
 });
