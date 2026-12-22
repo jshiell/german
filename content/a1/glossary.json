@@ -221,13 +221,13 @@
 		{
 			"form": "zum",
 			"base": "zu + dem",
-			"meaning": "to the; for the",
+			"meaning": "to the; for the; on the, about the (a topic, an occasion); into a; as a",
 			"reviewed": false
 		},
 		{
 			"form": "zur",
 			"base": "zu + der",
-			"meaning": "to the; for the",
+			"meaning": "to the; for the; on the, about the (a topic)",
 			"reviewed": false
 		},
 		{
@@ -268,8 +268,8 @@
 		},
 		{
 			"form": "habe",
-			"base": "haben, ich form",
-			"meaning": "have",
+			"base": "haben, ich form; also reported speech, er form",
+			"meaning": "have; has, had",
 			"reviewed": false
 		},
 		{
@@ -335,7 +335,7 @@
 		{
 			"form": "soll",
 			"base": "sollen, ich and er form",
-			"meaning": "should, am supposed to, is supposed to",
+			"meaning": "should, am supposed to, is supposed to; is said to",
 			"reviewed": false
 		},
 		{
@@ -387,8 +387,8 @@
 		},
 		{
 			"form": "kommt",
-			"base": "kommen, er and ihr form; also ankommen, separated part",
-			"meaning": "comes; come; arrives",
+			"base": "kommen, er and ihr form; also part of verbs such as ankommen, mitkommen and vorankommen",
+			"meaning": "comes; come; arrives; makes progress",
 			"reviewed": false
 		},
 		{
@@ -573,8 +573,8 @@
 		},
 		{
 			"form": "suche",
-			"base": "suchen, ich form; also die Suche",
-			"meaning": "search for, look for; search",
+			"base": "suchen, ich form; also reported speech, er form; also die Suche",
+			"meaning": "look for, search for; looks for, searches for; search",
 			"reviewed": false
 		},
 		{
@@ -615,8 +615,8 @@
 		},
 		{
 			"form": "sieht",
-			"base": "sehen, er form",
-			"meaning": "sees; watches",
+			"base": "sehen, er form; also aussehen, vorsehen and fernsehen, separated part",
+			"meaning": "sees; looks, appears; provides for, plans; watches (television)",
 			"reviewed": false
 		},
 		{
@@ -729,7 +729,7 @@
 		},
 		{
 			"form": "hört",
-			"base": "hören, er and ihr form",
+			"base": "hören, er and ihr form; also zuhören, separated part",
 			"meaning": "hears, listens to; hear, listen to",
 			"reviewed": false
 		},
@@ -862,7 +862,7 @@
 		{
 			"form": "trägt",
 			"base": "tragen, er form",
-			"meaning": "wears; carries",
+			"meaning": "wears; carries; bears, has (responsibility)",
 			"reviewed": false
 		},
 		{
@@ -910,7 +910,7 @@
 		},
 		{
 			"form": "frei",
-			"meaning": "free; vacant; off (not working)",
+			"meaning": "free, freely; vacant; off (not working)",
 			"reviewed": false
 		},
 		{
@@ -1144,9 +1144,8 @@
 		},
 		{
 			"form": "kilometer",
-			"base": "Kilometer",
-			"article": "der",
-			"meaning": "kilometre",
+			"base": "der Kilometer; also plural",
+			"meaning": "kilometre; kilometres",
 			"reviewed": false
 		},
 		{
@@ -1249,7 +1248,7 @@
 		{
 			"form": "auf",
 			"base": "auf; also part of verbs such as aufstehen",
-			"meaning": "on, on top of; onto; at (a party, a market); in (a photo, the country); for; to; of; up; open",
+			"meaning": "on, on top of; onto; at (a party, a market); in (a photo, the country); for; to; of; about; per; up; open",
 			"reviewed": false
 		},
 		{

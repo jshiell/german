@@ -82,8 +82,8 @@
 		},
 		{
 			"form": "allem",
-			"base": "alle, with an ending",
-			"meaning": "all, everything",
+			"base": "alle, with an ending; also vor allem",
+			"meaning": "all, everything; above all, mainly",
 			"reviewed": false
 		},
 		{
@@ -643,7 +643,7 @@
 		},
 		{
 			"form": "bellenden",
-			"base": "bellen, with an ending; also as an adjective",
+			"base": "bellend, with an ending",
 			"meaning": "barking",
 			"reviewed": false
 		},
@@ -1229,7 +1229,7 @@
 		},
 		{
 			"form": "dunkeln",
-			"base": "das Dunkel, object form; also dunkel, with an ending",
+			"base": "das Dunkle, object form; also dunkel, with an ending",
 			"meaning": "dark, darkness",
 			"reviewed": false
 		},
@@ -1452,7 +1452,8 @@
 		},
 		{
 			"form": "erholen",
-			"meaning": "to recover, recuperate; to relax, rest; recover; relax",
+			"base": "sich erholen; also das Erholen",
+			"meaning": "to recover, recuperate; to relax, rest; relaxing, resting",
 			"reviewed": false
 		},
 		{
@@ -1531,7 +1532,7 @@
 		},
 		{
 			"form": "ersehnte",
-			"base": "ersehnen, past participle; also as an adjective",
+			"base": "ersehnt, with an ending; also ersehnen, past, er form",
 			"meaning": "longed-for, long-awaited; longed for",
 			"reviewed": false
 		},
@@ -2075,7 +2076,7 @@
 		{
 			"form": "gesundheitszustands",
 			"base": "der Gesundheitszustand, of form",
-			"meaning": "of the state of health, medical condition",
+			"meaning": "state of health, medical condition",
 			"reviewed": false
 		},
 		{
@@ -2840,7 +2841,7 @@
 		{
 			"form": "krieges",
 			"base": "der Krieg, of form",
-			"meaning": "of the war, war's",
+			"meaning": "war",
 			"reviewed": false
 		},
 		{
@@ -2992,8 +2993,7 @@
 		},
 		{
 			"form": "längst",
-			"base": "lang, superlative",
-			"meaning": "long ago, long since; by far; longest",
+			"meaning": "long ago, long since; by far",
 			"reviewed": false
 		},
 		{
@@ -3304,7 +3304,7 @@
 		},
 		{
 			"form": "moderner",
-			"base": "modern, with an ending",
+			"base": "modern, with an ending; also comparative",
 			"meaning": "modern; more modern",
 			"reviewed": false
 		},
@@ -3400,8 +3400,8 @@
 		},
 		{
 			"form": "nahen",
-			"base": "nah, with an ending",
-			"meaning": "near, close",
+			"base": "nah, with an ending; also part of der Nahe Osten",
+			"meaning": "near, close; Middle (East)",
 			"reviewed": false
 		},
 		{
@@ -3439,7 +3439,7 @@
 		},
 		{
 			"form": "neuer",
-			"base": "neu, with an ending",
+			"base": "neu, with an ending; also comparative",
 			"meaning": "new; newer",
 			"reviewed": false
 		},
@@ -3528,6 +3528,8 @@
 		},
 		{
 			"form": "ostsee",
+			"base": "Ostsee",
+			"article": "die",
 			"meaning": "the Baltic Sea",
 			"reviewed": false
 		},
@@ -3670,7 +3672,7 @@
 		},
 		{
 			"form": "qualifizierter",
-			"base": "qualifiziert, with an ending",
+			"base": "qualifiziert, with an ending; also comparative",
 			"meaning": "qualified, skilled; more qualified",
 			"reviewed": false
 		},
@@ -4733,7 +4735,7 @@
 		},
 		{
 			"form": "übt",
-			"base": "üben, er form",
+			"base": "üben, er and ihr form",
 			"meaning": "practises; practise",
 			"reviewed": false
 		},
@@ -4886,7 +4888,9 @@
 		},
 		{
 			"form": "usa",
-			"meaning": "the USA",
+			"base": "USA",
+			"article": "die",
+			"meaning": "the USA, the United States",
 			"reviewed": false
 		},
 		{
@@ -5160,7 +5164,7 @@
 		{
 			"form": "verzögert",
 			"base": "verzögern, er form; also past participle",
-			"meaning": "delays; delayed",
+			"meaning": "is delayed; delays; delayed",
 			"reviewed": false
 		},
 		{
@@ -5537,7 +5541,7 @@
 		},
 		{
 			"form": "zerbrochene",
-			"base": "zerbrechen, past participle; also as an adjective",
+			"base": "zerbrechen, past participle with an ending",
 			"meaning": "broken, shattered",
 			"reviewed": false
 		},
@@ -5641,6 +5645,130 @@
 			"form": "zweispurige",
 			"base": "zweispurig, with an ending",
 			"meaning": "two-lane",
+			"reviewed": false
+		},
+		{
+			"form": "folge",
+			"base": "Folge",
+			"article": "die",
+			"meaning": "consequence, result; row, series, succession; episode",
+			"reviewed": false
+		},
+		{
+			"form": "übernehmen",
+			"meaning": "to take over; to take on, assume",
+			"reviewed": false
+		},
+		{
+			"form": "viertel",
+			"base": "das Viertel; also plural",
+			"meaning": "quarter; district, neighbourhood",
+			"reviewed": false
+		},
+		{
+			"form": "lang",
+			"meaning": "long; for, throughout (a length of time)",
+			"reviewed": false
+		},
+		{
+			"form": "leitung",
+			"base": "Leitung",
+			"article": "die",
+			"meaning": "pipe, line (utility); management, leadership",
+			"reviewed": false
+		},
+		{
+			"form": "namen",
+			"base": "der Name, plural; also singular, not as the subject",
+			"meaning": "names; name",
+			"reviewed": false
+		},
+		{
+			"form": "sehr",
+			"meaning": "very; very much, a lot",
+			"reviewed": false
+		},
+		{
+			"form": "zeugen",
+			"base": "der Zeuge, plural; also singular, not as the subject",
+			"meaning": "witnesses; witness",
+			"reviewed": false
+		},
+		{
+			"form": "ändern",
+			"base": "ändern; also sich ändern",
+			"meaning": "to change, alter",
+			"reviewed": false
+		},
+		{
+			"form": "halten",
+			"meaning": "to hold; to keep, maintain; to stop",
+			"reviewed": false
+		},
+		{
+			"form": "rennen",
+			"base": "rennen; also das Rennen",
+			"meaning": "to run fast; race",
+			"reviewed": false
+		},
+		{
+			"form": "entscheiden",
+			"base": "entscheiden; also sich entscheiden",
+			"meaning": "to decide, to determine; to make up one's mind; decide, determine",
+			"reviewed": false
+		},
+		{
+			"form": "termin",
+			"base": "Termin",
+			"article": "der",
+			"meaning": "appointment; date, deadline",
+			"reviewed": false
+		},
+		{
+			"form": "unter",
+			"base": "+ accusative or dative",
+			"meaning": "under, below; from (suffering)",
+			"reviewed": false
+		},
+		{
+			"form": "zunächst",
+			"meaning": "first of all; at first, initially",
+			"reviewed": false
+		},
+		{
+			"form": "bedeutung",
+			"base": "Bedeutung",
+			"article": "die",
+			"meaning": "meaning; importance, significance",
+			"reviewed": false
+		},
+		{
+			"form": "gehen",
+			"base": "gehen; also verloren gehen",
+			"meaning": "to go, to walk; to get (lost)",
+			"reviewed": false
+		},
+		{
+			"form": "straße",
+			"base": "Straße",
+			"article": "die",
+			"meaning": "street; road",
+			"reviewed": false
+		},
+		{
+			"form": "grundsätzlich",
+			"meaning": "fundamental, fundamentally; in principle; as a rule, always",
+			"reviewed": false
+		},
+		{
+			"form": "heißen",
+			"base": "heißen; also heiß, with an ending",
+			"meaning": "to be called; to mean; hot",
+			"reviewed": false
+		},
+		{
+			"form": "rund",
+			"meaning": "round; around; about, roughly",
 			"reviewed": false
 		}
 	]

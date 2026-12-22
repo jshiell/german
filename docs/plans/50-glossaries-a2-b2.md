@@ -79,3 +79,7 @@ None. More German words become buttons; no visible text outside the definition l
 - Cycle 3: with every A1 and A2 entry marked reviewed, the content chunk is 524 kB minified and 141 kB gzip (plan 48: 480 and 131). Projected with B1 and B2: about 640 kB and 170 kB.
 - Cycle 3: until the entries are reviewed, production shows the word-list senses the review found wrong. The only leak left in the reviewed-only build is English "will" against the German answer `will`, which is harmless.
 - Cycle 7: three B1 findings were not applied (`denn`, `falls`, `nachdem`): they only removed "(verb last)"-style notes from reviewed word-list glosses, which give no answer away. A second pass added "on" to `zu`.
+- Cycles 7 to 11: the B1 draft was two commits and the B2 draft four, as planned; B2 was reviewed by eight agents, not two or three.
+- Cycle 13: two B2 findings were not applied (`indem`, and `weil`, which the review document still lists): they only removed "(verb last)" from word-list glosses. A second pass added senses to `zum`.
+- Cycle 13: with all 1,925 entries marked reviewed, the content chunk is 659 kB minified and 173 kB gzip (plan 48: 480 and 131).
+- Cycle 13: until the entries are reviewed, production shows the word-list senses the reviews found wrong. The only leak left in the reviewed-only build is English "will" against the German answer `will`, which is harmless.

@@ -891,8 +891,8 @@
 		},
 		{
 			"form": "gestellt",
-			"base": "stellen, past participle",
-			"meaning": "put, placed; submitted (an application); asked (a question)",
+			"base": "stellen, past participle; also in Frage stellen",
+			"meaning": "put, placed; submitted (an application); asked (a question); called (into question)",
 			"reviewed": false
 		},
 		{
@@ -1344,7 +1344,7 @@
 		{
 			"form": "mal",
 			"base": "das Mal; also a short form of einmal",
-			"meaning": "time, occasion; once; times (multiplied by); just (softening a request)",
+			"meaning": "time, occasion; once; times (multiplied by); just",
 			"reviewed": false
 		},
 		{
@@ -1605,7 +1605,7 @@
 		{
 			"form": "rolle",
 			"base": "die Rolle; also rollen, ich form",
-			"meaning": "role, part; roll; to roll",
+			"meaning": "role, part; roll",
 			"reviewed": false
 		},
 		{
@@ -2411,8 +2411,8 @@
 		},
 		{
 			"form": "zahlen",
-			"base": "zahlen; also die Zahl, plural",
-			"meaning": "to pay; pay; numbers, figures",
+			"base": "zahlen; also die Zahl, plural; also abzahlen, separated part",
+			"meaning": "to pay; pay; pay off; numbers, figures",
 			"reviewed": false
 		},
 		{

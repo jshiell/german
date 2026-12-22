@@ -865,8 +865,8 @@
 		},
 		{
 			"form": "lässt",
-			"base": "lassen, du and er form",
-			"meaning": "lets, leaves; has something done; can be",
+			"base": "lassen, du and er form; also nachlassen, separated part",
+			"meaning": "lets, leaves; has something done; can be; declines, weakens",
 			"reviewed": false
 		},
 		{
@@ -1047,8 +1047,8 @@
 		},
 		{
 			"form": "ruhe",
-			"base": "die Ruhe; also ruhen, ich form",
-			"meaning": "quiet, peace, calm, rest; rest",
+			"base": "die Ruhe; also ruhen, ich form, and part of ausruhen",
+			"meaning": "quiet, peace, calm; rest, relax",
 			"reviewed": false
 		},
 		{
@@ -1780,7 +1780,7 @@
 			"form": "arbeit",
 			"base": "Arbeit",
 			"article": "die",
-			"meaning": "work; job",
+			"meaning": "work; job; paper, thesis",
 			"reviewed": false
 		},
 		{
@@ -1843,7 +1843,7 @@
 		{
 			"form": "von",
 			"base": "+ dative",
-			"meaning": "from; of; by; about",
+			"meaning": "from; of; by; about; on (depending, living)",
 			"reviewed": false
 		},
 		{
