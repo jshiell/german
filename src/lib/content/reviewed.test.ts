@@ -59,3 +59,17 @@ describe('selectReviewed', () => {
 		expect(result.released).toEqual(['A1']);
 	});
 });
+
+describe('selectReviewed glossary', () => {
+	it('keeps reviewed entries only', () => {
+		const entry = { form: 'ist', meaning: 'is', reviewed: true };
+		const content: Content = {
+			decks: [],
+			grammar: [],
+			glossary: [entry, { form: 'hat', meaning: 'has', reviewed: false }],
+			released: []
+		};
+
+		expect(selectReviewed(content).glossary).toEqual([entry]);
+	});
+});
