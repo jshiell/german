@@ -86,6 +86,15 @@ None: no app output changes. `src/readme.test.ts` pins that README links exist a
 | `AGENTS.md` | `src/content.d.ts` typing note | the `virtual:content` declaration in that file |
 | `AGENTS.md` | `systemClock` / `fixedClock` usage | `src/lib/time/clock.ts` |
 | `AGENTS.md` | Node version and `ts-fsrs` version numbers | `package.json`, `mise.toml` |
+| `content.md` | File naming, level directory and `order` optionality | `validate.ts` and `lint.ts` messages |
+| `content.md` | Strict objects, lint rule list, `loadContentDir` option | `schema.ts` (`strictObject`), `lint.ts`, `load.ts` |
+| `content.md` | One gap per sentence, id pattern and uniqueness | `schema.ts` and `validate.ts` messages |
+| `content.md` | Comparison normalisation for distractors and glosses | `schema.ts` |
+| `content.md` | Order mechanics: unlisted, missing, duplicate, stable sort, unreadable levels file | `validate.ts` (`orderErrors`, `sortedByOrder`), `lint.ts` doc comment |
+| `content.md` | `alternatives` format and rejection rules | `WordSchema` messages in `schema.ts` |
+| `content.md` | Paragraph split regex and 300-character limit | `grammar/explanation.ts`, `lint.ts` message |
+| `content.md` | `noun` shape, whole-word rule, exempt ids | `NounSchema` and `nounRule` in `schema.ts`, `seed.test.ts` |
+| `content.md` | `virtual:content` typing note, `CONTENT_DIR`, content npm scripts, Prettier reminder | `vite.config.ts`, `package.json`, `npm run lint` message |
 
 ## Sizes
 
