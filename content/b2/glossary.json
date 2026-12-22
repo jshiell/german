@@ -1,0 +1,1418 @@
+{
+	"level": "B2",
+	"entries": [
+		{
+			"form": "abgeordneter",
+			"base": "Abgeordnete",
+			"article": "der",
+			"meaning": "member of parliament, representative",
+			"reviewed": false
+		},
+		{
+			"form": "abgereist",
+			"base": "abreisen, past participle",
+			"meaning": "left, departed",
+			"reviewed": false
+		},
+		{
+			"form": "abgerissen",
+			"base": "abreißen, past participle; also as an adjective",
+			"meaning": "demolished, torn down, torn off; ragged",
+			"reviewed": false
+		},
+		{
+			"form": "abgesagt",
+			"base": "absagen, past participle",
+			"meaning": "cancelled, called off; declined",
+			"reviewed": false
+		},
+		{
+			"form": "abhängen",
+			"meaning": "to depend; to hang out; to take down",
+			"reviewed": false
+		},
+		{
+			"form": "abläufe",
+			"base": "der Ablauf, plural",
+			"meaning": "processes, procedures, routines; sequences",
+			"reviewed": false
+		},
+		{
+			"form": "abrechnung",
+			"base": "Abrechnung",
+			"article": "die",
+			"meaning": "settlement of accounts, billing, statement",
+			"reviewed": false
+		},
+		{
+			"form": "abschicken",
+			"meaning": "to send off, to send",
+			"reviewed": false
+		},
+		{
+			"form": "abschreckend",
+			"meaning": "off-putting, forbidding; deterrent",
+			"reviewed": false
+		},
+		{
+			"form": "abteilungsleiterin",
+			"base": "Abteilungsleiterin",
+			"article": "die",
+			"meaning": "head of department",
+			"reviewed": false
+		},
+		{
+			"form": "abwässern",
+			"base": "das Abwasser, plural",
+			"meaning": "waste water, sewage, effluent",
+			"reviewed": false
+		},
+		{
+			"form": "aktuellen",
+			"base": "aktuell, with an ending",
+			"meaning": "current, recent, latest; topical",
+			"reviewed": false
+		},
+		{
+			"form": "alkohol",
+			"base": "Alkohol",
+			"article": "der",
+			"meaning": "alcohol",
+			"reviewed": false
+		},
+		{
+			"form": "allem",
+			"base": "alle, with an ending",
+			"meaning": "all, everything",
+			"reviewed": false
+		},
+		{
+			"form": "allen",
+			"base": "alle, with an ending",
+			"meaning": "all, every; everyone",
+			"reviewed": false
+		},
+		{
+			"form": "aller",
+			"base": "alle, with an ending",
+			"meaning": "all, of all",
+			"reviewed": false
+		},
+		{
+			"form": "allgäu",
+			"meaning": "the Allgäu, a region in southern Germany",
+			"reviewed": false
+		},
+		{
+			"form": "allgemeine",
+			"base": "allgemein, with an ending",
+			"meaning": "general, universal",
+			"reviewed": false
+		},
+		{
+			"form": "alliierter",
+			"base": "alliiert, with an ending",
+			"meaning": "Allied, allied",
+			"reviewed": false
+		},
+		{
+			"form": "also",
+			"meaning": "so, therefore, thus; well, then",
+			"reviewed": false
+		},
+		{
+			"form": "alter",
+			"base": "das Alter; also alt, with an ending",
+			"meaning": "age, old age; old",
+			"reviewed": false
+		},
+		{
+			"form": "ältere",
+			"base": "alt, comparative",
+			"meaning": "older, elderly",
+			"reviewed": false
+		},
+		{
+			"form": "älteren",
+			"base": "alt, comparative",
+			"meaning": "older, elderly",
+			"reviewed": false
+		},
+		{
+			"form": "altstadt",
+			"base": "Altstadt",
+			"article": "die",
+			"meaning": "old town",
+			"reviewed": false
+		},
+		{
+			"form": "amazonasgebiet",
+			"base": "Amazonasgebiet",
+			"article": "das",
+			"meaning": "Amazon region, Amazon basin",
+			"reviewed": false
+		},
+		{
+			"form": "ambulant",
+			"meaning": "as an outpatient, outpatient",
+			"reviewed": false
+		},
+		{
+			"form": "anderer",
+			"base": "andere, with an ending",
+			"meaning": "other, different, another",
+			"reviewed": false
+		},
+		{
+			"form": "anderes",
+			"base": "andere, with an ending",
+			"meaning": "other, different, another; something else",
+			"reviewed": false
+		},
+		{
+			"form": "anderswo",
+			"meaning": "elsewhere, somewhere else",
+			"reviewed": false
+		},
+		{
+			"form": "angaben",
+			"base": "die Angabe, plural",
+			"meaning": "statements, information, details",
+			"reviewed": false
+		},
+		{
+			"form": "angebaut",
+			"base": "anbauen, past participle",
+			"meaning": "grown, cultivated; added on, built on",
+			"reviewed": false
+		},
+		{
+			"form": "angefangen",
+			"base": "anfangen, past participle",
+			"meaning": "started, begun",
+			"reviewed": false
+		},
+		{
+			"form": "angeklagten",
+			"base": "der Angeklagte, of form; also plural",
+			"meaning": "accused, defendant",
+			"reviewed": false
+		},
+		{
+			"form": "angemeldet",
+			"base": "anmelden, past participle",
+			"meaning": "registered, signed up, enrolled; announced",
+			"reviewed": false
+		},
+		{
+			"form": "angesichts",
+			"meaning": "in view of, in the face of, given",
+			"reviewed": false
+		},
+		{
+			"form": "angestellte",
+			"base": "der Angestellte, plural; also singular",
+			"meaning": "employees; employee",
+			"reviewed": false
+		},
+		{
+			"form": "angestellten",
+			"base": "der Angestellte, plural; also singular",
+			"meaning": "employees; employee",
+			"reviewed": false
+		},
+		{
+			"form": "angezeigt",
+			"base": "anzeigen, past participle",
+			"meaning": "displayed, shown; reported to the police; indicated",
+			"reviewed": false
+		},
+		{
+			"form": "anrufer",
+			"base": "Anrufer",
+			"article": "der",
+			"meaning": "caller",
+			"reviewed": false
+		},
+		{
+			"form": "anstatt",
+			"meaning": "instead of",
+			"reviewed": false
+		},
+		{
+			"form": "anwohner",
+			"base": "der Anwohner; also plural",
+			"meaning": "local resident; local residents",
+			"reviewed": false
+		},
+		{
+			"form": "anzeige",
+			"base": "die Anzeige; also anzeigen, ich form",
+			"meaning": "report to the police, advertisement, display; report, display, indicate",
+			"reviewed": false
+		},
+		{
+			"form": "arbeitgebern",
+			"base": "der Arbeitgeber, plural",
+			"meaning": "employers",
+			"reviewed": false
+		},
+		{
+			"form": "arbeitsalltag",
+			"base": "Arbeitsalltag",
+			"article": "der",
+			"meaning": "everyday working life, daily work routine",
+			"reviewed": false
+		},
+		{
+			"form": "arbeitserlaubnis",
+			"base": "Arbeitserlaubnis",
+			"article": "die",
+			"meaning": "work permit",
+			"reviewed": false
+		},
+		{
+			"form": "arbeitsmarkt",
+			"base": "Arbeitsmarkt",
+			"article": "der",
+			"meaning": "job market, labour market",
+			"reviewed": false
+		},
+		{
+			"form": "arbeitszeiten",
+			"base": "die Arbeitszeit, plural",
+			"meaning": "working hours",
+			"reviewed": false
+		},
+		{
+			"form": "architektur",
+			"base": "Architektur",
+			"article": "die",
+			"meaning": "architecture",
+			"reviewed": false
+		},
+		{
+			"form": "ärmeren",
+			"base": "arm, comparative",
+			"meaning": "poorer",
+			"reviewed": false
+		},
+		{
+			"form": "arztes",
+			"base": "der Arzt, of form",
+			"meaning": "doctor's, of a doctor",
+			"reviewed": false
+		},
+		{
+			"form": "aufenthalts",
+			"base": "der Aufenthalt, of form",
+			"meaning": "of a stay, of a visit",
+			"reviewed": false
+		},
+		{
+			"form": "aufgegeben",
+			"base": "aufgeben, past participle",
+			"meaning": "given up, abandoned; posted, checked in; set, assigned",
+			"reviewed": false
+		},
+		{
+			"form": "aufgestanden",
+			"base": "aufstehen, past participle",
+			"meaning": "got up, stood up",
+			"reviewed": false
+		},
+		{
+			"form": "aufgewachsen",
+			"base": "aufwachsen, past participle",
+			"meaning": "grown up",
+			"reviewed": false
+		},
+		{
+			"form": "aufgrund",
+			"meaning": "because of, due to, on the basis of",
+			"reviewed": false
+		},
+		{
+			"form": "aufklären",
+			"meaning": "to solve, to clear up; to inform, to educate",
+			"reviewed": false
+		},
+		{
+			"form": "aufklärung",
+			"base": "Aufklärung",
+			"article": "die",
+			"meaning": "Enlightenment; clarification, solving; education, information",
+			"reviewed": false
+		},
+		{
+			"form": "aufmerksam",
+			"meaning": "attentive, attentively; observant; thoughtful",
+			"reviewed": false
+		},
+		{
+			"form": "aufsatz",
+			"base": "Aufsatz",
+			"article": "der",
+			"meaning": "essay, composition, article",
+			"reviewed": false
+		},
+		{
+			"form": "auftragslage",
+			"base": "Auftragslage",
+			"article": "die",
+			"meaning": "order situation, state of incoming orders",
+			"reviewed": false
+		},
+		{
+			"form": "ausführlich",
+			"meaning": "in detail, detailed, thorough, at length",
+			"reviewed": false
+		},
+		{
+			"form": "ausführlichen",
+			"base": "ausführlich, with an ending",
+			"meaning": "detailed, thorough, extensive",
+			"reviewed": false
+		},
+		{
+			"form": "ausgebildete",
+			"base": "ausbilden, past participle; also as an adjective",
+			"meaning": "trained, qualified, educated",
+			"reviewed": false
+		},
+		{
+			"form": "ausgebucht",
+			"base": "ausbuchen, past participle; also as an adjective",
+			"meaning": "fully booked, booked up",
+			"reviewed": false
+		},
+		{
+			"form": "ausgelöst",
+			"base": "auslösen, past participle",
+			"meaning": "triggered, caused, set off",
+			"reviewed": false
+		},
+		{
+			"form": "ausgetrocknet",
+			"base": "austrocknen, past participle; also as an adjective",
+			"meaning": "dried out, parched",
+			"reviewed": false
+		},
+		{
+			"form": "ausmacht",
+			"base": "ausmachen, er and ihr form",
+			"meaning": "makes up, constitutes; switches off; matters; arranges",
+			"reviewed": false
+		},
+		{
+			"form": "ausnahmefällen",
+			"base": "der Ausnahmefall, plural",
+			"meaning": "exceptional cases",
+			"reviewed": false
+		},
+		{
+			"form": "ausverkauft",
+			"base": "ausverkaufen, past participle; also as an adjective",
+			"meaning": "sold out",
+			"reviewed": false
+		},
+		{
+			"form": "auswahl",
+			"base": "Auswahl",
+			"article": "die",
+			"meaning": "selection, choice, range",
+			"reviewed": false
+		},
+		{
+			"form": "automatisch",
+			"meaning": "automatic, automatically",
+			"reviewed": false
+		},
+		{
+			"form": "bau",
+			"base": "Bau",
+			"article": "der",
+			"meaning": "construction, building; building site",
+			"reviewed": false
+		},
+		{
+			"form": "bauarbeiten",
+			"base": "Bauarbeiten",
+			"article": "die",
+			"meaning": "construction work, building work, roadworks",
+			"reviewed": false
+		},
+		{
+			"form": "bauern",
+			"base": "der Bauer, plural; also singular, not as the subject",
+			"meaning": "farmers, peasants; farmer, peasant",
+			"reviewed": false
+		},
+		{
+			"form": "bauprojekt",
+			"base": "Bauprojekt",
+			"article": "das",
+			"meaning": "building project, construction project",
+			"reviewed": false
+		},
+		{
+			"form": "baute",
+			"base": "bauen, past, er form; also part of aufbauen",
+			"meaning": "built; built up",
+			"reviewed": false
+		},
+		{
+			"form": "bauteile",
+			"base": "das Bauteil, plural",
+			"meaning": "components, parts",
+			"reviewed": false
+		},
+		{
+			"form": "beamter",
+			"base": "Beamte",
+			"article": "der",
+			"meaning": "civil servant, official, officer",
+			"reviewed": false
+		},
+		{
+			"form": "beanstandete",
+			"base": "beanstanden, past, er form",
+			"meaning": "complained, objected to, criticised",
+			"reviewed": false
+		},
+		{
+			"form": "beantragte",
+			"base": "beantragen, past, er form",
+			"meaning": "applied for, requested",
+			"reviewed": false
+		},
+		{
+			"form": "bedroht",
+			"base": "bedrohen, er and ihr form; also past participle",
+			"meaning": "threatens; threatened, endangered",
+			"reviewed": false
+		},
+		{
+			"form": "beeindruckte",
+			"base": "beeindrucken, past, er form",
+			"meaning": "impressed",
+			"reviewed": false
+		},
+		{
+			"form": "beendet",
+			"base": "beenden, past participle; also er and ihr form",
+			"meaning": "finished, ended, completed; ends, finishes",
+			"reviewed": false
+		},
+		{
+			"form": "befestigte",
+			"base": "befestigen, past participle with an ending; also past, er form",
+			"meaning": "fortified; attached, fastened",
+			"reviewed": false
+		},
+		{
+			"form": "befindet",
+			"base": "befinden, er and ihr form",
+			"meaning": "is, is located, is situated; finds, deems",
+			"reviewed": false
+		},
+		{
+			"form": "befristete",
+			"base": "befristet, with an ending",
+			"meaning": "fixed-term, temporary, limited in time",
+			"reviewed": false
+		},
+		{
+			"form": "befürchtet",
+			"base": "befürchten, er and ihr form; also past participle",
+			"meaning": "fears; feared",
+			"reviewed": false
+		},
+		{
+			"form": "begangen",
+			"base": "begehen, past participle",
+			"meaning": "committed, made; celebrated",
+			"reviewed": false
+		},
+		{
+			"form": "begegnen",
+			"meaning": "to meet, to encounter; to treat, to respond to",
+			"reviewed": false
+		},
+		{
+			"form": "begehen",
+			"meaning": "to commit, to make; to celebrate",
+			"reviewed": false
+		},
+		{
+			"form": "beginn",
+			"base": "Beginn",
+			"article": "der",
+			"meaning": "beginning, start",
+			"reviewed": false
+		},
+		{
+			"form": "begründen",
+			"meaning": "to justify, to give reasons for; to found, to establish",
+			"reviewed": false
+		},
+		{
+			"form": "behauptung",
+			"base": "Behauptung",
+			"article": "die",
+			"meaning": "claim, assertion",
+			"reviewed": false
+		},
+		{
+			"form": "beibringen",
+			"meaning": "to teach; to produce, to provide",
+			"reviewed": false
+		},
+		{
+			"form": "beider",
+			"base": "beide, with an ending",
+			"meaning": "both, of both",
+			"reviewed": false
+		},
+		{
+			"form": "beipackzettel",
+			"base": "Beipackzettel",
+			"article": "der",
+			"meaning": "package leaflet, patient information leaflet",
+			"reviewed": false
+		},
+		{
+			"form": "beispiel",
+			"base": "Beispiel",
+			"article": "das",
+			"meaning": "example, instance",
+			"reviewed": false
+		},
+		{
+			"form": "beispielen",
+			"base": "das Beispiel, plural",
+			"meaning": "examples",
+			"reviewed": false
+		},
+		{
+			"form": "beitrag",
+			"base": "Beitrag",
+			"article": "der",
+			"meaning": "contribution; fee, subscription; article, post",
+			"reviewed": false
+		},
+		{
+			"form": "beiträge",
+			"base": "der Beitrag, plural",
+			"meaning": "posts, articles; contributions; fees",
+			"reviewed": false
+		},
+		{
+			"form": "bekam",
+			"base": "bekommen, past, er form",
+			"meaning": "got, received",
+			"reviewed": false
+		},
+		{
+			"form": "bekannten",
+			"base": "bekannt, with an ending; also der Bekannte, object form",
+			"meaning": "well-known, familiar; acquaintance",
+			"reviewed": false
+		},
+		{
+			"form": "belasten",
+			"meaning": "to burden, to strain, to put stress on; to pollute; to charge",
+			"reviewed": false
+		},
+		{
+			"form": "belastet",
+			"base": "belasten, er and ihr form; also past participle",
+			"meaning": "burdens, strains, pollutes; burdened, strained, polluted",
+			"reviewed": false
+		},
+		{
+			"form": "belegen",
+			"meaning": "to prove, to support with evidence; to occupy; to take (a course); to top, to cover",
+			"reviewed": false
+		},
+		{
+			"form": "belegt",
+			"base": "belegen, er and ihr form; also past participle",
+			"meaning": "proves, shows; occupied, taken; proven; topped, filled",
+			"reviewed": false
+		},
+		{
+			"form": "bellenden",
+			"base": "bellen, with an ending; also as an adjective",
+			"meaning": "barking",
+			"reviewed": false
+		},
+		{
+			"form": "belogen",
+			"base": "belügen, past participle",
+			"meaning": "lied to",
+			"reviewed": false
+		},
+		{
+			"form": "bemalte",
+			"base": "bemalen, past participle with an ending; also past, er form",
+			"meaning": "painted, decorated with paint",
+			"reviewed": false
+		},
+		{
+			"form": "bemerkt",
+			"base": "bemerken, past participle; also er and ihr form",
+			"meaning": "noticed; remarked; notices, remarks",
+			"reviewed": false
+		},
+		{
+			"form": "bemerkung",
+			"base": "Bemerkung",
+			"article": "die",
+			"meaning": "remark, comment",
+			"reviewed": false
+		},
+		{
+			"form": "benommen",
+			"base": "benehmen, past participle; also as an adjective",
+			"meaning": "behaved; dazed, groggy",
+			"reviewed": false
+		},
+		{
+			"form": "beobachtet",
+			"base": "beobachten, past participle; also er and ihr form",
+			"meaning": "observed, watched; observes, watches",
+			"reviewed": false
+		},
+		{
+			"form": "beobachtungen",
+			"base": "die Beobachtung, plural",
+			"meaning": "observations",
+			"reviewed": false
+		},
+		{
+			"form": "berechtigten",
+			"base": "berechtigt, with an ending",
+			"meaning": "justified, legitimate; entitled, authorised",
+			"reviewed": false
+		},
+		{
+			"form": "bereitet",
+			"base": "bereiten, er and ihr form; also past participle",
+			"meaning": "causes, gives; prepares; caused, prepared",
+			"reviewed": false
+		},
+		{
+			"form": "bereits",
+			"meaning": "already",
+			"reviewed": false
+		},
+		{
+			"form": "berichtet",
+			"base": "berichten, er and ihr form; also past participle",
+			"meaning": "reports, tells; reported, told",
+			"reviewed": false
+		},
+		{
+			"form": "berichtete",
+			"base": "berichten, past, er form",
+			"meaning": "reported, told, gave an account",
+			"reviewed": false
+		},
+		{
+			"form": "beruflichen",
+			"base": "beruflich, with an ending",
+			"meaning": "professional, career, occupational",
+			"reviewed": false
+		},
+		{
+			"form": "beruhen",
+			"meaning": "to be based, to rest",
+			"reviewed": false
+		},
+		{
+			"form": "beruht",
+			"base": "beruhen, er and ihr form",
+			"meaning": "is based, rests",
+			"reviewed": false
+		},
+		{
+			"form": "beschäftigt",
+			"base": "beschäftigen, er and ihr form; also past participle and as an adjective",
+			"meaning": "employs, occupies, keeps busy; busy, occupied, employed",
+			"reviewed": false
+		},
+		{
+			"form": "bescheid",
+			"base": "Bescheid",
+			"article": "der",
+			"meaning": "notice, word, information; official decision",
+			"reviewed": false
+		},
+		{
+			"form": "besetzt",
+			"base": "besetzen, past participle; also as an adjective and er form",
+			"meaning": "occupied, taken, engaged, busy; occupies, fills",
+			"reviewed": false
+		},
+		{
+			"form": "besonderes",
+			"base": "besonder, with an ending",
+			"meaning": "special, particular; something special",
+			"reviewed": false
+		},
+		{
+			"form": "bessere",
+			"base": "gut, comparative",
+			"meaning": "better",
+			"reviewed": false
+		},
+		{
+			"form": "besserem",
+			"base": "gut, comparative",
+			"meaning": "better",
+			"reviewed": false
+		},
+		{
+			"form": "besserer",
+			"base": "gut, comparative",
+			"meaning": "better",
+			"reviewed": false
+		},
+		{
+			"form": "bestanden",
+			"base": "bestehen, past participle",
+			"meaning": "passed; existed; consisted; insisted",
+			"reviewed": false
+		},
+		{
+			"form": "bestätigung",
+			"base": "Bestätigung",
+			"article": "die",
+			"meaning": "confirmation",
+			"reviewed": false
+		},
+		{
+			"form": "beste",
+			"base": "gut, superlative",
+			"meaning": "best; best thing",
+			"reviewed": false
+		},
+		{
+			"form": "bestimmt",
+			"base": "bestimmt; also bestimmen, er form and past participle",
+			"meaning": "definitely, certainly, probably; certain, particular; determines, decides; determined",
+			"reviewed": false
+		},
+		{
+			"form": "besucher",
+			"base": "der Besucher; also plural",
+			"meaning": "visitor; visitors",
+			"reviewed": false
+		},
+		{
+			"form": "besucherzahlen",
+			"base": "die Besucherzahl, plural",
+			"meaning": "visitor numbers, attendance figures",
+			"reviewed": false
+		},
+		{
+			"form": "besuchte",
+			"base": "besuchen, past, er form",
+			"meaning": "visited; attended",
+			"reviewed": false
+		},
+		{
+			"form": "betäubung",
+			"base": "Betäubung",
+			"article": "die",
+			"meaning": "anaesthetic, anaesthesia; numbness, daze",
+			"reviewed": false
+		},
+		{
+			"form": "beteiligten",
+			"base": "der Beteiligte, plural; also beteiligt, with an ending",
+			"meaning": "people involved, participants; involved",
+			"reviewed": false
+		},
+		{
+			"form": "betonte",
+			"base": "betonen, past, er form",
+			"meaning": "stressed, emphasised",
+			"reviewed": false
+		},
+		{
+			"form": "betriebsrat",
+			"base": "Betriebsrat",
+			"article": "der",
+			"meaning": "works council; works council member",
+			"reviewed": false
+		},
+		{
+			"form": "betrifft",
+			"base": "betreffen, er form",
+			"meaning": "concerns, affects",
+			"reviewed": false
+		},
+		{
+			"form": "betrüger",
+			"base": "Betrüger",
+			"article": "der",
+			"meaning": "fraudster, swindler, cheat",
+			"reviewed": false
+		},
+		{
+			"form": "bewahren",
+			"meaning": "to preserve, to keep; to protect, to save",
+			"reviewed": false
+		},
+		{
+			"form": "bewerbungsgesprächen",
+			"base": "das Bewerbungsgespräch, plural",
+			"meaning": "job interviews",
+			"reviewed": false
+		},
+		{
+			"form": "bewertung",
+			"base": "Bewertung",
+			"article": "die",
+			"meaning": "assessment, evaluation, grading; rating, review",
+			"reviewed": false
+		},
+		{
+			"form": "bewusster",
+			"base": "bewusst, comparative",
+			"meaning": "more consciously, more mindfully, more aware",
+			"reviewed": false
+		},
+		{
+			"form": "bezahlbaren",
+			"base": "bezahlbar, with an ending",
+			"meaning": "affordable",
+			"reviewed": false
+		},
+		{
+			"form": "beziehe",
+			"base": "beziehen, ich form",
+			"meaning": "refer; move into; obtain, receive",
+			"reviewed": false
+		},
+		{
+			"form": "beziehen",
+			"meaning": "to refer; to move into; to obtain, to receive; to cover",
+			"reviewed": false
+		},
+		{
+			"form": "bezugsfertig",
+			"meaning": "ready to move into, ready for occupancy",
+			"reviewed": false
+		},
+		{
+			"form": "bienen",
+			"base": "die Biene, plural",
+			"meaning": "bees",
+			"reviewed": false
+		},
+		{
+			"form": "bietet",
+			"base": "bieten, er and ihr form",
+			"meaning": "offers, provides; bids",
+			"reviewed": false
+		},
+		{
+			"form": "bildet",
+			"base": "bilden, er and ihr form",
+			"meaning": "forms, constitutes; educates",
+			"reviewed": false
+		},
+		{
+			"form": "binnen",
+			"meaning": "within",
+			"reviewed": false
+		},
+		{
+			"form": "bisher",
+			"meaning": "so far, up to now, until now",
+			"reviewed": false
+		},
+		{
+			"form": "bisschen",
+			"meaning": "a bit, a little",
+			"reviewed": false
+		},
+		{
+			"form": "bitteren",
+			"base": "bitter, with an ending",
+			"meaning": "bitter",
+			"reviewed": false
+		},
+		{
+			"form": "blieb",
+			"base": "bleiben, past, er form",
+			"meaning": "stayed, remained",
+			"reviewed": false
+		},
+		{
+			"form": "blumenstrauß",
+			"base": "Blumenstrauß",
+			"article": "der",
+			"meaning": "bunch of flowers, bouquet",
+			"reviewed": false
+		},
+		{
+			"form": "blutig",
+			"meaning": "bloody, bloodily; rare (meat)",
+			"reviewed": false
+		},
+		{
+			"form": "brach",
+			"base": "brechen, past, er form",
+			"meaning": "broke; vomited",
+			"reviewed": false
+		},
+		{
+			"form": "brachte",
+			"base": "bringen, past, er form",
+			"meaning": "brought, took",
+			"reviewed": false
+		},
+		{
+			"form": "brand",
+			"base": "Brand",
+			"article": "der",
+			"meaning": "fire, blaze",
+			"reviewed": false
+		},
+		{
+			"form": "brunnen",
+			"base": "Brunnen",
+			"article": "der",
+			"meaning": "well; fountain",
+			"reviewed": false
+		},
+		{
+			"form": "brüssel",
+			"meaning": "Brussels",
+			"reviewed": false
+		},
+		{
+			"form": "buchhalter",
+			"base": "Buchhalter",
+			"article": "der",
+			"meaning": "accountant, bookkeeper",
+			"reviewed": false
+		},
+		{
+			"form": "budget",
+			"base": "Budget",
+			"article": "das",
+			"meaning": "budget",
+			"reviewed": false
+		},
+		{
+			"form": "bund",
+			"base": "Bund",
+			"article": "der",
+			"meaning": "federal government, federation; union, alliance; waistband",
+			"reviewed": false
+		},
+		{
+			"form": "bundestag",
+			"base": "Bundestag",
+			"article": "der",
+			"meaning": "Bundestag, the German federal parliament",
+			"reviewed": false
+		},
+		{
+			"form": "bürgermeister",
+			"base": "Bürgermeister",
+			"article": "der",
+			"meaning": "mayor",
+			"reviewed": false
+		},
+		{
+			"form": "bürgermeisterin",
+			"base": "Bürgermeisterin",
+			"article": "die",
+			"meaning": "mayor",
+			"reviewed": false
+		},
+		{
+			"form": "bürojob",
+			"base": "Bürojob",
+			"article": "der",
+			"meaning": "office job",
+			"reviewed": false
+		},
+		{
+			"form": "chefredakteurin",
+			"base": "Chefredakteurin",
+			"article": "die",
+			"meaning": "editor-in-chief",
+			"reviewed": false
+		},
+		{
+			"form": "chemische",
+			"base": "chemisch, with an ending",
+			"meaning": "chemical",
+			"reviewed": false
+		},
+		{
+			"form": "dabei",
+			"meaning": "with one, along; there, present; in doing so, at the same time; yet",
+			"reviewed": false
+		},
+		{
+			"form": "damals",
+			"meaning": "at that time, back then",
+			"reviewed": false
+		},
+		{
+			"form": "dame",
+			"base": "Dame",
+			"article": "die",
+			"meaning": "lady; queen (cards, chess)",
+			"reviewed": false
+		},
+		{
+			"form": "dämmung",
+			"base": "Dämmung",
+			"article": "die",
+			"meaning": "insulation",
+			"reviewed": false
+		},
+		{
+			"form": "dauerhafter",
+			"base": "dauerhaft, with an ending",
+			"meaning": "lasting, permanent, constant, long-term; durable",
+			"reviewed": false
+		},
+		{
+			"form": "davon",
+			"meaning": "of it, of that; about it; from it; by it; away",
+			"reviewed": false
+		},
+		{
+			"form": "debatte",
+			"base": "Debatte",
+			"article": "die",
+			"meaning": "debate",
+			"reviewed": false
+		},
+		{
+			"form": "decken",
+			"base": "decken; also die Decke, plural",
+			"meaning": "to cover, to roof, to lay (a table); cover; blankets, ceilings",
+			"reviewed": false
+		},
+		{
+			"form": "defektes",
+			"base": "defekt, with an ending",
+			"meaning": "faulty, defective, broken",
+			"reviewed": false
+		},
+		{
+			"form": "demonstranten",
+			"base": "der Demonstrant, plural; also singular, not as the subject",
+			"meaning": "demonstrators, protesters; demonstrator, protester",
+			"reviewed": false
+		},
+		{
+			"form": "deponie",
+			"base": "Deponie",
+			"article": "die",
+			"meaning": "landfill, rubbish dump",
+			"reviewed": false
+		},
+		{
+			"form": "deren",
+			"base": "der, of form",
+			"meaning": "whose; of which, of whom; their, her",
+			"reviewed": false
+		},
+		{
+			"form": "derzeit",
+			"meaning": "at present, currently, at the moment",
+			"reviewed": false
+		},
+		{
+			"form": "dessen",
+			"base": "der, of form",
+			"meaning": "whose; of which; his, its; of that",
+			"reviewed": false
+		},
+		{
+			"form": "deutlicher",
+			"base": "deutlich, with an ending; also comparative",
+			"meaning": "clear, distinct, marked; clearer, more clearly",
+			"reviewed": false
+		},
+		{
+			"form": "deutschen",
+			"base": "der Deutsche, plural; also deutsch, with an ending",
+			"meaning": "Germans; German",
+			"reviewed": false
+		},
+		{
+			"form": "deutscher",
+			"base": "deutsch, with an ending; also der Deutsche",
+			"meaning": "German; a German man",
+			"reviewed": false
+		},
+		{
+			"form": "deutschkenntnisse",
+			"base": "Deutschkenntnisse",
+			"article": "die",
+			"meaning": "knowledge of German, German language skills",
+			"reviewed": false
+		},
+		{
+			"form": "diabetes",
+			"base": "Diabetes",
+			"article": "der",
+			"meaning": "diabetes",
+			"reviewed": false
+		},
+		{
+			"form": "dienten",
+			"base": "dienen, past, we and they form",
+			"meaning": "served",
+			"reviewed": false
+		},
+		{
+			"form": "diesmal",
+			"meaning": "this time",
+			"reviewed": false
+		},
+		{
+			"form": "dinge",
+			"base": "das Ding, plural",
+			"meaning": "things",
+			"reviewed": false
+		},
+		{
+			"form": "diskussionen",
+			"base": "die Diskussion, plural",
+			"meaning": "discussions, debates",
+			"reviewed": false
+		},
+		{
+			"form": "diskutiert",
+			"base": "diskutieren, past participle; also er and ihr form",
+			"meaning": "discussed, debated; discusses, debates",
+			"reviewed": false
+		},
+		{
+			"form": "dopings",
+			"base": "das Doping, of form",
+			"meaning": "doping, use of banned drugs in sport",
+			"reviewed": false
+		},
+		{
+			"form": "dringend",
+			"meaning": "urgently, urgent, badly",
+			"reviewed": false
+		},
+		{
+			"form": "drittel",
+			"base": "Drittel",
+			"article": "das",
+			"meaning": "third (fraction)",
+			"reviewed": false
+		},
+		{
+			"form": "druck",
+			"base": "Druck",
+			"article": "der",
+			"meaning": "pressure; printing, print",
+			"reviewed": false
+		},
+		{
+			"form": "dunkeln",
+			"base": "das Dunkel, object form; also dunkel, with an ending",
+			"meaning": "dark, darkness",
+			"reviewed": false
+		},
+		{
+			"form": "durchgeführt",
+			"base": "durchführen, past participle",
+			"meaning": "carried out, performed, conducted",
+			"reviewed": false
+		},
+		{
+			"form": "dürfte",
+			"base": "dürfen, would form, ich and er",
+			"meaning": "will probably, is likely to, should; would be allowed to",
+			"reviewed": false
+		},
+		{
+			"form": "echter",
+			"base": "echt, with an ending",
+			"meaning": "real, true, genuine",
+			"reviewed": false
+		},
+		{
+			"form": "eigenes",
+			"base": "eigen, with an ending",
+			"meaning": "own; of one's own",
+			"reviewed": false
+		},
+		{
+			"form": "eindeutig",
+			"meaning": "clear, clearly, unambiguous, definitely",
+			"reviewed": false
+		},
+		{
+			"form": "einfache",
+			"base": "einfach, with an ending",
+			"meaning": "simple, easy, basic; single (ticket)",
+			"reviewed": false
+		},
+		{
+			"form": "einfacher",
+			"base": "einfach, comparative; also with an ending",
+			"meaning": "easier, simpler; simple, easy",
+			"reviewed": false
+		},
+		{
+			"form": "einfamilienhäuser",
+			"base": "das Einfamilienhaus, plural",
+			"meaning": "detached houses, single-family homes",
+			"reviewed": false
+		},
+		{
+			"form": "einführung",
+			"base": "Einführung",
+			"article": "die",
+			"meaning": "introduction",
+			"reviewed": false
+		},
+		{
+			"form": "eingereicht",
+			"base": "einreichen, past participle",
+			"meaning": "submitted, handed in, filed",
+			"reviewed": false
+		},
+		{
+			"form": "einhalten",
+			"meaning": "to keep, to meet, to stick to, to comply with",
+			"reviewed": false
+		},
+		{
+			"form": "einigung",
+			"base": "Einigung",
+			"article": "die",
+			"meaning": "agreement, settlement; unification",
+			"reviewed": false
+		},
+		{
+			"form": "einmal",
+			"meaning": "once, one time; one day, at some point; again; even",
+			"reviewed": false
+		},
+		{
+			"form": "einnahmequelle",
+			"base": "Einnahmequelle",
+			"article": "die",
+			"meaning": "source of income, source of revenue",
+			"reviewed": false
+		},
+		{
+			"form": "einsamkeit",
+			"base": "Einsamkeit",
+			"article": "die",
+			"meaning": "loneliness, solitude",
+			"reviewed": false
+		},
+		{
+			"form": "einseitigen",
+			"base": "einseitig, with an ending",
+			"meaning": "one-sided, biased",
+			"reviewed": false
+		},
+		{
+			"form": "einstieg",
+			"base": "Einstieg",
+			"article": "der",
+			"meaning": "opening, introduction, way in; boarding, entry",
+			"reviewed": false
+		},
+		{
+			"form": "einstimmigen",
+			"base": "einstimmig, with an ending",
+			"meaning": "unanimous",
+			"reviewed": false
+		},
+		{
+			"form": "einzelnen",
+			"base": "einzeln, with an ending",
+			"meaning": "individual, single, separate",
+			"reviewed": false
+		},
+		{
+			"form": "einzureichen",
+			"base": "einreichen, zu form",
+			"meaning": "to submit, to hand in, to file",
+			"reviewed": false
+		},
+		{
+			"form": "elektriker",
+			"base": "der Elektriker; also plural",
+			"meaning": "electrician; electricians",
+			"reviewed": false
+		},
+		{
+			"form": "empfindliches",
+			"base": "empfindlich, with an ending",
+			"meaning": "sensitive, delicate, fragile",
+			"reviewed": false
+		},
+		{
+			"form": "ende",
+			"base": "das Ende; also enden, ich form",
+			"meaning": "end; end, finish",
+			"reviewed": false
+		},
+		{
+			"form": "endet",
+			"base": "enden, er and ihr form",
+			"meaning": "ends, finishes; end, finish",
+			"reviewed": false
+		},
+		{
+			"form": "energiekonzerns",
+			"base": "der Energiekonzern, of form",
+			"meaning": "of the energy company, energy group's",
+			"reviewed": false
+		},
+		{
+			"form": "enorm",
+			"meaning": "enormously, tremendously; enormous, huge",
+			"reviewed": false
+		},
+		{
+			"form": "entlässt",
+			"base": "entlassen, er form",
+			"meaning": "dismisses, lays off; discharges, releases",
+			"reviewed": false
+		},
+		{
+			"form": "entscheidet",
+			"base": "entscheiden, er and ihr form",
+			"meaning": "decides; decide",
+			"reviewed": false
+		},
+		{
+			"form": "entspricht",
+			"base": "entsprechen, er form",
+			"meaning": "corresponds to, matches, meets",
+			"reviewed": false
+		},
+		{
+			"form": "entzündete",
+			"base": "entzünden, past participle with an ending; also past, er form",
+			"meaning": "inflamed; lit, ignited",
+			"reviewed": false
+		}
+	]
+}
