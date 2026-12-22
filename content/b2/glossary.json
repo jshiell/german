@@ -4250,6 +4250,1398 @@
 			"form": "sortieren",
 			"meaning": "to sort, arrange",
 			"reviewed": false
+		},
+		{
+			"form": "soziale",
+			"base": "sozial, with an ending",
+			"meaning": "social",
+			"reviewed": false
+		},
+		{
+			"form": "sparmaßnahmen",
+			"base": "die Sparmaßnahme, plural",
+			"meaning": "cuts, savings measures, austerity measures",
+			"reviewed": false
+		},
+		{
+			"form": "spätestens",
+			"meaning": "at the latest, by",
+			"reviewed": false
+		},
+		{
+			"form": "spielplatzes",
+			"base": "der Spielplatz, of form",
+			"meaning": "playground",
+			"reviewed": false
+		},
+		{
+			"form": "spinnen",
+			"base": "die Spinne, plural; also spinnen",
+			"meaning": "spiders; to spin; to be crazy",
+			"reviewed": false
+		},
+		{
+			"form": "sprachbarriere",
+			"base": "Sprachbarriere",
+			"article": "die",
+			"meaning": "language barrier",
+			"reviewed": false
+		},
+		{
+			"form": "sprachkurse",
+			"base": "der Sprachkurs, plural",
+			"meaning": "language courses",
+			"reviewed": false
+		},
+		{
+			"form": "sprachtest",
+			"base": "Sprachtest",
+			"article": "der",
+			"meaning": "language test",
+			"reviewed": false
+		},
+		{
+			"form": "sprangen",
+			"base": "springen, past, sie form",
+			"meaning": "jumped, leapt",
+			"reviewed": false
+		},
+		{
+			"form": "sprecher",
+			"base": "Sprecher",
+			"article": "der",
+			"meaning": "spokesperson; speaker",
+			"reviewed": false
+		},
+		{
+			"form": "spürbare",
+			"base": "spürbar, with an ending",
+			"meaning": "noticeable, perceptible",
+			"reviewed": false
+		},
+		{
+			"form": "spüren",
+			"meaning": "to feel, to sense, to notice; feel, sense, notice",
+			"reviewed": false
+		},
+		{
+			"form": "spürte",
+			"base": "spüren, past, er form",
+			"meaning": "felt, sensed, noticed",
+			"reviewed": false
+		},
+		{
+			"form": "staatsanwalt",
+			"base": "Staatsanwalt",
+			"article": "der",
+			"meaning": "public prosecutor",
+			"reviewed": false
+		},
+		{
+			"form": "stadtrat",
+			"base": "Stadtrat",
+			"article": "der",
+			"meaning": "city council, town council; town councillor",
+			"reviewed": false
+		},
+		{
+			"form": "stadttheater",
+			"base": "Stadttheater",
+			"article": "das",
+			"meaning": "municipal theatre",
+			"reviewed": false
+		},
+		{
+			"form": "stahl",
+			"base": "der Stahl; also stehlen, past, er form",
+			"meaning": "steel; stole",
+			"reviewed": false
+		},
+		{
+			"form": "stand",
+			"base": "stehen, past, er form; also der Stand",
+			"meaning": "stood, was; state, level; stall, stand",
+			"reviewed": false
+		},
+		{
+			"form": "ständiger",
+			"base": "ständig, with an ending",
+			"meaning": "constant, permanent",
+			"reviewed": false
+		},
+		{
+			"form": "stärker",
+			"base": "stark, comparative",
+			"meaning": "stronger; more, more strongly, to a greater degree",
+			"reviewed": false
+		},
+		{
+			"form": "stärkeres",
+			"base": "stark, comparative",
+			"meaning": "stronger",
+			"reviewed": false
+		},
+		{
+			"form": "stationen",
+			"base": "die Station, plural",
+			"meaning": "stops; stations; hospital wards",
+			"reviewed": false
+		},
+		{
+			"form": "steigende",
+			"base": "steigend, with an ending",
+			"meaning": "rising, increasing",
+			"reviewed": false
+		},
+		{
+			"form": "steigenden",
+			"base": "steigend, with an ending",
+			"meaning": "rising, increasing",
+			"reviewed": false
+		},
+		{
+			"form": "stellte",
+			"base": "stellen, past, er form",
+			"meaning": "put, placed; asked; made, gave",
+			"reviewed": false
+		},
+		{
+			"form": "steuerlast",
+			"base": "Steuerlast",
+			"article": "die",
+			"meaning": "tax burden",
+			"reviewed": false
+		},
+		{
+			"form": "stieg",
+			"base": "steigen, past, er form",
+			"meaning": "rose, increased; climbed",
+			"reviewed": false
+		},
+		{
+			"form": "stiegen",
+			"base": "steigen, past, sie form",
+			"meaning": "rose, increased; climbed",
+			"reviewed": false
+		},
+		{
+			"form": "stockwerke",
+			"base": "das Stockwerk, plural",
+			"meaning": "floors, storeys",
+			"reviewed": false
+		},
+		{
+			"form": "straßenbau",
+			"base": "Straßenbau",
+			"article": "der",
+			"meaning": "road construction",
+			"reviewed": false
+		},
+		{
+			"form": "strebt",
+			"base": "streben, er form; also part of anstreben",
+			"meaning": "strives, aims for, seeks",
+			"reviewed": false
+		},
+		{
+			"form": "streichen",
+			"meaning": "to paint; to cancel, to cross out; to spread; to stroke",
+			"reviewed": false
+		},
+		{
+			"form": "strenge",
+			"base": "streng, with an ending; also die Strenge",
+			"meaning": "strict; strictness, severity",
+			"reviewed": false
+		},
+		{
+			"form": "strengere",
+			"base": "streng, comparative",
+			"meaning": "stricter",
+			"reviewed": false
+		},
+		{
+			"form": "stromausfalls",
+			"base": "der Stromausfall, of form",
+			"meaning": "power cut, blackout",
+			"reviewed": false
+		},
+		{
+			"form": "stroms",
+			"base": "der Strom, of form",
+			"meaning": "electricity, power; large river; stream, current",
+			"reviewed": false
+		},
+		{
+			"form": "stück",
+			"base": "Stück",
+			"article": "das",
+			"meaning": "piece; play",
+			"reviewed": false
+		},
+		{
+			"form": "stücks",
+			"base": "das Stück, of form",
+			"meaning": "play; piece",
+			"reviewed": false
+		},
+		{
+			"form": "sturms",
+			"base": "der Sturm, of form",
+			"meaning": "storm",
+			"reviewed": false
+		},
+		{
+			"form": "südeuropa",
+			"meaning": "Southern Europe",
+			"reviewed": false
+		},
+		{
+			"form": "system",
+			"base": "System",
+			"article": "das",
+			"meaning": "system",
+			"reviewed": false
+		},
+		{
+			"form": "szene",
+			"base": "Szene",
+			"article": "die",
+			"meaning": "scene",
+			"reviewed": false
+		},
+		{
+			"form": "tabellenführer",
+			"base": "Tabellenführer",
+			"article": "der",
+			"meaning": "league leader, team at the top of the table",
+			"reviewed": false
+		},
+		{
+			"form": "tat",
+			"base": "tun, past, er form; also die Tat",
+			"meaning": "did; acted, pretended; deed, act",
+			"reviewed": false
+		},
+		{
+			"form": "täters",
+			"base": "der Täter, of form",
+			"meaning": "offender, culprit, perpetrator",
+			"reviewed": false
+		},
+		{
+			"form": "tausende",
+			"base": "das Tausend, plural",
+			"meaning": "thousands",
+			"reviewed": false
+		},
+		{
+			"form": "team",
+			"base": "Team",
+			"article": "das",
+			"meaning": "team",
+			"reviewed": false
+		},
+		{
+			"form": "teams",
+			"base": "das Team, plural",
+			"meaning": "teams",
+			"reviewed": false
+		},
+		{
+			"form": "teile",
+			"base": "der Teil, plural; also teilen, ich form",
+			"meaning": "parts; share, divide",
+			"reviewed": false
+		},
+		{
+			"form": "tempolimit",
+			"base": "Tempolimit",
+			"article": "das",
+			"meaning": "speed limit",
+			"reviewed": false
+		},
+		{
+			"form": "teuren",
+			"base": "teuer, with an ending",
+			"meaning": "expensive",
+			"reviewed": false
+		},
+		{
+			"form": "textes",
+			"base": "der Text, of form",
+			"meaning": "text",
+			"reviewed": false
+		},
+		{
+			"form": "theaterstück",
+			"base": "Theaterstück",
+			"article": "das",
+			"meaning": "play",
+			"reviewed": false
+		},
+		{
+			"form": "theaterstücks",
+			"base": "das Theaterstück, of form",
+			"meaning": "play",
+			"reviewed": false
+		},
+		{
+			"form": "thema",
+			"base": "Thema",
+			"article": "das",
+			"meaning": "topic, subject, theme",
+			"reviewed": false
+		},
+		{
+			"form": "tiefe",
+			"base": "tief, with an ending; also die Tiefe",
+			"meaning": "deep, profound; depth",
+			"reviewed": false
+		},
+		{
+			"form": "tiefgreifenden",
+			"base": "tiefgreifend, with an ending",
+			"meaning": "profound, far-reaching",
+			"reviewed": false
+		},
+		{
+			"form": "traf",
+			"base": "treffen, past, er form",
+			"meaning": "met; hit",
+			"reviewed": false
+		},
+		{
+			"form": "trainierte",
+			"base": "trainieren, past, er form",
+			"meaning": "trained, practised",
+			"reviewed": false
+		},
+		{
+			"form": "träume",
+			"base": "der Traum, plural; also träumen, ich form",
+			"meaning": "dreams; dream",
+			"reviewed": false
+		},
+		{
+			"form": "treffens",
+			"base": "das Treffen, of form",
+			"meaning": "meeting, gathering",
+			"reviewed": false
+		},
+		{
+			"form": "treppenhaus",
+			"base": "Treppenhaus",
+			"article": "das",
+			"meaning": "stairwell, staircase",
+			"reviewed": false
+		},
+		{
+			"form": "treten",
+			"meaning": "to step, to tread; to kick; to come, to enter",
+			"reviewed": false
+		},
+		{
+			"form": "trinkbar",
+			"meaning": "drinkable, safe to drink",
+			"reviewed": false
+		},
+		{
+			"form": "truppen",
+			"base": "die Truppe, plural",
+			"meaning": "troops; troupes",
+			"reviewed": false
+		},
+		{
+			"form": "typische",
+			"base": "typisch, with an ending",
+			"meaning": "typical",
+			"reviewed": false
+		},
+		{
+			"form": "u-bahn-linien",
+			"base": "die U-Bahn-Linie, plural",
+			"meaning": "underground lines, subway lines",
+			"reviewed": false
+		},
+		{
+			"form": "übelkeit",
+			"base": "Übelkeit",
+			"article": "die",
+			"meaning": "nausea",
+			"reviewed": false
+		},
+		{
+			"form": "überkommt",
+			"base": "überkommen, er form",
+			"meaning": "comes over, overcomes",
+			"reviewed": false
+		},
+		{
+			"form": "überlastet",
+			"base": "überlasten, past participle; also as an adjective",
+			"meaning": "overloaded, overworked, overstretched",
+			"reviewed": false
+		},
+		{
+			"form": "überlegung",
+			"base": "Überlegung",
+			"article": "die",
+			"meaning": "consideration, thought, reflection",
+			"reviewed": false
+		},
+		{
+			"form": "übernimmt",
+			"base": "übernehmen, er form",
+			"meaning": "takes over, takes on, assumes",
+			"reviewed": false
+		},
+		{
+			"form": "überraschend",
+			"meaning": "surprising; surprisingly, unexpectedly",
+			"reviewed": false
+		},
+		{
+			"form": "überraschende",
+			"base": "überraschend, with an ending",
+			"meaning": "surprising, unexpected",
+			"reviewed": false
+		},
+		{
+			"form": "überraschenden",
+			"base": "überraschend, with an ending",
+			"meaning": "surprising, unexpected",
+			"reviewed": false
+		},
+		{
+			"form": "überraschendes",
+			"base": "überraschend, with an ending",
+			"meaning": "surprising, unexpected",
+			"reviewed": false
+		},
+		{
+			"form": "überraschte",
+			"base": "überraschen, past, er form; also as an adjective",
+			"meaning": "surprised",
+			"reviewed": false
+		},
+		{
+			"form": "übertriebener",
+			"base": "übertrieben, with an ending",
+			"meaning": "excessive, exaggerated",
+			"reviewed": false
+		},
+		{
+			"form": "übt",
+			"base": "üben, er form",
+			"meaning": "practises; practise",
+			"reviewed": false
+		},
+		{
+			"form": "umfassende",
+			"base": "umfassend, with an ending",
+			"meaning": "comprehensive, extensive",
+			"reviewed": false
+		},
+		{
+			"form": "umfasst",
+			"base": "umfassen, er form",
+			"meaning": "includes, comprises, covers",
+			"reviewed": false
+		},
+		{
+			"form": "umgangssprache",
+			"base": "Umgangssprache",
+			"article": "die",
+			"meaning": "colloquial language, everyday speech",
+			"reviewed": false
+		},
+		{
+			"form": "umgebung",
+			"base": "Umgebung",
+			"article": "die",
+			"meaning": "surroundings, surrounding area; environment",
+			"reviewed": false
+		},
+		{
+			"form": "umkehren",
+			"meaning": "to turn back, to turn round; to reverse",
+			"reviewed": false
+		},
+		{
+			"form": "umständen",
+			"base": "der Umstand, plural object form",
+			"meaning": "circumstances",
+			"reviewed": false
+		},
+		{
+			"form": "umweltschutz",
+			"base": "Umweltschutz",
+			"article": "der",
+			"meaning": "environmental protection",
+			"reviewed": false
+		},
+		{
+			"form": "unantastbar",
+			"meaning": "inviolable, untouchable",
+			"reviewed": false
+		},
+		{
+			"form": "unbedachte",
+			"base": "unbedacht, with an ending",
+			"meaning": "thoughtless, rash, careless",
+			"reviewed": false
+		},
+		{
+			"form": "unbekannte",
+			"base": "unbekannt, with an ending",
+			"meaning": "unknown, unfamiliar",
+			"reviewed": false
+		},
+		{
+			"form": "ungerecht",
+			"meaning": "unfair, unjust",
+			"reviewed": false
+		},
+		{
+			"form": "ungesunder",
+			"base": "ungesund, with an ending",
+			"meaning": "unhealthy",
+			"reviewed": false
+		},
+		{
+			"form": "unglaubliche",
+			"base": "unglaublich, with an ending",
+			"meaning": "incredible, unbelievable",
+			"reviewed": false
+		},
+		{
+			"form": "unhöflich",
+			"meaning": "impolite, rude",
+			"reviewed": false
+		},
+		{
+			"form": "union",
+			"base": "Union",
+			"article": "die",
+			"meaning": "union",
+			"reviewed": false
+		},
+		{
+			"form": "unklare",
+			"base": "unklar, with an ending",
+			"meaning": "unclear, vague",
+			"reviewed": false
+		},
+		{
+			"form": "unrealistisch",
+			"meaning": "unrealistic",
+			"reviewed": false
+		},
+		{
+			"form": "unserem",
+			"base": "unser, with an ending",
+			"meaning": "our",
+			"reviewed": false
+		},
+		{
+			"form": "unterlagen",
+			"base": "die Unterlage, plural",
+			"meaning": "documents, papers, records",
+			"reviewed": false
+		},
+		{
+			"form": "unterlässt",
+			"base": "unterlassen, er form",
+			"meaning": "refrains from, fails to, omits",
+			"reviewed": false
+		},
+		{
+			"form": "unternehmen",
+			"base": "das Unternehmen; also unternehmen",
+			"meaning": "company, business, enterprise; to undertake, to do",
+			"reviewed": false
+		},
+		{
+			"form": "unternehmens",
+			"base": "das Unternehmen, of form",
+			"meaning": "company, business",
+			"reviewed": false
+		},
+		{
+			"form": "unternehmern",
+			"base": "der Unternehmer, plural object form",
+			"meaning": "entrepreneurs, business owners",
+			"reviewed": false
+		},
+		{
+			"form": "unterschreiben",
+			"meaning": "to sign; sign",
+			"reviewed": false
+		},
+		{
+			"form": "unzufrieden",
+			"meaning": "dissatisfied, unhappy",
+			"reviewed": false
+		},
+		{
+			"form": "usa",
+			"meaning": "the USA",
+			"reviewed": false
+		},
+		{
+			"form": "veranlasste",
+			"base": "veranlassen, past, er form",
+			"meaning": "arranged, ordered; caused, prompted",
+			"reviewed": false
+		},
+		{
+			"form": "verarbeitung",
+			"base": "Verarbeitung",
+			"article": "die",
+			"meaning": "processing; workmanship",
+			"reviewed": false
+		},
+		{
+			"form": "verborgen",
+			"meaning": "hidden, concealed",
+			"reviewed": false
+		},
+		{
+			"form": "vereinen",
+			"base": "der Verein, plural object form; also vereinen",
+			"meaning": "clubs, societies, associations; to unite",
+			"reviewed": false
+		},
+		{
+			"form": "verfasste",
+			"base": "verfassen, past, er form",
+			"meaning": "wrote, composed",
+			"reviewed": false
+		},
+		{
+			"form": "verfolgt",
+			"base": "verfolgen, past participle; also er form",
+			"meaning": "persecuted, pursued, followed; persecutes, pursues, follows",
+			"reviewed": false
+		},
+		{
+			"form": "verfügung",
+			"base": "Verfügung",
+			"article": "die",
+			"meaning": "disposal; order, decree",
+			"reviewed": false
+		},
+		{
+			"form": "vergeblich",
+			"meaning": "in vain, unsuccessfully; futile",
+			"reviewed": false
+		},
+		{
+			"form": "verhandelt",
+			"base": "verhandeln, er form; also past participle",
+			"meaning": "negotiates; negotiated",
+			"reviewed": false
+		},
+		{
+			"form": "verhandlung",
+			"base": "Verhandlung",
+			"article": "die",
+			"meaning": "hearing, trial; negotiation",
+			"reviewed": false
+		},
+		{
+			"form": "verhandlungen",
+			"base": "die Verhandlung, plural",
+			"meaning": "negotiations, talks; hearings",
+			"reviewed": false
+		},
+		{
+			"form": "verkündet",
+			"base": "verkünden, past participle; also er form",
+			"meaning": "announced, pronounced; announces, pronounces",
+			"reviewed": false
+		},
+		{
+			"form": "verlagern",
+			"meaning": "to shift, to move, to relocate; shift, move",
+			"reviewed": false
+		},
+		{
+			"form": "verlängert",
+			"base": "verlängern, past participle; also er form",
+			"meaning": "extended, renewed, lengthened; extends, renews, lengthens",
+			"reviewed": false
+		},
+		{
+			"form": "verlängerung",
+			"base": "Verlängerung",
+			"article": "die",
+			"meaning": "extension; renewal; extra time",
+			"reviewed": false
+		},
+		{
+			"form": "verlangsamte",
+			"base": "verlangsamen, past, er form",
+			"meaning": "slowed down",
+			"reviewed": false
+		},
+		{
+			"form": "verlassen",
+			"meaning": "to leave, to abandon; left; deserted; to rely",
+			"reviewed": false
+		},
+		{
+			"form": "verlegen",
+			"meaning": "to move, to relocate; to postpone; to mislay; to publish; embarrassed",
+			"reviewed": false
+		},
+		{
+			"form": "verletzten",
+			"base": "der Verletzte, plural object form; also verletzt, with an ending",
+			"meaning": "injured people; injured, hurt",
+			"reviewed": false
+		},
+		{
+			"form": "verliert",
+			"base": "verlieren, er form",
+			"meaning": "loses",
+			"reviewed": false
+		},
+		{
+			"form": "verließ",
+			"base": "verlassen, past, er form",
+			"meaning": "left, abandoned",
+			"reviewed": false
+		},
+		{
+			"form": "verließen",
+			"base": "verlassen, past, sie form",
+			"meaning": "left, abandoned",
+			"reviewed": false
+		},
+		{
+			"form": "verlor",
+			"base": "verlieren, past, er form",
+			"meaning": "lost",
+			"reviewed": false
+		},
+		{
+			"form": "veröffentlicht",
+			"base": "veröffentlichen, past participle; also er form",
+			"meaning": "published, released; publishes, releases",
+			"reviewed": false
+		},
+		{
+			"form": "verraten",
+			"meaning": "to reveal, to give away, to tell; to betray",
+			"reviewed": false
+		},
+		{
+			"form": "verschlechtert",
+			"base": "verschlechtern, er form; also past participle",
+			"meaning": "worsens, impairs; worsened",
+			"reviewed": false
+		},
+		{
+			"form": "verschmutzt",
+			"base": "verschmutzen, past participle; also as an adjective",
+			"meaning": "polluted, dirtied; dirty",
+			"reviewed": false
+		},
+		{
+			"form": "verschob",
+			"base": "verschieben, past, er form",
+			"meaning": "postponed, put off; moved, shifted",
+			"reviewed": false
+		},
+		{
+			"form": "verschrieben",
+			"base": "verschreiben, past participle",
+			"meaning": "prescribed",
+			"reviewed": false
+		},
+		{
+			"form": "verschwand",
+			"base": "verschwinden, past, er form",
+			"meaning": "disappeared, vanished",
+			"reviewed": false
+		},
+		{
+			"form": "verschwinden",
+			"meaning": "to disappear, to vanish; disappear, vanish",
+			"reviewed": false
+		},
+		{
+			"form": "verschwundenen",
+			"base": "verschwinden, past participle; also as an adjective",
+			"meaning": "missing, vanished, disappeared",
+			"reviewed": false
+		},
+		{
+			"form": "versorgt",
+			"base": "versorgen, er form; also past participle",
+			"meaning": "supplies, provides, looks after; supplied, looked after",
+			"reviewed": false
+		},
+		{
+			"form": "verständlich",
+			"meaning": "understandable; comprehensible, clear",
+			"reviewed": false
+		},
+		{
+			"form": "versucht",
+			"base": "versuchen, er form; also past participle",
+			"meaning": "tries, attempts; tried, attempted",
+			"reviewed": false
+		},
+		{
+			"form": "versuchten",
+			"base": "versuchen, past, sie form",
+			"meaning": "tried, attempted",
+			"reviewed": false
+		},
+		{
+			"form": "verteidiger",
+			"base": "Verteidiger",
+			"article": "der",
+			"meaning": "defender; defence lawyer",
+			"reviewed": false
+		},
+		{
+			"form": "verteilung",
+			"base": "Verteilung",
+			"article": "die",
+			"meaning": "distribution, sharing out",
+			"reviewed": false
+		},
+		{
+			"form": "vertrags",
+			"base": "der Vertrag, of form",
+			"meaning": "contract, agreement; treaty",
+			"reviewed": false
+		},
+		{
+			"form": "vertrieb",
+			"base": "der Vertrieb; also vertreiben, past, er form",
+			"meaning": "sales, distribution; drove away; sold",
+			"reviewed": false
+		},
+		{
+			"form": "verurteilte",
+			"base": "verurteilen, past, er form",
+			"meaning": "sentenced, convicted; condemned",
+			"reviewed": false
+		},
+		{
+			"form": "verwaltung",
+			"base": "Verwaltung",
+			"article": "die",
+			"meaning": "administration, management",
+			"reviewed": false
+		},
+		{
+			"form": "verwendet",
+			"base": "verwenden, er form; also past participle",
+			"meaning": "uses; used",
+			"reviewed": false
+		},
+		{
+			"form": "verzichten",
+			"meaning": "to do without, to give up, to forgo; do without, give up",
+			"reviewed": false
+		},
+		{
+			"form": "verzichtet",
+			"base": "verzichten, er form; also past participle",
+			"meaning": "does without, gives up, forgoes; done without, given up",
+			"reviewed": false
+		},
+		{
+			"form": "verzögert",
+			"base": "verzögern, er form; also past participle",
+			"meaning": "delays; delayed",
+			"reviewed": false
+		},
+		{
+			"form": "vielfältigen",
+			"base": "vielfältig, with an ending",
+			"meaning": "diverse, varied",
+			"reviewed": false
+		},
+		{
+			"form": "vollen",
+			"base": "voll, with an ending",
+			"meaning": "full, crowded, packed",
+			"reviewed": false
+		},
+		{
+			"form": "voller",
+			"base": "voll, with an ending",
+			"meaning": "full of; full",
+			"reviewed": false
+		},
+		{
+			"form": "vollständige",
+			"base": "vollständig, with an ending",
+			"meaning": "complete, full",
+			"reviewed": false
+		},
+		{
+			"form": "voneinander",
+			"meaning": "from each other, from one another; of each other",
+			"reviewed": false
+		},
+		{
+			"form": "voran",
+			"base": "voran; also part of verbs such as vorankommen and vorangehen",
+			"meaning": "forward, ahead, on; before, first",
+			"reviewed": false
+		},
+		{
+			"form": "voraus",
+			"base": "voraus; also part of voraussetzen",
+			"meaning": "ahead, in front; in advance; assume, require",
+			"reviewed": false
+		},
+		{
+			"form": "vorbereitet",
+			"base": "vorbereiten, past participle; also as an adjective",
+			"meaning": "prepared",
+			"reviewed": false
+		},
+		{
+			"form": "vorbereitung",
+			"base": "Vorbereitung",
+			"article": "die",
+			"meaning": "preparation",
+			"reviewed": false
+		},
+		{
+			"form": "vorbildlich",
+			"meaning": "exemplary, impeccably, in a model way",
+			"reviewed": false
+		},
+		{
+			"form": "vorgesetzter",
+			"base": "Vorgesetzte",
+			"article": "der",
+			"meaning": "boss, superior, line manager",
+			"reviewed": false
+		},
+		{
+			"form": "vorhandenen",
+			"base": "vorhanden, with an ending",
+			"meaning": "existing, available",
+			"reviewed": false
+		},
+		{
+			"form": "vorjahr",
+			"base": "Vorjahr",
+			"article": "das",
+			"meaning": "previous year",
+			"reviewed": false
+		},
+		{
+			"form": "vorstand",
+			"base": "Vorstand",
+			"article": "der",
+			"meaning": "board, executive committee",
+			"reviewed": false
+		},
+		{
+			"form": "vorverlegt",
+			"base": "vorverlegen, past participle; also er form",
+			"meaning": "brought forward, moved earlier; brings forward",
+			"reviewed": false
+		},
+		{
+			"form": "wählte",
+			"base": "wählen, past, er form",
+			"meaning": "chose, selected; voted, elected; dialled",
+			"reviewed": false
+		},
+		{
+			"form": "wahr",
+			"base": "wahr; also part of wahrnehmen",
+			"meaning": "true; perceive, notice",
+			"reviewed": false
+		},
+		{
+			"form": "waldflächen",
+			"base": "die Waldfläche, plural",
+			"meaning": "areas of forest, woodland",
+			"reviewed": false
+		},
+		{
+			"form": "wandte",
+			"base": "wenden, past, er form; also part of einwenden",
+			"meaning": "turned; objected",
+			"reviewed": false
+		},
+		{
+			"form": "warmen",
+			"base": "warm, with an ending",
+			"meaning": "warm",
+			"reviewed": false
+		},
+		{
+			"form": "warnen",
+			"meaning": "to warn; warn",
+			"reviewed": false
+		},
+		{
+			"form": "wasserversorgung",
+			"base": "Wasserversorgung",
+			"article": "die",
+			"meaning": "water supply",
+			"reviewed": false
+		},
+		{
+			"form": "weckte",
+			"base": "wecken, past, er form",
+			"meaning": "woke; aroused, stirred up",
+			"reviewed": false
+		},
+		{
+			"form": "weihnachtsgeschäft",
+			"base": "Weihnachtsgeschäft",
+			"article": "das",
+			"meaning": "Christmas trade, Christmas business",
+			"reviewed": false
+		},
+		{
+			"form": "weinenden",
+			"base": "weinend, with an ending",
+			"meaning": "crying, weeping",
+			"reviewed": false
+		},
+		{
+			"form": "weist",
+			"base": "weisen, er form; also part of hinweisen",
+			"meaning": "points, shows; points out",
+			"reviewed": false
+		},
+		{
+			"form": "weite",
+			"base": "weit, with an ending; also die Weite",
+			"meaning": "wide, far, large; expanse, distance",
+			"reviewed": false
+		},
+		{
+			"form": "weitem",
+			"base": "weit, with an ending",
+			"meaning": "far, wide; afar, a distance",
+			"reviewed": false
+		},
+		{
+			"form": "weiter",
+			"meaning": "further, farther; on, still, continuing to; additional",
+			"reviewed": false
+		},
+		{
+			"form": "weizen",
+			"base": "Weizen",
+			"article": "der",
+			"meaning": "wheat",
+			"reviewed": false
+		},
+		{
+			"form": "weltweit",
+			"meaning": "worldwide, around the world",
+			"reviewed": false
+		},
+		{
+			"form": "wenige",
+			"base": "wenig, with an ending",
+			"meaning": "few, a few",
+			"reviewed": false
+		},
+		{
+			"form": "wenigen",
+			"base": "wenig, with an ending",
+			"meaning": "few, a few",
+			"reviewed": false
+		},
+		{
+			"form": "wenngleich",
+			"meaning": "although, even though",
+			"reviewed": false
+		},
+		{
+			"form": "werben",
+			"meaning": "to advertise, to promote; advertise; to recruit",
+			"reviewed": false
+		},
+		{
+			"form": "wichtigste",
+			"base": "wichtig, superlative",
+			"meaning": "most important",
+			"reviewed": false
+		},
+		{
+			"form": "widerlegte",
+			"base": "widerlegen, past, er form",
+			"meaning": "disproved, refuted",
+			"reviewed": false
+		},
+		{
+			"form": "widersprach",
+			"base": "widersprechen, past, er form",
+			"meaning": "contradicted; objected",
+			"reviewed": false
+		},
+		{
+			"form": "winzige",
+			"base": "winzig, with an ending",
+			"meaning": "tiny, minute",
+			"reviewed": false
+		},
+		{
+			"form": "wirtschaftlich",
+			"meaning": "economic, economically; economical",
+			"reviewed": false
+		},
+		{
+			"form": "wisse",
+			"base": "wissen, reported speech, er form",
+			"meaning": "knows, know",
+			"reviewed": false
+		},
+		{
+			"form": "wohnraum",
+			"base": "Wohnraum",
+			"article": "der",
+			"meaning": "housing, living space",
+			"reviewed": false
+		},
+		{
+			"form": "wohnten",
+			"base": "wohnen, past, wir form",
+			"meaning": "lived, stayed",
+			"reviewed": false
+		},
+		{
+			"form": "wohnungssuche",
+			"base": "Wohnungssuche",
+			"article": "die",
+			"meaning": "search for a flat, house hunting",
+			"reviewed": false
+		},
+		{
+			"form": "woran",
+			"meaning": "of what, about what, on what; of which, about which",
+			"reviewed": false
+		},
+		{
+			"form": "worden",
+			"base": "werden, past participle",
+			"meaning": "been",
+			"reviewed": false
+		},
+		{
+			"form": "worten",
+			"base": "das Wort, plural object form",
+			"meaning": "words",
+			"reviewed": false
+		},
+		{
+			"form": "wörter",
+			"base": "das Wort, plural",
+			"meaning": "words",
+			"reviewed": false
+		},
+		{
+			"form": "wusste",
+			"base": "wissen, past, er form",
+			"meaning": "knew",
+			"reviewed": false
+		},
+		{
+			"form": "wüsste",
+			"base": "wissen, would form, er",
+			"meaning": "would know, knew",
+			"reviewed": false
+		},
+		{
+			"form": "zahlreiche",
+			"base": "zahlreich, with an ending",
+			"meaning": "numerous, many",
+			"reviewed": false
+		},
+		{
+			"form": "zahlte",
+			"base": "zahlen, past, er form; also part of auszahlen",
+			"meaning": "paid; paid off",
+			"reviewed": false
+		},
+		{
+			"form": "zählung",
+			"base": "Zählung",
+			"article": "die",
+			"meaning": "count, census",
+			"reviewed": false
+		},
+		{
+			"form": "zehnjährige",
+			"base": "zehnjährig, with an ending",
+			"meaning": "ten-year, tenth; ten-year-old",
+			"reviewed": false
+		},
+		{
+			"form": "zehntelsekunden",
+			"base": "die Zehntelsekunde, plural",
+			"meaning": "tenths of a second",
+			"reviewed": false
+		},
+		{
+			"form": "zeichnet",
+			"base": "zeichnen, er form; also part of auszeichnen",
+			"meaning": "draws; distinguishes, marks out",
+			"reviewed": false
+		},
+		{
+			"form": "zeigt",
+			"base": "zeigen, er form",
+			"meaning": "shows; points",
+			"reviewed": false
+		},
+		{
+			"form": "zeigte",
+			"base": "zeigen, past, er form",
+			"meaning": "showed; pointed",
+			"reviewed": false
+		},
+		{
+			"form": "zeitplan",
+			"base": "Zeitplan",
+			"article": "der",
+			"meaning": "schedule, timetable",
+			"reviewed": false
+		},
+		{
+			"form": "zeitweise",
+			"meaning": "at times, for a time, temporarily",
+			"reviewed": false
+		},
+		{
+			"form": "zentral",
+			"meaning": "central; centrally",
+			"reviewed": false
+		},
+		{
+			"form": "zentralen",
+			"base": "zentral, with an ending",
+			"meaning": "central",
+			"reviewed": false
+		},
+		{
+			"form": "zerbrochene",
+			"base": "zerbrechen, past participle; also as an adjective",
+			"meaning": "broken, shattered",
+			"reviewed": false
+		},
+		{
+			"form": "zeugenaussagen",
+			"base": "die Zeugenaussage, plural",
+			"meaning": "witness statements, testimonies",
+			"reviewed": false
+		},
+		{
+			"form": "zieht",
+			"base": "ziehen, er form",
+			"meaning": "pulls, draws, attracts; moves",
+			"reviewed": false
+		},
+		{
+			"form": "zitierte",
+			"base": "zitieren, past, er form",
+			"meaning": "quoted, cited",
+			"reviewed": false
+		},
+		{
+			"form": "zögern",
+			"base": "zögern; also das Zögern",
+			"meaning": "to hesitate; hesitate; hesitation",
+			"reviewed": false
+		},
+		{
+			"form": "zuges",
+			"base": "der Zug, of form",
+			"meaning": "train; move; pull; feature, trait",
+			"reviewed": false
+		},
+		{
+			"form": "zugfahrt",
+			"base": "Zugfahrt",
+			"article": "die",
+			"meaning": "train journey",
+			"reviewed": false
+		},
+		{
+			"form": "zugleich",
+			"meaning": "at the same time, both",
+			"reviewed": false
+		},
+		{
+			"form": "zugreifen",
+			"meaning": "to access; to grab, to help oneself",
+			"reviewed": false
+		},
+		{
+			"form": "zusammenarbeit",
+			"base": "Zusammenarbeit",
+			"article": "die",
+			"meaning": "cooperation, collaboration",
+			"reviewed": false
+		},
+		{
+			"form": "zusammenhang",
+			"base": "Zusammenhang",
+			"article": "der",
+			"meaning": "connection, link; context",
+			"reviewed": false
+		},
+		{
+			"form": "zusammenleben",
+			"base": "das Zusammenleben; also zusammenleben",
+			"meaning": "living together, coexistence; to live together",
+			"reviewed": false
+		},
+		{
+			"form": "zustand",
+			"base": "Zustand",
+			"article": "der",
+			"meaning": "condition, state",
+			"reviewed": false
+		},
+		{
+			"form": "zwar",
+			"meaning": "admittedly, it is true, indeed; to be precise",
+			"reviewed": false
+		},
+		{
+			"form": "zweifeln",
+			"base": "zweifeln; also der Zweifel, plural object form",
+			"meaning": "to doubt; doubt; doubts",
+			"reviewed": false
+		},
+		{
+			"form": "zweifle",
+			"base": "zweifeln, ich form",
+			"meaning": "doubt",
+			"reviewed": false
+		},
+		{
+			"form": "zweihundert",
+			"meaning": "two hundred",
+			"reviewed": false
+		},
+		{
+			"form": "zweispurige",
+			"base": "zweispurig, with an ending",
+			"meaning": "two-lane",
+			"reviewed": false
 		}
 	]
 }
