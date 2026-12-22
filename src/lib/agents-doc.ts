@@ -53,6 +53,33 @@ function namesIn(token: string): DocName[] {
 	];
 }
 
+export type Source = { path: string; text: string };
+
+const escapeRegExp = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+function isInSource({ kind, name }: DocName, source: Source): boolean {
+	switch (kind) {
+		case 'identifier':
+			return new RegExp(`(?<![\\w$])${escapeRegExp(name)}(?![\\w$])`).test(source.text);
+		case 'testid':
+			return source.text.includes(`data-testid="${name}"`);
+		case 'class':
+			return (
+				source.path.endsWith('.css') &&
+				new RegExp(`\\.${escapeRegExp(name)}(?![\\w-])`).test(source.text)
+			);
+		case 'attribute':
+			return source.text.includes(name);
+	}
+}
+
+/** Names no source holds, apart from those on the allowlist. */
+export function unresolvedNames(names: DocName[], sources: Source[], allowed: string[]): DocName[] {
+	return names.filter(
+		(name) => !allowed.includes(name.name) && !sources.some((source) => isInSource(name, source))
+	);
+}
+
 /** Names the doc puts in backticks, deduplicated, in order of appearance. */
 export function agentsNames(text: string): DocName[] {
 	const tokens = [...text.matchAll(/`([^`\n]+)`/g)].map((match) => match[1] ?? '');

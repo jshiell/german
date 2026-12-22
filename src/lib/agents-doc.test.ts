@@ -2,7 +2,7 @@ import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { agentsNames, agentsPaths, unresolvedPaths } from '#lib/agents-doc.ts';
+import { agentsNames, agentsPaths, unresolvedNames, unresolvedPaths } from '#lib/agents-doc.ts';
 
 describe('agentsPaths', () => {
 	it('keeps file paths and resolves #lib/', () => {
@@ -102,6 +102,72 @@ describe('unresolvedPaths', () => {
 		expect(unresolvedPaths(['flashcards/session.ts', 'missing.ts'], files)).toEqual([
 			'flashcards/session.ts',
 			'missing.ts'
+		]);
+	});
+});
+
+describe('unresolvedNames', () => {
+	const sources = [
+		{ path: 'src/a.ts', text: 'const fooBar = 1; a.b(); fooBarX(); data-testid="seen-id"' },
+		{ path: 'src/app.css', text: '.boxy { } .boxy-wide { } [data-state] { }' },
+		{ path: 'src/b.svelte', text: '<p class="onlyHere">.inSvelte</p>' }
+	];
+
+	it('matches an identifier as a whole word', () => {
+		const names = [
+			{ kind: 'identifier' as const, name: 'fooBar' },
+			{ kind: 'identifier' as const, name: 'fooBa' },
+			{ kind: 'identifier' as const, name: 'a.b' },
+			{ kind: 'identifier' as const, name: 'aXb' }
+		];
+
+		expect(unresolvedNames(names, sources, [])).toEqual([
+			{ kind: 'identifier', name: 'fooBa' },
+			{ kind: 'identifier', name: 'aXb' }
+		]);
+	});
+
+	it('matches a test id only as data-testid', () => {
+		const names = [
+			{ kind: 'testid' as const, name: 'seen-id' },
+			{ kind: 'testid' as const, name: 'fooBar' }
+		];
+
+		expect(unresolvedNames(names, sources, [])).toEqual([{ kind: 'testid', name: 'fooBar' }]);
+	});
+
+	it('matches a class in a css source, ending at a name boundary', () => {
+		const names = [
+			{ kind: 'class' as const, name: 'boxy' },
+			{ kind: 'class' as const, name: 'boxy-wid' },
+			{ kind: 'class' as const, name: 'onlyHere' },
+			{ kind: 'class' as const, name: 'inSvelte' }
+		];
+
+		expect(unresolvedNames(names, sources, [])).toEqual([
+			{ kind: 'class', name: 'boxy-wid' },
+			{ kind: 'class', name: 'onlyHere' },
+			{ kind: 'class', name: 'inSvelte' }
+		]);
+	});
+
+	it('matches an attribute as a substring', () => {
+		const names = [
+			{ kind: 'attribute' as const, name: 'data-state' },
+			{ kind: 'attribute' as const, name: 'data-gone' }
+		];
+
+		expect(unresolvedNames(names, sources, [])).toEqual([{ kind: 'attribute', name: 'data-gone' }]);
+	});
+
+	it('skips names on the allowlist', () => {
+		const names = [
+			{ kind: 'identifier' as const, name: 'missingOne' },
+			{ kind: 'identifier' as const, name: 'missingTwo' }
+		];
+
+		expect(unresolvedNames(names, sources, ['missingOne'])).toEqual([
+			{ kind: 'identifier', name: 'missingTwo' }
 		]);
 	});
 });
