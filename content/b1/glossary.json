@@ -1235,6 +1235,1244 @@
 			"form": "kümmern",
 			"meaning": "to look after, take care of; to concern",
 			"reviewed": false
+		},
+		{
+			"form": "kümmert",
+			"base": "kümmern, er and ihr form",
+			"meaning": "takes care, looks after; take care, look after; concerns, bothers",
+			"reviewed": false
+		},
+		{
+			"form": "kurses",
+			"base": "der Kurs, noun form",
+			"meaning": "course, class; rate, price",
+			"reviewed": false
+		},
+		{
+			"form": "labor",
+			"base": "Labor",
+			"article": "das",
+			"meaning": "laboratory, lab",
+			"reviewed": false
+		},
+		{
+			"form": "lachst",
+			"base": "lachen, du form",
+			"meaning": "laugh, are laughing",
+			"reviewed": false
+		},
+		{
+			"form": "lädt",
+			"base": "laden, er form",
+			"meaning": "loads, is loading; charges; invites",
+			"reviewed": false
+		},
+		{
+			"form": "langen",
+			"base": "lang, with an ending",
+			"meaning": "long",
+			"reviewed": false
+		},
+		{
+			"form": "lärm",
+			"base": "Lärm",
+			"article": "der",
+			"meaning": "noise, din",
+			"reviewed": false
+		},
+		{
+			"form": "leber",
+			"base": "Leber",
+			"article": "die",
+			"meaning": "liver",
+			"reviewed": false
+		},
+		{
+			"form": "leichtgefallen",
+			"base": "leichtfallen, past participle",
+			"meaning": "been easy (for someone)",
+			"reviewed": false
+		},
+		{
+			"form": "letzten",
+			"base": "letzter, with an ending",
+			"meaning": "last, final; latest, recent",
+			"reviewed": false
+		},
+		{
+			"form": "letzter",
+			"base": "letzter, with an ending",
+			"meaning": "last, final; latest, recent",
+			"reviewed": false
+		},
+		{
+			"form": "licht",
+			"base": "Licht",
+			"article": "das",
+			"meaning": "light, lamp",
+			"reviewed": false
+		},
+		{
+			"form": "liebstes",
+			"base": "lieb, superlative",
+			"meaning": "favourite, dearest",
+			"reviewed": false
+		},
+		{
+			"form": "lieh",
+			"base": "leihen, past, er form",
+			"meaning": "lent; borrowed",
+			"reviewed": false
+		},
+		{
+			"form": "ließ",
+			"base": "lassen, past, er form",
+			"meaning": "had (something done); let, allowed; left",
+			"reviewed": false
+		},
+		{
+			"form": "losfahren",
+			"meaning": "to set off, to leave, to drive off",
+			"reviewed": false
+		},
+		{
+			"form": "machten",
+			"base": "machen, past, plural form",
+			"meaning": "made; did; took (a walk)",
+			"reviewed": false
+		},
+		{
+			"form": "mal",
+			"base": "das Mal; also a short form of einmal",
+			"meaning": "time, occasion; once; times (multiplied by); just (softening a request)",
+			"reviewed": false
+		},
+		{
+			"form": "mannes",
+			"base": "der Mann, noun form",
+			"meaning": "man; husband",
+			"reviewed": false
+		},
+		{
+			"form": "marktplatz",
+			"base": "Marktplatz",
+			"article": "der",
+			"meaning": "market square, marketplace",
+			"reviewed": false
+		},
+		{
+			"form": "mathe",
+			"base": "Mathe",
+			"article": "die",
+			"meaning": "maths, math",
+			"reviewed": false
+		},
+		{
+			"form": "mechaniker",
+			"base": "Mechaniker",
+			"article": "der",
+			"meaning": "mechanic",
+			"reviewed": false
+		},
+		{
+			"form": "medien",
+			"base": "das Medium, plural",
+			"meaning": "media",
+			"reviewed": false
+		},
+		{
+			"form": "medizin",
+			"base": "Medizin",
+			"article": "die",
+			"meaning": "medicine",
+			"reviewed": false
+		},
+		{
+			"form": "mehrere",
+			"meaning": "several, a number of",
+			"reviewed": false
+		},
+		{
+			"form": "millionen",
+			"base": "die Million, plural",
+			"meaning": "millions, million",
+			"reviewed": false
+		},
+		{
+			"form": "mittelpunkt",
+			"base": "Mittelpunkt",
+			"article": "der",
+			"meaning": "centre, centre of attention; midpoint",
+			"reviewed": false
+		},
+		{
+			"form": "monatsanfang",
+			"base": "Monatsanfang",
+			"article": "der",
+			"meaning": "beginning of the month",
+			"reviewed": false
+		},
+		{
+			"form": "monatsmieten",
+			"base": "die Monatsmiete, plural",
+			"meaning": "months' rent, monthly rents",
+			"reviewed": false
+		},
+		{
+			"form": "müsste",
+			"base": "müssen, would form, ich and er",
+			"meaning": "would have to; ought to, should",
+			"reviewed": false
+		},
+		{
+			"form": "mussten",
+			"base": "müssen, past, plural form",
+			"meaning": "had to",
+			"reviewed": false
+		},
+		{
+			"form": "mutiger",
+			"base": "mutig, with an ending; also comparative",
+			"meaning": "brave, bold, courageous; braver, bolder",
+			"reviewed": false
+		},
+		{
+			"form": "nette",
+			"base": "nett, with an ending",
+			"meaning": "nice, kind, friendly",
+			"reviewed": false
+		},
+		{
+			"form": "neuen",
+			"base": "neu, with an ending",
+			"meaning": "new",
+			"reviewed": false
+		},
+		{
+			"form": "nichten",
+			"base": "die Nichte, plural",
+			"meaning": "nieces",
+			"reviewed": false
+		},
+		{
+			"form": "niedrig",
+			"meaning": "low",
+			"reviewed": false
+		},
+		{
+			"form": "nutze",
+			"base": "nutzen, ich form",
+			"meaning": "use, make use of",
+			"reviewed": false
+		},
+		{
+			"form": "offener",
+			"base": "offen, with an ending; also comparative",
+			"meaning": "open, frank; more open",
+			"reviewed": false
+		},
+		{
+			"form": "öfter",
+			"base": "oft, comparative",
+			"meaning": "more often; quite often, now and then",
+			"reviewed": false
+		},
+		{
+			"form": "packen",
+			"meaning": "to pack; pack; to grab, to seize; also part of \"unpack\"",
+			"reviewed": false
+		},
+		{
+			"form": "parkte",
+			"base": "parken, past, er form",
+			"meaning": "parked",
+			"reviewed": false
+		},
+		{
+			"form": "pfeffer",
+			"base": "Pfeffer",
+			"article": "der",
+			"meaning": "pepper",
+			"reviewed": false
+		},
+		{
+			"form": "plan",
+			"base": "Plan",
+			"article": "der",
+			"meaning": "plan; schedule; map",
+			"reviewed": false
+		},
+		{
+			"form": "plant",
+			"base": "planen, er and ihr form",
+			"meaning": "plans, is planning; plan",
+			"reviewed": false
+		},
+		{
+			"form": "popcorn",
+			"base": "Popcorn",
+			"article": "das",
+			"meaning": "popcorn",
+			"reviewed": false
+		},
+		{
+			"form": "prächtiges",
+			"base": "prächtig, with an ending",
+			"meaning": "magnificent, splendid",
+			"reviewed": false
+		},
+		{
+			"form": "programm",
+			"base": "Programm",
+			"article": "das",
+			"meaning": "program, software; programme, schedule; channel",
+			"reviewed": false
+		},
+		{
+			"form": "putze",
+			"base": "putzen, ich form",
+			"meaning": "clean; brush (teeth)",
+			"reviewed": false
+		},
+		{
+			"form": "rad",
+			"base": "Rad",
+			"article": "das",
+			"meaning": "bicycle, bike; wheel",
+			"reviewed": false
+		},
+		{
+			"form": "recycelt",
+			"base": "recyceln, past participle; also er and ihr form",
+			"meaning": "recycled; recycles; recycle",
+			"reviewed": false
+		},
+		{
+			"form": "regelmäßig",
+			"meaning": "regular, even; regularly",
+			"reviewed": false
+		},
+		{
+			"form": "regens",
+			"base": "der Regen, noun form",
+			"meaning": "rain",
+			"reviewed": false
+		},
+		{
+			"form": "region",
+			"base": "Region",
+			"article": "die",
+			"meaning": "region, area",
+			"reviewed": false
+		},
+		{
+			"form": "regnete",
+			"base": "regnen, past, er form",
+			"meaning": "rained, was raining",
+			"reviewed": false
+		},
+		{
+			"form": "reich",
+			"base": "reich; also das Reich",
+			"meaning": "rich, wealthy; empire, realm",
+			"reviewed": false
+		},
+		{
+			"form": "reicht",
+			"base": "reichen, er and ihr form",
+			"meaning": "is enough, suffices; reaches, extends; passes, hands",
+			"reviewed": false
+		},
+		{
+			"form": "reiner",
+			"base": "rein, with an ending",
+			"meaning": "pure, sheer; clean",
+			"reviewed": false
+		},
+		{
+			"form": "repariert",
+			"base": "reparieren, past participle; also er and ihr form",
+			"meaning": "repaired, fixed; repairs, fixes",
+			"reviewed": false
+		},
+		{
+			"form": "rief",
+			"base": "rufen, past, er form",
+			"meaning": "called, phoned; shouted; also part of \"provoked, caused\"",
+			"reviewed": false
+		},
+		{
+			"form": "rolle",
+			"base": "die Rolle; also rollen, ich form",
+			"meaning": "role, part; roll; to roll",
+			"reviewed": false
+		},
+		{
+			"form": "ruf",
+			"base": "rufen, command form; also der Ruf",
+			"meaning": "call; shout; also part of \"phone, ring up\"; reputation",
+			"reviewed": false
+		},
+		{
+			"form": "ruhigen",
+			"base": "ruhig, with an ending",
+			"meaning": "quiet, calm, peaceful",
+			"reviewed": false
+		},
+		{
+			"form": "runden",
+			"base": "rund, with an ending; also die Runde, plural",
+			"meaning": "round; rounds, laps",
+			"reviewed": false
+		},
+		{
+			"form": "sag",
+			"base": "sagen, command form",
+			"meaning": "say, tell",
+			"reviewed": false
+		},
+		{
+			"form": "sah",
+			"base": "sehen, past, er form",
+			"meaning": "saw, looked; also part of \"watched television\"",
+			"reviewed": false
+		},
+		{
+			"form": "sängerin",
+			"base": "Sängerin",
+			"article": "die",
+			"meaning": "singer",
+			"reviewed": false
+		},
+		{
+			"form": "saniert",
+			"base": "sanieren, past participle; also er and ihr form",
+			"meaning": "renovated, refurbished; renovates, refurbishes",
+			"reviewed": false
+		},
+		{
+			"form": "saubere",
+			"base": "sauber, with an ending",
+			"meaning": "clean",
+			"reviewed": false
+		},
+		{
+			"form": "schaden",
+			"base": "schaden; also der Schaden",
+			"meaning": "to harm; harm; damage, loss",
+			"reviewed": false
+		},
+		{
+			"form": "schadet",
+			"base": "schaden, er and ihr form",
+			"meaning": "harms, damages; harm, damage",
+			"reviewed": false
+		},
+		{
+			"form": "schafen",
+			"base": "das Schaf, plural",
+			"meaning": "sheep",
+			"reviewed": false
+		},
+		{
+			"form": "scheiben",
+			"base": "die Scheibe, plural",
+			"meaning": "slices; panes; discs",
+			"reviewed": false
+		},
+		{
+			"form": "schlechte",
+			"base": "schlecht, with an ending",
+			"meaning": "bad, poor",
+			"reviewed": false
+		},
+		{
+			"form": "schlechten",
+			"base": "schlecht, with an ending",
+			"meaning": "bad, poor",
+			"reviewed": false
+		},
+		{
+			"form": "schließ",
+			"base": "schließen, command form",
+			"meaning": "close, shut; lock",
+			"reviewed": false
+		},
+		{
+			"form": "schließt",
+			"base": "schließen, er and ihr form",
+			"meaning": "closes, shuts; close, shut; locks",
+			"reviewed": false
+		},
+		{
+			"form": "schlug",
+			"base": "schlagen, past, er form",
+			"meaning": "struck, hit, beat",
+			"reviewed": false
+		},
+		{
+			"form": "schnelles",
+			"base": "schnell, with an ending",
+			"meaning": "fast, quick",
+			"reviewed": false
+		},
+		{
+			"form": "schönes",
+			"base": "schön, with an ending",
+			"meaning": "beautiful, pretty, lovely; nice",
+			"reviewed": false
+		},
+		{
+			"form": "schrie",
+			"base": "schreien, past, er form",
+			"meaning": "screamed, shouted",
+			"reviewed": false
+		},
+		{
+			"form": "schrieb",
+			"base": "schreiben, past, er form",
+			"meaning": "wrote",
+			"reviewed": false
+		},
+		{
+			"form": "schritt",
+			"base": "Schritt",
+			"article": "der",
+			"meaning": "step; pace",
+			"reviewed": false
+		},
+		{
+			"form": "schützt",
+			"base": "schützen, er and ihr form",
+			"meaning": "protects; protect",
+			"reviewed": false
+		},
+		{
+			"form": "schwierigen",
+			"base": "schwierig, with an ending",
+			"meaning": "difficult, hard",
+			"reviewed": false
+		},
+		{
+			"form": "schwieriges",
+			"base": "schwierig, with an ending",
+			"meaning": "difficult, hard",
+			"reviewed": false
+		},
+		{
+			"form": "seinem",
+			"base": "sein (his), form with an ending",
+			"meaning": "his; its",
+			"reviewed": false
+		},
+		{
+			"form": "seiner",
+			"base": "sein (his), form with an ending",
+			"meaning": "his; its",
+			"reviewed": false
+		},
+		{
+			"form": "selbst",
+			"meaning": "myself, yourself, himself, herself, itself, ourselves, themselves; even",
+			"reviewed": false
+		},
+		{
+			"form": "seltene",
+			"base": "selten, with an ending",
+			"meaning": "rare",
+			"reviewed": false
+		},
+		{
+			"form": "server",
+			"base": "Server",
+			"article": "der",
+			"meaning": "server",
+			"reviewed": false
+		},
+		{
+			"form": "solltest",
+			"base": "sollen, would form, du",
+			"meaning": "should, ought to",
+			"reviewed": false
+		},
+		{
+			"form": "solltet",
+			"base": "sollen, would form, ihr",
+			"meaning": "should, ought to",
+			"reviewed": false
+		},
+		{
+			"form": "sowohl",
+			"meaning": "both; as well as",
+			"reviewed": false
+		},
+		{
+			"form": "spannend",
+			"meaning": "exciting, gripping, interesting",
+			"reviewed": false
+		},
+		{
+			"form": "sparst",
+			"base": "sparen, du form",
+			"meaning": "save, are saving",
+			"reviewed": false
+		},
+		{
+			"form": "spart",
+			"base": "sparen, er and ihr form",
+			"meaning": "saves; save",
+			"reviewed": false
+		},
+		{
+			"form": "spielte",
+			"base": "spielen, past, ich and er form",
+			"meaning": "played",
+			"reviewed": false
+		},
+		{
+			"form": "sportverein",
+			"base": "Sportverein",
+			"article": "der",
+			"meaning": "sports club",
+			"reviewed": false
+		},
+		{
+			"form": "städten",
+			"base": "die Stadt, plural",
+			"meaning": "towns, cities",
+			"reviewed": false
+		},
+		{
+			"form": "stammt",
+			"base": "stammen, er and ihr form",
+			"meaning": "comes from, dates from, originates; come from",
+			"reviewed": false
+		},
+		{
+			"form": "starken",
+			"base": "stark, with an ending",
+			"meaning": "strong; heavy",
+			"reviewed": false
+		},
+		{
+			"form": "steigt",
+			"base": "steigen, er and ihr form",
+			"meaning": "rises, increases; climbs; gets (on or off)",
+			"reviewed": false
+		},
+		{
+			"form": "steuert",
+			"base": "steuern, er and ihr form",
+			"meaning": "controls, steers; control, steer",
+			"reviewed": false
+		},
+		{
+			"form": "stimme",
+			"base": "die Stimme; also stimmen, ich form",
+			"meaning": "voice; vote; agree",
+			"reviewed": false
+		},
+		{
+			"form": "störe",
+			"base": "stören, ich form",
+			"meaning": "disturb, am disturbing, bother",
+			"reviewed": false
+		},
+		{
+			"form": "streng",
+			"meaning": "strict, severe; strictly",
+			"reviewed": false
+		},
+		{
+			"form": "studiert",
+			"base": "studieren, er and ihr form; also past participle",
+			"meaning": "studies, is studying (at university); studied",
+			"reviewed": false
+		},
+		{
+			"form": "tageszeitung",
+			"base": "Tageszeitung",
+			"article": "die",
+			"meaning": "daily newspaper",
+			"reviewed": false
+		},
+		{
+			"form": "teil",
+			"base": "der Teil; also part of verbs such as teilnehmen",
+			"meaning": "part, share, portion; also part of \"take part\"",
+			"reviewed": false
+		},
+		{
+			"form": "teilnehmen",
+			"meaning": "to take part, to participate, to attend",
+			"reviewed": false
+		},
+		{
+			"form": "text",
+			"base": "Text",
+			"article": "der",
+			"meaning": "text; lyrics",
+			"reviewed": false
+		},
+		{
+			"form": "toll",
+			"meaning": "great, fantastic, brilliant",
+			"reviewed": false
+		},
+		{
+			"form": "tolle",
+			"base": "toll, with an ending",
+			"meaning": "great, fantastic, brilliant",
+			"reviewed": false
+		},
+		{
+			"form": "touristen",
+			"base": "der Tourist, plural; also singular, not as the subject",
+			"meaning": "tourists; tourist",
+			"reviewed": false
+		},
+		{
+			"form": "träumen",
+			"meaning": "to dream; dream",
+			"reviewed": false
+		},
+		{
+			"form": "träumt",
+			"base": "träumen, er and ihr form",
+			"meaning": "dreams, is dreaming; dream",
+			"reviewed": false
+		},
+		{
+			"form": "trennen",
+			"meaning": "to separate, to sort, to divide; separate",
+			"reviewed": false
+		},
+		{
+			"form": "tritt",
+			"base": "treten, er form; also der Tritt",
+			"meaning": "steps, treads, kicks; also part of \"comes into force\" and \"competes\"; kick, step",
+			"reviewed": false
+		},
+		{
+			"form": "tun",
+			"meaning": "to do; do; also part of \"hurt, ache\"",
+			"reviewed": false
+		},
+		{
+			"form": "übernachten",
+			"meaning": "to stay overnight; stay overnight",
+			"reviewed": false
+		},
+		{
+			"form": "ufer",
+			"base": "Ufer; also plural",
+			"article": "das",
+			"meaning": "bank, shore; banks, shores",
+			"reviewed": false
+		},
+		{
+			"form": "uhrzeit",
+			"base": "Uhrzeit",
+			"article": "die",
+			"meaning": "time (of day)",
+			"reviewed": false
+		},
+		{
+			"form": "umgeworfen",
+			"base": "umwerfen, past participle",
+			"meaning": "knocked over, blown down, overturned",
+			"reviewed": false
+		},
+		{
+			"form": "umso",
+			"meaning": "the, all the (more, less)",
+			"reviewed": false
+		},
+		{
+			"form": "umweg",
+			"base": "Umweg",
+			"article": "der",
+			"meaning": "detour",
+			"reviewed": false
+		},
+		{
+			"form": "unseren",
+			"base": "unser, form with an ending",
+			"meaning": "our",
+			"reviewed": false
+		},
+		{
+			"form": "unserer",
+			"base": "unser, form with an ending",
+			"meaning": "our; of our",
+			"reviewed": false
+		},
+		{
+			"form": "unterschrieben",
+			"base": "unterschreiben, past participle",
+			"meaning": "signed",
+			"reviewed": false
+		},
+		{
+			"form": "unterwegs",
+			"meaning": "on the way; out and about, travelling",
+			"reviewed": false
+		},
+		{
+			"form": "verändert",
+			"base": "verändern, er and ihr form; also past participle",
+			"meaning": "changes, alters; changed",
+			"reviewed": false
+		},
+		{
+			"form": "veränderte",
+			"base": "verändern, past, er form; also the past participle with an ending",
+			"meaning": "changed, altered",
+			"reviewed": false
+		},
+		{
+			"form": "verbindet",
+			"base": "verbinden, er and ihr form",
+			"meaning": "connects, links, unites; connect",
+			"reviewed": false
+		},
+		{
+			"form": "verboten",
+			"base": "verbieten, past participle; also as an adjective",
+			"meaning": "forbidden, banned, prohibited",
+			"reviewed": false
+		},
+		{
+			"form": "verbraucht",
+			"base": "verbrauchen, past participle; also er and ihr form",
+			"meaning": "used up, consumed; uses, consumes",
+			"reviewed": false
+		},
+		{
+			"form": "vergiss",
+			"base": "vergessen, command form",
+			"meaning": "forget",
+			"reviewed": false
+		},
+		{
+			"form": "verglichen",
+			"base": "vergleichen, past participle",
+			"meaning": "compared",
+			"reviewed": false
+		},
+		{
+			"form": "verkürzt",
+			"base": "verkürzen, er and ihr form; also past participle",
+			"meaning": "shortens, reduces; shortened",
+			"reviewed": false
+		},
+		{
+			"form": "verletzt",
+			"base": "verletzen, past participle; also er and ihr form; also as an adjective",
+			"meaning": "injured, hurt; injures, hurts",
+			"reviewed": false
+		},
+		{
+			"form": "verlieben",
+			"meaning": "to fall in love",
+			"reviewed": false
+		},
+		{
+			"form": "verliebt",
+			"base": "verlieben, past participle; also as an adjective",
+			"meaning": "fallen in love; in love",
+			"reviewed": false
+		},
+		{
+			"form": "verlief",
+			"base": "verlaufen, past, er form",
+			"meaning": "went, proceeded; ran (of a route)",
+			"reviewed": false
+		},
+		{
+			"form": "vermietet",
+			"base": "vermieten, er and ihr form; also past participle",
+			"meaning": "rents out, lets; rented out",
+			"reviewed": false
+		},
+		{
+			"form": "verpassen",
+			"meaning": "to miss; miss",
+			"reviewed": false
+		},
+		{
+			"form": "verschiedene",
+			"base": "verschieden, with an ending",
+			"meaning": "different; various",
+			"reviewed": false
+		},
+		{
+			"form": "verschneit",
+			"meaning": "snow-covered, snowy",
+			"reviewed": false
+		},
+		{
+			"form": "versehentlich",
+			"meaning": "accidentally, by mistake; accidental",
+			"reviewed": false
+		},
+		{
+			"form": "verspätet",
+			"base": "verspäten, er and ihr form; also past participle",
+			"meaning": "is late, is delayed; delayed, late",
+			"reviewed": false
+		},
+		{
+			"form": "verstehst",
+			"base": "verstehen, du form",
+			"meaning": "understand",
+			"reviewed": false
+		},
+		{
+			"form": "versuche",
+			"base": "versuchen, ich form; also der Versuch, plural",
+			"meaning": "try, attempt; attempts, experiments",
+			"reviewed": false
+		},
+		{
+			"form": "viele",
+			"meaning": "many, a lot of",
+			"reviewed": false
+		},
+		{
+			"form": "vielen",
+			"base": "viel, with an ending",
+			"meaning": "many, a lot of; many people; very much (in thanks)",
+			"reviewed": false
+		},
+		{
+			"form": "vieler",
+			"base": "viel, with an ending",
+			"meaning": "of many, many",
+			"reviewed": false
+		},
+		{
+			"form": "völlig",
+			"meaning": "completely, totally; complete",
+			"reviewed": false
+		},
+		{
+			"form": "vorher",
+			"meaning": "before, beforehand, previously; in advance",
+			"reviewed": false
+		},
+		{
+			"form": "vorsicht",
+			"base": "Vorsicht",
+			"article": "die",
+			"meaning": "caution, care; careful!, watch out!",
+			"reviewed": false
+		},
+		{
+			"form": "wächst",
+			"base": "wachsen, er and du form",
+			"meaning": "grows, is growing; grow",
+			"reviewed": false
+		},
+		{
+			"form": "wäre",
+			"base": "sein, would form, ich and er",
+			"meaning": "would be, were; would have",
+			"reviewed": false
+		},
+		{
+			"form": "wärme",
+			"base": "die Wärme; also wärmen, ich form",
+			"meaning": "warmth, heat; warm, heat up",
+			"reviewed": false
+		},
+		{
+			"form": "wartest",
+			"base": "warten, du form",
+			"meaning": "wait, are waiting",
+			"reviewed": false
+		},
+		{
+			"form": "wechseln",
+			"meaning": "to change, to replace, to switch; change",
+			"reviewed": false
+		},
+		{
+			"form": "weder",
+			"meaning": "neither",
+			"reviewed": false
+		},
+		{
+			"form": "weggelaufen",
+			"base": "weglaufen, past participle",
+			"meaning": "run away",
+			"reviewed": false
+		},
+		{
+			"form": "weiteres",
+			"base": "weit, comparative with an ending",
+			"meaning": "further, additional, another",
+			"reviewed": false
+		},
+		{
+			"form": "weiterhin",
+			"meaning": "still, continue to; furthermore, in future",
+			"reviewed": false
+		},
+		{
+			"form": "welche",
+			"base": "welcher, form with an ending",
+			"meaning": "which, what; some, any",
+			"reviewed": false
+		},
+		{
+			"form": "wem",
+			"base": "wer, to whom form",
+			"meaning": "whom, who; to whom",
+			"reviewed": false
+		},
+		{
+			"form": "wenig",
+			"meaning": "little, not much; few",
+			"reviewed": false
+		},
+		{
+			"form": "weniger",
+			"base": "wenig, comparative",
+			"meaning": "less, fewer; minus; of a few",
+			"reviewed": false
+		},
+		{
+			"form": "werde",
+			"base": "werden, ich form",
+			"meaning": "will, shall; become, get",
+			"reviewed": false
+		},
+		{
+			"form": "werdet",
+			"base": "werden, ihr form",
+			"meaning": "will; become, get",
+			"reviewed": false
+		},
+		{
+			"form": "wertvoll",
+			"meaning": "valuable, precious",
+			"reviewed": false
+		},
+		{
+			"form": "wetters",
+			"base": "das Wetter, noun form",
+			"meaning": "weather",
+			"reviewed": false
+		},
+		{
+			"form": "wichtige",
+			"base": "wichtig, with an ending",
+			"meaning": "important",
+			"reviewed": false
+		},
+		{
+			"form": "wichtiger",
+			"base": "wichtig, comparative; also with an ending",
+			"meaning": "more important; important",
+			"reviewed": false
+		},
+		{
+			"form": "wichtiges",
+			"base": "wichtig, with an ending",
+			"meaning": "important",
+			"reviewed": false
+		},
+		{
+			"form": "wichtigsten",
+			"base": "wichtig, superlative",
+			"meaning": "most important",
+			"reviewed": false
+		},
+		{
+			"form": "wiederzusehen",
+			"base": "wiedersehen, form with zu inside",
+			"meaning": "to see again",
+			"reviewed": false
+		},
+		{
+			"form": "wirkt",
+			"base": "wirken, er and ihr form",
+			"meaning": "seems, appears; has an effect, works",
+			"reviewed": false
+		},
+		{
+			"form": "wirst",
+			"base": "werden, du form",
+			"meaning": "will; become, get",
+			"reviewed": false
+		},
+		{
+			"form": "witz",
+			"base": "Witz",
+			"article": "der",
+			"meaning": "joke",
+			"reviewed": false
+		},
+		{
+			"form": "wofür",
+			"meaning": "what for, for what; for which",
+			"reviewed": false
+		},
+		{
+			"form": "wohl",
+			"base": "wohl; also das Wohl",
+			"meaning": "probably, I suppose; well; welfare, well-being, good",
+			"reviewed": false
+		},
+		{
+			"form": "wohngeld",
+			"base": "Wohngeld",
+			"article": "das",
+			"meaning": "housing benefit, rent subsidy",
+			"reviewed": false
+		},
+		{
+			"form": "wohnviertel",
+			"base": "Wohnviertel; also plural",
+			"article": "das",
+			"meaning": "residential area, neighbourhood",
+			"reviewed": false
+		},
+		{
+			"form": "wollte",
+			"base": "wollen, past, ich and er form",
+			"meaning": "wanted to, wanted",
+			"reviewed": false
+		},
+		{
+			"form": "womit",
+			"meaning": "what with, with what, how; with which",
+			"reviewed": false
+		},
+		{
+			"form": "worauf",
+			"meaning": "what for, what on, on what; on which; whereupon",
+			"reviewed": false
+		},
+		{
+			"form": "worüber",
+			"meaning": "what about, about what, what at; about which; over what",
+			"reviewed": false
+		},
+		{
+			"form": "wuchs",
+			"base": "wachsen, past, er form",
+			"meaning": "grew",
+			"reviewed": false
+		},
+		{
+			"form": "wunderschön",
+			"meaning": "beautiful, wonderful, gorgeous",
+			"reviewed": false
+		},
+		{
+			"form": "wünschen",
+			"meaning": "to wish; wish",
+			"reviewed": false
+		},
+		{
+			"form": "wurde",
+			"base": "werden, past, ich and er form",
+			"meaning": "was, got; became",
+			"reviewed": false
+		},
+		{
+			"form": "würde",
+			"base": "werden, would form, ich and er; also die Würde",
+			"meaning": "would; dignity",
+			"reviewed": false
+		},
+		{
+			"form": "wurden",
+			"base": "werden, past, plural form",
+			"meaning": "were, got; became",
+			"reviewed": false
+		},
+		{
+			"form": "wurst",
+			"base": "Wurst",
+			"article": "die",
+			"meaning": "sausage; cold cuts",
+			"reviewed": false
+		},
+		{
+			"form": "zahl",
+			"base": "die Zahl; also zahlen, command form",
+			"meaning": "number, figure; pay",
+			"reviewed": false
+		},
+		{
+			"form": "zahlen",
+			"base": "zahlen; also die Zahl, plural",
+			"meaning": "to pay; pay; numbers, figures",
+			"reviewed": false
+		},
+		{
+			"form": "zahlt",
+			"base": "zahlen, er and ihr form",
+			"meaning": "pays; pay",
+			"reviewed": false
+		},
+		{
+			"form": "zähne",
+			"base": "der Zahn, plural",
+			"meaning": "teeth",
+			"reviewed": false
+		},
+		{
+			"form": "zehnten",
+			"base": "zehnter, with an ending",
+			"meaning": "tenth",
+			"reviewed": false
+		},
+		{
+			"form": "zelten",
+			"base": "zelten; also das Zelt, plural",
+			"meaning": "to camp; camping; tents",
+			"reviewed": false
+		},
+		{
+			"form": "zentimeter",
+			"base": "Zentimeter; also plural",
+			"article": "der",
+			"meaning": "centimetre; centimetres",
+			"reviewed": false
+		},
+		{
+			"form": "zerstörte",
+			"base": "zerstören, past, er form; also the past participle with an ending",
+			"meaning": "destroyed",
+			"reviewed": false
+		},
+		{
+			"form": "zirkus",
+			"base": "Zirkus",
+			"article": "der",
+			"meaning": "circus",
+			"reviewed": false
+		},
+		{
+			"form": "zog",
+			"base": "ziehen, past, er form",
+			"meaning": "pulled; moved (house); drew",
+			"reviewed": false
+		},
+		{
+			"form": "zueinander",
+			"meaning": "to each other, with one another",
+			"reviewed": false
+		},
+		{
+			"form": "zurückkommst",
+			"base": "zurückkommen, du form",
+			"meaning": "come back, return",
+			"reviewed": false
 		}
 	]
 }
