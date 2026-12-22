@@ -413,3 +413,21 @@ test.describe('asking for more cards', () => {
 		await expect(page.getByRole('button', { name: /more/ })).toHaveCount(0);
 	});
 });
+
+/** The definition line that belongs to the German sentence with this test id. */
+const definitionUnder = (page: Page, testId: string) =>
+	page.locator(`[data-testid="${testId}"] + [data-testid="definition"]`);
+
+test('a word of the example shows its definition, and hides it on a second click', async ({
+	page
+}) => {
+	await page.goto('/flashcards/a1-food/study');
+	await page.getByRole('button', { name: 'Reveal' }).click();
+	const word = page.getByTestId('example-de').getByRole('button', { name: 'Brot' });
+
+	await word.click();
+
+	await expect(definitionUnder(page, 'example-de')).toHaveText('das Brot: bread');
+	await word.click();
+	await expect(definitionUnder(page, 'example-de')).toHaveText('');
+});

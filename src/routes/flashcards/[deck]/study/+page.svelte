@@ -2,6 +2,7 @@
 	import { onMount } from 'svelte';
 	import SessionDone from '#lib/SessionDone.svelte';
 	import { focusOnMount } from '#lib/focus.ts';
+	import GermanText from '#lib/glossary/GermanText.svelte';
 	import { cardDetails, cardsForDeck, type FlashCard } from '#lib/flashcards/cards.ts';
 	import { buildQueue } from '#lib/flashcards/queue.ts';
 	import { reviewCard, setSuspended } from '#lib/flashcards/review.ts';
@@ -90,7 +91,7 @@
 {#snippet details(shown: FlashCard)}
 	{@const { example, pluralForm } = cardDetails(shown.word)}
 	<div data-testid="details">
-		<p lang="de" data-testid="example-de">{example.de}</p>
+		<GermanText text={example.de} lang="de" data-testid="example-de" />
 		<p class="muted" data-testid="example-en">{example.en}</p>
 		{#if pluralForm}
 			<p lang="de" data-testid="plural">Plural: {pluralForm}</p>
