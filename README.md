@@ -63,7 +63,7 @@ Content is JSON: `content/<level>/words/<topic>.json` for flashcard decks and `c
 - `npm run validate-content` checks the files and `npm run content-report` prints how much each level holds and which levels are released.
 - Run `npm run format` after editing JSON, and restart the dev server after adding a file.
 
-The content rules, such as ids, gap sentences and ordering, are in [docs/agents/content.md](docs/agents/content.md). The rules that apply everywhere are in [AGENTS.md](AGENTS.md).
+The content schema is in [src/lib/content/schema.ts](src/lib/content/schema.ts) and the authoring conventions are in [docs/agents/content.md](docs/agents/content.md). The rules that apply everywhere are in [AGENTS.md](AGENTS.md).
 
 ## Architecture
 

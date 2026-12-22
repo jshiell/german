@@ -9,18 +9,22 @@
 
 ## Styling
 
+- Colour tokens are hex values, so computed colours come out as RGB, which `layout.spec.ts` relies on.
+- `layout.spec.ts` pins a centred column of at most 40rem, no sideways scroll at 375, 768 and 1280px, controls inside the viewport at 320px, and a solid, offset focus outline of at least 2px.
+- `.miss` and the stored level are underlined, so colour is not the only signal.
 - One global stylesheet, `src/app.css`: no framework, web fonts or images, and no theme toggle.
 - Never put `overflow-x: hidden` on `html`, `body` or `main`: it would hide the overflow `layout.spec.ts` looks for.
 - Controls are at least 44px high and prompts at least 24px. Inputs keep 16px text so iOS does not zoom.
 - A `<ul>` whose markers are removed gets `role="list"`, because WebKit drops list semantics from `list-style: none`.
 - The `.status` class is a muted note, not the `role="status"` live region.
-- Styling adds no `<li>`, heading or link text, and keeps DOM order.
+- Styling adds no `<li>`, heading or link text, and keeps DOM order, except that on home the progress panel comes before the study and practise links.
 - Narrow widths run in desktop Chromium, so they check layout width only. Behaviour on phones and tablets is unverified.
 
 ## Accessibility and hosting
 
-- axe runs on every page and interactive state with no rules disabled.
-- Controls swap in place, so the next one takes focus with `focusOnMount`. A focused control that skips content carries `aria-describedby` pointing at it; the Next buttons do not, because the status region announces the feedback.
+- axe runs on every page and a chosen set of interactive states, in the light and dark schemes, with no rules disabled.
+- Controls swap in place, so the next one takes focus with `focusOnMount`. A focused control that skips content carries `aria-describedby` pointing at it; the Next buttons do not, because the status region announces the feedback. The choice options and gender articles carry it too, though nothing focuses them.
 - Settings, choice gaps and the gender articles auto-focus nothing.
+- The "Back to home" link is first on every flashcards, grammar and settings page (on Settings before the `h1`), so it is the first Tab stop wherever nothing auto-focuses. In the section layouts it is a bare `<p><a>`, not a list item or nav: specs count list items.
 - Feedback sits in an always-present `<div role="status">` outside the `{#if}`, so the change is announced. That screen readers announce it is unverified.
 - Hosting, caching and the PWA decision are in `docs/deploy.md`.

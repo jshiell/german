@@ -22,7 +22,7 @@ Read the file for an area before planning or changing it. More than one row can 
 ## Rules that apply everywhere
 
 - Never reuse a content id once it has shipped: the validator cannot see history, so this is a process rule.
-- App code reads content only through `import content from 'virtual:content'` and imports types from `src/lib/content/schema.ts`; it never imports `load.ts` or reads files.
+- App code reads content only through `import content from 'virtual:content'` and takes its types from `src/lib/content/schema.ts`; it never imports `load.ts` or reads files.
 - The progress store opens only from `onMount` (via `#lib/progress/browser.ts`); never at module load. `createScheduler()` is async; create it in `onMount`, not at module load.
 - Two version numbers, bumped separately: the export's `schemaVersion` (`CURRENT_SCHEMA_VERSION`, with a migration step per old version in `export.ts`) and the IndexedDB version passed to `openDB` (with an `upgrade` step). A change to the stored record shape (including the shape of `schedule`) is also an export change, so it bumps both: the IndexedDB version with an `upgrade` step that rewrites rows, and `schemaVersion` with a migration step. Bump only the IndexedDB version for a change the export does not see (for example a new index).
 - `schedule` on a record holds JSON values only (`z.json()`): no `Date`, no functions. Store dates as ISO strings or numbers.

@@ -112,19 +112,22 @@ None: no app output changes. `src/readme.test.ts` pins that README links exist a
 | `ui.md` | What the layout and a11y specs assert, `isMobile` mention, `pages.ts` | test names in `layout.spec.ts`, `a11y.spec.ts`; `AGENTS.md` rule |
 | `ui.md` | Focus order per screen, `trailingSlash`, Settings link placement | `keyboard.spec.ts`, `deep-link.spec.ts`, `+layout.ts`, `focus.ts` |
 
+| `study.md` | Gender drill and wrong-answer branches (added locations) | comment in `flashcards/gender.ts`, `marking/Feedback.svelte`, `flashcards/cards.ts` |
+
 ## Sizes
 
 Bytes by `wc -c`. Only `AGENTS.md` is loaded every session.
 
 | File | Before | After |
 |---|---|---|
-| `AGENTS.md` | 28494 | 5829 |
-| `docs/agents/content.md` | – | 1494 |
-| `docs/agents/progress-and-marking.md` | – | 1567 |
+| `AGENTS.md` | 28494 | 5831 |
+| `docs/agents/content.md` | – | 1665 |
+| `docs/agents/progress-and-marking.md` | – | 1635 |
 | `docs/agents/study.md` | – | 1419 |
-| `docs/agents/ui.md` | – | 1912 |
-| Total | 28494 | 12221 |
+| `docs/agents/ui.md` | – | 2767 |
+| Total | 28494 | 13317 |
 
 ## Deviations
 
 - Cycle 7: the first commit held a bare `+layout.ts` that failed the path check. It was fixed and the commit amended (`5595c9d`) before any later commit.
+- After cycle 9, the audit found cuts that decisions 2 and 5 should have kept (bare `plural`, hex colour tokens, reviewed e2e fixtures, the link and layout pins) and wrong statements (the README pointer, the `bareForm` reason, four over-strong claims). A follow-up commit restores and fixes them, and adds todo item 9 for the unchecked review log. Cuts rows that name an e2e spec are superseded by the restored pins.
