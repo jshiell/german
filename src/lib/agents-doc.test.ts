@@ -2,7 +2,7 @@ import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { agentsPaths, unresolvedPaths } from '#lib/agents-doc.ts';
+import { agentsNames, agentsPaths, unresolvedPaths } from '#lib/agents-doc.ts';
 
 describe('agentsPaths', () => {
 	it('keeps file paths and resolves #lib/', () => {
@@ -16,6 +16,24 @@ describe('agentsPaths', () => {
 			'study/session.ts',
 			'src/lib/time/day.ts',
 			'vite.config.ts'
+		]);
+	});
+});
+
+describe('agentsNames', () => {
+	it('extracts identifiers', () => {
+		const text = [
+			'Names: `fooBar`, `FOO_BAR`, `makeFoo()`, `foo.start()`, `fooBar(a, b)`, `FooBar`.',
+			'Not names: `status`, `STRASSE`, `Session<T>`, `Foo.svelte`, `await expect(target).toBeFocused()`,',
+			'`new Date()`, `.last()`, `mark(answer, accepted)`, `src/foo.ts`.'
+		].join('\n');
+
+		expect(agentsNames(text)).toEqual([
+			{ kind: 'identifier', name: 'fooBar' },
+			{ kind: 'identifier', name: 'FOO_BAR' },
+			{ kind: 'identifier', name: 'makeFoo' },
+			{ kind: 'identifier', name: 'foo.start' },
+			{ kind: 'identifier', name: 'FooBar' }
 		]);
 	});
 });

@@ -10,6 +10,28 @@ export function unresolvedPaths(paths: string[], files: string[]): string[] {
 	return paths.filter((path) => (path.includes('/') ? matches(path) === 0 : matches(path) !== 1));
 }
 
+export type DocName = { kind: 'identifier'; name: string };
+
+const CAMEL = /^[A-Za-z_$]*[a-z][A-Z][\w$]*$/;
+const SCREAMING = /^[A-Z][A-Z0-9]*(_[A-Z0-9]+)+$/;
+const BARE_CALL = /^([A-Za-z_$][\w$]*(?:\.[\w$]+)*)\(\)$/;
+const CAMEL_CALL = /^([a-z]\w*[A-Z]\w*)\(/;
+
+function identifierIn(token: string): string | undefined {
+	if (CAMEL.test(token) || SCREAMING.test(token)) return token;
+	return BARE_CALL.exec(token)?.[1] ?? CAMEL_CALL.exec(token)?.[1];
+}
+
+/** Identifiers named in backticks, deduplicated, in order of appearance. */
+export function agentsNames(text: string): DocName[] {
+	const tokens = [...text.matchAll(/`([^`\n]+)`/g)].map((match) => match[1] ?? '');
+	const names = tokens.flatMap((token) => {
+		const name = identifierIn(token);
+		return name === undefined ? [] : [name];
+	});
+	return [...new Set(names)].map((name) => ({ kind: 'identifier', name }));
+}
+
 /** File paths named in backticks, deduplicated, with `#lib/` resolved to `src/lib/`. */
 export function agentsPaths(text: string): string[] {
 	const tokens = [...text.matchAll(/`([^`\n]+)`/g)].map((match) => match[1] ?? '');
