@@ -91,9 +91,10 @@ export async function openProgressStore({ name }: { name: string }): Promise<Pro
 		},
 		async saveReview({ record, entry }) {
 			const valid = ProgressRecordSchema.parse(record);
+			const validEntry = ReviewLogEntrySchema.parse(entry);
 			await writeAtomically(db, ['records', 'reviewLog'], (tx, track) => {
 				track(tx.objectStore('records').put(valid));
-				track(tx.objectStore('reviewLog').add(entry));
+				track(tx.objectStore('reviewLog').add(validEntry));
 			});
 		},
 		async listReviewLog() {

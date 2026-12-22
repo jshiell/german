@@ -78,6 +78,18 @@ export function runProgressStoreContract(name: string, makeHandle: () => StoreHa
 			store.close();
 		});
 
+		it('rejects a review with a bad log entry and stores neither', async () => {
+			const store = await makeHandle().open();
+			const record = cardRecord('essen');
+			const entry = { key: record.key, at: 5000, grade: 'perfect' as never };
+
+			await expect(store.saveReview({ record, entry })).rejects.toThrow();
+
+			expect(await store.getRecord(record.key)).toBeUndefined();
+			expect(await store.listReviewLog()).toEqual([]);
+			store.close();
+		});
+
 		it('keeps the chosen level and rejects an unknown one', async () => {
 			const handle = makeHandle();
 			const first = await handle.open();
