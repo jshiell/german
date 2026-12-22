@@ -144,7 +144,7 @@ export async function openProgressStore({ name }: { name: string }): Promise<Pro
 				exportedAt,
 				settings: { level },
 				records: validRecords(records),
-				reviewLog
+				reviewLog: validEntries(reviewLog)
 			};
 		},
 		async setLevel(level) {

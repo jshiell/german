@@ -101,6 +101,16 @@ describe('a stored log entry that fails the entry schema', () => {
 		expect(await store.listReviewLog()).toEqual([goodEntry]);
 		store.close();
 	});
+
+	it('is left out of an export, which still imports', async () => {
+		const store = await storeWithBadEntries(newName(), damagedEntries);
+
+		const data = await store.exportData('2026-01-01T00:00:00.000Z');
+
+		expect(data.reviewLog).toEqual([goodEntry]);
+		expect(parseExport(JSON.stringify(data)).ok).toBe(true);
+		store.close();
+	});
 });
 
 describe('a malformed stored allowance', () => {
