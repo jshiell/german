@@ -2830,6 +2830,1426 @@
 			"article": "die",
 			"meaning": "nurse",
 			"reviewed": false
+		},
+		{
+			"form": "kreisläufe",
+			"base": "der Kreislauf, plural",
+			"meaning": "cycles; circulations",
+			"reviewed": false
+		},
+		{
+			"form": "krieges",
+			"base": "der Krieg, of form",
+			"meaning": "of the war, war's",
+			"reviewed": false
+		},
+		{
+			"form": "krimis",
+			"base": "der Krimi, plural",
+			"meaning": "crime novels, detective stories; crime films, thrillers",
+			"reviewed": false
+		},
+		{
+			"form": "kritische",
+			"base": "kritisch, with an ending",
+			"meaning": "critical",
+			"reviewed": false
+		},
+		{
+			"form": "kritisierte",
+			"base": "kritisieren, past, er form",
+			"meaning": "criticised",
+			"reviewed": false
+		},
+		{
+			"form": "kulturelle",
+			"base": "kulturell, with an ending",
+			"meaning": "cultural",
+			"reviewed": false
+		},
+		{
+			"form": "kundendaten",
+			"base": "Kundendaten",
+			"article": "die",
+			"meaning": "customer data",
+			"reviewed": false
+		},
+		{
+			"form": "kündigte",
+			"base": "kündigen, past, er form; also part of ankündigen",
+			"meaning": "announced; gave notice, cancelled",
+			"reviewed": false
+		},
+		{
+			"form": "künftig",
+			"meaning": "in future, from now on; future",
+			"reviewed": false
+		},
+		{
+			"form": "kurierdienst",
+			"base": "Kurierdienst",
+			"article": "der",
+			"meaning": "courier service",
+			"reviewed": false
+		},
+		{
+			"form": "kurzfristig",
+			"meaning": "at short notice; short-term; for a short time",
+			"reviewed": false
+		},
+		{
+			"form": "küstenregion",
+			"base": "Küstenregion",
+			"article": "die",
+			"meaning": "coastal region",
+			"reviewed": false
+		},
+		{
+			"form": "lachenden",
+			"base": "lachend, with an ending",
+			"meaning": "laughing",
+			"reviewed": false
+		},
+		{
+			"form": "lag",
+			"base": "liegen, past, er form",
+			"meaning": "lay; was, stood; was situated",
+			"reviewed": false
+		},
+		{
+			"form": "lage",
+			"base": "Lage",
+			"article": "die",
+			"meaning": "location, position; situation; layer",
+			"reviewed": false
+		},
+		{
+			"form": "lager",
+			"base": "das Lager; also plural",
+			"meaning": "warehouse, store, stock; camp; warehouses, camps",
+			"reviewed": false
+		},
+		{
+			"form": "land",
+			"base": "Land",
+			"article": "das",
+			"meaning": "country; countryside; land; federal state",
+			"reviewed": false
+		},
+		{
+			"form": "länder",
+			"base": "das Land, plural",
+			"meaning": "countries; federal states",
+			"reviewed": false
+		},
+		{
+			"form": "ländern",
+			"base": "das Land, plural",
+			"meaning": "countries; federal states",
+			"reviewed": false
+		},
+		{
+			"form": "landes",
+			"base": "das Land, of form",
+			"meaning": "of the country, country's; of the land; of the state",
+			"reviewed": false
+		},
+		{
+			"form": "landet",
+			"base": "landen, er and ihr form",
+			"meaning": "ends up; lands",
+			"reviewed": false
+		},
+		{
+			"form": "landgericht",
+			"base": "Landgericht",
+			"article": "das",
+			"meaning": "regional court",
+			"reviewed": false
+		},
+		{
+			"form": "ländliche",
+			"base": "ländlich, with an ending",
+			"meaning": "rural",
+			"reviewed": false
+		},
+		{
+			"form": "langem",
+			"base": "lang, with an ending",
+			"meaning": "long; a long time",
+			"reviewed": false
+		},
+		{
+			"form": "langer",
+			"base": "lang, with an ending",
+			"meaning": "long",
+			"reviewed": false
+		},
+		{
+			"form": "langfristig",
+			"meaning": "in the long term; long-term",
+			"reviewed": false
+		},
+		{
+			"form": "längst",
+			"base": "lang, superlative",
+			"meaning": "long ago, long since; by far; longest",
+			"reviewed": false
+		},
+		{
+			"form": "lasen",
+			"base": "lesen, past, they form",
+			"meaning": "read",
+			"reviewed": false
+		},
+		{
+			"form": "laufe",
+			"base": "der Lauf, old form; also laufen, ich form",
+			"meaning": "course; run; walk",
+			"reviewed": false
+		},
+		{
+			"form": "lauten",
+			"base": "laut, with an ending; also lauten",
+			"meaning": "loud, noisy; to read, be worded",
+			"reviewed": false
+		},
+		{
+			"form": "lebensmittelpreise",
+			"base": "der Lebensmittelpreis, plural",
+			"meaning": "food prices",
+			"reviewed": false
+		},
+		{
+			"form": "leerstehende",
+			"base": "leerstehend, with an ending",
+			"meaning": "empty, vacant",
+			"reviewed": false
+		},
+		{
+			"form": "lehrern",
+			"base": "der Lehrer, plural",
+			"meaning": "teachers",
+			"reviewed": false
+		},
+		{
+			"form": "leiden",
+			"base": "leiden; also das Leiden",
+			"meaning": "to suffer; suffer; suffering, illness",
+			"reviewed": false
+		},
+		{
+			"form": "leipzig",
+			"meaning": "Leipzig",
+			"reviewed": false
+		},
+		{
+			"form": "leisten",
+			"meaning": "to make, achieve, perform; to afford",
+			"reviewed": false
+		},
+		{
+			"form": "leiterin",
+			"base": "Leiterin",
+			"article": "die",
+			"meaning": "head, manager, leader",
+			"reviewed": false
+		},
+		{
+			"form": "leitete",
+			"base": "leiten, past, er form",
+			"meaning": "led, headed, managed; conducted",
+			"reviewed": false
+		},
+		{
+			"form": "lernte",
+			"base": "lernen, past, er form",
+			"meaning": "learned, studied",
+			"reviewed": false
+		},
+		{
+			"form": "letztem",
+			"base": "letzt, with an ending",
+			"meaning": "last",
+			"reviewed": false
+		},
+		{
+			"form": "liebt",
+			"base": "lieben, er and ihr form",
+			"meaning": "loves; love",
+			"reviewed": false
+		},
+		{
+			"form": "liedes",
+			"base": "das Lied, of form",
+			"meaning": "of the song, song's",
+			"reviewed": false
+		},
+		{
+			"form": "liefert",
+			"base": "liefern, er and ihr form",
+			"meaning": "supplies, provides, delivers",
+			"reviewed": false
+		},
+		{
+			"form": "lieferung",
+			"base": "Lieferung",
+			"article": "die",
+			"meaning": "delivery; supply",
+			"reviewed": false
+		},
+		{
+			"form": "litern",
+			"base": "der Liter, plural",
+			"meaning": "litres",
+			"reviewed": false
+		},
+		{
+			"form": "lobt",
+			"base": "loben, er and ihr form",
+			"meaning": "praises; praise",
+			"reviewed": false
+		},
+		{
+			"form": "löhne",
+			"base": "der Lohn, plural",
+			"meaning": "wages, pay",
+			"reviewed": false
+		},
+		{
+			"form": "löhnen",
+			"base": "der Lohn, plural",
+			"meaning": "wages, pay",
+			"reviewed": false
+		},
+		{
+			"form": "los",
+			"base": "also das Los; also part of verbs such as losfahren",
+			"meaning": "off, away; wrong, going on; let's go; loose; lot, raffle ticket",
+			"reviewed": false
+		},
+		{
+			"form": "löst",
+			"base": "lösen, er and ihr form",
+			"meaning": "solves; loosens, releases; dissolves",
+			"reviewed": false
+		},
+		{
+			"form": "machte",
+			"base": "machen, past, er form",
+			"meaning": "made; did",
+			"reviewed": false
+		},
+		{
+			"form": "malers",
+			"base": "der Maler, of form",
+			"meaning": "of the painter, painter's",
+			"reviewed": false
+		},
+		{
+			"form": "manche",
+			"base": "manch, with an ending",
+			"meaning": "some; many a",
+			"reviewed": false
+		},
+		{
+			"form": "manchen",
+			"base": "manch, with an ending",
+			"meaning": "some; many a",
+			"reviewed": false
+		},
+		{
+			"form": "männern",
+			"base": "der Mann, plural",
+			"meaning": "men; husbands",
+			"reviewed": false
+		},
+		{
+			"form": "marathontraining",
+			"base": "Marathontraining",
+			"article": "das",
+			"meaning": "marathon training",
+			"reviewed": false
+		},
+		{
+			"form": "materialien",
+			"base": "das Material, plural",
+			"meaning": "materials",
+			"reviewed": false
+		},
+		{
+			"form": "medikamenten",
+			"base": "das Medikament, plural",
+			"meaning": "medicines, drugs, medication",
+			"reviewed": false
+		},
+		{
+			"form": "mehreren",
+			"base": "mehrere, with an ending",
+			"meaning": "several",
+			"reviewed": false
+		},
+		{
+			"form": "mehrmals",
+			"meaning": "several times, repeatedly",
+			"reviewed": false
+		},
+		{
+			"form": "meines",
+			"base": "mein, with an ending",
+			"meaning": "my, of my; mine",
+			"reviewed": false
+		},
+		{
+			"form": "meinte",
+			"base": "meinen, past, er form",
+			"meaning": "said, thought; meant",
+			"reviewed": false
+		},
+		{
+			"form": "meist",
+			"meaning": "mostly, usually; most",
+			"reviewed": false
+		},
+		{
+			"form": "meisten",
+			"base": "viel, superlative",
+			"meaning": "most",
+			"reviewed": false
+		},
+		{
+			"form": "merkte",
+			"base": "merken, past, er form",
+			"meaning": "noticed, realised",
+			"reviewed": false
+		},
+		{
+			"form": "messwerten",
+			"base": "der Messwert, plural",
+			"meaning": "measurements, readings",
+			"reviewed": false
+		},
+		{
+			"form": "meter",
+			"base": "der Meter; also plural",
+			"meaning": "metre; metres",
+			"reviewed": false
+		},
+		{
+			"form": "methan",
+			"base": "Methan",
+			"article": "das",
+			"meaning": "methane",
+			"reviewed": false
+		},
+		{
+			"form": "mieterhöhung",
+			"base": "Mieterhöhung",
+			"article": "die",
+			"meaning": "rent increase",
+			"reviewed": false
+		},
+		{
+			"form": "ministerin",
+			"base": "Ministerin",
+			"article": "die",
+			"meaning": "minister",
+			"reviewed": false
+		},
+		{
+			"form": "misserfolg",
+			"base": "Misserfolg",
+			"article": "der",
+			"meaning": "failure, lack of success",
+			"reviewed": false
+		},
+		{
+			"form": "misst",
+			"base": "messen, er form",
+			"meaning": "measures",
+			"reviewed": false
+		},
+		{
+			"form": "mitarbeiter",
+			"base": "der Mitarbeiter; also plural",
+			"meaning": "employee, staff member, colleague; employees, staff",
+			"reviewed": false
+		},
+		{
+			"form": "miteinander",
+			"meaning": "with each other, with one another; together",
+			"reviewed": false
+		},
+		{
+			"form": "mitgefahren",
+			"base": "mitfahren, past participle",
+			"meaning": "gone along, come along; travelled with someone",
+			"reviewed": false
+		},
+		{
+			"form": "mitlesen",
+			"meaning": "to read along, read too; to read other people's messages",
+			"reviewed": false
+		},
+		{
+			"form": "mittel",
+			"base": "das Mittel; also plural",
+			"meaning": "means; remedy, medicine; substance, agent; funds, resources",
+			"reviewed": false
+		},
+		{
+			"form": "mitteleuropa",
+			"meaning": "Central Europe",
+			"reviewed": false
+		},
+		{
+			"form": "moderner",
+			"base": "modern, with an ending",
+			"meaning": "modern; more modern",
+			"reviewed": false
+		},
+		{
+			"form": "mögliche",
+			"base": "möglich, with an ending",
+			"meaning": "possible",
+			"reviewed": false
+		},
+		{
+			"form": "monatelang",
+			"meaning": "for months; lasting months",
+			"reviewed": false
+		},
+		{
+			"form": "monaten",
+			"base": "der Monat, plural",
+			"meaning": "months",
+			"reviewed": false
+		},
+		{
+			"form": "moor",
+			"base": "Moor",
+			"article": "das",
+			"meaning": "bog, moor, marsh",
+			"reviewed": false
+		},
+		{
+			"form": "motors",
+			"base": "der Motor, of form",
+			"meaning": "of the engine, engine's; of the motor",
+			"reviewed": false
+		},
+		{
+			"form": "müdigkeit",
+			"base": "Müdigkeit",
+			"article": "die",
+			"meaning": "tiredness, fatigue",
+			"reviewed": false
+		},
+		{
+			"form": "münster",
+			"meaning": "Münster, a city in Germany; minster, large church",
+			"reviewed": false
+		},
+		{
+			"form": "musikalisch",
+			"meaning": "musical; musically",
+			"reviewed": false
+		},
+		{
+			"form": "musikfans",
+			"base": "der Musikfan, plural",
+			"meaning": "music fans",
+			"reviewed": false
+		},
+		{
+			"form": "nachdachte",
+			"base": "nachdenken, past, er form",
+			"meaning": "thought, reflected, pondered",
+			"reviewed": false
+		},
+		{
+			"form": "nachhaltigem",
+			"base": "nachhaltig, with an ending",
+			"meaning": "sustainable; lasting",
+			"reviewed": false
+		},
+		{
+			"form": "nachrichtenseiten",
+			"base": "die Nachrichtenseite, plural",
+			"meaning": "news websites, news pages",
+			"reviewed": false
+		},
+		{
+			"form": "nächste",
+			"base": "nah, superlative",
+			"meaning": "next; nearest, closest",
+			"reviewed": false
+		},
+		{
+			"form": "nachweis",
+			"base": "Nachweis",
+			"article": "der",
+			"meaning": "proof, evidence; certificate",
+			"reviewed": false
+		},
+		{
+			"form": "nähe",
+			"base": "die Nähe; also nähen, ich form",
+			"meaning": "closeness, nearness, vicinity; sew",
+			"reviewed": false
+		},
+		{
+			"form": "nahen",
+			"base": "nah, with an ending",
+			"meaning": "near, close",
+			"reviewed": false
+		},
+		{
+			"form": "nahm",
+			"base": "nehmen, past, er form; also part of annehmen",
+			"meaning": "took; accepted",
+			"reviewed": false
+		},
+		{
+			"form": "nahverkehr",
+			"base": "Nahverkehr",
+			"article": "der",
+			"meaning": "local transport",
+			"reviewed": false
+		},
+		{
+			"form": "natürliche",
+			"base": "natürlich, with an ending",
+			"meaning": "natural",
+			"reviewed": false
+		},
+		{
+			"form": "nebenjob",
+			"base": "Nebenjob",
+			"article": "der",
+			"meaning": "side job, part-time job",
+			"reviewed": false
+		},
+		{
+			"form": "netz",
+			"base": "Netz",
+			"article": "das",
+			"meaning": "net; network; internet; grid",
+			"reviewed": false
+		},
+		{
+			"form": "neuer",
+			"base": "neu, with an ending",
+			"meaning": "new; newer",
+			"reviewed": false
+		},
+		{
+			"form": "niedergeschlagen",
+			"base": "niederschlagen, past participle; also as an adjective",
+			"meaning": "put down, crushed; knocked down; dejected, downcast",
+			"reviewed": false
+		},
+		{
+			"form": "niemals",
+			"meaning": "never",
+			"reviewed": false
+		},
+		{
+			"form": "nordafrikas",
+			"base": "Nordafrika, of form",
+			"meaning": "of North Africa, North Africa's",
+			"reviewed": false
+		},
+		{
+			"form": "norddeutschland",
+			"meaning": "Northern Germany",
+			"reviewed": false
+		},
+		{
+			"form": "normal",
+			"meaning": "normal, usual; normally",
+			"reviewed": false
+		},
+		{
+			"form": "nötig",
+			"meaning": "necessary, needed",
+			"reviewed": false
+		},
+		{
+			"form": "obgleich",
+			"meaning": "although, even though",
+			"reviewed": false
+		},
+		{
+			"form": "offene",
+			"base": "offen, with an ending",
+			"meaning": "open; frank",
+			"reviewed": false
+		},
+		{
+			"form": "öffentlichen",
+			"base": "öffentlich, with an ending",
+			"meaning": "public",
+			"reviewed": false
+		},
+		{
+			"form": "offiziell",
+			"meaning": "official; officially",
+			"reviewed": false
+		},
+		{
+			"form": "online",
+			"meaning": "online",
+			"reviewed": false
+		},
+		{
+			"form": "online-shops",
+			"base": "der Online-Shop, of form; also plural",
+			"meaning": "of the online shop; online shops",
+			"reviewed": false
+		},
+		{
+			"form": "ordnung",
+			"base": "Ordnung",
+			"article": "die",
+			"meaning": "order; system; tidiness",
+			"reviewed": false
+		},
+		{
+			"form": "orientieren",
+			"meaning": "to find one's way, get one's bearings; to orient, guide",
+			"reviewed": false
+		},
+		{
+			"form": "örtlicher",
+			"base": "örtlich, with an ending",
+			"meaning": "local",
+			"reviewed": false
+		},
+		{
+			"form": "ostsee",
+			"meaning": "the Baltic Sea",
+			"reviewed": false
+		},
+		{
+			"form": "peinliche",
+			"base": "peinlich, with an ending",
+			"meaning": "embarrassing, awkward",
+			"reviewed": false
+		},
+		{
+			"form": "pflege",
+			"base": "die Pflege; also pflegen, ich form",
+			"meaning": "care, nursing; maintenance; look after, care for",
+			"reviewed": false
+		},
+		{
+			"form": "pflegekräfte",
+			"base": "die Pflegekraft, plural",
+			"meaning": "nurses, carers, care staff",
+			"reviewed": false
+		},
+		{
+			"form": "pilze",
+			"base": "der Pilz, plural",
+			"meaning": "mushrooms; fungi",
+			"reviewed": false
+		},
+		{
+			"form": "pläne",
+			"base": "der Plan, plural",
+			"meaning": "plans",
+			"reviewed": false
+		},
+		{
+			"form": "planung",
+			"base": "Planung",
+			"article": "die",
+			"meaning": "planning, plan",
+			"reviewed": false
+		},
+		{
+			"form": "plötzliche",
+			"base": "plötzlich, with an ending",
+			"meaning": "sudden",
+			"reviewed": false
+		},
+		{
+			"form": "politiker",
+			"base": "der Politiker; also plural",
+			"meaning": "politician; politicians",
+			"reviewed": false
+		},
+		{
+			"form": "politisch",
+			"meaning": "political; politically",
+			"reviewed": false
+		},
+		{
+			"form": "politische",
+			"base": "politisch, with an ending",
+			"meaning": "political",
+			"reviewed": false
+		},
+		{
+			"form": "positive",
+			"base": "positiv, with an ending",
+			"meaning": "positive",
+			"reviewed": false
+		},
+		{
+			"form": "positiven",
+			"base": "positiv, with an ending",
+			"meaning": "positive",
+			"reviewed": false
+		},
+		{
+			"form": "prägte",
+			"base": "prägen, past, er form",
+			"meaning": "shaped, influenced, left its mark on; coined",
+			"reviewed": false
+		},
+		{
+			"form": "präsentierte",
+			"base": "präsentieren, past, er form",
+			"meaning": "presented",
+			"reviewed": false
+		},
+		{
+			"form": "premiere",
+			"base": "Premiere",
+			"article": "die",
+			"meaning": "premiere, first night",
+			"reviewed": false
+		},
+		{
+			"form": "pressekonferenz",
+			"base": "Pressekonferenz",
+			"article": "die",
+			"meaning": "press conference",
+			"reviewed": false
+		},
+		{
+			"form": "probezeit",
+			"base": "Probezeit",
+			"article": "die",
+			"meaning": "probation period, trial period",
+			"reviewed": false
+		},
+		{
+			"form": "problemen",
+			"base": "das Problem, plural",
+			"meaning": "problems",
+			"reviewed": false
+		},
+		{
+			"form": "probt",
+			"base": "proben, er and ihr form",
+			"meaning": "rehearses; rehearse",
+			"reviewed": false
+		},
+		{
+			"form": "programme",
+			"base": "das Programm, plural",
+			"meaning": "programs; programmes; channels",
+			"reviewed": false
+		},
+		{
+			"form": "projekt",
+			"base": "Projekt",
+			"article": "das",
+			"meaning": "project",
+			"reviewed": false
+		},
+		{
+			"form": "provokation",
+			"base": "Provokation",
+			"article": "die",
+			"meaning": "provocation",
+			"reviewed": false
+		},
+		{
+			"form": "qualifizierter",
+			"base": "qualifiziert, with an ending",
+			"meaning": "qualified, skilled; more qualified",
+			"reviewed": false
+		},
+		{
+			"form": "qualitative",
+			"base": "qualitativ, with an ending",
+			"meaning": "qualitative",
+			"reviewed": false
+		},
+		{
+			"form": "quartal",
+			"base": "Quartal",
+			"article": "das",
+			"meaning": "quarter of a year",
+			"reviewed": false
+		},
+		{
+			"form": "radfahrer",
+			"base": "der Radfahrer; also plural",
+			"meaning": "cyclist; cyclists",
+			"reviewed": false
+		},
+		{
+			"form": "radverkehr",
+			"base": "Radverkehr",
+			"article": "der",
+			"meaning": "bicycle traffic, cycling",
+			"reviewed": false
+		},
+		{
+			"form": "radwege",
+			"base": "der Radweg, plural",
+			"meaning": "cycle paths, bike lanes",
+			"reviewed": false
+		},
+		{
+			"form": "rät",
+			"base": "raten, er form",
+			"meaning": "advises; guesses",
+			"reviewed": false
+		},
+		{
+			"form": "raum",
+			"base": "Raum",
+			"article": "der",
+			"meaning": "room; space; area",
+			"reviewed": false
+		},
+		{
+			"form": "reagierte",
+			"base": "reagieren, past, er form",
+			"meaning": "reacted, responded",
+			"reviewed": false
+		},
+		{
+			"form": "reaktionen",
+			"base": "die Reaktion, plural",
+			"meaning": "reactions, responses",
+			"reviewed": false
+		},
+		{
+			"form": "rechtliche",
+			"base": "rechtlich, with an ending",
+			"meaning": "legal",
+			"reviewed": false
+		},
+		{
+			"form": "rechtzeitig",
+			"meaning": "in time, on time; timely",
+			"reviewed": false
+		},
+		{
+			"form": "redaktion",
+			"base": "Redaktion",
+			"article": "die",
+			"meaning": "editorial team, editorial office; editing",
+			"reviewed": false
+		},
+		{
+			"form": "rede",
+			"base": "die Rede; also reden, ich form",
+			"meaning": "speech, talk; talk, speak",
+			"reviewed": false
+		},
+		{
+			"form": "reden",
+			"base": "reden; also die Rede, plural",
+			"meaning": "to talk, speak; talk, speak; speeches",
+			"reviewed": false
+		},
+		{
+			"form": "redet",
+			"base": "reden, er and ihr form",
+			"meaning": "talks, speaks; talk, speak",
+			"reviewed": false
+		},
+		{
+			"form": "reform",
+			"base": "Reform",
+			"article": "die",
+			"meaning": "reform",
+			"reviewed": false
+		},
+		{
+			"form": "regel",
+			"base": "Regel",
+			"article": "die",
+			"meaning": "rule; period",
+			"reviewed": false
+		},
+		{
+			"form": "regelmäßige",
+			"base": "regelmäßig, with an ending",
+			"meaning": "regular",
+			"reviewed": false
+		},
+		{
+			"form": "regeln",
+			"base": "die Regel, plural; also regeln",
+			"meaning": "rules; to regulate, settle, arrange",
+			"reviewed": false
+		},
+		{
+			"form": "regenwald",
+			"base": "Regenwald",
+			"article": "der",
+			"meaning": "rainforest",
+			"reviewed": false
+		},
+		{
+			"form": "regionen",
+			"base": "die Region, plural",
+			"meaning": "regions, areas",
+			"reviewed": false
+		},
+		{
+			"form": "reichen",
+			"base": "reich, with an ending; also reichen",
+			"meaning": "rich, wealthy; to be enough, hand, reach",
+			"reviewed": false
+		},
+		{
+			"form": "reichten",
+			"base": "reichen, past, they form; also part of einreichen",
+			"meaning": "filed, submitted; were enough; handed, reached",
+			"reviewed": false
+		},
+		{
+			"form": "reist",
+			"base": "reisen, er and du form",
+			"meaning": "travels; travel",
+			"reviewed": false
+		},
+		{
+			"form": "renoviert",
+			"base": "renovieren, past participle; also er form",
+			"meaning": "renovated, redecorated; renovates",
+			"reviewed": false
+		},
+		{
+			"form": "reparieren",
+			"meaning": "to repair, fix",
+			"reviewed": false
+		},
+		{
+			"form": "reporter",
+			"base": "Reporter",
+			"article": "der",
+			"meaning": "reporter",
+			"reviewed": false
+		},
+		{
+			"form": "richtigen",
+			"base": "richtig, with an ending",
+			"meaning": "right, correct; real, proper",
+			"reviewed": false
+		},
+		{
+			"form": "richtung",
+			"base": "Richtung",
+			"article": "die",
+			"meaning": "direction; towards",
+			"reviewed": false
+		},
+		{
+			"form": "riesige",
+			"base": "riesig, with an ending",
+			"meaning": "huge, enormous, vast",
+			"reviewed": false
+		},
+		{
+			"form": "roggen",
+			"base": "Roggen",
+			"article": "der",
+			"meaning": "rye",
+			"reviewed": false
+		},
+		{
+			"form": "romans",
+			"base": "der Roman, of form",
+			"meaning": "of the novel, novel's",
+			"reviewed": false
+		},
+		{
+			"form": "römische",
+			"base": "römisch, with an ending",
+			"meaning": "Roman",
+			"reviewed": false
+		},
+		{
+			"form": "rostigem",
+			"base": "rostig, with an ending",
+			"meaning": "rusty",
+			"reviewed": false
+		},
+		{
+			"form": "rüben",
+			"base": "die Rübe, plural",
+			"meaning": "beets, turnips",
+			"reviewed": false
+		},
+		{
+			"form": "ruhige",
+			"base": "ruhig, with an ending",
+			"meaning": "quiet, calm, peaceful",
+			"reviewed": false
+		},
+		{
+			"form": "saal",
+			"base": "Saal",
+			"article": "der",
+			"meaning": "hall, large room",
+			"reviewed": false
+		},
+		{
+			"form": "sagte",
+			"base": "sagen, past, er form",
+			"meaning": "said, told",
+			"reviewed": false
+		},
+		{
+			"form": "sagten",
+			"base": "sagen, past, they form",
+			"meaning": "said, told",
+			"reviewed": false
+		},
+		{
+			"form": "salbe",
+			"base": "Salbe",
+			"article": "die",
+			"meaning": "ointment, cream",
+			"reviewed": false
+		},
+		{
+			"form": "schäden",
+			"base": "der Schaden, plural",
+			"meaning": "damage; harm, losses",
+			"reviewed": false
+		},
+		{
+			"form": "schafft",
+			"base": "schaffen, er and ihr form",
+			"meaning": "manages, succeeds, makes it; creates",
+			"reviewed": false
+		},
+		{
+			"form": "schalter",
+			"base": "Schalter",
+			"article": "der",
+			"meaning": "counter, desk, ticket window; switch",
+			"reviewed": false
+		},
+		{
+			"form": "schiene",
+			"base": "Schiene",
+			"article": "die",
+			"meaning": "rail, track; railway; splint",
+			"reviewed": false
+		},
+		{
+			"form": "schildert",
+			"base": "schildern, er and ihr form",
+			"meaning": "describes, depicts, narrates",
+			"reviewed": false
+		},
+		{
+			"form": "schlafmangel",
+			"base": "Schlafmangel",
+			"article": "der",
+			"meaning": "lack of sleep",
+			"reviewed": false
+		},
+		{
+			"form": "schlafproblemen",
+			"base": "das Schlafproblem, plural",
+			"meaning": "sleep problems",
+			"reviewed": false
+		},
+		{
+			"form": "schlechter",
+			"base": "schlecht, comparative; also with an ending",
+			"meaning": "worse; bad, poor",
+			"reviewed": false
+		},
+		{
+			"form": "schlechtes",
+			"base": "schlecht, with an ending",
+			"meaning": "bad, poor",
+			"reviewed": false
+		},
+		{
+			"form": "schlimme",
+			"base": "schlimm, with an ending",
+			"meaning": "bad, terrible, serious",
+			"reviewed": false
+		},
+		{
+			"form": "schlossen",
+			"base": "schließen, past, they form",
+			"meaning": "closed, shut; formed, concluded",
+			"reviewed": false
+		},
+		{
+			"form": "schlussfolgerte",
+			"base": "schlussfolgern, past, er form",
+			"meaning": "concluded, deduced",
+			"reviewed": false
+		},
+		{
+			"form": "schmücken",
+			"meaning": "to decorate, adorn",
+			"reviewed": false
+		},
+		{
+			"form": "schnees",
+			"base": "der Schnee, of form",
+			"meaning": "of the snow, snow's",
+			"reviewed": false
+		},
+		{
+			"form": "schneit",
+			"base": "schneien, er form",
+			"meaning": "snows, is snowing",
+			"reviewed": false
+		},
+		{
+			"form": "schnelle",
+			"base": "schnell, with an ending",
+			"meaning": "quick, fast, speedy",
+			"reviewed": false
+		},
+		{
+			"form": "schokolade",
+			"base": "Schokolade",
+			"article": "die",
+			"meaning": "chocolate",
+			"reviewed": false
+		},
+		{
+			"form": "schottland",
+			"meaning": "Scotland",
+			"reviewed": false
+		},
+		{
+			"form": "schriftlichen",
+			"base": "schriftlich, with an ending",
+			"meaning": "written, in writing",
+			"reviewed": false
+		},
+		{
+			"form": "schuld",
+			"base": "Schuld",
+			"article": "die",
+			"meaning": "guilt; fault, blame; to blame; debt",
+			"reviewed": false
+		},
+		{
+			"form": "schulerfolg",
+			"base": "Schulerfolg",
+			"article": "der",
+			"meaning": "success at school, academic success",
+			"reviewed": false
+		},
+		{
+			"form": "schülern",
+			"base": "der Schüler, plural",
+			"meaning": "pupils, students",
+			"reviewed": false
+		},
+		{
+			"form": "schulfreund",
+			"base": "Schulfreund",
+			"article": "der",
+			"meaning": "school friend",
+			"reviewed": false
+		},
+		{
+			"form": "schulgebäude",
+			"base": "das Schulgebäude; also plural",
+			"meaning": "school building; school buildings",
+			"reviewed": false
+		},
+		{
+			"form": "schuljahre",
+			"base": "das Schuljahr, plural",
+			"meaning": "school years",
+			"reviewed": false
+		},
+		{
+			"form": "schulklasse",
+			"base": "Schulklasse",
+			"article": "die",
+			"meaning": "school class",
+			"reviewed": false
+		},
+		{
+			"form": "schulsystem",
+			"base": "Schulsystem",
+			"article": "das",
+			"meaning": "school system",
+			"reviewed": false
+		},
+		{
+			"form": "schutz",
+			"base": "Schutz",
+			"article": "der",
+			"meaning": "protection; shelter",
+			"reviewed": false
+		},
+		{
+			"form": "schweigend",
+			"meaning": "silent; silently, in silence",
+			"reviewed": false
+		},
+		{
+			"form": "schweißen",
+			"base": "schweißen; also part of zusammenschweißen",
+			"meaning": "to weld; weld",
+			"reviewed": false
+		},
+		{
+			"form": "schwere",
+			"base": "schwer, with an ending",
+			"meaning": "serious, severe; heavy; difficult, hard",
+			"reviewed": false
+		},
+		{
+			"form": "schweren",
+			"base": "schwer, with an ending",
+			"meaning": "serious, severe; heavy; difficult, hard",
+			"reviewed": false
+		},
+		{
+			"form": "schwierige",
+			"base": "schwierig, with an ending",
+			"meaning": "difficult",
+			"reviewed": false
+		},
+		{
+			"form": "schwimmerin",
+			"base": "Schwimmerin",
+			"article": "die",
+			"meaning": "swimmer",
+			"reviewed": false
+		},
+		{
+			"form": "sehnte",
+			"base": "sehnen, past, er form",
+			"meaning": "longed, yearned",
+			"reviewed": false
+		},
+		{
+			"form": "seien",
+			"base": "sein, reported speech, they form",
+			"meaning": "are, were; be",
+			"reviewed": false
+		},
+		{
+			"form": "seiten",
+			"base": "die Seite, plural",
+			"meaning": "sides; pages",
+			"reviewed": false
+		},
+		{
+			"form": "selbstkritik",
+			"base": "Selbstkritik",
+			"article": "die",
+			"meaning": "self-criticism",
+			"reviewed": false
+		},
+		{
+			"form": "selten",
+			"meaning": "rarely, seldom; rare",
+			"reviewed": false
+		},
+		{
+			"form": "senders",
+			"base": "der Sender, of form",
+			"meaning": "of the station, station's, of the channel; of the sender",
+			"reviewed": false
+		},
+		{
+			"form": "setzt",
+			"base": "setzen, er and ihr form; also part of voraussetzen",
+			"meaning": "puts, places, sets; relies, counts; assumes, requires",
+			"reviewed": false
+		},
+		{
+			"form": "sicht",
+			"base": "Sicht",
+			"article": "die",
+			"meaning": "view, point of view; sight, visibility",
+			"reviewed": false
+		},
+		{
+			"form": "sichtbar",
+			"meaning": "visible; visibly",
+			"reviewed": false
+		},
+		{
+			"form": "siebzigern",
+			"base": "die Siebziger, plural",
+			"meaning": "seventies",
+			"reviewed": false
+		},
+		{
+			"form": "siedlung",
+			"base": "Siedlung",
+			"article": "die",
+			"meaning": "housing estate; settlement",
+			"reviewed": false
+		},
+		{
+			"form": "sinken",
+			"meaning": "to fall, drop, decrease; to sink",
+			"reviewed": false
+		},
+		{
+			"form": "sitzung",
+			"base": "Sitzung",
+			"article": "die",
+			"meaning": "meeting, session, sitting",
+			"reviewed": false
+		},
+		{
+			"form": "skandal",
+			"base": "Skandal",
+			"article": "der",
+			"meaning": "scandal",
+			"reviewed": false
+		},
+		{
+			"form": "skandinavischen",
+			"base": "skandinavisch, with an ending",
+			"meaning": "Scandinavian",
+			"reviewed": false
+		},
+		{
+			"form": "sollten",
+			"base": "sollen, past and would form, wir and they",
+			"meaning": "should, ought to; were supposed to",
+			"reviewed": false
+		},
+		{
+			"form": "sommertagen",
+			"base": "der Sommertag, plural",
+			"meaning": "summer days",
+			"reviewed": false
+		},
+		{
+			"form": "sorgt",
+			"base": "sorgen, er and ihr form",
+			"meaning": "worries; takes care, sees to it; causes, provides",
+			"reviewed": false
+		},
+		{
+			"form": "sortieren",
+			"meaning": "to sort, arrange",
+			"reviewed": false
 		}
 	]
 }
