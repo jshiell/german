@@ -11,12 +11,7 @@ export function unresolvedPaths(paths: string[], files: string[]): string[] {
 }
 
 /** Names the agent docs may use that no source file holds, each with the reason. */
-export const UNCHECKED_NAMES: string[] = [
-	// A Playwright option the e2e specs deliberately do not use (the doc says so).
-	'isMobile',
-	// The CSS colour function `getComputedStyle` returns, not code of ours.
-	'rgb'
-];
+export const UNCHECKED_NAMES: string[] = [];
 
 export type DocName = { kind: 'identifier' | 'testid' | 'class' | 'attribute'; name: string };
 

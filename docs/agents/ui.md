@@ -2,27 +2,25 @@
 
 ## Dashboard
 
-- The home page (`src/routes/+page.svelte`) shows the streak, progress and what to study. The pure logic is in `src/lib/stats/`: `streak.ts`, `progress.ts`, `due.ts`. The page reads the store only in `onMount` and renders the dashboard (`data-testid="dashboard"`) only once loaded.
-- The streak is global (all levels): consecutive local days with at least one `ReviewLogEntry`, counted back from today, or from yesterday if today has none yet. Days are stepped with `dayKey(startOfNextDay(...))`, not `nextDayKey`, so a zone that skips a date (`Pacific/Apia`) does not break it. Entries on a later local day than today are ignored. The gender drill writes no log, so it does not extend the streak.
-- Days follow the device's current time zone, so travel can merge or split days. This is documented, not handled.
-- Progress is for the stored level only. Cards total is two per word, points total is the level's points, and started means a readable schedule with `state !== 0` (suspended cards still count).
-- Study counts equal the queue lengths (due plus the new items still allowed today). The flashcards count spans all the level's decks, but the "Study N cards" link goes to the first deck with a non-empty queue and carries that deck's own count. The grammar link goes to `/grammar/practice`.
-- The home page adds no `<li>` (`home.spec.ts` asserts the level list). The list marks the stored level with `aria-current="true"` on its `<li>` (none when no level is stored; `storedLevel` is set in `onMount`) and adds no text. The link names "Study N cards" / "Practise N points" must not contain "Flashcards", "Grammar" or "Settings", which that spec finds by substring. The streak and the two progress lines sit in one `progress` panel with the links outside it (the study and practise links, or their "Nothing to ..." status). With no level the panel holds the streak alone, followed by a status sentence (not a second Settings link). When `countSkippedRecords()` plus `unreadableScheduleCount(records)` is above 0, the last child of the dashboard is a `<p class="status">` saying how many saved items could not be read and were treated as new (with or without a level; no `<li>`, no link).
+- The home page adds no `<li>`: `home.spec.ts` asserts the level list. Its study and practise link names must not contain "Flashcards", "Grammar" or "Settings", which that spec finds by substring.
+- The streak and progress lines share one panel and the links sit outside it. With no level stored, a status sentence follows the panel, not a second Settings link.
+- The gender drill writes no log, so it does not extend the streak.
+- Days follow the device's current time zone, so travel can merge or split days. This is a documented limit, not a bug to fix.
 
 ## Styling
 
-- One global stylesheet, `src/app.css`, imported in `src/routes/+layout.svelte`. No framework, no web fonts or images. Colours, spacing and radius are CSS custom properties on `:root`; the `prefers-color-scheme: dark` block overrides the colour tokens, including `--error` (hex values, so `getComputedStyle` returns `rgb()`). There is no toggle and no stored preference.
-- Mobile-first with one `min-width: 40rem` query. `main` is a centred column, `max-width: 40rem`, border-box. Never put `overflow-x: hidden` on `html`, `body` or `main`: it would hide the overflow `layout.spec.ts` looks for. The background is on `body`.
-- Buttons, inputs, checkbox and radio labels and block-style links are at least 44px high; inputs and buttons use `font: inherit` (16px, so iOS does not zoom). The prompts (card front, gap sentence, gender lemma) are at least 24px. `:focus-visible` is a 2px solid outline with an offset.
-- Hooks are a few classes: `.actions` (a `<p>` whose link becomes a tile), `.tiles` (a list of tile links), `.levels` (the home level list, plain inline), `.prompt`, `.answer`, `.muted`, `.grades` (a wrapping group of buttons), `.feedback` (the answer feedback paragraph, with an accent edge, `overflow-wrap: anywhere`), `.typed` (the echoed answer, `white-space: pre-wrap`), `.miss` (a wrong character: `--error` colour and a wavy underline, so it is not colour alone), `.summary` and `.progress` (panels: the finished session, and the home progress lines), `.status` (a muted note with a left edge, for "Nothing to study", "Level saved", empty lists and the like; a class, not the `role="status"` live region, which is separate) and `.explanation` (the grammar explanation block, a panel with generous line height) and `.secondary` (an outlined button, used for Suspend and Unsuspend). A `<ul>` whose markers are removed gets `role="list"`, because WebKit drops list semantics from `list-style: none`. Styling adds no `<li>`, heading or link text, and keeps DOM order, except on home, inside the dashboard: the progress panel comes before the Study and Practise links or their statuses (after the h1 and the level list, before the Flashcards, Grammar and Settings links). Neither `home.spec.ts` nor `keyboard.spec.ts` presses Tab on home; both find links by name or `following::`. The stored level in the home list is styled by the attribute rule `.levels [aria-current='true']` (`--text`, bold, underlined, so not colour alone), not a class.
-- `e2e/layout.spec.ts` asserts the column at 1280px, no sideways scroll at 375, 768 and 1280px, tap-target heights at 375px, input and prompt text size, the outline, containment at 320px, and the dark and light backgrounds. `e2e/pages.ts` is the shared page table for the layout and a11y specs.
-- Narrow widths run in desktop Chromium, so they check layout width only: no `isMobile`, no touch, no real device. Behaviour on phones and tablets is unverified.
+- One global stylesheet, `src/app.css`: no framework, web fonts or images, and no theme toggle.
+- Never put `overflow-x: hidden` on `html`, `body` or `main`: it would hide the overflow `layout.spec.ts` looks for.
+- Controls are at least 44px high and prompts at least 24px. Inputs keep 16px text so iOS does not zoom.
+- A `<ul>` whose markers are removed gets `role="list"`, because WebKit drops list semantics from `list-style: none`.
+- The `.status` class is a muted note, not the `role="status"` live region.
+- Styling adds no `<li>`, heading or link text, and keeps DOM order.
+- Narrow widths run in desktop Chromium, so they check layout width only. Behaviour on phones and tablets is unverified.
 
 ## Accessibility and hosting
 
-- `e2e/a11y.spec.ts` pins each title and scans each page with axe (`@axe-core/playwright`, no rules disabled), plus the interactive states, in the light and the dark scheme.
-- Focus: controls swap in place, so the focused one is removed. `focusOnMount` (`src/lib/focus.ts`) is a Svelte action that focuses the control that replaces it. Study: Reveal (the typed input instead in typed mode), then Good after Reveal, Next after typed feedback. Grammar: the typed input, then Next. Gender drill: Next. Settings: nothing, so its "Back to home" link is the first Tab stop. Choice gaps and the gender articles are not auto-focused. Reveal, Good, the typed inputs and the option and article groups carry `aria-describedby` to the content they skip (card front, card back, gap sentence, gender lemma). The Next buttons do not: the status region already announces their feedback.
-- Feedback sits in an always-present `<div role="status">` outside the `{#if}`, so the change is announced. The DOM is pinned; that screen readers announce it is unverified.
-- `trailingSlash = 'never'` is set in `src/routes/+layout.ts` and pinned by `deep-link.spec.ts`.
-- Hosting, caching and the PWA decision (none in v1) are in `docs/deploy.md`.
-- `src/routes/settings/+page.svelte` has its own "Back to home" link (`<p class="actions">`), first in the page before the h1 and its first Tab stop (nothing there auto-focuses). It is in the page, not a layout, because Settings is one route; `keyboard.spec.ts` pins the first position and the Tab stop.
+- axe runs on every page and interactive state with no rules disabled.
+- Controls swap in place, so the next one takes focus with `focusOnMount`. A focused control that skips content carries `aria-describedby` pointing at it; the Next buttons do not, because the status region announces the feedback.
+- Settings, choice gaps and the gender articles auto-focus nothing.
+- Feedback sits in an always-present `<div role="status">` outside the `{#if}`, so the change is announced. That screen readers announce it is unverified.
+- Hosting, caching and the PWA decision are in `docs/deploy.md`.

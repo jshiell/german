@@ -107,6 +107,10 @@ None: no app output changes. `src/readme.test.ts` pins that README links exist a
 | `study.md` | Back-to-home layouts, progress line, details markup, typed mode, gender drill | the two `+layout.svelte` files, the study page, `typed.ts` |
 | `study.md` | Route lists, shared-module list, `SessionDone` links | the route tree and imports; e2e rule in `AGENTS.md` |
 | `study.md` | Point scheduling, choice rotation, marking, explanation test id, gender note, `queueFor` | `options.ts`, `gap.ts`, `gender-note.ts`, `GrammarPractice.svelte` |
+| `ui.md` | Dashboard logic, streak stepping, progress and count definitions, unreadable note, level marker | comments in `streak.ts`, `progress.ts`, `due.ts`; `+page.svelte` |
+| `ui.md` | Colour tokens, column, breakpoint, hook class list, `:focus-visible` | `src/app.css` |
+| `ui.md` | What the layout and a11y specs assert, `isMobile` mention, `pages.ts` | test names in `layout.spec.ts`, `a11y.spec.ts`; `AGENTS.md` rule |
+| `ui.md` | Focus order per screen, `trailingSlash`, Settings link placement | `keyboard.spec.ts`, `deep-link.spec.ts`, `+layout.ts`, `focus.ts` |
 
 ## Sizes
 
