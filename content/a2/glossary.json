@@ -92,6 +92,7 @@
 		},
 		{
 			"form": "aufs",
+			"base": "auf + das",
 			"meaning": "onto the, on the",
 			"reviewed": false
 		},
@@ -229,7 +230,7 @@
 		},
 		{
 			"form": "bringe",
-			"base": "bringen, ich form",
+			"base": "bringen, ich form; also mitbringen, separated part",
 			"meaning": "bring, take",
 			"reviewed": false
 		},
@@ -308,8 +309,8 @@
 		},
 		{
 			"form": "einem",
-			"base": "ein, object form",
-			"meaning": "a, an; one",
+			"base": "ein, object form; also man, to whom form",
+			"meaning": "a, an; one; you, one (people in general)",
 			"reviewed": false
 		},
 		{
@@ -432,7 +433,8 @@
 		},
 		{
 			"form": "füllen",
-			"meaning": "to fill; fill, fill in",
+			"base": "füllen; also ausfüllen, separated part",
+			"meaning": "to fill; to fill in",
 			"reviewed": false
 		},
 		{
@@ -857,7 +859,7 @@
 		},
 		{
 			"form": "lade",
-			"base": "laden, ich form",
+			"base": "laden, ich form; also einladen and herunterladen, separated part",
 			"meaning": "load; invite; download",
 			"reviewed": false
 		},
@@ -1240,7 +1242,7 @@
 		},
 		{
 			"form": "stellt",
-			"base": "stellen, er and ihr form",
+			"base": "stellen, er and ihr form; also herstellen and ausstellen, separated part",
 			"meaning": "puts, places; produces; exhibits",
 			"reviewed": false
 		},
@@ -1846,8 +1848,8 @@
 		},
 		{
 			"form": "vor",
-			"base": "+ acc. or dat.; also part of verbs such as vorschlagen",
-			"meaning": "in front of; before; ago; of, from; with (anger, joy)",
+			"base": "+ acc. or dat.; also part of verbs such as vorschlagen and vorhaben",
+			"meaning": "in front of; before; ago; of, from; with (anger, joy); above (all)",
 			"reviewed": false
 		}
 	]

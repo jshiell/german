@@ -257,7 +257,7 @@
 		{
 			"form": "war",
 			"base": "sein, past, ich and er form",
-			"meaning": "was",
+			"meaning": "was; had",
 			"reviewed": false
 		},
 		{
@@ -352,8 +352,8 @@
 		},
 		{
 			"form": "gibt",
-			"base": "geben, er form",
-			"meaning": "gives; there is, there are",
+			"base": "geben, er form; also ausgeben and nachgeben, separated part",
+			"meaning": "gives; there is, there are; spends (money); gives in",
 			"reviewed": false
 		},
 		{
@@ -363,8 +363,8 @@
 		},
 		{
 			"form": "geht",
-			"base": "gehen, er and ihr form",
-			"meaning": "goes, walks; go, walk; is, are",
+			"base": "gehen, er and ihr form; also eingehen, separated part",
+			"meaning": "goes, walks; go, walk; is, are; takes (a risk)",
 			"reviewed": false
 		},
 		{
@@ -531,14 +531,14 @@
 		},
 		{
 			"form": "läuft",
-			"base": "laufen, er form",
-			"meaning": "runs; walks",
+			"base": "laufen, er form; also ablaufen, separated part",
+			"meaning": "runs; walks; is on, is showing; expires",
 			"reviewed": false
 		},
 		{
 			"form": "liegt",
-			"base": "liegen, er and ihr form",
-			"meaning": "lies, is located; lie",
+			"base": "liegen, er and ihr form; also vorliegen, separated part",
+			"meaning": "lies, is located; lie; is, stands (at a level); is available",
 			"reviewed": false
 		},
 		{
@@ -561,8 +561,8 @@
 		},
 		{
 			"form": "arbeite",
-			"base": "arbeiten, ich form",
-			"meaning": "work",
+			"base": "arbeiten, ich form; also reported speech, er form",
+			"meaning": "work; works",
 			"reviewed": false
 		},
 		{
@@ -622,13 +622,13 @@
 		{
 			"form": "fahre",
 			"base": "fahren, ich form",
-			"meaning": "drive, travel, go",
+			"meaning": "go, travel; drive; ride",
 			"reviewed": false
 		},
 		{
 			"form": "fährst",
-			"base": "fahren, du form",
-			"meaning": "drive, travel, go; depart",
+			"base": "fahren, du form; also abfahren, separated part",
+			"meaning": "drive, travel, go; depart, leave",
 			"reviewed": false
 		},
 		{
@@ -675,7 +675,7 @@
 		},
 		{
 			"form": "macht",
-			"base": "machen, er and ihr form; also die Macht",
+			"base": "machen, er and ihr form; also ausmachen, separated part, and die Macht",
 			"meaning": "does, makes; do, make; matters, bothers; power",
 			"reviewed": false
 		},
@@ -777,8 +777,8 @@
 		},
 		{
 			"form": "nimmt",
-			"base": "nehmen, er form",
-			"meaning": "takes; has (when ordering)",
+			"base": "nehmen, er form; also part of abnehmen, zunehmen and wahrnehmen",
+			"meaning": "takes; has (food or drink); decreases; increases; notices",
 			"reviewed": false
 		},
 		{
@@ -801,14 +801,14 @@
 		},
 		{
 			"form": "kauft",
-			"base": "kaufen, er and ihr form",
+			"base": "kaufen, er and ihr form; also einkaufen, separated part",
 			"meaning": "buys; buy; does the shopping",
 			"reviewed": false
 		},
 		{
 			"form": "rufe",
-			"base": "rufen, ich form; also der Ruf, plural",
-			"meaning": "call, shout; calls, shouts",
+			"base": "rufen, ich form; also anrufen, separated part; also der Ruf, plural",
+			"meaning": "call, shout; phone; calls, shouts",
 			"reviewed": false
 		},
 		{
@@ -889,7 +889,8 @@
 		},
 		{
 			"form": "fern",
-			"meaning": "far; watch television",
+			"base": "fern; also fernsehen, separated part",
+			"meaning": "far, far away; watch television",
 			"reviewed": false
 		},
 		{
@@ -943,7 +944,7 @@
 		},
 		{
 			"form": "stark",
-			"meaning": "strong; heavy (rain, traffic); severe",
+			"meaning": "strong; heavy, heavily (rain, traffic); severe; greatly, sharply, a lot",
 			"reviewed": false
 		},
 		{
@@ -1241,13 +1242,14 @@
 		},
 		{
 			"form": "zu",
-			"meaning": "to; too; closed, shut; at (home)",
+			"base": "zu, + dative; also part of verbs such as zuhören",
+			"meaning": "to; too; closed, shut; at (home, a time); on (foot, a visit)",
 			"reviewed": false
 		},
 		{
 			"form": "auf",
 			"base": "auf; also part of verbs such as aufstehen",
-			"meaning": "on, on top of; onto; at (a party, a market); for; to; up; open",
+			"meaning": "on, on top of; onto; at (a party, a market); in (a photo, the country); for; to; of; up; open",
 			"reviewed": false
 		},
 		{
@@ -1263,7 +1265,7 @@
 		},
 		{
 			"form": "noch",
-			"meaning": "still, yet; another, more",
+			"meaning": "still, yet; another, more; nor",
 			"reviewed": false
 		}
 	]

@@ -78,3 +78,4 @@ None. More German words become buttons; no visible text outside the definition l
 - Cycle 3: usage notes the review did not flag were also removed from `gibt`, `geht`, `kauft` and `fern`, and a second pass over the changed forms added senses to `auf`, `an`, `sein` and `tut`.
 - Cycle 3: with every A1 and A2 entry marked reviewed, the content chunk is 524 kB minified and 141 kB gzip (plan 48: 480 and 131). Projected with B1 and B2: about 640 kB and 170 kB.
 - Cycle 3: until the entries are reviewed, production shows the word-list senses the review found wrong. The only leak left in the reviewed-only build is English "will" against the German answer `will`, which is harmless.
+- Cycle 7: three B1 findings were not applied (`denn`, `falls`, `nachdem`): they only removed "(verb last)"-style notes from reviewed word-list glosses, which give no answer away. A second pass added "on" to `zu`.

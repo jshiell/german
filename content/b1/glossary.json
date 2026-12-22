@@ -280,7 +280,7 @@
 		},
 		{
 			"form": "bereite",
-			"base": "bereiten, ich form; also bereit, with an ending",
+			"base": "bereiten, ich form; also part of vorbereiten; also bereit, with an ending",
 			"meaning": "prepare; cause; ready",
 			"reviewed": false
 		},
@@ -375,7 +375,7 @@
 		},
 		{
 			"form": "bot",
-			"base": "bieten, past, ich and er form",
+			"base": "bieten, past, ich and er form; also anbieten, separated part",
 			"meaning": "offered; bid",
 			"reviewed": false
 		},
@@ -699,8 +699,8 @@
 		},
 		{
 			"form": "fiel",
-			"base": "fallen, past, ich and er form",
-			"meaning": "fell, dropped; was (hard, easy); was cancelled, failed, turned out (with a separated part)",
+			"base": "fallen, past, ich and er form; also ausfallen, separated part",
+			"meaning": "fell, dropped; was (hard, easy); was cancelled, failed; turned out",
 			"reviewed": false
 		},
 		{
@@ -711,8 +711,8 @@
 		},
 		{
 			"form": "findet",
-			"base": "finden, er and ihr form",
-			"meaning": "finds; thinks; takes place (with a separated part)",
+			"base": "finden, er and ihr form; also part of stattfinden",
+			"meaning": "finds; thinks; takes place",
 			"reviewed": false
 		},
 		{
@@ -747,14 +747,14 @@
 		},
 		{
 			"form": "fuhren",
-			"base": "fahren, past, wir and sie form",
-			"meaning": "went, drove, travelled; set off (with a separated part)",
+			"base": "fahren, past, wir and sie form; also losfahren, separated part",
+			"meaning": "went, drove, travelled; set off",
 			"reviewed": false
 		},
 		{
 			"form": "führt",
-			"base": "führen, er and ihr form",
-			"meaning": "leads, guides; carries; runs; carries out (with a separated part)",
+			"base": "führen, er and ihr form; also part of durchführen",
+			"meaning": "leads, guides; carries; runs; carries out, conducts",
 			"reviewed": false
 		},
 		{
@@ -962,14 +962,14 @@
 		},
 		{
 			"form": "gib",
-			"base": "geben, command form",
-			"meaning": "give; give (up, with a separated part)",
+			"base": "geben, command form; also part of aufgeben",
+			"meaning": "give; give up",
 			"reviewed": false
 		},
 		{
 			"form": "ging",
-			"base": "gehen, past, ich and er form",
-			"meaning": "went, walked; opened, went out (with a separated part)",
+			"base": "gehen, past, ich and er form; also ausgehen and aufgehen, separated part",
+			"meaning": "went, walked; went out; opened",
 			"reviewed": false
 		},
 		{
@@ -1301,7 +1301,7 @@
 		},
 		{
 			"form": "letzter",
-			"base": "letzter, with an ending",
+			"base": "letzte, with an ending",
 			"meaning": "last, final; latest, recent",
 			"reviewed": false
 		},
@@ -1349,8 +1349,8 @@
 		},
 		{
 			"form": "mannes",
-			"base": "der Mann, noun form",
-			"meaning": "man; husband",
+			"base": "der Mann, of form",
+			"meaning": "of the man, man's; husband's",
 			"reviewed": false
 		},
 		{
@@ -1479,7 +1479,8 @@
 		},
 		{
 			"form": "packen",
-			"meaning": "to pack; pack; to grab, to seize; also part of \"unpack\"",
+			"base": "packen; also part of auspacken",
+			"meaning": "to pack; pack; to unpack; to grab, to seize",
 			"reviewed": false
 		},
 		{
@@ -1597,8 +1598,8 @@
 		},
 		{
 			"form": "rief",
-			"base": "rufen, past, er form",
-			"meaning": "called, phoned; shouted; also part of \"provoked, caused\"",
+			"base": "rufen, past, er form; also anrufen and hervorrufen, separated part",
+			"meaning": "called, phoned; shouted; provoked, caused",
 			"reviewed": false
 		},
 		{
@@ -1609,8 +1610,8 @@
 		},
 		{
 			"form": "ruf",
-			"base": "rufen, command form; also der Ruf",
-			"meaning": "call; shout; also part of \"phone, ring up\"; reputation",
+			"base": "rufen, command form; also anrufen, separated part, and der Ruf",
+			"meaning": "call; shout; phone, ring up; reputation",
 			"reviewed": false
 		},
 		{
@@ -1633,8 +1634,8 @@
 		},
 		{
 			"form": "sah",
-			"base": "sehen, past, er form",
-			"meaning": "saw, looked; also part of \"watched television\"",
+			"base": "sehen, past, ich and er form; also fernsehen, separated part",
+			"meaning": "saw, looked; watched (television)",
 			"reviewed": false
 		},
 		{
@@ -1700,7 +1701,7 @@
 		},
 		{
 			"form": "schließt",
-			"base": "schließen, er and ihr form",
+			"base": "schließen, er and ihr form; also abschließen, separated part",
 			"meaning": "closes, shuts; close, shut; locks",
 			"reviewed": false
 		},
@@ -1868,7 +1869,7 @@
 		},
 		{
 			"form": "stimme",
-			"base": "die Stimme; also stimmen, ich form",
+			"base": "die Stimme; also stimmen, ich form; also part of zustimmen",
 			"meaning": "voice; vote; agree",
 			"reviewed": false
 		},
@@ -1898,8 +1899,8 @@
 		},
 		{
 			"form": "teil",
-			"base": "der Teil; also part of verbs such as teilnehmen",
-			"meaning": "part, share, portion; also part of \"take part\"",
+			"base": "der Teil; also part of teilnehmen",
+			"meaning": "part, share, portion",
 			"reviewed": false
 		},
 		{
@@ -1949,13 +1950,14 @@
 		},
 		{
 			"form": "tritt",
-			"base": "treten, er form; also der Tritt",
-			"meaning": "steps, treads, kicks; also part of \"comes into force\" and \"competes\"; kick, step",
+			"base": "treten, er form; also antreten, separated part; also der Tritt",
+			"meaning": "steps, treads, kicks; comes (into force); competes; kick, step",
 			"reviewed": false
 		},
 		{
 			"form": "tun",
-			"meaning": "to do; do; also part of \"hurt, ache\"",
+			"base": "tun; also part of wehtun",
+			"meaning": "to do; do; to hurt, to ache",
 			"reviewed": false
 		},
 		{
@@ -2182,7 +2184,7 @@
 		},
 		{
 			"form": "wärme",
-			"base": "die Wärme; also wärmen, ich form",
+			"base": "die Wärme; also wärmen, ich form, and aufwärmen, separated part",
 			"meaning": "warmth, heat; warm, heat up",
 			"reviewed": false
 		},
@@ -2238,8 +2240,8 @@
 		},
 		{
 			"form": "weniger",
-			"base": "wenig, comparative",
-			"meaning": "less, fewer; minus; of a few",
+			"base": "wenig, comparative; also with an ending",
+			"meaning": "less, fewer; minus; a few",
 			"reviewed": false
 		},
 		{
@@ -2334,7 +2336,7 @@
 		},
 		{
 			"form": "wohnviertel",
-			"base": "Wohnviertel; also plural",
+			"base": "Wohnviertel",
 			"article": "das",
 			"meaning": "residential area, neighbourhood",
 			"reviewed": false
@@ -2352,7 +2354,7 @@
 		},
 		{
 			"form": "worauf",
-			"meaning": "what for, what on, on what; on which; whereupon",
+			"meaning": "for what; on what; on which; whereupon",
 			"reviewed": false
 		},
 		{
@@ -2472,6 +2474,179 @@
 			"form": "zurückkommst",
 			"base": "zurückkommen, du form",
 			"meaning": "come back, return",
+			"reviewed": false
+		},
+		{
+			"form": "autos",
+			"base": "das Auto, plural; also des Autos",
+			"meaning": "cars; car",
+			"reviewed": false
+		},
+		{
+			"form": "bürger",
+			"base": "der Bürger, plural; also singular",
+			"meaning": "citizens; citizen",
+			"reviewed": false
+		},
+		{
+			"form": "gefragt",
+			"base": "fragen, past participle; also as an adjective",
+			"meaning": "asked; in demand",
+			"reviewed": false
+		},
+		{
+			"form": "jungen",
+			"base": "der Junge, plural; also singular, not as the subject; also jung, with an ending",
+			"meaning": "boys; boy; young",
+			"reviewed": false
+		},
+		{
+			"form": "koffer",
+			"base": "der Koffer; also plural",
+			"meaning": "suitcase; suitcases",
+			"reviewed": false
+		},
+		{
+			"form": "sprachen",
+			"base": "die Sprache, plural; also sprechen, past, wir and sie form",
+			"meaning": "languages; spoke, talked",
+			"reviewed": false
+		},
+		{
+			"form": "streiks",
+			"base": "der Streik, plural; also des Streiks",
+			"meaning": "strikes; strike",
+			"reviewed": false
+		},
+		{
+			"form": "was",
+			"meaning": "what; which, that",
+			"reviewed": false
+		},
+		{
+			"form": "antworten",
+			"base": "antworten; also die Antwort, plural",
+			"meaning": "to answer, to reply; answers, replies",
+			"reviewed": false
+		},
+		{
+			"form": "arbeitsplätze",
+			"base": "der Arbeitsplatz, plural",
+			"meaning": "jobs; workplaces",
+			"reviewed": false
+		},
+		{
+			"form": "in",
+			"base": "in, + acc. or dat.",
+			"meaning": "in, at; into, to; with (in love)",
+			"reviewed": false
+		},
+		{
+			"form": "kosten",
+			"base": "kosten; also die Kosten",
+			"meaning": "to cost; costs, expenses",
+			"reviewed": false
+		},
+		{
+			"form": "nehmen",
+			"base": "nehmen; also teilnehmen, separated part",
+			"meaning": "to take; to take part",
+			"reviewed": false
+		},
+		{
+			"form": "schön",
+			"meaning": "beautiful, lovely, nice; nice and (soft, warm)",
+			"reviewed": false
+		},
+		{
+			"form": "statt",
+			"base": "statt, + genitive; also stattfinden, separated part",
+			"meaning": "instead of; take place",
+			"reviewed": false
+		},
+		{
+			"form": "staus",
+			"base": "der Stau, plural; also of form",
+			"meaning": "traffic jams; traffic jam",
+			"reviewed": false
+		},
+		{
+			"form": "verbindungen",
+			"base": "die Verbindung, plural",
+			"meaning": "connections (online, by train or bus); links",
+			"reviewed": false
+		},
+		{
+			"form": "wer",
+			"meaning": "who; whoever, anyone who",
+			"reviewed": false
+		},
+		{
+			"form": "bekannt",
+			"meaning": "well known; known",
+			"reviewed": false
+		},
+		{
+			"form": "dagegen",
+			"meaning": "against it; on the other hand, in contrast",
+			"reviewed": false
+		},
+		{
+			"form": "fest",
+			"base": "das Fest; also fest",
+			"meaning": "celebration, party; firm, firmly; fixed",
+			"reviewed": false
+		},
+		{
+			"form": "überzeugt",
+			"base": "überzeugen, past participle; also er and ihr form, and as an adjective",
+			"meaning": "convinced; convinces; convince",
+			"reviewed": false
+		},
+		{
+			"form": "dauer",
+			"base": "Dauer",
+			"article": "die",
+			"meaning": "duration, length; the long run, the long term",
+			"reviewed": false
+		},
+		{
+			"form": "leben",
+			"base": "leben; also das Leben",
+			"meaning": "to live; to be alive; life",
+			"reviewed": false
+		},
+		{
+			"form": "lernen",
+			"meaning": "to learn; to study",
+			"reviewed": false
+		},
+		{
+			"form": "plätze",
+			"base": "der Platz, plural",
+			"meaning": "places, seats; squares",
+			"reviewed": false
+		},
+		{
+			"form": "rufen",
+			"base": "rufen; also part of anrufen",
+			"meaning": "to call, to shout; to send for; to phone",
+			"reviewed": false
+		},
+		{
+			"form": "sicher",
+			"meaning": "sure, certain; safe; certainly, surely",
+			"reviewed": false
+		},
+		{
+			"form": "stelle",
+			"base": "die Stelle; also stellen, ich form",
+			"meaning": "job, position; place, spot; put, place",
+			"reviewed": false
+		},
+		{
+			"form": "ziehen",
+			"meaning": "to pull, to draw; to move (house); to take (into consideration)",
 			"reviewed": false
 		}
 	]
