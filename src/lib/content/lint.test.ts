@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { lintContent } from '#lib/content/lint.ts';
-import type { Content, GrammarPoint } from '#lib/content/schema.ts';
+import type { Level, Content, GrammarPoint } from '#lib/content/schema.ts';
 
 const word = {
 	id: 'brot',
@@ -138,5 +138,65 @@ describe('order', () => {
 
 	it('skips the rule when levels.json was unreadable', () => {
 		expect(lintContent(contentWith({ decks: [food], grammar: [point] }), undefined)).toEqual([]);
+	});
+});
+
+describe('definition coverage', () => {
+	const content = contentWith({
+		decks: [
+			{
+				level: 'A1',
+				topic: 'food',
+				words: [
+					{
+						id: 'brot',
+						lemma: 'Brot',
+						pos: 'noun',
+						article: 'das',
+						plural: 'Brote',
+						gloss: 'bread',
+						example: { de: 'Brot ist gut.', en: 'x' },
+						reviewed: true
+					}
+				]
+			}
+		],
+		grammar: [
+			{
+				id: 'sein',
+				level: 'A1',
+				title: 't',
+				explanation: 'e',
+				reviewed: true,
+				items: [
+					{
+						id: 'sein-1',
+						type: 'typed',
+						sentence: 'Brot ___ alt. (sein)',
+						translation: 'x',
+						accepted: ['war'],
+						reviewed: true
+					}
+				]
+			}
+		]
+	});
+	const messages = (glossed?: Level[]) =>
+		lintContent(content, undefined, glossed).map((e) => `${e.file} ${e.path}: ${e.message}`);
+
+	it('names each word of a glossed level that has no definition, once', () => {
+		expect(messages(['A1'])).toEqual([
+			'a1/words/food.json words.0: no definition for "das"',
+			'a1/words/food.json words.0: no definition for "die"',
+			'a1/words/food.json words.0: no definition for "ist"',
+			'a1/words/food.json words.0: no definition for "gut"',
+			'a1/grammar/sein.json items.0: no definition for "alt"',
+			'a1/grammar/sein.json items.0: no definition for "war"'
+		]);
+	});
+
+	it('passes a level that is not listed', () => {
+		expect(messages()).toEqual([]);
+		expect(messages(['A2'])).toEqual([]);
 	});
 });

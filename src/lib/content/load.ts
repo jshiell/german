@@ -36,7 +36,7 @@ export function loadContentDir(
 		readErrors.push({ file: 'levels.json', path: '', message: 'levels.json is required' });
 	}
 
-	const { errors, content, order } = validateContent(files);
-	const lintErrors = options.lint ? lintContent(content, order) : [];
+	const { errors, content, order, glossed } = validateContent(files);
+	const lintErrors = options.lint ? lintContent(content, order, glossed) : [];
 	return { errors: [...readErrors, ...errors, ...lintErrors], content };
 }

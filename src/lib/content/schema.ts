@@ -173,6 +173,8 @@ const LevelOrderSchema = z.strictObject({
 
 export const LevelsFileSchema = z.strictObject({
 	released: z.array(LevelSchema),
+	/** Levels whose every clickable word must have a definition. */
+	glossed: z.array(LevelSchema).optional(),
 	order: z.partialRecord(LevelSchema, LevelOrderSchema).optional()
 });
 

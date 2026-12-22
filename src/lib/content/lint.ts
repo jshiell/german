@@ -1,18 +1,82 @@
+import { createDictionary } from '#lib/glossary/dictionary.ts';
+import { splitWords } from '#lib/glossary/words.ts';
 import { explanationParagraphs } from '#lib/grammar/explanation.ts';
+import { fillGap } from '#lib/grammar/gap.ts';
 import { GAP_MARKER } from '#lib/content/schema.ts';
-import type { Content, ContentError, ContentOrder, GrammarPoint } from '#lib/content/schema.ts';
+import type {
+	Content,
+	ContentError,
+	ContentOrder,
+	Deck,
+	GrammarPoint,
+	Level
+} from '#lib/content/schema.ts';
 
 /**
  * Rules `validate-content` enforces on top of validation. The dev server and the build skip them,
  * so unfinished content still builds. `order` is `undefined` when levels.json was unreadable,
  * which skips the order rule instead of reporting every deck as unlisted.
  */
-export function lintContent(content: Content, order: ContentOrder | undefined): ContentError[] {
+export function lintContent(
+	content: Content,
+	order: ContentOrder | undefined,
+	glossed: Level[] = []
+): ContentError[] {
 	return [
+		...glossed.flatMap((level) => undefinedWordErrors(content, level)),
 		...(order === undefined ? [] : unlistedErrors(content, order)),
 		...content.grammar.flatMap(longParagraphErrors),
 		...content.grammar.flatMap(lowerCaseGapErrors)
 	];
+}
+
+interface Shown {
+	file: string;
+	path: string;
+	text: string;
+	gap?: boolean;
+}
+
+/** Every German text of a deck that can be clicked, as the app renders it. */
+function deckTexts(deck: Deck): Shown[] {
+	const file = `${deck.level.toLowerCase()}/words/${deck.topic}.json`;
+	return deck.words.flatMap((word, i) =>
+		[
+			word.article ? `${word.article} ${word.lemma}` : word.lemma,
+			word.pos === 'noun' && word.plural ? `die ${word.plural}` : '',
+			word.example.de
+		].map((text) => ({ file, path: `words.${i}`, text }))
+	);
+}
+
+function pointTexts(point: GrammarPoint): Shown[] {
+	const file = grammarFile(point);
+	return point.items.flatMap((item, i) =>
+		[item.sentence, ...item.accepted.map((accepted) => fillGap(item, accepted))].map((text) => ({
+			file,
+			path: `items.${i}`,
+			text,
+			gap: true
+		}))
+	);
+}
+
+/** Each word of the level with no definition, reported where it first appears. */
+function undefinedWordErrors(content: Content, level: Level): ContentError[] {
+	const dictionary = createDictionary(content);
+	const texts = [
+		...content.decks.filter((deck) => deck.level === level).flatMap(deckTexts),
+		...content.grammar.filter((point) => point.level === level).flatMap(pointTexts)
+	];
+	const missing = new Map<string, ContentError>();
+	for (const { file, path, text, gap = false } of texts) {
+		for (const segment of splitWords(text, { gap })) {
+			const key = segment.text.toLocaleLowerCase('de');
+			if (!segment.word || missing.has(key) || dictionary.lookup(segment.text).length > 0) continue;
+			missing.set(key, { file, path, message: `no definition for "${segment.text}"` });
+		}
+	}
+	return [...missing.values()];
 }
 
 const MAX_PARAGRAPH = 300;

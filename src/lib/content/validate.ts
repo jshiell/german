@@ -26,10 +26,12 @@ export function validateContent(files: ContentFile[]): {
 	content: Content;
 	/** `undefined` when levels.json is missing or invalid. */
 	order: ContentOrder | undefined;
+	glossed: Level[];
 } {
 	const errors: ContentError[] = [];
 	const parsedFiles: ParsedFile[] = [];
 	const released: Level[] = [];
+	const glossed: Level[] = [];
 	let order: ContentOrder | undefined;
 
 	for (const file of files) {
@@ -37,6 +39,7 @@ export function validateContent(files: ContentFile[]): {
 			const parsed = LevelsFileSchema.safeParse(file.data);
 			if (parsed.success) {
 				released.push(...parsed.data.released);
+				glossed.push(...(parsed.data.glossed ?? []));
 				order = parsed.data.order ?? {};
 			} else errors.push(...toContentErrors(file.path, parsed.error.issues));
 			continue;
@@ -89,7 +92,7 @@ export function validateContent(files: ContentFile[]): {
 		(point) => point.id
 	);
 	if (glossary.length > 0) content.glossary = glossary;
-	return { errors, content, order };
+	return { errors, content, order, glossed };
 }
 
 /** Adds the file's entries to `glossary`, reporting a form that is already there. */
