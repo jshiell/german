@@ -484,3 +484,17 @@ test('an open definition closes when the same card comes straight back', async (
 	await expect(front).toHaveText('das Brot');
 	await expect(definitionUnder(page, 'front')).toHaveText('');
 });
+
+test('the gender drill noun can be looked up only once answered', async ({ page }) => {
+	await page.goto('/flashcards/a1-food/gender');
+	const lemma = page.getByTestId('lemma');
+	await expect(lemma).toHaveText('Brot');
+	await expect(lemma.getByRole('button')).toHaveCount(0);
+
+	await page.getByRole('button', { name: 'das', exact: true }).click();
+	await lemma.getByRole('button', { name: 'Brot' }).click();
+
+	await expect(definitionUnder(page, 'lemma')).toHaveText('das Brot: bread');
+	await page.getByRole('button', { name: 'Next' }).click();
+	await expect(definitionUnder(page, 'lemma')).toHaveText('');
+});

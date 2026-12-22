@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { focusOnMount } from '#lib/focus.ts';
+	import GermanText from '#lib/glossary/GermanText.svelte';
 	import { ARTICLES, checkGender, genderPrompts } from '#lib/flashcards/gender.ts';
 	import type { ChoiceResult } from '#lib/marking/mark.ts';
 
@@ -21,7 +22,13 @@
 {#if prompts.length === 0}
 	<p class="status">No nouns in this deck.</p>
 {:else if prompt}
-	<p id="gender-lemma" class="prompt" data-testid="lemma">{prompt.lemma}</p>
+	<GermanText
+		text={prompt.lemma}
+		clickable={result !== null}
+		id="gender-lemma"
+		class="prompt"
+		data-testid="lemma"
+	/>
 	<div role="status">
 		{#if result}
 			<p class="feedback" data-testid="feedback">
