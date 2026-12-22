@@ -43,6 +43,12 @@ test('a grammar session can be completed with the keyboard alone', async ({ page
 	await expect(page.getByRole('group', { name: 'Options' })).toHaveAccessibleDescription(
 		'Du ___ mein Freund.'
 	);
+	// The words of the sentence come first: they can be looked up.
+	const sentence = page.getByTestId('sentence');
+	for (const word of ['Du', 'mein']) {
+		await page.keyboard.press('Tab');
+		await expect(sentence.getByRole('button', { name: word })).toBeFocused();
+	}
 	await page.keyboard.press('Tab');
 	await expect(options.nth(0)).toBeFocused();
 	for (const index of [1, 2, 3]) {

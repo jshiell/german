@@ -324,3 +324,17 @@ test.describe('asking for more points', () => {
 		await expect(page.getByRole('button', { name: /more/ })).toHaveCount(0);
 	});
 });
+
+test('a word of a gap sentence gives no article until the gap is answered', async ({ page }) => {
+	const definitionUnder = (testId: string) =>
+		page.locator(`[data-testid="${testId}"] + [data-testid="definition"]`);
+	await page.goto('/grammar/e2e-haben/practice');
+
+	await page.getByTestId('sentence').getByRole('button', { name: 'Hunger' }).click();
+	await expect(definitionUnder('sentence')).toHaveText('Hunger: hunger');
+
+	await page.getByLabel('Answer').fill('habe');
+	await page.getByRole('button', { name: 'Check' }).click();
+	await page.getByTestId('filled').getByRole('button', { name: 'Hunger' }).click();
+	await expect(definitionUnder('filled')).toHaveText('der Hunger: hunger');
+});

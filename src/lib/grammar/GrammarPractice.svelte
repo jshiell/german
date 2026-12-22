@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { focusOnMount } from '#lib/focus.ts';
+	import GermanText from '#lib/glossary/GermanText.svelte';
 	import type { GrammarItem } from '#lib/content/schema.ts';
 	import { answer, currentItem, summary, type Session } from '#lib/study/session.ts';
 	import Explanation from '#lib/grammar/Explanation.svelte';
@@ -128,12 +129,19 @@
 		{/if}
 	</div>
 	{#if feedback}
-		<p data-testid="filled">{fillGap(feedback.item, feedback.result.expected)}</p>
+		<GermanText text={fillGap(feedback.item, feedback.result.expected)} gap data-testid="filled" />
 		<p data-testid="translation">{feedback.item.translation}</p>
 		<Explanation text={entry.point.explanation} />
 		<button type="button" use:focusOnMount onclick={advance}>Next</button>
 	{:else}
-		<p id="gap-sentence" class="prompt" data-testid="sentence">{item.sentence}</p>
+		<GermanText
+			text={item.sentence}
+			gap
+			answered={false}
+			id="gap-sentence"
+			class="prompt"
+			data-testid="sentence"
+		/>
 		{#if item.type === 'typed'}
 			<form onsubmit={checkTyped}>
 				<label>

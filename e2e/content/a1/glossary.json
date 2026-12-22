@@ -1,0 +1,33 @@
+{
+	"level": "A1",
+	"entries": [
+		{
+			"form": "ich",
+			"meaning": "I",
+			"reviewed": true
+		},
+		{
+			"form": "du",
+			"meaning": "you",
+			"reviewed": true
+		},
+		{
+			"form": "bin",
+			"base": "sein, ich form",
+			"meaning": "am",
+			"reviewed": true
+		},
+		{
+			"form": "mein",
+			"meaning": "my",
+			"reviewed": true
+		},
+		{
+			"form": "hunger",
+			"base": "Hunger",
+			"article": "der",
+			"meaning": "hunger",
+			"reviewed": true
+		}
+	]
+}
