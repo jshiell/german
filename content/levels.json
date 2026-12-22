@@ -1,6 +1,6 @@
 {
 	"released": ["A1", "A2", "B1", "B2"],
-	"glossed": ["A1"],
+	"glossed": ["A1", "A2"],
 	"order": {
 		"A1": {
 			"decks": [
