@@ -4,15 +4,7 @@ Text-only German review site (A1–B2): flashcards and grammar gap exercises. Ro
 
 ## Verify gate
 
-`npm run verify` is the only gate (no hosted CI). It runs, in order, and stops at the first failure:
-
-1. `npm run lint` — ESLint and Prettier check
-2. `npm run check` — `svelte-kit sync` then `svelte-check`
-3. `npm test` — Vitest unit tests
-4. `npm run validate-content` — validates and lints `content/` and `e2e/content/`
-5. `npm run test:e2e` — builds once with `CONTENT_DIR=e2e/content`, then Playwright against the built `build/` served by `sirv-cli` with `200.html` as the single-page fallback
-
-`npm run format` rewrites formatting.
+`npm run verify` is the only gate (no hosted CI); its steps are the `verify` script in `package.json`.
 
 `npm test` also checks that the file paths, identifiers, test ids and class and attribute selectors that this file and `docs/agents/` put in backticks exist in the source, and that this file names every file there. A name that has no source file goes in the allowlist in `src/lib/agents-doc.ts`, with its reason.
 
@@ -30,11 +22,11 @@ Read the file for an area before planning or changing it. More than one row can 
 ## Rules that apply everywhere
 
 - Never reuse a content id once it has shipped: the validator cannot see history, so this is a process rule.
-- App code reads content only through `import content from 'virtual:content'` (typed by `src/content.d.ts`) and imports types from `src/lib/content/schema.ts`; it never imports `load.ts` or reads files.
+- App code reads content only through `import content from 'virtual:content'` and imports types from `src/lib/content/schema.ts`; it never imports `load.ts` or reads files.
 - The progress store opens only from `onMount` (via `#lib/progress/browser.ts`); never at module load. `createScheduler()` is async; create it in `onMount`, not at module load.
 - Two version numbers, bumped separately: the export's `schemaVersion` (`CURRENT_SCHEMA_VERSION`, with a migration step per old version in `export.ts`) and the IndexedDB version passed to `openDB` (with an `upgrade` step). A change to the stored record shape (including the shape of `schedule`) is also an export change, so it bumps both: the IndexedDB version with an `upgrade` step that rewrites rows, and `schemaVersion` with a migration step. Bump only the IndexedDB version for a change the export does not see (for example a new index).
 - `schedule` on a record holds JSON values only (`z.json()`): no `Date`, no functions. Store dates as ISO strings or numbers.
-- Code that needs the time takes a `Clock` (`src/lib/time/clock.ts`) or a plain `now` number: `systemClock` in the app, `fixedClock(at)` in unit tests. Library code never reads the wall clock itself, and app code does not call `Date.now()` or `new Date()` for scheduling or reminders. Do not compute days as `24 * 3600 * 1000`: local days are 23 to 26 hours long.
+- Code that needs the time takes a `Clock` (`src/lib/time/clock.ts`) or a plain `now` number. Library code never reads the wall clock itself, and app code does not call `Date.now()` or `new Date()` for scheduling or reminders. Do not compute days as `24 * 3600 * 1000`: local days are 23 to 26 hours long.
 - `src/routes/+layout.svelte` wraps every page in one `<main>`; pages do not add their own. There is no site nav and no skip link: `home.spec.ts` finds links by substring, so a nav would break it.
 - Every page and error page sets `<title>` as `<Page> – German Review` (home is "German Review"). A new route needs a row in `e2e/pages.ts`.
 
@@ -49,11 +41,8 @@ Read the file for an area before planning or changing it. More than one row can 
 
 ## Layout
 
-- Unit tests: colocated `src/**/*.test.ts`, Vitest, `node` environment. Config is the `test` block in `vite.config.ts`.
-- End-to-end tests: `e2e/*.spec.ts`, Playwright, Chromium only.
 - Shared code lives in `src/lib` and is imported as `#lib/<file>.ts` (extension required). `src/lib/levels.ts` owns the CEFR level list; import it, never redefine it.
-- The app is an SPA (`ssr = false` in `src/routes/+layout.ts`). The host must serve `200.html` for unknown paths.
-- `@types/node` is installed and `tsconfig.json` sets `types` to `["$app/types", "node"]`; keep `$app/types` or Kit warns. `scripts/*.ts` run on Node directly, so use only erasable TypeScript syntax.
+- `tsconfig.json` sets `types`; keep `$app/types` in it or Kit warns.
 
 ## SvelteKit 3 names
 
@@ -61,7 +50,7 @@ SvelteKit 3 differs from 2. Use `#lib`, not `$lib`; `$app/env`, not `$app/enviro
 
 ## Pins
 
-- Node 26 (`mise.toml`, `engines.node`). `ts-fsrs` is pinned exactly (6.0.1) and needs Node 24 or later; its scheduling output is pinned by the tests, so review a bump deliberately.
+- `ts-fsrs` is pinned exactly: the tests pin its scheduling output, so review a bump deliberately.
 - `typescript@~6.0`: 7.0.x is outside the peer ranges of SvelteKit 3.5, typescript-eslint 8.75 and svelte-check 4.7.
 - `@playwright/test` 1.66.0 needs Chromium build 1259. Install it with `npx playwright install chromium` outside the sandbox.
 

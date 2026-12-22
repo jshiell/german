@@ -79,6 +79,13 @@ None: no app output changes. `src/readme.test.ts` pins that README links exist a
 
 | File | What was cut | Where the reader sees it now |
 |---|---|---|
+| `AGENTS.md` | Verify gate step list and the format command | `verify` and `format` scripts in `package.json`; `playwright.config.ts` for how the build is served |
+| `AGENTS.md` | Layout: where unit and e2e tests live, their environment and browser | `vite.config.ts` `test` block, `playwright.config.ts` |
+| `AGENTS.md` | Layout: SPA, `ssr = false`, `200.html` fallback | `src/routes/+layout.ts`, `playwright.config.ts`, `docs/deploy.md`, intro line |
+| `AGENTS.md` | `@types/node`, the `types` value, erasable syntax for scripts | `tsconfig.json` (`types`, `erasableSyntaxOnly`, which fails `npm run check`) |
+| `AGENTS.md` | `src/content.d.ts` typing note | the `virtual:content` declaration in that file |
+| `AGENTS.md` | `systemClock` / `fixedClock` usage | `src/lib/time/clock.ts` |
+| `AGENTS.md` | Node version and `ts-fsrs` version numbers | `package.json`, `mise.toml` |
 
 ## Sizes
 
