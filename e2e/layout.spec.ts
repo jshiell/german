@@ -569,3 +569,20 @@ test.describe('wrong typed answers', () => {
 		});
 	});
 });
+
+test.describe('an open definition at 320px', () => {
+	test.use({ viewport: { width: 320, height: 800 } });
+
+	test('does not scroll sideways', async ({ page }) => {
+		await page.goto('/flashcards/a1-food/study');
+		await page.getByRole('button', { name: 'Reveal' }).click();
+		await page.getByTestId('example-de').getByRole('button', { name: 'Brot' }).click();
+		await expect(page.getByText('das Brot: bread')).toBeVisible();
+
+		const overflow = await page.evaluate(
+			() => document.documentElement.scrollWidth - document.documentElement.clientWidth
+		);
+
+		expect(overflow).toBeLessThanOrEqual(0);
+	});
+});

@@ -132,6 +132,19 @@ for (const colorScheme of ['light', 'dark'] as const) {
 				await expectNoViolations(page);
 			});
 
+			test('a card and a gap sentence with a definition open', async ({ page }) => {
+				await page.goto('/flashcards/a1-food/study');
+				await page.getByRole('button', { name: 'Reveal' }).click();
+				await page.getByTestId('example-de').getByRole('button', { name: 'Brot' }).click();
+				await expect(page.getByText('das Brot: bread')).toBeVisible();
+				await expectNoViolations(page);
+
+				await page.goto('/grammar/e2e-haben/practice');
+				await page.getByTestId('sentence').getByRole('button', { name: 'Hunger' }).click();
+				await expect(page.getByText('Hunger: hunger')).toBeVisible();
+				await expectNoViolations(page);
+			});
+
 			test('home with a level chosen', async ({ page }) => {
 				await page.goto('/settings');
 				await page.getByRole('group', { name: 'Level' }).getByRole('radio', { name: 'A1' }).check();
