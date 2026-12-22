@@ -10,7 +10,7 @@ export function unresolvedPaths(paths: string[], files: string[]): string[] {
 	return paths.filter((path) => (path.includes('/') ? matches(path) === 0 : matches(path) !== 1));
 }
 
-/** Names AGENTS.md may use that no source file holds, each with the reason. */
+/** Names the agent docs may use that no source file holds, each with the reason. */
 export const UNCHECKED_NAMES: string[] = [
 	// A Playwright option the e2e specs deliberately do not use (the doc says so).
 	'isMobile',
@@ -106,4 +106,10 @@ export function agentsPaths(text: string): string[] {
 		.filter((token) => PATH_TOKEN.test(token))
 		.map((token) => token.replace(/^#lib\//, 'src/lib/'));
 	return [...new Set(paths)];
+}
+
+/** Docs the text does not name by their full path in backticks, so nothing points at them. */
+export function unreferencedDocs(agentsText: string, docPaths: string[]): string[] {
+	const named = agentsPaths(agentsText);
+	return docPaths.filter((path) => !named.includes(path));
 }

@@ -7,6 +7,7 @@ import {
 	agentsPaths,
 	unresolvedNames,
 	unresolvedPaths,
+	unreferencedDocs,
 	UNCHECKED_NAMES
 } from '#lib/agents-doc.ts';
 
@@ -76,33 +77,49 @@ describe('agentsNames', () => {
 	});
 });
 
-describe('AGENTS.md', () => {
-	it('names only files that exist', () => {
-		const root = join(import.meta.dirname, '..', '..');
-		const files = execFileSync('git', ['ls-files', '-co', '--exclude-standard'], {
-			cwd: root,
-			encoding: 'utf8'
-		})
-			.split('\n')
-			.filter(Boolean);
-		const text = readFileSync(join(root, 'AGENTS.md'), 'utf8');
+describe('agent docs', () => {
+	const root = join(import.meta.dirname, '..', '..');
+	const files = execFileSync('git', ['ls-files', '-co', '--exclude-standard'], {
+		cwd: root,
+		encoding: 'utf8'
+	})
+		.split('\n')
+		.filter((file) => file && existsSync(join(root, file)));
+	const read = (path: string) => readFileSync(join(root, path), 'utf8');
+	const areaDocs = files.filter((file) => /^docs\/agents\/[^/]+\.md$/.test(file));
+	const docs = ['AGENTS.md', ...areaDocs].map((path) => ({ path, text: read(path) }));
 
-		expect(unresolvedPaths(agentsPaths(text), files)).toEqual([]);
+	it('names only files that exist', () => {
+		const unresolved = docs.flatMap(({ path, text }) =>
+			unresolvedPaths(agentsPaths(text), files).map((missing) => ({ path, missing }))
+		);
+
+		expect(unresolved).toEqual([]);
 	});
 
 	it('names only identifiers, test ids and selectors the source has', () => {
-		const root = join(import.meta.dirname, '..', '..');
-		const files = execFileSync('git', ['ls-files', '-co', '--exclude-standard'], {
-			cwd: root,
-			encoding: 'utf8'
-		})
-			.split('\n')
-			.filter((file) => file && existsSync(join(root, file)))
-			.filter(isSourceFile);
-		const sources = files.map((path) => ({ path, text: readFileSync(join(root, path), 'utf8') }));
-		const text = readFileSync(join(root, 'AGENTS.md'), 'utf8');
+		const sources = files.filter(isSourceFile).map((path) => ({ path, text: read(path) }));
+		const unresolved = docs.flatMap(({ path, text }) =>
+			unresolvedNames(agentsNames(text), sources, UNCHECKED_NAMES).map((name) => ({
+				path,
+				...name
+			}))
+		);
 
-		expect(unresolvedNames(agentsNames(text), sources, UNCHECKED_NAMES)).toEqual([]);
+		expect(unresolved).toEqual([]);
+	});
+
+	it('points to every area file from AGENTS.md', () => {
+		expect(unreferencedDocs(read('AGENTS.md'), areaDocs)).toEqual([]);
+	});
+});
+
+describe('unreferencedDocs', () => {
+	it('returns the docs not named by their full path in backticks', () => {
+		const text = 'Read `docs/agents/one.md`, `two.md` and [three](docs/agents/three.md).';
+		const docs = ['docs/agents/one.md', 'docs/agents/two.md', 'docs/agents/three.md'];
+
+		expect(unreferencedDocs(text, docs)).toEqual(['docs/agents/two.md', 'docs/agents/three.md']);
 	});
 });
 
