@@ -77,6 +77,32 @@ describe('a stored row that fails the record schema', () => {
 	});
 });
 
+const goodEntry = { key: cardRecord('brot').key, at: 1000, grade: 'good' } as const;
+
+async function storeWithBadEntries(name: string, bad: unknown[]) {
+	const first = await openProgressStore({ name });
+	await first.saveReview({ record: cardRecord('brot'), entry: goodEntry });
+	first.close();
+	const raw = await openDB(name, 1);
+	for (const entry of bad) await raw.add('reviewLog', entry);
+	raw.close();
+	return openProgressStore({ name });
+}
+
+const damagedEntries = [
+	{ ...goodEntry, at: 'yesterday' },
+	{ at: 2000, grade: 'good' }
+];
+
+describe('a stored log entry that fails the entry schema', () => {
+	it('is left out of the log', async () => {
+		const store = await storeWithBadEntries(newName(), damagedEntries);
+
+		expect(await store.listReviewLog()).toEqual([goodEntry]);
+		store.close();
+	});
+});
+
 describe('a malformed stored allowance', () => {
 	it('reads as nothing granted', async () => {
 		const name = newName();

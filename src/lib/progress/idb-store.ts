@@ -5,7 +5,8 @@ import {
 	CURRENT_SCHEMA_VERSION,
 	type ProgressRecord,
 	ProgressRecordSchema,
-	type ReviewLogEntry
+	type ReviewLogEntry,
+	ReviewLogEntrySchema
 } from '#lib/progress/schema.ts';
 import type { ProgressStore } from '#lib/progress/store.ts';
 
@@ -43,6 +44,14 @@ async function writeAtomically(
 function validRecords(rows: unknown[]): ProgressRecord[] {
 	return rows.flatMap((row) => {
 		const parsed = ProgressRecordSchema.safeParse(row);
+		return parsed.success ? [parsed.data] : [];
+	});
+}
+
+/** The log rows that pass the entry schema; a damaged row is left out. */
+function validEntries(rows: unknown[]): ReviewLogEntry[] {
+	return rows.flatMap((row) => {
+		const parsed = ReviewLogEntrySchema.safeParse(row);
 		return parsed.success ? [parsed.data] : [];
 	});
 }
@@ -87,7 +96,9 @@ export async function openProgressStore({ name }: { name: string }): Promise<Pro
 				track(tx.objectStore('reviewLog').add(entry));
 			});
 		},
-		listReviewLog: () => db.getAll('reviewLog') as Promise<ReviewLogEntry[]>,
+		async listReviewLog() {
+			return validEntries(await db.getAll('reviewLog'));
+		},
 		async replaceAll(data) {
 			await writeAtomically(db, ['records', 'reviewLog', 'settings'], (tx, track) => {
 				track(tx.objectStore('records').clear());
