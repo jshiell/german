@@ -1,8 +1,14 @@
 import { execFileSync } from 'node:child_process';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { agentsNames, agentsPaths, unresolvedNames, unresolvedPaths } from '#lib/agents-doc.ts';
+import {
+	agentsNames,
+	agentsPaths,
+	unresolvedNames,
+	unresolvedPaths,
+	UNCHECKED_NAMES
+} from '#lib/agents-doc.ts';
 
 describe('agentsPaths', () => {
 	it('keeps file paths and resolves #lib/', () => {
@@ -19,6 +25,14 @@ describe('agentsPaths', () => {
 		]);
 	});
 });
+
+const EXCLUDED_SOURCES = ['src/lib/agents-doc.test.ts', 'AGENTS.md'];
+
+function isSourceFile(file: string): boolean {
+	if (EXCLUDED_SOURCES.includes(file)) return false;
+	if (/^(src|e2e|scripts)\//.test(file)) return true;
+	return !file.includes('/') && !file.endsWith('.md') && !file.includes('lock');
+}
 
 describe('agentsNames', () => {
 	it('extracts identifiers', () => {
@@ -74,6 +88,21 @@ describe('AGENTS.md', () => {
 		const text = readFileSync(join(root, 'AGENTS.md'), 'utf8');
 
 		expect(unresolvedPaths(agentsPaths(text), files)).toEqual([]);
+	});
+
+	it('names only identifiers, test ids and selectors the source has', () => {
+		const root = join(import.meta.dirname, '..', '..');
+		const files = execFileSync('git', ['ls-files', '-co', '--exclude-standard'], {
+			cwd: root,
+			encoding: 'utf8'
+		})
+			.split('\n')
+			.filter((file) => file && existsSync(join(root, file)))
+			.filter(isSourceFile);
+		const sources = files.map((path) => ({ path, text: readFileSync(join(root, path), 'utf8') }));
+		const text = readFileSync(join(root, 'AGENTS.md'), 'utf8');
+
+		expect(unresolvedNames(agentsNames(text), sources, UNCHECKED_NAMES)).toEqual([]);
 	});
 });
 

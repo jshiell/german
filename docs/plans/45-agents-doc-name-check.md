@@ -43,3 +43,5 @@ Item 4 of `docs/todo.md`. Branch `45-agents-doc-name-check`.
 None: no app output changes. The new AGENTS.md text must itself pass the check.
 
 ## Deviations
+
+- Cycle 5: the real tree also failed on `rgb` (the CSS colour function, from "`getComputedStyle` returns `rgb()`"), not only `isMobile`. Both are on the allowlist with a comment each, rather than rewording the doc.

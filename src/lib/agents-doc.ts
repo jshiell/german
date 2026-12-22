@@ -10,6 +10,14 @@ export function unresolvedPaths(paths: string[], files: string[]): string[] {
 	return paths.filter((path) => (path.includes('/') ? matches(path) === 0 : matches(path) !== 1));
 }
 
+/** Names AGENTS.md may use that no source file holds, each with the reason. */
+export const UNCHECKED_NAMES: string[] = [
+	// A Playwright option the e2e specs deliberately do not use (the doc says so).
+	'isMobile',
+	// The CSS colour function `getComputedStyle` returns, not code of ours.
+	'rgb'
+];
+
 export type DocName = { kind: 'identifier' | 'testid' | 'class' | 'attribute'; name: string };
 
 const CAMEL = /^[A-Za-z_$]*[a-z][A-Z][\w$]*$/;
