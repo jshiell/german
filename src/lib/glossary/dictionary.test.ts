@@ -94,6 +94,15 @@ describe('definition lines', () => {
 		expect(definitionLines('Äpfel', [{ ...apple, plural: true }], false)).toEqual(['Äpfel: apple']);
 	});
 
+	it.each([
+		['through (+ accusative)', 'through'],
+		['interest (in, an + dat.)', 'interest'],
+		['on (vertical) (+ acc. or dat.)', 'on (vertical)']
+	])('leave a note naming a case out until the answer is out: %s', (meaning, before) => {
+		expect(definitionLines('x', [{ meaning }], false)).toEqual([`x: ${before}`]);
+		expect(definitionLines('x', [{ meaning }], true)).toEqual([`x: ${meaning}`]);
+	});
+
 	it('do not repeat a line', () => {
 		expect(definitionLines('Apfel', [apple, { ...apple, article: 'die' }], false)).toEqual([
 			'Apfel: apple'

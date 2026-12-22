@@ -10,7 +10,7 @@
 ## Definitions
 
 - German sentences render through `GermanText.svelte`: each word with a definition is a button, and one line under the sentence shows it. It closes when the text changes or stops being clickable.
-- Nothing that could give an answer away is clickable: card and gender drill prompts before the answer, and the bracketed cue of a gap sentence. Before a gap is answered a definition gives the meaning only.
+- Nothing that could give an answer away is clickable: card and gender drill prompts before the answer, and the bracketed cue of a gap sentence. Before a gap is answered a definition gives the meaning only, without article, base form, plural tag or any bracketed note naming a case. A word-list gloss can still name a gender or an answer in other words.
 - English text, grammar explanations, the `role="status"` region, choice options, gender buttons, deck titles and the Suspended list stay plain.
 - The definition line uses `aria-live="polite"`, not `role="status"`: specs find the one status region by role.
 

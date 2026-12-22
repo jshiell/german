@@ -67,10 +67,16 @@ function headword(word: string, { base, article, plural }: Definition): string {
 	return lower(base) === lower(word) ? base : `${word} (${base})`;
 }
 
+/** A bracketed note naming a case, as in "through (+ accusative)". */
+const CASE_NOTE =
+	/\s*\([^()]*(?:accusative|dative|genitive|nominative|\b(?:acc|dat|gen|nom)\.)[^()]*\)/g;
+
 /** What a click shows. Until the answer is out, nothing that could give it away. */
 export function definitionLines(word: string, found: Definition[], answered: boolean): string[] {
-	const lines = found.map(
-		(definition) => `${answered ? headword(word, definition) : word}: ${definition.meaning}`
+	const lines = found.map((definition) =>
+		answered
+			? `${headword(word, definition)}: ${definition.meaning}`
+			: `${word}: ${definition.meaning.replace(CASE_NOTE, '')}`
 	);
 	return [...new Set(lines)];
 }
