@@ -78,7 +78,10 @@ None. More German words become buttons; no visible text outside the definition l
 - Cycle 3 (`e0919d2`): usage notes the review did not flag were also removed from `gibt`, `geht`, `kauft` and `fern`, and a second pass over the changed forms added senses to `auf`, `an`, `sein` and `tut`.
 - Cycle 3 (`e0919d2`): with every A1 and A2 entry marked reviewed, the content chunk is 524 kB minified and 141 kB gzip (plan 48: 480 and 131). Projected with B1 and B2: about 640 kB and 170 kB.
 - Cycle 3 (`e0919d2`): until the entries are reviewed, production shows the word-list senses the review found wrong. The only leak left in the reviewed-only build is English "will" against the German answer `will`, which is harmless.
-- Cycle 7 (`7bd06de`): three B1 findings were not applied (`denn`, `falls`, `nachdem`): they only removed "(verb last)"-style notes from reviewed word-list glosses, which give no answer away. A second pass added "on" to `zu`.
-- Cycle 13 (`5485646`): two B2 findings were not applied (`indem`, and `weil`, which the review document still lists): they only removed "(verb last)" from word-list glosses. A second pass added senses to `zum`.
-- Cycle 13 (`5485646`): with all 1,925 entries marked reviewed, the content chunk is 659 kB minified and 173 kB gzip (plan 48: 480 and 131).
+- Cycle 7 (`7bd06de`): three B1 findings (`denn`, `falls`, `nachdem`) were dropped before the review document was written, so it lists them under "Seen and left" and not in its count: they only removed "(verb last)"-style notes from reviewed word-list glosses, which give no answer away. A second pass added "on" to `zu`.
+- Cycle 13 (`5485646`): two B2 findings that only removed "(verb last)" from word-list glosses were not applied: `indem` was dropped before the review document was written, `weil` is listed in it. A second pass added senses to `zum`.
+- Cycle 13 (`5485646`): with all 1,925 entries marked reviewed, the content chunk is 659 kB minified and 174 kB gzip (plan 48: 480 and 131).
 - Cycle 13 (`5485646`): until the entries are reviewed, production shows the word-list senses the reviews found wrong. The only leak left in the reviewed-only build is English "will" against the German answer `will`, which is harmless.
+- Cycles 2, 6 and 12 (`2d1f947`, `1966bbf`, `7f32b5e`): the reviews did not search the web, against decision 10: the review brief made it optional.
+- Cycle 7 (`7bd06de`): `noch` gained "nor", which the A2 review had left out as a hint: it now shows before the answer "Weder" in one B1 gap. The B1 sentences need the sense.
+- Cycle 7 (`7bd06de`): as after cycle 3, production shows the word-list senses the review found wrong until the entries are reviewed.

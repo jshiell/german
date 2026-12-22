@@ -1967,8 +1967,7 @@
 		},
 		{
 			"form": "ufer",
-			"base": "Ufer; also plural",
-			"article": "das",
+			"base": "das Ufer; also plural",
 			"meaning": "bank, shore; banks, shores",
 			"reviewed": false
 		},
@@ -2441,8 +2440,7 @@
 		},
 		{
 			"form": "zentimeter",
-			"base": "Zentimeter; also plural",
-			"article": "der",
+			"base": "der Zentimeter; also plural",
 			"meaning": "centimetre; centimetres",
 			"reviewed": false
 		},
