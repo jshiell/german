@@ -147,6 +147,25 @@ export const GrammarPointSchema = z.strictObject({
 	items: z.array(GrammarItemSchema).min(1)
 });
 
+export const GlossaryEntrySchema = z.strictObject({
+	/** The word as looked up: one word, lower-case. */
+	form: z
+		.string()
+		.regex(/^\p{L}+(-\p{L}+)*$/u, 'a form is a single word')
+		.refine((form) => form === form.normalize('NFC').toLocaleLowerCase('de'), {
+			message: 'a form is lower-case and NFC'
+		}),
+	base: z.string().min(1).optional(),
+	article: z.enum(['der', 'die', 'das']).optional(),
+	meaning: z.string().min(1),
+	reviewed: z.boolean()
+});
+
+export const GlossaryFileSchema = z.strictObject({
+	level: LevelSchema,
+	entries: z.array(GlossaryEntrySchema).min(1)
+});
+
 const LevelOrderSchema = z.strictObject({
 	decks: z.array(id).optional(),
 	points: z.array(id).optional()
@@ -164,8 +183,16 @@ export type Word = z.infer<typeof WordSchema>;
 export type GrammarItem = z.infer<typeof GrammarItemSchema>;
 export type GrammarPoint = z.infer<typeof GrammarPointSchema>;
 
+export type GlossaryEntry = z.infer<typeof GlossaryEntrySchema>;
+
 export type Deck = { level: Level; topic: string; words: Word[] };
 
-export type Content = { decks: Deck[]; grammar: GrammarPoint[]; released: Level[] };
+export type Content = {
+	decks: Deck[];
+	grammar: GrammarPoint[];
+	/** Left out when there are no glossary files. */
+	glossary?: GlossaryEntry[];
+	released: Level[];
+};
 
 export type ContentError = { file: string; path: string; message: string };

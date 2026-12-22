@@ -3,16 +3,23 @@ import type {
 	ContentError,
 	ContentOrder,
 	Deck,
+	GlossaryEntry,
 	GrammarPoint,
 	Level
 } from '#lib/content/schema.ts';
-import { GrammarPointSchema, LevelsFileSchema, WordFileSchema } from '#lib/content/schema.ts';
+import {
+	GlossaryFileSchema,
+	GrammarPointSchema,
+	LevelsFileSchema,
+	WordFileSchema
+} from '#lib/content/schema.ts';
 
 export type ContentFile = { path: string; data: unknown };
 
 type ParsedFile =
 	| { path: string; kind: 'words'; deck: Deck }
-	| { path: string; kind: 'grammar'; point: GrammarPoint };
+	| { path: string; kind: 'grammar'; point: GrammarPoint }
+	| { path: string; kind: 'glossary'; level: Level; entries: GlossaryEntry[] };
 
 export function validateContent(files: ContentFile[]): {
 	errors: ContentError[];
@@ -46,7 +53,14 @@ export function validateContent(files: ContentFile[]): {
 	const content: Content = { decks: [], grammar: [], released };
 	const firstFileById = new Map<string, string>();
 
+	const glossary: GlossaryEntry[] = [];
+	const firstFileByForm = new Map<string, string>();
+
 	for (const file of parsedFiles) {
+		if (file.kind === 'glossary') {
+			errors.push(...addGlossary(file, glossary, firstFileByForm));
+			continue;
+		}
 		const duplicates = idsIn(file).flatMap(({ id, path }) => {
 			const first = firstFileById.get(id);
 			if (first === undefined) {
@@ -74,7 +88,26 @@ export function validateContent(files: ContentFile[]): {
 		(point) => listed[point.level]?.points,
 		(point) => point.id
 	);
+	if (glossary.length > 0) content.glossary = glossary;
 	return { errors, content, order };
+}
+
+/** Adds the file's entries to `glossary`, reporting a form that is already there. */
+function addGlossary(
+	file: { path: string; entries: GlossaryEntry[] },
+	glossary: GlossaryEntry[],
+	firstFileByForm: Map<string, string>
+): ContentError[] {
+	return file.entries.flatMap((entry, i) => {
+		const first = firstFileByForm.get(entry.form);
+		if (first === undefined) {
+			firstFileByForm.set(entry.form, file.path);
+			glossary.push(entry);
+			return [];
+		}
+		const message = `form "${entry.form}" is already in ${first}`;
+		return [{ file: file.path, path: `entries.${i}.form`, message }];
+	});
 }
 
 /**
@@ -120,10 +153,13 @@ function sortedByOrder<T extends { level: Level }>(
 }
 
 function levelOf(file: ParsedFile): Level {
+	if (file.kind === 'glossary') return file.level;
 	return file.kind === 'words' ? file.deck.level : file.point.level;
 }
 
 function unreviewedIn(file: ParsedFile): ContentError[] {
+	// The build drops unreviewed glossary entries, so they may wait in a released level.
+	if (file.kind === 'glossary') return [];
 	const unreviewed = (path: string): ContentError => ({
 		file: file.path,
 		path,
@@ -144,13 +180,31 @@ function unreviewedIn(file: ParsedFile): ContentError[] {
 
 const LEVELS_PATH = 'levels.json';
 const CONTENT_PATH = /^([a-z0-9]+)\/(words|grammar)\/([^/]+)\.json$/;
+const GLOSSARY_PATH = /^([a-z0-9]+)\/glossary\.json$/;
 
 type ParseResult = { ok: true; file: ParsedFile } | { ok: false; errors: ContentError[] };
 
+function parseGlossary(file: ContentFile, directory: string): ParseResult {
+	const parsed = GlossaryFileSchema.safeParse(file.data);
+	if (!parsed.success)
+		return { ok: false, errors: toContentErrors(file.path, parsed.error.issues) };
+	const { level, entries } = parsed.data;
+	if (level.toLowerCase() !== directory) {
+		return fail(file.path, 'level', `level ${level} does not match directory ${directory}`);
+	}
+	return { ok: true, file: { path: file.path, kind: 'glossary', level, entries } };
+}
+
 function parseFile(file: ContentFile): ParseResult {
+	const glossary = GLOSSARY_PATH.exec(file.path);
+	if (glossary) return parseGlossary(file, glossary[1] ?? '');
 	const match = CONTENT_PATH.exec(file.path);
 	if (!match) {
-		return fail(file.path, '', 'expected <level>/words|grammar/<name>.json');
+		return fail(
+			file.path,
+			'',
+			'expected <level>/words|grammar/<name>.json or <level>/glossary.json'
+		);
 	}
 	const [, directory = '', kind = '', name = ''] = match;
 
@@ -183,7 +237,7 @@ function fail(file: string, path: string, message: string): ParseResult {
 	return { ok: false, errors: [{ file, path, message }] };
 }
 
-function idsIn(file: ParsedFile): { id: string; path: string }[] {
+function idsIn(file: Exclude<ParsedFile, { kind: 'glossary' }>): { id: string; path: string }[] {
 	if (file.kind === 'words') {
 		return file.deck.words.map((word, i) => ({ id: word.id, path: `words.${i}.id` }));
 	}

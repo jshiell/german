@@ -630,3 +630,53 @@ describe('order result', () => {
 		).toBeUndefined();
 	});
 });
+
+describe('glossary files', () => {
+	const entry = { form: 'ist', base: 'sein', meaning: 'is', reviewed: true };
+	const file = (entries: unknown[], level = 'A1', path = 'a1/glossary.json') => ({
+		path,
+		data: { level, entries }
+	});
+
+	it('land in content', () => {
+		const { errors, content } = validateContent([file([entry])]);
+
+		expect(errors).toEqual([]);
+		expect(content.glossary).toEqual([entry]);
+	});
+
+	it('leave content without a glossary key when there are none', () => {
+		expect(validateContent([]).content).not.toHaveProperty('glossary');
+	});
+
+	it('must have the level of their directory', () => {
+		const { errors } = validateContent([file([entry], 'A2')]);
+
+		expect(errors).toMatchObject([{ file: 'a1/glossary.json', path: 'level' }]);
+	});
+
+	it.each(['Ist', 'zu hause', 'ist.'])('reject the form "%s"', (form) => {
+		const { errors } = validateContent([file([{ ...entry, form }])]);
+
+		expect(errors).toMatchObject([{ path: 'entries.0.form' }]);
+	});
+
+	it('reject a form that another glossary already has', () => {
+		const { errors, content } = validateContent([
+			file([entry]),
+			file([{ ...entry, meaning: 'exists' }], 'A2', 'a2/glossary.json')
+		]);
+
+		expect(errors).toMatchObject([{ file: 'a2/glossary.json', path: 'entries.0.form' }]);
+		expect(content.glossary).toEqual([entry]);
+	});
+
+	it('may hold unreviewed entries in a released level', () => {
+		const { errors } = validateContent([
+			{ path: 'levels.json', data: { released: ['A1'] } },
+			file([{ ...entry, reviewed: false }])
+		]);
+
+		expect(errors).toEqual([]);
+	});
+});
