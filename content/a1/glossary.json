@@ -1,0 +1,1208 @@
+{
+	"level": "A1",
+	"entries": [
+		{
+			"form": "ich",
+			"meaning": "I",
+			"reviewed": false
+		},
+		{
+			"form": "du",
+			"meaning": "you",
+			"reviewed": false
+		},
+		{
+			"form": "er",
+			"meaning": "he; it",
+			"reviewed": false
+		},
+		{
+			"form": "sie",
+			"meaning": "she; they; you (polite); her; them",
+			"reviewed": false
+		},
+		{
+			"form": "es",
+			"meaning": "it",
+			"reviewed": false
+		},
+		{
+			"form": "wir",
+			"meaning": "we",
+			"reviewed": false
+		},
+		{
+			"form": "ihr",
+			"meaning": "you (several people); her; their; to her",
+			"reviewed": false
+		},
+		{
+			"form": "mich",
+			"meaning": "me",
+			"reviewed": false
+		},
+		{
+			"form": "mir",
+			"base": "mich, to me form",
+			"meaning": "me; to me",
+			"reviewed": false
+		},
+		{
+			"form": "dich",
+			"meaning": "you",
+			"reviewed": false
+		},
+		{
+			"form": "dir",
+			"meaning": "you; to you",
+			"reviewed": false
+		},
+		{
+			"form": "ihn",
+			"base": "er, object form",
+			"meaning": "him; it",
+			"reviewed": false
+		},
+		{
+			"form": "ihm",
+			"base": "er, to him form",
+			"meaning": "him; to him; it",
+			"reviewed": false
+		},
+		{
+			"form": "uns",
+			"meaning": "us; to us",
+			"reviewed": false
+		},
+		{
+			"form": "der",
+			"base": "definite article",
+			"meaning": "the; who, which",
+			"reviewed": false
+		},
+		{
+			"form": "die",
+			"base": "definite article",
+			"meaning": "the; who, which",
+			"reviewed": false
+		},
+		{
+			"form": "das",
+			"base": "definite article",
+			"meaning": "the; that, this; which",
+			"reviewed": false
+		},
+		{
+			"form": "den",
+			"base": "definite article",
+			"meaning": "the; whom, which",
+			"reviewed": false
+		},
+		{
+			"form": "dem",
+			"base": "definite article",
+			"meaning": "the; to the",
+			"reviewed": false
+		},
+		{
+			"form": "ein",
+			"base": "indefinite article",
+			"meaning": "a, an; one",
+			"reviewed": false
+		},
+		{
+			"form": "eine",
+			"base": "indefinite article",
+			"meaning": "a, an; one",
+			"reviewed": false
+		},
+		{
+			"form": "einen",
+			"base": "indefinite article",
+			"meaning": "a, an; one",
+			"reviewed": false
+		},
+		{
+			"form": "einer",
+			"base": "indefinite article",
+			"meaning": "a, an; one; someone",
+			"reviewed": false
+		},
+		{
+			"form": "mein",
+			"meaning": "my",
+			"reviewed": false
+		},
+		{
+			"form": "meine",
+			"base": "mein",
+			"meaning": "my",
+			"reviewed": false
+		},
+		{
+			"form": "dein",
+			"meaning": "your",
+			"reviewed": false
+		},
+		{
+			"form": "deine",
+			"base": "dein",
+			"meaning": "your",
+			"reviewed": false
+		},
+		{
+			"form": "deinen",
+			"base": "dein",
+			"meaning": "your",
+			"reviewed": false
+		},
+		{
+			"form": "seine",
+			"base": "sein",
+			"meaning": "his; its",
+			"reviewed": false
+		},
+		{
+			"form": "unser",
+			"meaning": "our",
+			"reviewed": false
+		},
+		{
+			"form": "eure",
+			"base": "euer",
+			"meaning": "your (several people)",
+			"reviewed": false
+		},
+		{
+			"form": "kein",
+			"meaning": "no, not a, not any",
+			"reviewed": false
+		},
+		{
+			"form": "keine",
+			"base": "kein",
+			"meaning": "no, not a, not any",
+			"reviewed": false
+		},
+		{
+			"form": "keinen",
+			"base": "kein",
+			"meaning": "no, not a, not any",
+			"reviewed": false
+		},
+		{
+			"form": "im",
+			"base": "in + dem",
+			"meaning": "in the",
+			"reviewed": false
+		},
+		{
+			"form": "am",
+			"base": "an + dem",
+			"meaning": "at the; on the",
+			"reviewed": false
+		},
+		{
+			"form": "ans",
+			"base": "an + das",
+			"meaning": "to the; onto the",
+			"reviewed": false
+		},
+		{
+			"form": "ins",
+			"base": "in + das",
+			"meaning": "into the; to the",
+			"reviewed": false
+		},
+		{
+			"form": "zum",
+			"base": "zu + dem",
+			"meaning": "to the; for the",
+			"reviewed": false
+		},
+		{
+			"form": "zur",
+			"base": "zu + der",
+			"meaning": "to the; for the",
+			"reviewed": false
+		},
+		{
+			"form": "bin",
+			"base": "sein, ich form",
+			"meaning": "am",
+			"reviewed": false
+		},
+		{
+			"form": "bist",
+			"base": "sein, du form",
+			"meaning": "are",
+			"reviewed": false
+		},
+		{
+			"form": "ist",
+			"base": "sein, er form",
+			"meaning": "is",
+			"reviewed": false
+		},
+		{
+			"form": "seid",
+			"base": "sein, ihr form",
+			"meaning": "are",
+			"reviewed": false
+		},
+		{
+			"form": "war",
+			"base": "sein, past",
+			"meaning": "was",
+			"reviewed": false
+		},
+		{
+			"form": "sind",
+			"base": "sein, wir and sie form",
+			"meaning": "are",
+			"reviewed": false
+		},
+		{
+			"form": "habe",
+			"base": "haben, ich form",
+			"meaning": "have",
+			"reviewed": false
+		},
+		{
+			"form": "hast",
+			"base": "haben, du form",
+			"meaning": "have",
+			"reviewed": false
+		},
+		{
+			"form": "hat",
+			"base": "haben, er form",
+			"meaning": "has",
+			"reviewed": false
+		},
+		{
+			"form": "habt",
+			"base": "haben, ihr form",
+			"meaning": "have",
+			"reviewed": false
+		},
+		{
+			"form": "möchte",
+			"base": "möchten, ich and er form",
+			"meaning": "would like",
+			"reviewed": false
+		},
+		{
+			"form": "möchtest",
+			"base": "möchten, du form",
+			"meaning": "would like",
+			"reviewed": false
+		},
+		{
+			"form": "möchtet",
+			"base": "möchten, ihr form",
+			"meaning": "would like",
+			"reviewed": false
+		},
+		{
+			"form": "kann",
+			"base": "können, ich and er form",
+			"meaning": "can, is able to",
+			"reviewed": false
+		},
+		{
+			"form": "kannst",
+			"base": "können, du form",
+			"meaning": "can, are able to",
+			"reviewed": false
+		},
+		{
+			"form": "könnt",
+			"base": "können, ihr form",
+			"meaning": "can, are able to",
+			"reviewed": false
+		},
+		{
+			"form": "muss",
+			"base": "müssen, ich and er form",
+			"meaning": "must, has to",
+			"reviewed": false
+		},
+		{
+			"form": "soll",
+			"base": "sollen, ich and er form",
+			"meaning": "should, is supposed to",
+			"reviewed": false
+		},
+		{
+			"form": "mag",
+			"base": "mögen, ich and er form",
+			"meaning": "like, likes",
+			"reviewed": false
+		},
+		{
+			"form": "tut",
+			"base": "tun, er form",
+			"meaning": "does; hurts",
+			"reviewed": false
+		},
+		{
+			"form": "gibt",
+			"base": "geben, er form",
+			"meaning": "gives; (with 'it') there is, there are",
+			"reviewed": false
+		},
+		{
+			"form": "weh",
+			"meaning": "sore, painful",
+			"reviewed": false
+		},
+		{
+			"form": "geht",
+			"base": "gehen, er form",
+			"meaning": "goes; walks; is going",
+			"reviewed": false
+		},
+		{
+			"form": "gehe",
+			"base": "gehen, ich form",
+			"meaning": "go; walk",
+			"reviewed": false
+		},
+		{
+			"form": "gehst",
+			"base": "gehen, du form",
+			"meaning": "go; walk",
+			"reviewed": false
+		},
+		{
+			"form": "komme",
+			"base": "kommen, ich form",
+			"meaning": "come",
+			"reviewed": false
+		},
+		{
+			"form": "kommt",
+			"base": "kommen, er and ihr form",
+			"meaning": "comes; come",
+			"reviewed": false
+		},
+		{
+			"form": "kommst",
+			"base": "kommen, du form",
+			"meaning": "come",
+			"reviewed": false
+		},
+		{
+			"form": "wohne",
+			"base": "wohnen, ich form",
+			"meaning": "live, reside",
+			"reviewed": false
+		},
+		{
+			"form": "wohnt",
+			"base": "wohnen, er and ihr form",
+			"meaning": "lives; live",
+			"reviewed": false
+		},
+		{
+			"form": "wohnst",
+			"base": "wohnen, du form",
+			"meaning": "live, reside",
+			"reviewed": false
+		},
+		{
+			"form": "lebt",
+			"base": "leben, er and ihr form",
+			"meaning": "lives; is alive",
+			"reviewed": false
+		},
+		{
+			"form": "lerne",
+			"base": "lernen, ich form",
+			"meaning": "learn, study",
+			"reviewed": false
+		},
+		{
+			"form": "lernt",
+			"base": "lernen, er and ihr form",
+			"meaning": "learns; learn",
+			"reviewed": false
+		},
+		{
+			"form": "spielt",
+			"base": "spielen, er and ihr form",
+			"meaning": "plays; play",
+			"reviewed": false
+		},
+		{
+			"form": "spielst",
+			"base": "spielen, du form",
+			"meaning": "play",
+			"reviewed": false
+		},
+		{
+			"form": "trinke",
+			"base": "trinken, ich form",
+			"meaning": "drink",
+			"reviewed": false
+		},
+		{
+			"form": "trinkt",
+			"base": "trinken, er and ihr form",
+			"meaning": "drinks; drink",
+			"reviewed": false
+		},
+		{
+			"form": "esse",
+			"base": "essen, ich form",
+			"meaning": "eat",
+			"reviewed": false
+		},
+		{
+			"form": "isst",
+			"base": "essen, du and er form",
+			"meaning": "eat, eats",
+			"reviewed": false
+		},
+		{
+			"form": "kocht",
+			"base": "kochen, er and ihr form",
+			"meaning": "cooks; boils",
+			"reviewed": false
+		},
+		{
+			"form": "backt",
+			"base": "backen, er and ihr form",
+			"meaning": "bakes; bake",
+			"reviewed": false
+		},
+		{
+			"form": "lese",
+			"base": "lesen, ich form",
+			"meaning": "read",
+			"reviewed": false
+		},
+		{
+			"form": "liest",
+			"base": "lesen, du and er form",
+			"meaning": "read, reads",
+			"reviewed": false
+		},
+		{
+			"form": "kenne",
+			"base": "kennen, ich form",
+			"meaning": "know (a person or place)",
+			"reviewed": false
+		},
+		{
+			"form": "schläft",
+			"base": "schlafen, er form",
+			"meaning": "sleeps",
+			"reviewed": false
+		},
+		{
+			"form": "schlafe",
+			"base": "schlafen, ich form",
+			"meaning": "sleep",
+			"reviewed": false
+		},
+		{
+			"form": "sitzt",
+			"base": "sitzen, er form",
+			"meaning": "sits",
+			"reviewed": false
+		},
+		{
+			"form": "singt",
+			"base": "singen, er form",
+			"meaning": "sings",
+			"reviewed": false
+		},
+		{
+			"form": "schwimmt",
+			"base": "schwimmen, er form",
+			"meaning": "swims",
+			"reviewed": false
+		},
+		{
+			"form": "läuft",
+			"base": "laufen, er form",
+			"meaning": "runs; walks",
+			"reviewed": false
+		},
+		{
+			"form": "liegt",
+			"base": "liegen, er form",
+			"meaning": "lies; is located",
+			"reviewed": false
+		},
+		{
+			"form": "hängt",
+			"base": "hängen, er form",
+			"meaning": "hangs",
+			"reviewed": false
+		},
+		{
+			"form": "steht",
+			"base": "stehen, er form",
+			"meaning": "stands; says (in writing)",
+			"reviewed": false
+		},
+		{
+			"form": "stehe",
+			"base": "stehen, ich form",
+			"meaning": "stand; (with 'up') get up",
+			"reviewed": false
+		},
+		{
+			"form": "arbeite",
+			"base": "arbeiten, ich form",
+			"meaning": "work",
+			"reviewed": false
+		},
+		{
+			"form": "arbeitet",
+			"base": "arbeiten, er and ihr form",
+			"meaning": "works; work",
+			"reviewed": false
+		},
+		{
+			"form": "suche",
+			"base": "suchen, ich form",
+			"meaning": "search, look for",
+			"reviewed": false
+		},
+		{
+			"form": "besuche",
+			"base": "besuchen, ich form",
+			"meaning": "visit",
+			"reviewed": false
+		},
+		{
+			"form": "besucht",
+			"base": "besuchen, er and ihr form",
+			"meaning": "visits; visit",
+			"reviewed": false
+		},
+		{
+			"form": "beginnt",
+			"base": "beginnen, er form",
+			"meaning": "begins",
+			"reviewed": false
+		},
+		{
+			"form": "regnet",
+			"base": "regnen, er form",
+			"meaning": "rains",
+			"reviewed": false
+		},
+		{
+			"form": "sehe",
+			"base": "sehen, ich form",
+			"meaning": "see; watch",
+			"reviewed": false
+		},
+		{
+			"form": "siehst",
+			"base": "sehen, du form",
+			"meaning": "see; watch",
+			"reviewed": false
+		},
+		{
+			"form": "sieht",
+			"base": "sehen, er form",
+			"meaning": "sees; watches",
+			"reviewed": false
+		},
+		{
+			"form": "fahre",
+			"base": "fahren, ich form",
+			"meaning": "drive, travel, go",
+			"reviewed": false
+		},
+		{
+			"form": "fährst",
+			"base": "fahren, du form",
+			"meaning": "drive, travel, go",
+			"reviewed": false
+		},
+		{
+			"form": "fährt",
+			"base": "fahren, er form",
+			"meaning": "drives, travels, goes",
+			"reviewed": false
+		},
+		{
+			"form": "reise",
+			"base": "reisen, ich form; also die Reise",
+			"meaning": "travel; trip, journey",
+			"reviewed": false
+		},
+		{
+			"form": "brauche",
+			"base": "brauchen, ich form",
+			"meaning": "need",
+			"reviewed": false
+		},
+		{
+			"form": "brauchst",
+			"base": "brauchen, du form",
+			"meaning": "need",
+			"reviewed": false
+		},
+		{
+			"form": "schreibst",
+			"base": "schreiben, du form",
+			"meaning": "write",
+			"reviewed": false
+		},
+		{
+			"form": "schreibt",
+			"base": "schreiben, er and ihr form",
+			"meaning": "writes; write",
+			"reviewed": false
+		},
+		{
+			"form": "mache",
+			"base": "machen, ich form",
+			"meaning": "do; make",
+			"reviewed": false
+		},
+		{
+			"form": "macht",
+			"base": "machen, er and ihr form",
+			"meaning": "does, makes; do, make",
+			"reviewed": false
+		},
+		{
+			"form": "mach",
+			"base": "machen, command",
+			"meaning": "do!; make!",
+			"reviewed": false
+		},
+		{
+			"form": "machst",
+			"base": "machen, du form",
+			"meaning": "do, make",
+			"reviewed": false
+		},
+		{
+			"form": "hilft",
+			"base": "helfen, er form",
+			"meaning": "helps",
+			"reviewed": false
+		},
+		{
+			"form": "schneidet",
+			"base": "schneiden, er form",
+			"meaning": "cuts",
+			"reviewed": false
+		},
+		{
+			"form": "warte",
+			"base": "warten, ich form; also a command",
+			"meaning": "wait",
+			"reviewed": false
+		},
+		{
+			"form": "wartet",
+			"base": "warten, er and ihr form",
+			"meaning": "waits; wait",
+			"reviewed": false
+		},
+		{
+			"form": "fliegt",
+			"base": "fliegen, er form",
+			"meaning": "flies",
+			"reviewed": false
+		},
+		{
+			"form": "höre",
+			"base": "hören, ich form",
+			"meaning": "hear; listen to",
+			"reviewed": false
+		},
+		{
+			"form": "hört",
+			"base": "hören, er and ihr form",
+			"meaning": "hears; hear; listen",
+			"reviewed": false
+		},
+		{
+			"form": "sagst",
+			"base": "sagen, du form",
+			"meaning": "say",
+			"reviewed": false
+		},
+		{
+			"form": "spreche",
+			"base": "sprechen, ich form",
+			"meaning": "speak",
+			"reviewed": false
+		},
+		{
+			"form": "spricht",
+			"base": "sprechen, er form",
+			"meaning": "speaks",
+			"reviewed": false
+		},
+		{
+			"form": "sprichst",
+			"base": "sprechen, du form",
+			"meaning": "speak",
+			"reviewed": false
+		},
+		{
+			"form": "heiße",
+			"base": "heißen, ich form; also from heiß",
+			"meaning": "am called; hot",
+			"reviewed": false
+		},
+		{
+			"form": "heißt",
+			"base": "heißen, du and er form",
+			"meaning": "are called, is called",
+			"reviewed": false
+		},
+		{
+			"form": "versteht",
+			"base": "verstehen, er and ihr form",
+			"meaning": "understands; understand",
+			"reviewed": false
+		},
+		{
+			"form": "nimmt",
+			"base": "nehmen, er form",
+			"meaning": "takes",
+			"reviewed": false
+		},
+		{
+			"form": "nehme",
+			"base": "nehmen, ich form",
+			"meaning": "take",
+			"reviewed": false
+		},
+		{
+			"form": "öffnet",
+			"base": "öffnen, er and ihr form",
+			"meaning": "opens; open",
+			"reviewed": false
+		},
+		{
+			"form": "kaufe",
+			"base": "kaufen, ich form",
+			"meaning": "buy",
+			"reviewed": false
+		},
+		{
+			"form": "kauft",
+			"base": "kaufen, er and ihr form",
+			"meaning": "buys; buy",
+			"reviewed": false
+		},
+		{
+			"form": "rufe",
+			"base": "rufen, ich form",
+			"meaning": "call, shout",
+			"reviewed": false
+		},
+		{
+			"form": "rufst",
+			"base": "rufen, du form",
+			"meaning": "call, shout",
+			"reviewed": false
+		},
+		{
+			"form": "ruft",
+			"base": "rufen, er and ihr form",
+			"meaning": "calls; call, shout",
+			"reviewed": false
+		},
+		{
+			"form": "fragt",
+			"base": "fragen, er and ihr form",
+			"meaning": "asks; ask",
+			"reviewed": false
+		},
+		{
+			"form": "bringt",
+			"base": "bringen, er and ihr form",
+			"meaning": "brings; bring",
+			"reviewed": false
+		},
+		{
+			"form": "kostet",
+			"base": "kosten, er form",
+			"meaning": "costs",
+			"reviewed": false
+		},
+		{
+			"form": "dauert",
+			"base": "dauern, er form",
+			"meaning": "lasts, takes (time)",
+			"reviewed": false
+		},
+		{
+			"form": "scheint",
+			"base": "scheinen, er form",
+			"meaning": "shines; seems",
+			"reviewed": false
+		},
+		{
+			"form": "trage",
+			"base": "tragen, ich form",
+			"meaning": "wear; carry",
+			"reviewed": false
+		},
+		{
+			"form": "trägt",
+			"base": "tragen, er form",
+			"meaning": "wears; carries",
+			"reviewed": false
+		},
+		{
+			"form": "fängt",
+			"base": "fangen, er form",
+			"meaning": "catches; starts (with its separate first part)",
+			"reviewed": false
+		},
+		{
+			"form": "blühen",
+			"meaning": "to bloom, to flower",
+			"reviewed": false
+		},
+		{
+			"form": "ab",
+			"meaning": "from; off, away",
+			"reviewed": false
+		},
+		{
+			"form": "zurück",
+			"meaning": "back",
+			"reviewed": false
+		},
+		{
+			"form": "fern",
+			"meaning": "far; (with 'see') watch television",
+			"reviewed": false
+		},
+		{
+			"form": "da",
+			"meaning": "there; because, since",
+			"reviewed": false
+		},
+		{
+			"form": "hinten",
+			"meaning": "at the back",
+			"reviewed": false
+		},
+		{
+			"form": "abends",
+			"meaning": "in the evening",
+			"reviewed": false
+		},
+		{
+			"form": "frei",
+			"meaning": "free",
+			"reviewed": false
+		},
+		{
+			"form": "freier",
+			"base": "frei",
+			"meaning": "free",
+			"reviewed": false
+		},
+		{
+			"form": "große",
+			"base": "groß",
+			"meaning": "big, large, great",
+			"reviewed": false
+		},
+		{
+			"form": "großen",
+			"base": "groß",
+			"meaning": "big, large, great",
+			"reviewed": false
+		},
+		{
+			"form": "lange",
+			"base": "lang",
+			"meaning": "long; for a long time",
+			"reviewed": false
+		},
+		{
+			"form": "viel",
+			"meaning": "much, a lot",
+			"reviewed": false
+		},
+		{
+			"form": "stark",
+			"meaning": "strong; heavy",
+			"reviewed": false
+		},
+		{
+			"form": "starke",
+			"base": "stark",
+			"meaning": "strong; heavy",
+			"reviewed": false
+		},
+		{
+			"form": "dunkle",
+			"base": "dunkel",
+			"meaning": "dark",
+			"reviewed": false
+		},
+		{
+			"form": "blaue",
+			"base": "blau",
+			"meaning": "blue",
+			"reviewed": false
+		},
+		{
+			"form": "roten",
+			"base": "rot",
+			"meaning": "red",
+			"reviewed": false
+		},
+		{
+			"form": "weißes",
+			"base": "weiß",
+			"meaning": "white",
+			"reviewed": false
+		},
+		{
+			"form": "frisches",
+			"base": "frisch",
+			"meaning": "fresh",
+			"reviewed": false
+		},
+		{
+			"form": "kühl",
+			"meaning": "cool",
+			"reviewed": false
+		},
+		{
+			"form": "bequem",
+			"meaning": "comfortable",
+			"reviewed": false
+		},
+		{
+			"form": "gebrochen",
+			"base": "brechen, past participle",
+			"meaning": "broken",
+			"reviewed": false
+		},
+		{
+			"form": "geschenkt",
+			"base": "schenken, past participle",
+			"meaning": "given as a present",
+			"reviewed": false
+		},
+		{
+			"form": "guten",
+			"base": "gut",
+			"meaning": "good",
+			"reviewed": false
+		},
+		{
+			"form": "gute",
+			"base": "gut",
+			"meaning": "good",
+			"reviewed": false
+		},
+		{
+			"form": "jeden",
+			"base": "jeder",
+			"meaning": "every, each",
+			"reviewed": false
+		},
+		{
+			"form": "pro",
+			"meaning": "per",
+			"reviewed": false
+		},
+		{
+			"form": "plus",
+			"meaning": "plus",
+			"reviewed": false
+		},
+		{
+			"form": "herr",
+			"base": "Herr",
+			"article": "der",
+			"meaning": "Mr; gentleman; lord",
+			"reviewed": false
+		},
+		{
+			"form": "mama",
+			"base": "Mama",
+			"article": "die",
+			"meaning": "mum",
+			"reviewed": false
+		},
+		{
+			"form": "wiedersehen",
+			"base": "auf Wiedersehen",
+			"meaning": "goodbye; seeing again",
+			"reviewed": false
+		},
+		{
+			"form": "hause",
+			"base": "Haus",
+			"meaning": "home",
+			"reviewed": false
+		},
+		{
+			"form": "banane",
+			"base": "Banane",
+			"article": "die",
+			"meaning": "banana",
+			"reviewed": false
+		},
+		{
+			"form": "gras",
+			"base": "Gras",
+			"article": "das",
+			"meaning": "grass",
+			"reviewed": false
+		},
+		{
+			"form": "honig",
+			"base": "Honig",
+			"article": "der",
+			"meaning": "honey",
+			"reviewed": false
+		},
+		{
+			"form": "pizza",
+			"base": "Pizza",
+			"article": "die",
+			"meaning": "pizza",
+			"reviewed": false
+		},
+		{
+			"form": "tennis",
+			"base": "Tennis",
+			"article": "das",
+			"meaning": "tennis",
+			"reviewed": false
+		},
+		{
+			"form": "lied",
+			"base": "Lied",
+			"article": "das",
+			"meaning": "song",
+			"reviewed": false
+		},
+		{
+			"form": "spaß",
+			"base": "Spaß",
+			"article": "der",
+			"meaning": "fun",
+			"reviewed": false
+		},
+		{
+			"form": "schnecke",
+			"base": "Schnecke",
+			"article": "die",
+			"meaning": "snail",
+			"reviewed": false
+		},
+		{
+			"form": "baby",
+			"base": "Baby",
+			"article": "das",
+			"meaning": "baby",
+			"reviewed": false
+		},
+		{
+			"form": "großeltern",
+			"base": "Großeltern",
+			"article": "die",
+			"meaning": "grandparents",
+			"reviewed": false
+		},
+		{
+			"form": "laden",
+			"base": "Laden",
+			"article": "der",
+			"meaning": "shop; to load; to invite (with a prefix)",
+			"reviewed": false
+		},
+		{
+			"form": "euro",
+			"base": "Euro",
+			"article": "der",
+			"meaning": "euro",
+			"reviewed": false
+		},
+		{
+			"form": "kilometer",
+			"base": "Kilometer",
+			"article": "der",
+			"meaning": "kilometre",
+			"reviewed": false
+		},
+		{
+			"form": "anna",
+			"meaning": "Anna (a first name)",
+			"reviewed": false
+		},
+		{
+			"form": "tom",
+			"meaning": "Tom (a first name)",
+			"reviewed": false
+		},
+		{
+			"form": "peter",
+			"meaning": "Peter (a first name)",
+			"reviewed": false
+		},
+		{
+			"form": "maria",
+			"meaning": "Maria (a first name)",
+			"reviewed": false
+		},
+		{
+			"form": "müller",
+			"meaning": "Müller (a family name); miller",
+			"reviewed": false
+		},
+		{
+			"form": "weber",
+			"meaning": "Weber (a family name); weaver",
+			"reviewed": false
+		},
+		{
+			"form": "berlin",
+			"meaning": "Berlin (a city)",
+			"reviewed": false
+		},
+		{
+			"form": "wien",
+			"meaning": "Vienna (a city)",
+			"reviewed": false
+		},
+		{
+			"form": "paris",
+			"meaning": "Paris (a city)",
+			"reviewed": false
+		},
+		{
+			"form": "london",
+			"meaning": "London (a city)",
+			"reviewed": false
+		},
+		{
+			"form": "rom",
+			"meaning": "Rome (a city)",
+			"reviewed": false
+		},
+		{
+			"form": "hamburg",
+			"meaning": "Hamburg (a city)",
+			"reviewed": false
+		}
+	]
+}
