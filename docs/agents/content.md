@@ -8,9 +8,9 @@
 - A grammar item's `noun` goes after `accepted` / `distractors` and before `reviewed`. It is content only: no export or IndexedDB change. `seed.test.ts` requires it on every determiner gap, apart from a few exempt ids, and pins the count per level, so a new determiner item needs `noun` and a bumped count.
 - A noun's `plural` is stored bare: the app adds `die`.
 - Everything in `e2e/content` must be reviewed. It releases no level, so validation accepts an unreviewed fixture and the build silently drops it.
-- A glossary entry gives the meaning of one form that the word lists do not spell out, or spell with the wrong sense: it wins over them at every level, so its `meaning` lists every sense of the form, a noun sense included. A form appears in one glossary only.
+- A glossary entry gives the meaning of one form that the word lists do not spell out, or spell with the wrong sense: it wins over them at every level, so its `meaning` lists every sense a learner is likely to meet, a noun sense included. A form appears in one glossary only.
 - A glossary `meaning` is English only, with no case, gender, number or person label and no article: it shows before a gap is answered. Notes go in `base`.
 - A level listed in `glossed` in `content/levels.json` needs a definition for every clickable word; `npm run validate-content` names the missing ones.
 - Unreviewed glossary entries are allowed in a released level. The build drops them, so their words cannot be clicked in production until reviewed.
-- A level listed in `released` may contain no unreviewed content. The dev server shows unreviewed content and the build drops it.
+- A level listed in `released` may contain no unreviewed words or grammar. The dev server shows unreviewed content and the build drops it.
 - Restart the dev server after adding a content file: it watches only the files that existed at start, because watching the directory breaks `npm run dev` on Vite 8.

@@ -67,6 +67,10 @@ Visible text is unchanged; words become buttons:
 ## Deviations
 
 - Cycle 2: decision 8 says a capitalised word falls back to ignoring case only when nothing matches in the same case, but cycle 2 asks for `Essen` to return noun and verb. Built as the cycle says: a capitalised word matches either case, a lower-case word only a lower-case form.
-- Cycle 10: the fixture also needs a `Hunger` entry, since no word list has it. No e2e fixture sentence has a bracketed cue, so "the cue is not a button" is covered only by the cycle 1 unit test.
+- Cycle 10: the fixture also needs a `Hunger` entry, since no e2e word list has it. No e2e fixture sentence has a bracketed cue, so "the cue is not a button" is covered only by the cycle 1 unit test.
 - Cycle 13: 205 entries, not the estimated 214.
 - Cycle 14: all the review's suggestions applied: 68 entries changed and 10 added, among them `mit`, `noch`, `zu`, `auf` and `an`, which had word-list matches that did not fit A1.
+- Cycle 13 (`3c48456`): the leak check over every gap item found no A1 leak and two elsewhere, from word-list glosses. The B2 one is fixed in `74c313d`; English "will" against the German answer `will` is harmless.
+- Cycle 14 (`298f873`): rare noun senses (`die Habe`, `die Esse`, `die Warte` and others) are left out, against decision 2.
+- After the audit (`74c313d`, user): before a gap is answered, bracketed notes naming a case are hidden.
+- Commits for the notes above: cycle 2 `91ff5ea`, cycle 10 `b393ade`.

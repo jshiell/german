@@ -57,9 +57,9 @@ Install the browser once with `npx playwright install chromium`. `npm run format
 
 ### Adding content
 
-Content is JSON: `content/<level>/words/<topic>.json` for flashcard decks and `content/<level>/grammar/<point-id>.json` for grammar points. `content/levels.json` lists the released levels and the order of decks and points.
+Content is JSON: `content/<level>/words/<topic>.json` for flashcard decks and `content/<level>/grammar/<point-id>.json` for grammar points. `content/<level>/glossary.json` holds definitions for words the lists do not cover. `content/levels.json` lists the released levels and the order of decks and points.
 
-- Every word, point and item has a `reviewed` flag. A released level may contain no unreviewed content. The dev server shows unreviewed content, and the build drops it.
+- Every word, point and item has a `reviewed` flag. A released level may contain no unreviewed words or grammar; glossary entries may wait there. The dev server shows unreviewed content, and the build drops it.
 - `npm run validate-content` checks the files and `npm run content-report` prints how much each level holds and which levels are released.
 - Run `npm run format` after editing JSON, and restart the dev server after adding a file.
 
