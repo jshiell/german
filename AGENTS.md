@@ -27,6 +27,26 @@ Read the file for an area before planning or changing it. More than one row can 
 | `src/lib/flashcards/`, `src/lib/grammar/`, `src/lib/study/`, `src/lib/scheduling/`, `src/lib/SessionDone.svelte`, `src/routes/flashcards/`, `src/routes/grammar/` | `docs/agents/study.md`                |
 | Any page or layout in `src/routes/` (including `src/routes/+page.svelte`), `src/lib/stats/`, `src/lib/focus.ts`, `src/app.css`, `e2e/`                            | `docs/agents/ui.md`                   |
 
+## Rules that apply everywhere
+
+- Never reuse a content id once it has shipped: the validator cannot see history, so this is a process rule.
+- App code reads content only through `import content from 'virtual:content'` (typed by `src/content.d.ts`) and imports types from `src/lib/content/schema.ts`; it never imports `load.ts` or reads files.
+- The progress store opens only from `onMount` (via `#lib/progress/browser.ts`); never at module load. `createScheduler()` is async; create it in `onMount`, not at module load.
+- Two version numbers, bumped separately: the export's `schemaVersion` (`CURRENT_SCHEMA_VERSION`, with a migration step per old version in `export.ts`) and the IndexedDB version passed to `openDB` (with an `upgrade` step). A change to the stored record shape (including the shape of `schedule`) is also an export change, so it bumps both: the IndexedDB version with an `upgrade` step that rewrites rows, and `schemaVersion` with a migration step. Bump only the IndexedDB version for a change the export does not see (for example a new index).
+- `schedule` on a record holds JSON values only (`z.json()`): no `Date`, no functions. Store dates as ISO strings or numbers.
+- Code that needs the time takes a `Clock` (`src/lib/time/clock.ts`) or a plain `now` number: `systemClock` in the app, `fixedClock(at)` in unit tests. Library code never reads the wall clock itself, and app code does not call `Date.now()` or `new Date()` for scheduling or reminders. Do not compute days as `24 * 3600 * 1000`: local days are 23 to 26 hours long.
+- `src/routes/+layout.svelte` wraps every page in one `<main>`; pages do not add their own. There is no site nav and no skip link: `home.spec.ts` finds links by substring, so a nav would break it.
+- Every page and error page sets `<title>` as `<Page> – German Review` (home is "German Review"). A new route needs a row in `e2e/pages.ts`.
+
+## Writing e2e tests
+
+- Drive time with `page.clock`.
+- Use up the allowance with `useUpAllowance` (`e2e/seed.ts`): fixed clock, `test.use({ timezoneId: 'UTC' })`, and an imported log of distinct `card:`/`point:` keys.
+- A finished study or practice screen has two "Back to home" links (layout, top; `SessionDone`, bottom), so tests find the bottom one relative to the screen (`getByTestId('reviewed')` then `xpath=following::a`), never by name alone or `.last()`.
+- Assert a positive "loaded" state before any zero or absence check.
+- Keyboard specs (`e2e/keyboard.spec.ts`) `await expect(target).toBeFocused()` before each key press: saves are async and a key sent early lands on the body.
+- Controls that render only in some state need that state set up first (a chosen level, the `e2e-sein` choice item, a suspended card, `useUpAllowance`).
+
 ## Layout
 
 - Unit tests: colocated `src/**/*.test.ts`, Vitest, `node` environment. Config is the `test` block in `vite.config.ts`.
