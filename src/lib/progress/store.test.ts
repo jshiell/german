@@ -1,7 +1,7 @@
 import 'fake-indexeddb/auto';
 import { randomUUID } from 'node:crypto';
 import { openDB } from 'idb';
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import { parseExport } from '#lib/progress/export.ts';
 import { openProgressStore } from '#lib/progress/idb-store.ts';
 import { cardRecord, runProgressStoreContract } from '#lib/progress/store.contract.ts';
@@ -121,6 +121,26 @@ describe('a stored log entry with a time out of range', () => {
 		]);
 
 		expect(await store.listReviewLog()).toEqual([goodEntry]);
+		store.close();
+	});
+});
+
+describe('a review whose log write fails', () => {
+	it('stores neither the record nor the entry', async () => {
+		const store = await openProgressStore({ name: newName() });
+		const record = cardRecord('brot');
+		const add = vi.spyOn(IDBObjectStore.prototype, 'add').mockImplementation(() => {
+			throw new Error('add failed');
+		});
+
+		try {
+			await expect(store.saveReview({ record, entry: goodEntry })).rejects.toThrow('add failed');
+		} finally {
+			add.mockRestore();
+		}
+
+		expect(await store.getRecord(record.key)).toBeUndefined();
+		expect(await store.listReviewLog()).toEqual([]);
 		store.close();
 	});
 });
