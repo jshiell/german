@@ -46,6 +46,20 @@ describe('agentsNames', () => {
 			{ kind: 'testid', name: 'qux-id' }
 		]);
 	});
+
+	it('extracts classes and attributes from selectors', () => {
+		const text = [
+			'Hooks: `<p class="fooBox">`, `.muted` and `.levels [aria-current=\'true\']`.',
+			'Not selectors: `.json`, `.last()`, `.ts`.'
+		].join('\n');
+
+		expect(agentsNames(text)).toEqual([
+			{ kind: 'class', name: 'fooBox' },
+			{ kind: 'class', name: 'muted' },
+			{ kind: 'class', name: 'levels' },
+			{ kind: 'attribute', name: 'aria-current' }
+		]);
+	});
 });
 
 describe('AGENTS.md', () => {

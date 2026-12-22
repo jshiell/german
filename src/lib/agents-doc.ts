@@ -10,7 +10,7 @@ export function unresolvedPaths(paths: string[], files: string[]): string[] {
 	return paths.filter((path) => (path.includes('/') ? matches(path) === 0 : matches(path) !== 1));
 }
 
-export type DocName = { kind: 'identifier' | 'testid'; name: string };
+export type DocName = { kind: 'identifier' | 'testid' | 'class' | 'attribute'; name: string };
 
 const CAMEL = /^[A-Za-z_$]*[a-z][A-Z][\w$]*$/;
 const SCREAMING = /^[A-Z][A-Z0-9]*(_[A-Z0-9]+)+$/;
@@ -22,6 +22,25 @@ function identifierIn(token: string): string | undefined {
 	return BARE_CALL.exec(token)?.[1] ?? CAMEL_CALL.exec(token)?.[1];
 }
 
+const FILE_EXTENSION = /^\.(ts|svelte|json|md|toml|css)$/;
+
+function selectorNamesIn(token: string): DocName[] {
+	const attributeClasses = [...token.matchAll(/class="([^"]+)"/g)].flatMap((match) =>
+		(match[1] ?? '').split(/\s+/)
+	);
+	const isSelector = token.startsWith('.') && !token.includes('(') && !FILE_EXTENSION.test(token);
+	const selectorClasses = isSelector
+		? [...token.matchAll(/\.([A-Za-z_][\w-]*)/g)].map((match) => match[1] ?? '')
+		: [];
+	const attributes = isSelector
+		? [...token.matchAll(/\[([\w-]+)/g)].map((match) => match[1] ?? '')
+		: [];
+	return [
+		...[...attributeClasses, ...selectorClasses].map((name) => ({ kind: 'class' as const, name })),
+		...attributes.map((name) => ({ kind: 'attribute' as const, name }))
+	];
+}
+
 function namesIn(token: string): DocName[] {
 	const identifier = identifierIn(token);
 	return [
@@ -29,7 +48,8 @@ function namesIn(token: string): DocName[] {
 		...[...token.matchAll(/data-testid="([^"]+)"/g)].map((match) => ({
 			kind: 'testid' as const,
 			name: match[1] ?? ''
-		}))
+		})),
+		...selectorNamesIn(token)
 	];
 }
 
