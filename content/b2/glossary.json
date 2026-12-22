@@ -1413,6 +1413,1423 @@
 			"base": "entzünden, past participle with an ending; also past, er form",
 			"meaning": "inflamed; lit, ignited",
 			"reviewed": false
+		},
+		{
+			"form": "ereignisse",
+			"base": "das Ereignis, plural",
+			"meaning": "events, incidents",
+			"reviewed": false
+		},
+		{
+			"form": "erfordert",
+			"base": "erfordern, er and ihr form; also past participle",
+			"meaning": "requires, demands, calls for; require; required",
+			"reviewed": false
+		},
+		{
+			"form": "erforscht",
+			"base": "erforschen, er and ihr form; also past participle",
+			"meaning": "researches, investigates, explores; research; researched, explored",
+			"reviewed": false
+		},
+		{
+			"form": "ergaben",
+			"base": "ergeben, past, wir and sie form",
+			"meaning": "arose, came about; resulted in, yielded, showed",
+			"reviewed": false
+		},
+		{
+			"form": "erhebliche",
+			"base": "erheblich, with an ending",
+			"meaning": "considerable, substantial, significant",
+			"reviewed": false
+		},
+		{
+			"form": "erhöht",
+			"base": "erhöhen, er and ihr form; also past participle",
+			"meaning": "increases, raises; increase; increased, raised; elevated",
+			"reviewed": false
+		},
+		{
+			"form": "erholen",
+			"meaning": "to recover, recuperate; to relax, rest; recover; relax",
+			"reviewed": false
+		},
+		{
+			"form": "erholung",
+			"base": "Erholung",
+			"article": "die",
+			"meaning": "recovery; rest, relaxation, recreation",
+			"reviewed": false
+		},
+		{
+			"form": "erkennt",
+			"base": "erkennen, er and ihr form; also part of anerkennen",
+			"meaning": "recognizes, realizes, sees; acknowledges, accepts officially",
+			"reviewed": false
+		},
+		{
+			"form": "erkrankung",
+			"base": "Erkrankung",
+			"article": "die",
+			"meaning": "illness, disease; falling ill",
+			"reviewed": false
+		},
+		{
+			"form": "erlaubnis",
+			"base": "Erlaubnis",
+			"article": "die",
+			"meaning": "permission, permit",
+			"reviewed": false
+		},
+		{
+			"form": "ernste",
+			"base": "ernst, with an ending",
+			"meaning": "serious, grave, earnest",
+			"reviewed": false
+		},
+		{
+			"form": "ernsten",
+			"base": "ernst, with an ending",
+			"meaning": "serious, grave, earnest",
+			"reviewed": false
+		},
+		{
+			"form": "erreichte",
+			"base": "erreichen, past, ich and er form",
+			"meaning": "reached, caught; achieved; got hold of",
+			"reviewed": false
+		},
+		{
+			"form": "erscheinen",
+			"meaning": "to appear, turn up; to be published, come out; to seem; appear; seem",
+			"reviewed": false
+		},
+		{
+			"form": "erscheint",
+			"base": "erscheinen, er and ihr form",
+			"meaning": "appears, turns up; is published, comes out; seems",
+			"reviewed": false
+		},
+		{
+			"form": "erschien",
+			"base": "erscheinen, past, er form",
+			"meaning": "appeared, turned up; was published, came out; seemed",
+			"reviewed": false
+		},
+		{
+			"form": "erschienen",
+			"base": "erscheinen, past participle; also past, wir and sie form",
+			"meaning": "appeared, turned up; published, come out; seemed",
+			"reviewed": false
+		},
+		{
+			"form": "erschlossen",
+			"base": "erschließen, past participle",
+			"meaning": "developed, made accessible, opened up; inferred",
+			"reviewed": false
+		},
+		{
+			"form": "ersehnte",
+			"base": "ersehnen, past participle; also as an adjective",
+			"meaning": "longed-for, long-awaited; longed for",
+			"reviewed": false
+		},
+		{
+			"form": "erspartem",
+			"base": "das Ersparte, object form",
+			"meaning": "savings, money saved up",
+			"reviewed": false
+		},
+		{
+			"form": "erspartes",
+			"base": "das Ersparte",
+			"meaning": "savings, money saved up",
+			"reviewed": false
+		},
+		{
+			"form": "erstattete",
+			"base": "erstatten, past, ich and er form",
+			"meaning": "filed, made (a report to the police); reimbursed, refunded",
+			"reviewed": false
+		},
+		{
+			"form": "erstaunlich",
+			"meaning": "astonishing, amazing, remarkable; surprisingly, remarkably",
+			"reviewed": false
+		},
+		{
+			"form": "erstaunlicher",
+			"base": "erstaunlich, with an ending; also comparative",
+			"meaning": "astonishing, amazing, remarkable; more astonishing",
+			"reviewed": false
+		},
+		{
+			"form": "erstmals",
+			"meaning": "for the first time",
+			"reviewed": false
+		},
+		{
+			"form": "erstreckte",
+			"base": "erstrecken, past, ich and er form",
+			"meaning": "stretched, extended, spread",
+			"reviewed": false
+		},
+		{
+			"form": "erwägung",
+			"base": "Erwägung",
+			"article": "die",
+			"meaning": "consideration",
+			"reviewed": false
+		},
+		{
+			"form": "erwähnte",
+			"base": "erwähnen, past, ich and er form; also past participle as an adjective",
+			"meaning": "mentioned",
+			"reviewed": false
+		},
+		{
+			"form": "erwartungen",
+			"base": "die Erwartung, plural",
+			"meaning": "expectations",
+			"reviewed": false
+		},
+		{
+			"form": "eskalierte",
+			"base": "eskalieren, past, ich and er form",
+			"meaning": "escalated",
+			"reviewed": false
+		},
+		{
+			"form": "essbar",
+			"meaning": "edible, eatable",
+			"reviewed": false
+		},
+		{
+			"form": "europa",
+			"meaning": "Europe",
+			"reviewed": false
+		},
+		{
+			"form": "europäischen",
+			"base": "europäisch, with an ending",
+			"meaning": "European",
+			"reviewed": false
+		},
+		{
+			"form": "europas",
+			"base": "Europa, of form",
+			"meaning": "of Europe, Europe's",
+			"reviewed": false
+		},
+		{
+			"form": "expandieren",
+			"meaning": "to expand; expand",
+			"reviewed": false
+		},
+		{
+			"form": "experimenten",
+			"base": "das Experiment, plural",
+			"meaning": "experiments",
+			"reviewed": false
+		},
+		{
+			"form": "experten",
+			"base": "der Experte, plural; also singular, not as the subject",
+			"meaning": "experts; expert",
+			"reviewed": false
+		},
+		{
+			"form": "export",
+			"base": "Export",
+			"article": "der",
+			"meaning": "export, exports, exporting",
+			"reviewed": false
+		},
+		{
+			"form": "fachkräfte",
+			"base": "die Fachkraft, plural",
+			"meaning": "skilled workers, specialists, qualified staff",
+			"reviewed": false
+		},
+		{
+			"form": "fachwelt",
+			"base": "Fachwelt",
+			"article": "die",
+			"meaning": "experts in the field, specialist community",
+			"reviewed": false
+		},
+		{
+			"form": "fakten",
+			"base": "der Fakt, plural",
+			"meaning": "facts",
+			"reviewed": false
+		},
+		{
+			"form": "faktoren",
+			"base": "der Faktor, plural",
+			"meaning": "factors",
+			"reviewed": false
+		},
+		{
+			"form": "fasste",
+			"base": "fassen, past, ich and er form",
+			"meaning": "made, reached (a decision); grasped, took hold of; summed up",
+			"reviewed": false
+		},
+		{
+			"form": "fc",
+			"meaning": "FC, football club",
+			"reviewed": false
+		},
+		{
+			"form": "fehlender",
+			"base": "fehlend, with an ending",
+			"meaning": "missing, lacking, absent",
+			"reviewed": false
+		},
+		{
+			"form": "fehlten",
+			"base": "fehlen, past, wir and sie form",
+			"meaning": "were missing, were absent; were lacking",
+			"reviewed": false
+		},
+		{
+			"form": "feldern",
+			"base": "das Feld, plural",
+			"meaning": "fields",
+			"reviewed": false
+		},
+		{
+			"form": "feldhamster",
+			"base": "der Feldhamster; also plural",
+			"meaning": "European hamster, common hamster",
+			"reviewed": false
+		},
+		{
+			"form": "fielen",
+			"base": "fallen, past, wir and sie form",
+			"meaning": "fell, dropped",
+			"reviewed": false
+		},
+		{
+			"form": "finale",
+			"base": "Finale",
+			"article": "das",
+			"meaning": "final (match); finale",
+			"reviewed": false
+		},
+		{
+			"form": "finanziert",
+			"base": "finanzieren, er and ihr form; also past participle",
+			"meaning": "finances, funds, pays for; finance; financed, funded",
+			"reviewed": false
+		},
+		{
+			"form": "fläche",
+			"base": "Fläche",
+			"article": "die",
+			"meaning": "area, surface; space, land",
+			"reviewed": false
+		},
+		{
+			"form": "flexibel",
+			"meaning": "flexible, flexibly",
+			"reviewed": false
+		},
+		{
+			"form": "flohen",
+			"base": "fliehen, past, wir and sie form",
+			"meaning": "fled, escaped",
+			"reviewed": false
+		},
+		{
+			"form": "fonds",
+			"base": "der Fonds; also plural",
+			"meaning": "investment fund, funds",
+			"reviewed": false
+		},
+		{
+			"form": "fordern",
+			"meaning": "to demand, call for; to challenge; demand; challenge",
+			"reviewed": false
+		},
+		{
+			"form": "fördern",
+			"meaning": "to promote, encourage, support, fund; to extract, mine; promote; support",
+			"reviewed": false
+		},
+		{
+			"form": "forderung",
+			"base": "Forderung",
+			"article": "die",
+			"meaning": "demand, claim",
+			"reviewed": false
+		},
+		{
+			"form": "form",
+			"base": "Form",
+			"article": "die",
+			"meaning": "form, shape; (baking) tin, mould",
+			"reviewed": false
+		},
+		{
+			"form": "forscher",
+			"base": "der Forscher; also plural",
+			"meaning": "researcher, scientist; researchers, scientists",
+			"reviewed": false
+		},
+		{
+			"form": "forscherin",
+			"base": "Forscherin",
+			"article": "die",
+			"meaning": "researcher, scientist",
+			"reviewed": false
+		},
+		{
+			"form": "forschers",
+			"base": "der Forscher, of form",
+			"meaning": "of the researcher, researcher's",
+			"reviewed": false
+		},
+		{
+			"form": "fouls",
+			"base": "das Foul, of form; also plural",
+			"meaning": "foul; fouls",
+			"reviewed": false
+		},
+		{
+			"form": "französische",
+			"base": "französisch, with an ending",
+			"meaning": "French",
+			"reviewed": false
+		},
+		{
+			"form": "freitagmorgen",
+			"base": "Freitagmorgen",
+			"article": "der",
+			"meaning": "Friday morning",
+			"reviewed": false
+		},
+		{
+			"form": "freiwilligen",
+			"base": "der Freiwillige, plural and other noun forms; also freiwillig, with an ending",
+			"meaning": "volunteers; volunteer; voluntary",
+			"reviewed": false
+		},
+		{
+			"form": "freunden",
+			"base": "der Freund, plural",
+			"meaning": "friends",
+			"reviewed": false
+		},
+		{
+			"form": "freundlichen",
+			"base": "freundlich, with an ending",
+			"meaning": "friendly, kind",
+			"reviewed": false
+		},
+		{
+			"form": "fruchtbaren",
+			"base": "fruchtbar, with an ending",
+			"meaning": "fertile, fruitful",
+			"reviewed": false
+		},
+		{
+			"form": "frühjahr",
+			"base": "Frühjahr",
+			"article": "das",
+			"meaning": "spring",
+			"reviewed": false
+		},
+		{
+			"form": "führen",
+			"meaning": "to lead, guide; to run, manage; to keep; to conduct, have (a conversation); lead",
+			"reviewed": false
+		},
+		{
+			"form": "fürchtet",
+			"base": "fürchten, er and ihr form",
+			"meaning": "fears, is afraid; fear, are afraid",
+			"reviewed": false
+		},
+		{
+			"form": "füttert",
+			"base": "füttern, er and ihr form",
+			"meaning": "feeds; feed",
+			"reviewed": false
+		},
+		{
+			"form": "gas",
+			"base": "Gas",
+			"article": "das",
+			"meaning": "gas; accelerator",
+			"reviewed": false
+		},
+		{
+			"form": "gästen",
+			"base": "der Gast, plural",
+			"meaning": "guests, visitors",
+			"reviewed": false
+		},
+		{
+			"form": "gastronomie",
+			"base": "Gastronomie",
+			"article": "die",
+			"meaning": "restaurant and catering trade, hospitality industry; gastronomy",
+			"reviewed": false
+		},
+		{
+			"form": "gedauert",
+			"base": "dauern, past participle",
+			"meaning": "lasted, taken (time)",
+			"reviewed": false
+		},
+		{
+			"form": "gedeckt",
+			"base": "decken, past participle; also as an adjective",
+			"meaning": "set, laid (a table); covered",
+			"reviewed": false
+		},
+		{
+			"form": "geduld",
+			"base": "Geduld",
+			"article": "die",
+			"meaning": "patience",
+			"reviewed": false
+		},
+		{
+			"form": "gegenseitige",
+			"base": "gegenseitig, with an ending",
+			"meaning": "mutual, reciprocal",
+			"reviewed": false
+		},
+		{
+			"form": "gehabt",
+			"base": "haben, past participle",
+			"meaning": "had",
+			"reviewed": false
+		},
+		{
+			"form": "gelöst",
+			"base": "lösen, past participle; also as an adjective",
+			"meaning": "solved; loosened, detached; dissolved; bought (a ticket); relaxed",
+			"reviewed": false
+		},
+		{
+			"form": "gelten",
+			"meaning": "to apply, be valid; to count, be considered; apply; count",
+			"reviewed": false
+		},
+		{
+			"form": "gemälde",
+			"base": "das Gemälde; also plural",
+			"meaning": "painting; paintings",
+			"reviewed": false
+		},
+		{
+			"form": "gemeinde",
+			"base": "Gemeinde",
+			"article": "die",
+			"meaning": "municipality, local authority, community; parish, congregation",
+			"reviewed": false
+		},
+		{
+			"form": "gemeindehaus",
+			"base": "Gemeindehaus",
+			"article": "das",
+			"meaning": "community centre; parish hall",
+			"reviewed": false
+		},
+		{
+			"form": "gemeinden",
+			"base": "die Gemeinde, plural",
+			"meaning": "municipalities, communities; parishes",
+			"reviewed": false
+		},
+		{
+			"form": "gemeinsam",
+			"meaning": "together, jointly; common, shared, joint",
+			"reviewed": false
+		},
+		{
+			"form": "genaue",
+			"base": "genau, with an ending",
+			"meaning": "exact, precise, careful, detailed",
+			"reviewed": false
+		},
+		{
+			"form": "genauso",
+			"meaning": "just as, equally; in exactly the same way",
+			"reviewed": false
+		},
+		{
+			"form": "genehmigt",
+			"base": "genehmigen, past participle; also er and ihr form",
+			"meaning": "approved, authorized; approves; approve",
+			"reviewed": false
+		},
+		{
+			"form": "genutzt",
+			"base": "nutzen, past participle",
+			"meaning": "used, made use of, exploited",
+			"reviewed": false
+		},
+		{
+			"form": "geprüft",
+			"base": "prüfen, past participle",
+			"meaning": "checked, examined, tested",
+			"reviewed": false
+		},
+		{
+			"form": "gereinigt",
+			"base": "reinigen, past participle",
+			"meaning": "cleaned",
+			"reviewed": false
+		},
+		{
+			"form": "gerichtssaal",
+			"base": "Gerichtssaal",
+			"article": "der",
+			"meaning": "courtroom",
+			"reviewed": false
+		},
+		{
+			"form": "gesammelt",
+			"base": "sammeln, past participle",
+			"meaning": "collected, gathered",
+			"reviewed": false
+		},
+		{
+			"form": "geschmeckt",
+			"base": "schmecken, past participle",
+			"meaning": "tasted; tasted good",
+			"reviewed": false
+		},
+		{
+			"form": "geschriebenes",
+			"base": "schreiben, past participle; also as an adjective",
+			"meaning": "written",
+			"reviewed": false
+		},
+		{
+			"form": "gesenkt",
+			"base": "senken, past participle",
+			"meaning": "lowered, reduced, cut",
+			"reviewed": false
+		},
+		{
+			"form": "gesetzes",
+			"base": "das Gesetz, of form",
+			"meaning": "of the law, law's",
+			"reviewed": false
+		},
+		{
+			"form": "gesperrt",
+			"base": "sperren, past participle; also as an adjective",
+			"meaning": "closed, blocked; banned, suspended; locked",
+			"reviewed": false
+		},
+		{
+			"form": "gesprächen",
+			"base": "das Gespräch, plural",
+			"meaning": "conversations, talks, discussions",
+			"reviewed": false
+		},
+		{
+			"form": "gestohlene",
+			"base": "stehlen, past participle; also as an adjective",
+			"meaning": "stolen",
+			"reviewed": false
+		},
+		{
+			"form": "gestohlenen",
+			"base": "stehlen, past participle; also as an adjective",
+			"meaning": "stolen",
+			"reviewed": false
+		},
+		{
+			"form": "gestoppt",
+			"base": "stoppen, past participle",
+			"meaning": "stopped, halted; timed",
+			"reviewed": false
+		},
+		{
+			"form": "gestritten",
+			"base": "streiten, past participle",
+			"meaning": "argued, quarrelled, disputed, debated",
+			"reviewed": false
+		},
+		{
+			"form": "gesucht",
+			"base": "suchen, past participle; also as an adjective",
+			"meaning": "looked for, searched, sought; wanted, in demand",
+			"reviewed": false
+		},
+		{
+			"form": "gesundes",
+			"base": "gesund, with an ending",
+			"meaning": "healthy, sound",
+			"reviewed": false
+		},
+		{
+			"form": "gesundheitszustands",
+			"base": "der Gesundheitszustand, of form",
+			"meaning": "of the state of health, medical condition",
+			"reviewed": false
+		},
+		{
+			"form": "geteilten",
+			"base": "teilen, past participle; also as an adjective",
+			"meaning": "divided, split; shared",
+			"reviewed": false
+		},
+		{
+			"form": "gewährt",
+			"base": "gewähren, er and ihr form; also past participle",
+			"meaning": "grants, gives, allows; grant; granted",
+			"reviewed": false
+		},
+		{
+			"form": "gewann",
+			"base": "gewinnen, past, ich and er form",
+			"meaning": "won; gained, obtained",
+			"reviewed": false
+		},
+		{
+			"form": "gewannen",
+			"base": "gewinnen, past, wir and sie form",
+			"meaning": "gained, obtained, extracted; won",
+			"reviewed": false
+		},
+		{
+			"form": "gewerbegebiet",
+			"base": "Gewerbegebiet",
+			"article": "das",
+			"meaning": "business park, industrial estate, commercial area",
+			"reviewed": false
+		},
+		{
+			"form": "gewerkschaft",
+			"base": "Gewerkschaft",
+			"article": "die",
+			"meaning": "trade union",
+			"reviewed": false
+		},
+		{
+			"form": "gewusst",
+			"base": "wissen, past participle",
+			"meaning": "known",
+			"reviewed": false
+		},
+		{
+			"form": "giftigen",
+			"base": "giftig, with an ending",
+			"meaning": "poisonous, toxic",
+			"reviewed": false
+		},
+		{
+			"form": "gingen",
+			"base": "gehen, past, wir and sie form; also part of vorangehen",
+			"meaning": "went, walked; preceded, went ahead",
+			"reviewed": false
+		},
+		{
+			"form": "glasfasernetz",
+			"base": "Glasfasernetz",
+			"article": "das",
+			"meaning": "fibre-optic network",
+			"reviewed": false
+		},
+		{
+			"form": "glaubt",
+			"base": "glauben, er and ihr form",
+			"meaning": "believes, thinks; believe, think",
+			"reviewed": false
+		},
+		{
+			"form": "goethe",
+			"meaning": "a surname (Goethe, the German poet)",
+			"reviewed": false
+		},
+		{
+			"form": "goldmedaillen",
+			"base": "die Goldmedaille, plural",
+			"meaning": "gold medals",
+			"reviewed": false
+		},
+		{
+			"form": "graue",
+			"base": "grau, with an ending",
+			"meaning": "grey",
+			"reviewed": false
+		},
+		{
+			"form": "grillen",
+			"meaning": "to barbecue, grill; barbecue, grill",
+			"reviewed": false
+		},
+		{
+			"form": "groben",
+			"base": "grob, with an ending",
+			"meaning": "serious, gross; rough, coarse; rude",
+			"reviewed": false
+		},
+		{
+			"form": "größe",
+			"base": "Größe",
+			"article": "die",
+			"meaning": "size; height; greatness",
+			"reviewed": false
+		},
+		{
+			"form": "großem",
+			"base": "groß, with an ending",
+			"meaning": "great, big, large; tall",
+			"reviewed": false
+		},
+		{
+			"form": "großstädten",
+			"base": "die Großstadt, plural",
+			"meaning": "big cities",
+			"reviewed": false
+		},
+		{
+			"form": "gründeten",
+			"base": "gründen, past, wir and sie form",
+			"meaning": "founded, established, set up",
+			"reviewed": false
+		},
+		{
+			"form": "grundgesetz",
+			"base": "Grundgesetz",
+			"article": "das",
+			"meaning": "Basic Law (the German constitution)",
+			"reviewed": false
+		},
+		{
+			"form": "grundrechte",
+			"base": "das Grundrecht, plural",
+			"meaning": "basic rights, fundamental rights",
+			"reviewed": false
+		},
+		{
+			"form": "grundwasser",
+			"base": "Grundwasser",
+			"article": "das",
+			"meaning": "groundwater",
+			"reviewed": false
+		},
+		{
+			"form": "grüßen",
+			"meaning": "to greet, say hello to; greet; send regards",
+			"reviewed": false
+		},
+		{
+			"form": "günstigen",
+			"base": "günstig, with an ending",
+			"meaning": "cheap, inexpensive; favourable",
+			"reviewed": false
+		},
+		{
+			"form": "hafen",
+			"base": "Hafen",
+			"article": "der",
+			"meaning": "harbour, port",
+			"reviewed": false
+		},
+		{
+			"form": "haft",
+			"base": "Haft",
+			"article": "die",
+			"meaning": "imprisonment, custody, detention",
+			"reviewed": false
+		},
+		{
+			"form": "halbe",
+			"base": "halb, with an ending",
+			"meaning": "half",
+			"reviewed": false
+		},
+		{
+			"form": "handeln",
+			"base": "handeln; also das Handeln",
+			"meaning": "to act; to trade, deal; to bargain; to be about; action, conduct",
+			"reviewed": false
+		},
+		{
+			"form": "handelsgesellschaft",
+			"base": "Handelsgesellschaft",
+			"article": "die",
+			"meaning": "trading company",
+			"reviewed": false
+		},
+		{
+			"form": "handelte",
+			"base": "handeln, past, ich and er form",
+			"meaning": "was a matter of, was about; acted; traded, dealt; bargained",
+			"reviewed": false
+		},
+		{
+			"form": "handwerker",
+			"base": "der Handwerker; also plural",
+			"meaning": "tradesman, craftsman; tradespeople, craftspeople",
+			"reviewed": false
+		},
+		{
+			"form": "harmlos",
+			"meaning": "harmless, innocent; harmlessly",
+			"reviewed": false
+		},
+		{
+			"form": "harsche",
+			"base": "harsch, with an ending",
+			"meaning": "harsh",
+			"reviewed": false
+		},
+		{
+			"form": "hätten",
+			"base": "haben, would form, wir and sie; also reported speech",
+			"meaning": "would have; had; have",
+			"reviewed": false
+		},
+		{
+			"form": "hättest",
+			"base": "haben, would form, du",
+			"meaning": "would have; had",
+			"reviewed": false
+		},
+		{
+			"form": "hauptbahnhof",
+			"base": "Hauptbahnhof",
+			"article": "der",
+			"meaning": "main station, central station",
+			"reviewed": false
+		},
+		{
+			"form": "hauptsächlich",
+			"meaning": "mainly, chiefly, mostly; main, principal",
+			"reviewed": false
+		},
+		{
+			"form": "hausarzt",
+			"base": "Hausarzt",
+			"article": "der",
+			"meaning": "family doctor, GP",
+			"reviewed": false
+		},
+		{
+			"form": "haushaltsentwurf",
+			"base": "Haushaltsentwurf",
+			"article": "der",
+			"meaning": "draft budget",
+			"reviewed": false
+		},
+		{
+			"form": "heftig",
+			"meaning": "fierce, violent, intense, heated; fiercely, heavily",
+			"reviewed": false
+		},
+		{
+			"form": "heftige",
+			"base": "heftig, with an ending",
+			"meaning": "fierce, violent, intense, strong, heated",
+			"reviewed": false
+		},
+		{
+			"form": "heizenergie",
+			"base": "Heizenergie",
+			"article": "die",
+			"meaning": "heating energy",
+			"reviewed": false
+		},
+		{
+			"form": "helm",
+			"base": "Helm",
+			"article": "der",
+			"meaning": "helmet",
+			"reviewed": false
+		},
+		{
+			"form": "her",
+			"base": "her; also part of verbs such as herstellen",
+			"meaning": "here, to this place, from; ago; make, produce, manufacture",
+			"reviewed": false
+		},
+		{
+			"form": "herrscht",
+			"base": "herrschen, er and ihr form",
+			"meaning": "there is, prevails; rules, reigns; rule",
+			"reviewed": false
+		},
+		{
+			"form": "hervor",
+			"base": "hervor; also part of verbs such as hervorrufen",
+			"meaning": "out, forth; cause, provoke",
+			"reviewed": false
+		},
+		{
+			"form": "herzen",
+			"base": "das Herz, plural and other noun forms",
+			"meaning": "heart; hearts",
+			"reviewed": false
+		},
+		{
+			"form": "herzkrankheiten",
+			"base": "die Herzkrankheit, plural",
+			"meaning": "heart diseases",
+			"reviewed": false
+		},
+		{
+			"form": "hin",
+			"base": "hin; also part of verbs such as hinweisen",
+			"meaning": "there, to that place; gone; point out, draw attention",
+			"reviewed": false
+		},
+		{
+			"form": "hinweisen",
+			"base": "hinweisen; also der Hinweis, plural",
+			"meaning": "to point out, indicate, refer; point out; hints, tips, pieces of information",
+			"reviewed": false
+		},
+		{
+			"form": "hitzewellen",
+			"base": "die Hitzewelle, plural",
+			"meaning": "heatwaves",
+			"reviewed": false
+		},
+		{
+			"form": "hitziger",
+			"base": "hitzig, with an ending",
+			"meaning": "heated, fiery, hot-tempered",
+			"reviewed": false
+		},
+		{
+			"form": "hochwertige",
+			"base": "hochwertig, with an ending",
+			"meaning": "high-quality",
+			"reviewed": false
+		},
+		{
+			"form": "hohem",
+			"base": "hoch, with an ending",
+			"meaning": "high, great; tall",
+			"reviewed": false
+		},
+		{
+			"form": "hoher",
+			"base": "hoch, with an ending",
+			"meaning": "high, great, heavy; tall",
+			"reviewed": false
+		},
+		{
+			"form": "höhere",
+			"base": "hoch, comparative, with an ending",
+			"meaning": "higher; greater; taller",
+			"reviewed": false
+		},
+		{
+			"form": "höheren",
+			"base": "hoch, comparative, with an ending",
+			"meaning": "higher; greater; taller",
+			"reviewed": false
+		},
+		{
+			"form": "holz",
+			"base": "Holz",
+			"article": "das",
+			"meaning": "wood, timber",
+			"reviewed": false
+		},
+		{
+			"form": "holzpellets",
+			"base": "das Holzpellet, plural",
+			"meaning": "wood pellets",
+			"reviewed": false
+		},
+		{
+			"form": "holzplatten",
+			"base": "die Holzplatte, plural",
+			"meaning": "wooden boards, wooden panels",
+			"reviewed": false
+		},
+		{
+			"form": "hörte",
+			"base": "hören, past, ich and er form; also part of verbs such as zuhören and anhören",
+			"meaning": "heard; listened; listened to",
+			"reviewed": false
+		},
+		{
+			"form": "humor",
+			"base": "Humor",
+			"article": "der",
+			"meaning": "humour, sense of humour",
+			"reviewed": false
+		},
+		{
+			"form": "hunderttausend",
+			"meaning": "a hundred thousand",
+			"reviewed": false
+		},
+		{
+			"form": "ihrem",
+			"base": "ihr, with an ending",
+			"meaning": "her; their; its; your",
+			"reviewed": false
+		},
+		{
+			"form": "ihres",
+			"base": "ihr, with an ending",
+			"meaning": "her; their; its; your",
+			"reviewed": false
+		},
+		{
+			"form": "illegale",
+			"base": "illegal, with an ending",
+			"meaning": "illegal",
+			"reviewed": false
+		},
+		{
+			"form": "infolge",
+			"meaning": "as a result of, owing to, because of",
+			"reviewed": false
+		},
+		{
+			"form": "insektenarten",
+			"base": "die Insektenart, plural",
+			"meaning": "insect species",
+			"reviewed": false
+		},
+		{
+			"form": "instrumente",
+			"base": "das Instrument, plural",
+			"meaning": "instruments",
+			"reviewed": false
+		},
+		{
+			"form": "intensiv",
+			"meaning": "intensive, intense; intensively, heavily",
+			"reviewed": false
+		},
+		{
+			"form": "internationale",
+			"base": "international, with an ending",
+			"meaning": "international",
+			"reviewed": false
+		},
+		{
+			"form": "internationalen",
+			"base": "international, with an ending",
+			"meaning": "international",
+			"reviewed": false
+		},
+		{
+			"form": "jahrelang",
+			"meaning": "for years; lasting years",
+			"reviewed": false
+		},
+		{
+			"form": "jahres",
+			"base": "das Jahr, of form",
+			"meaning": "of the year, year's",
+			"reviewed": false
+		},
+		{
+			"form": "jahresende",
+			"base": "Jahresende",
+			"article": "das",
+			"meaning": "end of the year",
+			"reviewed": false
+		},
+		{
+			"form": "jahrhunderten",
+			"base": "das Jahrhundert, plural",
+			"meaning": "centuries",
+			"reviewed": false
+		},
+		{
+			"form": "jahrzehnte",
+			"base": "das Jahrzehnt, plural",
+			"meaning": "decades",
+			"reviewed": false
+		},
+		{
+			"form": "jahrzehnten",
+			"base": "das Jahrzehnt, plural",
+			"meaning": "decades",
+			"reviewed": false
+		},
+		{
+			"form": "jede",
+			"base": "jeder, with an ending",
+			"meaning": "every, each; everyone",
+			"reviewed": false
+		},
+		{
+			"form": "jedem",
+			"base": "jeder, with an ending",
+			"meaning": "every, each; everyone",
+			"reviewed": false
+		},
+		{
+			"form": "journalistin",
+			"base": "Journalistin",
+			"article": "die",
+			"meaning": "journalist",
+			"reviewed": false
+		},
+		{
+			"form": "jubiläum",
+			"base": "Jubiläum",
+			"article": "das",
+			"meaning": "anniversary, jubilee",
+			"reviewed": false
+		},
+		{
+			"form": "jugendliche",
+			"base": "der Jugendliche, plural and other noun forms; also jugendlich, with an ending",
+			"meaning": "young people, teenagers; young person; youthful",
+			"reviewed": false
+		},
+		{
+			"form": "kabine",
+			"base": "Kabine",
+			"article": "die",
+			"meaning": "changing room, dressing room; cubicle; cabin",
+			"reviewed": false
+		},
+		{
+			"form": "kaisers",
+			"base": "der Kaiser, of form",
+			"meaning": "of the emperor, emperor's",
+			"reviewed": false
+		},
+		{
+			"form": "kalte",
+			"base": "kalt, with an ending",
+			"meaning": "cold",
+			"reviewed": false
+		},
+		{
+			"form": "kämpft",
+			"base": "kämpfen, er and ihr form",
+			"meaning": "fights, struggles; fight, struggle",
+			"reviewed": false
+		},
+		{
+			"form": "kant",
+			"meaning": "a surname (Kant, the German philosopher)",
+			"reviewed": false
+		},
+		{
+			"form": "karosserien",
+			"base": "die Karosserie, plural",
+			"meaning": "car bodies, bodywork",
+			"reviewed": false
+		},
+		{
+			"form": "karte",
+			"base": "Karte",
+			"article": "die",
+			"meaning": "card; ticket; map; menu",
+			"reviewed": false
+		},
+		{
+			"form": "karten",
+			"base": "die Karte, plural",
+			"meaning": "cards; tickets; maps; menus",
+			"reviewed": false
+		},
+		{
+			"form": "kaufentscheidungen",
+			"base": "die Kaufentscheidung, plural",
+			"meaning": "buying decisions, purchasing decisions",
+			"reviewed": false
+		},
+		{
+			"form": "kaufleute",
+			"base": "der Kaufmann, plural",
+			"meaning": "merchants, traders, business people",
+			"reviewed": false
+		},
+		{
+			"form": "kaum",
+			"meaning": "hardly, scarcely, barely",
+			"reviewed": false
+		},
+		{
+			"form": "kehrt",
+			"base": "kehren, er and ihr form; also part of zurückkehren",
+			"meaning": "returns, comes back; turns; sweeps",
+			"reviewed": false
+		},
+		{
+			"form": "keiner",
+			"base": "kein, with an ending",
+			"meaning": "no one, nobody, none; no, not any",
+			"reviewed": false
+		},
+		{
+			"form": "kindes",
+			"base": "das Kind, of form",
+			"meaning": "of the child, child's",
+			"reviewed": false
+		},
+		{
+			"form": "kitas",
+			"base": "die Kita, plural",
+			"meaning": "daycare centres, nurseries",
+			"reviewed": false
+		},
+		{
+			"form": "klappte",
+			"base": "klappen, past, ich and er form",
+			"meaning": "worked out, went well; folded",
+			"reviewed": false
+		},
+		{
+			"form": "klar",
+			"meaning": "clear; clearly; of course, sure",
+			"reviewed": false
+		},
+		{
+			"form": "kleiner",
+			"base": "klein, with an ending; also comparative",
+			"meaning": "small, little; smaller",
+			"reviewed": false
+		},
+		{
+			"form": "kleines",
+			"base": "klein, with an ending",
+			"meaning": "small, little",
+			"reviewed": false
+		},
+		{
+			"form": "klimagesetz",
+			"base": "Klimagesetz",
+			"article": "das",
+			"meaning": "climate law",
+			"reviewed": false
+		},
+		{
+			"form": "klimaschutz",
+			"base": "Klimaschutz",
+			"article": "der",
+			"meaning": "climate protection",
+			"reviewed": false
+		},
+		{
+			"form": "klimawandels",
+			"base": "der Klimawandel, of form",
+			"meaning": "of climate change",
+			"reviewed": false
+		},
+		{
+			"form": "knapp",
+			"meaning": "tight, scarce, short; just under, almost; narrowly, barely; brief",
+			"reviewed": false
+		},
+		{
+			"form": "koalition",
+			"base": "Koalition",
+			"article": "die",
+			"meaning": "coalition",
+			"reviewed": false
+		},
+		{
+			"form": "kohlendioxid",
+			"base": "Kohlendioxid",
+			"article": "das",
+			"meaning": "carbon dioxide",
+			"reviewed": false
+		},
+		{
+			"form": "kommende",
+			"base": "kommend, with an ending",
+			"meaning": "coming, future, next, upcoming",
+			"reviewed": false
+		},
+		{
+			"form": "kommunikation",
+			"base": "Kommunikation",
+			"article": "die",
+			"meaning": "communication",
+			"reviewed": false
+		},
+		{
+			"form": "komplett",
+			"meaning": "complete, whole; completely, totally",
+			"reviewed": false
+		},
+		{
+			"form": "komplizierter",
+			"base": "kompliziert, with an ending; also comparative",
+			"meaning": "complicated, complex; more complicated",
+			"reviewed": false
+		},
+		{
+			"form": "kompromissen",
+			"base": "der Kompromiss, plural",
+			"meaning": "compromises",
+			"reviewed": false
+		},
+		{
+			"form": "konferenz",
+			"base": "Konferenz",
+			"article": "die",
+			"meaning": "conference, meeting",
+			"reviewed": false
+		},
+		{
+			"form": "kongress",
+			"base": "Kongress",
+			"article": "der",
+			"meaning": "conference, congress",
+			"reviewed": false
+		},
+		{
+			"form": "könnte",
+			"base": "können, would form, ich and er",
+			"meaning": "could, might, would be able to",
+			"reviewed": false
+		},
+		{
+			"form": "konnten",
+			"base": "können, past, wir and sie form",
+			"meaning": "could, were able to",
+			"reviewed": false
+		},
+		{
+			"form": "konsequentem",
+			"base": "konsequent, with an ending",
+			"meaning": "consistent, rigorous, determined",
+			"reviewed": false
+		},
+		{
+			"form": "konzentration",
+			"base": "Konzentration",
+			"article": "die",
+			"meaning": "concentration",
+			"reviewed": false
+		},
+		{
+			"form": "konzept",
+			"base": "Konzept",
+			"article": "das",
+			"meaning": "concept, plan; draft",
+			"reviewed": false
+		},
+		{
+			"form": "kräftig",
+			"meaning": "strong, powerful; strongly, sharply, heavily, vigorously",
+			"reviewed": false
+		},
+		{
+			"form": "krankenschwester",
+			"base": "Krankenschwester",
+			"article": "die",
+			"meaning": "nurse",
+			"reviewed": false
 		}
 	]
 }
