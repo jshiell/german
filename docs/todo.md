@@ -4,8 +4,6 @@ Findings from an architecture read of the code, corrected after an independent r
 
 ## Worth changing
 
-4. **AGENTS.md is long.** Plan 45 checks the names it uses against the source; length pruning is still not done (28 KB). Cut what a reader can get from the code, and keep the rules the code does not show.
-
 5. **Content ships in one virtual module.** `vite-plugin.ts` inlines the whole `content/` tree with `JSON.stringify`, so every level is in the bundle though only the stored level is needed. The size is unmeasured: `content/` is 1.1 MB on disk as formatted JSON, so the minified and gzipped transfer will be much smaller. Measure the built chunk first. If it matters, per-level virtual modules loaded by dynamic `import()` would help, at the cost of making the stats and level screens async.
 
 7. **`ProgressStore` is wide.** `store.ts` has 15 methods plus `close`. A type-level split would let the study pages take a narrower type. Corrected split: device state is only `lastExportAt` and `allowance` (not exported, survive an import). `level` is exported and replaced on import. `exportData` and `replaceAll` span all object stores in one transaction, so one implementation still backs the whole interface. Small payoff; do it only if item 1 makes the narrower type useful.

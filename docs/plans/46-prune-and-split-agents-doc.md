@@ -114,4 +114,17 @@ None: no app output changes. `src/readme.test.ts` pins that README links exist a
 
 ## Sizes
 
+Bytes by `wc -c`. Only `AGENTS.md` is loaded every session.
+
+| File | Before | After |
+|---|---|---|
+| `AGENTS.md` | 28494 | 5829 |
+| `docs/agents/content.md` | – | 1494 |
+| `docs/agents/progress-and-marking.md` | – | 1567 |
+| `docs/agents/study.md` | – | 1419 |
+| `docs/agents/ui.md` | – | 1912 |
+| Total | 28494 | 12221 |
+
 ## Deviations
+
+- Cycle 7: the first commit held a bare `+layout.ts` that failed the path check. It was fixed and the commit amended (`5595c9d`) before any later commit.
