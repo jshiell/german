@@ -100,3 +100,16 @@ describe('definition lines', () => {
 		]);
 	});
 });
+
+describe('glossary lookup', () => {
+	it('wins over the word lists, whatever the case', () => {
+		const dictionary = createDictionary({
+			decks: [{ level: 'A1', topic: 't', words: [noun('Essen', 'das')] }],
+			grammar: [],
+			glossary: [{ form: 'essen', base: 'essen', meaning: 'to eat; food', reviewed: true }],
+			released: []
+		});
+
+		expect(dictionary.lookup('Essen')).toEqual([{ base: 'essen', meaning: 'to eat; food' }]);
+	});
+});

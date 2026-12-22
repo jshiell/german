@@ -1,4 +1,4 @@
-import type { Content, Word } from '#lib/content/schema.ts';
+import type { Content, GlossaryEntry, Word } from '#lib/content/schema.ts';
 import { splitWords } from '#lib/glossary/words.ts';
 
 export interface Definition {
@@ -33,6 +33,10 @@ function formsOf(word: Word): [form: string, Definition][] {
 	return forms.filter(([form]) => isSingleWord(form));
 }
 
+function entryDefinition({ base, article, meaning }: GlossaryEntry): Definition {
+	return { ...(base ? { base } : {}), ...(article ? { article } : {}), meaning };
+}
+
 export function createDictionary(content: Content): Dictionary {
 	const byLower = new Map<string, { form: string; definition: Definition }[]>();
 	for (const word of content.decks.flatMap((deck) => deck.words)) {
@@ -42,9 +46,13 @@ export function createDictionary(content: Content): Dictionary {
 		}
 	}
 
+	const glossary = new Map(content.glossary?.map((entry) => [entry.form, entryDefinition(entry)]));
+
 	return {
 		lookup(word) {
 			const text = word.normalize('NFC');
+			const entry = glossary.get(lower(text));
+			if (entry) return [entry];
 			const capitalised = text !== lower(text);
 			return (byLower.get(lower(text)) ?? [])
 				.filter(({ form }) => capitalised || form === text)
