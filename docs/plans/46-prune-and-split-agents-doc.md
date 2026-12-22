@@ -95,6 +95,12 @@ None: no app output changes. `src/readme.test.ts` pins that README links exist a
 | `content.md` | Paragraph split regex and 300-character limit | `grammar/explanation.ts`, `lint.ts` message |
 | `content.md` | `noun` shape, whole-word rule, exempt ids | `NounSchema` and `nounRule` in `schema.ts`, `seed.test.ts` |
 | `content.md` | `virtual:content` typing note, `CONTENT_DIR`, content npm scripts, Prettier reminder | `vite.config.ts`, `package.json`, `npm run lint` message |
+| `progress-and-marking.md` | Where progress lives, how pages open it, `countSkippedRecords` behaviour | `store.ts` doc comments, `idb-store.ts`, `study-session.svelte.ts` |
+| `progress-and-marking.md` | Allowance shape and malformed-value handling | `allowance.ts` (`parseAllowance`) |
+| `progress-and-marking.md` | `mark` outcomes, rule ids, ordering and examples, empty `accepted` | `mark.ts`, `mark.test.ts` |
+| `progress-and-marking.md` | `markChoice` semantics | comment in `mark.ts` |
+| `progress-and-marking.md` | Wrong-answer message, diff algorithm, `prettier-ignore` reason | `WrongTyped.svelte` (markup and comment), `diff.ts`, `diff.test.ts` |
+| `progress-and-marking.md` | Day function descriptions | comments in `day.ts` |
 
 ## Sizes
 
