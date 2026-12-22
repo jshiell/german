@@ -115,7 +115,7 @@
 		},
 		{
 			"form": "bayern",
-			"meaning": "Bavaria",
+			"meaning": "Bavaria; Bayern Munich (a football club)",
 			"reviewed": false
 		},
 		{
@@ -490,8 +490,8 @@
 		},
 		{
 			"form": "gefällt",
-			"base": "gefallen, er form",
-			"meaning": "pleases, is liked",
+			"base": "gefallen, er form; also fällen, past participle",
+			"meaning": "pleases, is liked; felled, cut down",
 			"reviewed": false
 		},
 		{
@@ -1082,7 +1082,7 @@
 		},
 		{
 			"form": "schlägt",
-			"base": "schlagen, er form",
+			"base": "schlagen, er form; also vorschlagen, separated part",
 			"meaning": "hits, beats; suggests",
 			"reviewed": false
 		},
@@ -1393,6 +1393,7 @@
 		},
 		{
 			"form": "vom",
+			"base": "von + dem",
 			"meaning": "from the; of the; by the; about the",
 			"reviewed": false
 		},
@@ -1491,6 +1492,362 @@
 			"form": "zweiten",
 			"base": "zweite, with an ending",
 			"meaning": "second",
+			"reviewed": false
+		},
+		{
+			"form": "abbiegen",
+			"meaning": "to turn (left or right)",
+			"reviewed": false
+		},
+		{
+			"form": "achte",
+			"base": "achte; also achten, command form",
+			"meaning": "eighth; pay attention",
+			"reviewed": false
+		},
+		{
+			"form": "als",
+			"meaning": "than; when; as; as if",
+			"reviewed": false
+		},
+		{
+			"form": "arm",
+			"base": "der Arm; also arm",
+			"meaning": "arm; poor",
+			"reviewed": false
+		},
+		{
+			"form": "besuchen",
+			"meaning": "to visit; to attend",
+			"reviewed": false
+		},
+		{
+			"form": "dauern",
+			"base": "dauern; also andauern, separated part",
+			"meaning": "to last, to take time; to go on",
+			"reviewed": false
+		},
+		{
+			"form": "freundin",
+			"base": "Freundin",
+			"article": "die",
+			"meaning": "female friend; girlfriend",
+			"reviewed": false
+		},
+		{
+			"form": "immer",
+			"meaning": "always; still; increasingly",
+			"reviewed": false
+		},
+		{
+			"form": "kunden",
+			"base": "der Kunde, plural; also with an ending",
+			"meaning": "customers; customer",
+			"reviewed": false
+		},
+		{
+			"form": "lassen",
+			"meaning": "to let; to leave (behind); to have (something done)",
+			"reviewed": false
+		},
+		{
+			"form": "laut",
+			"meaning": "loud; according to",
+			"reviewed": false
+		},
+		{
+			"form": "neu",
+			"meaning": "new; again, afresh",
+			"reviewed": false
+		},
+		{
+			"form": "ob",
+			"meaning": "whether, if; as if",
+			"reviewed": false
+		},
+		{
+			"form": "oben",
+			"meaning": "upstairs; up, above",
+			"reviewed": false
+		},
+		{
+			"form": "paar",
+			"base": "das Paar; also paar",
+			"meaning": "couple, pair; a few",
+			"reviewed": false
+		},
+		{
+			"form": "unten",
+			"meaning": "downstairs; down, below",
+			"reviewed": false
+		},
+		{
+			"form": "vergessen",
+			"base": "vergessen; also past participle",
+			"meaning": "to forget; forgotten",
+			"reviewed": false
+		},
+		{
+			"form": "wie",
+			"meaning": "how, what; as; like, such as",
+			"reviewed": false
+		},
+		{
+			"form": "bei",
+			"base": "bei, + dative",
+			"meaning": "at, with (a person or company); near; among; in, during, when",
+			"reviewed": false
+		},
+		{
+			"form": "etwas",
+			"meaning": "something; some, a little; somewhat, a bit",
+			"reviewed": false
+		},
+		{
+			"form": "groß",
+			"meaning": "big, large; tall; great",
+			"reviewed": false
+		},
+		{
+			"form": "kollegen",
+			"base": "der Kollege, plural; also singular, not as the subject",
+			"meaning": "colleagues; colleague",
+			"reviewed": false
+		},
+		{
+			"form": "kurse",
+			"base": "der Kurs, plural",
+			"meaning": "courses, classes; prices, rates (on the stock exchange)",
+			"reviewed": false
+		},
+		{
+			"form": "mehr",
+			"meaning": "more; any more, any longer",
+			"reviewed": false
+		},
+		{
+			"form": "mensch",
+			"base": "Mensch",
+			"article": "der",
+			"meaning": "person, human being",
+			"reviewed": false
+		},
+		{
+			"form": "menschen",
+			"base": "der Mensch, plural; also singular, not as the subject",
+			"meaning": "people, human beings; person, human being",
+			"reviewed": false
+		},
+		{
+			"form": "nach",
+			"base": "nach, + dative; also part of verbs such as nachgeben",
+			"meaning": "to (a place or direction); after, past; for (a wish or demand); according to, in (an opinion)",
+			"reviewed": false
+		},
+		{
+			"form": "prüfung",
+			"base": "Prüfung",
+			"article": "die",
+			"meaning": "exam, test; check, inspection",
+			"reviewed": false
+		},
+		{
+			"form": "verband",
+			"base": "der Verband; also verbinden, past, er form",
+			"meaning": "bandage; association, federation; connected, linked",
+			"reviewed": false
+		},
+		{
+			"form": "weit",
+			"meaning": "far, a long way; widely",
+			"reviewed": false
+		},
+		{
+			"form": "aus",
+			"base": "+ dative; also part of verbs such as ausfüllen",
+			"meaning": "from, out of; made of; out, off",
+			"reviewed": false
+		},
+		{
+			"form": "bis",
+			"meaning": "until, till; by (a time); as far as, up to",
+			"reviewed": false
+		},
+		{
+			"form": "bitte",
+			"base": "bitte; also bitten, ich form",
+			"meaning": "please; ask",
+			"reviewed": false
+		},
+		{
+			"form": "chefs",
+			"base": "der Chef, plural; also des Chefs",
+			"meaning": "bosses; boss",
+			"reviewed": false
+		},
+		{
+			"form": "danach",
+			"meaning": "afterwards, after that; about that; according to that",
+			"reviewed": false
+		},
+		{
+			"form": "denken",
+			"base": "denken; also das Denken",
+			"meaning": "to think; thinking",
+			"reviewed": false
+		},
+		{
+			"form": "durch",
+			"base": "+ accusative; also part of verbs such as durchführen",
+			"meaning": "through; by, by means of, because of",
+			"reviewed": false
+		},
+		{
+			"form": "gegen",
+			"base": "+ accusative",
+			"meaning": "against; into; around, about (a time)",
+			"reviewed": false
+		},
+		{
+			"form": "gerade",
+			"meaning": "right now, at the moment; just, only just",
+			"reviewed": false
+		},
+		{
+			"form": "gut",
+			"meaning": "good; well",
+			"reviewed": false
+		},
+		{
+			"form": "kommen",
+			"base": "kommen; also das Kommen",
+			"meaning": "to come; coming",
+			"reviewed": false
+		},
+		{
+			"form": "kurz",
+			"meaning": "short; briefly, for a short time",
+			"reviewed": false
+		},
+		{
+			"form": "nachbarn",
+			"base": "der Nachbar, plural and object form",
+			"meaning": "neighbours; neighbour",
+			"reviewed": false
+		},
+		{
+			"form": "patienten",
+			"base": "der Patient, plural and object form",
+			"meaning": "patients; patient",
+			"reviewed": false
+		},
+		{
+			"form": "pünktlich",
+			"meaning": "punctual, on time",
+			"reviewed": false
+		},
+		{
+			"form": "sein",
+			"meaning": "to be; to have; his, its",
+			"reviewed": false
+		},
+		{
+			"form": "stehen",
+			"base": "stehen; also part of aufstehen",
+			"meaning": "to stand; to be written; to get up",
+			"reviewed": false
+		},
+		{
+			"form": "treffen",
+			"base": "treffen; also das Treffen",
+			"meaning": "to meet; to make (a decision); meeting",
+			"reviewed": false
+		},
+		{
+			"form": "um",
+			"base": "+ accusative; also part of um ... zu",
+			"meaning": "at (a time); around; for, about; by (an amount); in order",
+			"reviewed": false
+		},
+		{
+			"form": "werden",
+			"meaning": "to become, to get; will; are, to be",
+			"reviewed": false
+		},
+		{
+			"form": "arbeit",
+			"base": "Arbeit",
+			"article": "die",
+			"meaning": "work; job",
+			"reviewed": false
+		},
+		{
+			"form": "aussteigen",
+			"meaning": "to get off, to get out; to pull out, to withdraw",
+			"reviewed": false
+		},
+		{
+			"form": "danke",
+			"base": "danke; also danken, ich form",
+			"meaning": "thank you, thanks; thank",
+			"reviewed": false
+		},
+		{
+			"form": "einfach",
+			"meaning": "simple, easy; plain; simply, just",
+			"reviewed": false
+		},
+		{
+			"form": "fahren",
+			"base": "fahren; also das Fahren",
+			"meaning": "to go (by vehicle), to travel; to drive; driving",
+			"reviewed": false
+		},
+		{
+			"form": "früh",
+			"meaning": "early; in the morning",
+			"reviewed": false
+		},
+		{
+			"form": "praxis",
+			"base": "Praxis",
+			"article": "die",
+			"meaning": "doctor's surgery; practice (as opposed to theory)",
+			"reviewed": false
+		},
+		{
+			"form": "richtig",
+			"meaning": "right, correct; really",
+			"reviewed": false
+		},
+		{
+			"form": "stellen",
+			"base": "stellen; also die Stelle, plural",
+			"meaning": "to put (upright), to place; to ask (a question); jobs, positions; places",
+			"reviewed": false
+		},
+		{
+			"form": "studenten",
+			"base": "der Student, plural and object form",
+			"meaning": "students; student (university)",
+			"reviewed": false
+		},
+		{
+			"form": "über",
+			"base": "+ acc. or dat.",
+			"meaning": "over, above; about; more than; across, via",
+			"reviewed": false
+		},
+		{
+			"form": "von",
+			"base": "+ dative",
+			"meaning": "from; of; by; about",
+			"reviewed": false
+		},
+		{
+			"form": "vor",
+			"base": "+ acc. or dat.; also part of verbs such as vorschlagen",
+			"meaning": "in front of; before; ago; of, from; with (anger, joy)",
 			"reviewed": false
 		}
 	]

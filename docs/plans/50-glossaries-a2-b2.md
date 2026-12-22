@@ -73,3 +73,8 @@ All are content or documents. The red check of a draft cycle is the list of miss
 None. More German words become buttons; no visible text outside the definition line changes. The browser tests run over their own fixture content (`e2e/content`), which this plan does not touch.
 
 ## Deviations
+
+- Cycle 3: fixes that only B1 or B2 sentences needed (among them `danach`, `denken`, `kommen`) went into the A2 glossary, against decision 4, as the B1 and B2 files did not exist yet.
+- Cycle 3: usage notes the review did not flag were also removed from `gibt`, `geht`, `kauft` and `fern`, and a second pass over the changed forms added senses to `auf`, `an`, `sein` and `tut`.
+- Cycle 3: with every A1 and A2 entry marked reviewed, the content chunk is 524 kB minified and 141 kB gzip (plan 48: 480 and 131). Projected with B1 and B2: about 640 kB and 170 kB.
+- Cycle 3: until the entries are reviewed, production shows the word-list senses the review found wrong. The only leak left in the reviewed-only build is English "will" against the German answer `will`, which is harmless.

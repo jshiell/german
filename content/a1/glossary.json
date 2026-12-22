@@ -93,13 +93,13 @@
 		{
 			"form": "das",
 			"base": "definite article; also a pronoun",
-			"meaning": "the; that, this; which",
+			"meaning": "the; that, this; which, who",
 			"reviewed": false
 		},
 		{
 			"form": "den",
 			"base": "definite article; also a pronoun",
-			"meaning": "the; whom, which; that one",
+			"meaning": "the; to the; whom, which; that one",
 			"reviewed": false
 		},
 		{
@@ -111,7 +111,7 @@
 		{
 			"form": "ein",
 			"base": "indefinite article; also part of verbs such as einkaufen",
-			"meaning": "a, an; one; in (as the last part of a verb)",
+			"meaning": "a, an; one; in",
 			"reviewed": false
 		},
 		{
@@ -202,7 +202,7 @@
 		},
 		{
 			"form": "am",
-			"base": "an + dem",
+			"base": "an + dem; also before forms such as schnellsten",
 			"meaning": "at the; on the; in the; by the; on (a day)",
 			"reviewed": false
 		},
@@ -233,19 +233,19 @@
 		{
 			"form": "bin",
 			"base": "sein, ich form",
-			"meaning": "am",
+			"meaning": "am; have",
 			"reviewed": false
 		},
 		{
 			"form": "bist",
 			"base": "sein, du form",
-			"meaning": "are",
+			"meaning": "are; have",
 			"reviewed": false
 		},
 		{
 			"form": "ist",
 			"base": "sein, er form",
-			"meaning": "is",
+			"meaning": "is; has",
 			"reviewed": false
 		},
 		{
@@ -263,7 +263,7 @@
 		{
 			"form": "sind",
 			"base": "sein, wir and sie form",
-			"meaning": "are",
+			"meaning": "are; have",
 			"reviewed": false
 		},
 		{
@@ -346,14 +346,14 @@
 		},
 		{
 			"form": "tut",
-			"base": "tun, er and ihr form",
-			"meaning": "does; do; (with 'sore') hurts, hurt",
+			"base": "tun, er and ihr form; also part of wehtun",
+			"meaning": "does; do; hurts, hurt; acts, pretends",
 			"reviewed": false
 		},
 		{
 			"form": "gibt",
 			"base": "geben, er form",
-			"meaning": "gives; (with 'it') there is, there are",
+			"meaning": "gives; there is, there are",
 			"reviewed": false
 		},
 		{
@@ -364,7 +364,7 @@
 		{
 			"form": "geht",
 			"base": "gehen, er and ihr form",
-			"meaning": "goes, walks; go, walk; (in 'how goes it?') is, are, as in 'how are you?'",
+			"meaning": "goes, walks; go, walk; is, are",
 			"reviewed": false
 		},
 		{
@@ -387,8 +387,8 @@
 		},
 		{
 			"form": "kommt",
-			"base": "kommen, er and ihr form",
-			"meaning": "comes; come; arrives (with a short word at the end)",
+			"base": "kommen, er and ihr form; also ankommen, separated part",
+			"meaning": "comes; come; arrives",
 			"reviewed": false
 		},
 		{
@@ -436,7 +436,7 @@
 		{
 			"form": "spielt",
 			"base": "spielen, er and ihr form",
-			"meaning": "plays; play",
+			"meaning": "plays; play; is set, takes place",
 			"reviewed": false
 		},
 		{
@@ -496,7 +496,7 @@
 		{
 			"form": "kenne",
 			"base": "kennen, ich form",
-			"meaning": "know (a person or place)",
+			"meaning": "know, am familiar with",
 			"reviewed": false
 		},
 		{
@@ -543,20 +543,20 @@
 		},
 		{
 			"form": "hängt",
-			"base": "hängen, er and ihr form",
-			"meaning": "hangs; hang",
+			"base": "hängen, er and ihr form; also part of abhängen",
+			"meaning": "hangs; hang; depends, depend",
 			"reviewed": false
 		},
 		{
 			"form": "steht",
-			"base": "stehen, er and ihr form",
-			"meaning": "stands; stand; is (in a place, or of a score); says (in writing)",
+			"base": "stehen, er and ihr form; also aufstehen, separated part",
+			"meaning": "stands; stand; is (in a place, or of a score); says (in writing); gets up",
 			"reviewed": false
 		},
 		{
 			"form": "stehe",
-			"base": "stehen, ich form",
-			"meaning": "stand; (with 'up') get up",
+			"base": "stehen, ich form; also aufstehen, separated part",
+			"meaning": "stand; get up",
 			"reviewed": false
 		},
 		{
@@ -628,19 +628,19 @@
 		{
 			"form": "fährst",
 			"base": "fahren, du form",
-			"meaning": "drive, travel, go; depart (with a short word at the end)",
+			"meaning": "drive, travel, go; depart",
 			"reviewed": false
 		},
 		{
 			"form": "fährt",
-			"base": "fahren, er form",
-			"meaning": "drives, travels, goes",
+			"base": "fahren, er form; also abfahren, separated part",
+			"meaning": "drives, travels, goes; rides; leaves, departs",
 			"reviewed": false
 		},
 		{
 			"form": "reise",
-			"base": "reisen, ich form; also die Reise",
-			"meaning": "travel; trip, journey",
+			"base": "die Reise; also reisen, ich form",
+			"meaning": "trip, journey; travel",
 			"reviewed": false
 		},
 		{
@@ -669,20 +669,20 @@
 		},
 		{
 			"form": "mache",
-			"base": "machen, ich form",
-			"meaning": "do; make",
+			"base": "machen, ich form; also command form; also zumachen, separated part",
+			"meaning": "do; make; close, shut",
 			"reviewed": false
 		},
 		{
 			"form": "macht",
 			"base": "machen, er and ihr form; also die Macht",
-			"meaning": "does, makes; do, make; power",
+			"meaning": "does, makes; do, make; matters, bothers; power",
 			"reviewed": false
 		},
 		{
 			"form": "mach",
-			"base": "machen, command",
-			"meaning": "do!; make!; open! (with a short word at the end)",
+			"base": "machen, command form; also part of aufmachen and zumachen",
+			"meaning": "do; make; open; close, shut",
 			"reviewed": false
 		},
 		{
@@ -802,7 +802,7 @@
 		{
 			"form": "kauft",
 			"base": "kaufen, er and ihr form",
-			"meaning": "buys; buy; does the shopping (with a short word at the end)",
+			"meaning": "buys; buy; does the shopping",
 			"reviewed": false
 		},
 		{
@@ -867,8 +867,8 @@
 		},
 		{
 			"form": "fängt",
-			"base": "fangen, er form",
-			"meaning": "catches; begins, starts (with a short word at the end)",
+			"base": "fangen, er form; also anfangen, separated part",
+			"meaning": "catches; begins, starts",
 			"reviewed": false
 		},
 		{
@@ -878,7 +878,8 @@
 		},
 		{
 			"form": "ab",
-			"meaning": "from; off, away",
+			"base": "ab; also part of verbs such as abfahren",
+			"meaning": "off, away; down; from",
 			"reviewed": false
 		},
 		{
@@ -888,7 +889,7 @@
 		},
 		{
 			"form": "fern",
-			"meaning": "far; (with 'see') watch television",
+			"meaning": "far; watch television",
 			"reviewed": false
 		},
 		{
@@ -1129,9 +1130,8 @@
 		},
 		{
 			"form": "laden",
-			"base": "Laden",
-			"article": "der",
-			"meaning": "shop; to load; to charge (a battery)",
+			"base": "laden; also der Laden",
+			"meaning": "to load; to charge (a battery); shop",
 			"reviewed": false
 		},
 		{
@@ -1246,13 +1246,14 @@
 		},
 		{
 			"form": "auf",
-			"meaning": "on, on top of; onto; up; open",
+			"base": "auf; also part of verbs such as aufstehen",
+			"meaning": "on, on top of; onto; at (a party, a market); for; to; up; open",
 			"reviewed": false
 		},
 		{
 			"form": "an",
 			"base": "an; also part of verbs such as ankommen",
-			"meaning": "at, on, by; to; on (switched on)",
+			"meaning": "at, on, by; to; of, about; in (interest, belief); on (switched on)",
 			"reviewed": false
 		},
 		{
