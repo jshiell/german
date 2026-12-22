@@ -65,3 +65,5 @@ Visible text is unchanged; words become buttons:
 - `keyboard.spec.ts:29-57`: the accessible descriptions stay; the Tab steps after Next change (decision 10, cycle 10).
 
 ## Deviations
+
+- Cycle 2: decision 8 says a capitalised word falls back to ignoring case only when nothing matches in the same case, but cycle 2 asks for `Essen` to return noun and verb. Built as the cycle says: a capitalised word matches either case, a lower-case word only a lower-case form.

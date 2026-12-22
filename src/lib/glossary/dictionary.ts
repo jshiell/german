@@ -1,0 +1,54 @@
+import type { Content, Word } from '#lib/content/schema.ts';
+import { splitWords } from '#lib/glossary/words.ts';
+
+export interface Definition {
+	base?: string;
+	article?: string;
+	meaning: string;
+	plural?: true;
+}
+
+export interface Dictionary {
+	lookup(word: string): Definition[];
+}
+
+const isSingleWord = (text: string) => splitWords(text).filter((s) => s.word).length === 1;
+
+const lower = (text: string) => text.toLocaleLowerCase('de');
+
+function definition(word: Word): Definition {
+	return {
+		base: word.lemma,
+		...(word.article ? { article: word.article } : {}),
+		meaning: word.gloss
+	};
+}
+
+/** The forms a word list spells out for one word; the lemma wins over an identical plural. */
+function formsOf(word: Word): [form: string, Definition][] {
+	const lemma = word.lemma.replace(/^sich /, '').normalize('NFC');
+	const plural = word.plural?.normalize('NFC');
+	const forms: [string, Definition][] = [[lemma, definition(word)]];
+	if (plural && plural !== lemma) forms.push([plural, { ...definition(word), plural: true }]);
+	return forms.filter(([form]) => isSingleWord(form));
+}
+
+export function createDictionary(content: Content): Dictionary {
+	const byLower = new Map<string, { form: string; definition: Definition }[]>();
+	for (const word of content.decks.flatMap((deck) => deck.words)) {
+		for (const [form, found] of formsOf(word)) {
+			const key = lower(form);
+			byLower.set(key, [...(byLower.get(key) ?? []), { form, definition: found }]);
+		}
+	}
+
+	return {
+		lookup(word) {
+			const text = word.normalize('NFC');
+			const capitalised = text !== lower(text);
+			return (byLower.get(lower(text)) ?? [])
+				.filter(({ form }) => capitalised || form === text)
+				.map((match) => match.definition);
+		}
+	};
+}
