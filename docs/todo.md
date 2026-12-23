@@ -4,13 +4,12 @@
 
 From a review of the code at `191a2e6` on 2026-12-23. The structure is sound; no restructuring is needed. None of these is planned or approved yet.
 
-Suggested order: R2 to R4 as one plan, with a failing test for each, then R5 to R8 as a second.
+Suggested order: R3 and R4 as one plan, with a failing test for each, then R5 to R8 as a second.
 
 ### Fix first
 
 Reproduced in a browser or measured, except where marked.
 
-- **R2. The home page slows down as progress grows.** With 600 B1 cards learned and today's session finished, `studyCounts` took about 1.7 s in Node on synthetic data, and 0.12 s with the time zone passed in. `dayKey` looks up the device's time zone on every call, and `studyCounts` recounts today's new items for every deck. Look up the zone once per calculation and count new items once. Do not cache the zone for good: days follow the device when it travels.
 - **R3. Settings hides failed saves.** With storage writes failing, choosing a level showed it as selected with no error, and a failed import showed nothing. Export has the same missing error handling (not tested), and it is the only backup. Catch and show errors in all three handlers.
 - **R4. Jumping through browser history mixes up exercises.** Going back several entries, from one point's practice to another's, showed the first point's title over the second's sentence. Kit reuses the page, but the session is built only once. Wrap the page in `{#key}` on the point id. The deck, deck study and gender drill pages follow the same pattern, so they probably need it too (not tested).
 

@@ -12,5 +12,6 @@
 - `mark` applies its spelling and case rules to the accepted variant only, never to what the learner typed. Articles and punctuation are the caller's concern.
 - A case-only difference is accepted with a note for every word, because `mark` does not know word class: a lower-case noun passes, and so would the wrong one of `Sie`/`sie` in a grammar gap.
 - A wrong typed answer is diffed against the displayed first form only, so for a noun a bare miss also marks the article as missing, and a near-miss of an alternative shows extra red.
-- Unit tests pass an explicit time zone to the day functions, so results do not depend on the machine.
+- Unit tests pass an explicit time zone to the day functions, so results do not depend on the machine. Tests of the default zone count the lookups or mock it instead.
+- A calculation that reads many dates takes its zone as a `runtimeTimeZone` default and passes it down: the lookup is slow. Nothing keeps the zone between calls, because days follow the device when it travels.
 - `nextDayKey(dayKey(at))` can differ from `dayKey(startOfNextDay(at))` when a zone skips a whole date (for example `Pacific/Apia`, 2011-12-30).
