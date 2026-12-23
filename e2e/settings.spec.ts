@@ -292,3 +292,21 @@ test('a backup that downloads but is not recorded says so', async ({ page }) => 
 	);
 	await expect(page.getByTestId('export-reminder')).toBeVisible();
 });
+
+test('a failed import write is shown and keeps the existing data', async ({ page }) => {
+	await page.goto('/settings');
+	await page.getByLabel('Import progress').setInputFiles(exportFile(validExport));
+	await expect(page.getByText('Progress imported')).toBeVisible();
+	await breakStorage(page, 'put');
+
+	await page
+		.getByLabel('Import progress')
+		.setInputFiles(exportFile({ ...validExport, settings: { level: 'B1' } }));
+
+	await expect(page.getByRole('alert')).toHaveText(
+		'Import failed: Quota exceeded. Your existing progress is unchanged.'
+	);
+	await expect(page.getByText('Progress imported')).toHaveCount(0);
+	await page.reload();
+	await expect(levelRadio(page, 'A2')).toBeChecked();
+});

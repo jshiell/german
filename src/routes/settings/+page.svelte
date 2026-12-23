@@ -63,14 +63,19 @@
 		if (!file) return;
 		imported = false;
 		importError = null;
-		const result = parseExport(await file.text());
-		if (!result.ok) {
-			importError = result.error;
+		try {
+			const result = parseExport(await file.text());
+			if (!result.ok) {
+				importError = result.error;
+				return;
+			}
+			const store = await getProgressStore();
+			await store.replaceAll(result.data);
+			savedLevel = level = result.data.settings.level;
+		} catch (error) {
+			importError = errorMessage(error);
 			return;
 		}
-		const store = await getProgressStore();
-		await store.replaceAll(result.data);
-		savedLevel = level = result.data.settings.level;
 		levelSaved = false;
 		imported = true;
 		await refreshReminder();
