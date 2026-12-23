@@ -5,6 +5,7 @@
 - A stored row that fails `ProgressRecordSchema` is treated as absent by reads and left out of the export, so a bad record does not stop a backup re-importing, and the row is lost. Review log entries that fail `ReviewLogEntrySchema` are likewise left out of reads and the export, without a note, so they are lost from a backup. `hasProgress` still counts raw rows, so a damaged row can trigger the export reminder.
 - `idb` has no injectable factory, so store tests `import 'fake-indexeddb/auto'` and use a unique database name per test. The shared contract is `store.contract.ts`.
 - The export file is the only backup path; there is no server. `lastExportAt` and `allowance` are device state: not exported, and they survive an import, so changing them needs no version bump.
+- Every Settings action catches its own failure and shows it, and a new action must too. A failure after the action has succeeded (recording the export date, refreshing the reminder) must not report the action as failed.
 - Dev databases can go stale after a structure change: delete the `german-progress` database in the browser's devtools.
 
 ## Marking and time

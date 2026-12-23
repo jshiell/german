@@ -4,13 +4,12 @@
 
 From a review of the code at `191a2e6` on 2026-12-23. The structure is sound; no restructuring is needed. None of these is planned or approved yet.
 
-Suggested order: R3 and R4 as one plan, with a failing test for each, then R5 to R8 as a second.
+Suggested order: R4 as one plan, with a failing test, then R5 to R8 as a second.
 
 ### Fix first
 
 Reproduced in a browser or measured, except where marked.
 
-- **R3. Settings hides failed saves.** With storage writes failing, choosing a level showed it as selected with no error, and a failed import showed nothing. Export has the same missing error handling (not tested), and it is the only backup. Catch and show errors in all three handlers.
 - **R4. Jumping through browser history mixes up exercises.** Going back several entries, from one point's practice to another's, showed the first point's title over the second's sentence. Kit reuses the page, but the session is built only once. Wrap the page in `{#key}` on the point id. The deck, deck study and gender drill pages follow the same pattern, so they probably need it too (not tested).
 
 ### Then strengthen the design
