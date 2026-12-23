@@ -7,7 +7,7 @@ Check of every entry in `content/b1/glossary.json` against the English and Germa
 - Entries checked: 445.
 - Sources: both Wiktionaries only 422, English only 2, German only 3, with a web page besides or instead 18.
 - Findings to apply: 12. Not applied: 0. Unresolved: 0.
-- Web searches: 11, with further dictionary pages opened directly (DWDS, PONS, Langenscheidt, Wiktionary).
+- Entries with recorded search queries: 11, with further dictionary pages opened directly (DWDS, PONS, Langenscheidt, Wiktionary).
 - Planted errors: 5 of 5 caught (wrong article, wrong lemma, two false senses, one missing sense).
 
 ## Findings

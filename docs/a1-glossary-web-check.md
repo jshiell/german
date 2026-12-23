@@ -7,7 +7,7 @@ Check of every entry in `content/a1/glossary.json` against the English and Germa
 - Entries checked: 215.
 - Sources: both Wiktionaries only 204, English only 1, German only 0, with a web page besides or instead 10.
 - Findings to apply: 18. Not applied: 1. Unresolved: 0.
-- Web searches: 2, with further dictionary pages opened directly (vorhaben, leidtun, zurückkommen, wiedersehen, mitkommen).
+- Entries with recorded search queries: 4, with further dictionary pages opened directly (vorhaben, leidtun, zurückkommen, wiedersehen, mitkommen).
 - Planted errors: 5 of 5 caught (wrong article, wrong lemma, two false senses, one missing sense). The `weber` catch was not blind: that reviewer had seen the real entry in the repository.
 
 ## Findings
