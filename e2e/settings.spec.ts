@@ -140,7 +140,7 @@ test('importing a valid export confirms it and selects the imported level', asyn
 	).toBeChecked();
 });
 
-async function breakStorage(page: Page, method: 'put' | 'getAll') {
+async function breakStorage(page: Page, method: 'put' | 'getAll' | 'count') {
 	await expect(page.getByTestId('persistence-status')).not.toBeEmpty();
 	await page.evaluate((name) => {
 		const prototype = IDBObjectStore.prototype as unknown as Record<string, unknown>;
@@ -336,4 +336,23 @@ test('a file that failed to import can be chosen again', async ({ page }) => {
 
 	await expect(page.getByRole('alert')).toContainText('Import failed');
 	await expect(input).toHaveValue('');
+});
+
+test('a reminder that cannot be read does not fail the import', async ({ page }) => {
+	await page.goto('/settings');
+	await breakStorage(page, 'count');
+
+	await page.getByLabel('Import progress').setInputFiles(exportFile(validExport));
+
+	await expect(page.getByText('Progress imported')).toBeVisible();
+	await expect(page.getByRole('alert')).toHaveText(
+		'Progress storage is unavailable: Quota exceeded'
+	);
+
+	await repairStorage(page);
+	const download = page.waitForEvent('download');
+	await page.getByRole('button', { name: 'Export progress' }).click();
+	await download;
+
+	await expect(page.getByRole('alert')).toHaveCount(0);
 });

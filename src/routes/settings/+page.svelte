@@ -112,12 +112,17 @@
 	}
 
 	async function refreshReminder() {
-		const store = await getProgressStore();
-		const [hasProgress, lastExportAt] = await Promise.all([
-			store.hasProgress(),
-			store.getLastExportAt()
-		]);
-		reminderDue = exportReminderDue({ now: systemClock.now(), lastExportAt, hasProgress });
+		try {
+			const store = await getProgressStore();
+			const [hasProgress, lastExportAt] = await Promise.all([
+				store.hasProgress(),
+				store.getLastExportAt()
+			]);
+			reminderDue = exportReminderDue({ now: systemClock.now(), lastExportAt, hasProgress });
+			storeError = null;
+		} catch (error) {
+			storeError = errorMessage(error);
+		}
 	}
 
 	function errorMessage(error: unknown) {
