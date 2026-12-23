@@ -195,6 +195,7 @@
 		},
 		{
 			"form": "biegen",
+			"base": "biegen; also abbiegen, separated part",
 			"meaning": "to turn; to bend",
 			"reviewed": false
 		},
@@ -230,8 +231,8 @@
 		},
 		{
 			"form": "bringe",
-			"base": "bringen, ich form; also mitbringen, separated part",
-			"meaning": "bring, take",
+			"base": "bringen, ich form; also mitbringen and rausbringen, separated part",
+			"meaning": "bring, take; take out",
 			"reviewed": false
 		},
 		{
@@ -369,7 +370,7 @@
 		},
 		{
 			"form": "fällt",
-			"base": "fallen, er form",
+			"base": "fallen, er form; also schwerfallen, separated part",
 			"meaning": "falls, drops; is hard or easy for",
 			"reviewed": false
 		},
@@ -631,7 +632,7 @@
 		{
 			"form": "getroffen",
 			"base": "treffen, past participle",
-			"meaning": "met; hit",
+			"meaning": "met; hit; made (a decision)",
 			"reviewed": false
 		},
 		{
@@ -649,7 +650,7 @@
 		{
 			"form": "gewohnt",
 			"base": "wohnen, past participle; also as an adjective",
-			"meaning": "lived; used to, usual",
+			"meaning": "lived, stayed; used to, usual",
 			"reviewed": false
 		},
 		{
@@ -722,7 +723,7 @@
 		},
 		{
 			"form": "hebe",
-			"base": "heben, ich form",
+			"base": "heben, ich form; also abheben, separated part",
 			"meaning": "lift, raise; withdraw",
 			"reviewed": false
 		},
@@ -757,7 +758,7 @@
 		},
 		{
 			"form": "hole",
-			"base": "holen, ich form",
+			"base": "holen, ich form; also abholen, separated part",
 			"meaning": "get, fetch; pick up, collect",
 			"reviewed": false
 		},
@@ -883,7 +884,7 @@
 		},
 		{
 			"form": "leid",
-			"base": "leid; also das Leid",
+			"base": "leid; also part of leidtun, and das Leid",
 			"meaning": "sorry; suffering, sorrow",
 			"reviewed": false
 		},
@@ -1030,6 +1031,7 @@
 		},
 		{
 			"form": "raus",
+			"base": "raus; also part of rausbringen",
 			"meaning": "out",
 			"reviewed": false
 		},
@@ -1243,7 +1245,7 @@
 		{
 			"form": "stellt",
 			"base": "stellen, er and ihr form; also herstellen and ausstellen, separated part",
-			"meaning": "puts, places; produces; exhibits",
+			"meaning": "puts, places; asks (a question); produces; exhibits",
 			"reviewed": false
 		},
 		{
@@ -1323,7 +1325,7 @@
 		{
 			"form": "trifft",
 			"base": "treffen, er form",
-			"meaning": "meets; hits",
+			"meaning": "meets; hits; makes (a decision)",
 			"reviewed": false
 		},
 		{
@@ -1554,7 +1556,7 @@
 		},
 		{
 			"form": "laut",
-			"meaning": "loud; according to",
+			"meaning": "loud, loudly; according to",
 			"reviewed": false
 		},
 		{
@@ -1642,7 +1644,7 @@
 		},
 		{
 			"form": "nach",
-			"base": "nach, + dative; also part of verbs such as nachgeben",
+			"base": "nach, + dative; also part of nachgeben and nachlassen",
 			"meaning": "to (a place or direction); after, past; for (a wish or demand); according to, in (an opinion)",
 			"reviewed": false
 		},
@@ -1661,7 +1663,7 @@
 		},
 		{
 			"form": "weit",
-			"meaning": "far, a long way; widely",
+			"meaning": "far, a long way; wide; widely",
 			"reviewed": false
 		},
 		{
@@ -1678,7 +1680,7 @@
 		{
 			"form": "bitte",
 			"base": "bitte; also bitten, ich form",
-			"meaning": "please; ask",
+			"meaning": "please; you're welcome; ask",
 			"reviewed": false
 		},
 		{
@@ -1712,7 +1714,7 @@
 		},
 		{
 			"form": "gerade",
-			"meaning": "right now, at the moment; just, only just",
+			"meaning": "right now, at the moment; just, only just; straight",
 			"reviewed": false
 		},
 		{
@@ -1756,13 +1758,13 @@
 		{
 			"form": "stehen",
 			"base": "stehen; also part of aufstehen",
-			"meaning": "to stand; to be written; to get up",
+			"meaning": "to stand; to be written; to suit (look good on); to get up",
 			"reviewed": false
 		},
 		{
 			"form": "treffen",
 			"base": "treffen; also das Treffen",
-			"meaning": "to meet; to make (a decision); meeting",
+			"meaning": "to meet; to hit; to make (a decision); meeting",
 			"reviewed": false
 		},
 		{
