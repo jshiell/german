@@ -213,3 +213,22 @@ test('a failed first level save leaves no level selected', async ({ page }) => {
 	await expect(page.getByRole('alert')).toContainText('Level not saved');
 	await expect(page.getByRole('group', { name: 'Level' }).locator('input:checked')).toHaveCount(0);
 });
+
+test('a level save that succeeds after a failed one wins', async ({ page }) => {
+	await page.goto('/settings');
+	await levelRadio(page, 'A2').check();
+	await expect(page.getByText('Level saved')).toBeVisible();
+	await page.evaluate(() => {
+		const put = IDBObjectStore.prototype.put;
+		IDBObjectStore.prototype.put = function (...args) {
+			if (args[0] === 'A1') throw new DOMException('Quota exceeded', 'QuotaExceededError');
+			return put.apply(this, args);
+		};
+	});
+
+	await clickLevels(page, 'A1', 'B1');
+
+	await expect(page.getByText('Level saved')).toBeVisible();
+	await expect(page.getByRole('alert')).toHaveCount(0);
+	await expect(levelRadio(page, 'B1')).toBeChecked();
+});

@@ -46,7 +46,9 @@
 		try {
 			const store = await getProgressStore();
 			await store.setLevel(chosen);
-			savedLevel = chosen;
+			// Set again: an earlier choice that failed, or the mount, may have moved the radio.
+			savedLevel = level = chosen;
+			levelError = null;
 			levelSaved = true;
 		} catch (error) {
 			level = savedLevel;
