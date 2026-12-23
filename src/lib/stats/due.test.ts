@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 import type { Content, Deck, GrammarPoint, Word } from '#lib/content/schema.ts';
 import { buildPointQueue } from '#lib/grammar/queue.ts';
 import { pointsForLevel } from '#lib/grammar/points.ts';
@@ -214,5 +214,19 @@ describe('studyCounts', () => {
 		const counts = studyCounts({ ...input(contentOf([])), level: 'B2' });
 
 		expect(counts).toEqual({ cards: 0, points: 0, firstDeck: undefined });
+	});
+});
+
+describe('the runtime time zone in studyCounts', () => {
+	afterEach(() => vi.restoreAllMocks());
+
+	it('is looked up once', () => {
+		const content = contentOf([deck('food', 1), deck('home', 1)], [point('sein')]);
+		const log: ReviewLogEntry[] = [{ key: 'card:gone:de-en', at: now, grade: 'good' }];
+		const lookups = vi.spyOn(Intl.DateTimeFormat.prototype, 'resolvedOptions');
+
+		studyCounts({ content, level: 'A1', records: [], log, now });
+
+		expect(lookups).toHaveBeenCalledTimes(1);
 	});
 });

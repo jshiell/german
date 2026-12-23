@@ -7,6 +7,7 @@ import { buildPointQueue } from '#lib/grammar/queue.ts';
 import type { Level } from '#lib/levels.ts';
 import type { Extra } from '#lib/scheduling/allowance.ts';
 import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
+import { runtimeTimeZone } from '#lib/time/day.ts';
 
 export interface StudyCounts {
 	/** Cards the level's queue holds: due plus the new ones still allowed today. */
@@ -35,7 +36,7 @@ export function studyCounts({
 	log,
 	now,
 	extra,
-	timeZone
+	timeZone = runtimeTimeZone()
 }: StudyCountsInput): StudyCounts {
 	const base = { records, log, now, timeZone };
 	const decks = decksForLevel(content, level);
