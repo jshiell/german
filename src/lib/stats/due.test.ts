@@ -283,6 +283,24 @@ describe('the runtime time zone in studyCounts', () => {
 		expect(studyCounts(input).cards).toBe(10);
 	});
 
+	it('counts today’s new items once, however many decks there are', () => {
+		const log: ReviewLogEntry[] = Array.from({ length: 10 }, (_, i) => ({
+			key: `card:gone${i}:de-en`,
+			at: now,
+			grade: 'good'
+		}));
+		const formats = vi.spyOn(Intl.DateTimeFormat.prototype, 'formatToParts');
+		const formatsFor = (deckCount: number) => {
+			formats.mockClear();
+			const decks = Array.from({ length: deckCount }, (_, i) => deck(`d${i}`, 1));
+			studyCounts(input(contentOf(decks), [], log));
+			return formats.mock.calls.length;
+		};
+
+		// Ten first reviews and today for the cards, then today for the points.
+		expect([formatsFor(1), formatsFor(5)]).toEqual([12, 12]);
+	});
+
 	it('is looked up once', () => {
 		const content = contentOf([deck('food', 1), deck('home', 1)], [point('sein')]);
 		const log: ReviewLogEntry[] = [{ key: 'card:gone:de-en', at: now, grade: 'good' }];

@@ -34,17 +34,41 @@ function newItemsToday(
 	return [...firstReview.values()].filter((at) => dayKey(at, timeZone) === today).length;
 }
 
-/** Due items by due time, then new items in order up to the day's allowance. Suspended items are skipped. */
-export function buildKeyedQueue<T extends { key: string }>({
-	entries,
-	records,
+export interface AllowanceInput {
+	log: ReviewLogEntry[];
+	now: number;
+	/** Log keys with this prefix count against the day's new-item allowance. */
+	keyPrefix: string;
+	newPerDay: number;
+	/** New items granted on top of `newPerDay` for today. */
+	extra?: number;
+	timeZone: string;
+}
+
+/** How many new items today still allows. */
+export function newAllowance({
 	log,
 	now,
 	keyPrefix,
 	newPerDay,
 	extra = 0,
-	timeZone = runtimeTimeZone()
-}: KeyedQueueInput<T>): T[] {
+	timeZone
+}: AllowanceInput): number {
+	return Math.max(0, newPerDay + extra - newItemsToday(log, keyPrefix, now, timeZone));
+}
+
+/** Due items by due time, then new items in order up to `allowance`. Suspended items are skipped. */
+export function queueWithin<T extends { key: string }>({
+	entries,
+	records,
+	now,
+	allowance
+}: {
+	entries: T[];
+	records: ProgressRecord[];
+	now: number;
+	allowance: number;
+}): T[] {
 	const byKey = new Map(records.map((record) => [record.key, record]));
 	const due: { entry: T; dueAt: number }[] = [];
 	const fresh: T[] = [];
@@ -56,6 +80,20 @@ export function buildKeyedQueue<T extends { key: string }>({
 		else if (schedule.dueAt.getTime() <= now) due.push({ entry, dueAt: schedule.dueAt.getTime() });
 	}
 	due.sort((a, b) => a.dueAt - b.dueAt);
-	const allowance = Math.max(0, newPerDay + extra - newItemsToday(log, keyPrefix, now, timeZone));
 	return [...due.map(({ entry }) => entry), ...fresh.slice(0, allowance)];
+}
+
+/** The queue within today's allowance, which the log decides. */
+export function buildKeyedQueue<T extends { key: string }>({
+	entries,
+	records,
+	log,
+	now,
+	keyPrefix,
+	newPerDay,
+	extra,
+	timeZone = runtimeTimeZone()
+}: KeyedQueueInput<T>): T[] {
+	const allowance = newAllowance({ log, now, keyPrefix, newPerDay, extra, timeZone });
+	return queueWithin({ entries, records, now, allowance });
 }

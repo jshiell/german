@@ -1,11 +1,12 @@
 import type { Content, Deck } from '#lib/content/schema.ts';
-import { cardsForDeck } from '#lib/flashcards/cards.ts';
+import { cardsForDeck, type FlashCard } from '#lib/flashcards/cards.ts';
 import { decksForLevel } from '#lib/flashcards/decks.ts';
-import { buildQueue } from '#lib/flashcards/queue.ts';
+import { newCardAllowance } from '#lib/flashcards/queue.ts';
 import { pointsForLevel } from '#lib/grammar/points.ts';
 import { buildPointQueue } from '#lib/grammar/queue.ts';
 import type { Level } from '#lib/levels.ts';
 import type { Extra } from '#lib/scheduling/allowance.ts';
+import { queueWithin } from '#lib/scheduling/queue.ts';
 import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
 import { runtimeTimeZone } from '#lib/time/day.ts';
 
@@ -40,10 +41,13 @@ export function studyCounts({
 }: StudyCountsInput): StudyCounts {
 	const base = { records, log, now, timeZone };
 	const decks = decksForLevel(content, level);
+	const allowance = newCardAllowance({ log, now, extra: extra?.cards, timeZone });
+	const queuedCards = (entries: FlashCard[]) =>
+		queueWithin({ entries, records, now, allowance }).length;
 
 	let firstDeck: StudyCounts['firstDeck'];
 	for (const deck of decks) {
-		const cards = buildQueue({ cards: cardsForDeck(deck), ...base, extra: extra?.cards }).length;
+		const cards = queuedCards(cardsForDeck(deck));
 		if (cards > 0) {
 			firstDeck = { deck, cards };
 			break;
@@ -51,7 +55,7 @@ export function studyCounts({
 	}
 
 	return {
-		cards: buildQueue({ cards: decks.flatMap(cardsForDeck), ...base, extra: extra?.cards }).length,
+		cards: queuedCards(decks.flatMap(cardsForDeck)),
 		points: buildPointQueue({
 			points: pointsForLevel(content, level),
 			...base,
