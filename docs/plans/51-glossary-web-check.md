@@ -73,5 +73,7 @@ None. Only glossary meanings, bases and articles change; `src/lib/content/seed.t
 - Cycle 1 (`edde205`): two A1 reviewers read files in the repository, against the point of the planted errors; one saw the real `weber` entry. Later briefs forbade it.
 - Cycles 1, 3, 5 and 7 (`edde205`, `6de66c2`, `e53b21d`, `568330a`): for the five planted entries of each level, the session wrote the real entry's verdict itself, citing the pages the reviewer cited. No agent checked those 20 unaltered entries.
 - Cycle 1 (`edde205`): the session removed a citation of `en:seid`, a page without definitions, from one verdict.
-- Cycles 2, 4, 6 and 8 (`c0d588d`, `d243e78`, `338cc24`, `193245d`): the session did not apply every finding. `bequem`, `sprich`, `bund`, `leiden` and `spielplatzes` are listed under "Not applied"; for `leid` and `nach` it applied its own wording of the fix.
-- Cycle 8 (`193245d`): the search counts in all four documents now say how many entries have recorded queries, which is what was counted.
+- Cycles 1, 3 and 7 (`edde205`, `6de66c2`, `568330a`): the session did not apply every finding. `bequem`, `sprich`, `bund`, `leiden` and `spielplatzes` are listed under "Not applied"; for `leid` and `nach` it applied its own wording of the fix.
+- After cycle 8 (`874a7e4`): the search counts in all four documents now say how many entries have recorded queries, which is what was counted; A1's number went from 2 to 4.
+- Cycle 3 (`6de66c2`): writing the `gefunden` verdict for the planted row dropped the reviewer's second point, the missing sense "thought". Added after the audit, with `they form` in `stiegen`, `verließen` and `versuchten`.
+- Cycle 7 (`568330a`): `belegt` "takes (a course)" and `belastet` "charges" were applied although a wiki labels the sense (education, banking) and no sentence uses it, against decision 5; the reason was that the infinitive's entry shows them.

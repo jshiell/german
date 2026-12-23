@@ -44,3 +44,7 @@ Each row gives the whole entry. A source `en:x` or `de:x` is the page x on that 
 | Form | Problem | Entry | Sources |
 | --- | --- | --- | --- |
 | `schneide` | One sentence has 'Schneide ... klein': klein schneiden may also be written as one separable verb, kleinschneiden, which the entry does not name; the plain verb already covers most of the sense. | `"base": "schneiden, command form; also ich form, and separated part of kleinschneiden", "meaning": "cut, slice; chop up"` | `en:schneiden`, `de:schneiden` |
+
+## Added after the audit
+
+- `gefunden`: `"base": "finden, past participle", "meaning": "found; thought"`. The reviewer of the planted copy also found the opinion sense missing, as `finde` shows it. Sources: `en:finden`, `de:finden`.

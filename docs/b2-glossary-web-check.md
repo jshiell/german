@@ -57,3 +57,7 @@ Each row gives the whole entry. A source `en:x` or `de:x` is the page x on that 
 | `fc` | Both Wiktionaries give FC as a masculine noun (der FC), but the entry has no article or base; this may be deliberate for abbreviations. | `"base": "FC", "article": "der", "meaning": "FC, football club"` | `en:FC`, `de:FC` |
 | `folge` | The form is also the ich form of the common verb folgen, so by the convention it is not solely a noun and should have no article; it is unclear whether that sense is left out on purpose, as no sentence uses it. | `"base": "die Folge; also folgen, ich form", "meaning": "consequence, result; row, series, succession; episode; follow"` | `en:Folge`, `de:Folge` |
 | `geschriebenes` | The past participle is geschrieben; both Wiktionaries treat geschriebenes only as that participle with an adjective ending, which the base note does not say. | `"base": "schreiben, past participle with an ending", "meaning": "written"` | `en:schreiben`, `de:geschrieben` |
+
+## Added after the audit
+
+- `stiegen`, `verließen`, `versuchten`: "sie form" in `base` is now "they form", as for `sprangen`.
