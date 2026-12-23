@@ -157,9 +157,6 @@ export function createStudySession<
 		get session() {
 			return session;
 		},
-		set session(next: Session<T> | null) {
-			session = next;
-		},
 		get records() {
 			return records;
 		},
@@ -168,12 +165,6 @@ export function createStudySession<
 		},
 		get morePending() {
 			return morePending;
-		},
-		get store() {
-			return store;
-		},
-		get scheduler() {
-			return scheduler;
 		},
 		get storeError() {
 			return storeError;

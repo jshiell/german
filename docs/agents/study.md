@@ -8,6 +8,7 @@
 - `flashcards/+error.svelte` and `grammar/+error.svelte` re-render the root error page so the section layout, with its "Back to home" link, also wraps an unknown deck or point: Kit picks the nearest error page strictly above the failing `[deck]/+layout.ts` or `[point]/+layout.ts`. Paths that match no route still get the plain root error page.
 - On a choice gap, Tab after Next goes to the words of the sentence and then the options, not to the link: the focused Next button is removed and Chromium continues from where it was.
 - The word details sit outside `#card-back` and the `role="status"` div: the grade buttons describe only the card back, and `flashcards.spec.ts` pins the status text.
+- Study and practice screens save only through the study session’s `grade()` and `suspend()`, which ignore repeats until `advance()`. The deck page still unsuspends directly.
 - A deck slug is passed raw: Kit encodes and decodes it. The deck routes do not consult the `released` list.
 
 ## Grammar
