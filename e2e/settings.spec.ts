@@ -356,3 +356,18 @@ test('a reminder that cannot be read does not fail the import', async ({ page })
 
 	await expect(page.getByRole('alert')).toHaveCount(0);
 });
+
+test('a reminder that cannot be read does not fail the export', async ({ page }) => {
+	await page.goto('/settings');
+	await page.getByLabel('Import progress').setInputFiles(exportFile(validExport));
+	await expect(page.getByTestId('export-reminder')).toBeVisible();
+	await breakStorage(page, 'count');
+
+	const download = page.waitForEvent('download');
+	await page.getByRole('button', { name: 'Export progress' }).click();
+	await download;
+
+	await expect(page.getByRole('alert')).toHaveText(
+		'Progress storage is unavailable: Quota exceeded'
+	);
+});
