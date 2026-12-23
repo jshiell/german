@@ -627,7 +627,7 @@
 		{
 			"form": "belastet",
 			"base": "belasten, er and ihr form; also past participle",
-			"meaning": "burdens, strains, pollutes; burdened, strained, polluted",
+			"meaning": "burdens, strains, pollutes; charges; burdened, strained, polluted; charged",
 			"reviewed": false
 		},
 		{
@@ -638,7 +638,7 @@
 		{
 			"form": "belegt",
 			"base": "belegen, er and ihr form; also past participle",
-			"meaning": "proves, shows; occupied, taken; proven; topped, filled",
+			"meaning": "proves, shows; occupies; takes (a course); tops, covers; occupied, taken; proven; topped, filled",
 			"reviewed": false
 		},
 		{
@@ -894,7 +894,7 @@
 		{
 			"form": "beziehe",
 			"base": "beziehen, ich form",
-			"meaning": "refer; move into; obtain, receive",
+			"meaning": "refer; move into; obtain, receive; cover",
 			"reviewed": false
 		},
 		{
@@ -1059,6 +1059,7 @@
 		},
 		{
 			"form": "dabei",
+			"base": "dabei; also part of verbs such as dabeihaben",
 			"meaning": "with one, along; there, present; in doing so, at the same time; yet",
 			"reviewed": false
 		},
@@ -1399,7 +1400,7 @@
 		{
 			"form": "entscheidet",
 			"base": "entscheiden, er and ihr form",
-			"meaning": "decides; decide",
+			"meaning": "decides, determines; decide, determine",
 			"reviewed": false
 		},
 		{
@@ -1675,7 +1676,7 @@
 		{
 			"form": "fasste",
 			"base": "fassen, past, ich and er form",
-			"meaning": "made, reached (a decision); grasped, took hold of; summed up",
+			"meaning": "made, reached (a decision); grasped, took hold of; caught, captured",
 			"reviewed": false
 		},
 		{
@@ -2401,8 +2402,8 @@
 		},
 		{
 			"form": "hitziger",
-			"base": "hitzig, with an ending",
-			"meaning": "heated, fiery, hot-tempered",
+			"base": "hitzig, with an ending; also comparative",
+			"meaning": "heated, fiery, hot-tempered; more heated",
 			"reviewed": false
 		},
 		{
@@ -3125,13 +3126,13 @@
 		{
 			"form": "los",
 			"base": "also das Los; also part of verbs such as losfahren",
-			"meaning": "off, away; wrong, going on; let's go; loose; lot, raffle ticket",
+			"meaning": "off, away; rid of; wrong, going on; let's go; loose; lot, raffle ticket",
 			"reviewed": false
 		},
 		{
 			"form": "löst",
 			"base": "lösen, er and ihr form",
-			"meaning": "solves; loosens, releases; dissolves",
+			"meaning": "solves; loosens, releases; dissolves; buys (a ticket)",
 			"reviewed": false
 		},
 		{
@@ -3220,7 +3221,7 @@
 		{
 			"form": "merkte",
 			"base": "merken, past, er form",
-			"meaning": "noticed, realised",
+			"meaning": "noticed, realised; remembered, memorised",
 			"reviewed": false
 		},
 		{
@@ -3780,7 +3781,7 @@
 			"form": "regel",
 			"base": "Regel",
 			"article": "die",
-			"meaning": "rule; period",
+			"meaning": "rule; norm; period",
 			"reviewed": false
 		},
 		{
@@ -4044,8 +4045,7 @@
 		},
 		{
 			"form": "schuld",
-			"base": "Schuld",
-			"article": "die",
+			"base": "schuld; also die Schuld",
 			"meaning": "guilt; fault, blame; to blame; debt",
 			"reviewed": false
 		},
@@ -4104,13 +4104,14 @@
 		},
 		{
 			"form": "schweigend",
+			"base": "schweigen, present participle",
 			"meaning": "silent; silently, in silence",
 			"reviewed": false
 		},
 		{
 			"form": "schweißen",
 			"base": "schweißen; also part of zusammenschweißen",
-			"meaning": "to weld; weld",
+			"meaning": "to weld; weld; weld together",
 			"reviewed": false
 		},
 		{
@@ -4140,8 +4141,8 @@
 		},
 		{
 			"form": "sehnte",
-			"base": "sehnen, past, er form",
-			"meaning": "longed, yearned",
+			"base": "sich sehnen, past, er form; also part of sich zurücksehnen",
+			"meaning": "longed, yearned; longed to be back",
 			"reviewed": false
 		},
 		{
@@ -4177,7 +4178,7 @@
 		{
 			"form": "setzt",
 			"base": "setzen, er and ihr form; also part of voraussetzen",
-			"meaning": "puts, places, sets; relies, counts; assumes, requires",
+			"meaning": "puts, places, sets; sits down; relies, counts; assumes, requires",
 			"reviewed": false
 		},
 		{
@@ -4304,7 +4305,7 @@
 		},
 		{
 			"form": "sprangen",
-			"base": "springen, past, sie form",
+			"base": "springen, past, they form",
 			"meaning": "jumped, leapt",
 			"reviewed": false
 		},
@@ -4681,8 +4682,8 @@
 		},
 		{
 			"form": "überlastet",
-			"base": "überlasten, past participle; also as an adjective",
-			"meaning": "overloaded, overworked, overstretched",
+			"base": "überlasten, past participle and er form; also as an adjective",
+			"meaning": "overloaded, overworked, overstretched; overloads, overstretches",
 			"reviewed": false
 		},
 		{
@@ -4796,8 +4797,8 @@
 		},
 		{
 			"form": "unbekannte",
-			"base": "unbekannt, with an ending",
-			"meaning": "unknown, unfamiliar",
+			"base": "unbekannt, with an ending; also die Unbekannte, der Unbekannte",
+			"meaning": "unknown, unfamiliar; stranger, unknown person",
 			"reviewed": false
 		},
 		{
@@ -4997,7 +4998,7 @@
 		},
 		{
 			"form": "verlegen",
-			"meaning": "to move, to relocate; to postpone; to mislay; to publish; embarrassed",
+			"meaning": "to move, to relocate; to postpone; to mislay; to lay; to publish; embarrassed",
 			"reviewed": false
 		},
 		{
@@ -5015,13 +5016,13 @@
 		{
 			"form": "verließ",
 			"base": "verlassen, past, er form",
-			"meaning": "left, abandoned",
+			"meaning": "left, abandoned; relied",
 			"reviewed": false
 		},
 		{
 			"form": "verließen",
 			"base": "verlassen, past, sie form",
-			"meaning": "left, abandoned",
+			"meaning": "left, abandoned; relied",
 			"reviewed": false
 		},
 		{
@@ -5049,8 +5050,8 @@
 		},
 		{
 			"form": "verschmutzt",
-			"base": "verschmutzen, past participle; also as an adjective",
-			"meaning": "polluted, dirtied; dirty",
+			"base": "verschmutzen, past participle; also er form; also as an adjective",
+			"meaning": "polluted, dirtied; pollutes, dirties; dirty",
 			"reviewed": false
 		},
 		{
@@ -5210,8 +5211,8 @@
 		},
 		{
 			"form": "vorbereitet",
-			"base": "vorbereiten, past participle; also as an adjective",
-			"meaning": "prepared",
+			"base": "vorbereiten, past participle; also er form; also as an adjective",
+			"meaning": "prepared; prepares",
 			"reviewed": false
 		},
 		{
@@ -5702,7 +5703,7 @@
 		},
 		{
 			"form": "halten",
-			"meaning": "to hold; to keep, maintain; to stop",
+			"meaning": "to hold; to keep, maintain; to stop; to consider, regard as",
 			"reviewed": false
 		},
 		{
@@ -5727,7 +5728,7 @@
 		{
 			"form": "unter",
 			"base": "+ accusative or dative",
-			"meaning": "under, below; from (suffering)",
+			"meaning": "under, below; among; from (suffering)",
 			"reviewed": false
 		},
 		{
