@@ -55,6 +55,7 @@ export function createStudySession<
 	let scheduler: Scheduler | undefined;
 	/** The session as it will be after the item just saved; `advance()` makes it current. */
 	let kept: Session<T> | undefined;
+	let saving = false;
 
 	/** Builds a fresh session from what is stored. */
 	async function load() {
@@ -95,11 +96,16 @@ export function createStudySession<
 	/** Saves a grade for the current item. The item stays current until `advance()`. */
 	async function grade(name: GradeName): Promise<R | undefined> {
 		const item = session ? currentItem(session) : undefined;
-		if (!session || !item || !store || !scheduler || !options.review) return undefined;
-		const now = clock.now();
-		const saved = await options.review({ store, scheduler, item, grade: name, now });
-		kept = answer(session, name, saved.dueAt, now);
-		return saved;
+		if (saving || !session || !item || !store || !scheduler || !options.review) return undefined;
+		saving = true;
+		try {
+			const now = clock.now();
+			const saved = await options.review({ store, scheduler, item, grade: name, now });
+			kept = answer(session, name, saved.dueAt, now);
+			return saved;
+		} finally {
+			saving = false;
+		}
 	}
 
 	function advance() {

@@ -235,4 +235,16 @@ describe('grade', () => {
 
 		expect(session.session?.queue).toEqual([{ key: 'b' }]);
 	});
+
+	it('ignores a second grade while the first is saving', async () => {
+		const review = vi.fn(() => Promise.resolve({ dueAt: NOW }));
+		const { session } = setup({ review });
+		await session.start();
+
+		const first = session.grade('good');
+		await expect(session.grade('good')).resolves.toBeUndefined();
+		await first;
+
+		expect(review).toHaveBeenCalledTimes(1);
+	});
 });
