@@ -1,5 +1,7 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import type { Content, Deck, GrammarPoint, Word } from '#lib/content/schema.ts';
+import { cardsForDeck } from '#lib/flashcards/cards.ts';
+import { buildQueue } from '#lib/flashcards/queue.ts';
 import { buildPointQueue } from '#lib/grammar/queue.ts';
 import { pointsForLevel } from '#lib/grammar/points.ts';
 import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
@@ -183,6 +185,38 @@ describe('studyCounts', () => {
 		const counts = studyCounts(input(content, records));
 
 		expect([counts.cards, counts.firstDeck]).toEqual([0, undefined]);
+	});
+
+	it('counts cards as the card queues do', () => {
+		const content = contentOf([deck('food', 6), deck('home', 6)]);
+		const records = [
+			cardRecord('food0', now - HOUR),
+			cardRecord('food1', now + HOUR),
+			{ ...cardRecord('food2', now - HOUR), suspended: true },
+			cardRecord('home0', now - HOUR)
+		];
+		const log: ReviewLogEntry[] = [0, 1, 2].map((i) => ({
+			key: `card:gone${i}:de-en`,
+			at: now - HOUR,
+			grade: 'good'
+		}));
+		const queued = (decks: Deck[]) =>
+			buildQueue({
+				cards: decks.flatMap(cardsForDeck),
+				records,
+				log,
+				now,
+				extra: 2,
+				timeZone
+			}).length;
+
+		const counts = studyCounts({ ...input(content, records, log), extra: { cards: 2, points: 0 } });
+
+		expect([counts.cards, counts.firstDeck?.cards]).toEqual([
+			queued(content.decks),
+			queued(content.decks.slice(0, 1))
+		]);
+		expect([counts.cards, counts.firstDeck?.cards]).toEqual([11, 10]);
 	});
 
 	it('counts points as the point queue does', () => {
