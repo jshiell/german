@@ -699,7 +699,7 @@
 		},
 		{
 			"form": "fiel",
-			"base": "fallen, past, ich and er form; also ausfallen, separated part",
+			"base": "fallen, past, ich and er form; also ausfallen and schwerfallen, separated part",
 			"meaning": "fell, dropped; was (hard, easy); was cancelled, failed; turned out",
 			"reviewed": false
 		},
@@ -759,8 +759,8 @@
 		},
 		{
 			"form": "funktioniert",
-			"base": "funktionieren, er and ihr form",
-			"meaning": "works, functions",
+			"base": "funktionieren, er and ihr form; also past participle",
+			"meaning": "works, functions; worked, functioned",
 			"reviewed": false
 		},
 		{
@@ -904,7 +904,7 @@
 		{
 			"form": "gestiegen",
 			"base": "steigen, past participle",
-			"meaning": "risen, gone up, increased; climbed",
+			"meaning": "risen, gone up, increased; climbed; got (on or off)",
 			"reviewed": false
 		},
 		{
@@ -1029,7 +1029,7 @@
 		{
 			"form": "hält",
 			"base": "halten, er form",
-			"meaning": "lasts; holds, keeps; stops",
+			"meaning": "lasts; holds, keeps; stops; gives (a talk); considers",
 			"reviewed": false
 		},
 		{
@@ -1078,7 +1078,7 @@
 		{
 			"form": "hielt",
 			"base": "halten, past, ich and er form",
-			"meaning": "stopped; held, kept; lasted",
+			"meaning": "stopped; held, kept; lasted; gave (a talk); considered",
 			"reviewed": false
 		},
 		{
@@ -1702,12 +1702,12 @@
 		{
 			"form": "schließt",
 			"base": "schließen, er and ihr form; also abschließen, separated part",
-			"meaning": "closes, shuts; close, shut; locks",
+			"meaning": "closes, shuts; close, shut; locks; concludes",
 			"reviewed": false
 		},
 		{
 			"form": "schlug",
-			"base": "schlagen, past, er form",
+			"base": "schlagen, past, er form; also einschlagen, separated part",
 			"meaning": "struck, hit, beat",
 			"reviewed": false
 		},
@@ -1900,7 +1900,7 @@
 		{
 			"form": "teil",
 			"base": "der Teil; also part of teilnehmen",
-			"meaning": "part, share, portion",
+			"meaning": "part, share, portion; take part",
 			"reviewed": false
 		},
 		{
@@ -2070,7 +2070,7 @@
 		{
 			"form": "verletzt",
 			"base": "verletzen, past participle; also er and ihr form; also as an adjective",
-			"meaning": "injured, hurt; injures, hurts",
+			"meaning": "injured, hurt; injures, hurts; violated, violates (a rule or right)",
 			"reviewed": false
 		},
 		{
@@ -2086,8 +2086,8 @@
 		},
 		{
 			"form": "verlief",
-			"base": "verlaufen, past, er form",
-			"meaning": "went, proceeded; ran (of a route)",
+			"base": "verlaufen, past, er form; also sich verlaufen",
+			"meaning": "went, proceeded; ran (of a route); got lost",
 			"reviewed": false
 		},
 		{
@@ -2125,8 +2125,8 @@
 		},
 		{
 			"form": "verstehst",
-			"base": "verstehen, du form",
-			"meaning": "understand",
+			"base": "verstehen, du form; also sich verstehen",
+			"meaning": "understand; get along",
 			"reviewed": false
 		},
 		{
@@ -2363,8 +2363,8 @@
 		},
 		{
 			"form": "wuchs",
-			"base": "wachsen, past, er form",
-			"meaning": "grew",
+			"base": "wachsen, past, er form; also anwachsen, separated part",
+			"meaning": "grew; increased",
 			"reviewed": false
 		},
 		{
