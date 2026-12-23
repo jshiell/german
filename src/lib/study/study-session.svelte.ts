@@ -129,6 +129,9 @@ export function createStudySession<
 			await options.suspend({ store, item, now: clock.now() });
 			kept = removeCurrent(session);
 			return true;
+		} catch (error) {
+			fail(error);
+			return false;
 		} finally {
 			saving = false;
 		}

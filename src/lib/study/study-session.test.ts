@@ -317,4 +317,16 @@ describe('suspend', () => {
 		await expect(session.suspend()).resolves.toBe(false);
 		expect(suspend).toHaveBeenCalledTimes(1);
 	});
+
+	it('reports a failed save and keeps the item', async () => {
+		const suspend = vi.fn(() => Promise.reject(new Error('disk full')));
+		const { session } = setup({ suspend });
+		await session.start();
+
+		await expect(session.suspend()).resolves.toBe(false);
+		session.advance();
+
+		expect(session.storeError).toBe('disk full');
+		expect(session.session?.queue[0]).toEqual({ key: 'a' });
+	});
 });
