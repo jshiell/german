@@ -6,7 +6,7 @@
 	import { cardDetails, cardsForDeck, type FlashCard } from '#lib/flashcards/cards.ts';
 	import { buildQueue } from '#lib/flashcards/queue.ts';
 	import { reviewCard, setSuspended } from '#lib/flashcards/review.ts';
-	import { currentItem, removeCurrent, summary } from '#lib/study/session.ts';
+	import { currentItem, summary } from '#lib/study/session.ts';
 	import { markTyped, autoGrade, typedAvailable } from '#lib/flashcards/typed.ts';
 	import { plural } from '#lib/plural.ts';
 	import Feedback from '#lib/marking/Feedback.svelte';
@@ -14,7 +14,6 @@
 	import { CARDS_STEP } from '#lib/scheduling/allowance.ts';
 	import type { GradeName } from '#lib/scheduling/scheduler.ts';
 	import { createStudySession } from '#lib/study/study-session.svelte.ts';
-	import { systemClock } from '#lib/time/clock.ts';
 
 	let { data } = $props();
 
@@ -22,6 +21,7 @@
 		kind: 'cards',
 		step: CARDS_STEP,
 		review: ({ item, ...rest }) => reviewCard({ card: item, ...rest }),
+		suspend: ({ store, item, now }) => setSuspended({ store, card: item, suspended: true, now }),
 		queueFor: (input) => buildQueue({ cards: cardsForDeck(data.deck), ...input })
 	});
 	let revealed = $state(false);
@@ -57,15 +57,7 @@
 	}
 
 	async function suspend() {
-		const { session, store } = study;
-		if (!session || !card || !store) return;
-		try {
-			await setSuspended({ store, card, suspended: true, now: systemClock.now() });
-			study.session = removeCurrent(session);
-			resetCard();
-		} catch (error) {
-			study.fail(error);
-		}
+		if (await study.suspend()) next();
 	}
 
 	async function checkTyped(event: SubmitEvent) {
