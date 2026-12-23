@@ -87,3 +87,22 @@ test('a new version waits until the app is closed, then replaces the old one', a
 	}).toPass({ timeout: 15_000 });
 	await server.stop();
 });
+
+// Kit checks the version on a page with an error status, and reloads if the server has a newer
+// one. The old worker would serve the same old shell again, so it answers that check itself.
+test('a page not found after a deploy does not reload for ever', async ({ page }, testInfo) => {
+	const dir = testInfo.outputPath('site');
+	cpSync('build', dir, { recursive: true });
+	const server = await serve(dir);
+	await page.goto(server.url);
+	await takenOver(page);
+	redeploy(dir);
+
+	let loads = 0;
+	page.on('load', () => loads++);
+	await page.goto(`${server.url}/zz-nope`);
+
+	await expect(page.getByRole('heading', { level: 1, name: 'Page not found' })).toBeVisible();
+	expect(loads).toBe(1);
+	await server.stop();
+});
