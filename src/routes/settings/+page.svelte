@@ -59,8 +59,11 @@
 	}
 
 	async function importProgress(event: Event & { currentTarget: HTMLInputElement }) {
-		const file = event.currentTarget.files?.[0];
+		const input = event.currentTarget;
+		const file = input.files?.[0];
 		if (!file) return;
+		// Emptied so that choosing the same file again, say after a failure, is still a change.
+		input.value = '';
 		imported = false;
 		importError = null;
 		try {

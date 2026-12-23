@@ -323,3 +323,17 @@ test('an import clears an earlier level error', async ({ page }) => {
 	await expect(page.getByText('Progress imported')).toBeVisible();
 	await expect(page.getByRole('alert')).toHaveCount(0);
 });
+
+test('a file that failed to import can be chosen again', async ({ page }) => {
+	await page.goto('/settings');
+	const input = page.getByLabel('Import progress');
+
+	await input.setInputFiles({
+		name: 'notes.json',
+		mimeType: 'application/json',
+		buffer: Buffer.from('nope')
+	});
+
+	await expect(page.getByRole('alert')).toContainText('Import failed');
+	await expect(input).toHaveValue('');
+});
