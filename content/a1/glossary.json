@@ -139,8 +139,8 @@
 		},
 		{
 			"form": "meine",
-			"base": "mein",
-			"meaning": "my; mine",
+			"base": "mein; also meinen, ich form",
+			"meaning": "my; mine; think, mean",
 			"reviewed": false
 		},
 		{
@@ -251,7 +251,7 @@
 		{
 			"form": "seid",
 			"base": "sein, ihr form; also a command",
-			"meaning": "are; be!",
+			"meaning": "are; have; be!",
 			"reviewed": false
 		},
 		{
@@ -274,8 +274,8 @@
 		},
 		{
 			"form": "hast",
-			"base": "haben, du form",
-			"meaning": "have",
+			"base": "haben, du form; also vorhaben, separated part",
+			"meaning": "have; plan, intend",
 			"reviewed": false
 		},
 		{
@@ -346,8 +346,8 @@
 		},
 		{
 			"form": "tut",
-			"base": "tun, er and ihr form; also part of wehtun",
-			"meaning": "does; do; hurts, hurt; acts, pretends",
+			"base": "tun, er and ihr form; also part of wehtun and leidtun",
+			"meaning": "does; do; hurts, hurt; be sorry; acts, pretends",
 			"reviewed": false
 		},
 		{
@@ -358,7 +358,8 @@
 		},
 		{
 			"form": "weh",
-			"meaning": "sore, painful",
+			"base": "weh; also wehtun, separated part",
+			"meaning": "sore, painful; hurt",
 			"reviewed": false
 		},
 		{
@@ -381,8 +382,8 @@
 		},
 		{
 			"form": "komme",
-			"base": "kommen, ich form",
-			"meaning": "come",
+			"base": "kommen, ich form; also zurückkommen, separated part",
+			"meaning": "come; come back",
 			"reviewed": false
 		},
 		{
@@ -393,7 +394,7 @@
 		},
 		{
 			"form": "kommst",
-			"base": "kommen, du form",
+			"base": "kommen, du form; also mitkommen, separated part",
 			"meaning": "come",
 			"reviewed": false
 		},
@@ -550,7 +551,7 @@
 		{
 			"form": "steht",
 			"base": "stehen, er and ihr form; also aufstehen, separated part",
-			"meaning": "stands; stand; is (in a place, or of a score); says (in writing); gets up",
+			"meaning": "stands; stand; is (in a place, or of a score); says (in writing); suits (of clothes); gets up",
 			"reviewed": false
 		},
 		{
@@ -580,13 +581,13 @@
 		{
 			"form": "besuche",
 			"base": "besuchen, ich form; also der Besuch, plural",
-			"meaning": "visit; visits",
+			"meaning": "visit; attend; visits",
 			"reviewed": false
 		},
 		{
 			"form": "besucht",
 			"base": "besuchen, er and ihr form; also past participle",
-			"meaning": "visits; visit; visited",
+			"meaning": "visits, attends; visit, attend; visited, attended",
 			"reviewed": false
 		},
 		{
@@ -603,7 +604,7 @@
 		},
 		{
 			"form": "sehe",
-			"base": "sehen, ich form",
+			"base": "sehen, ich form; also fernsehen and wiedersehen, separated part",
 			"meaning": "see; watch",
 			"reviewed": false
 		},
@@ -772,7 +773,7 @@
 		{
 			"form": "versteht",
 			"base": "verstehen, er and ihr form",
-			"meaning": "understands; understand",
+			"meaning": "understands; understand; gets along, get along (with someone)",
 			"reviewed": false
 		},
 		{
@@ -813,14 +814,14 @@
 		},
 		{
 			"form": "rufst",
-			"base": "rufen, du form",
-			"meaning": "call, shout",
+			"base": "rufen, du form; also anrufen, separated part",
+			"meaning": "call, shout; phone",
 			"reviewed": false
 		},
 		{
 			"form": "ruft",
-			"base": "rufen, er and ihr form",
-			"meaning": "calls, shouts; call, shout",
+			"base": "rufen, er and ihr form; also anrufen, separated part",
+			"meaning": "calls, shouts; call, shout; phones",
 			"reviewed": false
 		},
 		{
@@ -832,7 +833,7 @@
 		{
 			"form": "bringt",
 			"base": "bringen, er and ihr form",
-			"meaning": "brings; bring",
+			"meaning": "brings, takes; bring, take",
 			"reviewed": false
 		},
 		{
@@ -884,6 +885,7 @@
 		},
 		{
 			"form": "zurück",
+			"base": "zurück; also part of verbs such as zurückkommen",
 			"meaning": "back",
 			"reviewed": false
 		},
@@ -1049,8 +1051,8 @@
 		},
 		{
 			"form": "wiedersehen",
-			"base": "auf Wiedersehen; also das Wiedersehen",
-			"meaning": "goodbye; reunion",
+			"base": "wiedersehen; also auf Wiedersehen and das Wiedersehen",
+			"meaning": "goodbye; reunion; to see again, to meet again",
 			"reviewed": false
 		},
 		{
@@ -1105,7 +1107,7 @@
 			"form": "spaß",
 			"base": "Spaß",
 			"article": "der",
-			"meaning": "fun",
+			"meaning": "fun; joke",
 			"reviewed": false
 		},
 		{
