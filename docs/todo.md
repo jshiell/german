@@ -33,6 +33,17 @@ Reproduced in a browser or measured, except where marked.
 - The single global stylesheet
 - `docs/plans/`: the plan lookup and numbering rule, the `## Deviations` sections the audit reads, and the roadmap link in AGENTS.md all depend on the current layout
 
+## Content fixes
+
+Left over from the B2 content review and glossary web checks, now removed. Content only; all B2 except C4. None of these is planned or approved yet.
+
+- **C1. A wrong option makes a real sentence.** In `sodass-indem-falls-schnee`, the distractor `Obwohl` is grammatical. Replace it with `Damit`.
+- **C2. _dank_ is tested but not explained.** Add "Dank gives a welcome cause." to the `genitive-prepositions-b2` explanation.
+- **C3. _das, was_ is missing.** Add _das_ to the `relative-was-wo` explanation, after _nichts_.
+- **C4. `schneide` glossary entry.** Name _kleinschneiden_ in `base` ("schneiden, command form; also ich form, and separated part of kleinschneiden") and make the meaning "cut, slice; chop up". The entry is in the A2 glossary.
+- **C5. `allgäu` glossary entry has no article.** Add `base` "Allgäu" and `article` "das".
+- **C6. `fc` glossary entry has no article.** Add `base` "FC" and `article` "der".
+
 ## Feature suggestions
 
 From a read of the app code, the roadmap and the content structure on 2026-12-23. The app was not run and the German was not re-reviewed. None of these is planned or approved yet.
