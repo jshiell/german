@@ -511,3 +511,19 @@ test('a double-click on a grade saves one review', async ({ page }) => {
 	await expect(page.getByTestId('front')).toHaveText('trinken');
 	expect(await reviewLogCount(page)).toBe(2);
 });
+
+test('a double-click on Check saves one review', async ({ page }) => {
+	await reachEnglishCards(page);
+	await page.getByRole('checkbox', { name: 'Typed' }).check();
+	await page.getByLabel('Answer').fill('Brot');
+
+	await clickTwice(page.getByRole('button', { name: 'Check' }));
+
+	await page.getByRole('button', { name: 'Next' }).click();
+	await expect(page.getByTestId('front')).toHaveText('milk');
+	await page.getByRole('checkbox', { name: 'Typed' }).uncheck();
+	await page.getByRole('button', { name: 'Reveal' }).click();
+	await page.getByRole('button', { name: 'Easy' }).click();
+	await expect(page.getByTestId('front')).toHaveText('to drink');
+	expect(await reviewLogCount(page)).toBe(5);
+});
