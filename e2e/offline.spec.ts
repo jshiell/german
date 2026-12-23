@@ -5,6 +5,19 @@ import { serve } from './serve.ts';
 
 test.use({ serviceWorkers: 'allow' });
 
+const running: Array<Awaited<ReturnType<typeof serve>>> = [];
+
+/** A server that is stopped after the test, whether or not the test stops it first. */
+async function start(dir: string) {
+	const server = await serve(dir);
+	running.push(server);
+	return server;
+}
+
+test.afterEach(async () => {
+	await Promise.all(running.splice(0).map((server) => server.stop()));
+});
+
 /** Waits until the worker has stored the app and controls the page. */
 async function takenOver(page: Page) {
 	await page.evaluate(async () => {
@@ -33,7 +46,7 @@ function redeploy(dir: string) {
 }
 
 test('the app runs with its server gone, and keeps what was studied', async ({ page }) => {
-	const server = await serve('build');
+	const server = await start('build');
 	await page.goto(server.url);
 	await takenOver(page);
 	await server.stop();
@@ -61,7 +74,7 @@ test('a new version waits until the app is closed, then replaces the old one', a
 }, testInfo) => {
 	const dir = testInfo.outputPath('site');
 	cpSync('build', dir, { recursive: true });
-	const server = await serve(dir);
+	const server = await start(dir);
 	await page.goto(server.url);
 	await takenOver(page);
 
@@ -85,7 +98,6 @@ test('a new version waits until the app is closed, then replaces the old one', a
 			await reopened.close();
 		}
 	}).toPass({ timeout: 15_000 });
-	await server.stop();
 });
 
 // Kit checks the version on a page with an error status, and reloads if the server has a newer
@@ -93,7 +105,7 @@ test('a new version waits until the app is closed, then replaces the old one', a
 test('a page not found after a deploy does not reload for ever', async ({ page }, testInfo) => {
 	const dir = testInfo.outputPath('site');
 	cpSync('build', dir, { recursive: true });
-	const server = await serve(dir);
+	const server = await start(dir);
 	await page.goto(server.url);
 	await takenOver(page);
 	redeploy(dir);
@@ -104,7 +116,6 @@ test('a page not found after a deploy does not reload for ever', async ({ page }
 
 	await expect(page.getByRole('heading', { level: 1, name: 'Page not found' })).toBeVisible();
 	expect(loads).toBe(1);
-	await server.stop();
 });
 
 /** The size of an image the page can load, as `192x192`. */
@@ -115,7 +126,7 @@ const imageSize = (page: Page, url: string) =>
 	}, url);
 
 test('the app can be installed, with icons that load offline', async ({ page }) => {
-	const server = await serve('build');
+	const server = await start('build');
 	await page.goto(`${server.url}/flashcards/a1-food/study`);
 	await takenOver(page);
 	await server.stop();
@@ -134,7 +145,7 @@ test('the app can be installed, with icons that load offline', async ({ page }) 
 		background_color: '#f6f6f3',
 		theme_color: '#f6f6f3'
 	});
-	expect(manifest.icons.map((icon: { sizes: string; purpose: string }) => icon)).toMatchObject([
+	expect(manifest.icons).toMatchObject([
 		{ sizes: '192x192', purpose: 'any' },
 		{ sizes: '512x512', purpose: 'any' },
 		{ sizes: '512x512', purpose: 'maskable' }

@@ -34,8 +34,8 @@ The build is static files in `build/`. Any host works if it returns `200.html` f
 - Flashcards: reveal the answer and grade yourself. English to German cards can be typed instead, and a gender drill practises articles. Only a limited number of new cards is offered each day, and you can ask for more.
 - Grammar: read the explanation, then fill gaps by typing or choosing. Right answers count as Good, wrong ones as Again. New points are also limited each day.
 - Home shows your streak, your progress and what is due to study.
-- Offline and installing: once a page has loaded, the site works with no network. To install it, use your browser's install button or "Add to Home Screen". On iPhone the installed app may keep its own storage, separate from Safari (unverified), so export your progress first and import it in the installed app.
-- Updates: a new version takes over once every tab and app window is closed. This applies locally too: a rebuilt `build/` served on the same port shows the old version until then.
+- Offline and installing: shortly after the first visit, once the app has been stored, the site works with no network. To install it, use your browser's install button or "Add to Home Screen". On iPhone the installed app may keep its own storage, separate from Safari (unverified), so export your progress first and import it in the installed app.
+- Updates: a launch downloads a new version in the background, and it takes over once every tab and app window is then closed. This applies locally too: a rebuilt `build/` served on the same port shows the old version until both have happened.
 - Backing up: Settings can export your progress to a file and import it again. Progress lives only in this browser, so export regularly.
 
 ## Development

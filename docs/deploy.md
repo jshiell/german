@@ -40,8 +40,8 @@ The site is a PWA: a service worker (`src/service-worker/`) stores the whole app
 - **HTTPS is required.** Browsers run service workers only over HTTPS, or on localhost.
 - **Updates** download in the background and take over once every tab and app window is closed, so usually on the launch after the one that downloads them. A reload alone does not switch.
 - **A missing file fails the whole update**, and the old version stays. So does a rewrite rule answering HTML in place of a file.
-- **Files starting with `_` or `.`** in `static/`, such as `_redirects`, are not stored for offline use: hosts do not serve them.
-- **To retire a bad worker**, deploy one that deletes the `german-*` caches and unregisters itself, with Kit's `serviceWorker.register` set to `false` for that build. Otherwise every page load registers it again. Deleting `service-worker.js` is not enough. Like any update, the replacement waits until every tab is closed.
+- **Files starting with `_` or `.`** in `static/`, such as `_redirects`, are not stored for offline use, nor are files in folders so named: hosts often do not serve them.
+- **To retire a bad worker**, deploy one that deletes the `german-*` caches and unregisters itself, with Kit's `serviceWorker.register` set to `false` for that build. Otherwise every page load registers it again. Deleting `service-worker.js` is not enough. Like any update, the replacement waits until every tab is closed, unless it calls `skipWaiting`, which a retiring worker can safely do if it also reloads nothing.
 - **Older Firefox** is expected to stay online only: the worker is registered as a module, which Firefox is reported to support from version 147. Unverified.
 
 ## Storage and backup
