@@ -276,3 +276,19 @@ test('a failed export is shown and nothing is downloaded', async ({ page }) => {
 
 	await expect(page.getByRole('alert')).toHaveCount(0);
 });
+
+test('a backup that downloads but is not recorded says so', async ({ page }) => {
+	await page.goto('/settings');
+	await page.getByLabel('Import progress').setInputFiles(exportFile(validExport));
+	await expect(page.getByTestId('export-reminder')).toBeVisible();
+	await breakStorage(page, 'put');
+
+	const download = page.waitForEvent('download');
+	await page.getByRole('button', { name: 'Export progress' }).click();
+	await download;
+
+	await expect(page.getByRole('alert')).toHaveText(
+		'Backup downloaded, but the export date was not saved: Quota exceeded'
+	);
+	await expect(page.getByTestId('export-reminder')).toBeVisible();
+});

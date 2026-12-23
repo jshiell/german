@@ -90,7 +90,12 @@
 			link.download = `german-progress-${now.toISOString().slice(0, 10)}.json`;
 			link.click();
 			setTimeout(() => URL.revokeObjectURL(url), 0);
-			await store.setLastExportAt(now.getTime());
+			try {
+				await store.setLastExportAt(now.getTime());
+			} catch (error) {
+				exportError = `Backup downloaded, but the export date was not saved: ${errorMessage(error)}`;
+				return;
+			}
 			await refreshReminder();
 		} catch (error) {
 			exportError = `Export failed: ${errorMessage(error)}`;
