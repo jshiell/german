@@ -2,7 +2,26 @@
 
 ## Architecture review
 
-Findings from an architecture read of the code, corrected after an independent review. Nothing here was run or measured. No changes are open.
+From a review of the code at `191a2e6` on 2026-12-23. The structure is sound; no restructuring is needed. None of these is planned or approved yet.
+
+Suggested order: R1 to R4 as one plan, with a failing test for each, then R5 to R8 as a second. Do R1 before any new exercise type, or each new one copies the bug.
+
+### Fix first
+
+Reproduced in a browser or measured, except where marked.
+
+- **R1. A double-click saves two reviews.** A double-click on "Good" wrote two log entries for one card, and submitting a grammar answer twice did the same. A new card needs two Goods to leave a session, so one double-click finishes it. `study-session.svelte.ts` guards "Study more" against repeats, but grading lives in the pages, which have no guard. Move "save, then work out the next session" into the study session, behind one busy flag that also covers Suspend. The pages then no longer need the raw store, the scheduler or a writable `session`.
+- **R2. The home page slows down as progress grows.** With 600 B1 cards learned and today's session finished, `studyCounts` took about 1.7 s in Node on synthetic data, and 0.12 s with the time zone passed in. `dayKey` looks up the device's time zone on every call, and `studyCounts` recounts today's new items for every deck. Look up the zone once per calculation and count new items once. Do not cache the zone for good: days follow the device when it travels.
+- **R3. Settings hides failed saves.** With storage writes failing, choosing a level showed it as selected with no error, and a failed import showed nothing. Export has the same missing error handling (not tested), and it is the only backup. Catch and show errors in all three handlers.
+- **R4. Jumping through browser history mixes up exercises.** Going back several entries, from one point's practice to another's, showed the first point's title over the second's sentence. Kit reuses the page, but the session is built only once. Wrap the page in `{#key}` on the point id. The deck, deck study and gender drill pages follow the same pattern, so they probably need it too (not tested).
+
+### Then strengthen the design
+
+- **R5. Recover from a lost database connection.** Once the connection closes, every page shows "Progress storage is unavailable" until a reload, because `progress/browser.ts` keeps the dead connection. Drop it when it closes, so that the next call reopens it.
+- **R6. Share the page-loading code.** Seven files repeat the same error formatting, and three pages repeat "load the level, or ask for one". One small helper and one "needs a level" component would cover them.
+- **R7. Let tools enforce the written rules.** ESLint could block importing `load.ts` in app code, and `Date.now()` outside `clock.ts`. The validator could reject a grammar point with id `practice`, a known gap in `docs/agents/study.md`.
+- **R8. Prepare for the first export format change.** `parseExport` defaults to no migrations and Settings passes none, so a version bump without wiring them in would reject every old backup. Add one shared migration list, and a test that every older version has a step.
+- **R9. Small tidy-ups.** `grammar/gap.ts` imports its grading rule from flashcards: move it to shared code. `Level` is defined twice. The der/die/das list is defined in several places.
 
 ### Leave alone
 
