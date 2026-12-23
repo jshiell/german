@@ -139,6 +139,11 @@ describe('unresolvedPaths', () => {
 		]);
 	});
 
+	it('takes a bare name that is a root file to mean that file', () => {
+		const nested = ['tsconfig.json', 'src/service-worker/tsconfig.json'];
+		expect(unresolvedPaths(['tsconfig.json'], nested)).toEqual([]);
+	});
+
 	it('accepts a bare name only when exactly one file has it', () => {
 		expect(unresolvedPaths(['vite.config.ts', 'session.ts'], files)).toEqual([]);
 		expect(unresolvedPaths(['schema.ts'], files)).toEqual(['schema.ts']);
