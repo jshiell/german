@@ -70,4 +70,4 @@ The new messages do not contain "Level saved" or "Progress imported".
 
 ## Deviations
 
-- Cycle 4's test aborts the transaction from the `success` event of the `'B1'` request, not straight after calling `put`: an immediate abort fails B1 before the earlier save completes (the commit with this note).
+- Cycle 4's test aborts the transaction from the `success` event of the `'B1'` request, not straight after calling `put`: an immediate abort fails B1 before the earlier save completes (`e441189`).
