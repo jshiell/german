@@ -1,5 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
-import { useUpAllowance } from './seed.ts';
+import { clickTwice, reviewLogCount, useUpAllowance } from './seed.ts';
 
 async function chooseLevel(page: Page, level: string) {
 	await page.goto('/settings');
@@ -337,4 +337,18 @@ test('a word of a gap sentence gives no article until the gap is answered', asyn
 	await page.getByRole('button', { name: 'Check' }).click();
 	await page.getByTestId('filled').getByRole('button', { name: 'Hunger' }).click();
 	await expect(definitionUnder('filled')).toHaveText('der Hunger: hunger');
+});
+
+test('a double-click on Check saves one grammar review', async ({ page }) => {
+	await page.goto('/grammar/e2e-haben/practice');
+	const answerField = page.getByLabel('Answer');
+	await answerField.fill('habe');
+
+	await clickTwice(page.getByRole('button', { name: 'Check' }));
+
+	await page.getByRole('button', { name: 'Next' }).click();
+	await answerField.fill('habe');
+	await page.getByRole('button', { name: 'Check' }).click();
+	await expect(page.getByTestId('feedback')).toHaveText('Correct');
+	expect(await reviewLogCount(page)).toBe(2);
 });

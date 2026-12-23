@@ -3,7 +3,7 @@
 	import { focusOnMount } from '#lib/focus.ts';
 	import GermanText from '#lib/glossary/GermanText.svelte';
 	import type { GrammarItem } from '#lib/content/schema.ts';
-	import { answer, currentItem, summary, type Session } from '#lib/study/session.ts';
+	import { currentItem, summary } from '#lib/study/session.ts';
 	import Explanation from '#lib/grammar/Explanation.svelte';
 	import { genderNote } from '#lib/grammar/gender-note.ts';
 	import { fillGap, gapGrade, markGap } from '#lib/grammar/gap.ts';
@@ -15,7 +15,6 @@
 	import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
 	import { parseSchedule } from '#lib/scheduling/schedule.ts';
 	import { createStudySession } from '#lib/study/study-session.svelte.ts';
-	import { systemClock } from '#lib/time/clock.ts';
 	import SessionDone from '#lib/SessionDone.svelte';
 
 	let {
@@ -38,11 +37,11 @@
 		result: MarkResult;
 		answer: string;
 		item: GrammarItem;
-		next: Session<PointEntry>;
 	}
 
-	const study = createStudySession<PointEntry>({
+	const study = createStudySession<PointEntry, { dueAt: number; reps: number }>({
 		kind: 'points',
+		review: ({ item, ...rest }) => reviewPoint({ point: item.point, ...rest }),
 		get step() {
 			return moreStep;
 		},
@@ -63,29 +62,14 @@
 	onMount(() => study.start());
 
 	async function check(given: string) {
-		const { session, store, scheduler } = study;
-		if (!session || !entry || !item || !store || !scheduler) return;
+		if (!entry || !item) return;
+		const { key } = entry;
 		const answered = item;
 		const result = markGap(answered, given);
-		const now = systemClock.now();
-		try {
-			const saved = await reviewPoint({
-				scheduler,
-				store,
-				point: entry.point,
-				grade: gapGrade(result),
-				now
-			});
-			reps = { ...reps, [entry.key]: saved.reps };
-			feedback = {
-				result,
-				answer: given,
-				item: answered,
-				next: answer(session, gapGrade(result), saved.dueAt, now)
-			};
-		} catch (error) {
-			study.fail(error);
-		}
+		const saved = await study.grade(gapGrade(result));
+		if (!saved) return;
+		reps = { ...reps, [key]: saved.reps };
+		feedback = { result, answer: given, item: answered };
 	}
 
 	function checkTyped(event: SubmitEvent) {
@@ -94,8 +78,7 @@
 	}
 
 	function advance() {
-		if (!feedback) return;
-		study.session = feedback.next;
+		study.advance();
 		typedAnswer = '';
 		feedback = null;
 	}
