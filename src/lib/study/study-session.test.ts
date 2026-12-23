@@ -247,4 +247,18 @@ describe('grade', () => {
 
 		expect(review).toHaveBeenCalledTimes(1);
 	});
+
+	it('refuses another grade until advance()', async () => {
+		const review = vi.fn(() => Promise.resolve({ dueAt: NOW }));
+		const { session } = setup({ review });
+		await session.start();
+
+		await session.grade('good');
+		await session.grade('good');
+		expect(review).toHaveBeenCalledTimes(1);
+
+		session.advance();
+		await session.grade('good');
+		expect(review).toHaveBeenCalledTimes(2);
+	});
 });

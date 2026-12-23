@@ -96,7 +96,8 @@ export function createStudySession<
 	/** Saves a grade for the current item. The item stays current until `advance()`. */
 	async function grade(name: GradeName): Promise<R | undefined> {
 		const item = session ? currentItem(session) : undefined;
-		if (saving || !session || !item || !store || !scheduler || !options.review) return undefined;
+		if (saving || kept || !session || !item || !store || !scheduler || !options.review)
+			return undefined;
 		saving = true;
 		try {
 			const now = clock.now();
