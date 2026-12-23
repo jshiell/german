@@ -4,10 +4,11 @@ Findings from an architecture read of the code, corrected after an independent r
 
 ## Worth changing
 
-7. **`ProgressStore` is wide.** `store.ts` has 15 methods plus `close`. A type-level split would let the study pages take a narrower type. Corrected split: device state is only `lastExportAt` and `allowance` (not exported, survive an import). `level` is exported and replaced on import. `exportData` and `replaceAll` span all object stores in one transaction, so one implementation still backs the whole interface. Small payoff; do it only if something else makes the narrower type useful.
+Nothing open.
 
 ## Leave alone
 
+- `ProgressStore` as one interface: one implementation, and no test or caller needs a narrower type (plan 52)
 - `Clock` injection and `day.ts` as the only owner of day arithmetic
 - The `store.contract.ts` shared contract tests
 - `virtual:content` with build-time reviewed filtering
