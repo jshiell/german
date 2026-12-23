@@ -310,3 +310,16 @@ test('a failed import write is shown and keeps the existing data', async ({ page
 	await page.reload();
 	await expect(levelRadio(page, 'A2')).toBeChecked();
 });
+
+test('an import clears an earlier level error', async ({ page }) => {
+	await page.goto('/settings');
+	await breakStorage(page, 'put');
+	await levelRadio(page, 'B1').click();
+	await expect(page.getByRole('alert')).toContainText('Level not saved');
+	await repairStorage(page);
+
+	await page.getByLabel('Import progress').setInputFiles(exportFile(validExport));
+
+	await expect(page.getByText('Progress imported')).toBeVisible();
+	await expect(page.getByRole('alert')).toHaveCount(0);
+});

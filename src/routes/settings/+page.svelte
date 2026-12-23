@@ -77,6 +77,7 @@
 			return;
 		}
 		levelSaved = false;
+		levelError = null;
 		imported = true;
 		await refreshReminder();
 	}
