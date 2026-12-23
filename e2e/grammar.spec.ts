@@ -352,3 +352,24 @@ test('a double-click on Check saves one grammar review', async ({ page }) => {
 	await expect(page.getByTestId('feedback')).toHaveText('Correct');
 	expect(await reviewLogCount(page)).toBe(2);
 });
+
+test('a double-click on an option saves one review', async ({ page }) => {
+	await page.goto('/grammar/e2e-sein/practice');
+	const answerField = page.getByLabel('Answer');
+	const check = page.getByRole('button', { name: 'Check' });
+	const next = page.getByRole('button', { name: 'Next' });
+	await answerField.fill('bin');
+	await check.click();
+	await next.click();
+
+	// A wrong option, so that the point comes round again.
+	await clickTwice(
+		page.getByRole('group', { name: 'Options' }).getByRole('button', { name: 'bin', exact: true })
+	);
+
+	await next.click();
+	await answerField.fill('bin');
+	await check.click();
+	await expect(page.getByTestId('feedback')).toHaveText('Correct');
+	expect(await reviewLogCount(page)).toBe(3);
+});
