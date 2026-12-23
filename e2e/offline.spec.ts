@@ -1,4 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
+import { cpSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { serve } from './serve.ts';
 
 test.use({ serviceWorkers: 'allow' });
@@ -12,6 +14,22 @@ async function takenOver(page: Page) {
 				navigator.serviceWorker.addEventListener('controllerchange', resolve, { once: true })
 			);
 	});
+}
+
+/** The version the controlling worker answers with. */
+const runningVersion = (page: Page): Promise<string> =>
+	page.evaluate(async () => (await (await fetch('/_app/version.json')).json()).version);
+
+/** Rewrites a built site as the next version of itself. */
+function redeploy(dir: string) {
+	const version: string = JSON.parse(readFileSync(join(dir, '_app/version.json'), 'utf8')).version;
+	const next = `${version}-next`;
+	for (const name of readdirSync(dir, { recursive: true, encoding: 'utf8' })) {
+		if (!/\.(js|json|html)$/.test(name)) continue;
+		const file = join(dir, name);
+		writeFileSync(file, readFileSync(file, 'utf8').replaceAll(version, next));
+	}
+	return { version, next };
 }
 
 test('the app runs with its server gone, and keeps what was studied', async ({ page }) => {
@@ -35,4 +53,37 @@ test('the app runs with its server gone, and keeps what was studied', async ({ p
 	await page.goto(server.url);
 	await page.reload();
 	await expect(page.getByText('Streak: 1 day')).toBeVisible();
+});
+
+test('a new version waits until the app is closed, then replaces the old one', async ({
+	context,
+	page
+}, testInfo) => {
+	const dir = testInfo.outputPath('site');
+	cpSync('build', dir, { recursive: true });
+	const server = await serve(dir);
+	await page.goto(server.url);
+	await takenOver(page);
+
+	const { version, next } = redeploy(dir);
+	await page.evaluate(async () => (await navigator.serviceWorker.ready).update());
+	await expect
+		.poll(() => page.evaluate(async () => !!(await navigator.serviceWorker.ready).waiting))
+		.toBe(true);
+	expect(await runningVersion(page)).toBe(version);
+	await page.close();
+
+	// Activation follows the last page closing, but not at once; a page opened before it keeps
+	// the new worker waiting, so each attempt closes its page again.
+	await expect(async () => {
+		const reopened = await context.newPage();
+		await reopened.goto(server.url);
+		try {
+			expect(await runningVersion(reopened)).toBe(next);
+			expect(await reopened.evaluate(() => caches.keys())).toEqual([`german-${next}`]);
+		} finally {
+			await reopened.close();
+		}
+	}).toPass({ timeout: 15_000 });
+	await server.stop();
 });
