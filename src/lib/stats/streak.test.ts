@@ -72,6 +72,24 @@ describe('currentStreak', () => {
 describe('the runtime time zone in currentStreak', () => {
 	afterEach(() => vi.restoreAllMocks());
 
+	/** Changes the zone the runtime reports, as travelling would. */
+	function runtimeZone() {
+		const options = Intl.DateTimeFormat().resolvedOptions();
+		const lookups = vi.spyOn(Intl.DateTimeFormat.prototype, 'resolvedOptions');
+		return (timeZone: string) => lookups.mockReturnValue({ ...options, timeZone });
+	}
+
+	it('is read again on each call', () => {
+		const log = logAt('2026-06-09T23:30:00Z', '2026-06-10T00:30:00Z');
+		const noon = Date.parse('2026-06-10T12:00:00Z');
+		const moveTo = runtimeZone();
+
+		moveTo('UTC');
+		expect(currentStreak(log, noon)).toBe(2);
+		moveTo('America/Los_Angeles');
+		expect(currentStreak(log, noon)).toBe(1);
+	});
+
 	it('is looked up once', () => {
 		const log = logAt('2026-06-08T08:00:00Z', '2026-06-09T08:00:00Z', '2026-06-10T08:00:00Z');
 		const lookups = vi.spyOn(Intl.DateTimeFormat.prototype, 'resolvedOptions');

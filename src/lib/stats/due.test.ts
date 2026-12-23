@@ -220,6 +220,35 @@ describe('studyCounts', () => {
 describe('the runtime time zone in studyCounts', () => {
 	afterEach(() => vi.restoreAllMocks());
 
+	/** Changes the zone the runtime reports, as travelling would. */
+	function runtimeZone() {
+		const options = Intl.DateTimeFormat().resolvedOptions();
+		const lookups = vi.spyOn(Intl.DateTimeFormat.prototype, 'resolvedOptions');
+		return (timeZone: string) => lookups.mockReturnValue({ ...options, timeZone });
+	}
+
+	it('is read again on each call', () => {
+		const content = contentOf([deck('food', 8)]);
+		const log: ReviewLogEntry[] = ['2026-06-09T23:30:00Z', '2026-06-10T00:30:00Z'].map((at, i) => ({
+			key: `card:gone${i}:de-en`,
+			at: Date.parse(at),
+			grade: 'good'
+		}));
+		const input = {
+			content,
+			level: 'A1' as const,
+			records: [],
+			log,
+			now: Date.parse('2026-06-10T12:00:00Z')
+		};
+		const moveTo = runtimeZone();
+
+		moveTo('UTC');
+		expect(studyCounts(input).cards).toBe(9);
+		moveTo('America/Los_Angeles');
+		expect(studyCounts(input).cards).toBe(10);
+	});
+
 	it('is looked up once', () => {
 		const content = contentOf([deck('food', 1), deck('home', 1)], [point('sein')]);
 		const log: ReviewLogEntry[] = [{ key: 'card:gone:de-en', at: now, grade: 'good' }];
