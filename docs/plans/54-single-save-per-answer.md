@@ -68,3 +68,6 @@ Playwright runs against `build/`, so rebuild (`CONTENT_DIR=e2e/content npm run b
 None: no user-visible string changes.
 
 ## Deviations
+
+- The branch is `plan-54-single-save-per-answer`, not `54-single-save-per-answer`, as `/ship-plan` names it (from `86ab631`).
+- `e2e/seed.ts` also gained `clickTwice(target)`, the shared form of the plan's two clicks in one `evaluate` (`8acf67a`).
