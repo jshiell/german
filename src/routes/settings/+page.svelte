@@ -52,6 +52,7 @@
 			levelSaved = true;
 		} catch (error) {
 			level = savedLevel;
+			levelSaved = false;
 			levelError = errorMessage(error);
 		}
 	}

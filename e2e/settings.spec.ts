@@ -232,3 +232,25 @@ test('a level save that succeeds after a failed one wins', async ({ page }) => {
 	await expect(page.getByRole('alert')).toHaveCount(0);
 	await expect(levelRadio(page, 'B1')).toBeChecked();
 });
+
+test('a level save that fails after a successful one wins', async ({ page }) => {
+	await page.goto('/settings');
+	await expect(page.getByTestId('persistence-status')).not.toBeEmpty();
+	await page.evaluate(() => {
+		const put = IDBObjectStore.prototype.put;
+		IDBObjectStore.prototype.put = function (...args) {
+			const request = put.apply(this, args);
+			// Aborting once this write's request succeeds fails it after the one started before it.
+			if (args[0] === 'B1') {
+				request.addEventListener('success', () => request.transaction?.abort());
+			}
+			return request;
+		};
+	});
+
+	await clickLevels(page, 'A1', 'B1');
+
+	await expect(page.getByRole('alert')).toContainText('Level not saved');
+	await expect(page.getByText('Level saved')).toHaveCount(0);
+	await expect(levelRadio(page, 'A1')).toBeChecked();
+});
