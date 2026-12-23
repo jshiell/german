@@ -1,8 +1,8 @@
 import type { ReviewLogEntry } from '#lib/progress/schema.ts';
-import { dayKey, startOfNextDay } from '#lib/time/day.ts';
+import { dayKey, runtimeTimeZone, startOfNextDay } from '#lib/time/day.ts';
 
 /** The local day after the one containing `at`. Skipped dates (Pacific/Apia) are stepped over. */
-function dayAfter(at: number, timeZone?: string): string {
+function dayAfter(at: number, timeZone: string): string {
 	return dayKey(startOfNextDay(at, timeZone), timeZone);
 }
 
@@ -10,7 +10,11 @@ function dayAfter(at: number, timeZone?: string): string {
  * Consecutive local days with at least one review, counted back from today, or from yesterday
  * when today has none yet. Entries on a later day than today are ignored.
  */
-export function currentStreak(log: ReviewLogEntry[], now: number, timeZone?: string): number {
+export function currentStreak(
+	log: ReviewLogEntry[],
+	now: number,
+	timeZone: string = runtimeTimeZone()
+): number {
 	const today = dayKey(now, timeZone);
 	const instantByDay = new Map<string, number>();
 	for (const entry of log) {

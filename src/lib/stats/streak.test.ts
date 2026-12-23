@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 import type { ReviewLogEntry } from '#lib/progress/schema.ts';
 import { currentStreak } from '#lib/stats/streak.ts';
 
@@ -66,5 +66,18 @@ describe('currentStreak', () => {
 		const log = logAt('2011-12-29T12:00:00Z', '2011-12-31T06:00:00Z');
 
 		expect(currentStreak(log, Date.parse('2011-12-31T08:00:00Z'), 'Pacific/Apia')).toBe(2);
+	});
+});
+
+describe('the runtime time zone in currentStreak', () => {
+	afterEach(() => vi.restoreAllMocks());
+
+	it('is looked up once', () => {
+		const log = logAt('2026-06-08T08:00:00Z', '2026-06-09T08:00:00Z', '2026-06-10T08:00:00Z');
+		const lookups = vi.spyOn(Intl.DateTimeFormat.prototype, 'resolvedOptions');
+
+		currentStreak(log, NOW);
+
+		expect(lookups).toHaveBeenCalledTimes(1);
 	});
 });
