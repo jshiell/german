@@ -7,5 +7,5 @@
 		"noUncheckedIndexedAccess": true
 	},
 	"include": ["src/**/*", "e2e/**/*", "scripts/**/*", "*.config.ts", "*.config.js"],
-	"exclude": ["node_modules", "build", ".svelte-kit"]
+	"exclude": ["node_modules", "build", ".svelte-kit", "src/service-worker"]
 }
