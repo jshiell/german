@@ -1,4 +1,4 @@
-import { expect, type Page } from '@playwright/test';
+import { expect, type Locator, type Page } from '@playwright/test';
 
 /** The instant the fake clock starts at, and the `at` of every seeded review. */
 export const SEED_TIME = '2026-06-01T12:00:00Z';
@@ -34,4 +34,32 @@ export async function useUpAllowance(
 		buffer: Buffer.from(JSON.stringify(data))
 	});
 	await expect(page.getByText('Progress imported')).toBeVisible();
+}
+
+/** How many reviews are stored. Call it only once the app has opened the progress database. */
+export function reviewLogCount(page: Page): Promise<number> {
+	return page.evaluate(
+		() =>
+			new Promise<number>((resolve, reject) => {
+				const open = indexedDB.open('german-progress');
+				open.onerror = () => reject(open.error);
+				open.onsuccess = () => {
+					const database = open.result;
+					const count = database.transaction('reviewLog').objectStore('reviewLog').count();
+					count.onerror = () => reject(count.error);
+					count.onsuccess = () => {
+						database.close();
+						resolve(count.result);
+					};
+				};
+			})
+	);
+}
+
+/** Two clicks in one task, so that the second cannot arrive after the first one's save. */
+export async function clickTwice(target: Locator) {
+	await target.evaluate((element: HTMLElement) => {
+		element.click();
+		element.click();
+	});
 }

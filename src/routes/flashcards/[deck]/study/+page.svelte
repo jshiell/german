@@ -6,7 +6,7 @@
 	import { cardDetails, cardsForDeck, type FlashCard } from '#lib/flashcards/cards.ts';
 	import { buildQueue } from '#lib/flashcards/queue.ts';
 	import { reviewCard, setSuspended } from '#lib/flashcards/review.ts';
-	import { answer, currentItem, removeCurrent, summary, type Session } from '#lib/study/session.ts';
+	import { currentItem, removeCurrent, summary } from '#lib/study/session.ts';
 	import { markTyped, autoGrade, typedAvailable } from '#lib/flashcards/typed.ts';
 	import { plural } from '#lib/plural.ts';
 	import Feedback from '#lib/marking/Feedback.svelte';
@@ -21,14 +21,13 @@
 	const study = createStudySession<FlashCard>({
 		kind: 'cards',
 		step: CARDS_STEP,
+		review: ({ item, ...rest }) => reviewCard({ card: item, ...rest }),
 		queueFor: (input) => buildQueue({ cards: cardsForDeck(data.deck), ...input })
 	});
 	let revealed = $state(false);
 	let typed = $state(false);
 	let typedAnswer = $state('');
-	let feedback = $state<{ result: MarkResult; answer: string; next: Session<FlashCard> } | null>(
-		null
-	);
+	let feedback = $state<{ result: MarkResult; answer: string } | null>(null);
 
 	const card = $derived(study.session ? currentItem(study.session) : undefined);
 	const cardsLeft = $derived(study.session?.queue.length ?? 0);
@@ -42,30 +41,19 @@
 		{ grade: 'easy', label: 'Easy' }
 	];
 
-	/** Saves the review and returns the session after it, or undefined if saving failed. */
-	async function save(chosen: GradeName): Promise<Session<FlashCard> | undefined> {
-		const { session, store, scheduler } = study;
-		if (!session || !card || !store || !scheduler) return undefined;
-		const now = systemClock.now();
-		try {
-			const { dueAt } = await reviewCard({ scheduler, store, card, grade: chosen, now });
-			return answer(session, chosen, dueAt, now);
-		} catch (error) {
-			study.fail(error);
-			return undefined;
-		}
-	}
-
-	function advance(next: Session<FlashCard>) {
-		study.session = next;
+	function resetCard() {
 		revealed = false;
 		typedAnswer = '';
 		feedback = null;
 	}
 
+	function next() {
+		study.advance();
+		resetCard();
+	}
+
 	async function grade(chosen: GradeName) {
-		const next = await save(chosen);
-		if (next) advance(next);
+		if (await study.grade(chosen)) next();
 	}
 
 	async function suspend() {
@@ -73,7 +61,8 @@
 		if (!session || !card || !store) return;
 		try {
 			await setSuspended({ store, card, suspended: true, now: systemClock.now() });
-			advance(removeCurrent(session));
+			study.session = removeCurrent(session);
+			resetCard();
 		} catch (error) {
 			study.fail(error);
 		}
@@ -82,9 +71,9 @@
 	async function checkTyped(event: SubmitEvent) {
 		event.preventDefault();
 		if (!card) return;
-		const result = markTyped(card, typedAnswer);
-		const next = await save(autoGrade(result));
-		if (next) feedback = { result, answer: typedAnswer, next };
+		const given = typedAnswer;
+		const result = markTyped(card, given);
+		if (await study.grade(autoGrade(result))) feedback = { result, answer: given };
 	}
 </script>
 
@@ -139,9 +128,7 @@
 	</div>
 	{#if feedback}
 		{@render details(card)}
-		<button type="button" use:focusOnMount onclick={() => feedback && advance(feedback.next)}>
-			Next
-		</button>
+		<button type="button" use:focusOnMount onclick={next}> Next </button>
 	{:else if typed && typedAvailable(card)}
 		<form onsubmit={checkTyped}>
 			<label>

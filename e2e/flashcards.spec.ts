@@ -1,5 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
-import { useUpAllowance } from './seed.ts';
+import { clickTwice, reviewLogCount, useUpAllowance } from './seed.ts';
 
 async function chooseLevel(page: Page, level: string) {
 	await page.goto('/settings');
@@ -497,4 +497,17 @@ test('the gender drill noun can be looked up only once answered', async ({ page 
 	await expect(definitionUnder(page, 'lemma')).toHaveText('das Brot: bread');
 	await page.getByRole('button', { name: 'Next' }).click();
 	await expect(definitionUnder(page, 'lemma')).toHaveText('');
+});
+
+test('a double-click on a grade saves one review', async ({ page }) => {
+	await page.goto('/flashcards/a1-food/study');
+	await page.getByRole('button', { name: 'Reveal' }).click();
+
+	await clickTwice(page.getByRole('button', { name: 'Good' }));
+
+	await expect(page.getByTestId('front')).toHaveText('die Milch');
+	await page.getByRole('button', { name: 'Reveal' }).click();
+	await page.getByRole('button', { name: 'Easy' }).click();
+	await expect(page.getByTestId('front')).toHaveText('trinken');
+	expect(await reviewLogCount(page)).toBe(2);
 });
