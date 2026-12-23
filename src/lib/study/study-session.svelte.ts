@@ -1,8 +1,8 @@
 import { getProgressStore } from '#lib/progress/browser.ts';
 import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
 import type { ProgressStore } from '#lib/progress/store.ts';
-import { startSession, type Session } from '#lib/study/session.ts';
-import { createScheduler, type Scheduler } from '#lib/scheduling/scheduler.ts';
+import { answer, currentItem, startSession, type Session } from '#lib/study/session.ts';
+import { createScheduler, type GradeName, type Scheduler } from '#lib/scheduling/scheduler.ts';
 import {
 	extraToday,
 	grantMore,
@@ -10,7 +10,7 @@ import {
 } from '#lib/scheduling/allowance.ts';
 import { systemClock, type Clock } from '#lib/time/clock.ts';
 
-export interface StudySessionOptions<T extends { key: string }> {
+export interface StudySessionOptions<T extends { key: string }, R extends { dueAt: number }> {
 	kind: 'cards' | 'points';
 	queueFor: (input: {
 		records: ProgressRecord[];
@@ -18,6 +18,14 @@ export interface StudySessionOptions<T extends { key: string }> {
 		now: number;
 		extra: number;
 	}) => T[];
+	/** Saves one graded item and returns when it is next due. */
+	review?: (input: {
+		store: ProgressStore;
+		scheduler: Scheduler;
+		item: T;
+		grade: GradeName;
+		now: number;
+	}) => Promise<R>;
 	openStore?: () => Promise<ProgressStore>;
 	makeScheduler?: () => Promise<Scheduler>;
 	/** New items added per "more" request; leave out where asking for more makes no sense. */
@@ -29,7 +37,10 @@ export interface StudySessionOptions<T extends { key: string }> {
  * The store, scheduler and session state a study page shares with the others.
  * Nothing opens when it is created: the page calls `start()` from `onMount`.
  */
-export function createStudySession<T extends { key: string }>(options: StudySessionOptions<T>) {
+export function createStudySession<
+	T extends { key: string },
+	R extends { dueAt: number } = { dueAt: number }
+>(options: StudySessionOptions<T, R>) {
 	const { queueFor, openStore = getProgressStore, makeScheduler = createScheduler } = options;
 	const clock = options.clock ?? systemClock;
 	const extraFor = (stored: Parameters<typeof extraToday>[0], now: number) =>
@@ -42,6 +53,8 @@ export function createStudySession<T extends { key: string }>(options: StudySess
 	let storeError = $state<string | null>(null);
 	let store: ProgressStore | undefined;
 	let scheduler: Scheduler | undefined;
+	/** The session as it will be after the item just saved; `advance()` makes it current. */
+	let kept: Session<T> | undefined;
 
 	/** Builds a fresh session from what is stored. */
 	async function load() {
@@ -77,6 +90,22 @@ export function createStudySession<T extends { key: string }>(options: StudySess
 		} finally {
 			morePending = false;
 		}
+	}
+
+	/** Saves a grade for the current item. The item stays current until `advance()`. */
+	async function grade(name: GradeName): Promise<R | undefined> {
+		const item = session ? currentItem(session) : undefined;
+		if (!session || !item || !store || !scheduler || !options.review) return undefined;
+		const now = clock.now();
+		const saved = await options.review({ store, scheduler, item, grade: name, now });
+		kept = answer(session, name, saved.dueAt, now);
+		return saved;
+	}
+
+	function advance() {
+		if (!kept) return;
+		session = kept;
+		kept = undefined;
 	}
 
 	async function start() {
@@ -116,6 +145,8 @@ export function createStudySession<T extends { key: string }>(options: StudySess
 		},
 		start,
 		fail,
+		grade,
+		advance,
 		more
 	};
 }

@@ -217,3 +217,22 @@ describe('start', () => {
 		expect(session.storeError).toBeNull();
 	});
 });
+
+describe('grade', () => {
+	it('saves the current item, and advance() moves on', async () => {
+		const review = vi.fn(() => Promise.resolve({ dueAt: NOW + 30 * DAY_MS }));
+		const { session } = setup({ review });
+		await session.start();
+
+		await session.grade('good');
+
+		expect(review).toHaveBeenCalledWith(
+			expect.objectContaining({ item: { key: 'a' }, grade: 'good', now: NOW })
+		);
+		expect(session.session?.queue[0]).toEqual({ key: 'a' });
+
+		session.advance();
+
+		expect(session.session?.queue).toEqual([{ key: 'b' }]);
+	});
+});
