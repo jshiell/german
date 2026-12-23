@@ -1,12 +1,10 @@
-# Architecture review
+# To do
 
-Findings from an architecture read of the code, corrected after an independent review. Nothing here was run or measured. Items are in priority order.
+## Architecture review
 
-## Worth changing
+Findings from an architecture read of the code, corrected after an independent review. Nothing here was run or measured. No changes are open.
 
-Nothing open.
-
-## Leave alone
+### Leave alone
 
 - `ProgressStore` as one interface: one implementation, and no test or caller needs a narrower type (plan 52)
 - `Clock` injection and `day.ts` as the only owner of day arithmetic
@@ -15,3 +13,38 @@ Nothing open.
 - The e2e fixture content tree
 - The single global stylesheet
 - `docs/plans/`: the plan lookup and numbering rule, the `## Deviations` sections the audit reads, and the roadmap link in AGENTS.md all depend on the current layout
+
+## Feature suggestions
+
+From a read of the app code, the roadmap and the content structure on 2026-12-23. The app was not run and the German was not re-reviewed. None of these is planned or approved yet.
+
+Suggested order: 1, then 4 and 2, because they improve every session and need no new content. Then 5, as the first new exercise type.
+
+### Study flow
+
+1. **Review everything due, across decks and levels.** Home links to one deck at a time, and queues cover only the current level, so a learner who moves from A2 to B1 stops seeing their due A2 cards. One "Review due" session would fix both.
+2. **"I already know this", or a placement check.** Each word makes two cards and the default is 10 new cards a day, so B1 alone takes about 94 days. Someone starting there can skip familiar words only by suspending one card at a time.
+3. **Daily new-item setting.** The limits are fixed at 10 cards and 5 grammar points. "Study more" raises them for one day only.
+4. **Better typing.**
+   - Add ä/ö/ü/ß buttons.
+   - Turn off autocorrect and auto-capitalisation on answer boxes. Unverified: that phones alter German input there today.
+   - Add an "I was right" or "typo" override: any typo currently counts as "Again".
+
+### Learning
+
+5. **Word-order exercises.** Build a sentence from shuffled words. Suits verb-second, `weil`/`dass` clauses, separable verbs and two-part connectors. The roadmap defers these past v1.
+6. **Verb forms trainer.** Drill _gehen – geht – ging – ist gegangen_. Words store no verb forms or auxiliary, so this needs a schema change and content for about 310 verbs; the irregular ones could come first.
+7. **More sentences per grammar point.** Most have 5 or 6, shown in a fixed order, so learners may memorise answers instead of the rule. Content only.
+8. **Pronunciation and dictation.** Browser speech could read words and examples aloud with no audio files. Unverified: voice quality and offline support, which are likely to vary by device. Reverses the roadmap's "no audio" decision for v1.
+
+### Useful additions
+
+9. **Mistakes and weak spots.** List often-missed words and grammar points, with a session to practise them. The review log already has the grades.
+10. **Gender drill that remembers.** It saves nothing today. It could repeat missed nouns and teach patterns such as _-ung_ → _die_.
+11. **Search.** Look up any word or grammar point across all levels.
+12. **Short reading texts with questions.** Most useful at B1 and B2, with the existing clickable definitions. Needs a lot of writing and review.
+13. **Clearer progress.** Home shows only "started"; add "learned" and a forecast of upcoming reviews.
+
+### Not suggested for now
+
+- Leagues, social features and accounts: a lot of work for little learning benefit.
