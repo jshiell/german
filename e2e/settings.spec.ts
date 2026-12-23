@@ -179,3 +179,37 @@ test('a failed level save is shown and the saved level stays selected', async ({
 	await expect(page.getByText('Level saved')).toBeVisible();
 	await expect(page.getByRole('alert')).toHaveCount(0);
 });
+
+/** Clicks two level radios in one task, so that the second lands before the first is saved. */
+async function clickLevels(page: Page, first: string, second: string) {
+	await page.evaluate(
+		(levels) => {
+			for (const level of levels) {
+				document.querySelector<HTMLInputElement>(`input[name="level"][value="${level}"]`)?.click();
+			}
+		},
+		[first, second]
+	);
+}
+
+test('two failed level saves go back to the saved level', async ({ page }) => {
+	await page.goto('/settings');
+	await levelRadio(page, 'A2').check();
+	await expect(page.getByText('Level saved')).toBeVisible();
+	await breakStorage(page, 'put');
+
+	await clickLevels(page, 'A1', 'B1');
+
+	await expect(page.getByRole('alert')).toContainText('Level not saved');
+	await expect(levelRadio(page, 'A2')).toBeChecked();
+});
+
+test('a failed first level save leaves no level selected', async ({ page }) => {
+	await page.goto('/settings');
+	await breakStorage(page, 'put');
+
+	await levelRadio(page, 'A1').click();
+
+	await expect(page.getByRole('alert')).toContainText('Level not saved');
+	await expect(page.getByRole('group', { name: 'Level' }).locator('input:checked')).toHaveCount(0);
+});
