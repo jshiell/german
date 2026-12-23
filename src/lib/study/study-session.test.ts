@@ -278,3 +278,21 @@ describe('grade', () => {
 		expect(review).toHaveBeenCalledTimes(2);
 	});
 });
+
+describe('suspend', () => {
+	it('saves the current item and drops it on advance(), without counting a grade', async () => {
+		const suspend = vi.fn(() => Promise.resolve());
+		const { session } = setup({ suspend });
+		await session.start();
+
+		await expect(session.suspend()).resolves.toBe(true);
+
+		expect(suspend).toHaveBeenCalledWith(expect.objectContaining({ item: { key: 'a' }, now: NOW }));
+		expect(session.session?.queue[0]).toEqual({ key: 'a' });
+
+		session.advance();
+
+		expect(session.session?.queue).toEqual([{ key: 'b' }]);
+		expect(session.session?.counts.good).toBe(0);
+	});
+});

@@ -1,7 +1,13 @@
 import { getProgressStore } from '#lib/progress/browser.ts';
 import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
 import type { ProgressStore } from '#lib/progress/store.ts';
-import { answer, currentItem, startSession, type Session } from '#lib/study/session.ts';
+import {
+	answer,
+	currentItem,
+	removeCurrent,
+	startSession,
+	type Session
+} from '#lib/study/session.ts';
 import { createScheduler, type GradeName, type Scheduler } from '#lib/scheduling/scheduler.ts';
 import {
 	extraToday,
@@ -26,6 +32,8 @@ export interface StudySessionOptions<T extends { key: string }, R extends { dueA
 		grade: GradeName;
 		now: number;
 	}) => Promise<R>;
+	/** Saves one item as suspended; leave out where items cannot be suspended. */
+	suspend?: (input: { store: ProgressStore; item: T; now: number }) => Promise<void>;
 	openStore?: () => Promise<ProgressStore>;
 	makeScheduler?: () => Promise<Scheduler>;
 	/** New items added per "more" request; leave out where asking for more makes no sense. */
@@ -112,6 +120,15 @@ export function createStudySession<
 		}
 	}
 
+	/** Suspends the current item, which `advance()` then drops. Returns whether it did. */
+	async function suspend(): Promise<boolean> {
+		const item = session ? currentItem(session) : undefined;
+		if (!session || !item || !store || !options.suspend) return false;
+		await options.suspend({ store, item, now: clock.now() });
+		kept = removeCurrent(session);
+		return true;
+	}
+
 	function advance() {
 		if (!kept) return;
 		session = kept;
@@ -156,6 +173,7 @@ export function createStudySession<
 		start,
 		fail,
 		grade,
+		suspend,
 		advance,
 		more
 	};
