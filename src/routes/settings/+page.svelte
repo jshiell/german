@@ -10,6 +10,9 @@
 
 	let level = $state<Level | null>(null);
 	let levelSaved = $state(false);
+	let levelError = $state<string | null>(null);
+	// The level in storage, which the radio returns to when a save fails.
+	let savedLevel: Level | null = null;
 	let persistence = $state<PersistenceStatus | null>(null);
 	let storeError = $state<string | null>(null);
 	let imported = $state(false);
@@ -26,20 +29,29 @@
 	onMount(async () => {
 		try {
 			const store = await getProgressStore();
-			level = await store.getLevel();
+			savedLevel = await store.getLevel();
+			level ??= savedLevel;
 			await refreshReminder();
 		} catch (error) {
-			storeError = error instanceof Error ? error.message : String(error);
+			storeError = errorMessage(error);
 		}
 		persistence = await requestPersistence(navigator.storage);
 	});
 
 	async function chooseLevel(chosen: Level) {
 		levelSaved = false;
-		const store = await getProgressStore();
-		await store.setLevel(chosen);
+		levelError = null;
+		// Set before the first await, so that going back after a failure reaches the radio.
 		level = chosen;
-		levelSaved = true;
+		try {
+			const store = await getProgressStore();
+			await store.setLevel(chosen);
+			savedLevel = chosen;
+			levelSaved = true;
+		} catch (error) {
+			level = savedLevel;
+			levelError = errorMessage(error);
+		}
 	}
 
 	async function importProgress(event: Event & { currentTarget: HTMLInputElement }) {
@@ -54,7 +66,7 @@
 		}
 		const store = await getProgressStore();
 		await store.replaceAll(result.data);
-		level = result.data.settings.level;
+		savedLevel = level = result.data.settings.level;
 		levelSaved = false;
 		imported = true;
 		await refreshReminder();
@@ -83,6 +95,10 @@
 			store.getLastExportAt()
 		]);
 		reminderDue = exportReminderDue({ now: systemClock.now(), lastExportAt, hasProgress });
+	}
+
+	function errorMessage(error: unknown) {
+		return error instanceof Error ? error.message : String(error);
 	}
 </script>
 
@@ -113,6 +129,10 @@
 		</label>
 	{/each}
 </fieldset>
+
+{#if levelError}
+	<p role="alert">Level not saved: {levelError}</p>
+{/if}
 
 {#if levelSaved}
 	<p class="status">Level saved</p>

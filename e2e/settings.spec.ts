@@ -1,5 +1,5 @@
 import { readFile } from 'node:fs/promises';
-import { expect, test } from '@playwright/test';
+import { expect, test, type Page } from '@playwright/test';
 
 test('the settings page links back to the home page', async ({ page }) => {
 	await page.goto('/settings');
@@ -138,4 +138,44 @@ test('importing a valid export confirms it and selects the imported level', asyn
 	await expect(
 		page.getByRole('group', { name: 'Level' }).getByRole('radio', { name: 'A2' })
 	).toBeChecked();
+});
+
+async function breakStorage(page: Page, method: 'put') {
+	await expect(page.getByTestId('persistence-status')).not.toBeEmpty();
+	await page.evaluate((name) => {
+		const prototype = IDBObjectStore.prototype as unknown as Record<string, unknown>;
+		const original = prototype[name];
+		prototype[name] = () => {
+			throw new DOMException('Quota exceeded', 'QuotaExceededError');
+		};
+		Object.assign(window, { repairStorage: () => (prototype[name] = original) });
+	}, method);
+}
+
+async function repairStorage(page: Page) {
+	await page.evaluate(() => (window as unknown as { repairStorage: () => void }).repairStorage());
+}
+
+function levelRadio(page: Page, level: string) {
+	return page.getByRole('group', { name: 'Level' }).getByRole('radio', { name: level });
+}
+
+test('a failed level save is shown and the saved level stays selected', async ({ page }) => {
+	await page.goto('/settings');
+	await levelRadio(page, 'A2').check();
+	await expect(page.getByText('Level saved')).toBeVisible();
+	await page.reload();
+	await breakStorage(page, 'put');
+
+	await levelRadio(page, 'B1').click();
+
+	await expect(page.getByRole('alert')).toHaveText('Level not saved: Quota exceeded');
+	await expect(levelRadio(page, 'A2')).toBeChecked();
+	await expect(page.getByText('Level saved')).toHaveCount(0);
+
+	await repairStorage(page);
+	await levelRadio(page, 'B1').click();
+
+	await expect(page.getByText('Level saved')).toBeVisible();
+	await expect(page.getByRole('alert')).toHaveCount(0);
 });
