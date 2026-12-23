@@ -55,3 +55,5 @@ Tests that spy use `afterEach(() => vi.restoreAllMocks())`. A test that mocks th
 None: no user-visible string changes.
 
 ## Deviations
+
+- `buildQueue` defaults the zone too, a fourth place beside Decision 5's three: `newCardAllowance` requires it and the study page passes none (`5fe7bce`).
