@@ -1,5 +1,12 @@
 import { describe, expect, it } from 'vitest';
-import { httpCacheMode, precacheUrls, responseToStore } from '#lib/offline/cache.ts';
+import {
+	answer,
+	cacheName,
+	httpCacheMode,
+	precacheUrls,
+	responseToStore,
+	staleCaches
+} from '#lib/offline/cache.ts';
 
 const worker = 'https://example.test/service-worker.js';
 
@@ -91,5 +98,61 @@ describe('responseToStore', () => {
 	it('stores a redirected response as one that was not redirected', async () => {
 		const redirected = Object.defineProperty(page(), 'redirected', { value: true });
 		expect((await responseToStore(shell, redirected, version)).redirected).toBe(false);
+	});
+});
+
+describe('answer', () => {
+	const script = 'https://example.test/_app/immutable/a.js';
+	const shell = 'https://example.test/200.html';
+	const network = new Response('network');
+
+	function ask(url: string, { mode = 'cors', method = 'GET', stored = [script, shell] } = {}) {
+		return answer(
+			{ url, mode, method },
+			{
+				worker,
+				version: '123',
+				precached: new Set([script, shell]),
+				match: async (key) => (stored.includes(key) ? new Response(key) : undefined),
+				fetch: async () => network
+			}
+		);
+	}
+	const text = async (response: Promise<Response> | undefined) => (await response)?.text();
+
+	it('serves a precached file from the cache', async () => {
+		expect(await text(ask(script))).toBe(script);
+	});
+
+	it('fetches a precached file whose entry has gone', async () => {
+		expect(await ask(script, { stored: [] })).toBe(network);
+	});
+
+	it('answers the version check with its own version', async () => {
+		const response = await ask('https://example.test/_app/version.json');
+		expect(await response?.json()).toEqual({ version: '123' });
+	});
+
+	it('serves the shell for any other navigation', async () => {
+		const url = 'https://example.test/flashcards/a1-food/study?x=1';
+		expect(await text(ask(url, { mode: 'navigate' }))).toBe(shell);
+	});
+
+	it('fetches a navigation when the shell has gone', async () => {
+		const url = 'https://example.test/settings';
+		expect(await ask(url, { mode: 'navigate', stored: [] })).toBe(network);
+	});
+
+	it('leaves everything else to the network', () => {
+		expect(ask('https://example.test/other.json')).toBeUndefined();
+		expect(ask(script, { method: 'POST' })).toBeUndefined();
+		expect(ask('https://elsewhere.test/', { mode: 'navigate' })).toBeUndefined();
+	});
+});
+
+describe('staleCaches', () => {
+	it('names the other versions of this app and no one else', () => {
+		const names = [cacheName('1'), cacheName('2'), 'other'];
+		expect(staleCaches(names, cacheName('2'))).toEqual([cacheName('1')]);
 	});
 });

@@ -42,3 +42,35 @@ export async function responseToStore(
 	// A copy drops the redirected flag, which would stop it answering a navigation.
 	return new Response(body, response);
 }
+
+const PREFIX = 'german-';
+
+export const cacheName = (version: string) => `${PREFIX}${version}`;
+
+/** This app's caches from other versions. */
+export const staleCaches = (names: string[], current: string) =>
+	names.filter((name) => name.startsWith(PREFIX) && name !== current);
+
+export interface Sources {
+	worker: string;
+	version: string;
+	precached: ReadonlySet<string>;
+	/** Looks in this version's cache only. */
+	match: (url: string) => Promise<Response | undefined>;
+	fetch: () => Promise<Response>;
+}
+
+/** The worker's response to a request, or nothing to leave the request to the browser. */
+export function answer(
+	{ method, url, mode }: { method: string; url: string; mode: string },
+	{ worker, version, precached, match, fetch }: Sources
+): Promise<Response> | undefined {
+	if (method !== 'GET' || new URL(url).origin !== new URL(worker).origin) return;
+	const stored = async (key: string) => (await match(key)) ?? fetch();
+	if (precached.has(url)) return stored(url);
+	// Kit compares this with the page's version and reloads on a difference. The cached shell is
+	// this worker's version, so the server's newer answer would reload it for ever.
+	if (url === new URL('_app/version.json', worker).href)
+		return Promise.resolve(Response.json({ version }));
+	if (mode === 'navigate') return stored(shellUrl(worker));
+}
