@@ -104,6 +104,9 @@ export function createStudySession<
 			const saved = await options.review({ store, scheduler, item, grade: name, now });
 			kept = answer(session, name, saved.dueAt, now);
 			return saved;
+		} catch (error) {
+			fail(error);
+			return undefined;
 		} finally {
 			saving = false;
 		}

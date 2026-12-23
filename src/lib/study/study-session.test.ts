@@ -261,4 +261,20 @@ describe('grade', () => {
 		await session.grade('good');
 		expect(review).toHaveBeenCalledTimes(2);
 	});
+
+	it('reports a failed save, keeps nothing and allows a retry', async () => {
+		const review = vi
+			.fn(() => Promise.resolve({ dueAt: NOW }))
+			.mockRejectedValueOnce(new Error('disk full'));
+		const { session } = setup({ review });
+		await session.start();
+
+		await expect(session.grade('good')).resolves.toBeUndefined();
+		session.advance();
+
+		expect(session.storeError).toBe('disk full');
+		expect(session.session?.queue[0]).toEqual({ key: 'a' });
+		await session.grade('good');
+		expect(review).toHaveBeenCalledTimes(2);
+	});
 });
