@@ -1,6 +1,6 @@
 import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
 import { parseSchedule } from '#lib/scheduling/schedule.ts';
-import { dayKey } from '#lib/time/day.ts';
+import { dayKey, runtimeTimeZone } from '#lib/time/day.ts';
 
 export const NEW_STATE = 0;
 
@@ -22,7 +22,7 @@ function newItemsToday(
 	log: ReviewLogEntry[],
 	keyPrefix: string,
 	now: number,
-	timeZone?: string
+	timeZone: string
 ): number {
 	const firstReview = new Map<string, number>();
 	for (const { key, at } of log) {
@@ -43,7 +43,7 @@ export function buildKeyedQueue<T extends { key: string }>({
 	keyPrefix,
 	newPerDay,
 	extra = 0,
-	timeZone
+	timeZone = runtimeTimeZone()
 }: KeyedQueueInput<T>): T[] {
 	const byKey = new Map(records.map((record) => [record.key, record]));
 	const due: { entry: T; dueAt: number }[] = [];
