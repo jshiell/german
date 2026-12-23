@@ -19,7 +19,7 @@
 - Colour tokens are hex values, so computed colours come out as RGB, which `layout.spec.ts` relies on.
 - `layout.spec.ts` pins a centred column of at most 40rem, no sideways scroll at 375, 768 and 1280px, controls inside the viewport at 320px, and a solid, offset focus outline of at least 2px.
 - `.miss` and the stored level are underlined, so colour is not the only signal.
-- One global stylesheet, `src/app.css`: no framework, web fonts or images, and no theme toggle.
+- One global stylesheet, `src/app.css`: no framework, web fonts or images on pages, and no theme toggle.
 - Never put `overflow-x: hidden` on `html`, `body` or `main`: it would hide the overflow `layout.spec.ts` looks for.
 - Controls are at least 44px high (inline word buttons excepted) and prompts at least 24px. Inputs keep 16px text so iOS does not zoom.
 - A `<ul>` whose markers are removed gets `role="list"`, because WebKit drops list semantics from `list-style: none`.
@@ -34,4 +34,11 @@
 - Settings, choice gaps and the gender articles auto-focus nothing.
 - The "Back to home" link is first on every flashcards, grammar and settings page (on Settings before the `h1`), so it is the first Tab stop wherever nothing auto-focuses. In the section layouts it is a bare `<p><a>`, not a list item or nav: specs count list items.
 - Feedback sits in an always-present `<div role="status">` outside the `{#if}`, so the change is announced. That screen readers announce it is unverified.
-- Hosting, caching and the PWA decision are in `docs/deploy.md`.
+- Hosting, caching and offline use are in `docs/deploy.md`.
+
+## Offline
+
+- The worker never calls `skipWaiting`: a new version takes over only once every page is closed, so no page changes version while in use.
+- What the worker does is decided in `src/lib/offline/cache.ts` and unit tested; `src/service-worker/index.ts` only wires events.
+- Only `offline.spec.ts` allows `serviceWorkers`. It runs its own server, so that it can stop it or change the files.
+- The app icon in `static/icons/` is the only image. The PNG files are rendered from `icon.svg`; render them again after changing it.

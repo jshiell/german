@@ -2,7 +2,7 @@
 
 A text-only German review site for levels A1 to B2. It has flashcards (German to English, and English to German with typed answers) and grammar gap exercises, scheduled with spaced repetition.
 
-It is a SvelteKit single-page app that runs entirely in the browser. There is no server, no account, no images and no web fonts. Your progress is stored on your device, so the export file is your only backup.
+It is a SvelteKit single-page app that runs entirely in the browser. There is no server, no account and no web fonts, and the only image is the app icon. After the first visit it works offline. Your progress is stored on your device, so the export file is your only backup.
 
 ## Usage
 
@@ -34,6 +34,8 @@ The build is static files in `build/`. Any host works if it returns `200.html` f
 - Flashcards: reveal the answer and grade yourself. English to German cards can be typed instead, and a gender drill practises articles. Only a limited number of new cards is offered each day, and you can ask for more.
 - Grammar: read the explanation, then fill gaps by typing or choosing. Right answers count as Good, wrong ones as Again. New points are also limited each day.
 - Home shows your streak, your progress and what is due to study.
+- Offline and installing: once a page has loaded, the site works with no network. To install it, use your browser's install button or "Add to Home Screen". On iPhone the installed app may keep its own storage, separate from Safari (unverified), so export your progress first and import it in the installed app.
+- Updates: a new version takes over once every tab and app window is closed. This applies locally too: a rebuilt `build/` served on the same port shows the old version until then.
 - Backing up: Settings can export your progress to a file and import it again. Progress lives only in this browser, so export regularly.
 
 ## Development
@@ -43,7 +45,7 @@ The build is static files in `build/`. Any host works if it returns `200.html` f
 `npm run verify` is the only gate (there is no hosted CI). It runs these steps in order and stops at the first failure:
 
 1. `npm run lint`: ESLint and a Prettier check.
-2. `npm run check`: `svelte-kit sync`, then `svelte-check`.
+2. `npm run check`: `svelte-kit sync`, then `svelte-check`, then a type check of the service worker.
 3. `npm test`: Vitest unit tests.
 4. `npm run validate-content`: validates `content/` and the end-to-end fixture in `e2e/content/`.
 5. `npm run test:e2e`: builds once against `e2e/content`, then runs Playwright (Chromium only) against the built site.
