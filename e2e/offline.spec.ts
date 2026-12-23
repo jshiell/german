@@ -106,3 +106,40 @@ test('a page not found after a deploy does not reload for ever', async ({ page }
 	expect(loads).toBe(1);
 	await server.stop();
 });
+
+/** The size of an image the page can load, as `192x192`. */
+const imageSize = (page: Page, url: string) =>
+	page.evaluate(async (source) => {
+		const image = await createImageBitmap(await (await fetch(source)).blob());
+		return `${image.width}x${image.height}`;
+	}, url);
+
+test('the app can be installed, with icons that load offline', async ({ page }) => {
+	const server = await serve('build');
+	await page.goto(`${server.url}/flashcards/a1-food/study`);
+	await takenOver(page);
+	await server.stop();
+
+	const href = (selector: string) =>
+		page.locator(selector).evaluate((link: HTMLLinkElement) => link.href);
+	const manifestUrl = await href('link[rel="manifest"]');
+	const manifest = await page.evaluate(async (url) => (await fetch(url)).json(), manifestUrl);
+
+	expect(manifest).toMatchObject({
+		name: 'German Review',
+		short_name: 'German Review',
+		start_url: '.',
+		scope: '.',
+		display: 'standalone',
+		background_color: '#f6f6f3',
+		theme_color: '#f6f6f3'
+	});
+	expect(manifest.icons.map((icon: { sizes: string; purpose: string }) => icon)).toMatchObject([
+		{ sizes: '192x192', purpose: 'any' },
+		{ sizes: '512x512', purpose: 'any' },
+		{ sizes: '512x512', purpose: 'maskable' }
+	]);
+	for (const icon of manifest.icons)
+		expect(await imageSize(page, new URL(icon.src, manifestUrl).href)).toBe(icon.sizes);
+	expect(await imageSize(page, await href('link[rel="apple-touch-icon"]'))).toBe('180x180');
+});
