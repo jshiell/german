@@ -295,4 +295,26 @@ describe('suspend', () => {
 		expect(session.session?.queue).toEqual([{ key: 'b' }]);
 		expect(session.session?.counts.good).toBe(0);
 	});
+
+	it('excludes grading, and grading excludes it, until advance()', async () => {
+		const review = vi.fn(() => Promise.resolve({ dueAt: NOW }));
+		const suspend = vi.fn(() => Promise.resolve());
+		const { session } = setup({ review, suspend });
+		await session.start();
+
+		const suspending = session.suspend();
+		await session.grade('good');
+		await expect(session.suspend()).resolves.toBe(false);
+		await suspending;
+		await session.grade('good');
+		expect(review).not.toHaveBeenCalled();
+		expect(suspend).toHaveBeenCalledTimes(1);
+		session.advance();
+
+		const grading = session.grade('good');
+		await expect(session.suspend()).resolves.toBe(false);
+		await grading;
+		await expect(session.suspend()).resolves.toBe(false);
+		expect(suspend).toHaveBeenCalledTimes(1);
+	});
 });

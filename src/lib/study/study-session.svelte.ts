@@ -123,10 +123,15 @@ export function createStudySession<
 	/** Suspends the current item, which `advance()` then drops. Returns whether it did. */
 	async function suspend(): Promise<boolean> {
 		const item = session ? currentItem(session) : undefined;
-		if (!session || !item || !store || !options.suspend) return false;
-		await options.suspend({ store, item, now: clock.now() });
-		kept = removeCurrent(session);
-		return true;
+		if (saving || kept || !session || !item || !store || !options.suspend) return false;
+		saving = true;
+		try {
+			await options.suspend({ store, item, now: clock.now() });
+			kept = removeCurrent(session);
+			return true;
+		} finally {
+			saving = false;
+		}
 	}
 
 	function advance() {
