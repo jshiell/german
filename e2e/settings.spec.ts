@@ -140,7 +140,7 @@ test('importing a valid export confirms it and selects the imported level', asyn
 	).toBeChecked();
 });
 
-async function breakStorage(page: Page, method: 'put') {
+async function breakStorage(page: Page, method: 'put' | 'getAll') {
 	await expect(page.getByTestId('persistence-status')).not.toBeEmpty();
 	await page.evaluate((name) => {
 		const prototype = IDBObjectStore.prototype as unknown as Record<string, unknown>;
@@ -253,4 +253,26 @@ test('a level save that fails after a successful one wins', async ({ page }) => 
 	await expect(page.getByRole('alert')).toContainText('Level not saved');
 	await expect(page.getByText('Level saved')).toHaveCount(0);
 	await expect(levelRadio(page, 'A1')).toBeChecked();
+});
+
+test('a failed export is shown and nothing is downloaded', async ({ page }) => {
+	await page.goto('/settings');
+	await page.getByLabel('Import progress').setInputFiles(exportFile(validExport));
+	await expect(page.getByTestId('export-reminder')).toBeVisible();
+	await breakStorage(page, 'getAll');
+	let downloads = 0;
+	page.on('download', () => downloads++);
+
+	await page.getByRole('button', { name: 'Export progress' }).click();
+
+	await expect(page.getByRole('alert')).toHaveText('Export failed: Quota exceeded');
+	expect(downloads).toBe(0);
+	await expect(page.getByTestId('export-reminder')).toBeVisible();
+
+	await repairStorage(page);
+	const download = page.waitForEvent('download');
+	await page.getByRole('button', { name: 'Export progress' }).click();
+	await download;
+
+	await expect(page.getByRole('alert')).toHaveCount(0);
 });

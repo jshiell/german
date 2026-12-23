@@ -15,6 +15,7 @@
 	let savedLevel: Level | null = null;
 	let persistence = $state<PersistenceStatus | null>(null);
 	let storeError = $state<string | null>(null);
+	let exportError = $state<string | null>(null);
 	let imported = $state(false);
 	let importError = $state<string | null>(null);
 	let reminderDue = $state(false);
@@ -76,19 +77,24 @@
 	}
 
 	async function exportProgress() {
-		const store = await getProgressStore();
-		const now = new Date(systemClock.now());
-		const data = await store.exportData(now.toISOString());
-		const url = URL.createObjectURL(
-			new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' })
-		);
-		const link = document.createElement('a');
-		link.href = url;
-		link.download = `german-progress-${now.toISOString().slice(0, 10)}.json`;
-		link.click();
-		setTimeout(() => URL.revokeObjectURL(url), 0);
-		await store.setLastExportAt(now.getTime());
-		await refreshReminder();
+		exportError = null;
+		try {
+			const store = await getProgressStore();
+			const now = new Date(systemClock.now());
+			const data = await store.exportData(now.toISOString());
+			const url = URL.createObjectURL(
+				new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' })
+			);
+			const link = document.createElement('a');
+			link.href = url;
+			link.download = `german-progress-${now.toISOString().slice(0, 10)}.json`;
+			link.click();
+			setTimeout(() => URL.revokeObjectURL(url), 0);
+			await store.setLastExportAt(now.getTime());
+			await refreshReminder();
+		} catch (error) {
+			exportError = `Export failed: ${errorMessage(error)}`;
+		}
 	}
 
 	async function refreshReminder() {
@@ -142,6 +148,10 @@
 {/if}
 
 <button type="button" onclick={exportProgress}>Export progress</button>
+
+{#if exportError}
+	<p role="alert">{exportError}</p>
+{/if}
 
 <label>
 	Import progress
