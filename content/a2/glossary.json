@@ -1109,8 +1109,8 @@
 		},
 		{
 			"form": "schneide",
-			"base": "schneiden, command form; also ich form",
-			"meaning": "cut, slice",
+			"base": "schneiden, command form; also ich form, and separated part of kleinschneiden",
+			"meaning": "cut, slice; chop up",
 			"reviewed": true
 		},
 		{
