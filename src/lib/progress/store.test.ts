@@ -172,4 +172,28 @@ describe('a connection that closes', () => {
 		expect(await store.getLevel()).toBe('B1');
 		store.close();
 	});
+
+	it('is reopened once for calls made together', async () => {
+		const name = newName();
+		const store = await openProgressStore({ name });
+		await deleteDB(name);
+		const open = vi.spyOn(indexedDB, 'open');
+
+		try {
+			await Promise.all([store.listRecords(), store.listReviewLog(), store.getAllowance()]);
+			expect(open).toHaveBeenCalledTimes(1);
+		} finally {
+			open.mockRestore();
+			store.close();
+		}
+	});
+
+	it('is not closed ahead of a save already asked for', async () => {
+		const store = await openProgressStore({ name: newName() });
+
+		const saved = store.setLevel('B1');
+		store.close();
+
+		await expect(saved).resolves.toBeUndefined();
+	});
 });
