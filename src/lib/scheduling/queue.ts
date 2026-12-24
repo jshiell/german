@@ -17,24 +17,42 @@ export interface KeyedQueueInput<T extends { key: string }> {
 	timeZone?: string;
 }
 
-/** Items of this kind whose earliest review is today. */
+/**
+ * Items of this kind whose earliest review is today. An item whose schedule has more reviews than
+ * the log was scheduled without one before (marked known), so today is not its first.
+ */
 function newItemsToday(
 	log: ReviewLogEntry[],
+	records: ProgressRecord[],
 	keyPrefix: string,
 	now: number,
 	timeZone: string
 ): number {
-	const firstReview = new Map<string, number>();
+	const logged = new Map<string, { first: number; count: number }>();
 	for (const { key, at } of log) {
 		if (!key.startsWith(keyPrefix)) continue;
-		const earliest = firstReview.get(key);
-		if (earliest === undefined || at < earliest) firstReview.set(key, at);
+		const seen = logged.get(key);
+		if (seen === undefined) logged.set(key, { first: at, count: 1 });
+		else {
+			seen.first = Math.min(seen.first, at);
+			seen.count += 1;
+		}
 	}
 	const today = dayKey(now, timeZone);
-	return [...firstReview.values()].filter((at) => dayKey(at, timeZone) === today).length;
+	const firstToday = new Map(
+		[...logged]
+			.filter(([, { first }]) => dayKey(first, timeZone) === today)
+			.map(([key, { count }]) => [key, count])
+	);
+	const unlogged = records.filter(({ key, schedule }) => {
+		const count = firstToday.get(key);
+		return count !== undefined && (parseSchedule(schedule)?.reps ?? 0) > count;
+	});
+	return firstToday.size - unlogged.length;
 }
 
 export interface AllowanceInput {
+	records: ProgressRecord[];
 	log: ReviewLogEntry[];
 	now: number;
 	/** Log keys with this prefix count against the day's new-item allowance. */
@@ -47,6 +65,7 @@ export interface AllowanceInput {
 
 /** How many new items today still allows. */
 export function newAllowance({
+	records,
 	log,
 	now,
 	keyPrefix,
@@ -54,7 +73,7 @@ export function newAllowance({
 	extra = 0,
 	timeZone
 }: AllowanceInput): number {
-	return Math.max(0, newPerDay + extra - newItemsToday(log, keyPrefix, now, timeZone));
+	return Math.max(0, newPerDay + extra - newItemsToday(log, records, keyPrefix, now, timeZone));
 }
 
 /** Due items by due time, then new items in order up to `allowance`. Suspended items are skipped. */
@@ -94,6 +113,6 @@ export function buildKeyedQueue<T extends { key: string }>({
 	extra,
 	timeZone = runtimeTimeZone()
 }: KeyedQueueInput<T>): T[] {
-	const allowance = newAllowance({ log, now, keyPrefix, newPerDay, extra, timeZone });
+	const allowance = newAllowance({ records, log, now, keyPrefix, newPerDay, extra, timeZone });
 	return queueWithin({ entries, records, now, allowance });
 }

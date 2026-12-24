@@ -16,6 +16,7 @@ export interface QueueInput {
 
 /** How many new cards today still allows (`card:` log keys only). */
 export function newCardAllowance(input: {
+	records: ProgressRecord[];
 	log: ReviewLogEntry[];
 	now: number;
 	extra?: number;
@@ -33,6 +34,6 @@ export function buildQueue({
 	extra,
 	timeZone = runtimeTimeZone()
 }: QueueInput): FlashCard[] {
-	const allowance = newCardAllowance({ log, now, extra, timeZone });
+	const allowance = newCardAllowance({ records, log, now, extra, timeZone });
 	return queueWithin({ entries: cards, records, now, allowance });
 }

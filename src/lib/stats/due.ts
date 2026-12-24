@@ -41,7 +41,7 @@ export function studyCounts({
 }: StudyCountsInput): StudyCounts {
 	const base = { records, log, now, timeZone };
 	const decks = decksForLevel(content, level);
-	const allowance = newCardAllowance({ log, now, extra: extra?.cards, timeZone });
+	const allowance = newCardAllowance({ records, log, now, extra: extra?.cards, timeZone });
 	const queuedCards = (entries: FlashCard[]) =>
 		queueWithin({ entries, records, now, allowance }).length;
 

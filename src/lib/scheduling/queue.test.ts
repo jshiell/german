@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import type { ReviewLogEntry } from '#lib/progress/schema.ts';
+import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
 import { buildKeyedQueue } from '#lib/scheduling/queue.ts';
 
 const now = Date.parse('2026-06-01T12:00:00Z');
@@ -18,5 +18,49 @@ describe('the runtime time zone in buildKeyedQueue', () => {
 		buildKeyedQueue({ entries: [], records: [], log, now, keyPrefix: 'card:', newPerDay: 10 });
 
 		expect(lookups).toHaveBeenCalledTimes(1);
+	});
+});
+
+/** A record whose schedule says it has been reviewed `reps` times. */
+const reviewed = (key: string, reps: number): ProgressRecord => ({
+	key,
+	kind: 'card',
+	itemId: key,
+	direction: 'de-en',
+	suspended: false,
+	schedule: {
+		cardId: 'x',
+		stability: 1,
+		difficulty: 1,
+		state: 2,
+		scheduleStatus: 'review',
+		dueAt: '2026-06-09T12:00:00.000Z',
+		lastReviewAt: '2026-06-01T12:00:00.000Z',
+		reps,
+		lapses: 0,
+		scheduledDays: 8,
+		learningStep: 0
+	},
+	updatedAt: now
+});
+
+describe('the new-item allowance', () => {
+	const offered = (reps: number) =>
+		buildKeyedQueue({
+			entries: [{ key: 'card:b:de-en' }],
+			records: [reviewed('card:a:de-en', reps)],
+			log: [{ key: 'card:a:de-en', at: now, grade: 'good' }],
+			now,
+			keyPrefix: 'card:',
+			newPerDay: 1,
+			timeZone: 'UTC'
+		});
+
+	it('ignores an item that was scheduled once without a log entry', () => {
+		expect(offered(2)).toEqual([{ key: 'card:b:de-en' }]);
+	});
+
+	it('counts an item whose reviews are all logged', () => {
+		expect(offered(1)).toEqual([]);
 	});
 });
