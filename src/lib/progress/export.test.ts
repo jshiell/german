@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { parseExport } from '#lib/progress/export.ts';
+import { MIGRATIONS, parseExport } from '#lib/progress/export.ts';
 import type { ProgressExport } from '#lib/progress/schema.ts';
 import { cardRecord } from '#lib/progress/store.contract.ts';
 
@@ -29,6 +29,15 @@ describe('parseExport migrations', () => {
 
 	it('migrates an older export to the current version', () => {
 		expect(parseExport(JSON.stringify(old), migrations)).toEqual({ ok: true, data: valid });
+	});
+
+	it('uses the shared migration list when none is passed', () => {
+		MIGRATIONS[0] = migrations[0];
+		try {
+			expect(parseExport(JSON.stringify(old))).toEqual({ ok: true, data: valid });
+		} finally {
+			delete MIGRATIONS[0];
+		}
 	});
 
 	it.each([

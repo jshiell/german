@@ -9,6 +9,9 @@ export type ParseResult = { ok: true; data: ProgressExport } | { ok: false; erro
 /** Entry `n` upgrades an export of version `n` to version `n + 1`. */
 export type Migrations = Record<number, (data: unknown) => unknown>;
 
+/** The steps the app imports with: add one here when `CURRENT_SCHEMA_VERSION` goes up. */
+export const MIGRATIONS: Migrations = {};
+
 function migrate(json: unknown, migrations: Migrations): unknown {
 	if (typeof json !== 'object' || json === null) return json;
 	let data = json as Record<string, unknown>;
@@ -25,7 +28,7 @@ function migrate(json: unknown, migrations: Migrations): unknown {
 	return data;
 }
 
-export function parseExport(text: string, migrations: Migrations = {}): ParseResult {
+export function parseExport(text: string, migrations: Migrations = MIGRATIONS): ParseResult {
 	let json: unknown;
 	try {
 		json = JSON.parse(text);
