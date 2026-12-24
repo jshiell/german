@@ -56,3 +56,5 @@ For each guard, run it once with the `{#key}` removed (rebuild, do not commit) a
 None: no user-visible string changes.
 
 ## Deviations
+
+- Cycle 3 loads its set-up pages with `page.goto` instead of following links: a link from one study page to the other already mixes them up without the key, so the guard failed in set-up (`447fff7`).

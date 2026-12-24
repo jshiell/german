@@ -75,3 +75,26 @@ test('a history jump between two deck pages shows the right suspended cards', as
 
 	await expect(suspended).toContainText('das Brot');
 });
+
+test('a history jump between two gender drills starts the right one', async ({ page }) => {
+	await page.goto('/flashcards/a1-food/gender');
+	const lemma = page.getByTestId('lemma');
+	const feedback = page.getByTestId('feedback');
+	await expect(lemma).toHaveText('Brot');
+
+	await jumpBetween(
+		page,
+		'/flashcards/a2-house/gender',
+		lemma.filter({ hasText: 'Tisch' }),
+		async () => {
+			await page.getByRole('button', { name: 'der', exact: true }).click();
+			await page.getByRole('button', { name: 'Next' }).click();
+			await expect(lemma).toHaveText('Lampe');
+			await page.getByRole('button', { name: 'die', exact: true }).click();
+			await expect(feedback).toBeVisible();
+		}
+	);
+
+	await expect(lemma).toHaveText('Brot');
+	await expect(feedback).toHaveCount(0);
+});
