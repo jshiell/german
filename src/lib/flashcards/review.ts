@@ -2,7 +2,12 @@ import type { FlashCard } from '#lib/flashcards/cards.ts';
 import type { ProgressRecord } from '#lib/progress/schema.ts';
 import type { ProgressStore } from '#lib/progress/store.ts';
 import { reviewItem } from '#lib/scheduling/review.ts';
-import type { GradeName, Scheduler } from '#lib/scheduling/scheduler.ts';
+import { serialiseSchedule } from '#lib/scheduling/schedule.ts';
+import {
+	grade as gradeSchedule,
+	type GradeName,
+	type Scheduler
+} from '#lib/scheduling/scheduler.ts';
 
 function cardRecord(
 	card: FlashCard,
@@ -53,4 +58,22 @@ export function reviewCard(input: {
 		grade,
 		now
 	});
+}
+
+/**
+ * Schedules a card the learner already knows as an Easy, with no log entry, so it does not use
+ * the day's new-card limit. Returns whether it wrote.
+ */
+export async function markKnown(input: {
+	scheduler: Scheduler;
+	store: ProgressStore;
+	card: FlashCard;
+	now: number;
+}): Promise<boolean> {
+	const { scheduler, store, card, now } = input;
+	const next = await gradeSchedule(scheduler, null, 'easy', now);
+	await store.putRecord(
+		cardRecord(card, { suspended: false, schedule: serialiseSchedule(next), updatedAt: now })
+	);
+	return true;
 }

@@ -3,7 +3,7 @@ import { randomUUID } from 'node:crypto';
 import { beforeAll, describe, expect, it } from 'vitest';
 import type { Word } from '#lib/content/schema.ts';
 import type { FlashCard } from '#lib/flashcards/cards.ts';
-import { listSuspended, reviewCard, setSuspended } from '#lib/flashcards/review.ts';
+import { listSuspended, markKnown, reviewCard, setSuspended } from '#lib/flashcards/review.ts';
 import { openProgressStore } from '#lib/progress/idb-store.ts';
 import { parseSchedule } from '#lib/scheduling/schedule.ts';
 import { createScheduler, type Scheduler } from '#lib/scheduling/scheduler.ts';
@@ -103,6 +103,30 @@ describe('suspending', () => {
 		await setSuspended({ store, card, suspended: true, now });
 		const other = { ...card, key: 'card:brot:en-de', direction: 'en-de' as const };
 		expect(listSuspended(await store.listRecords(), [card, other])).toEqual([card]);
+		store.close();
+	});
+});
+
+describe('markKnown', () => {
+	let scheduler: Scheduler;
+
+	beforeAll(async () => {
+		scheduler = await createScheduler();
+	});
+
+	const openStore = () => openProgressStore({ name: `progress-${randomUUID()}` });
+
+	it('schedules a new card as an Easy without logging a review', async () => {
+		const store = await openStore();
+
+		await expect(markKnown({ scheduler, store, card, now })).resolves.toBe(true);
+
+		const record = await store.getRecord(card.key);
+		expect(record).toMatchObject({ itemId: 'brot', direction: 'de-en', suspended: false });
+		const schedule = parseSchedule(record?.schedule);
+		expect(schedule).toMatchObject({ state: 2, reps: 1 });
+		expect(schedule!.dueAt.getTime() - now).toBe(8 * 24 * 3_600_000);
+		expect(await store.listReviewLog()).toEqual([]);
 		store.close();
 	});
 });
