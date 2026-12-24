@@ -45,3 +45,13 @@ test('a history jump between two points shows the right one', async ({ page }) =
 	);
 	await expect(sentence).toContainText('Hunger');
 });
+
+test('a history jump between two study pages shows the right card', async ({ page }) => {
+	await page.goto('/flashcards/a1-food/study');
+	const front = page.getByTestId('front');
+	await expect(front).toHaveText('das Brot');
+
+	await jumpBetween(page, '/flashcards/a2-house/study', front.filter({ hasText: 'der Tisch' }));
+
+	await expect(front).toHaveText('das Brot');
+});

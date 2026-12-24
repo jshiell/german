@@ -1,0 +1,26 @@
+{
+	"level": "A2",
+	"topic": "house",
+	"words": [
+		{
+			"id": "e2e-tisch",
+			"lemma": "Tisch",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Tische",
+			"gloss": "table",
+			"example": { "de": "Der Tisch ist neu.", "en": "The table is new." },
+			"reviewed": true
+		},
+		{
+			"id": "e2e-lampe",
+			"lemma": "Lampe",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Lampen",
+			"gloss": "lamp",
+			"example": { "de": "Die Lampe ist neu.", "en": "The lamp is new." },
+			"reviewed": true
+		}
+	]
+}

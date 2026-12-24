@@ -34,7 +34,7 @@ describe('e2e content tree', () => {
 		const built = contentFor('build', loaded);
 
 		expect(loaded.errors).toEqual([]);
-		expect(built.decks).toHaveLength(1);
+		expect(built.decks).toHaveLength(2);
 		expect(built.grammar).toHaveLength(2);
 	});
 });
