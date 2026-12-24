@@ -41,6 +41,15 @@ for (const colorScheme of ['light', 'dark'] as const) {
 				await expectNoViolations(page);
 			});
 
+			test('a typed card with its answer box open', async ({ page }) => {
+				await page.goto('/flashcards/a1-food/study');
+				await reviewAllCardsEasy(page, 3);
+				await page.getByRole('checkbox', { name: 'Typed' }).check();
+
+				await expect(page.getByRole('group', { name: 'German letters' })).toBeVisible();
+				await expectNoViolations(page);
+			});
+
 			test('typed feedback on an English card', async ({ page }) => {
 				await page.goto('/flashcards/a1-food/study');
 				await reviewAllCardsEasy(page, 3);

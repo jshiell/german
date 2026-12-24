@@ -218,6 +218,14 @@ test.describe('home links at 375px', () => {
 		await expectTapTarget(page.getByRole('link', { name: 'Practise this point' }));
 	});
 
+	test('the letter buttons under an answer box', async ({ page }) => {
+		await page.goto('/grammar/e2e-sein/practice');
+
+		const letters = page.getByRole('group', { name: 'German letters' }).getByRole('button');
+		await expect(letters).toHaveCount(4);
+		for (let i = 0; i < 4; i++) await expectTapTarget(letters.nth(i));
+	});
+
 	test('Back to home on a flashcards page', async ({ page }) => {
 		await page.goto('/flashcards/a1-food');
 

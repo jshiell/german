@@ -302,6 +302,18 @@ test('a wrong typed answer shows the expected form and repeats the card', async 
 	await expect(page.getByTestId('front')).toHaveText('bread');
 });
 
+test('a letter button replaces the selected text', async ({ page }) => {
+	await reachEnglishCards(page);
+	await page.getByRole('checkbox', { name: 'Typed' }).check();
+	const input = page.getByLabel('Answer');
+	await input.fill('Kaese');
+	await input.evaluate((box: HTMLInputElement) => box.setSelectionRange(1, 3));
+
+	await page.getByRole('button', { name: 'ä', exact: true }).click();
+
+	await expect(input).toHaveValue('Käse');
+});
+
 test('a near-miss typed answer marks the differing characters on both sides', async ({ page }) => {
 	await reachEnglishCards(page);
 	await page.getByRole('checkbox', { name: 'Typed' }).check();
