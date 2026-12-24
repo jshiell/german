@@ -159,3 +159,19 @@ test.describe('asking for more cards', () => {
 		await expect(reveal).toBeFocused();
 	});
 });
+
+test('a letter typed by keyboard returns to the answer box', async ({ page }) => {
+	await page.goto('/grammar/e2e-sein/practice');
+	const input = page.getByLabel('Answer');
+	const letter = page.getByRole('button', { name: 'ä', exact: true });
+
+	await expect(input).toBeFocused();
+	await page.keyboard.press('Tab');
+	await expect(page.getByRole('button', { name: 'Check' })).toBeFocused();
+	await page.keyboard.press('Tab');
+	await expect(letter).toBeFocused();
+	await page.keyboard.press('Enter');
+
+	await expect(input).toBeFocused();
+	await expect(input).toHaveValue('ä');
+});

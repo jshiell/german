@@ -20,6 +20,7 @@
 	function insert(letter: string) {
 		input.setRangeText(letter, input.selectionStart!, input.selectionEnd!, 'end');
 		value = input.value;
+		input.focus();
 	}
 
 	function submit(event: SubmitEvent) {
