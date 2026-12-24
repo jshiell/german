@@ -262,7 +262,7 @@ test('home offers a review when no level is stored', async ({ page }) => {
 	await page.goto('/flashcards/a2-house/study');
 	await gradeCards(page, 4);
 	await expect(page.getByTestId('reviewed')).toHaveText('4 reviewed');
-	await page.clock.fastForward(60 * 24 * 3600 * 1000);
+	await page.clock.fastForward(60 * DAY);
 
 	await page.goto('/');
 	await expect(page.getByTestId('dashboard')).toBeVisible();

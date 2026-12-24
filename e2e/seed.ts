@@ -87,9 +87,9 @@ export async function makeCardsDue(page: Page, { sein = false } = {}) {
 
 /**
  * Practises both sentences of `e2e-sein` correctly. It falls due again sooner than a card
- * graded Easy. Call it after `makeCardsDue`, which installs the clock.
+ * graded Easy.
  */
-export async function practiseSein(page: Page) {
+async function practiseSein(page: Page) {
 	await page.goto('/grammar/e2e-sein/practice');
 	await page.getByLabel('Answer').fill('bin');
 	await page.getByRole('button', { name: 'Check' }).click();

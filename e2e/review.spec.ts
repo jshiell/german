@@ -49,6 +49,8 @@ test('a suspended card leaves the review without counting', async ({ page }) => 
 	await gradeCards(page, 3);
 
 	await expect(page.getByTestId('reviewed')).toHaveText('3 reviewed');
+	await page.reload();
+	await expect(page.getByText('Nothing to review')).toBeVisible();
 });
 
 test('the typed toggle stays on across a point', async ({ page }) => {
