@@ -38,3 +38,15 @@ test('a due point is reviewed among the cards, and repeats with its next sentenc
 
 	await expect(page.getByTestId('sentence')).toHaveText('Du ___ mein Freund.');
 });
+
+test('a suspended card leaves the review without counting', async ({ page }) => {
+	await makeCardsDue(page);
+	await page.goto('/review');
+	await expect(page.getByTestId('progress')).toHaveText('4 items left');
+
+	await page.getByRole('button', { name: 'Suspend' }).click();
+	await expect(page.getByTestId('progress')).toHaveText('3 items left');
+	await gradeCards(page, 3);
+
+	await expect(page.getByTestId('reviewed')).toHaveText('3 reviewed');
+});

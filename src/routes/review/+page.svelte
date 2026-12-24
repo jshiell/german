@@ -6,6 +6,7 @@
 	import CardExercise from '#lib/flashcards/CardExercise.svelte';
 	import GapExercise from '#lib/grammar/GapExercise.svelte';
 	import { storedReps } from '#lib/grammar/points.ts';
+	import { setSuspended } from '#lib/flashcards/review.ts';
 	import { plural } from '#lib/plural.ts';
 	import { buildReviewQueue, type ReviewItem } from '#lib/review/queue.ts';
 	import { reviewDueItem } from '#lib/review/review.ts';
@@ -14,7 +15,12 @@
 
 	const study = createStudySession<ReviewItem, { dueAt: number; reps: number }>({
 		queueFor: ({ records, now }) => buildReviewQueue({ content, records, now }),
-		review: reviewDueItem
+		review: reviewDueItem,
+		// Only a card has a Suspend button.
+		suspend: async ({ store, item, now }) => {
+			if (item.kind === 'card')
+				await setSuspended({ store, card: item.card, suspended: true, now });
+		}
 	});
 	let typed = $state(false);
 	// Review counts from the stored records; a save overrides one entry until the next reload.
