@@ -3,6 +3,8 @@ import { expect, type Locator, type Page } from '@playwright/test';
 /** The instant the fake clock starts at, and the `at` of every seeded review. */
 export const SEED_TIME = '2026-06-01T12:00:00Z';
 
+const DAY_MS = 24 * 3600 * 1000;
+
 /**
  * Uses up today's allowance by importing an export whose log holds `count` distinct first
  * reviews of keys outside the fixture content, with the clock fixed at `SEED_TIME`. Specs
@@ -62,4 +64,29 @@ export async function clickTwice(target: Locator) {
 		element.click();
 		element.click();
 	});
+}
+
+/**
+ * Studies every card of the a2-house deck with the level at A1, then moves the clock on
+ * until all four are due again. Installs `page.clock`, so call it before any `goto`.
+ */
+export async function makeCardsDue(page: Page) {
+	await page.clock.install({ time: new Date(SEED_TIME) });
+	await page.goto('/settings');
+	await page.getByRole('group', { name: 'Level' }).getByRole('radio', { name: 'A1' }).check();
+	await expect(page.getByText('Level saved')).toBeVisible();
+
+	await page.goto('/flashcards/a2-house/study');
+	await gradeCards(page, 4);
+	await expect(page.getByTestId('reviewed')).toHaveText('4 reviewed');
+
+	await page.clock.fastForward(60 * DAY_MS);
+}
+
+/** Reveals and grades Easy the next `count` cards. */
+export async function gradeCards(page: Page, count: number) {
+	for (let i = 0; i < count; i++) {
+		await page.getByRole('button', { name: 'Reveal' }).click();
+		await page.getByRole('button', { name: 'Easy' }).click();
+	}
 }
