@@ -36,16 +36,16 @@ export function listSuspended(records: ProgressRecord[], cards: FlashCard[]): Fl
 	return cards.filter((card) => suspended.has(card.key));
 }
 
-/** Grades a card and saves its record and log entry together. Returns when it is next due. */
-export async function reviewCard(input: {
+/** Grades a card and saves its record and log entry together. Returns what `reviewItem` does. */
+export function reviewCard(input: {
 	scheduler: Scheduler;
 	store: ProgressStore;
 	card: FlashCard;
 	grade: GradeName;
 	now: number;
-}): Promise<{ dueAt: number }> {
+}): Promise<{ dueAt: number; reps: number }> {
 	const { scheduler, store, card, grade, now } = input;
-	const { dueAt } = await reviewItem({
+	return reviewItem({
 		scheduler,
 		store,
 		key: card.key,
@@ -53,5 +53,4 @@ export async function reviewCard(input: {
 		grade,
 		now
 	});
-	return { dueAt };
 }
