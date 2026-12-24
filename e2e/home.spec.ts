@@ -1,5 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
-import { makeCardsDue, useUpAllowance } from './seed.ts';
+import { gradeCards, makeCardsDue, SEED_TIME, useUpAllowance } from './seed.ts';
 
 test('home page links to the settings page', async ({ page }) => {
 	await page.goto('/');
@@ -255,4 +255,24 @@ test('home offers a review of what is due at any level', async ({ page }) => {
 	await page.goto('/');
 
 	await expect(page.getByRole('link', { name: 'Review 4 due' })).toHaveAttribute('href', '/review');
+});
+
+test('home offers a review when no level is stored', async ({ page }) => {
+	await page.clock.install({ time: new Date(SEED_TIME) });
+	await page.goto('/flashcards/a2-house/study');
+	await gradeCards(page, 4);
+	await expect(page.getByTestId('reviewed')).toHaveText('4 reviewed');
+	await page.clock.fastForward(60 * 24 * 3600 * 1000);
+
+	await page.goto('/');
+	await expect(page.getByTestId('dashboard')).toBeVisible();
+
+	await expect(page.getByRole('link', { name: 'Review 4 due' })).toBeVisible();
+});
+
+test('home offers no review when nothing is due', async ({ page }) => {
+	await page.goto('/');
+	await expect(page.getByTestId('dashboard')).toBeVisible();
+
+	await expect(page.locator('a[href="/review"]')).toHaveCount(0);
 });
