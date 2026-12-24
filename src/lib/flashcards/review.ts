@@ -80,3 +80,19 @@ export async function markKnown(input: {
 	);
 	return true;
 }
+
+/** Marks each direction of `card`'s word that is still new. Returns the keys it marked. */
+export async function markWordKnown(input: {
+	scheduler: Scheduler;
+	store: ProgressStore;
+	card: FlashCard;
+	cards: FlashCard[];
+	now: number;
+}): Promise<string[]> {
+	const { scheduler, store, card, cards, now } = input;
+	const marked: string[] = [];
+	for (const sibling of cards.filter(({ word }) => word.id === card.word.id)) {
+		if (await markKnown({ scheduler, store, card: sibling, now })) marked.push(sibling.key);
+	}
+	return marked;
+}

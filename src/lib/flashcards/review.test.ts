@@ -4,7 +4,13 @@ import { beforeAll, describe, expect, it } from 'vitest';
 import type { Word } from '#lib/content/schema.ts';
 import type { FlashCard } from '#lib/flashcards/cards.ts';
 import { buildQueue } from '#lib/flashcards/queue.ts';
-import { listSuspended, markKnown, reviewCard, setSuspended } from '#lib/flashcards/review.ts';
+import {
+	listSuspended,
+	markKnown,
+	markWordKnown,
+	reviewCard,
+	setSuspended
+} from '#lib/flashcards/review.ts';
 import { openProgressStore } from '#lib/progress/idb-store.ts';
 import type { ProgressStore } from '#lib/progress/store.ts';
 import { parseSchedule } from '#lib/scheduling/schedule.ts';
@@ -183,6 +189,41 @@ describe('markKnown', () => {
 		await expect(markKnown({ scheduler, store, card, now: now + 5_000 })).resolves.toBe(false);
 
 		expect(await store.getRecord(card.key)).toEqual(before);
+		store.close();
+	});
+});
+
+describe('markWordKnown', () => {
+	let scheduler: Scheduler;
+
+	beforeAll(async () => {
+		scheduler = await createScheduler();
+	});
+
+	const openStore = () => openProgressStore({ name: `progress-${randomUUID()}` });
+	const english: FlashCard = { ...card, key: 'card:brot:en-de', direction: 'en-de' };
+	const other: FlashCard = { ...card, key: 'card:milch:de-en', word: { id: 'milch' } as Word };
+	const cards = [card, other, english];
+
+	it('marks both directions of the word and no other', async () => {
+		const store = await openStore();
+
+		const keys = await markWordKnown({ scheduler, store, card: english, cards, now });
+
+		expect(keys).toEqual([card.key, english.key]);
+		expect((await store.listRecords()).map(({ key }) => key).sort()).toEqual(
+			[card.key, english.key].sort()
+		);
+		store.close();
+	});
+
+	it('leaves a direction that has been graded out', async () => {
+		const store = await openStore();
+		await reviewCard({ scheduler, store, card: english, grade: 'good', now });
+
+		const keys = await markWordKnown({ scheduler, store, card, cards, now });
+
+		expect(keys).toEqual([card.key]);
 		store.close();
 	});
 });
