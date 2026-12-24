@@ -5,6 +5,7 @@
 	import { deckSlug } from '#lib/flashcards/decks.ts';
 	import { plural } from '#lib/plural.ts';
 	import { LEVELS, type Level } from '#lib/levels.ts';
+	import { errorMessage } from '#lib/error-message.ts';
 	import { getProgressStore } from '#lib/progress/browser.ts';
 	import { extraToday } from '#lib/scheduling/allowance.ts';
 	import { unreadableScheduleCount } from '#lib/scheduling/schedule.ts';
@@ -53,7 +54,7 @@
 				};
 			}
 		} catch (error) {
-			storeError = error instanceof Error ? error.message : String(error);
+			storeError = errorMessage(error);
 		}
 		loaded = true;
 	});

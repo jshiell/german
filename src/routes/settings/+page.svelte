@@ -2,6 +2,7 @@
 	import { resolve } from '$app/paths';
 	import { onMount } from 'svelte';
 	import { LEVELS, type Level } from '#lib/levels.ts';
+	import { errorMessage } from '#lib/error-message.ts';
 	import { getProgressStore } from '#lib/progress/browser.ts';
 	import { parseExport } from '#lib/progress/export.ts';
 	import { exportReminderDue } from '#lib/progress/reminder.ts';
@@ -123,10 +124,6 @@
 		} catch (error) {
 			storeError = errorMessage(error);
 		}
-	}
-
-	function errorMessage(error: unknown) {
-		return error instanceof Error ? error.message : String(error);
 	}
 </script>
 

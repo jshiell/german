@@ -5,6 +5,7 @@
 	import type { GrammarPoint } from '#lib/content/schema.ts';
 	import { pointsForLevel } from '#lib/grammar/points.ts';
 	import type { Level } from '#lib/levels.ts';
+	import { errorMessage } from '#lib/error-message.ts';
 	import { getProgressStore } from '#lib/progress/browser.ts';
 
 	let loaded = $state(false);
@@ -18,7 +19,7 @@
 			level = await store.getLevel();
 			points = level ? pointsForLevel(content, level) : [];
 		} catch (error) {
-			storeError = error instanceof Error ? error.message : String(error);
+			storeError = errorMessage(error);
 		}
 		loaded = true;
 	});

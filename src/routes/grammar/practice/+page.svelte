@@ -7,6 +7,7 @@
 	import { buildPointQueue } from '#lib/grammar/queue.ts';
 	import type { Level } from '#lib/levels.ts';
 	import { POINTS_STEP } from '#lib/scheduling/allowance.ts';
+	import { errorMessage } from '#lib/error-message.ts';
 	import { getProgressStore } from '#lib/progress/browser.ts';
 
 	let loaded = $state(false);
@@ -17,7 +18,7 @@
 		try {
 			level = await (await getProgressStore()).getLevel();
 		} catch (error) {
-			storeError = error instanceof Error ? error.message : String(error);
+			storeError = errorMessage(error);
 		}
 		loaded = true;
 	});

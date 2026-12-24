@@ -4,6 +4,7 @@
 	import { cardsForDeck, type FlashCard } from '#lib/flashcards/cards.ts';
 	import { deckSlug } from '#lib/flashcards/decks.ts';
 	import { listSuspended, setSuspended } from '#lib/flashcards/review.ts';
+	import { errorMessage } from '#lib/error-message.ts';
 	import { getProgressStore } from '#lib/progress/browser.ts';
 	import type { ProgressStore } from '#lib/progress/store.ts';
 	import { systemClock } from '#lib/time/clock.ts';
@@ -25,7 +26,7 @@
 			store = await getProgressStore();
 			await refresh();
 		} catch (error) {
-			storeError = error instanceof Error ? error.message : String(error);
+			storeError = errorMessage(error);
 		}
 	});
 
@@ -35,7 +36,7 @@
 			await setSuspended({ store, card, suspended: false, now: systemClock.now() });
 			await refresh();
 		} catch (error) {
-			storeError = error instanceof Error ? error.message : String(error);
+			storeError = errorMessage(error);
 		}
 	}
 </script>

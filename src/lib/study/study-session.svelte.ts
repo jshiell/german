@@ -1,3 +1,4 @@
+import { errorMessage } from '#lib/error-message.ts';
 import { getProgressStore } from '#lib/progress/browser.ts';
 import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
 import type { ProgressStore } from '#lib/progress/store.ts';
@@ -82,7 +83,7 @@ export function createStudySession<
 	}
 
 	function fail(error: unknown) {
-		storeError = error instanceof Error ? error.message : String(error);
+		storeError = errorMessage(error);
 	}
 
 	/** Adds one step to today’s allowance and rebuilds the session. */

@@ -5,6 +5,7 @@
 	import type { Deck } from '#lib/content/schema.ts';
 	import { decksForLevel, deckSlug } from '#lib/flashcards/decks.ts';
 	import type { Level } from '#lib/levels.ts';
+	import { errorMessage } from '#lib/error-message.ts';
 	import { getProgressStore } from '#lib/progress/browser.ts';
 
 	let loaded = $state(false);
@@ -18,7 +19,7 @@
 			level = await store.getLevel();
 			decks = level ? decksForLevel(content, level) : [];
 		} catch (error) {
-			storeError = error instanceof Error ? error.message : String(error);
+			storeError = errorMessage(error);
 		}
 		loaded = true;
 	});
