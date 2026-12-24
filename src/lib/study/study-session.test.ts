@@ -4,6 +4,8 @@ import { describe, expect, it, vi } from 'vitest';
 import { openProgressStore } from '#lib/progress/idb-store.ts';
 import { cardRecord } from '#lib/progress/store.contract.ts';
 import type { ProgressStore } from '#lib/progress/store.ts';
+import { serialiseSchedule } from '#lib/scheduling/schedule.ts';
+import { createScheduler, grade } from '#lib/scheduling/scheduler.ts';
 import { createStudySession } from '#lib/study/study-session.svelte.ts';
 import { fixedClock } from '#lib/time/clock.ts';
 import { dayKey } from '#lib/time/day.ts';
@@ -344,5 +346,29 @@ describe('suspend', () => {
 
 		expect(session.storeError).toBe('disk full');
 		expect(session.session?.queue[0]).toEqual({ key: 'a' });
+	});
+});
+
+/** A record that has really been graded, so its schedule reads as started. */
+async function startedRecord(itemId: string) {
+	const schedule = await grade(await createScheduler(), null, 'good', NOW);
+	return cardRecord(itemId, { schedule: serialiseSchedule(schedule) });
+}
+
+describe('isNew', () => {
+	it('is true until the item has a started schedule or is graded', async () => {
+		const store = await freshStore();
+		const started = await startedRecord('essen');
+		await store.putRecord(started);
+		const review = vi.fn(() => Promise.resolve({ dueAt: NOW }));
+		const { session } = setup({ openStore: async () => store, review });
+		await session.start();
+
+		expect(session.isNew('a')).toBe(true);
+		expect(session.isNew(started.key)).toBe(false);
+
+		await session.grade('again');
+
+		expect(session.isNew('a')).toBe(false);
 	});
 });

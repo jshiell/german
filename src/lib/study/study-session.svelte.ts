@@ -9,6 +9,7 @@ import {
 	startSession,
 	type Session
 } from '#lib/study/session.ts';
+import { isNewSchedule } from '#lib/scheduling/queue.ts';
 import { createScheduler, type GradeName, type Scheduler } from '#lib/scheduling/scheduler.ts';
 import {
 	extraToday,
@@ -61,6 +62,8 @@ export function createStudySession<
 
 	let session = $state<Session<T> | null>(null);
 	let records = $state.raw<ProgressRecord[]>([]);
+	/** Keys graded since the last load, which `records` does not yet show. */
+	let graded = $state.raw<readonly string[]>([]);
 	let morePending = $state(false);
 	let canAskForMore = $state(false);
 	let storeError = $state<string | null>(null);
@@ -83,6 +86,7 @@ export function createStudySession<
 		const offer = moreBy();
 		const extra = offer ? extraToday(stored, now)[offer.kind] : 0;
 		records = storedRecords;
+		graded = [];
 		canAskForMore = offer !== undefined && stepAddsItems(queueWith, extra, offer.step);
 		session = startSession(queueWith(extra));
 	}
@@ -117,6 +121,7 @@ export function createStudySession<
 			const now = clock.now();
 			const saved = await options.review({ store, scheduler, item, grade: name, now });
 			kept = answer(session, name, saved.dueAt, now);
+			graded = [...graded, item.key];
 			return saved;
 		} catch (error) {
 			fail(error);
@@ -124,6 +129,12 @@ export function createStudySession<
 		} finally {
 			saving = false;
 		}
+	}
+
+	/** Whether the item under `key` has never been graded. */
+	function isNew(key: string): boolean {
+		const record = records.find((stored) => stored.key === key);
+		return !graded.includes(key) && isNewSchedule(record?.schedule);
 	}
 
 	/** Suspends the current item, which `advance()` then drops. Returns whether it did. */
@@ -178,6 +189,7 @@ export function createStudySession<
 		start,
 		fail,
 		grade,
+		isNew,
 		suspend,
 		advance,
 		more
