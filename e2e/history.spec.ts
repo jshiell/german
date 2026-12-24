@@ -1,0 +1,47 @@
+import { expect, test, type Locator, type Page } from '@playwright/test';
+
+/** Navigates within the app: no page links to another point or deck. */
+async function follow(page: Page, path: string) {
+	await page.evaluate((href) => {
+		const link = document.createElement('a');
+		link.href = href;
+		document.body.append(link);
+		link.click();
+		link.remove();
+	}, path);
+	await expect(page).toHaveURL(path);
+}
+
+/**
+ * Goes home, then to `to`, then two entries back through history to the starting page.
+ * Call it once that page shows its stored content, and pass the same kind of content of `to`
+ * as `loaded`: a heading shows before the store has been read.
+ */
+async function jumpBetween(page: Page, to: string, loaded: Locator, onTo?: () => Promise<void>) {
+	const from = new URL(page.url()).pathname;
+	await page.evaluate(() => (document.documentElement.dataset.sameDocument = 'true'));
+	await follow(page, '/');
+	await expect(page.getByTestId('dashboard')).toBeVisible();
+	await follow(page, to);
+	await expect(loaded).toBeVisible();
+	await onTo?.();
+
+	await page.evaluate(() => history.go(-2));
+
+	await expect(page).toHaveURL(from);
+	// A full page load would start afresh, and pass without the app doing anything.
+	await expect(page.locator('html')).toHaveAttribute('data-same-document', 'true');
+}
+
+test('a history jump between two points shows the right one', async ({ page }) => {
+	await page.goto('/grammar/e2e-haben/practice');
+	const sentence = page.getByTestId('sentence');
+	await expect(sentence).toContainText('Hunger');
+
+	await jumpBetween(page, '/grammar/e2e-sein/practice', sentence.filter({ hasText: 'müde' }));
+
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText(
+		'Practise haben in the present tense'
+	);
+	await expect(sentence).toContainText('Hunger');
+});
