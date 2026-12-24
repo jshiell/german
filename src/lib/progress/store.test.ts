@@ -1,4 +1,5 @@
 import 'fake-indexeddb/auto';
+import { forceCloseDatabase } from 'fake-indexeddb';
 import { randomUUID } from 'node:crypto';
 import { deleteDB, openDB } from 'idb';
 import { describe, expect, it, vi } from 'vitest';
@@ -232,5 +233,21 @@ describe('a connection that closes', () => {
 		store.close();
 
 		await expect(read).rejects.toMatchObject({ name: 'VersionError' });
+	});
+
+	it('reopens after the browser closes it', async () => {
+		const open = vi.spyOn(indexedDB, 'open');
+		try {
+			const store = await openProgressStore({ name: newName() });
+			await store.setLevel('B1');
+			const request = open.mock.results[0]!.value as IDBOpenDBRequest;
+			// The package types this parameter as the database class; it takes a connection.
+			forceCloseDatabase(request.result as never);
+
+			await expect(store.getLevel()).resolves.toBe('B1');
+			store.close();
+		} finally {
+			open.mockRestore();
+		}
 	});
 });

@@ -86,7 +86,8 @@ export async function openProgressStore({ name }: { name: string }): Promise<Pro
 			blocking(_current, _blocked, event) {
 				(event.target as IDBDatabase).close();
 				forget();
-			}
+			},
+			terminated: forget
 		}).catch((error) => {
 			forget();
 			throw error;
