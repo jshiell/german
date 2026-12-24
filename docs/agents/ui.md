@@ -10,6 +10,7 @@
 ## Pages
 
 - The root layout keys each page on the address path, because Kit reuses a page when only its parameters change. A page may therefore build its state once from `data`; keep the key.
+- A page that needs the stored level wraps its content in `WithLevel.svelte`. Show a caught error with `errorMessage()`.
 
 ## Definitions
 

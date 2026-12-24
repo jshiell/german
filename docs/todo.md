@@ -4,11 +4,10 @@
 
 From a review of the code at `191a2e6` on 2026-12-23. The structure is sound; no restructuring is needed. None of these is planned or approved yet.
 
-Suggested order: R6 to R8 as one plan.
+Suggested order: R7 and R8 as one plan.
 
 ### Strengthen the design
 
-- **R6. Share the page-loading code.** Seven files repeat the same error formatting, and three pages repeat "load the level, or ask for one". One small helper and one "needs a level" component would cover them.
 - **R7. Let tools enforce the written rules.** ESLint could block importing `load.ts` in app code, and `Date.now()` outside `clock.ts`. The validator could reject a grammar point with id `practice`, a known gap in `docs/agents/study.md`.
 - **R8. Prepare for the first export format change.** `parseExport` defaults to no migrations and Settings passes none, so a version bump without wiring them in would reject every old backup. Add one shared migration list, and a test that every older version has a step.
 - **R9. Small tidy-ups.** `grammar/gap.ts` imports its grading rule from flashcards: move it to shared code. `Level` is defined twice. The der/die/das list is defined in several places.
