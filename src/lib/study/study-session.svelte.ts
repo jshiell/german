@@ -145,10 +145,10 @@ export function createStudySession<
 		}
 	}
 
-	/** Whether the item under `key` has never been graded. */
+	/** Whether the item under `key` has never been graded and is not suspended. */
 	function isNew(key: string): boolean {
 		const record = records.find((stored) => stored.key === key);
-		return !graded.includes(key) && isNewSchedule(record?.schedule);
+		return !graded.includes(key) && !record?.suspended && isNewSchedule(record?.schedule);
 	}
 
 	/** Suspends the current item, which `advance()` then drops. Returns whether it did. */

@@ -356,6 +356,16 @@ async function startedRecord(itemId: string) {
 }
 
 describe('isNew', () => {
+	it('is false for a suspended item that was never graded', async () => {
+		const store = await freshStore();
+		const suspended = cardRecord('essen', { suspended: true, schedule: {} });
+		await store.putRecord(suspended);
+		const { session } = setup({ openStore: async () => store });
+		await session.start();
+
+		expect(session.isNew(suspended.key)).toBe(false);
+	});
+
 	it('is true until the item has a started schedule or is graded', async () => {
 		const store = await freshStore();
 		const started = await startedRecord('essen');
