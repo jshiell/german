@@ -3,6 +3,7 @@
 	import GermanText from '#lib/glossary/GermanText.svelte';
 	import { cardDetails, type FlashCard } from '#lib/flashcards/cards.ts';
 	import { markTyped, typedAvailable } from '#lib/flashcards/typed.ts';
+	import AnswerForm from '#lib/marking/AnswerForm.svelte';
 	import { autoGrade } from '#lib/marking/grade.ts';
 	import Feedback from '#lib/marking/Feedback.svelte';
 	import type { MarkResult } from '#lib/marking/mark.ts';
@@ -51,8 +52,7 @@
 		if (await saveSuspended()) next();
 	}
 
-	async function checkTyped(event: SubmitEvent) {
-		event.preventDefault();
+	async function checkTyped() {
 		const given = typedAnswer;
 		const result = markTyped(card, given);
 		if (await save(autoGrade(result))) feedback = { result, answer: given };
@@ -90,18 +90,7 @@
 	{@render details(card)}
 	<button type="button" use:focusOnMount onclick={next}> Next </button>
 {:else if typed && typedAvailable(card)}
-	<form onsubmit={checkTyped}>
-		<label>
-			Answer
-			<input
-				bind:value={typedAnswer}
-				autocomplete="off"
-				aria-describedby="card-front"
-				use:focusOnMount
-			/>
-		</label>
-		<button type="submit">Check</button>
-	</form>
+	<AnswerForm bind:value={typedAnswer} describedby="card-front" onsubmit={checkTyped} />
 {:else if revealed}
 	{#if card.direction === 'en-de'}
 		<GermanText text={card.back} id="card-back" class="answer" data-testid="back" />

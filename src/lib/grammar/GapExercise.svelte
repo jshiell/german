@@ -7,6 +7,7 @@
 	import { fillGap, gapGrade, markGap } from '#lib/grammar/gap.ts';
 	import { choiceOptions } from '#lib/grammar/options.ts';
 	import { itemFor, type PointEntry } from '#lib/grammar/points.ts';
+	import AnswerForm from '#lib/marking/AnswerForm.svelte';
 	import Feedback from '#lib/marking/Feedback.svelte';
 	import type { MarkResult } from '#lib/marking/mark.ts';
 	import type { GradeName } from '#lib/scheduling/scheduler.ts';
@@ -44,11 +45,6 @@
 		feedback = { result, answer: given, item: answered };
 	}
 
-	function checkTyped(event: SubmitEvent) {
-		event.preventDefault();
-		void check(typedAnswer);
-	}
-
 	// A repeated point does not remount this component, so it starts over here.
 	function next() {
 		advance();
@@ -84,17 +80,11 @@
 		data-testid="sentence"
 	/>
 	{#if item.type === 'typed'}
-		<form onsubmit={checkTyped}>
-			<label>
-				Answer <input
-					bind:value={typedAnswer}
-					autocomplete="off"
-					aria-describedby="gap-sentence"
-					use:focusOnMount
-				/>
-			</label>
-			<button type="submit">Check</button>
-		</form>
+		<AnswerForm
+			bind:value={typedAnswer}
+			describedby="gap-sentence"
+			onsubmit={() => check(typedAnswer)}
+		/>
 	{:else}
 		<div class="grades" role="group" aria-label="Options" aria-describedby="gap-sentence">
 			{#each choiceOptions(item, reps) as option (option)}
