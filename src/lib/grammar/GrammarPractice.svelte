@@ -1,17 +1,9 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { focusOnMount } from '#lib/focus.ts';
-	import GermanText from '#lib/glossary/GermanText.svelte';
-	import type { GrammarItem } from '#lib/content/schema.ts';
 	import { currentItem, summary } from '#lib/study/session.ts';
-	import Explanation from '#lib/grammar/Explanation.svelte';
-	import { genderNote } from '#lib/grammar/gender-note.ts';
-	import { fillGap, gapGrade, markGap } from '#lib/grammar/gap.ts';
-	import { choiceOptions } from '#lib/grammar/options.ts';
-	import { itemFor, storedReps, type PointEntry } from '#lib/grammar/points.ts';
+	import GapExercise from '#lib/grammar/GapExercise.svelte';
+	import { storedReps, type PointEntry } from '#lib/grammar/points.ts';
 	import { reviewPoint } from '#lib/grammar/review.ts';
-	import Feedback from '#lib/marking/Feedback.svelte';
-	import type { MarkResult } from '#lib/marking/mark.ts';
 	import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
 	import { createStudySession } from '#lib/study/study-session.svelte.ts';
 	import SessionDone from '#lib/SessionDone.svelte';
@@ -32,12 +24,6 @@
 		moreStep?: number;
 	} = $props();
 
-	interface FeedbackState {
-		result: MarkResult;
-		answer: string;
-		item: GrammarItem;
-	}
-
 	const study = createStudySession<PointEntry, { dueAt: number; reps: number }>({
 		kind: 'points',
 		review: ({ item, ...rest }) => reviewPoint({ point: item.point, ...rest }),
@@ -48,35 +34,10 @@
 	});
 	// Review counts from the stored records; a save overrides one entry until the next reload.
 	let reps = $derived(storedReps(study.records));
-	let typedAnswer = $state('');
-	let feedback = $state<FeedbackState | null>(null);
 
 	const entry = $derived(study.session ? currentItem(study.session) : undefined);
-	const item = $derived(entry ? itemFor(entry.point, reps[entry.key] ?? 0) : undefined);
 
 	onMount(() => study.start());
-
-	async function check(given: string) {
-		if (!entry || !item) return;
-		const { key } = entry;
-		const answered = item;
-		const result = markGap(answered, given);
-		const saved = await study.grade(gapGrade(result));
-		if (!saved) return;
-		reps = { ...reps, [key]: saved.reps };
-		feedback = { result, answer: given, item: answered };
-	}
-
-	function checkTyped(event: SubmitEvent) {
-		event.preventDefault();
-		void check(typedAnswer);
-	}
-
-	function advance() {
-		study.advance();
-		typedAnswer = '';
-		feedback = null;
-	}
 </script>
 
 {#if study.storeError}
@@ -93,51 +54,12 @@
 				}
 			: undefined}
 	/>
-{:else if entry && item}
-	<div role="status">
-		{#if feedback}
-			<Feedback
-				result={feedback.result}
-				answer={feedback.answer}
-				typed={feedback.item.type === 'typed'}
-			/>
-			{#if feedback.result.outcome === 'wrong' && genderNote(feedback.item)}
-				<p data-testid="gender-note">{genderNote(feedback.item)}</p>
-			{/if}
-		{/if}
-	</div>
-	{#if feedback}
-		<GermanText text={fillGap(feedback.item, feedback.result.expected)} gap data-testid="filled" />
-		<p data-testid="translation">{feedback.item.translation}</p>
-		<Explanation text={entry.point.explanation} />
-		<button type="button" use:focusOnMount onclick={advance}>Next</button>
-	{:else}
-		<GermanText
-			text={item.sentence}
-			gap
-			answered={false}
-			id="gap-sentence"
-			class="prompt"
-			data-testid="sentence"
-		/>
-		{#if item.type === 'typed'}
-			<form onsubmit={checkTyped}>
-				<label>
-					Answer <input
-						bind:value={typedAnswer}
-						autocomplete="off"
-						aria-describedby="gap-sentence"
-						use:focusOnMount
-					/>
-				</label>
-				<button type="submit">Check</button>
-			</form>
-		{:else}
-			<div class="grades" role="group" aria-label="Options" aria-describedby="gap-sentence">
-				{#each choiceOptions(item, reps[entry.key] ?? 0) as option (option)}
-					<button type="button" onclick={() => check(option)}>{option}</button>
-				{/each}
-			</div>
-		{/if}
-	{/if}
+{:else if entry}
+	<GapExercise
+		{entry}
+		reps={reps[entry.key] ?? 0}
+		grade={study.grade}
+		onreps={(key, count) => (reps = { ...reps, [key]: count })}
+		advance={study.advance}
+	/>
 {/if}
