@@ -408,4 +408,25 @@ describe('markKnown', () => {
 		expect(session.records).toEqual([record]);
 		expect(session.session?.queue).toHaveLength(2);
 	});
+
+	it('refills with the next new items, not ones that have since come due', async () => {
+		const store = await freshStore();
+		const due = await startedRecord('essen');
+		await store.putRecord(due);
+		let queue = [{ key: 'a' }, { key: 'b' }];
+		const { session } = setup({
+			openStore: async () => store,
+			queueFor: () => queue,
+			markKnown: async () => {
+				queue = [{ key: due.key }, { key: 'b' }, { key: 'c' }];
+				return ['a'];
+			}
+		});
+		await session.start();
+
+		await session.markKnown();
+		session.advance();
+
+		expect(session.session?.queue).toEqual([{ key: 'b' }, { key: 'c' }]);
+	});
 });

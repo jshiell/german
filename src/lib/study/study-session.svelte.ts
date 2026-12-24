@@ -176,10 +176,14 @@ export function createStudySession<
 		saving = true;
 		try {
 			const keys = await options.markKnown({ store, scheduler, item, now: clock.now() });
-			const { storedRecords } = await read(store);
+			const { storedRecords, queueWith, extra } = await read(store);
 			records = storedRecords;
 			if (keys.length === 0) return false;
-			kept = replaceItems(session, keys, []);
+			kept = replaceItems(
+				session,
+				keys,
+				queueWith(extra).filter(({ key }) => isNew(key))
+			);
 			return true;
 		} catch (error) {
 			fail(error);
