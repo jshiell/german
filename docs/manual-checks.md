@@ -19,5 +19,11 @@ Checks only a person can do. Never mark one verified without evidence.
 ### Storage cleared under an open page (plan 58)
 
 - **Check:** a real browser reports the closed connection, so open pages recover without a reload. That clearing site data closes it is an unverified assumption.
-- **Steps:** (a) open grammar practice, clear site data in the browser's devtools without reloading, then answer the item. (b) Open Settings, clear site data, then choose a level.
+- **Steps:** (a) open grammar practice, clear site data in the browser's devtools without reloading, then answer the item correctly (a wrong typed answer is not saved until Next). (b) Open Settings, clear site data, then choose a level.
 - **Expected:** (a) feedback appears with no error. If an error shows, go to the home page and back without reloading: it loads, and asks for a level because the data is gone. (b) "Level saved" shows. If the first try fails, a second works.
+
+### Typing on a phone (plan 65)
+
+- **Check:** the answer box neither corrects nor capitalises, and a letter button leaves the on-screen keyboard open. Neither is verified on any phone, nor is it that phones altered German answers before.
+- **Steps:** on a phone (Android and iPhone if both are to hand), open a typed gap or card. Type a lower-case German word such as "bin" or "uber", then a space. Tap "ü".
+- **Expected:** nothing is capitalised or replaced, "ü" appears at the cursor, and the keyboard stays open.

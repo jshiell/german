@@ -36,6 +36,7 @@
 
 - axe runs on every page and a chosen set of interactive states, in the light and dark schemes, with no rules disabled.
 - Controls swap in place, so the next one takes focus with `focusOnMount`. A focused control that skips content carries `aria-describedby` pointing at it; the Next buttons do not, because the status region announces the feedback. The choice options and gender articles carry it too, though nothing focuses them.
+- `AnswerForm.svelte` owns the typed answer box and its letter buttons. The buttons cancel `mousedown`, so the box keeps the focus and a phone keeps its keyboard (the latter unverified), and a keyboard press returns the focus to the box.
 - Settings, choice gaps and the gender articles auto-focus nothing.
 - The "Back to home" link is first on every flashcards, grammar, review and settings page (on Settings before the `h1`), so it is the first Tab stop wherever nothing auto-focuses. In the section layouts it is a bare `<p><a>`, not a list item or nav: specs count list items.
 - Feedback sits in an always-present `<div role="status">` outside the `{#if}`, so the change is announced. That screen readers announce it is unverified.
