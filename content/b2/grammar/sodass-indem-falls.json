@@ -29,7 +29,7 @@
 			"sentence": "___ es morgen schneit, bleiben wir zu Hause.",
 			"translation": "If it snows tomorrow, we will stay at home.",
 			"accepted": ["Falls"],
-			"distractors": ["Indem", "Sodass", "Obwohl"],
+			"distractors": ["Indem", "Sodass", "Damit"],
 			"reviewed": true
 		},
 		{
