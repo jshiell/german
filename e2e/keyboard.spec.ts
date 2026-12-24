@@ -192,3 +192,20 @@ test('a wrong typed answer can be overridden with the keyboard alone', async ({ 
 
 	await expect(page.getByText('Du ___ mein Freund.')).toBeVisible();
 });
+
+test('a word can be marked known with the keyboard alone', async ({ page }) => {
+	await page.goto('/flashcards/a1-food/study');
+	const reveal = page.getByRole('button', { name: 'Reveal' });
+	await expect(reveal).toBeFocused();
+	await page.keyboard.press('Enter');
+	await expect(page.getByRole('button', { name: 'Good' })).toBeFocused();
+	await page.keyboard.press('Tab');
+	await expect(page.getByRole('button', { name: 'Easy' })).toBeFocused();
+	await page.keyboard.press('Tab');
+	await expect(page.getByRole('button', { name: 'I know this' })).toBeFocused();
+
+	await page.keyboard.press('Enter');
+
+	await expect(page.getByTestId('front')).toHaveText('die Milch');
+	await expect(reveal).toBeFocused();
+});

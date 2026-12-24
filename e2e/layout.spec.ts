@@ -81,6 +81,7 @@ test.describe('controls at 375px', () => {
 		for (const name of ['Again', 'Hard', 'Good', 'Easy']) {
 			await expectTapTarget(page.getByRole('button', { name, exact: true }));
 		}
+		await expectTapTarget(page.getByRole('button', { name: 'I know this' }));
 		for (let i = 0; i < 2; i++) {
 			await page.getByRole('button', { name: 'Easy' }).click();
 			await page.getByRole('button', { name: 'Reveal' }).click();
