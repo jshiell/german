@@ -429,4 +429,22 @@ describe('markKnown', () => {
 
 		expect(session.session?.queue).toEqual([{ key: 'b' }, { key: 'c' }]);
 	});
+
+	it('stops offering more once marking has used up the new items', async () => {
+		let cap = 5;
+		const { session } = setup({
+			step: 10,
+			queueFor: ({ extra }) => growingQueue(cap)({ extra }),
+			markKnown: async () => {
+				cap = 2;
+				return ['k0'];
+			}
+		});
+		await session.start();
+		expect(session.moreAvailable).toBe(true);
+
+		await session.markKnown();
+
+		expect(session.moreAvailable).toBe(false);
+	});
 });
