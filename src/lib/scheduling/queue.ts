@@ -2,7 +2,7 @@ import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
 import { parseSchedule } from '#lib/scheduling/schedule.ts';
 import { dayKey, runtimeTimeZone } from '#lib/time/day.ts';
 
-export const NEW_STATE = 0;
+const NEW_STATE = 0;
 
 /** Whether a stored schedule still counts as new: absent, unreadable or never graded. */
 export function isNewSchedule(value: unknown): boolean {
