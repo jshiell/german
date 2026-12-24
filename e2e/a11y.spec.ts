@@ -1,7 +1,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
 import { pages } from './pages.ts';
-import { useUpAllowance } from './seed.ts';
+import { makeCardsDue, useUpAllowance } from './seed.ts';
 
 for (const colorScheme of ['light', 'dark'] as const) {
 	test.describe(`${colorScheme} scheme`, () => {
@@ -153,6 +153,20 @@ for (const colorScheme of ['light', 'dark'] as const) {
 
 				await page.goto('/');
 				await expect(page.getByTestId('flashcards-progress')).toBeVisible();
+				await expectNoViolations(page);
+			});
+
+			test('a gap with feedback and a revealed card in a review', async ({ page }) => {
+				await makeCardsDue(page, { sein: true });
+				await page.goto('/review');
+				await page.getByLabel('Answer').fill('bin');
+				await page.getByRole('button', { name: 'Check' }).click();
+				await expect(page.getByTestId('explanation')).toBeVisible();
+				await expectNoViolations(page);
+
+				await page.getByRole('button', { name: 'Next' }).click();
+				await page.getByRole('button', { name: 'Reveal' }).click();
+				await expect(page.getByTestId('back')).toBeVisible();
 				await expectNoViolations(page);
 			});
 

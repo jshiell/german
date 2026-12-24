@@ -50,3 +50,30 @@ test('a suspended card leaves the review without counting', async ({ page }) => 
 
 	await expect(page.getByTestId('reviewed')).toHaveText('3 reviewed');
 });
+
+test('the typed toggle stays on across a point', async ({ page }) => {
+	await makeCardsDue(page, { sein: true });
+	await page.goto('/review');
+	const typed = page.getByRole('checkbox', { name: 'Typed' });
+	const front = page.getByTestId('front');
+	async function answerTyped(answer: string) {
+		await page.getByLabel('Answer').fill(answer);
+		await page.getByRole('button', { name: 'Check' }).click();
+		await page.getByRole('button', { name: 'Next' }).click();
+	}
+
+	await expect(page.getByTestId('sentence')).toHaveText('Ich ___ müde.');
+	await answerTyped('bist');
+	await gradeCards(page, 2);
+	await expect(front).toHaveText('table');
+	await typed.check();
+	await answerTyped('Tisch');
+	await expect(front).toHaveText('lamp');
+	await answerTyped('nope');
+	await expect(page.getByTestId('sentence')).toHaveText('Du ___ mein Freund.');
+	await page.getByRole('button', { name: 'bist' }).click();
+	await page.getByRole('button', { name: 'Next' }).click();
+
+	await expect(front).toHaveText('lamp');
+	await expect(typed).toBeChecked();
+});
