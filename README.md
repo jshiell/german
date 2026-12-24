@@ -31,7 +31,7 @@ The build is static files in `build/`. Any host works if it returns `200.html` f
 ### Using the site
 
 - Pick your level in Settings. The other pages show that level.
-- Flashcards: reveal the answer and grade yourself. English to German cards can be typed instead (with ä, ö, ü and ß buttons under the box), and a gender drill practises articles. Only a limited number of new cards is offered each day, and you can ask for more.
+- Flashcards: reveal the answer and grade yourself. English to German cards can be typed instead (with ä, ö, ü and ß buttons under the box), and a gender drill practises articles. Only a limited number of new cards is offered each day, and you can ask for more. A new word you already know can be marked “I know this”: it is checked in about a week and does not use up the limit.
 - Grammar: read the explanation, then fill gaps by typing or choosing. Right answers count as Good, wrong ones as Again; after a wrong typed answer you can press “I was right” to count it as Good, on cards too. New points are also limited each day.
 - Home shows your streak, your progress and what is due to study.
 - Review: when anything is due, home offers one mixed session of the due cards and grammar points of every level.

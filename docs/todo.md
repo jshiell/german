@@ -18,11 +18,10 @@ From a review of the code at `191a2e6` on 2026-12-23. The structure is sound; no
 
 From a read of the app code, the roadmap and the content structure on 2026-12-23. The app was not run and the German was not re-reviewed. None of these is planned or approved yet.
 
-Suggested order: 2, because it improves every session and needs no new content. Then 5, as the first new exercise type.
+Suggested order: 5, as the first new exercise type.
 
 ### Study flow
 
-2. **"I already know this", or a placement check.** Each word makes two cards and the default is 10 new cards a day, so B1 alone takes about 94 days. Someone starting there can skip familiar words only by suspending one card at a time.
 3. **Daily new-item setting.** The limits are fixed at 10 cards and 5 grammar points. "Study more" raises them for one day only.
 
 ### Learning
