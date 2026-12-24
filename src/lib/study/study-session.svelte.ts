@@ -73,18 +73,24 @@ export function createStudySession<
 	let kept: Session<T> | undefined;
 	let saving = false;
 
-	/** Builds a fresh session from what is stored. */
-	async function load() {
-		if (!store) return;
+	/** What is stored now, and the queue it gives for any amount of extra allowance. */
+	async function read(from: ProgressStore) {
 		const [storedRecords, log, stored] = await Promise.all([
-			store.listRecords(),
-			store.listReviewLog(),
-			store.getAllowance()
+			from.listRecords(),
+			from.listReviewLog(),
+			from.getAllowance()
 		]);
 		const now = clock.now();
 		const queueWith = (extra: number) => queueFor({ records: storedRecords, log, now, extra });
 		const offer = moreBy();
 		const extra = offer ? extraToday(stored, now)[offer.kind] : 0;
+		return { storedRecords, queueWith, extra, offer };
+	}
+
+	/** Builds a fresh session from what is stored. */
+	async function load() {
+		if (!store) return;
+		const { storedRecords, queueWith, extra, offer } = await read(store);
 		records = storedRecords;
 		graded = [];
 		canAskForMore = offer !== undefined && stepAddsItems(queueWith, extra, offer.step);
