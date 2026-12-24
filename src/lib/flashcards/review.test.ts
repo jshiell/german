@@ -3,8 +3,10 @@ import { randomUUID } from 'node:crypto';
 import { beforeAll, describe, expect, it } from 'vitest';
 import type { Word } from '#lib/content/schema.ts';
 import type { FlashCard } from '#lib/flashcards/cards.ts';
+import { buildQueue } from '#lib/flashcards/queue.ts';
 import { listSuspended, markKnown, reviewCard, setSuspended } from '#lib/flashcards/review.ts';
 import { openProgressStore } from '#lib/progress/idb-store.ts';
+import type { ProgressStore } from '#lib/progress/store.ts';
 import { parseSchedule } from '#lib/scheduling/schedule.ts';
 import { createScheduler, type Scheduler } from '#lib/scheduling/scheduler.ts';
 
@@ -127,6 +129,38 @@ describe('markKnown', () => {
 		expect(schedule).toMatchObject({ state: 2, reps: 1 });
 		expect(schedule!.dueAt.getTime() - now).toBe(8 * 24 * 3_600_000);
 		expect(await store.listReviewLog()).toEqual([]);
+		store.close();
+	});
+
+	const unseen = Array.from({ length: 12 }, (_, i): FlashCard => ({
+		...card,
+		key: `card:w${i}:de-en`
+	}));
+
+	/** How many unseen cards are offered at `at`, given what `store` holds. */
+	async function offered(store: ProgressStore, at: number) {
+		const [records, log] = await Promise.all([store.listRecords(), store.listReviewLog()]);
+		return buildQueue({ cards: unseen, records, log, now: at, timeZone: 'UTC' }).length;
+	}
+
+	it('leaves the whole limit on the day of the first check', async () => {
+		const store = await openStore();
+		const later = now + 8 * 24 * 3_600_000;
+		await markKnown({ scheduler, store, card, now });
+
+		await reviewCard({ scheduler, store, card, grade: 'good', now: later });
+
+		expect(await offered(store, later)).toBe(10);
+		store.close();
+	});
+
+	it('takes one from the limit for a new card graded the usual way', async () => {
+		const store = await openStore();
+
+		await reviewCard({ scheduler, store, card, grade: 'again', now });
+		await reviewCard({ scheduler, store, card, grade: 'good', now: now + 5_000 });
+
+		expect(await offered(store, now + 5_000)).toBe(9);
 		store.close();
 	});
 });
