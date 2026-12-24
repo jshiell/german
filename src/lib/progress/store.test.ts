@@ -196,4 +196,16 @@ describe('a connection that closes', () => {
 
 		await expect(saved).resolves.toBeUndefined();
 	});
+
+	it('tries again after a reopen that failed', async () => {
+		const name = newName();
+		const store = await openProgressStore({ name });
+		await deleteDB(name);
+		(await openDB(name, 2)).close();
+		await expect(store.getLevel()).rejects.toMatchObject({ name: 'VersionError' });
+		await deleteDB(name);
+
+		await expect(store.getLevel()).resolves.toBeNull();
+		store.close();
+	});
 });
