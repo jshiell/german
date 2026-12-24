@@ -1,7 +1,7 @@
 import { z } from 'zod';
 import { ARTICLES } from '#lib/articles.ts';
 import { ARTICLE_PREFIX, bareForm } from '#lib/content/bare-form.ts';
-import { LEVELS } from '#lib/levels.ts';
+import { LEVELS, type Level } from '#lib/levels.ts';
 
 export const LevelSchema = z.enum(LEVELS);
 
@@ -184,7 +184,7 @@ export const LevelsFileSchema = z.strictObject({
 
 export type ContentOrder = NonNullable<z.infer<typeof LevelsFileSchema>['order']>;
 
-export type Level = z.infer<typeof LevelSchema>;
+export type { Level };
 export type Word = z.infer<typeof WordSchema>;
 export type GrammarItem = z.infer<typeof GrammarItemSchema>;
 export type GrammarPoint = z.infer<typeof GrammarPointSchema>;
