@@ -4,6 +4,12 @@ import { dayKey, runtimeTimeZone } from '#lib/time/day.ts';
 
 export const NEW_STATE = 0;
 
+/** Whether a stored schedule still counts as new: absent, unreadable or never graded. */
+export function isNewSchedule(value: unknown): boolean {
+	const schedule = parseSchedule(value);
+	return schedule === null || schedule.state === NEW_STATE;
+}
+
 export interface KeyedQueueInput<T extends { key: string }> {
 	entries: T[];
 	records: ProgressRecord[];
@@ -94,9 +100,12 @@ export function queueWithin<T extends { key: string }>({
 	for (const entry of entries) {
 		const record = byKey.get(entry.key);
 		if (record?.suspended) continue;
-		const schedule = parseSchedule(record?.schedule);
-		if (schedule === null || schedule.state === NEW_STATE) fresh.push(entry);
-		else if (schedule.dueAt.getTime() <= now) due.push({ entry, dueAt: schedule.dueAt.getTime() });
+		if (isNewSchedule(record?.schedule)) {
+			fresh.push(entry);
+			continue;
+		}
+		const dueAt = parseSchedule(record?.schedule)!.dueAt.getTime();
+		if (dueAt <= now) due.push({ entry, dueAt });
 	}
 	due.sort((a, b) => a.dueAt - b.dueAt);
 	return [...due.map(({ entry }) => entry), ...fresh.slice(0, allowance)];

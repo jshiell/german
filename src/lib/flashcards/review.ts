@@ -1,6 +1,7 @@
 import type { FlashCard } from '#lib/flashcards/cards.ts';
 import type { ProgressRecord } from '#lib/progress/schema.ts';
 import type { ProgressStore } from '#lib/progress/store.ts';
+import { isNewSchedule } from '#lib/scheduling/queue.ts';
 import { reviewItem } from '#lib/scheduling/review.ts';
 import { serialiseSchedule } from '#lib/scheduling/schedule.ts';
 import {
@@ -71,6 +72,8 @@ export async function markKnown(input: {
 	now: number;
 }): Promise<boolean> {
 	const { scheduler, store, card, now } = input;
+	const existing = await store.getRecord(card.key);
+	if (existing?.suspended || !isNewSchedule(existing?.schedule)) return false;
 	const next = await gradeSchedule(scheduler, null, 'easy', now);
 	await store.putRecord(
 		cardRecord(card, { suspended: false, schedule: serialiseSchedule(next), updatedAt: now })

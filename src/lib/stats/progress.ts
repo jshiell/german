@@ -4,8 +4,7 @@ import { decksForLevel } from '#lib/flashcards/decks.ts';
 import { pointKey, pointsForLevel } from '#lib/grammar/points.ts';
 import type { Level } from '#lib/levels.ts';
 import type { ProgressRecord } from '#lib/progress/schema.ts';
-import { NEW_STATE } from '#lib/scheduling/queue.ts';
-import { parseSchedule } from '#lib/scheduling/schedule.ts';
+import { isNewSchedule } from '#lib/scheduling/queue.ts';
 
 export interface Count {
 	started: number;
@@ -32,12 +31,7 @@ export function levelProgress({
 	records: ProgressRecord[];
 }): LevelProgress {
 	const startedKeys = new Set(
-		records
-			.filter((record) => {
-				const schedule = parseSchedule(record.schedule);
-				return schedule !== null && schedule.state !== NEW_STATE;
-			})
-			.map((record) => record.key)
+		records.filter((record) => !isNewSchedule(record.schedule)).map((record) => record.key)
 	);
 	const cardKeys = decksForLevel(content, level)
 		.flatMap(cardsForDeck)

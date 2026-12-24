@@ -163,4 +163,26 @@ describe('markKnown', () => {
 		expect(await offered(store, now + 5_000)).toBe(9);
 		store.close();
 	});
+
+	it('leaves a card that has been graded alone', async () => {
+		const store = await openStore();
+		await reviewCard({ scheduler, store, card, grade: 'good', now });
+		const before = await store.getRecord(card.key);
+
+		await expect(markKnown({ scheduler, store, card, now: now + 5_000 })).resolves.toBe(false);
+
+		expect(await store.getRecord(card.key)).toEqual(before);
+		store.close();
+	});
+
+	it('leaves a suspended card alone', async () => {
+		const store = await openStore();
+		await setSuspended({ store, card, suspended: true, now });
+		const before = await store.getRecord(card.key);
+
+		await expect(markKnown({ scheduler, store, card, now: now + 5_000 })).resolves.toBe(false);
+
+		expect(await store.getRecord(card.key)).toEqual(before);
+		store.close();
+	});
 });
