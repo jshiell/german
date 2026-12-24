@@ -100,6 +100,8 @@
 		},
 		{
 			"form": "allgäu",
+			"base": "Allgäu",
+			"article": "das",
 			"meaning": "the Allgäu, a region in southern Germany",
 			"reviewed": true
 		},
@@ -1681,6 +1683,8 @@
 		},
 		{
 			"form": "fc",
+			"base": "FC",
+			"article": "der",
 			"meaning": "FC, football club",
 			"reviewed": true
 		},
