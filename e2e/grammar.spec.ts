@@ -373,3 +373,12 @@ test('a double-click on an option saves one review', async ({ page }) => {
 	await expect(page.getByTestId('feedback')).toHaveText('Correct');
 	expect(await reviewLogCount(page)).toBe(3);
 });
+
+test('the answer box leaves what is typed alone', async ({ page }) => {
+	await page.goto('/grammar/e2e-sein/practice');
+	const input = page.getByLabel('Answer');
+
+	await expect(input).toHaveAttribute('autocapitalize', 'off');
+	await expect(input).toHaveAttribute('autocorrect', 'off');
+	await expect(input).toHaveAttribute('spellcheck', 'false');
+});

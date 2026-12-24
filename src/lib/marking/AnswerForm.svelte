@@ -21,7 +21,15 @@
 <form onsubmit={submit}>
 	<label>
 		Answer
-		<input bind:value autocomplete="off" aria-describedby={describedby} use:focusOnMount />
+		<input
+			bind:value
+			autocomplete="off"
+			autocapitalize="off"
+			autocorrect="off"
+			spellcheck="false"
+			aria-describedby={describedby}
+			use:focusOnMount
+		/>
 	</label>
 	<button type="submit">Check</button>
 </form>
