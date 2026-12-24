@@ -2,11 +2,7 @@
 
 ## Architecture review
 
-From a review of the code at `191a2e6` on 2026-12-23. The structure is sound; no restructuring is needed. None of these is planned or approved yet.
-
-### Strengthen the design
-
-- **R9. Small tidy-ups.** `grammar/gap.ts` imports its grading rule from flashcards: move it to shared code. `Level` is defined twice. The der/die/das list is defined in several places.
+From a review of the code at `191a2e6` on 2026-12-23. The structure is sound; no restructuring is needed.
 
 ### Leave alone
 

@@ -42,7 +42,7 @@ Read the file for an area before planning or changing it. More than one row can 
 
 ## Layout
 
-- Shared code lives in `src/lib` and is imported as `#lib/<file>.ts` (extension required). `src/lib/levels.ts` owns the CEFR level list; import it, never redefine it.
+- Shared code lives in `src/lib` and is imported as `#lib/<file>.ts` (extension required). `src/lib/levels.ts` owns the CEFR level list; import it, never redefine it. `src/lib/articles.ts` owns the article list; import it, never redefine it.
 - `tsconfig.json` sets `types`; keep `$app/types` in it or Kit warns.
 
 ## SvelteKit 3 names
