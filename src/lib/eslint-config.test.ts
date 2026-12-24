@@ -41,4 +41,30 @@ describe('lint rules', { timeout: 30_000 }, () => {
 			expect(await restrictions(filePath, importing(from))).toEqual([]);
 		});
 	});
+
+	describe('the wall clock', () => {
+		it.each([
+			['Date.now()', 'src/lib/x.ts', 'export const at = Date.now();\n', 'properties'],
+			['new Date()', 'src/lib/x.ts', 'export const at = new Date();\n', 'syntax'],
+			['Date()', 'src/lib/x.ts', 'export const at = Date();\n', 'syntax'],
+			['a template', 'src/routes/x.svelte', '<p>{Date.now()}</p>\n', 'properties'],
+			[
+				'the content plugin',
+				'src/lib/content/vite-plugin.ts',
+				'export const at = Date.now();\n',
+				'properties'
+			]
+		])('is blocked: %s', async (_name, filePath, code, rule) => {
+			expect(await restrictions(filePath, code)).toEqual([`no-restricted-${rule}`]);
+		});
+
+		it.each([
+			['src/lib/x.ts', 'export const at = new Date(1);\n'],
+			['src/lib/time/clock.ts', 'export const at = Date.now();\n'],
+			['src/lib/x.test.ts', 'export const at = new Date();\n'],
+			['src/lib/x.contract.ts', 'export const at = new Date();\n']
+		])('allows %s to hold %s', async (filePath, code) => {
+			expect(await restrictions(filePath, code)).toEqual([]);
+		});
+	});
 });

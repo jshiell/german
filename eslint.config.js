@@ -34,5 +34,22 @@ export default ts.config(
 				}
 			]
 		}
+	},
+	{
+		files: ['src/**'],
+		ignores: ['**/*.test.ts', '**/*.contract.ts', 'src/lib/time/clock.ts'],
+		rules: {
+			'no-restricted-properties': [
+				'error',
+				{ object: 'Date', property: 'now', message: 'Take a Clock or a now argument.' }
+			],
+			'no-restricted-syntax': [
+				'error',
+				...[
+					"NewExpression[callee.name='Date'][arguments.length=0]",
+					"CallExpression[callee.name='Date']"
+				].map((selector) => ({ selector, message: 'Take a Clock or a now argument.' }))
+			]
+		}
 	}
 );
