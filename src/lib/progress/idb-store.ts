@@ -62,12 +62,14 @@ function toLevel(value: unknown): Level | null {
 
 export async function openProgressStore({ name }: { name: string }): Promise<ProgressStore> {
 	let connection: Promise<Database> | undefined;
+	let closed = false;
 
 	/**
 	 * The open connection, or a new one if the last one closed. Ask for it for each call and
 	 * never hold it. Not `async`: a call made just before `close()` must still run first.
 	 */
 	function connect(): Promise<Database> {
+		if (closed) return Promise.reject(new Error('Progress store is closed'));
 		if (connection) return connection;
 		const forget = () => {
 			// A late event from an old connection must not drop a newer one.
@@ -179,6 +181,7 @@ export async function openProgressStore({ name }: { name: string }): Promise<Pro
 			await (await connect()).put('settings', level, 'level');
 		},
 		close() {
+			closed = true;
 			// A reopen that fails is already reported to the call that asked for it.
 			connection?.then(
 				(db) => db.close(),

@@ -208,4 +208,29 @@ describe('a connection that closes', () => {
 		await expect(store.getLevel()).resolves.toBeNull();
 		store.close();
 	});
+
+	it.each([
+		['with a connection open', false],
+		['with its connection lost', true]
+	])('stays closed when closed %s', async (_, deleted) => {
+		const name = newName();
+		const store = await openProgressStore({ name });
+		if (deleted) await deleteDB(name);
+
+		store.close();
+
+		await expect(store.getLevel()).rejects.toThrow('Progress store is closed');
+	});
+
+	it('leaves no unhandled rejection when closed during a reopen that fails', async () => {
+		const name = newName();
+		const store = await openProgressStore({ name });
+		await deleteDB(name);
+		(await openDB(name, 2)).close();
+
+		const read = store.getLevel();
+		store.close();
+
+		await expect(read).rejects.toMatchObject({ name: 'VersionError' });
+	});
 });
