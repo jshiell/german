@@ -328,6 +328,23 @@ test('a wrong typed answer is saved on Next', async ({ page }) => {
 	expect(await reviewLogCount(page)).toBe(4);
 });
 
+test('“I was right” counts a wrong typed answer as Good', async ({ page }) => {
+	await reachEnglishCards(page);
+	await page.getByRole('checkbox', { name: 'Typed' }).check();
+	await page.getByLabel('Answer').fill('Brod');
+	await page.getByRole('button', { name: 'Check' }).click();
+	await page.getByRole('button', { name: 'I was right' }).click();
+
+	await page.getByRole('checkbox', { name: 'Typed' }).uncheck();
+	for (let i = 0; i < 3; i++) {
+		await page.getByRole('button', { name: 'Reveal' }).click();
+		await page.getByRole('button', { name: 'Easy' }).click();
+	}
+
+	await expect(page.getByTestId('reviewed')).toHaveText('7 reviewed');
+	await expect(page.getByTestId('grade-counts')).toContainText('Again 0, Hard 0, Good 1, Easy 6');
+});
+
 test('a near-miss typed answer marks the differing characters on both sides', async ({ page }) => {
 	await reachEnglishCards(page);
 	await page.getByRole('checkbox', { name: 'Typed' }).check();
