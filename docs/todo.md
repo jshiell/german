@@ -6,7 +6,6 @@ From a review of the code at `191a2e6` on 2026-12-23. The structure is sound; no
 
 ### Strengthen the design
 
-- **R8. Prepare for the first export format change.** `parseExport` defaults to no migrations and Settings passes none, so a version bump without wiring them in would reject every old backup. Add one shared migration list, and a test that every older version has a step.
 - **R9. Small tidy-ups.** `grammar/gap.ts` imports its grading rule from flashcards: move it to shared code. `Level` is defined twice. The der/die/das list is defined in several places.
 
 ### Leave alone
