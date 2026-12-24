@@ -583,3 +583,20 @@ test('a word the learner knows leaves the session in both directions', async ({ 
 	await expect(page.getByTestId('front')).toHaveText('die Milch');
 	await expect(page.getByTestId('progress')).toHaveText('4 cards left');
 });
+
+test.describe('with one new card left today', () => {
+	test.use({ timezoneId: 'UTC' });
+
+	test('a known word is replaced by the next one, without using the limit', async ({ page }) => {
+		await useUpAllowance(page, { kind: 'card', count: 9 });
+		await page.goto('/flashcards/a1-food/study');
+		await expect(page.getByTestId('front')).toHaveText('das Brot');
+		await expect(page.getByTestId('progress')).toHaveText('1 card left');
+
+		await page.getByRole('button', { name: 'Reveal' }).click();
+		await page.getByRole('button', { name: 'I know this' }).click();
+
+		await expect(page.getByTestId('front')).toHaveText('die Milch');
+		await expect(page.getByTestId('progress')).toHaveText('1 card left');
+	});
+});
