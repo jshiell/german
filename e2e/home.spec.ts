@@ -1,5 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
-import { useUpAllowance } from './seed.ts';
+import { makeCardsDue, useUpAllowance } from './seed.ts';
 
 test('home page links to the settings page', async ({ page }) => {
 	await page.goto('/');
@@ -248,4 +248,11 @@ test.describe('a saved card that cannot be read', () => {
 
 		await expect(page.getByText(/could not be read/)).toHaveCount(0);
 	});
+});
+
+test('home offers a review of what is due at any level', async ({ page }) => {
+	await makeCardsDue(page);
+	await page.goto('/');
+
+	await expect(page.getByRole('link', { name: 'Review 4 due' })).toHaveAttribute('href', '/review');
 });
