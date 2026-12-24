@@ -1,8 +1,6 @@
+import type { Article } from '#lib/articles.ts';
 import type { Deck } from '#lib/content/schema.ts';
 import { markChoice, type ChoiceResult } from '#lib/marking/mark.ts';
-
-export const ARTICLES = ['der', 'die', 'das'] as const;
-export type Article = (typeof ARTICLES)[number];
 
 export interface GenderPrompt {
 	wordId: string;

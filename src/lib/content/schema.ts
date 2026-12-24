@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { ARTICLES } from '#lib/articles.ts';
 import { ARTICLE_PREFIX, bareForm } from '#lib/content/bare-form.ts';
 import { LEVELS } from '#lib/levels.ts';
 
@@ -15,7 +16,7 @@ export const WordSchema = z
 		id,
 		lemma: z.string().min(1),
 		pos: z.enum(['noun', 'verb', 'adjective', 'adverb', 'phrase', 'other']),
-		article: z.enum(['der', 'die', 'das']).optional(),
+		article: z.enum(ARTICLES).optional(),
 		plural: z.string().min(1).optional(),
 		gloss: z.string().min(1),
 		alternatives: z.array(z.string()).optional(),
@@ -159,7 +160,7 @@ export const GlossaryEntrySchema = z.strictObject({
 			message: 'a form is lower-case and NFC'
 		}),
 	base: z.string().min(1).optional(),
-	article: z.enum(['der', 'die', 'das']).optional(),
+	article: z.enum(ARTICLES).optional(),
 	meaning: z.string().min(1),
 	reviewed: z.boolean()
 });

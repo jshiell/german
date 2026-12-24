@@ -1,8 +1,9 @@
+import type { Article } from '#lib/articles.ts';
 import type { GrammarItem } from '#lib/content/schema.ts';
 
 type Gender = NonNullable<GrammarItem['noun']>['gender'];
 
-const ARTICLE: Record<Gender, string> = {
+const ARTICLE: Record<Gender, Article> = {
 	masculine: 'der',
 	feminine: 'die',
 	neuter: 'das',

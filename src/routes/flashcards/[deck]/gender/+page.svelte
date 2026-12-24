@@ -1,7 +1,8 @@
 <script lang="ts">
 	import { focusOnMount } from '#lib/focus.ts';
 	import GermanText from '#lib/glossary/GermanText.svelte';
-	import { ARTICLES, checkGender, genderPrompts } from '#lib/flashcards/gender.ts';
+	import { ARTICLES } from '#lib/articles.ts';
+	import { checkGender, genderPrompts } from '#lib/flashcards/gender.ts';
 	import type { ChoiceResult } from '#lib/marking/mark.ts';
 
 	let { data } = $props();
