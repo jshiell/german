@@ -53,3 +53,16 @@ export function summary<T extends { key: string }>(session: Session<T>): Session
 		done: session.queue.length === 0
 	};
 }
+
+/** Drops the `dropped` keys, then appends each addition that is neither queued nor dropped. */
+export function replaceItems<T extends { key: string }>(
+	session: Session<T>,
+	dropped: string[],
+	additions: T[]
+): Session<T> {
+	const gone = new Set(dropped);
+	const kept = session.queue.filter(({ key }) => !gone.has(key));
+	const queued = new Set(kept.map(({ key }) => key));
+	const added = additions.filter(({ key }) => !gone.has(key) && !queued.has(key));
+	return { ...session, queue: [...kept, ...added] };
+}

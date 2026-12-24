@@ -4,6 +4,7 @@ import {
 	answer,
 	currentItem,
 	removeCurrent,
+	replaceItems,
 	startSession,
 	summary
 } from '#lib/study/session.ts';
@@ -72,5 +73,25 @@ describe('session', () => {
 
 		expect(keys(after)).toEqual(['card:b:de-en', 'card:c:de-en']);
 		expect(summary(after).reviewed).toBe(0);
+	});
+});
+
+describe('replaceItems', () => {
+	it('drops the keys, appends only what is neither queued nor dropped, and keeps the counts', () => {
+		const graded = answer(
+			startSession([item('a'), item('b'), item('c')]),
+			'good',
+			now + MINUTE,
+			now
+		);
+
+		const next = replaceItems(
+			graded,
+			[item('b').key, item('x').key],
+			[item('b'), item('x'), item('c'), item('d')]
+		);
+
+		expect(keys(next)).toEqual([item('c').key, item('a').key, item('d').key]);
+		expect(next.counts).toEqual(graded.counts);
 	});
 });
