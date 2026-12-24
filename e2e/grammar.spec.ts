@@ -428,3 +428,16 @@ test('a wrong typed gap is saved on Next', async ({ page }) => {
 	await expect(page.getByText('Du ___ mein Freund.')).toBeVisible();
 	expect(await reviewLogCount(page)).toBe(1);
 });
+
+test('“I was right” counts a wrong typed gap as Good', async ({ page }) => {
+	await page.goto('/grammar/e2e-sein/practice');
+	await page.getByLabel('Answer').fill('bist');
+	await page.getByRole('button', { name: 'Check' }).click();
+	await page.getByRole('button', { name: 'I was right' }).click();
+
+	await page.getByRole('button', { name: 'bist' }).click();
+	await page.getByRole('button', { name: 'Next' }).click();
+
+	await expect(page.getByTestId('reviewed')).toHaveText('2 reviewed');
+	await expect(page.getByTestId('grade-counts')).toContainText('Again 0, Hard 0, Good 2, Easy 0');
+});
