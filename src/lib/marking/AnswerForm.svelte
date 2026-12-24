@@ -46,7 +46,15 @@
 	<button type="submit">Check</button>
 	<div role="group" aria-label="German letters">
 		{#each LETTERS as letter (letter)}
-			<button type="button" class="secondary" onclick={() => insert(letter)}>{letter}</button>
+			<!-- Cancelling mousedown keeps the focus, and a phone's keyboard, on the box. -->
+			<button
+				type="button"
+				class="secondary"
+				onmousedown={(event) => event.preventDefault()}
+				onclick={() => insert(letter)}
+			>
+				{letter}
+			</button>
 		{/each}
 	</div>
 </form>

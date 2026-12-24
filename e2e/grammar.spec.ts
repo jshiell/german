@@ -399,3 +399,19 @@ test('a letter button types its letter at the cursor', async ({ page }) => {
 	await page.getByRole('button', { name: 'Check' }).click();
 	await expect(page.getByTestId('feedback')).toHaveText('Wrong. You wrote Mädchen. Expected bin');
 });
+
+test('clicking a letter button does not leave the answer box', async ({ page }) => {
+	await page.goto('/grammar/e2e-sein/practice');
+	const input = page.getByLabel('Answer');
+	await expect(input).toBeFocused();
+	// A blur closes a phone's keyboard.
+	await input.evaluate((box) => {
+		box.dataset.blurs = '0';
+		box.addEventListener('blur', () => (box.dataset.blurs = String(Number(box.dataset.blurs) + 1)));
+	});
+
+	await page.getByRole('button', { name: 'ä', exact: true }).click();
+
+	await expect(input).toHaveValue('ä');
+	await expect(input).toHaveAttribute('data-blurs', '0');
+});
