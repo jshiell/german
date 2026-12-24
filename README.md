@@ -34,6 +34,7 @@ The build is static files in `build/`. Any host works if it returns `200.html` f
 - Flashcards: reveal the answer and grade yourself. English to German cards can be typed instead, and a gender drill practises articles. Only a limited number of new cards is offered each day, and you can ask for more.
 - Grammar: read the explanation, then fill gaps by typing or choosing. Right answers count as Good, wrong ones as Again. New points are also limited each day.
 - Home shows your streak, your progress and what is due to study.
+- Review: when anything is due, home offers one mixed session of the due cards and grammar points of every level.
 - Offline and installing: shortly after the first visit, once the app has been stored, the site works with no network. To install it, use your browser's install button or "Add to Home Screen". On iPhone the installed app may keep its own storage, separate from Safari (unverified), so export your progress first and import it in the installed app.
 - Updates: a launch downloads a new version in the background, and it takes over once every tab and app window is then closed. This applies locally too: a rebuilt `build/` served on the same port shows the old version until both have happened.
 - Backing up: Settings can export your progress to a file and import it again. Progress lives only in this browser, so export regularly.
@@ -87,8 +88,8 @@ flowchart LR
 
 **Content.** Decks and grammar points are JSON files. `src/lib/content` validates them with Zod schemas and extra rules, and a Vite plugin exposes the result to the app as the module `virtual:content`. On `build` the plugin drops unreviewed content; on `dev` it keeps everything. The app reads content only through that module.
 
-**App.** `src/routes` is a SvelteKit app with server-side rendering off, built by the static adapter into plain files with a `200.html` fallback. Pages cover the home dashboard, flashcards, grammar and settings.
+**App.** `src/routes` is a SvelteKit app with server-side rendering off, built by the static adapter into plain files with a `200.html` fallback. Pages cover the home dashboard, flashcards, grammar, review and settings.
 
-**Domain logic.** `src/lib` holds the behaviour, kept free of the UI and tested on its own: `flashcards` and `grammar` build study queues and sessions, `marking` checks typed answers, `scheduling` wraps `ts-fsrs` for spaced repetition, `stats` computes the streak, progress and what is due, and `time` supplies an injected clock and local-day arithmetic so tests control time.
+**Domain logic.** `src/lib` holds the behaviour, kept free of the UI and tested on its own: `flashcards` and `grammar` build study queues and sessions, `review` mixes what is due from both, `marking` checks typed answers, `scheduling` wraps `ts-fsrs` for spaced repetition, `stats` computes the streak, progress and what is due, and `time` supplies an injected clock and local-day arithmetic so tests control time.
 
 **Progress.** Progress is stored in IndexedDB behind the `ProgressStore` interface in `src/lib/progress`. The export file carries a schema version, with a migration step for each older version, and is the only backup.

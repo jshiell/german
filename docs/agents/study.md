@@ -4,6 +4,8 @@
 
 - The stored schedule schema ignores unknown keys, so a `ts-fsrs` upgrade can add fields without a version bump. A schedule that cannot be read counts as new and the next grade overwrites it, so the learner is never locked out.
 - A new card needs two Goods or one Easy to leave a session, and a new point two Goods. Repeats show immediately, with no timer.
+- The review session (`src/routes/review/`) takes due cards and points from every level, and nothing new, so it has no allowance and no "more".
+- Known limit: a mixed session can show English prompts from different levels side by side, where near-synonyms are harder to tell apart than within one deck.
 - Extra allowance from "Study more" feeds the queues and `studyCounts` alike, so the home counts include it.
 - `flashcards/+error.svelte` and `grammar/+error.svelte` re-render the root error page so the section layout, with its "Back to home" link, also wraps an unknown deck or point: Kit picks the nearest error page strictly above the failing `[deck]/+layout.ts` or `[point]/+layout.ts`. Paths that match no route still get the plain root error page.
 - On a choice gap, Tab after Next goes to the words of the sentence and then the options, not to the link: the focused Next button is removed and Chromium continues from where it was.

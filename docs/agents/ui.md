@@ -2,8 +2,8 @@
 
 ## Dashboard
 
-- The home page adds no `<li>`: `home.spec.ts` asserts the level list. Its study and practise link names must not contain "Flashcards", "Grammar" or "Settings", which that spec finds by substring.
-- The streak and progress lines share one panel and the links sit outside it. With no level stored, a status sentence follows the panel, not a second Settings link.
+- The home page adds no `<li>`: `home.spec.ts` asserts the level list. Its study, practise and review link names must not contain "Flashcards", "Grammar" or "Settings", which that spec finds by substring.
+- The streak and progress lines share one panel and the links sit outside it. The review link follows the panel; with no level stored it sits between the panel and the status sentence, which is not a second Settings link.
 - The gender drill writes no log, so it does not extend the streak.
 - Days follow the device's current time zone, so travel can merge or split days. This is a documented limit, not a bug to fix.
 
@@ -29,7 +29,7 @@
 - Controls are at least 44px high (inline word buttons excepted) and prompts at least 24px. Inputs keep 16px text so iOS does not zoom.
 - A `<ul>` whose markers are removed gets `role="list"`, because WebKit drops list semantics from `list-style: none`.
 - The `.status` class is a muted note, not the `role="status"` live region.
-- Styling adds no `<li>`, heading or link text, and keeps DOM order, except that on home the progress panel comes before the study and practise links.
+- Styling adds no `<li>`, heading or link text, and keeps DOM order, except that on home the progress panel comes before the review, study and practise links.
 - Narrow widths run in desktop Chromium, so they check layout width only. Behaviour on phones and tablets is unverified.
 
 ## Accessibility and hosting
@@ -37,7 +37,7 @@
 - axe runs on every page and a chosen set of interactive states, in the light and dark schemes, with no rules disabled.
 - Controls swap in place, so the next one takes focus with `focusOnMount`. A focused control that skips content carries `aria-describedby` pointing at it; the Next buttons do not, because the status region announces the feedback. The choice options and gender articles carry it too, though nothing focuses them.
 - Settings, choice gaps and the gender articles auto-focus nothing.
-- The "Back to home" link is first on every flashcards, grammar and settings page (on Settings before the `h1`), so it is the first Tab stop wherever nothing auto-focuses. In the section layouts it is a bare `<p><a>`, not a list item or nav: specs count list items.
+- The "Back to home" link is first on every flashcards, grammar, review and settings page (on Settings before the `h1`), so it is the first Tab stop wherever nothing auto-focuses. In the section layouts it is a bare `<p><a>`, not a list item or nav: specs count list items.
 - Feedback sits in an always-present `<div role="status">` outside the `{#if}`, so the change is announced. That screen readers announce it is unverified.
 - Hosting, caching and offline use are in `docs/deploy.md`.
 
