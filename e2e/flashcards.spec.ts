@@ -600,3 +600,32 @@ test.describe('with one new card left today', () => {
 		await expect(page.getByTestId('progress')).toHaveText('1 card left');
 	});
 });
+
+test('a card graded Again comes back without “I know this”', async ({ page }) => {
+	await page.goto('/flashcards/a1-food/study');
+	await page.getByRole('button', { name: 'Reveal' }).click();
+	await page.getByRole('button', { name: 'Again' }).click();
+	for (let i = 0; i < 5; i++) {
+		await page.getByRole('button', { name: 'Reveal' }).click();
+		await page.getByRole('button', { name: 'Easy' }).click();
+	}
+	await expect(page.getByTestId('front')).toHaveText('das Brot');
+
+	await page.getByRole('button', { name: 'Reveal' }).click();
+
+	await expect(page.getByRole('button', { name: 'Good' })).toBeVisible();
+	await expect(page.getByRole('button', { name: 'I know this' })).toHaveCount(0);
+});
+
+test('a typed card does not offer “I know this”', async ({ page }) => {
+	await reachEnglishCards(page);
+	await page.getByRole('checkbox', { name: 'Typed' }).check();
+	await expect(page.getByLabel('Answer')).toBeVisible();
+	await expect(page.getByRole('button', { name: 'I know this' })).toHaveCount(0);
+
+	await page.getByLabel('Answer').fill('Milch');
+	await page.getByRole('button', { name: 'Check' }).click();
+
+	await expect(page.getByTestId('feedback')).toBeVisible();
+	await expect(page.getByRole('button', { name: 'I know this' })).toHaveCount(0);
+});
