@@ -175,3 +175,20 @@ test('a letter typed by keyboard returns to the answer box', async ({ page }) =>
 	await expect(input).toBeFocused();
 	await expect(input).toHaveValue('ä');
 });
+
+test('a wrong typed answer can be overridden with the keyboard alone', async ({ page }) => {
+	await page.goto('/grammar/e2e-sein/practice');
+	const next = page.getByRole('button', { name: 'Next' });
+	const override = page.getByRole('button', { name: 'I was right' });
+
+	await expect(page.getByLabel('Answer')).toBeFocused();
+	await page.keyboard.type('bist');
+	await page.keyboard.press('Enter');
+	await expect(next).toBeFocused();
+	await expect(page.getByTestId('feedback')).toContainText('Wrong');
+	await page.keyboard.press('Tab');
+	await expect(override).toBeFocused();
+	await page.keyboard.press('Enter');
+
+	await expect(page.getByText('Du ___ mein Freund.')).toBeVisible();
+});

@@ -441,3 +441,61 @@ test('“I was right” counts a wrong typed gap as Good', async ({ page }) => {
 	await expect(page.getByTestId('reviewed')).toHaveText('2 reviewed');
 	await expect(page.getByTestId('grade-counts')).toContainText('Again 0, Hard 0, Good 2, Easy 0');
 });
+
+async function answerSein(page: Page, answer: string) {
+	await page.goto('/grammar/e2e-sein/practice');
+	await page.getByLabel('Answer').fill(answer);
+	await page.getByRole('button', { name: 'Check' }).click();
+	await expect(page.getByTestId('feedback')).toBeVisible();
+}
+
+test('only a wrong typed answer offers “I was right”', async ({ page }) => {
+	const override = page.getByRole('button', { name: 'I was right' });
+	await answerSein(page, 'bin');
+	await expect(page.getByRole('button', { name: 'Next' })).toBeVisible();
+	await expect(override).toHaveCount(0);
+
+	await page.getByRole('button', { name: 'Next' }).click();
+	await page.getByRole('button', { name: 'seid' }).click();
+
+	await expect(page.getByTestId('feedback')).toContainText('Wrong');
+	await expect(override).toHaveCount(0);
+});
+
+for (const name of ['I was right', 'Next']) {
+	test(`a double click on “${name}” after a wrong answer saves one review`, async ({ page }) => {
+		await answerSein(page, 'bist');
+
+		await clickTwice(page.getByRole('button', { name }));
+
+		await expect(page.getByText('Du ___ mein Freund.')).toBeVisible();
+		expect(await reviewLogCount(page)).toBe(1);
+	});
+}
+
+test('“I was right” then Next at once saves one review, as Good', async ({ page }) => {
+	await answerSein(page, 'bist');
+
+	await page.getByRole('button', { name: 'I was right' }).evaluate((override) => {
+		const next = [...document.querySelectorAll('button')].find(
+			(button) => button.textContent?.trim() === 'Next'
+		);
+		(override as HTMLElement).click();
+		next!.click();
+	});
+
+	await expect(page.getByText('Du ___ mein Freund.')).toBeVisible();
+	expect(await reviewLogCount(page)).toBe(1);
+	await page.getByRole('button', { name: 'bist' }).click();
+	await page.getByRole('button', { name: 'Next' }).click();
+	await expect(page.getByTestId('grade-counts')).toContainText('Again 0, Hard 0, Good 2, Easy 0');
+});
+
+test('leaving before Next saves nothing', async ({ page }) => {
+	await answerSein(page, 'bist');
+
+	await page.reload();
+
+	await expect(page.getByText('Ich ___ müde.')).toBeVisible();
+	expect(await reviewLogCount(page)).toBe(0);
+});
