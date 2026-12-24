@@ -85,4 +85,14 @@ describe('buildReviewQueue', () => {
 			'card'
 		]);
 	});
+
+	it('guard: leaves out new, suspended and not-yet-due items', () => {
+		const records = [
+			record('card:brot:de-en', -1, true),
+			record('card:zuerst:de-en', 1),
+			record('point:sein', -1)
+		];
+
+		expect(keys(records)).toEqual(['point:sein']);
+	});
 });
