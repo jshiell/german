@@ -139,7 +139,10 @@ export const GrammarItemSchema = z.discriminatedUnion('type', [
 ]);
 
 export const GrammarPointSchema = z.strictObject({
-	id,
+	// `/grammar/practice` is a route of its own, so it would hide a point with that id.
+	id: id.refine((value) => value !== 'practice', {
+		message: '"practice" is the mixed practice page, so a point may not use it'
+	}),
 	level: LevelSchema,
 	title: z.string().min(1),
 	explanation: z.string().min(1),

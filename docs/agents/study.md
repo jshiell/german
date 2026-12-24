@@ -10,7 +10,3 @@
 - The word details sit outside `#card-back` and the `role="status"` div: the grade buttons describe only the card back, and `flashcards.spec.ts` pins the status text.
 - Study and practice screens save only through the study session’s `grade()` and `suspend()`, which ignore repeats until `advance()`. The deck page still unsuspends directly.
 - A deck slug is passed raw: Kit encodes and decodes it. The deck routes do not consult the `released` list.
-
-## Grammar
-
-- A point with id `practice` would be shadowed by the static `/grammar/practice` route, and the validator does not forbid it.

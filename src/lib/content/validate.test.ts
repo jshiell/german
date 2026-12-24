@@ -56,6 +56,15 @@ describe('grammar files', () => {
 		expect(errors).toHaveLength(1);
 		expect(errors[0]).toMatchObject({ path: 'items.0.accepted' });
 	});
+
+	it('rejects a point that the mixed practice page would shadow', () => {
+		const { errors } = validateContent([
+			{ path: 'a1/grammar/practice.json', data: { ...seinPoint, id: 'practice' } }
+		]);
+
+		expect(errors).toHaveLength(1);
+		expect(errors[0]).toMatchObject({ path: 'id' });
+	});
 });
 
 describe('id format', () => {
