@@ -55,3 +55,23 @@ test('a history jump between two study pages shows the right card', async ({ pag
 
 	await expect(front).toHaveText('das Brot');
 });
+
+test('a history jump between two deck pages shows the right suspended cards', async ({ page }) => {
+	await page.goto('/flashcards/a1-food/study');
+	const front = page.getByTestId('front');
+	await expect(front).toHaveText('das Brot');
+	await page.getByRole('button', { name: 'Suspend' }).click();
+	await expect(front).toHaveText('die Milch');
+	// Set-up pages are loaded afresh, so that only the jump below relies on the app.
+	await page.goto('/flashcards/a2-house/study');
+	await expect(front).toHaveText('der Tisch');
+	await page.getByRole('button', { name: 'Suspend' }).click();
+	await expect(front).toHaveText('die Lampe');
+	await page.goto('/flashcards/a1-food');
+	const suspended = page.getByRole('listitem');
+	await expect(suspended).toContainText('das Brot');
+
+	await jumpBetween(page, '/flashcards/a2-house', suspended.filter({ hasText: 'der Tisch' }));
+
+	await expect(suspended).toContainText('das Brot');
+});
