@@ -6,6 +6,7 @@ import {
 	answer,
 	currentItem,
 	removeCurrent,
+	replaceItems,
 	startSession,
 	type Session
 } from '#lib/study/session.ts';
@@ -37,6 +38,13 @@ export interface StudySessionOptions<T extends { key: string }, R extends { dueA
 	}) => Promise<R>;
 	/** Saves one item as suspended; leave out where items cannot be suspended. */
 	suspend?: (input: { store: ProgressStore; item: T; now: number }) => Promise<void>;
+	/** Marks the item, and any that go with it, as known; returns the keys to drop. */
+	markKnown?: (input: {
+		store: ProgressStore;
+		scheduler: Scheduler;
+		item: T;
+		now: number;
+	}) => Promise<string[]>;
 	openStore?: () => Promise<ProgressStore>;
 	makeScheduler?: () => Promise<Scheduler>;
 	/** New items added per "more" request; leave out where asking for more makes no sense. */
@@ -160,6 +168,27 @@ export function createStudySession<
 		}
 	}
 
+	/** Marks the current item known, which `advance()` then drops. Returns whether it did. */
+	async function markKnown(): Promise<boolean> {
+		const item = session ? currentItem(session) : undefined;
+		if (saving || kept || !session || !item || !store || !scheduler || !options.markKnown)
+			return false;
+		saving = true;
+		try {
+			const keys = await options.markKnown({ store, scheduler, item, now: clock.now() });
+			const { storedRecords } = await read(store);
+			records = storedRecords;
+			if (keys.length === 0) return false;
+			kept = replaceItems(session, keys, []);
+			return true;
+		} catch (error) {
+			fail(error);
+			return false;
+		} finally {
+			saving = false;
+		}
+	}
+
 	function advance() {
 		if (!kept) return;
 		session = kept;
@@ -197,6 +226,7 @@ export function createStudySession<
 		grade,
 		isNew,
 		suspend,
+		markKnown,
 		advance,
 		more
 	};

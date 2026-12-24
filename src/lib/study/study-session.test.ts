@@ -372,3 +372,40 @@ describe('isNew', () => {
 		expect(session.isNew('a')).toBe(false);
 	});
 });
+
+describe('markKnown', () => {
+	const three = () => [{ key: 'a' }, { key: 'b' }, { key: 'c' }];
+
+	it('drops the marked items on advance(), without counting a grade', async () => {
+		const markKnown = vi.fn(() => Promise.resolve(['a', 'b']));
+		const { session } = setup({ markKnown, queueFor: three });
+		await session.start();
+
+		await expect(session.markKnown()).resolves.toBe(true);
+
+		expect(markKnown).toHaveBeenCalledWith(
+			expect.objectContaining({ item: { key: 'a' }, now: NOW })
+		);
+		session.advance();
+		expect(session.session?.queue).toEqual([{ key: 'c' }]);
+		expect(session.session?.counts).toEqual({ again: 0, hard: 0, good: 0, easy: 0 });
+	});
+
+	it('reads the records again, even when nothing was marked', async () => {
+		const store = await freshStore();
+		const record = await startedRecord('essen');
+		const { session } = setup({
+			openStore: async () => store,
+			markKnown: async () => {
+				await store.putRecord(record);
+				return [];
+			}
+		});
+		await session.start();
+
+		await expect(session.markKnown()).resolves.toBe(false);
+
+		expect(session.records).toEqual([record]);
+		expect(session.session?.queue).toHaveLength(2);
+	});
+});
