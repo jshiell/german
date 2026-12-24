@@ -458,4 +458,35 @@ describe('markKnown', () => {
 		expect(session.storeError).toBe('disk full');
 		expect(session.session?.queue[0]).toEqual({ key: 'a' });
 	});
+
+	it('excludes every other save, and they exclude it, until advance()', async () => {
+		const markKnown = vi.fn(() => Promise.resolve(['a']));
+		const review = vi.fn(() => Promise.resolve({ dueAt: NOW }));
+		const suspend = vi.fn(() => Promise.resolve());
+		const { session } = setup({ markKnown, review, suspend });
+		await session.start();
+
+		const marking = session.markKnown();
+		await expect(session.markKnown()).resolves.toBe(false);
+		await session.grade('good');
+		await expect(session.suspend()).resolves.toBe(false);
+		await marking;
+		await expect(session.markKnown()).resolves.toBe(false);
+		await session.grade('good');
+		await expect(session.suspend()).resolves.toBe(false);
+		expect(markKnown).toHaveBeenCalledTimes(1);
+		expect(review).not.toHaveBeenCalled();
+		expect(suspend).not.toHaveBeenCalled();
+		session.advance();
+
+		const grading = session.grade('good');
+		await expect(session.markKnown()).resolves.toBe(false);
+		await grading;
+		await expect(session.markKnown()).resolves.toBe(false);
+		session.advance();
+		const suspending = session.suspend();
+		await expect(session.markKnown()).resolves.toBe(false);
+		await suspending;
+		expect(markKnown).toHaveBeenCalledTimes(1);
+	});
 });
