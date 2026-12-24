@@ -6,6 +6,7 @@
 - `idb` has no injectable factory, so store tests `import 'fake-indexeddb/auto'` and use a unique database name per test. The shared contract is `store.contract.ts`.
 - The export file is the only backup path; there is no server. `lastExportAt` and `allowance` are device state: not exported, and they survive an import, so changing them needs no version bump.
 - Every Settings action catches its own failure and shows it, and a new action must too. A failure after the action has succeeded (recording the export date, refreshing the reminder) must not report the action as failed.
+- The store reopens a connection that closed, so callers may keep the store. In `idb-store.ts`, get the database from `connect()` for each call and never hold it.
 - Dev databases can go stale after a structure change: delete the `german-progress` database in the browser's devtools.
 
 ## Marking and time
