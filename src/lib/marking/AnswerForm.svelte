@@ -12,6 +12,16 @@
 		onsubmit: () => void;
 	} = $props();
 
+	const LETTERS = ['ä', 'ö', 'ü', 'ß'];
+
+	let input: HTMLInputElement;
+
+	/** Puts a letter at the cursor, or in place of the selection. */
+	function insert(letter: string) {
+		input.setRangeText(letter, input.selectionStart!, input.selectionEnd!, 'end');
+		value = input.value;
+	}
+
 	function submit(event: SubmitEvent) {
 		event.preventDefault();
 		onsubmit();
@@ -22,6 +32,7 @@
 	<label>
 		Answer
 		<input
+			bind:this={input}
 			bind:value
 			autocomplete="off"
 			autocapitalize="off"
@@ -32,4 +43,9 @@
 		/>
 	</label>
 	<button type="submit">Check</button>
+	<div role="group" aria-label="German letters">
+		{#each LETTERS as letter (letter)}
+			<button type="button" class="secondary" onclick={() => insert(letter)}>{letter}</button>
+		{/each}
+	</div>
 </form>

@@ -382,3 +382,20 @@ test('the answer box leaves what is typed alone', async ({ page }) => {
 	await expect(input).toHaveAttribute('autocorrect', 'off');
 	await expect(input).toHaveAttribute('spellcheck', 'false');
 });
+
+test('a letter button types its letter at the cursor', async ({ page }) => {
+	await page.goto('/grammar/e2e-sein/practice');
+	const input = page.getByLabel('Answer');
+	await input.fill('Mdchen');
+	await input.press('Home');
+	await input.press('ArrowRight');
+
+	await page
+		.getByRole('group', { name: 'German letters' })
+		.getByRole('button', { name: 'ä', exact: true })
+		.click();
+
+	await expect(input).toHaveValue('Mädchen');
+	await page.getByRole('button', { name: 'Check' }).click();
+	await expect(page.getByTestId('feedback')).toHaveText('Wrong. You wrote Mädchen. Expected bin');
+});
