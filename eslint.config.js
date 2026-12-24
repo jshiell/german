@@ -16,5 +16,23 @@ export default ts.config(
 	{
 		files: ['**/*.svelte', '**/*.svelte.ts'],
 		languageOptions: { parserOptions: { parser: ts.parser } }
+	},
+	{
+		// App code. The plugin runs at build time and is how the content gets in.
+		files: ['src/**'],
+		ignores: ['**/*.test.ts', '**/*.contract.ts', 'src/lib/content/vite-plugin.ts'],
+		rules: {
+			'no-restricted-imports': [
+				'error',
+				{
+					patterns: [
+						{
+							regex: '(^|/)(load|vite-plugin)(\\.ts)?$',
+							message: 'App code reads content through virtual:content.'
+						}
+					]
+				}
+			]
+		}
 	}
 );
