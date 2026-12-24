@@ -447,4 +447,15 @@ describe('markKnown', () => {
 
 		expect(session.moreAvailable).toBe(false);
 	});
+
+	it('reports a failed save and keeps the item', async () => {
+		const { session } = setup({ markKnown: () => Promise.reject(new Error('disk full')) });
+		await session.start();
+
+		await expect(session.markKnown()).resolves.toBe(false);
+		session.advance();
+
+		expect(session.storeError).toBe('disk full');
+		expect(session.session?.queue[0]).toEqual({ key: 'a' });
+	});
 });
