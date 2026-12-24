@@ -82,6 +82,22 @@ describe('allowance', () => {
 		expect(session.session?.queue).toHaveLength(2);
 	});
 
+	it('uses no extra and offers no more when there is no kind, whatever the step', async () => {
+		const store = await freshStore();
+		await store.setAllowance({ day: dayKey(NOW), cards: 10, points: 10 });
+		const { session } = setup({
+			openStore: async () => store,
+			kind: undefined,
+			step: 10,
+			queueFor: growingQueue(9)
+		});
+
+		await session.start();
+
+		expect(session.moreAvailable).toBe(false);
+		expect(session.session?.queue).toHaveLength(2);
+	});
+
 	it('offers more only while a step would add to the queue', async () => {
 		const open = await freshStore();
 		const withRoom = setup({ openStore: async () => open, step: 10, queueFor: growingQueue(5) });

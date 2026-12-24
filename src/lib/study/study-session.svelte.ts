@@ -18,7 +18,8 @@ import {
 import { systemClock, type Clock } from '#lib/time/clock.ts';
 
 export interface StudySessionOptions<T extends { key: string }, R extends { dueAt: number }> {
-	kind: 'cards' | 'points';
+	/** Whose allowance applies; leave out for a session that has none. */
+	kind?: 'cards' | 'points';
 	queueFor: (input: {
 		records: ProgressRecord[];
 		log: ReviewLogEntry[];
@@ -52,8 +53,11 @@ export function createStudySession<
 >(options: StudySessionOptions<T, R>) {
 	const { queueFor, openStore = getProgressStore, makeScheduler = createScheduler } = options;
 	const clock = options.clock ?? systemClock;
-	const extraFor = (stored: Parameters<typeof extraToday>[0], now: number) =>
-		options.step === undefined ? 0 : extraToday(stored, now)[options.kind];
+	/** The kind and step of "more"; absent when the session has no allowance to extend. */
+	const moreBy = () => {
+		const { kind, step } = options;
+		return kind === undefined || step === undefined ? undefined : { kind, step };
+	};
 
 	let session = $state<Session<T> | null>(null);
 	let records = $state.raw<ProgressRecord[]>([]);
@@ -76,9 +80,10 @@ export function createStudySession<
 		]);
 		const now = clock.now();
 		const queueWith = (extra: number) => queueFor({ records: storedRecords, log, now, extra });
-		const extra = extraFor(stored, now);
+		const offer = moreBy();
+		const extra = offer ? extraToday(stored, now)[offer.kind] : 0;
 		records = storedRecords;
-		canAskForMore = options.step !== undefined && stepAddsItems(queueWith, extra, options.step);
+		canAskForMore = offer !== undefined && stepAddsItems(queueWith, extra, offer.step);
 		session = startSession(queueWith(extra));
 	}
 
@@ -88,12 +93,12 @@ export function createStudySession<
 
 	/** Adds one step to today’s allowance and rebuilds the session. */
 	async function more() {
-		const step = options.step;
-		if (!store || step === undefined || morePending) return;
+		const offer = moreBy();
+		if (!store || !offer || morePending) return;
 		morePending = true;
 		try {
 			const stored = await store.getAllowance();
-			await store.setAllowance(grantMore(stored, options.kind, step, clock.now()));
+			await store.setAllowance(grantMore(stored, offer.kind, offer.step, clock.now()));
 			await load();
 		} catch (error) {
 			fail(error);

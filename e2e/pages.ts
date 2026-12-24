@@ -54,6 +54,7 @@ export const pages: [path: string, title: string, loaded: (page: Page) => Locato
 		'Grammar practice – German Review',
 		(page) => page.getByText('Choose your level')
 	],
+	['/review', 'Review – German Review', (page) => page.getByText('Nothing to review')],
 	[
 		'/zz-nope',
 		'Page not found – German Review',
