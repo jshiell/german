@@ -27,3 +27,9 @@ Checks only a person can do. Never mark one verified without evidence.
 - **Check:** the answer box neither corrects nor capitalises, and a letter button leaves the on-screen keyboard open. Neither is verified on any phone, nor is it that phones altered German answers before.
 - **Steps:** on a phone (Android and iPhone if both are to hand), open a typed gap or card. Type a lower-case German word such as "bin" or "uber", then a space. Tap "ü".
 - **Expected:** nothing is capitalised or replaced, "ü" appears at the cursor, and the keyboard stays open.
+
+### “I know this” on a phone (plan 66)
+
+- **Check:** the button, below the grade buttons and next to Suspend, is not pressed by accident. There is no undo. Its tap-target size is already tested; its placement is judged only by hand.
+- **Steps:** on a phone, study a deck with new cards. Reveal and grade several one-handed, and use "I know this" on a few.
+- **Expected:** no press lands on "I know this" or Suspend when a grade was meant.
