@@ -14,6 +14,7 @@
 		typed = $bindable(),
 		grade: save,
 		suspend: saveSuspended,
+		markKnown: saveKnown,
 		advance
 	}: {
 		card: FlashCard;
@@ -22,6 +23,8 @@
 		/** Saves a grade; returns nothing if it was not saved. */
 		grade: (grade: GradeName) => Promise<object | undefined>;
 		suspend: () => Promise<boolean>;
+		/** Marks the word known; given only while the card can be. */
+		markKnown?: () => Promise<boolean>;
 		advance: () => void;
 	} = $props();
 
@@ -52,6 +55,10 @@
 
 	async function suspend() {
 		if (await saveSuspended()) next();
+	}
+
+	async function markKnown() {
+		if (await saveKnown?.()) next();
 	}
 
 	async function checkTyped() {
@@ -123,6 +130,11 @@
 			</button>
 		{/each}
 	</div>
+	{#if saveKnown}
+		<button type="button" class="secondary" aria-describedby="card-back" onclick={markKnown}>
+			I know this
+		</button>
+	{/if}
 {:else}
 	<button
 		type="button"

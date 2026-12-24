@@ -4,7 +4,7 @@
 	import CardExercise from '#lib/flashcards/CardExercise.svelte';
 	import { cardsForDeck, type FlashCard } from '#lib/flashcards/cards.ts';
 	import { buildQueue } from '#lib/flashcards/queue.ts';
-	import { reviewCard, setSuspended } from '#lib/flashcards/review.ts';
+	import { markWordKnown, reviewCard, setSuspended } from '#lib/flashcards/review.ts';
 	import { currentItem, summary } from '#lib/study/session.ts';
 	import { plural } from '#lib/plural.ts';
 	import { CARDS_STEP } from '#lib/scheduling/allowance.ts';
@@ -17,6 +17,8 @@
 		step: CARDS_STEP,
 		review: ({ item, ...rest }) => reviewCard({ card: item, ...rest }),
 		suspend: ({ store, item, now }) => setSuspended({ store, card: item, suspended: true, now }),
+		markKnown: ({ item, ...rest }) =>
+			markWordKnown({ card: item, cards: cardsForDeck(data.deck), ...rest }),
 		queueFor: (input) => buildQueue({ cards: cardsForDeck(data.deck), ...input })
 	});
 	let typed = $state(false);
@@ -54,6 +56,7 @@
 		bind:typed
 		grade={study.grade}
 		suspend={study.suspend}
+		markKnown={study.isNew(card.key) ? study.markKnown : undefined}
 		advance={study.advance}
 	/>
 {/if}

@@ -570,3 +570,16 @@ test('a double-click on Check saves one review', async ({ page }) => {
 	await expect(page.getByTestId('front')).toHaveText('to drink');
 	expect(await reviewLogCount(page)).toBe(5);
 });
+
+test('a word the learner knows leaves the session in both directions', async ({ page }) => {
+	await page.goto('/flashcards/a1-food/study');
+
+	await page.getByRole('button', { name: 'Reveal' }).click();
+	await page.getByRole('button', { name: 'I know this' }).click();
+
+	await expect(page.getByTestId('front')).toHaveText('die Milch');
+	await expect(page.getByTestId('progress')).toHaveText('4 cards left');
+	await page.reload();
+	await expect(page.getByTestId('front')).toHaveText('die Milch');
+	await expect(page.getByTestId('progress')).toHaveText('4 cards left');
+});
