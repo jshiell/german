@@ -8,12 +8,11 @@
 	import { genderNote } from '#lib/grammar/gender-note.ts';
 	import { fillGap, gapGrade, markGap } from '#lib/grammar/gap.ts';
 	import { choiceOptions } from '#lib/grammar/options.ts';
-	import { itemFor, type PointEntry } from '#lib/grammar/points.ts';
+	import { itemFor, storedReps, type PointEntry } from '#lib/grammar/points.ts';
 	import { reviewPoint } from '#lib/grammar/review.ts';
 	import Feedback from '#lib/marking/Feedback.svelte';
 	import type { MarkResult } from '#lib/marking/mark.ts';
 	import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
-	import { parseSchedule } from '#lib/scheduling/schedule.ts';
 	import { createStudySession } from '#lib/study/study-session.svelte.ts';
 	import SessionDone from '#lib/SessionDone.svelte';
 
@@ -48,11 +47,7 @@
 		queueFor: (input) => queueFor(input)
 	});
 	// Review counts from the stored records; a save overrides one entry until the next reload.
-	let reps = $derived<Record<string, number>>(
-		Object.fromEntries(
-			study.records.map((record) => [record.key, parseSchedule(record.schedule)?.reps ?? 0])
-		)
-	);
+	let reps = $derived(storedReps(study.records));
 	let typedAnswer = $state('');
 	let feedback = $state<FeedbackState | null>(null);
 

@@ -1,6 +1,13 @@
 import { describe, expect, it } from 'vitest';
 import type { Content, GrammarItem, GrammarPoint } from '#lib/content/schema.ts';
-import { findPoint, itemFor, pointEntry, pointKey, pointsForLevel } from '#lib/grammar/points.ts';
+import {
+	findPoint,
+	itemFor,
+	pointEntry,
+	pointKey,
+	pointsForLevel,
+	storedReps
+} from '#lib/grammar/points.ts';
 
 function item(id: string): GrammarItem {
 	return {
@@ -67,5 +74,31 @@ describe('pointKey and pointEntry', () => {
 	it('pairs the key with the point', () => {
 		const sein = point('sein', 'A1');
 		expect(pointEntry(sein)).toEqual({ key: 'point:sein', point: sein });
+	});
+});
+
+describe('storedReps', () => {
+	it('reads each record’s review count, 0 where the schedule cannot be read', () => {
+		const schedule = {
+			cardId: 'x',
+			stability: 1,
+			difficulty: 5,
+			state: 2,
+			scheduleStatus: 'review',
+			dueAt: '2026-06-01T12:00:00.000Z',
+			lastReviewAt: null,
+			reps: 3,
+			lapses: 0,
+			scheduledDays: 1,
+			learningStep: 0
+		};
+		const base = { kind: 'point', suspended: false, updatedAt: 0 } as const;
+
+		expect(
+			storedReps([
+				{ ...base, key: 'point:sein', itemId: 'sein', schedule },
+				{ ...base, key: 'point:haben', itemId: 'haben', schedule: {} }
+			])
+		).toEqual({ 'point:sein': 3, 'point:haben': 0 });
 	});
 });

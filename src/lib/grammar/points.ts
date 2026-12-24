@@ -1,5 +1,6 @@
 import type { Content, GrammarItem, GrammarPoint, Level } from '#lib/content/schema.ts';
-import { recordKey } from '#lib/progress/schema.ts';
+import { recordKey, type ProgressRecord } from '#lib/progress/schema.ts';
+import { parseSchedule } from '#lib/scheduling/schedule.ts';
 
 export interface PointEntry {
 	key: string;
@@ -25,4 +26,11 @@ export function pointKey(point: GrammarPoint): string {
 
 export function pointEntry(point: GrammarPoint): PointEntry {
 	return { key: pointKey(point), point };
+}
+
+/** How often each stored record has been reviewed, by key. */
+export function storedReps(records: ProgressRecord[]): Record<string, number> {
+	return Object.fromEntries(
+		records.map((record) => [record.key, parseSchedule(record.schedule)?.reps ?? 0])
+	);
 }
