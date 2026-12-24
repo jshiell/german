@@ -61,3 +61,7 @@ Spike (ts-fsrs 6.0.1, throwaway, deleted): a new card graded Easy is due in 8 da
 No existing assertion changes (cycle 12 adds one to the study-screen test). The only new string is “I know this”, which no current `getByRole` name pattern matches. Checked: `e2e/keyboard.spec.ts:80-83` tabs from Reveal, not from the revealed card; `e2e/layout.spec.ts:81-83` finds the grade buttons by exact name; `e2e/a11y.spec.ts` will scan the button in its revealed states.
 
 ## Deviations
+
+- 93063ec: `isNew` is also false for a suspended record, so the button goes when the current card was suspended in another tab (found by the audit). The plan named only the graded case.
+- 94a5320: `NEW_STATE` is no longer exported; nothing else used it after cycle 3.
+- cf155db: the one-day delay keeps the two directions apart only when something else is due between them, or when the learner studies on the first due day. `docs/agents/study.md` records this limit; the Decisions wording “neither check gives away the other” overstates it.
