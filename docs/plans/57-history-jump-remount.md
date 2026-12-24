@@ -57,4 +57,5 @@ None: no user-visible string changes.
 
 ## Deviations
 
-- Cycle 3 loads its set-up pages with `page.goto` instead of following links: a link from one study page to the other already mixes them up without the key, so the guard failed in set-up (`447fff7`).
+- Cycle 3 loads its set-up pages with `page.goto` instead of following links: a link from one study page to the other already mixes them up without the key, so the guard failed in set-up (`6c6f5c3`).
+- Cycle 2 also updates the fixture deck count in `src/lib/content/vite-plugin.test.ts` from 1 to 2: that test pins it, which the plan missed (`d72ef21`).

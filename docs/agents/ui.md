@@ -7,6 +7,10 @@
 - The gender drill writes no log, so it does not extend the streak.
 - Days follow the device's current time zone, so travel can merge or split days. This is a documented limit, not a bug to fix.
 
+## Pages
+
+- The root layout keys each page on the address path, because Kit reuses a page when only its parameters change. A page may therefore build its state once from `data`; keep the key.
+
 ## Definitions
 
 - German sentences render through `GermanText.svelte`: each word with a definition is a button, and one line under the sentence shows it. It closes when the text changes or stops being clickable.

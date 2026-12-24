@@ -4,15 +4,9 @@
 
 From a review of the code at `191a2e6` on 2026-12-23. The structure is sound; no restructuring is needed. None of these is planned or approved yet.
 
-Suggested order: R4 as one plan, with a failing test, then R5 to R8 as a second.
+Suggested order: R5 to R8 as one plan.
 
-### Fix first
-
-Reproduced in a browser or measured, except where marked.
-
-- **R4. Jumping through browser history mixes up exercises.** Going back several entries, from one point's practice to another's, showed the first point's title over the second's sentence. Kit reuses the page, but the session is built only once. Wrap the page in `{#key}` on the point id. The deck, deck study and gender drill pages follow the same pattern, so they probably need it too (not tested).
-
-### Then strengthen the design
+### Strengthen the design
 
 - **R5. Recover from a lost database connection.** Once the connection closes, every page shows "Progress storage is unavailable" until a reload, because `progress/browser.ts` keeps the dead connection. Drop it when it closes, so that the next call reopens it.
 - **R6. Share the page-loading code.** Seven files repeat the same error formatting, and three pages repeat "load the level, or ask for one". One small helper and one "needs a level" component would cover them.
