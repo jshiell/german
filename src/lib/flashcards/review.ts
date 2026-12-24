@@ -1,6 +1,7 @@
 import type { FlashCard } from '#lib/flashcards/cards.ts';
 import type { ProgressRecord } from '#lib/progress/schema.ts';
 import type { ProgressStore } from '#lib/progress/store.ts';
+import { startOfNextDay } from '#lib/time/day.ts';
 import { isNewSchedule } from '#lib/scheduling/queue.ts';
 import { reviewItem } from '#lib/scheduling/review.ts';
 import { serialiseSchedule } from '#lib/scheduling/schedule.ts';
@@ -70,18 +71,26 @@ export async function markKnown(input: {
 	store: ProgressStore;
 	card: FlashCard;
 	now: number;
+	/** Makes it due from the start of the following day, to keep it apart from its sibling. */
+	delayToNextDay?: boolean;
+	timeZone?: string;
 }): Promise<boolean> {
-	const { scheduler, store, card, now } = input;
+	const { scheduler, store, card, now, delayToNextDay, timeZone } = input;
 	const existing = await store.getRecord(card.key);
 	if (existing?.suspended || !isNewSchedule(existing?.schedule)) return false;
 	const next = await gradeSchedule(scheduler, null, 'easy', now);
-	await store.putRecord(
-		cardRecord(card, { suspended: false, schedule: serialiseSchedule(next), updatedAt: now })
-	);
+	const dueAt = delayToNextDay
+		? new Date(startOfNextDay(next.dueAt.getTime(), timeZone))
+		: next.dueAt;
+	const schedule = serialiseSchedule({ ...next, dueAt });
+	await store.putRecord(cardRecord(card, { suspended: false, schedule, updatedAt: now }));
 	return true;
 }
 
-/** Marks each direction of `card`'s word that is still new. Returns the keys it marked. */
+/**
+ * Marks each direction of `card`'s word that is still new. Returns the keys it marked. The second
+ * one marked is due a day later, so neither check gives away the other.
+ */
 export async function markWordKnown(input: {
 	scheduler: Scheduler;
 	store: ProgressStore;
@@ -92,7 +101,10 @@ export async function markWordKnown(input: {
 	const { scheduler, store, card, cards, now } = input;
 	const marked: string[] = [];
 	for (const sibling of cards.filter(({ word }) => word.id === card.word.id)) {
-		if (await markKnown({ scheduler, store, card: sibling, now })) marked.push(sibling.key);
+		const delayToNextDay = marked.length > 0;
+		if (await markKnown({ scheduler, store, card: sibling, now, delayToNextDay })) {
+			marked.push(sibling.key);
+		}
 	}
 	return marked;
 }

@@ -1,8 +1,8 @@
 import 'fake-indexeddb/auto';
 import { randomUUID } from 'node:crypto';
 import { beforeAll, describe, expect, it } from 'vitest';
-import type { Word } from '#lib/content/schema.ts';
-import type { FlashCard } from '#lib/flashcards/cards.ts';
+import type { Content, Deck, Word } from '#lib/content/schema.ts';
+import { cardsForDeck, type FlashCard } from '#lib/flashcards/cards.ts';
 import { buildQueue } from '#lib/flashcards/queue.ts';
 import {
 	listSuspended,
@@ -13,8 +13,9 @@ import {
 } from '#lib/flashcards/review.ts';
 import { openProgressStore } from '#lib/progress/idb-store.ts';
 import type { ProgressStore } from '#lib/progress/store.ts';
-import { parseSchedule } from '#lib/scheduling/schedule.ts';
-import { createScheduler, type Scheduler } from '#lib/scheduling/scheduler.ts';
+import { buildReviewQueue } from '#lib/review/queue.ts';
+import { parseSchedule, serialiseSchedule } from '#lib/scheduling/schedule.ts';
+import { createScheduler, grade, type Scheduler } from '#lib/scheduling/scheduler.ts';
 
 const now = Date.parse('2026-06-01T10:00:00Z');
 const card: FlashCard = {
@@ -224,6 +225,47 @@ describe('markWordKnown', () => {
 		const keys = await markWordKnown({ scheduler, store, card, cards, now });
 
 		expect(keys).toEqual([card.key]);
+		store.close();
+	});
+
+	const word = (id: string): Word => ({
+		id,
+		lemma: id,
+		pos: 'verb',
+		gloss: id,
+		example: { de: id, en: id },
+		reviewed: true
+	});
+	const deck: Deck = { level: 'A1', topic: 't', words: [word('w0'), word('w1')] };
+
+	it('keeps the two directions of a word apart when they come due', async () => {
+		const store = await openStore();
+		const all = cardsForDeck(deck);
+		for (const [i, marked] of all.slice(0, 2).entries()) {
+			await markWordKnown({ scheduler, store, card: marked, cards: all, now: now + i * 5_000 });
+		}
+
+		const due = buildReviewQueue({
+			content: { decks: [deck], grammar: [] } as unknown as Content,
+			records: await store.listRecords(),
+			now: now + 10 * 24 * 3_600_000
+		});
+
+		expect(due.map(({ key }) => key)).toEqual(all.map(({ key }) => key));
+		store.close();
+	});
+
+	it('gets the same next due date however late the first one was', async () => {
+		const store = await openStore();
+		await markKnown({ scheduler, store, card, now });
+		const stored = parseSchedule((await store.getRecord(card.key))!.schedule)!;
+		const delayed = { ...stored, dueAt: new Date(stored.dueAt.getTime() + 24 * 3_600_000) };
+		const at = now + 10 * 24 * 3_600_000;
+
+		const plain = await grade(scheduler, stored, 'good', at);
+		const late = await grade(scheduler, delayed, 'good', at);
+
+		expect(serialiseSchedule(late).dueAt).toBe(serialiseSchedule(plain).dueAt);
 		store.close();
 	});
 });
