@@ -30,7 +30,13 @@
 	} = $props();
 
 	let typedAnswer = $state('');
-	let feedback = $state<{ result: MarkResult; answer: string; item: GrammarItem } | null>(null);
+	/** A wrong typed answer stays unsaved until it is moved on from, so it can still be overridden. */
+	let feedback = $state<{
+		result: MarkResult;
+		answer: string;
+		item: GrammarItem;
+		saved: boolean;
+	} | null>(null);
 
 	const item = $derived(itemFor(entry.point, reps));
 
@@ -38,11 +44,25 @@
 		const { key } = entry;
 		const answered = item;
 		const result = markGap(answered, given);
+		if (answered.type === 'typed' && result.outcome === 'wrong') {
+			feedback = { result, answer: given, item: answered, saved: false };
+			return;
+		}
 		const saved = await grade(gapGrade(result));
 		if (!saved) return;
 		// Both in one block, so the next sentence is never drawn before the feedback.
 		onreps(key, saved.reps);
-		feedback = { result, answer: given, item: answered };
+		feedback = { result, answer: given, item: answered, saved: true };
+	}
+
+	/** Saves a grade for the answer not yet saved and moves on, if it was saved. */
+	async function finish(chosen: GradeName) {
+		const { key } = entry;
+		const saved = await grade(chosen);
+		if (!saved) return;
+		// All in one block, so the answered point is never drawn with its next sentence.
+		onreps(key, saved.reps);
+		next();
 	}
 
 	// A repeated point does not remount this component, so it starts over here.
@@ -69,7 +89,14 @@
 	<GermanText text={fillGap(feedback.item, feedback.result.expected)} gap data-testid="filled" />
 	<p data-testid="translation">{feedback.item.translation}</p>
 	<Explanation text={entry.point.explanation} />
-	<button type="button" use:focusOnMount onclick={next}>Next</button>
+	{@const { result, saved } = feedback}
+	<button
+		type="button"
+		use:focusOnMount
+		onclick={() => (saved ? next() : finish(gapGrade(result)))}
+	>
+		Next
+	</button>
 {:else}
 	<GermanText
 		text={item.sentence}

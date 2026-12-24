@@ -415,3 +415,16 @@ test('clicking a letter button does not leave the answer box', async ({ page }) 
 	await expect(input).toHaveValue('ä');
 	await expect(input).toHaveAttribute('data-blurs', '0');
 });
+
+test('a wrong typed gap is saved on Next', async ({ page }) => {
+	await page.goto('/grammar/e2e-sein/practice');
+	await page.getByLabel('Answer').fill('bist');
+	await page.getByRole('button', { name: 'Check' }).click();
+
+	await expect(page.getByTestId('feedback')).toHaveText('Wrong. You wrote bist. Expected bin');
+	expect(await reviewLogCount(page)).toBe(0);
+	await page.getByRole('button', { name: 'Next' }).click();
+
+	await expect(page.getByText('Du ___ mein Freund.')).toBeVisible();
+	expect(await reviewLogCount(page)).toBe(1);
+});
