@@ -1,7 +1,10 @@
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { MIGRATIONS, parseExport } from '#lib/progress/export.ts';
-import type { ProgressExport } from '#lib/progress/schema.ts';
+import { CURRENT_SCHEMA_VERSION, type ProgressExport } from '#lib/progress/schema.ts';
 import { cardRecord } from '#lib/progress/store.contract.ts';
+import { parseSchedule } from '#lib/scheduling/schedule.ts';
 
 const valid: ProgressExport = {
 	schemaVersion: 1,
@@ -77,5 +80,60 @@ describe('parseExport', () => {
 		const result = parseExport(text);
 
 		expect(result.ok).toBe(false);
+	});
+});
+
+// One sample per version, as a backup of that version was written. All hold the same learner data.
+describe('backups of every version', () => {
+	const versions = Array.from({ length: CURRENT_SCHEMA_VERSION }, (_, i) => i + 1);
+
+	/** What a learner would miss. `'unreadable'` is a schedule that would count as new. */
+	const held = ({ settings, records, reviewLog }: ProgressExport) => ({
+		level: settings.level,
+		records: records.map(({ key, suspended, schedule }) => {
+			if (Object.keys(schedule).length === 0) return { key, suspended, schedule: null };
+			const read = parseSchedule(schedule);
+			return {
+				key,
+				suspended,
+				schedule: read
+					? { dueAt: read.dueAt.toISOString(), reps: read.reps, stability: read.stability }
+					: 'unreadable'
+			};
+		}),
+		reviewLog
+	});
+
+	const learner = {
+		level: 'B1',
+		records: [
+			{
+				key: 'card:essen:de-en',
+				suspended: false,
+				schedule: { dueAt: '2026-01-02T09:10:00.000Z', reps: 1, stability: 2.3065 }
+			},
+			{
+				key: 'point:sein-present',
+				suspended: false,
+				schedule: { dueAt: '2026-01-02T09:15:00.000Z', reps: 1, stability: 2.3065 }
+			},
+			{ key: 'card:trinken:en-de', suspended: true, schedule: null }
+		],
+		reviewLog: [
+			{ key: 'card:essen:de-en', at: Date.parse('2026-01-02T09:00:00Z'), grade: 'good' },
+			{ key: 'point:sein-present', at: Date.parse('2026-01-02T09:05:00Z'), grade: 'good' }
+		]
+	};
+
+	it.each(versions)('imports a version %i backup whole', (version) => {
+		const text = readFileSync(
+			join(import.meta.dirname, 'export-samples', `v${version}.json`),
+			'utf8'
+		);
+		expect(JSON.parse(text).schemaVersion).toBe(version);
+
+		const result = parseExport(text);
+
+		expect(result.ok && held(result.data)).toEqual(learner);
 	});
 });

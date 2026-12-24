@@ -1,0 +1,71 @@
+{
+	"schemaVersion": 1,
+	"exportedAt": "2026-01-03T00:00:00.000Z",
+	"settings": {
+		"level": "B1"
+	},
+	"records": [
+		{
+			"key": "card:essen:de-en",
+			"kind": "card",
+			"itemId": "essen",
+			"direction": "de-en",
+			"suspended": false,
+			"schedule": {
+				"stability": 2.3065,
+				"difficulty": 2.11810397,
+				"dueAt": "2026-01-02T09:10:00.000Z",
+				"lastReviewAt": "2026-01-02T09:00:00.000Z",
+				"state": 1,
+				"scheduleStatus": "learning",
+				"cardId": "d885d2be-95c6-4e90-8756-67c784dc2834",
+				"reps": 1,
+				"lapses": 0,
+				"scheduledDays": 0,
+				"learningStep": 1
+			},
+			"updatedAt": 1767344400000
+		},
+		{
+			"key": "point:sein-present",
+			"kind": "point",
+			"itemId": "sein-present",
+			"suspended": false,
+			"schedule": {
+				"stability": 2.3065,
+				"difficulty": 2.11810397,
+				"dueAt": "2026-01-02T09:15:00.000Z",
+				"lastReviewAt": "2026-01-02T09:05:00.000Z",
+				"state": 1,
+				"scheduleStatus": "learning",
+				"cardId": "aa4984ec-c559-44b3-85f5-422c2879773e",
+				"reps": 1,
+				"lapses": 0,
+				"scheduledDays": 0,
+				"learningStep": 1
+			},
+			"updatedAt": 1767344700000
+		},
+		{
+			"key": "card:trinken:en-de",
+			"kind": "card",
+			"itemId": "trinken",
+			"direction": "en-de",
+			"suspended": true,
+			"schedule": {},
+			"updatedAt": 1767344700000
+		}
+	],
+	"reviewLog": [
+		{
+			"key": "card:essen:de-en",
+			"at": 1767344400000,
+			"grade": "good"
+		},
+		{
+			"key": "point:sein-present",
+			"at": 1767344700000,
+			"grade": "good"
+		}
+	]
+}
