@@ -1,6 +1,6 @@
 import 'fake-indexeddb/auto';
 import { randomUUID } from 'node:crypto';
-import { openDB } from 'idb';
+import { deleteDB, openDB } from 'idb';
 import { describe, expect, it, vi } from 'vitest';
 import { parseExport } from '#lib/progress/export.ts';
 import { openProgressStore } from '#lib/progress/idb-store.ts';
@@ -157,6 +157,19 @@ describe('a malformed stored allowance', () => {
 		const store = await openProgressStore({ name });
 
 		expect(await store.getAllowance()).toBeNull();
+		store.close();
+	});
+});
+
+describe('a connection that closes', () => {
+	it('reopens after the database is deleted', async () => {
+		const name = newName();
+		const store = await openProgressStore({ name });
+		await deleteDB(name);
+
+		await store.setLevel('B1');
+
+		expect(await store.getLevel()).toBe('B1');
 		store.close();
 	});
 });

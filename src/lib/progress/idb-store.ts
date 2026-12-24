@@ -61,47 +61,68 @@ function toLevel(value: unknown): Level | null {
 }
 
 export async function openProgressStore({ name }: { name: string }): Promise<ProgressStore> {
-	const db = await openDB(name, 1, {
-		upgrade(database, oldVersion) {
-			if (oldVersion < 1) {
-				database.createObjectStore('records', { keyPath: 'key' });
-				database.createObjectStore('reviewLog', { autoIncrement: true });
-				database.createObjectStore('settings');
+	let connection: Promise<Database> | undefined;
+
+	/**
+	 * The open connection, or a new one if the last one closed. Ask for it for each call and
+	 * never hold it. Not `async`: a call made just before `close()` must still run first.
+	 */
+	function connect(): Promise<Database> {
+		if (connection) return connection;
+		const forget = () => {
+			// A late event from an old connection must not drop a newer one.
+			if (connection === opening) connection = undefined;
+		};
+		const opening: Promise<Database> = openDB(name, 1, {
+			upgrade(database, oldVersion) {
+				if (oldVersion < 1) {
+					database.createObjectStore('records', { keyPath: 'key' });
+					database.createObjectStore('reviewLog', { autoIncrement: true });
+					database.createObjectStore('settings');
+				}
+			},
+			blocking(_current, _blocked, event) {
+				(event.target as IDBDatabase).close();
+				forget();
 			}
-		},
-		blocking() {
-			db.close();
-		}
-	});
+		});
+		connection = opening;
+		return opening;
+	}
+
+	// Opened now so that storage that cannot open at all is reported here.
+	await connect();
 
 	return {
 		async getRecord(key) {
+			const db = await connect();
 			const parsed = ProgressRecordSchema.safeParse(await db.get('records', key));
 			return parsed.success ? parsed.data : undefined;
 		},
 		async putRecord(record) {
-			await db.put('records', ProgressRecordSchema.parse(record));
+			const valid = ProgressRecordSchema.parse(record);
+			await (await connect()).put('records', valid);
 		},
 		async listRecords() {
-			return validRecords(await db.getAll('records'));
+			return validRecords(await (await connect()).getAll('records'));
 		},
 		async countSkippedRecords() {
-			const rows = await db.getAll('records');
+			const rows = await (await connect()).getAll('records');
 			return rows.length - validRecords(rows).length;
 		},
 		async saveReview({ record, entry }) {
 			const valid = ProgressRecordSchema.parse(record);
 			const validEntry = ReviewLogEntrySchema.parse(entry);
-			await writeAtomically(db, ['records', 'reviewLog'], (tx, track) => {
+			await writeAtomically(await connect(), ['records', 'reviewLog'], (tx, track) => {
 				track(tx.objectStore('records').put(valid));
 				track(tx.objectStore('reviewLog').add(validEntry));
 			});
 		},
 		async listReviewLog() {
-			return validEntries(await db.getAll('reviewLog'));
+			return validEntries(await (await connect()).getAll('reviewLog'));
 		},
 		async replaceAll(data) {
-			await writeAtomically(db, ['records', 'reviewLog', 'settings'], (tx, track) => {
+			await writeAtomically(await connect(), ['records', 'reviewLog', 'settings'], (tx, track) => {
 				track(tx.objectStore('records').clear());
 				track(tx.objectStore('reviewLog').clear());
 				for (const record of data.records) track(tx.objectStore('records').put(record));
@@ -114,26 +135,28 @@ export async function openProgressStore({ name }: { name: string }): Promise<Pro
 			});
 		},
 		async getLastExportAt() {
-			const at = await db.get('settings', 'lastExportAt');
+			const at = await (await connect()).get('settings', 'lastExportAt');
 			return typeof at === 'number' ? at : null;
 		},
 		async setLastExportAt(at) {
-			await db.put('settings', at, 'lastExportAt');
+			await (await connect()).put('settings', at, 'lastExportAt');
 		},
 		async getAllowance() {
-			return parseAllowance(await db.get('settings', 'allowance'));
+			return parseAllowance(await (await connect()).get('settings', 'allowance'));
 		},
 		async setAllowance(allowance) {
-			await db.put('settings', allowance, 'allowance');
+			await (await connect()).put('settings', allowance, 'allowance');
 		},
 		async hasProgress() {
+			const db = await connect();
 			const [records, log] = await Promise.all([db.count('records'), db.count('reviewLog')]);
 			return records + log > 0;
 		},
 		async getLevel() {
-			return toLevel(await db.get('settings', 'level'));
+			return toLevel(await (await connect()).get('settings', 'level'));
 		},
 		async exportData(exportedAt) {
+			const db = await connect();
 			const tx = db.transaction(['records', 'reviewLog', 'settings'], 'readonly');
 			const [records, reviewLog, level] = await Promise.all([
 				tx.objectStore('records').getAll(),
@@ -150,8 +173,14 @@ export async function openProgressStore({ name }: { name: string }): Promise<Pro
 		},
 		async setLevel(level) {
 			if (!isLevel(level)) throw new Error(`Unknown level: ${level}`);
-			await db.put('settings', level, 'level');
+			await (await connect()).put('settings', level, 'level');
 		},
-		close: () => db.close()
+		close() {
+			// A reopen that fails is already reported to the call that asked for it.
+			connection?.then(
+				(db) => db.close(),
+				() => {}
+			);
+		}
 	};
 }
