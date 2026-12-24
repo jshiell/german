@@ -314,6 +314,20 @@ test('a letter button replaces the selected text', async ({ page }) => {
 	await expect(input).toHaveValue('Käse');
 });
 
+test('a wrong typed answer is saved on Next', async ({ page }) => {
+	await reachEnglishCards(page);
+	await page.getByRole('checkbox', { name: 'Typed' }).check();
+	await page.getByLabel('Answer').fill('Käse');
+	await page.getByRole('button', { name: 'Check' }).click();
+
+	await expect(page.getByTestId('feedback')).toContainText('Expected das Brot');
+	expect(await reviewLogCount(page)).toBe(3);
+	await page.getByRole('button', { name: 'Next' }).click();
+
+	await expect(page.getByTestId('front')).toHaveText('milk');
+	expect(await reviewLogCount(page)).toBe(4);
+});
+
 test('a near-miss typed answer marks the differing characters on both sides', async ({ page }) => {
 	await reachEnglishCards(page);
 	await page.getByRole('checkbox', { name: 'Typed' }).check();

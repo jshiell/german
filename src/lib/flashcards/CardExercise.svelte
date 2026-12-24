@@ -27,7 +27,8 @@
 
 	let revealed = $state(false);
 	let typedAnswer = $state('');
-	let feedback = $state<{ result: MarkResult; answer: string } | null>(null);
+	/** A wrong answer stays unsaved until it is moved on from, so it can still be overridden. */
+	let feedback = $state<{ result: MarkResult; answer: string; saved: boolean } | null>(null);
 
 	const GRADES: { grade: GradeName; label: string }[] = [
 		{ grade: 'again', label: 'Again' },
@@ -44,7 +45,8 @@
 		feedback = null;
 	}
 
-	async function grade(chosen: GradeName) {
+	/** Saves a grade and moves on, if it was saved. */
+	async function finish(chosen: GradeName) {
 		if (await save(chosen)) next();
 	}
 
@@ -55,7 +57,8 @@
 	async function checkTyped() {
 		const given = typedAnswer;
 		const result = markTyped(card, given);
-		if (await save(autoGrade(result))) feedback = { result, answer: given };
+		if (result.outcome === 'wrong') feedback = { result, answer: given, saved: false };
+		else if (await save(autoGrade(result))) feedback = { result, answer: given, saved: true };
 	}
 </script>
 
@@ -88,7 +91,14 @@
 </div>
 {#if feedback}
 	{@render details(card)}
-	<button type="button" use:focusOnMount onclick={next}> Next </button>
+	{@const { result, saved } = feedback}
+	<button
+		type="button"
+		use:focusOnMount
+		onclick={() => (saved ? next() : finish(autoGrade(result)))}
+	>
+		Next
+	</button>
 {:else if typed && typedAvailable(card)}
 	<AnswerForm bind:value={typedAnswer} describedby="card-front" onsubmit={checkTyped} />
 {:else if revealed}
@@ -104,7 +114,7 @@
 				type="button"
 				aria-describedby="card-back"
 				use:focusOnMount={name === 'good'}
-				onclick={() => grade(name)}
+				onclick={() => finish(name)}
 			>
 				{label}
 			</button>
