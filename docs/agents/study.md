@@ -3,7 +3,7 @@
 ## Flashcards and scheduling
 
 - The stored schedule schema ignores unknown keys, so a `ts-fsrs` upgrade can add fields without a version bump. A schedule that cannot be read counts as new and the next grade overwrites it, so the learner is never locked out.
-- A wrong typed answer is saved on Next or “I was right”, not on Check, so it can still be overridden; leaving first saves nothing, and the review is timed at that press. Every other answer is saved as it is given.
+- A wrong typed answer is saved on Next or “I was right”, not on Check, so it can still be overridden; leaving first saves nothing, and the review is timed at that press. Every other graded answer is saved as it is given.
 - A new card needs two Goods or one Easy to leave a session, and a new point two Goods. Repeats show immediately, with no timer.
 - The review session (`src/routes/review/`) takes due cards and points from every level, and nothing new, so it has no allowance and no "more".
 - Known limit: the review session mixes all decks and shows no topic, so near-synonym English prompts can be confused when typing. A topic line was rejected, as it can hint at the answer.
