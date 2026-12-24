@@ -21,3 +21,20 @@ test('due cards are reviewed and then nothing is left', async ({ page }) => {
 	await page.reload();
 	await expect(page.getByText('Nothing to review')).toBeVisible();
 });
+
+test('a due point is reviewed among the cards, and repeats with its next sentence', async ({
+	page
+}) => {
+	await makeCardsDue(page, { sein: true });
+	await page.goto('/review');
+	await expect(page.getByTestId('progress')).toHaveText('5 items left');
+	await expect(page.getByTestId('sentence')).toHaveText('Ich ___ müde.');
+
+	await page.getByLabel('Answer').fill('bist');
+	await page.getByRole('button', { name: 'Check' }).click();
+	await expect(page.getByTestId('feedback')).toBeVisible();
+	await page.getByRole('button', { name: 'Next' }).click();
+	await gradeCards(page, 4);
+
+	await expect(page.getByTestId('sentence')).toHaveText('Du ___ mein Freund.');
+});

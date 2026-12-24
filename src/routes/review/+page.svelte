@@ -4,17 +4,21 @@
 	import content from 'virtual:content';
 	import SessionDone from '#lib/SessionDone.svelte';
 	import CardExercise from '#lib/flashcards/CardExercise.svelte';
+	import GapExercise from '#lib/grammar/GapExercise.svelte';
+	import { storedReps } from '#lib/grammar/points.ts';
 	import { plural } from '#lib/plural.ts';
 	import { buildReviewQueue, type ReviewItem } from '#lib/review/queue.ts';
 	import { reviewDueItem } from '#lib/review/review.ts';
 	import { currentItem, summary } from '#lib/study/session.ts';
 	import { createStudySession } from '#lib/study/study-session.svelte.ts';
 
-	const study = createStudySession<ReviewItem>({
+	const study = createStudySession<ReviewItem, { dueAt: number; reps: number }>({
 		queueFor: ({ records, now }) => buildReviewQueue({ content, records, now }),
 		review: reviewDueItem
 	});
 	let typed = $state(false);
+	// Review counts from the stored records; a save overrides one entry until the next reload.
+	let reps = $derived(storedReps(study.records));
 
 	const item = $derived(study.session ? currentItem(study.session) : undefined);
 	const itemsLeft = $derived(study.session?.queue.length ?? 0);
@@ -42,6 +46,14 @@
 			bind:typed
 			grade={study.grade}
 			suspend={study.suspend}
+			advance={study.advance}
+		/>
+	{:else}
+		<GapExercise
+			entry={item}
+			reps={reps[item.key] ?? 0}
+			grade={study.grade}
+			onreps={(key, count) => (reps = { ...reps, [key]: count })}
 			advance={study.advance}
 		/>
 	{/if}

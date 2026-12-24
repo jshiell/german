@@ -70,7 +70,7 @@ export async function clickTwice(target: Locator) {
  * Studies every card of the a2-house deck with the level at A1, then moves the clock on
  * until all four are due again. Installs `page.clock`, so call it before any `goto`.
  */
-export async function makeCardsDue(page: Page) {
+export async function makeCardsDue(page: Page, { sein = false } = {}) {
 	await page.clock.install({ time: new Date(SEED_TIME) });
 	await page.goto('/settings');
 	await page.getByRole('group', { name: 'Level' }).getByRole('radio', { name: 'A1' }).check();
@@ -80,7 +80,23 @@ export async function makeCardsDue(page: Page) {
 	await gradeCards(page, 4);
 	await expect(page.getByTestId('reviewed')).toHaveText('4 reviewed');
 
+	if (sein) await practiseSein(page);
+
 	await page.clock.fastForward(60 * DAY_MS);
+}
+
+/**
+ * Practises both sentences of `e2e-sein` correctly. It falls due again sooner than a card
+ * graded Easy. Call it after `makeCardsDue`, which installs the clock.
+ */
+export async function practiseSein(page: Page) {
+	await page.goto('/grammar/e2e-sein/practice');
+	await page.getByLabel('Answer').fill('bin');
+	await page.getByRole('button', { name: 'Check' }).click();
+	await page.getByRole('button', { name: 'Next' }).click();
+	await page.getByRole('button', { name: 'bist' }).click();
+	await page.getByRole('button', { name: 'Next' }).click();
+	await expect(page.getByTestId('reviewed')).toHaveText('2 reviewed');
 }
 
 /** Reveals and grades Easy the next `count` cards. */
