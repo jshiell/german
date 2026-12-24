@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { Word } from '#lib/content/schema.ts';
 import type { FlashCard } from '#lib/flashcards/cards.ts';
-import { autoGrade, markTyped, typedAvailable } from '#lib/flashcards/typed.ts';
+import { markTyped, typedAvailable } from '#lib/flashcards/typed.ts';
 
 const word = (overrides: Partial<Word>): Word => ({
 	id: 'x',
@@ -59,16 +59,6 @@ describe('markTyped', () => {
 		const result = markTyped(tuer, 'Tuer');
 		expect(result.outcome).toBe('accepted-with-note');
 		expect(result.rules).toEqual(['ue-for-ü']);
-	});
-});
-
-describe('autoGrade', () => {
-	it.each([
-		['correct', 'good'],
-		['accepted-with-note', 'good'],
-		['wrong', 'again']
-	] as const)('%s grades %s', (outcome, grade) => {
-		expect(autoGrade({ outcome, rules: [], expected: 'x' })).toBe(grade);
 	});
 });
 

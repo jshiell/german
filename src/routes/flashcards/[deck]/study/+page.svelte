@@ -7,7 +7,8 @@
 	import { buildQueue } from '#lib/flashcards/queue.ts';
 	import { reviewCard, setSuspended } from '#lib/flashcards/review.ts';
 	import { currentItem, summary } from '#lib/study/session.ts';
-	import { markTyped, autoGrade, typedAvailable } from '#lib/flashcards/typed.ts';
+	import { markTyped, typedAvailable } from '#lib/flashcards/typed.ts';
+	import { autoGrade } from '#lib/marking/grade.ts';
 	import { plural } from '#lib/plural.ts';
 	import Feedback from '#lib/marking/Feedback.svelte';
 	import type { MarkResult } from '#lib/marking/mark.ts';

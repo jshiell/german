@@ -1,4 +1,4 @@
-import { autoGrade } from '#lib/flashcards/typed.ts';
+import { autoGrade } from '#lib/marking/grade.ts';
 import { GAP_MARKER, type GrammarItem } from '#lib/content/schema.ts';
 import { mark, markChoice, type MarkResult } from '#lib/marking/mark.ts';
 
