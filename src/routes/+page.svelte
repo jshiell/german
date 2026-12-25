@@ -99,6 +99,7 @@
 						summary.progress.cards.total,
 						'card'
 					)} started,
+					{summary.progress.cards.learned} learned,
 					{summary.counts.cards} to study
 				</p>
 				<p data-testid="grammar-progress">
@@ -106,6 +107,7 @@
 						summary.progress.points.total,
 						'point'
 					)} started,
+					{summary.progress.points.learned} learned,
 					{summary.counts.points} to study
 				</p>
 			{/if}

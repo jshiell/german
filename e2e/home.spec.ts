@@ -3,6 +3,7 @@ import {
 	gradeCards,
 	importLimits,
 	importMisses,
+	importRecords,
 	makeCardsDue,
 	SEED_TIME,
 	useUpAllowance,
@@ -98,10 +99,10 @@ test.describe('progress and what to study', () => {
 
 		await expect(page.getByTestId('dashboard')).toBeVisible();
 		await expect(page.getByTestId('flashcards-progress')).toHaveText(
-			'Flashcards: 0 of 6 cards started, 6 to study'
+			'Flashcards: 0 of 6 cards started, 0 learned, 6 to study'
 		);
 		await expect(page.getByTestId('grammar-progress')).toHaveText(
-			'Grammar: 0 of 2 points started, 2 to study'
+			'Grammar: 0 of 2 points started, 0 learned, 2 to study'
 		);
 		await expect(page.getByRole('link', { name: 'Study 6 cards' })).toHaveAttribute(
 			'href',
@@ -119,7 +120,7 @@ test.describe('progress and what to study', () => {
 		await page.goto('/');
 
 		await expect(page.getByTestId('grammar-progress')).toHaveText(
-			'Grammar: 1 of 2 points started, 1 to study'
+			'Grammar: 1 of 2 points started, 0 learned, 1 to study'
 		);
 		await expect(page.getByRole('link', { name: 'Practise 1 point' })).toBeVisible();
 	});
@@ -129,14 +130,49 @@ test.describe('progress and what to study', () => {
 		await page.goto('/');
 
 		await expect(page.getByTestId('flashcards-progress')).toHaveText(
-			'Flashcards: 0 of 6 cards started, 0 to study'
+			'Flashcards: 0 of 6 cards started, 0 learned, 0 to study'
 		);
 		await expect(page.getByTestId('grammar-progress')).toHaveText(
-			'Grammar: 0 of 2 points started, 0 to study'
+			'Grammar: 0 of 2 points started, 0 learned, 0 to study'
 		);
 		await expect(page.getByText('Nothing to study')).toBeVisible();
 		await expect(page.getByText('Nothing to practise')).toBeVisible();
 	});
+});
+
+/** A reviewed `e2e-brot` card with this interval, next due at `dueAt`. */
+function scheduledBrot(scheduledDays: number, dueAt: string) {
+	return {
+		key: 'card:e2e-brot:de-en',
+		kind: 'card',
+		itemId: 'e2e-brot',
+		direction: 'de-en',
+		suspended: false,
+		schedule: {
+			cardId: 'e2e',
+			stability: 21,
+			difficulty: 5,
+			state: 2,
+			scheduleStatus: 'review',
+			dueAt,
+			lastReviewAt: SEED_TIME,
+			reps: 3,
+			lapses: 0,
+			scheduledDays,
+			learningStep: 0
+		},
+		updatedAt: 1
+	};
+}
+
+test('shows how many cards are learned', async ({ page }) => {
+	await page.clock.setFixedTime(new Date(SEED_TIME));
+	await importRecords(page, [scheduledBrot(21, '2026-06-22T12:00:00.000Z')], { level: 'A1' });
+	await page.goto('/');
+
+	await expect(page.getByTestId('flashcards-progress')).toHaveText(
+		'Flashcards: 1 of 6 cards started, 1 learned, 5 to study'
+	);
 });
 
 test('without a chosen level the home page shows the streak and asks for a level', async ({
@@ -177,7 +213,7 @@ test('offers no grammar practice once every point has graduated', async ({ page 
 
 	await expect(page.getByRole('link', { name: 'Study 6 cards' })).toBeVisible();
 	await expect(page.getByTestId('grammar-progress')).toHaveText(
-		'Grammar: 2 of 2 points started, 0 to study'
+		'Grammar: 2 of 2 points started, 0 learned, 0 to study'
 	);
 	await expect(page.getByText('Nothing to practise')).toBeVisible();
 	await expect(page.getByRole('link', { name: /Practise/ })).toHaveCount(0);
@@ -228,7 +264,7 @@ test.describe('after asking for more cards', () => {
 		await useUpAllowance(page, { kind: 'card', count: 10 });
 		await page.goto('/');
 		await expect(page.getByTestId('flashcards-progress')).toHaveText(
-			'Flashcards: 0 of 6 cards started, 0 to study'
+			'Flashcards: 0 of 6 cards started, 0 learned, 0 to study'
 		);
 		await page.goto('/flashcards/a1-food/study');
 		await page.getByRole('button', { name: 'Study more (up to 10)' }).click();
@@ -237,7 +273,7 @@ test.describe('after asking for more cards', () => {
 		await page.goto('/');
 
 		await expect(page.getByTestId('flashcards-progress')).toHaveText(
-			'Flashcards: 0 of 6 cards started, 6 to study'
+			'Flashcards: 0 of 6 cards started, 0 learned, 6 to study'
 		);
 	});
 });
@@ -279,7 +315,7 @@ test.describe('a saved card that cannot be read', () => {
 			page.getByText('1 saved item could not be read and was treated as new.')
 		).toBeVisible();
 		await expect(page.getByTestId('flashcards-progress')).toHaveText(
-			'Flashcards: 0 of 6 cards started, 6 to study'
+			'Flashcards: 0 of 6 cards started, 0 learned, 6 to study'
 		);
 	});
 

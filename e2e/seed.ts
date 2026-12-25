@@ -168,14 +168,31 @@ export async function importMisses(
 ) {
 	await page.clock.install({ time: new Date(SEED_TIME) });
 	const at = Date.parse(SEED_TIME);
-	const data = {
+	await importExport(page, {
 		schemaVersion: 2,
 		exportedAt: SEED_TIME,
 		settings: { level, newPerDay: { cards: 10, points: 5 } },
 		records: [],
 		reviewLog: keys.map((key) => ({ key, at, grade: 'again' }))
-	};
+	});
+}
 
+/** Imports an export holding these records and no reviews, from the settings page. */
+export async function importRecords(
+	page: Page,
+	records: object[],
+	{ level = null }: { level?: 'A1' | null } = {}
+) {
+	await importExport(page, {
+		schemaVersion: 3,
+		exportedAt: SEED_TIME,
+		settings: { level, newPerDay: { cards: 10, points: 5 } },
+		records,
+		reviewLog: []
+	});
+}
+
+async function importExport(page: Page, data: object) {
 	await page.goto('/settings');
 	await page.getByLabel('Import progress').setInputFiles({
 		name: 'progress.json',
