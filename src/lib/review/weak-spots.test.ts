@@ -1,0 +1,137 @@
+import { describe, expect, it } from 'vitest';
+import type { Content, Deck, GrammarPoint, Word } from '#lib/content/schema.ts';
+import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
+import { weakSpots } from '#lib/review/weak-spots.ts';
+
+const now = Date.parse('2026-06-15T12:00:00Z');
+const timeZone = 'UTC';
+
+const word = (id: string): Word => ({
+	id,
+	lemma: id,
+	pos: 'other',
+	gloss: id,
+	example: { de: 'x', en: 'x' },
+	reviewed: true
+});
+
+const deck = (level: Deck['level'], id: string): Deck => ({ level, topic: id, words: [word(id)] });
+
+const point = (id: string): GrammarPoint => ({
+	id,
+	level: 'A2',
+	title: id,
+	explanation: 'x',
+	reviewed: true,
+	items: [
+		{
+			id: `${id}-1`,
+			type: 'typed',
+			sentence: 'Ich ___ müde.',
+			translation: 'I am tired.',
+			accepted: ['bin'],
+			reviewed: true
+		}
+	]
+});
+
+const content: Content = {
+	decks: [deck('A1', 'brot'), deck('B2', 'zuerst')],
+	grammar: [point('sein')],
+	released: []
+};
+
+const miss = (key: string, at: string, grade: ReviewLogEntry['grade'] = 'again') => ({
+	key,
+	at: Date.parse(at),
+	grade
+});
+
+const spots = (log: ReviewLogEntry[], records: ProgressRecord[] = []) =>
+	weakSpots({ content, records, log, now, timeZone });
+const keys = (log: ReviewLogEntry[], records?: ProgressRecord[]) =>
+	spots(log, records).map(({ key }) => key);
+
+describe('weakSpots', () => {
+	it('lists what was graded Again twice, not once', () => {
+		const log = [
+			miss('card:brot:de-en', '2026-06-14T12:00:00Z'),
+			miss('card:brot:de-en', '2026-06-15T09:00:00Z'),
+			miss('point:sein', '2026-06-15T09:00:00Z')
+		];
+
+		expect(spots(log)).toEqual([
+			expect.objectContaining({ key: 'card:brot:de-en', kind: 'card', misses: 2 })
+		]);
+	});
+
+	it('counts today and the 29 days before it', () => {
+		const log = [
+			miss('card:brot:de-en', '2026-05-17T00:00:00Z'),
+			miss('card:brot:de-en', '2026-06-15T09:00:00Z'),
+			miss('point:sein', '2026-05-16T23:59:00Z'),
+			miss('point:sein', '2026-06-15T09:00:00Z')
+		];
+
+		expect(keys(log)).toEqual(['card:brot:de-en']);
+	});
+
+	it('ignores a miss dated after today', () => {
+		const log = [
+			miss('card:brot:de-en', '2026-06-15T09:00:00Z'),
+			miss('card:brot:de-en', '2026-06-16T00:00:00Z')
+		];
+
+		expect(keys(log)).toEqual([]);
+	});
+
+	it('does not count Good, Hard or Easy', () => {
+		const at = '2026-06-15T09:00:00Z';
+		const log = [
+			miss('card:brot:de-en', at),
+			miss('card:brot:de-en', at, 'hard'),
+			miss('card:brot:de-en', at, 'good'),
+			miss('card:brot:de-en', at, 'easy')
+		];
+
+		expect(keys(log)).toEqual([]);
+	});
+
+	it('leaves out suspended cards and keys that are not in the content', () => {
+		const suspended: ProgressRecord = {
+			key: 'card:brot:de-en',
+			kind: 'card',
+			itemId: 'brot',
+			direction: 'de-en',
+			suspended: true,
+			schedule: {},
+			updatedAt: now
+		};
+		const log = ['card:brot:de-en', 'card:gone:de-en', 'gender:brot'].flatMap((key) => [
+			miss(key, '2026-06-15T09:00:00Z'),
+			miss(key, '2026-06-15T10:00:00Z')
+		]);
+
+		expect(keys(log, [suspended])).toEqual([]);
+	});
+
+	it('orders by misses, then the latest miss, then content order', () => {
+		const log = [
+			// The most misses, though the oldest.
+			...[1, 2, 3].map(() => miss('point:sein', '2026-06-01T12:00:00Z')),
+			miss('card:brot:de-en', '2026-06-10T12:00:00Z'),
+			miss('card:brot:de-en', '2026-06-10T12:00:00Z'),
+			miss('card:zuerst:en-de', '2026-06-12T12:00:00Z'),
+			miss('card:zuerst:en-de', '2026-06-02T12:00:00Z'),
+			miss('card:zuerst:de-en', '2026-06-10T12:00:00Z'),
+			miss('card:zuerst:de-en', '2026-06-10T12:00:00Z')
+		];
+
+		expect(keys(log)).toEqual([
+			'point:sein',
+			'card:zuerst:en-de',
+			'card:brot:de-en',
+			'card:zuerst:de-en'
+		]);
+	});
+});

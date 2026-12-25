@@ -1,0 +1,47 @@
+import type { Content } from '#lib/content/schema.ts';
+import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
+import { reviewItems, type ReviewItem } from '#lib/review/queue.ts';
+import { dayKey, daysBetween, runtimeTimeZone } from '#lib/time/day.ts';
+
+/** Days whose misses count: today and the 29 before it. */
+const WINDOW_DAYS = 30;
+/** Misses within the window that make an item a weak spot. */
+const MIN_MISSES = 2;
+
+/**
+ * Every card and point graded Again often enough lately, suspended ones left out: most misses
+ * first, then the latest miss, then content order.
+ */
+export function weakSpots({
+	content,
+	records,
+	log,
+	now,
+	timeZone = runtimeTimeZone()
+}: {
+	content: Content;
+	records: ProgressRecord[];
+	log: ReviewLogEntry[];
+	now: number;
+	timeZone?: string;
+}): (ReviewItem & { misses: number })[] {
+	const today = dayKey(now, timeZone);
+	const missed = new Map<string, { misses: number; latest: number }>();
+	for (const { key, at, grade } of log) {
+		if (grade !== 'again') continue;
+		const age = daysBetween(dayKey(at, timeZone), today);
+		if (age < 0 || age >= WINDOW_DAYS) continue;
+		const { misses, latest } = missed.get(key) ?? { misses: 0, latest: at };
+		missed.set(key, { misses: misses + 1, latest: Math.max(latest, at) });
+	}
+
+	const suspended = new Set(records.filter((record) => record.suspended).map(({ key }) => key));
+	return reviewItems(content)
+		.flatMap((item) => {
+			const found = missed.get(item.key);
+			if (!found || found.misses < MIN_MISSES || suspended.has(item.key)) return [];
+			return [{ item, ...found }];
+		})
+		.sort((a, b) => b.misses - a.misses || b.latest - a.latest)
+		.map(({ item, misses }) => ({ ...item, misses }));
+}
