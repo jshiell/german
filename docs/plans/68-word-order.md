@@ -106,3 +106,5 @@ A rejection test asserts the issue's `path`, because an `order` item is already 
 None change what they expect. New strings are "Your sentence", "Words" and "Wrong. You built …". "Check", "Next" and "I was right" are reused on a new item type, and the specs that pin them and the existing feedback texts (`e2e/grammar.spec.ts`, `keyboard.spec.ts`, `a11y.spec.ts`) use `e2e-haben` and `e2e-sein`, which do not change. `seed.test.ts` gets a type narrowing (cycle 2) and new cases (cycles 13–17).
 
 ## Deviations
+
+- `f7cd5bc`: `src/lib/content/vite-plugin.test.ts` counts the grammar points of the e2e content tree, so the new `e2e-order` fixture raises its count from 2 to 3. "Tests touched" did not list it.
