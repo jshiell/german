@@ -1,7 +1,8 @@
 import { beforeAll, describe, expect, it } from 'vitest';
 import type { GrammarPoint } from '#lib/content/schema.ts';
-import { buildPointQueue, NEW_POINTS_PER_DAY } from '#lib/grammar/queue.ts';
+import { buildPointQueue } from '#lib/grammar/queue.ts';
 import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
+import { DEFAULT_LIMITS } from '#lib/scheduling/limits.ts';
 import { serialiseSchedule } from '#lib/scheduling/schedule.ts';
 import { createScheduler, grade } from '#lib/scheduling/scheduler.ts';
 
@@ -53,9 +54,21 @@ describe('buildPointQueue', () => {
 	const ids = (queue: { point: GrammarPoint }[]) => queue.map((entry) => entry.point.id);
 
 	it('allows five new points a day', () => {
-		expect(NEW_POINTS_PER_DAY).toBe(5);
+		expect(DEFAULT_LIMITS.points).toBe(5);
 		const queue = buildPointQueue({ points: points(7), records: [], log: [], now, timeZone });
 		expect(ids(queue)).toEqual(['p0', 'p1', 'p2', 'p3', 'p4']);
+	});
+
+	it('offers as many new points as the limit it is given', () => {
+		const queue = buildPointQueue({
+			points: points(7),
+			records: [],
+			log: [],
+			now,
+			newPerDay: 2,
+			timeZone
+		});
+		expect(ids(queue)).toEqual(['p0', 'p1']);
 	});
 
 	it('allows extra new points on top of the used allowance', () => {

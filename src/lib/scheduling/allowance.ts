@@ -1,7 +1,7 @@
 import { z } from 'zod';
 import { dayKey } from '#lib/time/day.ts';
 
-/** What one "more" request adds: a day's worth of new items. */
+/** What one "more" request adds, whatever the daily limit is. */
 export const CARDS_STEP = 10;
 export const POINTS_STEP = 5;
 

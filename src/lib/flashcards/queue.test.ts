@@ -49,6 +49,36 @@ describe('buildQueue', () => {
 
 	const keys = (queue: { key: string }[]) => queue.map((card) => card.key);
 
+	it('offers as many new cards as the limit it is given', () => {
+		const queue = buildQueue({
+			cards: deckCards(3),
+			records: [],
+			log: [],
+			now,
+			newPerDay: 2,
+			timeZone
+		});
+		expect(keys(queue)).toEqual(['card:w0:de-en', 'card:w1:de-en']);
+	});
+
+	it('offers nothing when a lowered limit and one step stay below what today has done', () => {
+		const log = Array.from({ length: 20 }, (_, i): ReviewLogEntry => ({
+			key: `card:o${i}:de-en`,
+			at: now - HOUR,
+			grade: 'good'
+		}));
+		const queue = buildQueue({
+			cards: deckCards(3),
+			records: [],
+			log,
+			now,
+			newPerDay: 5,
+			extra: 10,
+			timeZone
+		});
+		expect(queue).toEqual([]);
+	});
+
 	it('puts due cards first, earliest due first, then new cards in deck order', () => {
 		const cards = deckCards(3);
 		const records = [

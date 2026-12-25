@@ -1,9 +1,8 @@
 import type { FlashCard } from '#lib/flashcards/cards.ts';
 import { KEY_PREFIX, type ProgressRecord, type ReviewLogEntry } from '#lib/progress/schema.ts';
+import { DEFAULT_LIMITS } from '#lib/scheduling/limits.ts';
 import { newAllowance, queueWithin } from '#lib/scheduling/queue.ts';
 import { runtimeTimeZone } from '#lib/time/day.ts';
-
-export const NEW_CARDS_PER_DAY = 10;
 
 export interface QueueInput {
 	cards: FlashCard[];
@@ -11,18 +10,23 @@ export interface QueueInput {
 	log: ReviewLogEntry[];
 	now: number;
 	extra?: number;
+	newPerDay?: number;
 	timeZone?: string;
 }
 
 /** How many new cards today still allows (`card:` log keys only). */
-export function newCardAllowance(input: {
+export function newCardAllowance({
+	newPerDay = DEFAULT_LIMITS.cards,
+	...input
+}: {
 	records: ProgressRecord[];
 	log: ReviewLogEntry[];
 	now: number;
 	extra?: number;
+	newPerDay?: number;
 	timeZone: string;
 }): number {
-	return newAllowance({ ...input, keyPrefix: KEY_PREFIX.card, newPerDay: NEW_CARDS_PER_DAY });
+	return newAllowance({ ...input, keyPrefix: KEY_PREFIX.card, newPerDay });
 }
 
 /** Due cards by due time, then new cards in deck order up to the day's allowance. */
@@ -32,8 +36,9 @@ export function buildQueue({
 	log,
 	now,
 	extra,
+	newPerDay,
 	timeZone = runtimeTimeZone()
 }: QueueInput): FlashCard[] {
-	const allowance = newCardAllowance({ records, log, now, extra, timeZone });
+	const allowance = newCardAllowance({ records, log, now, extra, newPerDay, timeZone });
 	return queueWithin({ entries: cards, records, now, allowance });
 }
