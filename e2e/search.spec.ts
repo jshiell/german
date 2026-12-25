@@ -104,3 +104,31 @@ test('a result can be heard, word and example', async ({ page }) => {
 
 	expect((await spoken(page)).map(({ text }) => text)).toEqual(['das Brot', 'Ich esse Brot.']);
 });
+
+test('going back from a point restores the query and its results', async ({ page }) => {
+	await page.goto('/search');
+	await expect(box(page)).toBeFocused();
+	await box(page).pressSequentially('word order');
+	await expect(page).toHaveURL(/\/search\?q=word%20order$/);
+	await expect(box(page)).toBeFocused();
+	await page.getByRole('link', { name: 'word order' }).click();
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('word order');
+
+	await page.goBack();
+
+	await expect(page.getByRole('link', { name: 'word order' })).toBeVisible();
+	await expect(box(page)).toHaveValue('word order');
+	await expect(box(page)).not.toBeFocused();
+});
+
+test('a query in the address is searched, and clearing the box clears the address', async ({
+	page
+}) => {
+	await page.goto('/search?q=brot');
+	await expect(box(page)).toHaveValue('brot');
+	await expect(row(page, 'das Brot')).toBeVisible();
+
+	await box(page).fill('');
+
+	await expect(page).toHaveURL(/\/search$/);
+});

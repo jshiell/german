@@ -6,7 +6,9 @@
 </script>
 
 <script lang="ts">
+	import { goto } from '$app/navigation';
 	import { resolve } from '$app/paths';
+	import { page } from '$app/state';
 	import { cardDetails, german, joinedForms, spokenWord } from '#lib/flashcards/cards.ts';
 	import { focusOnMount } from '#lib/focus.ts';
 	import { definitionLines } from '#lib/glossary/dictionary.ts';
@@ -16,8 +18,16 @@
 	import SpeakButton from '#lib/speech/SpeakButton.svelte';
 
 	const speech = germanSpeech();
-	let query = $state('');
+	// Kept in the address, so coming back from a result finds the results again.
+	let query = $state(page.url.searchParams.get('q') ?? '');
 	const results = $derived(search(query));
+
+	// At once, not debounced: a late call could pull the learner back after they followed a link.
+	function setQuery(value: string) {
+		query = value;
+		const url = resolve(value === '' ? '/search' : `/search?q=${encodeURIComponent(value)}`);
+		void goto(url, { replace: true, reset: false });
+	}
 </script>
 
 <svelte:head>
@@ -33,12 +43,12 @@
 		Search
 		<input
 			type="search"
-			bind:value={query}
+			bind:value={() => query, setQuery}
 			autocomplete="off"
 			autocapitalize="off"
 			autocorrect="off"
 			spellcheck="false"
-			use:focusOnMount
+			use:focusOnMount={query === ''}
 		/>
 	</label>
 </form>
