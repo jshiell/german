@@ -15,6 +15,14 @@
 			"reviewed": true
 		},
 		{
+			"id": "dass-clauses-order-krank",
+			"type": "order",
+			"translation": "I think that he is ill.",
+			"tiles": ["krank", "er", "ich", "ist", "dass", "glaube"],
+			"accepted": ["Ich glaube, dass er krank ist.", "Dass er krank ist, glaube ich."],
+			"reviewed": true
+		},
+		{
 			"id": "dass-clauses-sagt",
 			"type": "choice",
 			"sentence": "Er sagt, ___ er müde ist. (that)",
@@ -24,11 +32,30 @@
 			"reviewed": true
 		},
 		{
+			"id": "dass-clauses-order-zeit",
+			"type": "order",
+			"translation": "She says that she has no time.",
+			"tiles": ["Zeit", "sie", "dass", "hat", "sagt", "keine", "sie"],
+			"accepted": ["Sie sagt, dass sie keine Zeit hat.", "Dass sie keine Zeit hat, sagt sie."],
+			"reviewed": true
+		},
+		{
 			"id": "dass-clauses-glauben",
 			"type": "typed",
 			"sentence": "Ich glaube, dass er heute ___. (kommen)",
 			"translation": "I think he is coming today.",
 			"accepted": ["kommt"],
+			"reviewed": true
+		},
+		{
+			"id": "dass-clauses-order-zug",
+			"type": "order",
+			"translation": "I know that the train is arriving later.",
+			"tiles": ["später", "dass", "der Zug", "weiß", "ankommt", "ich"],
+			"accepted": [
+				"Ich weiß, dass der Zug später ankommt.",
+				"Dass der Zug später ankommt, weiß ich."
+			],
 			"reviewed": true
 		},
 		{
