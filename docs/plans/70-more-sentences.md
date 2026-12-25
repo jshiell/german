@@ -56,3 +56,6 @@ Settled by me (override at approval):
 None: no interface string changes. Existing tests that change: `src/lib/content/validate.test.ts:128` (cycle 1) and `src/lib/content/seed.test.ts:61` (the determiner counts, cycles 3–16).
 
 ## Deviations
+
+- The language check ran once per level, covering all of a level's batches before they were committed, not once per batch (commits 34c0473 to 0d1f6cb). The replacement sentences it proposed were not put through a second check.
+- A2 gaps for "am" and "im" were first committed with a noun note (391cd56, c97aa8d), against the writing rule. f9571d8 removes the notes and adds the ids to `EXEMPT_FROM_NOUN`, a commit of its own.

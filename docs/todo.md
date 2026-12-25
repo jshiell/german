@@ -20,7 +20,6 @@ From a read of the app code, the roadmap and the content structure on 2026-12-23
 
 ### Learning
 
-7. **More sentences per grammar point.** Most have 5 or 6, shown in a fixed order, so learners may memorise answers instead of the rule. Content only.
 8. **Pronunciation and dictation.** Browser speech could read words and examples aloud with no audio files. Unverified: voice quality and offline support, which are likely to vary by device. Reverses the roadmap's "no audio" decision for v1.
 
 ### Useful additions

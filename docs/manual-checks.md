@@ -57,3 +57,27 @@ Checks only a person can do. Never mark one verified without evidence.
 - **Check:** the three boxes and the letter buttons work with an on-screen keyboard.
 - **Steps:** after reviewing some forms, on a phone open a verb forms card and type all three, using a letter button in at least two boxes.
 - **Expected:** each letter goes into the box in use, the keyboard stays open, and the Enter key moves to the next box.
+
+### A1 grammar sentences (plan 70)
+
+- **Check:** the German of 45 new A1 items is right. They were drafted by Claude, checked only by another model, and are all `reviewed: false`, so no build shows them.
+- **Steps:** search `content/a1/grammar/` and `content/a1/glossary.json` for `"reviewed": false`. Read each sentence, translation, answer and distractor. Correct or replace a bad draft, but do not delete it, or the eight-item test fails. Set `reviewed` to `true` for a whole point together with the glossary entries its sentences use.
+- **Expected:** one defensible answer per item, natural German, and every word of a reviewed sentence still opens a definition in a build.
+
+### A2 grammar sentences (plan 70)
+
+- **Check:** the German of 46 new A2 items is right. They were drafted by Claude, checked only by another model, and are all `reviewed: false`, so no build shows them.
+- **Steps:** search `content/a2/grammar/` and `content/a2/glossary.json` for `"reviewed": false`. Read each sentence, translation, answer and distractor. Correct or replace a bad draft, but do not delete it, or the eight-item test fails. Set `reviewed` to `true` for a whole point together with the glossary entries its sentences use.
+- **Expected:** one defensible answer per item, natural German, and every word of a reviewed sentence still opens a definition in a build.
+
+### B1 grammar sentences (plan 70)
+
+- **Check:** the German of 67 new B1 items is right. They were drafted by Claude, checked only by another model, and are all `reviewed: false`, so no build shows them.
+- **Steps:** search `content/b1/grammar/` and `content/b1/glossary.json` for `"reviewed": false`. Read each sentence, translation, answer and distractor. Correct or replace a bad draft, but do not delete it, or the eight-item test fails. Set `reviewed` to `true` for a whole point together with the glossary entries its sentences use.
+- **Expected:** one defensible answer per item, natural German, and every word of a reviewed sentence still opens a definition in a build.
+
+### B2 grammar sentences (plan 70)
+
+- **Check:** the German of 66 new B2 items is right. They were drafted by Claude, checked only by another model, and are all `reviewed: false`, so no build shows them.
+- **Steps:** search `content/b2/grammar/` and `content/b2/glossary.json` for `"reviewed": false`. Read each sentence, translation, answer and distractor. Correct or replace a bad draft, but do not delete it, or the eight-item test fails. Set `reviewed` to `true` for a whole point together with the glossary entries its sentences use.
+- **Expected:** one defensible answer per item, natural German, and every word of a reviewed sentence still opens a definition in a build.
