@@ -145,4 +145,5 @@
 
 <p class="actions"><a href={resolve('/flashcards')}>Flashcards</a></p>
 <p class="actions"><a href={resolve('/grammar')}>Grammar</a></p>
+<p class="actions"><a href={resolve('/search')}>Search</a></p>
 <p class="actions"><a href={resolve('/settings')}>Settings</a></p>

@@ -33,6 +33,14 @@ test('home page links to the grammar browser', async ({ page }) => {
 	await expect(page.getByRole('heading', { level: 1, name: 'Grammar' })).toBeVisible();
 });
 
+test('home page links to the search', async ({ page }) => {
+	await page.goto('/');
+
+	await page.getByRole('link', { name: 'Search' }).click();
+
+	await expect(page.getByRole('heading', { level: 1, name: 'Search' })).toBeVisible();
+});
+
 test('the home page has no link back to itself', async ({ page }) => {
 	await page.goto('/');
 	await expect(page.getByTestId('dashboard')).toBeVisible();

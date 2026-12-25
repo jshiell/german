@@ -203,6 +203,7 @@ test.describe('home links at 375px', () => {
 		for (const name of [
 			/^Flashcards$/,
 			/^Grammar$/,
+			/^Search$/,
 			/^Settings$/,
 			/^Study \d+ cards?$/,
 			/^Practise \d+ points?$/
