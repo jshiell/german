@@ -81,6 +81,18 @@ for (const colorScheme of ['light', 'dark'] as const) {
 				await expectNoViolations(page);
 			});
 
+			test('a half-built word-order sentence and its wrong answer', async ({ page }) => {
+				await page.goto('/grammar/e2e-order/practice');
+				const words = page.getByRole('group', { name: 'Words' });
+				for (const name of ['heute', 'ich']) await words.getByRole('button', { name }).click();
+				await expectNoViolations(page);
+
+				for (const name of ['lese', 'ein Buch']) await words.getByRole('button', { name }).click();
+				await page.getByRole('button', { name: 'Check' }).click();
+				await expect(page.getByRole('button', { name: 'I was right' })).toBeVisible();
+				await expectNoViolations(page);
+			});
+
 			test('a wrong grammar gap with a gender note', async ({ page }) => {
 				await page.goto('/grammar/e2e-haben/practice');
 				await page.getByLabel('Answer').fill('hast');

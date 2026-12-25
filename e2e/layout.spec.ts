@@ -503,6 +503,30 @@ test.describe('every control at 320px', () => {
 	}
 });
 
+test.describe('a word-order exercise at 320px', () => {
+	test.use({ viewport: { width: 320, height: 800 } });
+
+	test('has large tap targets and a large prompt, and stays inside the viewport', async ({
+		page
+	}) => {
+		await page.goto('/grammar/e2e-order/practice');
+		const words = page.getByRole('group', { name: 'Words' }).getByRole('button');
+		await expect(words).toHaveCount(4);
+		for (let i = 0; i < 4; i++) await expectTapTarget(words.nth(i));
+		expect(
+			await page
+				.getByTestId('order-prompt')
+				.evaluate((element) => parseFloat(getComputedStyle(element).fontSize))
+		).toBeGreaterThanOrEqual(24);
+
+		for (let i = 0; i < 4; i++) await words.first().click();
+		const built = page.getByRole('group', { name: 'Your sentence' }).getByRole('button');
+		await expect(built).toHaveCount(4);
+		for (let i = 0; i < 4; i++) await expectTapTarget(built.nth(i));
+		await expectInsideViewport(page, page.locator('main button'));
+	});
+});
+
 test.describe('the finished screen at 320px', () => {
 	test.use({ viewport: { width: 320, height: 800 } });
 

@@ -50,6 +50,11 @@ export const pages: [path: string, title: string, loaded: (page: Page) => Locato
 		(page) => page.getByTestId('sentence')
 	],
 	[
+		'/grammar/e2e-order/practice',
+		'Practise word order – German Review',
+		(page) => page.getByTestId('order-prompt')
+	],
+	[
 		'/grammar/practice',
 		'Grammar practice – German Review',
 		(page) => page.getByText('Choose your level')
