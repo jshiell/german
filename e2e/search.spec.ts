@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
+import { spoken, stubSpeech } from './speech.ts';
 
 const box = (page: Page) => page.getByRole('searchbox', { name: 'Search' });
 
@@ -84,4 +85,22 @@ test('a form from the glossary shows its definition', async ({ page }) => {
 	await box(page).fill('bin');
 
 	await expect(page.getByTestId('glossary-match')).toHaveText('bin (sein, ich form): am');
+});
+
+test('a result can be heard, word and example', async ({ page }) => {
+	await stubSpeech(page);
+	await page.goto('/search');
+	await expect(box(page)).toBeFocused();
+	await box(page).fill('brot');
+	const brot = row(page, 'das Brot');
+	await brot.locator('summary').click();
+
+	const word = brot.getByRole('button', { name: 'Hear word' });
+	const example = brot.getByRole('button', { name: 'Hear example' });
+	await expect(word).toHaveAccessibleDescription('das Brot');
+	await expect(example).toHaveAccessibleDescription('das Brot');
+	await word.click();
+	await example.click();
+
+	expect((await spoken(page)).map(({ text }) => text)).toEqual(['das Brot', 'Ich esse Brot.']);
 });

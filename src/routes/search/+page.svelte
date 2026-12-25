@@ -7,12 +7,15 @@
 
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import { cardDetails, german, joinedForms } from '#lib/flashcards/cards.ts';
+	import { cardDetails, german, joinedForms, spokenWord } from '#lib/flashcards/cards.ts';
 	import { focusOnMount } from '#lib/focus.ts';
 	import { definitionLines } from '#lib/glossary/dictionary.ts';
 	import GermanText from '#lib/glossary/GermanText.svelte';
 	import { statusText } from '#lib/search/search.ts';
+	import { germanSpeech } from '#lib/speech/german-voice.svelte.ts';
+	import SpeakButton from '#lib/speech/SpeakButton.svelte';
 
+	const speech = germanSpeech();
 	let query = $state('');
 	const results = $derived(search(query));
 </script>
@@ -47,10 +50,11 @@
 	<ul role="list">
 		{#each results.words.items as { word, level, topic } (word.id)}
 			{@const { example, pluralForm } = cardDetails(word)}
+			{@const headword = `headword-${word.id}`}
 			<li>
 				<details>
 					<summary>
-						<span lang="de">{german(word)}</span> – {word.gloss}
+						<span id={headword} lang="de">{german(word)}</span> – {word.gloss}
 						<span class="muted">{level}</span>
 					</summary>
 					{#if pluralForm}
@@ -62,6 +66,8 @@
 					<p data-testid="topic">Topic: {topic}</p>
 					<GermanText text={example.de} lang="de" data-testid="example-de" />
 					<p class="muted" data-testid="example-en">{example.en}</p>
+					<SpeakButton {speech} text={spokenWord(word)} label="Hear word" describedby={headword} />
+					<SpeakButton {speech} text={example.de} label="Hear example" describedby={headword} />
 				</details>
 			</li>
 		{/each}
