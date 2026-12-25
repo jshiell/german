@@ -7,7 +7,9 @@
 
 <script lang="ts">
 	import { resolve } from '$app/paths';
+	import { cardDetails, german, joinedForms } from '#lib/flashcards/cards.ts';
 	import { focusOnMount } from '#lib/focus.ts';
+	import GermanText from '#lib/glossary/GermanText.svelte';
 	import { statusText } from '#lib/search/search.ts';
 
 	let query = $state('');
@@ -42,8 +44,25 @@
 {#if results.words.total > 0}
 	<h2>Words</h2>
 	<ul role="list">
-		{#each results.words.items as { word } (word.id)}
-			<li lang="de">{word.article} {word.lemma}</li>
+		{#each results.words.items as { word, level, topic } (word.id)}
+			{@const { example, pluralForm } = cardDetails(word)}
+			<li>
+				<details>
+					<summary>
+						<span lang="de">{german(word)}</span> – {word.gloss}
+						<span class="muted">{level}</span>
+					</summary>
+					{#if pluralForm}
+						<GermanText label="Plural: " text={pluralForm} lang="de" data-testid="plural" />
+					{/if}
+					{#if word.forms}
+						<p lang="de" data-testid="forms">{joinedForms(word.forms)}</p>
+					{/if}
+					<p data-testid="topic">Topic: {topic}</p>
+					<GermanText text={example.de} lang="de" data-testid="example-de" />
+					<p class="muted" data-testid="example-en">{example.en}</p>
+				</details>
+			</li>
 		{/each}
 	</ul>
 {/if}

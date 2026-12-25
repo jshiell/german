@@ -1,4 +1,4 @@
-import type { Deck, Word } from '#lib/content/schema.ts';
+import type { Deck, VerbForms, Word } from '#lib/content/schema.ts';
 import { recordKey, type Direction } from '#lib/progress/schema.ts';
 
 export interface FlashCard {
@@ -11,8 +11,14 @@ export interface FlashCard {
 
 const MEANING_DIRECTIONS = ['de-en', 'en-de'] as const;
 
-function german(word: Word): string {
+/** The word with its article, if it has one. */
+export function german(word: Word): string {
 	return word.article ? `${word.article} ${word.lemma}` : word.lemma;
+}
+
+/** The first spelling of each form: present, past and perfect. */
+export function joinedForms({ present, past, perfect }: VerbForms): string {
+	return [present, past, perfect].map(([first]) => first).join(' · ');
 }
 
 /** The word as read aloud: the gap in a two-part word is a pause. */
@@ -38,9 +44,7 @@ function meaningCard(word: Word, direction: (typeof MEANING_DIRECTIONS)[number])
 
 function formsCards(word: Word): FlashCard[] {
 	if (!word.forms) return [];
-	const { present, past, perfect } = word.forms;
-	const back = [present, past, perfect].map(([first]) => first).join(' · ');
-	return [card(word, 'forms', word.lemma, back)];
+	return [card(word, 'forms', word.lemma, joinedForms(word.forms))];
 }
 
 export interface CardDetails {

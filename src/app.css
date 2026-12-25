@@ -98,6 +98,12 @@ a {
 	margin-bottom: var(--space-2);
 }
 
+/* Not flex, which would drop the disclosure triangle. */
+summary {
+	min-height: 2.75rem;
+	cursor: pointer;
+}
+
 .prompt {
 	margin: var(--space-3) 0;
 	padding: var(--space-4) var(--space-3);

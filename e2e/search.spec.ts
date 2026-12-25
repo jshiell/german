@@ -32,3 +32,36 @@ test('pressing Enter stays on the results', async ({ page }) => {
 	await expect(page.getByRole('status')).toHaveText('1 word');
 	await expect(box(page)).toHaveValue('bread');
 });
+
+const row = (page: Page, headword: string) =>
+	page.getByRole('listitem').filter({ has: page.getByText(headword, { exact: true }) });
+
+test('a word opens to its plural, topic and example', async ({ page }) => {
+	await page.goto('/search');
+	await expect(box(page)).toBeFocused();
+	await box(page).fill('brot');
+	const brot = row(page, 'das Brot');
+	const summary = brot.locator('summary');
+	await expect(summary).toContainText('bread');
+	await expect(summary).toContainText('A1');
+	await expect(brot.getByTestId('plural')).toBeHidden();
+	expect((await summary.boundingBox())?.height).toBeGreaterThanOrEqual(44);
+
+	await summary.click();
+
+	await expect(brot.getByTestId('plural')).toHaveText('Plural: die Brote');
+	await expect(brot.getByTestId('topic')).toHaveText('Topic: food');
+	await expect(brot.getByTestId('example-de')).toHaveText('Ich esse Brot.');
+	await expect(brot.getByTestId('example-en')).toHaveText('I eat bread.');
+});
+
+test('a verb opens to its forms', async ({ page }) => {
+	await page.goto('/search');
+	await expect(box(page)).toBeFocused();
+	await box(page).fill('gehen');
+	const gehen = row(page, 'gehen');
+
+	await gehen.locator('summary').click();
+
+	await expect(gehen.getByTestId('forms')).toHaveText('geht · ging · ist gegangen');
+});
