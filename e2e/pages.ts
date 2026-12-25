@@ -59,6 +59,11 @@ export const pages: [path: string, title: string, loaded: (page: Page) => Locato
 		'Grammar practice – German Review',
 		(page) => page.getByText('Choose your level')
 	],
+	[
+		'/search',
+		'Search – German Review',
+		(page) => page.getByRole('heading', { level: 1, name: 'Search' })
+	],
 	['/review', 'Review – German Review', (page) => page.getByText('Nothing to review')],
 	['/weak-spots', 'Weak spots – German Review', (page) => page.getByText('No weak spots')],
 	[

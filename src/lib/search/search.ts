@@ -1,6 +1,7 @@
 import { ARTICLE_PREFIX } from '#lib/content/bare-form.ts';
 import type { Content, GrammarPoint, Word } from '#lib/content/schema.ts';
 import { LEVELS, type Level } from '#lib/levels.ts';
+import { plural } from '#lib/plural.ts';
 
 export interface WordHit {
 	word: Word;
@@ -39,7 +40,7 @@ export function statusText({ short, words, points }: SearchResults): string {
 	const capped = (count: (typeof counts)[number]) => count.total > count.items.length;
 	const anyCapped = counts.some(capped);
 	const sentences = counts.map((count) => {
-		const named = `${count.total} ${count.noun}${count.total === 1 ? '' : 's'}`;
+		const named = plural(count.total, count.noun);
 		if (capped(count)) return `Showing ${count.items.length} of ${named}. Type more to narrow.`;
 		return anyCapped ? `${named}.` : named;
 	});
