@@ -1,6 +1,6 @@
 import { ARTICLE_PREFIX } from '#lib/content/bare-form.ts';
 import type { Content, GrammarPoint, Word } from '#lib/content/schema.ts';
-import type { Level } from '#lib/levels.ts';
+import { LEVELS, type Level } from '#lib/levels.ts';
 
 export interface WordHit {
 	word: Word;
@@ -22,14 +22,16 @@ function matches<T>(items: T[]): Matches<T> {
 	return { items, total: items.length };
 }
 
+const lower = (text: string) => text.normalize('NFC').toLowerCase();
+
 /**
  * The two ways a text may be typed without a German keyboard: umlauts and accents dropped
  * ("mude"), or umlauts spelled out ("muede"). Both write ß as "ss".
  */
 function folds(text: string): [string, string] {
-	const lower = text.normalize('NFC').toLowerCase().replaceAll('ß', 'ss');
-	const stripped = lower.normalize('NFD').replace(/\p{M}/gu, '');
-	const spelled = lower.replaceAll('ä', 'ae').replaceAll('ö', 'oe').replaceAll('ü', 'ue');
+	const plain = lower(text).replaceAll('ß', 'ss');
+	const stripped = plain.normalize('NFD').replace(/\p{M}/gu, '');
+	const spelled = plain.replaceAll('ä', 'ae').replaceAll('ö', 'oe').replaceAll('ü', 'ue');
 	return [stripped, spelled];
 }
 
@@ -63,19 +65,57 @@ function bareQuery(query: string): string {
 	return text.replace(/^(der|die|das|to|the) (?=.)/i, '');
 }
 
+const LETTER = /[\p{L}\p{N}]/u;
+
+/** Whether some word of the text starts with the query. */
+function startsAWord(text: string, query: string): boolean {
+	for (let at = text.indexOf(query); at !== -1; at = text.indexOf(query, at + 1)) {
+		if (!LETTER.test(text[at - 1] ?? '')) return true;
+	}
+	return false;
+}
+
+/** How well a term matches, lower being better: all of it, the start of a word, any part. */
+function rank(term: string, query: string): number {
+	if (term === query) return 0;
+	if (startsAWord(term, query)) return 1;
+	return term.includes(query) ? 2 : Infinity;
+}
+
+interface Text {
+	typed: string;
+	folded: string[];
+}
+
+const text = (value: string): Text => ({ typed: lower(value), folded: folds(value) });
+
+/** The rank of a term, with a match on the accents as typed ahead of a folded one of that rank. */
+function score(term: Text, query: Text): number {
+	const folded = Math.min(
+		...term.folded.flatMap((value) => query.folded.map((part) => rank(value, part)))
+	);
+	return Math.min(rank(term.typed, query.typed) * 2, folded * 2 + 1);
+}
+
+const byLevel = (a: { level: Level }, b: { level: Level }) =>
+	LEVELS.indexOf(a.level) - LEVELS.indexOf(b.level);
+
 /** Looks words up across every level of the content given. */
 export function createSearch(content: Content): (query: string) => SearchResults {
 	const words = content.decks.flatMap(({ level, topic, words }) =>
-		words.map((word) => ({ hit: { word, level, topic }, terms: terms(word).map(folds) }))
+		words.map((word) => ({ hit: { word, level, topic }, terms: terms(word).map(text) }))
 	);
 
 	return (query) => {
-		const wanted = folds(bareQuery(query));
+		const wanted = text(bareQuery(query));
 		const found = words
-			.filter(({ terms }) =>
-				terms.some((term) => term.some((folded) => wanted.some((part) => folded.includes(part))))
-			)
-			.map(({ hit }) => hit);
+			.map(({ hit, terms }) => ({
+				hit,
+				score: Math.min(...terms.map((term) => score(term, wanted)))
+			}))
+			.filter((match) => match.score < Infinity)
+			.sort((a, b) => a.score - b.score || byLevel(a.hit, b.hit))
+			.map((match) => match.hit);
 		return { words: matches(found), points: matches<GrammarPoint>([]) };
 	};
 }

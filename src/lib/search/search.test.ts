@@ -109,3 +109,61 @@ describe('the other spellings of a word', () => {
 		expect(lemmas('than / when', than)).toEqual([]);
 	});
 });
+
+describe('the order of words', () => {
+	it('puts a whole term before a word prefix before any other part', () => {
+		const words = [word('Landhaus'), word('Haustür'), word('Haus'), word('im Haus bleiben')];
+
+		expect(lemmas('haus', ...words)).toEqual(['Haus', 'Haustür', 'im Haus bleiben', 'Landhaus']);
+	});
+
+	it('puts a match with the accents as typed first', () => {
+		const search = createSearch(
+			content({ decks: [deck([word('schön')], 'A1'), deck([word('schon')], 'B1')] })
+		);
+
+		expect(search('schon').words.items.map((hit) => hit.word.lemma)).toEqual(['schon', 'schön']);
+	});
+
+	it('ranks a whole form above a part of one, whatever the level', () => {
+		const perfect = (lemma: string, form: string) =>
+			word(lemma, {
+				pos: 'verb',
+				forms: { present: ['x'], past: ['x'], perfect: [form], reviewed: true }
+			});
+		const search = createSearch(
+			content({
+				decks: [
+					deck([perfect('ausgehen', 'ist ausgegangen')], 'A1'),
+					deck([perfect('gehen', 'ist gegangen')], 'B2')
+				]
+			})
+		);
+
+		expect(search('gegangen').words.items.map((hit) => hit.word.lemma)).toEqual([
+			'gehen',
+			'ausgehen'
+		]);
+		expect(search('gang').words.items.map((hit) => hit.word.lemma)).toEqual(['ausgehen', 'gehen']);
+	});
+
+	it('orders equal matches by level, then as the decks give them', () => {
+		const search = createSearch(
+			content({
+				decks: [
+					deck([word('Haus eins')], 'B1'),
+					deck([word('Haus zwei')], 'A1'),
+					deck([word('Haus drei')], 'B1'),
+					deck([word('Haus vier')], 'A2')
+				]
+			})
+		);
+
+		expect(search('haus').words.items.map((hit) => hit.word.lemma)).toEqual([
+			'Haus zwei',
+			'Haus vier',
+			'Haus eins',
+			'Haus drei'
+		]);
+	});
+});
