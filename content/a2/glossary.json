@@ -1853,6 +1853,12 @@
 			"base": "+ acc. or dat.; also part of verbs such as vorschlagen and vorhaben",
 			"meaning": "in front of; before; ago; of, from; with (anger, joy); above (all)",
 			"reviewed": true
+		},
+		{
+			"form": "wart",
+			"base": "sein, past, ihr form",
+			"meaning": "were; have been",
+			"reviewed": false
 		}
 	]
 }

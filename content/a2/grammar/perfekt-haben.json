@@ -63,6 +63,14 @@
 			"accepted": ["verkauft"],
 			"distractors": ["geverkauft", "verkaufen", "gekauft"],
 			"reviewed": true
+		},
+		{
+			"id": "perfekt-haben-kaufen",
+			"type": "typed",
+			"sentence": "Wir haben gestern ein Sofa ___. (kaufen)",
+			"translation": "We bought a sofa yesterday.",
+			"accepted": ["gekauft"],
+			"reviewed": false
 		}
 	]
 }

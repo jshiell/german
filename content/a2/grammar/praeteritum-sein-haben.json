@@ -46,6 +46,31 @@
 			"translation": "You were ill yesterday.",
 			"accepted": ["warst"],
 			"reviewed": true
+		},
+		{
+			"id": "praeteritum-sein-haben-wart",
+			"type": "typed",
+			"sentence": "Wo ___ ihr gestern Abend? (sein)",
+			"translation": "Where were you (all) yesterday evening?",
+			"accepted": ["wart"],
+			"reviewed": false
+		},
+		{
+			"id": "praeteritum-sein-haben-wetter",
+			"type": "choice",
+			"sentence": "Das Wetter ___ sehr schön. (sein, past)",
+			"translation": "The weather was very nice.",
+			"accepted": ["war"],
+			"distractors": ["ist", "waren", "warst"],
+			"reviewed": false
+		},
+		{
+			"id": "praeteritum-sein-haben-hatten",
+			"type": "typed",
+			"sentence": "Wir ___ im Urlaub viel Spaß. (haben, past)",
+			"translation": "We had a lot of fun on holiday.",
+			"accepted": ["hatten"],
+			"reviewed": false
 		}
 	]
 }

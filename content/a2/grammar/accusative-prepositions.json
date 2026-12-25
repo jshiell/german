@@ -49,6 +49,32 @@
 			"accepted": ["um"],
 			"distractors": ["mit", "bei", "aus"],
 			"reviewed": true
+		},
+		{
+			"id": "accusative-prepositions-oma",
+			"type": "choice",
+			"sentence": "Die Blumen sind für ___ Oma. (mein)",
+			"translation": "The flowers are for my grandma.",
+			"accepted": ["meine"],
+			"distractors": ["mein", "meiner", "meinen"],
+			"noun": { "word": "Oma", "gender": "feminine" },
+			"reviewed": false
+		},
+		{
+			"id": "accusative-prepositions-ihn",
+			"type": "typed",
+			"sentence": "Ist der Brief für ___? (er)",
+			"translation": "Is the letter for him?",
+			"accepted": ["ihn"],
+			"reviewed": false
+		},
+		{
+			"id": "accusative-prepositions-gegen",
+			"type": "typed",
+			"sentence": "Wir spielen am Samstag ___ Berlin. (against)",
+			"translation": "We are playing against Berlin on Saturday.",
+			"accepted": ["gegen"],
+			"reviewed": false
 		}
 	]
 }

@@ -60,7 +60,7 @@ describe('seed content', () => {
 	]);
 	const DETERMINER_ITEMS: [string, number][] = [
 		['A1', 39],
-		['A2', 17],
+		['A2', 18],
 		['B1', 17],
 		['B2', 3]
 	];
@@ -97,7 +97,13 @@ describe('seed content', () => {
 		'modal-moechten',
 		'plural-nouns',
 		'possessives',
-		'prepositions-place'
+		'prepositions-place',
+		'perfekt-haben',
+		'participles-irregular',
+		'perfekt-sein',
+		'praeteritum-sein-haben',
+		'dative-verbs',
+		'accusative-prepositions'
 	];
 
 	it.each(FILLED_POINTS)('has at least 8 items in %s', (id) => {

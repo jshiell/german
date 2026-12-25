@@ -55,6 +55,23 @@
 			"accepted": ["ist"],
 			"distractors": ["hat", "sind", "habe"],
 			"reviewed": true
+		},
+		{
+			"id": "perfekt-sein-gehen",
+			"type": "choice",
+			"sentence": "Wir ___ gestern ins Kino gegangen. (sein or haben)",
+			"translation": "We went to the cinema yesterday.",
+			"accepted": ["sind"],
+			"distractors": ["haben", "seid", "hat"],
+			"reviewed": false
+		},
+		{
+			"id": "perfekt-sein-kommen",
+			"type": "typed",
+			"sentence": "___ du zu Fuß gekommen? (sein or haben)",
+			"translation": "Did you come on foot?",
+			"accepted": ["Bist"],
+			"reviewed": false
 		}
 	]
 }

@@ -46,6 +46,31 @@
 			"translation": "I found the key.",
 			"accepted": ["gefunden"],
 			"reviewed": true
+		},
+		{
+			"id": "participles-irregular-essen",
+			"type": "typed",
+			"sentence": "Ich habe schon zu Mittag ___. (essen)",
+			"translation": "I have already had lunch.",
+			"accepted": ["gegessen"],
+			"reviewed": false
+		},
+		{
+			"id": "participles-irregular-lesen",
+			"type": "choice",
+			"sentence": "Hast du das Buch schon ___? (lesen)",
+			"translation": "Have you read the book yet?",
+			"accepted": ["gelesen"],
+			"distractors": ["gelest", "gelas", "gelesst"],
+			"reviewed": false
+		},
+		{
+			"id": "participles-irregular-denken",
+			"type": "typed",
+			"sentence": "Ich habe oft an dich ___. (denken)",
+			"translation": "I have often thought of you.",
+			"accepted": ["gedacht"],
+			"reviewed": false
 		}
 	]
 }

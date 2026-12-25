@@ -54,6 +54,23 @@
 			"translation": "Can I help you, Mrs Schmidt?",
 			"accepted": ["Ihnen"],
 			"reviewed": true
+		},
+		{
+			"id": "dative-verbs-danken",
+			"type": "typed",
+			"sentence": "Ich danke ___ für die Blumen. (du)",
+			"translation": "I thank you for the flowers.",
+			"accepted": ["dir"],
+			"reviewed": false
+		},
+		{
+			"id": "dative-verbs-antworten",
+			"type": "choice",
+			"sentence": "Die Lehrerin antwortet ___. (er)",
+			"translation": "The teacher answers him.",
+			"accepted": ["ihm"],
+			"distractors": ["ihn", "er", "sein"],
+			"reviewed": false
 		}
 	]
 }
