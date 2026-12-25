@@ -76,3 +76,12 @@ test('a grammar result leads to its point', async ({ page }) => {
 	await expect(page).toHaveURL(/\/grammar\/e2e-order$/);
 	await expect(page.getByRole('heading', { level: 1 })).toHaveText('word order');
 });
+
+test('a form from the glossary shows its definition', async ({ page }) => {
+	await page.goto('/search');
+	await expect(box(page)).toBeFocused();
+
+	await box(page).fill('bin');
+
+	await expect(page.getByTestId('glossary-match')).toHaveText('bin (sein, ich form): am');
+});

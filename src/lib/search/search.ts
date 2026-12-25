@@ -1,5 +1,5 @@
 import { ARTICLE_PREFIX } from '#lib/content/bare-form.ts';
-import type { Content, GrammarPoint, Word } from '#lib/content/schema.ts';
+import type { Content, GlossaryEntry, GrammarPoint, Word } from '#lib/content/schema.ts';
 import { LEVELS, type Level } from '#lib/levels.ts';
 import { plural } from '#lib/plural.ts';
 
@@ -19,6 +19,8 @@ export interface SearchResults {
 	short: boolean;
 	words: Matches<WordHit>;
 	points: Matches<GrammarPoint>;
+	/** The glossary entry for exactly the form typed. */
+	definition?: GlossaryEntry;
 }
 
 const MIN_LENGTH = 2;
@@ -30,11 +32,12 @@ function matches<T>(items: T[], max: number): Matches<T> {
 }
 
 /** What the page says about the results, read out as they change. */
-export function statusText({ short, words, points }: SearchResults): string {
+export function statusText({ short, words, points, definition }: SearchResults): string {
 	if (short) return '';
 	const counts = [
 		{ ...words, noun: 'word' },
-		{ ...points, noun: 'grammar point' }
+		{ ...points, noun: 'grammar point' },
+		{ ...matches(definition ? [definition] : [], 1), noun: 'definition' }
 	].filter((count) => count.total > 0);
 	if (counts.length === 0) return 'No matches';
 	const capped = (count: (typeof counts)[number]) => count.total > count.items.length;
@@ -143,6 +146,8 @@ export function createSearch(content: Content): (query: string) => SearchResults
 		explanation: text(point.explanation)
 	}));
 
+	const glossary = new Map(content.glossary?.map((entry) => [lower(entry.form), entry]));
+
 	return (query) => {
 		const bare = bareQuery(query);
 		if (bare.length < MIN_LENGTH) {
@@ -168,7 +173,8 @@ export function createSearch(content: Content): (query: string) => SearchResults
 		return {
 			short: false,
 			words: matches(found, MAX_WORDS),
-			points: matches(foundPoints, MAX_POINTS)
+			points: matches(foundPoints, MAX_POINTS),
+			definition: glossary.get(lower(query.trim()))
 		};
 	};
 }

@@ -250,3 +250,22 @@ describe('how much is shown', () => {
 		expect(statusText(run('haus', words, grammar))).toBe(expected);
 	});
 });
+
+describe('glossary definitions', () => {
+	const bin = { form: 'bin', base: 'sein, ich form', meaning: 'am', reviewed: true };
+	const tur = { form: 'Tür', meaning: 'door', reviewed: true };
+	const run = (query: string, words: Word[] = []) =>
+		createSearch(content({ decks: [deck(words)], glossary: [bin, tur] }))(query);
+
+	it('gives the definition of the exact form typed, in any case', () => {
+		expect(run(' Bin ').definition).toEqual(bin);
+		expect(run('tür'.normalize('NFD')).definition).toEqual(tur);
+		expect(run('bi').definition).toBeUndefined();
+		expect(run('tur').definition).toBeUndefined();
+	});
+
+	it('counts the definition in the status line', () => {
+		expect(statusText(run('bin'))).toBe('1 definition');
+		expect(statusText(run('bin', [word('binden')]))).toBe('1 word, 1 definition');
+	});
+});

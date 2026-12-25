@@ -9,6 +9,7 @@
 	import { resolve } from '$app/paths';
 	import { cardDetails, german, joinedForms } from '#lib/flashcards/cards.ts';
 	import { focusOnMount } from '#lib/focus.ts';
+	import { definitionLines } from '#lib/glossary/dictionary.ts';
 	import GermanText from '#lib/glossary/GermanText.svelte';
 	import { statusText } from '#lib/search/search.ts';
 
@@ -65,6 +66,10 @@
 			</li>
 		{/each}
 	</ul>
+{/if}
+{#if results.definition}
+	{@const entry = results.definition}
+	<p data-testid="glossary-match">{definitionLines(entry.form, [entry], true)[0]}</p>
 {/if}
 {#if results.points.total > 0}
 	<h2>Grammar points</h2>
