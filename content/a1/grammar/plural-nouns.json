@@ -46,6 +46,31 @@
 			"translation": "I buy three apples.",
 			"accepted": ["Äpfel"],
 			"reviewed": true
+		},
+		{
+			"id": "plural-nouns-schwester",
+			"type": "typed",
+			"sentence": "Anna hat drei ___. (Schwester)",
+			"translation": "Anna has three sisters.",
+			"accepted": ["Schwestern"],
+			"reviewed": false
+		},
+		{
+			"id": "plural-nouns-auto",
+			"type": "choice",
+			"sentence": "Vor dem Haus stehen drei ___. (Auto)",
+			"translation": "There are three cars in front of the house.",
+			"accepted": ["Autos"],
+			"distractors": ["Auto", "Autoen", "Auten"],
+			"reviewed": false
+		},
+		{
+			"id": "plural-nouns-stuhl",
+			"type": "typed",
+			"sentence": "Im Zimmer sind vier ___. (Stuhl)",
+			"translation": "There are four chairs in the room.",
+			"accepted": ["Stühle"],
+			"reviewed": false
 		}
 	]
 }

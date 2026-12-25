@@ -56,6 +56,24 @@
 			"distractors": ["der", "den", "das"],
 			"noun": { "word": "Tisch", "gender": "masculine" },
 			"reviewed": true
+		},
+		{
+			"id": "prepositions-place-supermarkt",
+			"type": "typed",
+			"sentence": "Die Bank ist ___ dem Supermarkt. (next to)",
+			"translation": "The bank is next to the supermarket.",
+			"accepted": ["neben"],
+			"reviewed": false
+		},
+		{
+			"id": "prepositions-place-tuer",
+			"type": "choice",
+			"sentence": "Der Ball liegt hinter ___ Tür. (the)",
+			"translation": "The ball is behind the door.",
+			"accepted": ["der"],
+			"distractors": ["die", "das", "den"],
+			"noun": { "word": "Tür", "gender": "feminine" },
+			"reviewed": false
 		}
 	]
 }

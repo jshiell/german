@@ -58,6 +58,25 @@
 			"accepted": ["eure"],
 			"noun": { "word": "Katze", "gender": "feminine" },
 			"reviewed": true
+		},
+		{
+			"id": "possessives-oma",
+			"type": "typed",
+			"sentence": "Wir besuchen ___ Oma. (wir)",
+			"translation": "We are visiting our grandma.",
+			"accepted": ["unsere"],
+			"noun": { "word": "Oma", "gender": "feminine" },
+			"reviewed": false
+		},
+		{
+			"id": "possessives-hund",
+			"type": "choice",
+			"sentence": "Ich suche ___ Hund. (ich)",
+			"translation": "I am looking for my dog.",
+			"accepted": ["meinen"],
+			"distractors": ["mein", "meine", "meiner"],
+			"noun": { "word": "Hund", "gender": "masculine" },
+			"reviewed": false
 		}
 	]
 }

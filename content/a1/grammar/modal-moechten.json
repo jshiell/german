@@ -46,6 +46,31 @@
 			"translation": "You (all) would like to drink water.",
 			"accepted": ["möchtet"],
 			"reviewed": true
+		},
+		{
+			"id": "modal-moechten-spanien",
+			"type": "typed",
+			"sentence": "Anna ___ nach Spanien fliegen. (möchten)",
+			"translation": "Anna would like to fly to Spain.",
+			"accepted": ["möchte"],
+			"reviewed": false
+		},
+		{
+			"id": "modal-moechten-kinder",
+			"type": "choice",
+			"sentence": "Die Kinder ___ im Garten spielen. (möchten)",
+			"translation": "The children would like to play in the garden.",
+			"accepted": ["möchten"],
+			"distractors": ["möchte", "möchtest", "möchtet"],
+			"reviewed": false
+		},
+		{
+			"id": "modal-moechten-sie",
+			"type": "typed",
+			"sentence": "___ Sie etwas trinken? (möchten)",
+			"translation": "Would you like something to drink?",
+			"accepted": ["Möchten"],
+			"reviewed": false
 		}
 	]
 }
