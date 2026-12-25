@@ -3,6 +3,6 @@
 	"order": {
 		"A1": { "decks": ["food"], "points": ["e2e-haben", "e2e-sein"] },
 		"A2": { "decks": ["house"] },
-		"B1": { "decks": ["verbs"], "points": ["e2e-order"] }
+		"B1": { "decks": ["verbs"], "points": ["e2e-order", "e2e-cue"] }
 	}
 }

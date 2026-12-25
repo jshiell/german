@@ -4,7 +4,7 @@
 	import type { GrammarItem } from '#lib/content/schema.ts';
 	import Explanation from '#lib/grammar/Explanation.svelte';
 	import { genderNote } from '#lib/grammar/gender-note.ts';
-	import { fillGap, gapGrade, markGap } from '#lib/grammar/gap.ts';
+	import { fillGap, gapGrade, markGap, spokenText } from '#lib/grammar/gap.ts';
 	import { choiceOptions } from '#lib/grammar/options.ts';
 	import OrderAnswer from '#lib/grammar/OrderAnswer.svelte';
 	import { itemFor, type PointEntry } from '#lib/grammar/points.ts';
@@ -12,6 +12,8 @@
 	import Feedback from '#lib/marking/Feedback.svelte';
 	import type { MarkResult } from '#lib/marking/mark.ts';
 	import type { GradeName } from '#lib/scheduling/scheduler.ts';
+	import { germanSpeech } from '#lib/speech/german-voice.svelte.ts';
+	import SpeakButton from '#lib/speech/SpeakButton.svelte';
 
 	let {
 		entry,
@@ -30,6 +32,7 @@
 		advance: () => void;
 	} = $props();
 
+	const speech = germanSpeech();
 	let typedAnswer = $state('');
 	/** A wrong typed or built answer stays unsaved until it is moved on from, so it can still be overridden. */
 	let feedback = $state<{
@@ -68,6 +71,7 @@
 
 	// A repeated point does not remount this component, so it starts over here.
 	function next() {
+		speech.stop();
 		advance();
 		typedAnswer = '';
 		feedback = null;
@@ -91,6 +95,11 @@
 	<GermanText text={fillGap(feedback.item, feedback.result.expected)} gap data-testid="filled" />
 	<p data-testid="translation">{feedback.item.translation}</p>
 	<Explanation text={entry.point.explanation} />
+	<SpeakButton
+		{speech}
+		text={spokenText(feedback.item, feedback.result.expected)}
+		label="Hear sentence"
+	/>
 	{@const { result, saved } = feedback}
 	<button
 		type="button"

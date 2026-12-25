@@ -163,3 +163,50 @@ test.describe('stopping what is being said', () => {
 		expect(await cancels(page)).toBe(0);
 	});
 });
+
+test.describe('a grammar sentence', () => {
+	const hearSentence = { name: 'Hear sentence' };
+
+	test.beforeEach(async ({ page }) => {
+		await stubSpeech(page);
+		await page.goto('/grammar/e2e-cue/practice');
+		await expect(page.getByTestId('sentence')).toBeVisible();
+	});
+
+	test('can be heard once it is completed, without its cue', async ({ page }) => {
+		await expect(page.getByRole('button', hearSentence)).toHaveCount(0);
+		await page.getByLabel('Answer').fill('lese');
+		await page.getByRole('button', { name: 'Check' }).click();
+
+		await page.getByRole('button', hearSentence).click();
+
+		expect(await spoken(page)).toMatchObject([{ text: 'Ich lese ein Buch.', voice: 'Anna' }]);
+	});
+
+	for (const [answer, move] of [
+		['lese', 'Next'],
+		['lies', 'I was right']
+	] as const) {
+		test(`“${move}” stops it`, async ({ page }) => {
+			await page.getByLabel('Answer').fill(answer);
+			await page.getByRole('button', { name: 'Check' }).click();
+			await page.getByRole('button', hearSentence).click();
+
+			await page.getByRole('button', { name: move }).click();
+
+			await expect(page.getByRole('button', hearSentence)).toHaveCount(0);
+			expect(await cancels(page)).toBe(1);
+		});
+	}
+
+	test('leaving the exercise stops it', async ({ page }) => {
+		await page.getByLabel('Answer').fill('lese');
+		await page.getByRole('button', { name: 'Check' }).click();
+		await page.getByRole('button', hearSentence).click();
+
+		await page.getByRole('link', { name: 'Back to home' }).click();
+
+		await expect(page).toHaveTitle('German Review');
+		expect(await cancels(page)).toBe(1);
+	});
+});

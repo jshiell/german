@@ -1,0 +1,17 @@
+{
+	"id": "e2e-cue",
+	"level": "B1",
+	"title": "a verb with a cue",
+	"explanation": "The verb agrees with its subject.",
+	"reviewed": true,
+	"items": [
+		{
+			"id": "e2e-cue-lesen",
+			"type": "typed",
+			"sentence": "Ich ___ ein Buch. (lesen)",
+			"translation": "I am reading a book.",
+			"accepted": ["lese"],
+			"reviewed": true
+		}
+	]
+}
