@@ -46,6 +46,30 @@
 			"accepted": ["sollte"],
 			"distractors": ["soll", "sollen", "gesollt"],
 			"reviewed": true
+		},
+		{
+			"id": "modals-past-musst",
+			"type": "typed",
+			"sentence": "Du ___ gestern früh aufstehen. (müssen)",
+			"translation": "You had to get up early yesterday.",
+			"accepted": ["musstest"],
+			"reviewed": false
+		},
+		{
+			"id": "modals-past-konnten",
+			"type": "typed",
+			"sentence": "Wir ___ letzten Sonntag nicht kommen. (können)",
+			"translation": "We could not come last Sunday.",
+			"accepted": ["konnten"],
+			"reviewed": false
+		},
+		{
+			"id": "modals-past-wollte",
+			"type": "typed",
+			"sentence": "Anna ___ gestern zu Hause bleiben. (wollen)",
+			"translation": "Anna wanted to stay at home yesterday.",
+			"accepted": ["wollte"],
+			"reviewed": false
 		}
 	]
 }

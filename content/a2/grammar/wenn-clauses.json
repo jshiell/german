@@ -47,6 +47,31 @@
 			"accepted": ["wenn"],
 			"distractors": ["als", "ob", "dass"],
 			"reviewed": true
+		},
+		{
+			"id": "wenn-clauses-regnet",
+			"type": "typed",
+			"sentence": "Wenn es ___, bleiben wir zu Hause. (regnen)",
+			"translation": "If it rains, we will stay at home.",
+			"accepted": ["regnet"],
+			"reviewed": false
+		},
+		{
+			"id": "wenn-clauses-hunger",
+			"type": "choice",
+			"sentence": "___ du Hunger hast, koche ich eine Suppe. (if)",
+			"translation": "If you are hungry, I will cook a soup.",
+			"accepted": ["Wenn"],
+			"distractors": ["Ob", "Dass", "Als"],
+			"reviewed": false
+		},
+		{
+			"id": "wenn-clauses-wetter",
+			"type": "typed",
+			"sentence": "Wenn das Wetter schön ist, ___ wir in den Park. (gehen)",
+			"translation": "When the weather is nice, we go to the park.",
+			"accepted": ["gehen"],
+			"reviewed": false
 		}
 	]
 }

@@ -47,6 +47,31 @@
 			"accepted": ["hätte"],
 			"distractors": ["hätten", "hättest", "hatte"],
 			"reviewed": true
+		},
+		{
+			"id": "polite-requests-koennten-wiederholen",
+			"type": "typed",
+			"sentence": "___ Sie das bitte wiederholen? (können, polite)",
+			"translation": "Could you repeat that, please?",
+			"accepted": ["Könnten"],
+			"reviewed": false
+		},
+		{
+			"id": "polite-requests-rechnung",
+			"type": "typed",
+			"sentence": "Wir ___ gern die Rechnung. (haben, polite)",
+			"translation": "We would like the bill, please.",
+			"accepted": ["hätten"],
+			"reviewed": false
+		},
+		{
+			"id": "polite-requests-helfen",
+			"type": "choice",
+			"sentence": "Könnten Sie mir bitte ___? (to help)",
+			"translation": "Could you help me, please?",
+			"accepted": ["helfen"],
+			"distractors": ["hilft", "geholfen", "helft"],
+			"reviewed": false
 		}
 	]
 }

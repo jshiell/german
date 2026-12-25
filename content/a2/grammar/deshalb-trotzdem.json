@@ -47,6 +47,31 @@
 			"accepted": ["deshalb"],
 			"distractors": ["weil", "dass", "denn"],
 			"reviewed": true
+		},
+		{
+			"id": "deshalb-trotzdem-lernen",
+			"type": "typed",
+			"sentence": "Er hat morgen einen Test, deshalb ___ er heute. (lernen)",
+			"translation": "He has a test tomorrow, so he is studying today.",
+			"accepted": ["lernt"],
+			"reviewed": false
+		},
+		{
+			"id": "deshalb-trotzdem-regen",
+			"type": "typed",
+			"sentence": "Es regnet, trotzdem ___ wir spazieren. (gehen)",
+			"translation": "It is raining, but we are going for a walk anyway.",
+			"accepted": ["gehen"],
+			"reviewed": false
+		},
+		{
+			"id": "deshalb-trotzdem-geld",
+			"type": "choice",
+			"sentence": "Er hat wenig Geld, ___ kauft er ein Auto. (nevertheless, verb next)",
+			"translation": "He has little money, but he is buying a car anyway.",
+			"accepted": ["trotzdem"],
+			"distractors": ["weil", "obwohl", "dass"],
+			"reviewed": false
 		}
 	]
 }

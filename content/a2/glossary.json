@@ -1871,6 +1871,30 @@
 			"base": "warm, comparative",
 			"meaning": "warmer",
 			"reviewed": false
+		},
+		{
+			"form": "musstest",
+			"base": "müssen, past, du form",
+			"meaning": "had to",
+			"reviewed": false
+		},
+		{
+			"form": "wärmsten",
+			"base": "warm, superlative",
+			"meaning": "warmest",
+			"reviewed": false
+		},
+		{
+			"form": "jüngsten",
+			"base": "jung, superlative",
+			"meaning": "youngest; most recent",
+			"reviewed": false
+		},
+		{
+			"form": "ticket",
+			"base": "Ticket",
+			"meaning": "ticket",
+			"reviewed": false
 		}
 	]
 }

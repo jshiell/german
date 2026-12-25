@@ -46,6 +46,31 @@
 			"accepted": ["wie"],
 			"distractors": ["als", "dass", "denn"],
 			"reviewed": true
+		},
+		{
+			"id": "superlative-warm",
+			"type": "typed",
+			"sentence": "Im Juli ist es am ___. (warm)",
+			"translation": "It is warmest in July.",
+			"accepted": ["wärmsten"],
+			"reviewed": false
+		},
+		{
+			"id": "superlative-viel",
+			"type": "typed",
+			"sentence": "Er arbeitet am ___. (viel)",
+			"translation": "He works the most.",
+			"accepted": ["meisten"],
+			"reviewed": false
+		},
+		{
+			"id": "superlative-jung",
+			"type": "choice",
+			"sentence": "Meine Schwester ist am ___. (jung)",
+			"translation": "My sister is the youngest.",
+			"accepted": ["jüngsten"],
+			"distractors": ["jungsten", "jünger", "jüngste"],
+			"reviewed": false
 		}
 	]
 }

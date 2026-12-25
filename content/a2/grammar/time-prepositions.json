@@ -46,6 +46,34 @@
 			"translation": "He arrived two days ago.",
 			"accepted": ["vor"],
 			"reviewed": true
+		},
+		{
+			"id": "time-prepositions-freitag",
+			"type": "choice",
+			"sentence": "___ Freitag habe ich frei. (on)",
+			"translation": "I am off on Friday.",
+			"accepted": ["Am"],
+			"distractors": ["Im", "Um", "An"],
+			"noun": { "word": "Freitag", "gender": "masculine" },
+			"reviewed": false
+		},
+		{
+			"id": "time-prepositions-sommer",
+			"type": "choice",
+			"sentence": "___ Sommer ist es warm. (in)",
+			"translation": "It is warm in summer.",
+			"accepted": ["Im"],
+			"distractors": ["Am", "Um", "An"],
+			"noun": { "word": "Sommer", "gender": "masculine" },
+			"reviewed": false
+		},
+		{
+			"id": "time-prepositions-monat",
+			"type": "typed",
+			"sentence": "Sie lernt ___ einem Monat Deutsch. (since / for)",
+			"translation": "She has been learning German for a month.",
+			"accepted": ["seit"],
+			"reviewed": false
 		}
 	]
 }

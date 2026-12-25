@@ -47,6 +47,31 @@
 			"accepted": ["ob"],
 			"distractors": ["wenn", "als", "denn"],
 			"reviewed": true
+		},
+		{
+			"id": "ob-clauses-kommt",
+			"type": "choice",
+			"sentence": "Ich weiß nicht, ___ Anna heute kommt. (whether)",
+			"translation": "I do not know whether Anna is coming today.",
+			"accepted": ["ob"],
+			"distractors": ["wenn", "dass", "als"],
+			"reviewed": false
+		},
+		{
+			"id": "ob-clauses-bus",
+			"type": "typed",
+			"sentence": "Er fragt, wann der Bus ___. (ankommen)",
+			"translation": "He is asking when the bus arrives.",
+			"accepted": ["ankommt"],
+			"reviewed": false
+		},
+		{
+			"id": "ob-clauses-kostet",
+			"type": "typed",
+			"sentence": "Ich frage, was das Ticket ___. (kosten)",
+			"translation": "I am asking what the ticket costs.",
+			"accepted": ["kostet"],
+			"reviewed": false
 		}
 	]
 }
