@@ -66,3 +66,33 @@ describe('fillGap', () => {
 		expect(fillGap(typed, 'bin')).toBe('Ich bin müde.');
 	});
 });
+
+describe('markGap on an order item', () => {
+	const order: GrammarItem = {
+		id: 'order',
+		type: 'order',
+		translation: 'Today I am tired.',
+		tiles: ['müde', 'ich', 'heute', 'bin'],
+		accepted: ['Heute bin ich müde.', 'Ich bin heute müde.'],
+		reviewed: true
+	};
+
+	it('ignores case and punctuation, and expects the order that matched', () => {
+		expect(markGap(order, 'Ich bin heute müde')).toEqual({
+			outcome: 'correct',
+			rules: [],
+			expected: 'Ich bin heute müde.'
+		});
+	});
+
+	it('guard: an exact accepted order is correct', () => {
+		expect(markGap(order, 'Heute bin ich müde.').outcome).toBe('correct');
+	});
+
+	it('guard: another order is wrong, expecting the first', () => {
+		expect(markGap(order, 'Heute ich bin müde')).toMatchObject({
+			outcome: 'wrong',
+			expected: 'Heute bin ich müde.'
+		});
+	});
+});
