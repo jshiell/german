@@ -145,3 +145,32 @@ export async function importLimits(page: Page, limits: { cards: number; points: 
 	});
 	await expect(page.getByText('Progress imported')).toBeVisible();
 }
+
+/**
+ * Imports an export whose log holds one Again per entry of `keys`, from the settings page. Installs
+ * `page.clock` at `SEED_TIME`, so that the misses are recent, so call it before any `goto`. Specs
+ * that call this also set `test.use({ timezoneId: 'UTC' })`.
+ */
+export async function importMisses(
+	page: Page,
+	keys: string[],
+	{ level = null }: { level?: 'A1' | null } = {}
+) {
+	await page.clock.install({ time: new Date(SEED_TIME) });
+	const at = Date.parse(SEED_TIME);
+	const data = {
+		schemaVersion: 2,
+		exportedAt: SEED_TIME,
+		settings: { level, newPerDay: { cards: 10, points: 5 } },
+		records: [],
+		reviewLog: keys.map((key) => ({ key, at, grade: 'again' }))
+	};
+
+	await page.goto('/settings');
+	await page.getByLabel('Import progress').setInputFiles({
+		name: 'progress.json',
+		mimeType: 'application/json',
+		buffer: Buffer.from(JSON.stringify(data))
+	});
+	await expect(page.getByText('Progress imported')).toBeVisible();
+}
