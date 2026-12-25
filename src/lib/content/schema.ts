@@ -1,6 +1,7 @@
 import { z } from 'zod';
 import { ARTICLES } from '#lib/articles.ts';
 import { ARTICLE_PREFIX, bareForm } from '#lib/content/bare-form.ts';
+import { canBuild } from '#lib/grammar/order.ts';
 import { LEVELS, type Level } from '#lib/levels.ts';
 
 export const LevelSchema = z.enum(LEVELS);
@@ -142,12 +143,23 @@ export const GrammarItemSchema = z.discriminatedUnion('type', [
 				seen.add(key);
 			}
 		}),
-	z.strictObject({
-		...itemFields,
-		type: z.literal('order'),
-		/** Shown in this order, so they are written already shuffled. */
-		tiles: z.array(z.string().min(1)).min(2)
-	})
+	z
+		.strictObject({
+			...itemFields,
+			type: z.literal('order'),
+			/** Shown in this order, so they are written already shuffled. */
+			tiles: z.array(z.string().min(1)).min(2)
+		})
+		.superRefine((item, ctx) => {
+			item.accepted.forEach((sentence, i) => {
+				if (canBuild(sentence, item.tiles)) return;
+				ctx.addIssue({
+					code: 'custom',
+					path: ['accepted', i],
+					message: `the tiles cannot build "${sentence}"`
+				});
+			});
+		})
 ]);
 
 export const GrammarPointSchema = z.strictObject({

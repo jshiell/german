@@ -716,6 +716,14 @@ describe('order items', () => {
 		expect(validateItem({ ...orderItem, ...extra }).errors[0]?.path).toBe('items.0');
 	});
 
+	it('rejects an accepted sentence the tiles cannot build', () => {
+		const accepted = ['Ich bin heute müde.', 'Ich bin heute sehr müde.'];
+
+		const { errors } = validateItem({ ...orderItem, accepted });
+
+		expect(errors.map((e) => e.path)).toEqual(['items.0.accepted.1']);
+	});
+
 	it('rejects a single tile', () => {
 		const { errors } = validateItem({ ...orderItem, tiles: ['müde'] });
 
