@@ -49,6 +49,33 @@
 			"translation": "Anna is not coming.",
 			"accepted": ["nicht"],
 			"reviewed": true
+		},
+		{
+			"id": "negation-zeit",
+			"type": "typed",
+			"sentence": "Ich habe heute ___ Zeit. (no)",
+			"translation": "I have no time today.",
+			"accepted": ["keine"],
+			"noun": { "word": "Zeit", "gender": "feminine" },
+			"reviewed": false
+		},
+		{
+			"id": "negation-tennis",
+			"type": "typed",
+			"sentence": "Er spielt ___ gern Tennis. (not)",
+			"translation": "He does not like playing tennis.",
+			"accepted": ["nicht"],
+			"reviewed": false
+		},
+		{
+			"id": "negation-hund",
+			"type": "choice",
+			"sentence": "Wir haben ___ Hund. (not a)",
+			"translation": "We do not have a dog.",
+			"accepted": ["keinen"],
+			"distractors": ["kein", "keine", "nicht"],
+			"noun": { "word": "Hund", "gender": "masculine" },
+			"reviewed": false
 		}
 	]
 }

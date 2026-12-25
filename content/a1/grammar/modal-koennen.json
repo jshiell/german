@@ -46,6 +46,31 @@
 			"translation": "You (all) can speak German well.",
 			"accepted": ["könnt"],
 			"reviewed": true
+		},
+		{
+			"id": "modal-koennen-eltern",
+			"type": "typed",
+			"sentence": "Meine Eltern ___ gut tanzen. (können)",
+			"translation": "My parents can dance well.",
+			"accepted": ["können"],
+			"reviewed": false
+		},
+		{
+			"id": "modal-koennen-tennis",
+			"type": "choice",
+			"sentence": "___ du Tennis spielen? (können)",
+			"translation": "Can you play tennis?",
+			"accepted": ["Kannst"],
+			"distractors": ["Kann", "Könnt", "Können"],
+			"reviewed": false
+		},
+		{
+			"id": "modal-koennen-bruder",
+			"type": "typed",
+			"sentence": "Mein Bruder ___ nicht kochen. (können)",
+			"translation": "My brother cannot cook.",
+			"accepted": ["kann"],
+			"reviewed": false
 		}
 	]
 }

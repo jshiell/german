@@ -1280,6 +1280,18 @@
 			"base": "tanzen, du, er and ihr form",
 			"meaning": "dance; dances",
 			"reviewed": false
+		},
+		{
+			"form": "euch",
+			"base": "ihr, object and to you form",
+			"meaning": "you; to you; yourselves; each other",
+			"reviewed": false
+		},
+		{
+			"form": "läufst",
+			"base": "laufen, du form",
+			"meaning": "run; walk",
+			"reviewed": false
 		}
 	]
 }

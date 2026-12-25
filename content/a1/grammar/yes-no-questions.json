@@ -54,6 +54,23 @@
 			"translation": "Will you call me tomorrow?",
 			"accepted": ["an"],
 			"reviewed": true
+		},
+		{
+			"id": "yes-no-questions-seid",
+			"type": "typed",
+			"sentence": "___ ihr aus Berlin? (sein)",
+			"translation": "Are you (all) from Berlin?",
+			"accepted": ["Seid"],
+			"reviewed": false
+		},
+		{
+			"id": "yes-no-questions-faehrt",
+			"type": "choice",
+			"sentence": "___ Anna Auto? (fahren)",
+			"translation": "Does Anna drive?",
+			"accepted": ["Fährt"],
+			"distractors": ["Fahre", "Fährst"],
+			"reviewed": false
 		}
 	]
 }

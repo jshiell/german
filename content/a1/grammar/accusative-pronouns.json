@@ -46,6 +46,32 @@
 			"translation": "The teacher asks us.",
 			"accepted": ["uns"],
 			"reviewed": true
+		},
+		{
+			"id": "accusative-pronouns-oma",
+			"type": "typed",
+			"sentence": "Meine Oma ist krank. Ich besuche ___ heute. (sie)",
+			"translation": "My grandma is ill. I am visiting her today.",
+			"accepted": ["sie"],
+			"reviewed": false
+		},
+		{
+			"id": "accusative-pronouns-euch",
+			"type": "choice",
+			"sentence": "Ich sehe ___ morgen. (ihr)",
+			"translation": "I will see you (all) tomorrow.",
+			"accepted": ["euch"],
+			"distractors": ["ihr", "euer", "eure"],
+			"reviewed": false
+		},
+		{
+			"id": "accusative-pronouns-buch",
+			"type": "choice",
+			"sentence": "Das Buch ist neu. Ich lese ___ gern.",
+			"translation": "The book is new. I like reading it.",
+			"accepted": ["es"],
+			"distractors": ["er", "ihn", "ihm"],
+			"reviewed": false
 		}
 	]
 }

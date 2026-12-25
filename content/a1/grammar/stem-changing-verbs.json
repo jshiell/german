@@ -46,6 +46,31 @@
 			"translation": "He is travelling to Berlin.",
 			"accepted": ["fährt"],
 			"reviewed": true
+		},
+		{
+			"id": "stem-changing-verbs-laufen",
+			"type": "typed",
+			"sentence": "Du ___ sehr schnell. (laufen)",
+			"translation": "You run very fast.",
+			"accepted": ["läufst"],
+			"reviewed": false
+		},
+		{
+			"id": "stem-changing-verbs-englisch",
+			"type": "choice",
+			"sentence": "Er ___ gut Englisch. (sprechen)",
+			"translation": "He speaks English well.",
+			"accepted": ["spricht"],
+			"distractors": ["spreche", "sprichst", "sprecht"],
+			"reviewed": false
+		},
+		{
+			"id": "stem-changing-verbs-buecher",
+			"type": "typed",
+			"sentence": "Du ___ gern Bücher. (lesen)",
+			"translation": "You like reading books.",
+			"accepted": ["liest"],
+			"reviewed": false
 		}
 	]
 }

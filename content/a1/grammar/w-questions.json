@@ -46,6 +46,32 @@
 			"translation": "What are you eating? I am eating an apple.",
 			"accepted": ["Was"],
 			"reviewed": true
+		},
+		{
+			"id": "w-questions-wann",
+			"type": "typed",
+			"sentence": "___ kommt deine Oma? Am Sonntag.",
+			"translation": "When is your grandma coming? On Sunday.",
+			"accepted": ["Wann"],
+			"reviewed": false
+		},
+		{
+			"id": "w-questions-wer",
+			"type": "choice",
+			"sentence": "___ ist das? Das ist mein Bruder.",
+			"translation": "Who is that? That is my brother.",
+			"accepted": ["Wer"],
+			"distractors": ["Wo", "Wann", "Wohin"],
+			"reviewed": false
+		},
+		{
+			"id": "w-questions-warum",
+			"type": "choice",
+			"sentence": "___ gehst du schon? Es ist sehr spät.",
+			"translation": "Why are you leaving already? It is very late.",
+			"accepted": ["Warum"],
+			"distractors": ["Wer", "Wo", "Woher"],
+			"reviewed": false
 		}
 	]
 }
