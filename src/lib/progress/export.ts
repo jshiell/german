@@ -15,7 +15,9 @@ export const MIGRATIONS: Migrations = {
 	1: (data) => {
 		const { settings, ...rest } = data as { settings?: object };
 		return { ...rest, settings: { ...settings, newPerDay: { cards: 10, points: 5 } } };
-	}
+	},
+	// Version 3 added the verb forms direction, so older records need no change.
+	2: (data) => data
 };
 
 function migrate(json: unknown, migrations: Migrations): unknown {

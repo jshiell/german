@@ -88,8 +88,10 @@ export async function openProgressStore({ name }: { name: string }): Promise<Pro
 			// A late event from an old connection must not drop a newer one.
 			if (connection === opening) connection = undefined;
 		};
-		const opening: Promise<Database> = openDB(name, 1, {
+		const opening: Promise<Database> = openDB(name, 2, {
 			upgrade(database, oldVersion) {
+				// Version 2 changes no rows. It stops an older copy of the app opening a database
+				// with verb forms records, which it would drop.
 				if (oldVersion < 1) {
 					database.createObjectStore('records', { keyPath: 'key' });
 					database.createObjectStore('reviewLog', { autoIncrement: true });

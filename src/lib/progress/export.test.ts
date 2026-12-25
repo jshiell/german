@@ -7,7 +7,7 @@ import { cardRecord } from '#lib/progress/store.contract.ts';
 import { parseSchedule } from '#lib/scheduling/schedule.ts';
 
 const valid: ProgressExport = {
-	schemaVersion: 2,
+	schemaVersion: 3,
 	exportedAt: '2026-01-01T00:00:00.000Z',
 	settings: { level: 'A2', newPerDay: { cards: 10, points: 5 } },
 	records: [cardRecord('essen')],
@@ -28,7 +28,8 @@ describe('parseExport migrations', () => {
 			const { level, ...others } = data as { level: string };
 			return { ...others, settings: { level } };
 		},
-		1: MIGRATIONS[1]!
+		1: MIGRATIONS[1]!,
+		2: MIGRATIONS[2]!
 	};
 
 	it('migrates an older export to the current version', () => {
@@ -45,7 +46,11 @@ describe('parseExport migrations', () => {
 	});
 
 	it.each([
-		['a version above the current one', { ...valid, schemaVersion: 3 }, migrations],
+		[
+			'a version above the current one',
+			{ ...valid, schemaVersion: CURRENT_SCHEMA_VERSION + 1 },
+			migrations
+		],
 		['a missing version', { ...valid, schemaVersion: undefined }, migrations],
 		['a non-integer version', { ...valid, schemaVersion: 0.5 }, migrations],
 		['an older version with no migration step', old, {}]
@@ -63,6 +68,19 @@ describe('parseExport', () => {
 		const old = { ...valid, schemaVersion: 1, settings: { level: 'A2' } };
 
 		expect(parseExport(JSON.stringify(old))).toEqual({ ok: true, data: valid });
+	});
+
+	it('reads a version 2 backup as version 3', () => {
+		const old = { ...valid, schemaVersion: 2 };
+
+		expect(parseExport(JSON.stringify(old))).toEqual({ ok: true, data: valid });
+	});
+
+	it('takes a verb forms record', () => {
+		const forms = cardRecord('gehen', { key: 'card:gehen:forms', direction: 'forms' });
+		const file = { ...valid, records: [forms] };
+
+		expect(parseExport(JSON.stringify(file))).toEqual({ ok: true, data: file });
 	});
 
 	it('keeps the limits a backup holds', () => {

@@ -2,7 +2,7 @@ import { z } from 'zod';
 import { LEVELS } from '#lib/levels.ts';
 import { LimitSchema } from '#lib/scheduling/limits.ts';
 
-const DirectionSchema = z.enum(['de-en', 'en-de']);
+const DirectionSchema = z.enum(['de-en', 'en-de', 'forms']);
 
 export type Direction = z.infer<typeof DirectionSchema>;
 
@@ -54,7 +54,7 @@ export const ReviewLogEntrySchema = z.strictObject({
 
 export type ReviewLogEntry = z.infer<typeof ReviewLogEntrySchema>;
 
-export const CURRENT_SCHEMA_VERSION = 2;
+export const CURRENT_SCHEMA_VERSION = 3;
 
 export const ProgressExportSchema = z
 	.strictObject({

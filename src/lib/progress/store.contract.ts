@@ -41,6 +41,16 @@ export function runProgressStoreContract(name: string, makeHandle: () => StoreHa
 			second.close();
 		});
 
+		it('keeps a verb forms record', async () => {
+			const store = await makeHandle().open();
+			const record = cardRecord('gehen', { key: 'card:gehen:forms', direction: 'forms' });
+
+			await store.putRecord(record);
+
+			expect(await store.getRecord(record.key)).toEqual(record);
+			store.close();
+		});
+
 		it('lists all records', async () => {
 			const store = await makeHandle().open();
 			await store.putRecord(cardRecord('essen'));
@@ -116,7 +126,7 @@ export function runProgressStoreContract(name: string, makeHandle: () => StoreHa
 			const data = await store.exportData('2026-01-01T00:00:00.000Z');
 
 			expect(data).toEqual({
-				schemaVersion: 2,
+				schemaVersion: 3,
 				exportedAt: '2026-01-01T00:00:00.000Z',
 				settings: { level: 'A2', newPerDay: DEFAULT_LIMITS },
 				records: [record],

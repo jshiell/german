@@ -36,11 +36,34 @@ describe('export as text', () => {
 	});
 });
 
+describe('a version 1 database', () => {
+	it('is upgraded to version 2 and keeps its rows', async () => {
+		const name = newName();
+		const old = await openDB(name, 1, {
+			upgrade(database) {
+				database.createObjectStore('records', { keyPath: 'key' });
+				database.createObjectStore('reviewLog', { autoIncrement: true });
+				database.createObjectStore('settings');
+			}
+		});
+		await old.put('records', cardRecord('brot'));
+		old.close();
+
+		const store = await openProgressStore({ name });
+
+		expect(await store.listRecords()).toEqual([cardRecord('brot')]);
+		store.close();
+		const raw = await openDB(name);
+		expect(raw.version).toBe(2);
+		raw.close();
+	});
+});
+
 async function storeWithBadRow(name: string) {
 	const first = await openProgressStore({ name });
 	await first.putRecord(cardRecord('brot'));
 	first.close();
-	const raw = await openDB(name, 1);
+	const raw = await openDB(name);
 	await raw.put('records', cardRecord('essen', { key: 'card:trinken:de-en' }));
 	raw.close();
 	return openProgressStore({ name });
@@ -84,7 +107,7 @@ async function storeWithBadEntries(name: string, bad: unknown[]) {
 	const first = await openProgressStore({ name });
 	await first.saveReview({ record: cardRecord('brot'), entry: goodEntry });
 	first.close();
-	const raw = await openDB(name, 1);
+	const raw = await openDB(name);
 	for (const entry of bad) await raw.add('reviewLog', entry);
 	raw.close();
 	return openProgressStore({ name });
@@ -151,7 +174,7 @@ describe('a malformed stored allowance', () => {
 		const name = newName();
 		const first = await openProgressStore({ name });
 		first.close();
-		const raw = await openDB(name, 1);
+		const raw = await openDB(name);
 		await raw.put('settings', { day: 5, cards: 'many' }, 'allowance');
 		raw.close();
 
@@ -167,7 +190,7 @@ describe('a malformed stored limit', () => {
 		const name = newName();
 		const first = await openProgressStore({ name });
 		first.close();
-		const raw = await openDB(name, 1);
+		const raw = await openDB(name);
 		await raw.put('settings', 'many', 'newCardsPerDay');
 		await raw.put('settings', -3, 'newPointsPerDay');
 		raw.close();
@@ -219,7 +242,7 @@ describe('a connection that closes', () => {
 		const name = newName();
 		const store = await openProgressStore({ name });
 		await deleteDB(name);
-		(await openDB(name, 2)).close();
+		(await openDB(name, 99)).close();
 		await expect(store.getLevel()).rejects.toMatchObject({ name: 'VersionError' });
 		await deleteDB(name);
 
@@ -244,7 +267,7 @@ describe('a connection that closes', () => {
 		const name = newName();
 		const store = await openProgressStore({ name });
 		await deleteDB(name);
-		(await openDB(name, 2)).close();
+		(await openDB(name, 99)).close();
 
 		const read = store.getLevel();
 		store.close();

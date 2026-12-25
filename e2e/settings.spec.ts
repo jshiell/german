@@ -85,7 +85,7 @@ test('exporting downloads the progress and clears the reminder', async ({ page }
 
 	const text = await readFile((await download.path()) as string, 'utf8');
 	const exported = JSON.parse(text);
-	expect(exported.schemaVersion).toBe(2);
+	expect(exported.schemaVersion).toBe(3);
 	expect(exported.settings.level).toBe('A2');
 	expect(exported.settings.newPerDay).toEqual({ cards: 20, points: 3 });
 	expect(exported.records.map((r: { key: string }) => r.key)).toEqual(['card:essen:de-en']);
@@ -415,6 +415,12 @@ for (const { legend, name, initial, chosen } of limitGroups) {
 }
 
 for (const { version, settings, cards, points } of [
+	{
+		version: 3,
+		settings: { level: 'A2', newPerDay: { cards: 20, points: 3 } },
+		cards: 20,
+		points: 3
+	},
 	{
 		version: 2,
 		settings: { level: 'A2', newPerDay: { cards: 5, points: 3 } },

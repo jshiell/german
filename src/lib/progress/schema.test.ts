@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { KEY_PREFIX, recordKey } from '#lib/progress/schema.ts';
+import { KEY_PREFIX, ProgressRecordSchema, recordKey } from '#lib/progress/schema.ts';
 
 describe('recordKey', () => {
 	it('builds a card key from the item and direction', () => {
@@ -8,6 +8,22 @@ describe('recordKey', () => {
 
 	it('builds a point key from the item', () => {
 		expect(recordKey({ kind: 'point', itemId: 'p1' })).toBe('point:p1');
+	});
+});
+
+describe('ProgressRecordSchema', () => {
+	it('takes a verb forms card', () => {
+		const record = {
+			key: 'card:gehen:forms',
+			kind: 'card',
+			itemId: 'gehen',
+			direction: 'forms',
+			suspended: false,
+			schedule: {},
+			updatedAt: 1
+		};
+
+		expect(ProgressRecordSchema.safeParse(record).success).toBe(true);
 	});
 });
 
