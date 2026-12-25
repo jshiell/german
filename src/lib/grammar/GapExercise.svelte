@@ -25,7 +25,7 @@
 		entry: PointEntry;
 		/** Reviews of this point so far, which picks the sentence and the option order. */
 		reps: number;
-		/** Saves a grade; returns nothing if it was not saved. */
+		/** Takes a grade, saving it if the session saves; returns nothing if that failed. */
 		grade: (grade: GradeName) => Promise<{ reps: number } | undefined>;
 		/** Takes the review count after a save. */
 		onreps: (key: string, reps: number) => void;

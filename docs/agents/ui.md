@@ -3,7 +3,7 @@
 ## Dashboard
 
 - The home page adds no `<li>`: `home.spec.ts` asserts the level list. Its study, practise and review link names must not contain "Flashcards", "Grammar" or "Settings", which that spec finds by substring.
-- The streak and progress lines share one panel and the links sit outside it. The review link follows the panel, and the weak spots link, which counts every level, follows the review link; with no level stored it sits between the panel and the status sentence, which is not a second Settings link.
+- The streak and progress lines share one panel and the links sit outside it. The review link follows the panel, and the weak spots link, which counts every level, follows the review link; with no level stored both sit between the panel and the status sentence, which is not a second Settings link.
 - The gender drill writes no log, so it does not extend the streak.
 - Days follow the device's current time zone, so travel can merge or split days. This is a documented limit, not a bug to fix.
 
@@ -34,7 +34,7 @@
 - Controls are at least 44px high (inline word buttons excepted) and prompts at least 24px. Inputs keep 16px text so iOS does not zoom.
 - A `<ul>` whose markers are removed gets `role="list"`, because WebKit drops list semantics from `list-style: none`.
 - The `.status` class is a muted note, not the `role="status"` live region.
-- Styling adds no `<li>`, heading or link text, and keeps DOM order, except that on home the progress panel comes before the review, study and practise links.
+- Styling adds no `<li>`, heading or link text, and keeps DOM order, except that on home the progress panel comes before the review, weak spots, study and practise links.
 - Narrow widths run in desktop Chromium, so they check layout width only. Behaviour on phones and tablets is unverified.
 
 ## Accessibility and hosting

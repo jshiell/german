@@ -32,7 +32,7 @@
 		typed: boolean;
 		/** Whether to take the German word down by ear; held by the parent, as `typed` is. */
 		listen: boolean;
-		/** Saves a grade; returns nothing if it was not saved. */
+		/** Takes a grade, saving it if the session saves; returns nothing if that failed. */
 		grade: (grade: GradeName) => Promise<object | undefined>;
 		/** Suspends the card; left out where nothing is saved. */
 		suspend?: () => Promise<boolean>;
