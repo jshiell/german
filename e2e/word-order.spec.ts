@@ -38,3 +38,16 @@ test('a sentence is built from its words and checked', async ({ page }) => {
 	await expect(sentence(page).getByRole('button')).toHaveCount(0);
 	await expect(check(page)).toBeDisabled();
 });
+
+test('a word tapped in the sentence goes back to the words', async ({ page }) => {
+	await page.goto('/grammar/e2e-order/practice');
+	await expect(page.getByTestId('order-prompt')).toBeVisible();
+	await build(page, 'heute', 'lese', 'ich', 'ein Buch');
+	await expect(check(page)).toBeEnabled();
+
+	await sentence(page).getByRole('button', { name: 'lese' }).click();
+
+	await expect(sentence(page).getByRole('button')).toHaveText(['Heute', 'ich', 'ein Buch']);
+	await expect(words(page).getByRole('button')).toHaveText(['lese']);
+	await expect(check(page)).toBeDisabled();
+});

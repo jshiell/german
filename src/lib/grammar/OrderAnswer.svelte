@@ -25,7 +25,7 @@
 
 <div class="order-words order-sentence" role="group" aria-label="Your sentence">
 	{#each picked as index, place (index)}
-		<button type="button">{shown[place]}</button>
+		<button type="button" onclick={() => picked.splice(place, 1)}>{shown[place]}</button>
 	{/each}
 </div>
 <div class="order-words" role="group" aria-label="Words" aria-describedby={describedby}>
