@@ -33,6 +33,10 @@
 	/** A wrong answer stays unsaved until it is moved on from, so it can still be overridden. */
 	let feedback = $state<{ result: MarkResult; answer: string; saved: boolean } | null>(null);
 
+	const asksForms = $derived(card.direction === 'forms');
+	/** The verb forms card shows the lemma, as a `de-en` card does, so a cue tells them apart. */
+	const promptIds = $derived(asksForms ? 'card-cue card-front' : 'card-front');
+
 	const GRADES: { grade: GradeName; label: string }[] = [
 		{ grade: 'again', label: 'Again' },
 		{ grade: 'hard', label: 'Hard' },
@@ -80,6 +84,9 @@
 	</div>
 {/snippet}
 
+{#if asksForms}
+	<p id="card-cue" class="muted" data-testid="cue">Verb forms (er/sie/es)</p>
+{/if}
 {#if card.direction === 'de-en'}
 	<GermanText
 		text={card.front}
@@ -89,7 +96,9 @@
 		data-testid="front"
 	/>
 {:else}
-	<p id="card-front" class="prompt" data-testid="front">{card.front}</p>
+	<p id="card-front" class="prompt" lang={asksForms ? 'de' : undefined} data-testid="front">
+		{card.front}
+	</p>
 {/if}
 <div role="status">
 	{#if feedback}
@@ -115,7 +124,9 @@
 	{#if card.direction === 'en-de'}
 		<GermanText text={card.back} id="card-back" class="answer" data-testid="back" />
 	{:else}
-		<p id="card-back" class="answer" data-testid="back">{card.back}</p>
+		<p id="card-back" class="answer" lang={asksForms ? 'de' : undefined} data-testid="back">
+			{card.back}
+		</p>
 	{/if}
 	{@render details(card)}
 	<div class="grades" role="group" aria-label="Grade">
@@ -138,7 +149,7 @@
 {:else}
 	<button
 		type="button"
-		aria-describedby="card-front"
+		aria-describedby={promptIds}
 		use:focusOnMount
 		onclick={() => (revealed = true)}
 	>

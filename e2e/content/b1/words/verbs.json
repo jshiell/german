@@ -1,0 +1,20 @@
+{
+	"level": "B1",
+	"topic": "verbs",
+	"words": [
+		{
+			"id": "e2e-gehen",
+			"lemma": "gehen",
+			"pos": "verb",
+			"gloss": "to go",
+			"example": { "de": "Wir gehen heute.", "en": "We are going today." },
+			"reviewed": true,
+			"forms": {
+				"present": ["geht"],
+				"past": ["ging"],
+				"perfect": ["ist gegangen"],
+				"reviewed": true
+			}
+		}
+	]
+}
