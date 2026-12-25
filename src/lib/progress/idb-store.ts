@@ -1,5 +1,6 @@
 import { isLevel, type Level } from '#lib/levels.ts';
 import { parseAllowance } from '#lib/scheduling/allowance.ts';
+import { DEFAULT_LIMITS, type Limits, LimitSchema } from '#lib/scheduling/limits.ts';
 import { type IDBPDatabase, type IDBPTransaction, openDB } from 'idb';
 import {
 	CURRENT_SCHEMA_VERSION,
@@ -58,6 +59,14 @@ function validEntries(rows: unknown[]): ReviewLogEntry[] {
 
 function toLevel(value: unknown): Level | null {
 	return typeof value === 'string' && isLevel(value) ? value : null;
+}
+
+/** The `settings` key of each daily limit; one each, so that two saves cannot overwrite each other. */
+const LIMIT_KEYS = { cards: 'newCardsPerDay', points: 'newPointsPerDay' } as const;
+
+function toLimit(value: unknown, kind: keyof Limits): number {
+	const parsed = LimitSchema.safeParse(value);
+	return parsed.success ? parsed.data : DEFAULT_LIMITS[kind];
 }
 
 export async function openProgressStore({ name }: { name: string }): Promise<ProgressStore> {
@@ -152,6 +161,18 @@ export async function openProgressStore({ name }: { name: string }): Promise<Pro
 		},
 		async setAllowance(allowance) {
 			await (await connect()).put('settings', allowance, 'allowance');
+		},
+		async getLimits() {
+			const db = await connect();
+			const [cards, points] = await Promise.all([
+				db.get('settings', LIMIT_KEYS.cards),
+				db.get('settings', LIMIT_KEYS.points)
+			]);
+			return { cards: toLimit(cards, 'cards'), points: toLimit(points, 'points') };
+		},
+		async setLimit(kind, value) {
+			const valid = LimitSchema.parse(value);
+			await (await connect()).put('settings', valid, LIMIT_KEYS[kind]);
 		},
 		async hasProgress() {
 			const db = await connect();

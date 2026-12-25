@@ -162,6 +162,23 @@ describe('a malformed stored allowance', () => {
 	});
 });
 
+describe('a malformed stored limit', () => {
+	it('reads as the default', async () => {
+		const name = newName();
+		const first = await openProgressStore({ name });
+		first.close();
+		const raw = await openDB(name, 1);
+		await raw.put('settings', 'many', 'newCardsPerDay');
+		await raw.put('settings', -3, 'newPointsPerDay');
+		raw.close();
+
+		const store = await openProgressStore({ name });
+
+		expect(await store.getLimits()).toEqual({ cards: 10, points: 5 });
+		store.close();
+	});
+});
+
 describe('a connection that closes', () => {
 	it('reopens after the database is deleted', async () => {
 		const name = newName();

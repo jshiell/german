@@ -3,6 +3,7 @@ import type { Level } from '#lib/levels.ts';
 import type { ProgressRecord } from '#lib/progress/schema.ts';
 import { recordKey } from '#lib/progress/schema.ts';
 import type { ProgressStore } from '#lib/progress/store.ts';
+import { DEFAULT_LIMITS } from '#lib/scheduling/limits.ts';
 
 export interface StoreHandle {
 	open(): Promise<ProgressStore>;
@@ -231,6 +232,38 @@ export function runProgressStoreContract(name: string, makeHandle: () => StoreHa
 
 				expect(JSON.stringify(data)).not.toContain('777');
 				expect(await store.getAllowance()).toEqual(granted);
+				store.close();
+			});
+		});
+
+		describe('daily limits', () => {
+			it('are the defaults in a new store', async () => {
+				const store = await makeHandle().open();
+
+				expect(await store.getLimits()).toEqual(DEFAULT_LIMITS);
+				store.close();
+			});
+
+			it('are set one at a time and kept after reopen', async () => {
+				const handle = makeHandle();
+				const first = await handle.open();
+				await first.setLimit('cards', 20);
+				first.close();
+
+				const second = await handle.open();
+
+				expect(await second.getLimits()).toEqual({ cards: 20, points: DEFAULT_LIMITS.points });
+				await second.setLimit('points', 0);
+				expect(await second.getLimits()).toEqual({ cards: 20, points: 0 });
+				second.close();
+			});
+
+			it('reject a number that is not a whole count', async () => {
+				const store = await makeHandle().open();
+
+				await expect(store.setLimit('cards', -1)).rejects.toThrow();
+				await expect(store.setLimit('points', 1.5)).rejects.toThrow();
+				expect(await store.getLimits()).toEqual(DEFAULT_LIMITS);
 				store.close();
 			});
 		});
