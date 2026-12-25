@@ -1,0 +1,40 @@
+import { expect, test, type Page } from '@playwright/test';
+import { clickTwice, reviewLogCount } from './seed.ts';
+
+const sentence = (page: Page) => page.getByRole('group', { name: 'Your sentence' });
+const words = (page: Page) => page.getByRole('group', { name: 'Words' });
+const check = (page: Page) => page.getByRole('button', { name: 'Check' });
+
+async function build(page: Page, ...tiles: string[]) {
+	for (const tile of tiles) {
+		await words(page).getByRole('button', { name: tile, exact: true }).first().click();
+	}
+}
+
+test('a sentence is built from its words and checked', async ({ page }) => {
+	await page.goto('/grammar/e2e-order/practice');
+	await expect(page.getByTestId('order-prompt')).toHaveText('Today I am reading a book.');
+	await expect(words(page).getByRole('button')).toHaveText(['ein Buch', 'ich', 'heute', 'lese']);
+	await expect(check(page)).toBeDisabled();
+
+	await build(page, 'heute', 'lese', 'ich', 'ein Buch');
+
+	await expect(sentence(page).getByRole('button')).toHaveText(['Heute', 'lese', 'ich', 'ein Buch']);
+	await expect(words(page).getByRole('button')).toHaveCount(0);
+	await clickTwice(check(page));
+	await expect(page.getByTestId('feedback')).toHaveText('Correct');
+	await expect(page.getByTestId('filled')).toHaveText('Heute lese ich ein Buch.');
+	expect(await reviewLogCount(page)).toBe(1);
+
+	await page.getByRole('button', { name: 'Next' }).click();
+
+	await expect(words(page).getByRole('button')).toHaveText([
+		'schlafe',
+		'ich',
+		'und',
+		'lese',
+		'ich'
+	]);
+	await expect(sentence(page).getByRole('button')).toHaveCount(0);
+	await expect(check(page)).toBeDisabled();
+});

@@ -1,0 +1,29 @@
+{
+	"id": "e2e-order",
+	"level": "B1",
+	"title": "word order",
+	"explanation": "The verb comes second.",
+	"reviewed": true,
+	"items": [
+		{
+			"id": "e2e-order-buch",
+			"type": "order",
+			"translation": "Today I am reading a book.",
+			"tiles": ["ein Buch", "ich", "heute", "lese"],
+			"accepted": [
+				"Heute lese ich ein Buch.",
+				"Ich lese heute ein Buch.",
+				"Ein Buch lese ich heute."
+			],
+			"reviewed": true
+		},
+		{
+			"id": "e2e-order-schlafe",
+			"type": "order",
+			"translation": "I read and I sleep.",
+			"tiles": ["schlafe", "ich", "und", "lese", "ich"],
+			"accepted": ["Ich lese und ich schlafe."],
+			"reviewed": true
+		}
+	]
+}

@@ -6,6 +6,7 @@
 	import { genderNote } from '#lib/grammar/gender-note.ts';
 	import { fillGap, gapGrade, markGap } from '#lib/grammar/gap.ts';
 	import { choiceOptions } from '#lib/grammar/options.ts';
+	import OrderAnswer from '#lib/grammar/OrderAnswer.svelte';
 	import { itemFor, type PointEntry } from '#lib/grammar/points.ts';
 	import AnswerForm from '#lib/marking/AnswerForm.svelte';
 	import Feedback from '#lib/marking/Feedback.svelte';
@@ -122,4 +123,7 @@
 			{/each}
 		</div>
 	{/if}
+{:else}
+	<p id="order-prompt" class="prompt" data-testid="order-prompt">{item.translation}</p>
+	<OrderAnswer tiles={item.tiles} describedby="order-prompt" onsubmit={check} />
 {/if}
