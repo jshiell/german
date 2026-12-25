@@ -1,4 +1,4 @@
-import { expect, test } from '@playwright/test';
+import { expect, test, type Locator } from '@playwright/test';
 import { useUpAllowance } from './seed.ts';
 
 // Every key press follows an `await expect(...).toBeFocused()`: saves are async, and a key sent
@@ -208,4 +208,43 @@ test('a word can be marked known with the keyboard alone', async ({ page }) => {
 
 	await expect(page.getByTestId('front')).toHaveText('die Milch');
 	await expect(reveal).toBeFocused();
+});
+
+test('a word-order sentence can be built and corrected with the keyboard alone', async ({
+	page
+}) => {
+	const word = (name: string) =>
+		page.getByRole('group', { name: 'Words' }).getByRole('button', { name, exact: true });
+	const built = (name: string) =>
+		page.getByRole('group', { name: 'Your sentence' }).getByRole('button', { name, exact: true });
+	const check = page.getByRole('button', { name: 'Check' });
+	const press = async (key: string, target: Locator) => {
+		await page.keyboard.press(key);
+		await expect(target).toBeFocused();
+	};
+
+	await page.goto('/grammar/e2e-order/practice');
+	await expect(page.getByTestId('order-prompt')).toBeVisible();
+	await press('Tab', page.getByRole('link', { name: 'Back to home' }));
+	await press('Tab', word('ein Buch'));
+	await press('Tab', word('ich'));
+	await press('Tab', word('heute'));
+
+	// The focus stays where the added word was.
+	await press('Enter', word('lese'));
+	await press('Shift+Tab', word('ich'));
+	await press('Enter', word('lese'));
+
+	await press('Shift+Tab', word('ein Buch'));
+	await press('Shift+Tab', built('ich'));
+	await press('Enter', word('ich'));
+
+	await press('Tab', word('lese'));
+	await press('Enter', word('ich'));
+	await press('Enter', word('ein Buch'));
+	await press('Enter', check);
+	await expect(check).toHaveAccessibleDescription('Heute lese ich ein Buch');
+
+	await press('Enter', page.getByRole('button', { name: 'Next' }));
+	await expect(page.getByTestId('feedback')).toContainText('Correct');
 });
