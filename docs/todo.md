@@ -21,7 +21,6 @@ From a read of the app code, the roadmap and the content structure on 2026-12-23
 ### Useful additions
 
 12. **Short reading texts with questions.** Most useful at B1 and B2, with the existing clickable definitions. Needs a lot of writing and review.
-13. **Clearer progress.** Home shows only "started"; add "learned" and a forecast of upcoming reviews.
 
 ### Not suggested for now
 

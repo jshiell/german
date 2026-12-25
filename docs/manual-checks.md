@@ -6,9 +6,15 @@ Checks only a person can do. Never mark one verified without evidence.
 
 ### Home page speed on a phone (plan 55)
 
-- **Check:** the home page stays quick with a large review log, including the count of what is due at every level (plan 64) and of the weak spots from the whole log (plan 72). Plan 55's part has been timed only in Node; the all-level count has not been timed.
+- **Check:** the home page stays quick with a large review log, including the count of what is due at every level (plan 64), of the weak spots from the whole log (plan 72) and of the forecast, which counts every level a second time (plan 75). Plan 55's part has been timed only in Node; the all-level count has not been timed.
 - **Steps:** on a phone, import a backup with a few hundred started cards and a few thousand reviews, finish the day's session, then open the home page.
-- **Expected:** the progress counts and streak appear without a noticeable wait.
+- **Expected:** the progress counts, streak and forecast appear without a noticeable wait.
+
+### The forecast on a phone (plan 75)
+
+- **Check:** the home page with the table of coming reviews reads well.
+- **Steps:** on a phone, study a few cards, then open the home page and scroll below the links. Look in both light and dark schemes.
+- **Expected:** each date sits clearly beside its count, and the table does not crowd the links above it.
 
 ### Choosing the same file again after a failed import (plan 56)
 
