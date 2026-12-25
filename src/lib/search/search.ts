@@ -63,6 +63,11 @@ function folds(text: string): [string, string] {
 	return [stripped, spelled];
 }
 
+/** The text without an article or "to" in front of it, unless that is all there is. */
+function withoutLead(text: string): string {
+	return text.replace(/^(der|die|das|to|the) (?=.)/i, '');
+}
+
 /** Each meaning in a gloss, without its bracketed notes and leading "to" or "the". */
 function meanings(gloss: string): string[] {
 	return gloss
@@ -77,6 +82,8 @@ function terms({ lemma, plural, forms, alternatives = [], gloss }: Word): string
 	const perfect = forms?.perfect ?? [];
 	return [
 		lemma,
+		// A lemma may be a phrase that starts with one, as the query is compared without it.
+		withoutLead(lemma),
 		...(lemma.startsWith('sich ') ? [lemma.slice('sich '.length)] : []),
 		...(plural ? [plural] : []),
 		...(forms ? [...forms.present, ...forms.past] : []),
@@ -85,12 +92,6 @@ function terms({ lemma, plural, forms, alternatives = [], gloss }: Word): string
 		...alternatives.map((alternative) => alternative.replace(ARTICLE_PREFIX, '')),
 		...meanings(gloss)
 	];
-}
-
-/** The query without an article or "to" in front of it, unless that is all there is. */
-function bareQuery(query: string): string {
-	const text = query.trim().replace(/\s+/g, ' ');
-	return text.replace(/^(der|die|das|to|the) (?=.)/i, '');
 }
 
 const LETTER = /[\p{L}\p{N}]/u;
@@ -149,7 +150,7 @@ export function createSearch(content: Content): (query: string) => SearchResults
 	const glossary = new Map(content.glossary?.map((entry) => [lower(entry.form), entry]));
 
 	return (query) => {
-		const bare = bareQuery(query);
+		const bare = withoutLead(query.trim().replace(/\s+/g, ' '));
 		if (bare.length < MIN_LENGTH) {
 			return { short: true, words: matches([], 0), points: matches([], 0) };
 		}

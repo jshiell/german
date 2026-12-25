@@ -96,6 +96,16 @@ describe('the other spellings of a word', () => {
 		expect(lemmas(query, bread, drink, go)).toContain(expected.lemma);
 	});
 
+	it.each(['Das stimmt', 'die Verantwortung übernehmen'])(
+		'ranks "%s", a lemma that starts with an article, as a whole term',
+		(lemma) => {
+			const bare = lemma.replace(/^\S+ /, '');
+			const other = word('other', { gloss: `${bare} nicht` });
+
+			expect(lemmas(lemma, other, word(lemma))[0]).toBe(lemma);
+		}
+	);
+
 	it('keeps a leading article that is all that was typed', () => {
 		expect(lemmas('die', word('sterben', { gloss: 'to die' }))).toEqual(['sterben']);
 	});
