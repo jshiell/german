@@ -406,3 +406,48 @@ for (const { legend, name, initial, chosen } of limitGroups) {
 		await expect(page.getByText(`${name} limit saved`)).toHaveCount(0);
 	});
 }
+
+function limitRadio(page: Page, legend: string, value: string) {
+	return page.getByRole('group', { name: legend }).getByRole('radio', { name: value, exact: true });
+}
+
+for (const { version, settings, cards, points } of [
+	{
+		version: 2,
+		settings: { level: 'A2', newPerDay: { cards: 5, points: 3 } },
+		cards: 5,
+		points: 3
+	},
+	{ version: 1, settings: { level: 'A2' }, cards: 10, points: 5 }
+]) {
+	test(`importing a version ${version} backup moves the limit radios`, async ({ page }) => {
+		await page.goto('/settings');
+		await limitRadio(page, 'New cards a day', '20').check();
+		await expect(page.getByText('Card limit saved')).toBeVisible();
+		await limitRadio(page, 'New grammar points a day', '10').check();
+		await expect(page.getByText('Grammar limit saved')).toBeVisible();
+
+		await page
+			.getByLabel('Import progress')
+			.setInputFiles(exportFile({ ...validExport, schemaVersion: version, settings }));
+
+		await expect(page.getByText('Progress imported')).toBeVisible();
+		await expect(limitRadio(page, 'New cards a day', String(cards))).toBeChecked();
+		await expect(limitRadio(page, 'New grammar points a day', String(points))).toBeChecked();
+		await expect(page.getByText(/limit saved/)).toHaveCount(0);
+	});
+}
+
+test('an import clears an earlier limit error', async ({ page }) => {
+	await page.goto('/settings');
+	await expect(limitRadio(page, 'New cards a day', '10')).toBeChecked();
+	await breakStorage(page, 'put');
+	await limitRadio(page, 'New cards a day', '20').click();
+	await expect(page.getByRole('alert')).toContainText('Card limit not saved');
+	await repairStorage(page);
+
+	await page.getByLabel('Import progress').setInputFiles(exportFile(validExport));
+
+	await expect(page.getByText('Progress imported')).toBeVisible();
+	await expect(page.getByRole('alert')).toHaveCount(0);
+});

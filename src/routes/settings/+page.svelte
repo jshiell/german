@@ -67,6 +67,8 @@
 			const store = await getProgressStore();
 			await store.replaceAll(result.data);
 			level.replace(result.data.settings.level);
+			cardLimit.replace(result.data.settings.newPerDay.cards);
+			pointLimit.replace(result.data.settings.newPerDay.points);
 		} catch (error) {
 			importError = errorMessage(error);
 			return;
