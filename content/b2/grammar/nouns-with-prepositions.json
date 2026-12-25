@@ -47,6 +47,31 @@
 			"accepted": ["über"],
 			"distractors": ["an", "vor", "mit"],
 			"reviewed": true
+		},
+		{
+			"id": "nouns-with-prepositions-suche",
+			"type": "typed",
+			"sentence": "Die Suche ___ einer Wohnung dauert lange. (preposition)",
+			"translation": "The search for a flat is taking a long time.",
+			"accepted": ["nach"],
+			"reviewed": false
+		},
+		{
+			"id": "nouns-with-prepositions-lust",
+			"type": "typed",
+			"sentence": "Ich habe keine Lust ___ Arbeit. (preposition)",
+			"translation": "I do not feel like working.",
+			"accepted": ["auf"],
+			"reviewed": false
+		},
+		{
+			"id": "nouns-with-prepositions-zweifel",
+			"type": "choice",
+			"sentence": "Es gibt keinen Zweifel ___ seiner Schuld.",
+			"translation": "There is no doubt about his guilt.",
+			"accepted": ["an"],
+			"distractors": ["auf", "über", "nach"],
+			"reviewed": false
 		}
 	]
 }

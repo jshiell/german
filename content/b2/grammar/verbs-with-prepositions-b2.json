@@ -47,6 +47,31 @@
 			"accepted": ["vor"],
 			"distractors": ["von", "über", "gegen"],
 			"reviewed": true
+		},
+		{
+			"id": "verbs-with-prepositions-b2-beschweren",
+			"type": "typed",
+			"sentence": "Ich habe mich beim Chef ___ den Lärm beschwert. (preposition)",
+			"translation": "I complained to the boss about the noise.",
+			"accepted": ["über"],
+			"reviewed": false
+		},
+		{
+			"id": "verbs-with-prepositions-b2-beziehen",
+			"type": "typed",
+			"sentence": "Ich beziehe mich ___ Ihren Brief vom Montag. (preposition)",
+			"translation": "I am referring to your letter of Monday.",
+			"accepted": ["auf"],
+			"reviewed": false
+		},
+		{
+			"id": "verbs-with-prepositions-b2-gehoeren",
+			"type": "choice",
+			"sentence": "Er gehört ___ den besten Spielern.",
+			"translation": "He is one of the best players.",
+			"accepted": ["zu"],
+			"distractors": ["an", "bei", "von"],
+			"reviewed": false
 		}
 	]
 }

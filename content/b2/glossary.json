@@ -5961,6 +5961,30 @@
 			"base": "Kranke, weak ending",
 			"meaning": "sick person",
 			"reviewed": false
+		},
+		{
+			"form": "erinnert",
+			"base": "erinnern",
+			"meaning": "remembers, reminds",
+			"reviewed": false
+		},
+		{
+			"form": "spielern",
+			"base": "Spieler, dative plural",
+			"meaning": "players",
+			"reviewed": false
+		},
+		{
+			"form": "lasse",
+			"base": "lassen, ich form",
+			"meaning": "let, have (something done)",
+			"reviewed": false
+		},
+		{
+			"form": "beschwert",
+			"base": "beschweren, past participle",
+			"meaning": "complained",
+			"reviewed": false
 		}
 	]
 }

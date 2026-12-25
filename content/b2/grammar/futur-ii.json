@@ -47,6 +47,31 @@
 			"translation": "By tomorrow the guests will already have left.",
 			"accepted": ["abgereist"],
 			"reviewed": true
+		},
+		{
+			"id": "futur-ii-angekommen",
+			"type": "typed",
+			"sentence": "Er wird inzwischen wohl ___ sein. (ankommen)",
+			"translation": "He will probably have arrived by now.",
+			"accepted": ["angekommen"],
+			"reviewed": false
+		},
+		{
+			"id": "futur-ii-gelernt",
+			"type": "typed",
+			"sentence": "Bis zur Prüfung werde ich alles ___ haben. (lernen)",
+			"translation": "By the exam I will have learned everything.",
+			"accepted": ["gelernt"],
+			"reviewed": false
+		},
+		{
+			"id": "futur-ii-verstanden",
+			"type": "choice",
+			"sentence": "Du ___ das sicher falsch verstanden haben.",
+			"translation": "You will surely have misunderstood that.",
+			"accepted": ["wirst"],
+			"distractors": ["wird", "werde", "werden"],
+			"reviewed": false
 		}
 	]
 }

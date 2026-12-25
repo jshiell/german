@@ -47,6 +47,31 @@
 			"accepted": ["reparieren"],
 			"distractors": ["repariere", "reparierte", "zu reparieren"],
 			"reviewed": true
+		},
+		{
+			"id": "lassen-causative-pizza",
+			"type": "typed",
+			"sentence": "Ich ___ mir heute eine Pizza bringen. (lassen, present)",
+			"translation": "I am having a pizza delivered today.",
+			"accepted": ["lasse"],
+			"reviewed": false
+		},
+		{
+			"id": "lassen-causative-chef",
+			"type": "typed",
+			"sentence": "Der Chef ___ uns gestern lange warten. (lassen, past)",
+			"translation": "The boss kept us waiting for a long time yesterday.",
+			"accepted": ["ließ"],
+			"reviewed": false
+		},
+		{
+			"id": "lassen-causative-waschen",
+			"type": "choice",
+			"sentence": "Er lässt sein Auto jede Woche ___.",
+			"translation": "He has his car washed every week.",
+			"accepted": ["waschen"],
+			"distractors": ["wäscht", "gewaschen", "zu waschen"],
+			"reviewed": false
 		}
 	]
 }

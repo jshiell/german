@@ -47,6 +47,31 @@
 			"translation": "The neighbour must have earned a lot of money, judging by how he lives.",
 			"accepted": ["muss"],
 			"reviewed": true
+		},
+		{
+			"id": "modal-verbs-subjective-schluessel",
+			"type": "typed",
+			"sentence": "Ich finde meinen Schlüssel nicht. Er ___ noch im Auto liegen. (können, possibility)",
+			"translation": "I cannot find my key. It could still be in the car.",
+			"accepted": ["könnte", "kann"],
+			"reviewed": false
+		},
+		{
+			"id": "modal-verbs-subjective-restaurant",
+			"type": "typed",
+			"sentence": "Das neue Restaurant ___ sehr gut sein. (sollen, people say so)",
+			"translation": "The new restaurant is said to be very good.",
+			"accepted": ["soll"],
+			"reviewed": false
+		},
+		{
+			"id": "modal-verbs-subjective-gelesen",
+			"type": "choice",
+			"sentence": "Sie ___ das Buch schon dreimal gelesen haben, aber sie erinnert sich an nichts. (the subject claims it)",
+			"translation": "She claims to have read the book three times, but she remembers nothing.",
+			"accepted": ["will"],
+			"distractors": ["soll", "muss", "darf"],
+			"reviewed": false
 		}
 	]
 }
