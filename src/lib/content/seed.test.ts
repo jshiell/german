@@ -91,7 +91,7 @@ describe('seed content', () => {
 		}
 	});
 
-	const ORDER_POINTS = ['verb-second'];
+	const ORDER_POINTS = ['verb-second', 'separable-verbs'];
 
 	it.each(ORDER_POINTS)('asks for a built sentence as items 2, 4 and 6 of %s', (id) => {
 		const items = content.grammar.find((p) => p.id === id)?.items ?? [];

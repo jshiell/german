@@ -14,6 +14,14 @@
 			"reviewed": true
 		},
 		{
+			"id": "separable-verbs-order-aufstehen",
+			"type": "order",
+			"translation": "We are getting up late today.",
+			"tiles": ["spät", "wir", "auf", "stehen", "heute"],
+			"accepted": ["Wir stehen heute spät auf.", "Heute stehen wir spät auf."],
+			"reviewed": true
+		},
+		{
 			"id": "separable-verbs-anrufen",
 			"type": "choice",
 			"sentence": "Er ___ seine Mutter an. (anrufen)",
@@ -23,11 +31,32 @@
 			"reviewed": true
 		},
 		{
+			"id": "separable-verbs-order-anrufen",
+			"type": "order",
+			"translation": "He is calling his mother this evening.",
+			"tiles": ["an", "seine Mutter", "er", "ruft", "heute Abend"],
+			"accepted": [
+				"Er ruft heute Abend seine Mutter an.",
+				"Heute Abend ruft er seine Mutter an.",
+				"Er ruft seine Mutter heute Abend an.",
+				"Seine Mutter ruft er heute Abend an."
+			],
+			"reviewed": true
+		},
+		{
 			"id": "separable-verbs-einkaufen",
 			"type": "typed",
 			"sentence": "Wir ___ heute im Supermarkt ein. (einkaufen)",
 			"translation": "We shop at the supermarket today.",
 			"accepted": ["kaufen"],
+			"reviewed": true
+		},
+		{
+			"id": "separable-verbs-order-ankommen",
+			"type": "order",
+			"translation": "The train arrives at nine o'clock.",
+			"tiles": ["um neun Uhr", "an", "der Zug", "kommt"],
+			"accepted": ["Der Zug kommt um neun Uhr an.", "Um neun Uhr kommt der Zug an."],
 			"reviewed": true
 		},
 		{
