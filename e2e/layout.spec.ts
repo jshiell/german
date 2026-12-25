@@ -402,6 +402,39 @@ test.describe('weak spots at 320px', () => {
 	});
 });
 
+test.describe('search results at 320px', () => {
+	test.use({ viewport: { width: 320, height: 800 } });
+
+	const overflow = (page: Page) =>
+		page.evaluate(
+			() => document.documentElement.scrollWidth - document.documentElement.clientWidth
+		);
+
+	test('a word open and a definition fit, with controls big enough to tap', async ({ page }) => {
+		await stubSpeech(page);
+		await page.goto('/search');
+		const box = page.getByRole('searchbox', { name: 'Search' });
+		await box.fill('brot');
+		const summary = page.locator('summary').first();
+		await summary.click();
+
+		for (const control of [
+			box,
+			summary,
+			page.getByRole('button', { name: 'Hear word' }),
+			page.getByRole('button', { name: 'Hear example' })
+		]) {
+			await expectTapTarget(control);
+		}
+		expect(await overflow(page)).toBeLessThanOrEqual(0);
+
+		await box.fill('bin');
+		await expect(page.getByTestId('glossary-match')).toBeVisible();
+		await expectTapTarget(box);
+		expect(await overflow(page)).toBeLessThanOrEqual(0);
+	});
+});
+
 async function expectInsideViewport(page: Page, targets: Locator) {
 	const width = await page.evaluate(() => document.documentElement.clientWidth);
 	const edges = await targets.evaluateAll((elements) =>

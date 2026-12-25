@@ -34,6 +34,20 @@ for (const colorScheme of ['light', 'dark'] as const) {
 		}
 
 		test.describe('interactive states have no axe violations', () => {
+			test('search results, a word open and a definition', async ({ page }) => {
+				await stubSpeech(page);
+				await page.goto('/search');
+				const box = page.getByRole('searchbox', { name: 'Search' });
+				await box.fill('brot');
+				await page.locator('summary').first().click();
+				await expect(page.getByRole('button', { name: 'Hear word' })).toBeVisible();
+				await expectNoViolations(page);
+
+				await box.fill('bin');
+				await expect(page.getByTestId('glossary-match')).toBeVisible();
+				await expectNoViolations(page);
+			});
+
 			test('a revealed card', async ({ page }) => {
 				await page.goto('/flashcards/a1-food/study');
 				await page.getByRole('button', { name: 'Reveal' }).click();
