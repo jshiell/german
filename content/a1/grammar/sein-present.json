@@ -46,6 +46,31 @@
 			"accepted": ["seid"],
 			"distractors": ["bist", "sind", "ist"],
 			"reviewed": true
+		},
+		{
+			"id": "sein-present-wetter",
+			"type": "typed",
+			"sentence": "Das Wetter ___ schön. (sein)",
+			"translation": "The weather is nice.",
+			"accepted": ["ist"],
+			"reviewed": false
+		},
+		{
+			"id": "sein-present-eltern",
+			"type": "typed",
+			"sentence": "Meine Eltern ___ in Berlin. (sein)",
+			"translation": "My parents are in Berlin.",
+			"accepted": ["sind"],
+			"reviewed": false
+		},
+		{
+			"id": "sein-present-herr",
+			"type": "choice",
+			"sentence": "Herr Weber, ___ Sie krank? (sein)",
+			"translation": "Mr Weber, are you ill?",
+			"accepted": ["sind"],
+			"distractors": ["bist", "seid", "ist"],
+			"reviewed": false
 		}
 	]
 }

@@ -52,6 +52,34 @@
 			"distractors": ["Die", "Das"],
 			"noun": { "word": "Hund", "gender": "masculine" },
 			"reviewed": true
+		},
+		{
+			"id": "definite-articles-frau",
+			"type": "typed",
+			"sentence": "___ Frau kommt aus Spanien. (the)",
+			"translation": "The woman comes from Spain.",
+			"accepted": ["Die"],
+			"noun": { "word": "Frau", "gender": "feminine" },
+			"reviewed": false
+		},
+		{
+			"id": "definite-articles-kind",
+			"type": "choice",
+			"sentence": "___ Kind ist müde. (the)",
+			"translation": "The child is tired.",
+			"accepted": ["Das"],
+			"distractors": ["Der", "Die"],
+			"noun": { "word": "Kind", "gender": "neuter" },
+			"reviewed": false
+		},
+		{
+			"id": "definite-articles-apfel",
+			"type": "typed",
+			"sentence": "___ Apfel ist rot. (the)",
+			"translation": "The apple is red.",
+			"accepted": ["Der"],
+			"noun": { "word": "Apfel", "gender": "masculine" },
+			"reviewed": false
 		}
 	]
 }

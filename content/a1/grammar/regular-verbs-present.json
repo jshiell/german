@@ -46,6 +46,31 @@
 			"translation": "The children come from Berlin.",
 			"accepted": ["kommen"],
 			"reviewed": true
+		},
+		{
+			"id": "regular-verbs-present-arbeiten",
+			"type": "typed",
+			"sentence": "Du ___ in einem Hotel. (arbeiten)",
+			"translation": "You work in a hotel.",
+			"accepted": ["arbeitest"],
+			"reviewed": false
+		},
+		{
+			"id": "regular-verbs-present-tanzen",
+			"type": "choice",
+			"sentence": "Ihr ___ sehr gut. (tanzen)",
+			"translation": "You (all) dance very well.",
+			"accepted": ["tanzt"],
+			"distractors": ["tanze", "tanzen"],
+			"reviewed": false
+		},
+		{
+			"id": "regular-verbs-present-hoeren",
+			"type": "typed",
+			"sentence": "Mein Bruder ___ gern Musik. (hören)",
+			"translation": "My brother likes listening to music.",
+			"accepted": ["hört"],
+			"reviewed": false
 		}
 	]
 }

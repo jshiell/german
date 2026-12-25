@@ -51,6 +51,34 @@
 			"accepted": ["ein"],
 			"noun": { "word": "Hund", "gender": "masculine" },
 			"reviewed": true
+		},
+		{
+			"id": "indefinite-articles-apfel",
+			"type": "typed",
+			"sentence": "Das ist ___ Apfel. (a)",
+			"translation": "That is an apple.",
+			"accepted": ["ein"],
+			"noun": { "word": "Apfel", "gender": "masculine" },
+			"reviewed": false
+		},
+		{
+			"id": "indefinite-articles-katze",
+			"type": "typed",
+			"sentence": "Anna hat ___ Katze. (a)",
+			"translation": "Anna has a cat.",
+			"accepted": ["eine"],
+			"noun": { "word": "Katze", "gender": "feminine" },
+			"reviewed": false
+		},
+		{
+			"id": "indefinite-articles-kind",
+			"type": "choice",
+			"sentence": "Da ist ___ Kind. (a)",
+			"translation": "There is a child.",
+			"accepted": ["ein"],
+			"distractors": ["eine", "einen"],
+			"noun": { "word": "Kind", "gender": "neuter" },
+			"reviewed": false
 		}
 	]
 }

@@ -59,7 +59,7 @@ describe('seed content', () => {
 		'possessives-ihr'
 	]);
 	const DETERMINER_ITEMS: [string, number][] = [
-		['A1', 25],
+		['A1', 34],
 		['A2', 17],
 		['B1', 17],
 		['B2', 3]
@@ -78,6 +78,34 @@ describe('seed content', () => {
 				.filter((item) => !EXEMPT_FROM_NOUN.has(item.id) && !item.noun)
 				.map((item) => item.id)
 		).toEqual([]);
+	});
+
+	// Extended batch by batch until every point is listed (plan 70).
+	const FILLED_POINTS: string[] = [
+		'sein-present',
+		'haben-present',
+		'regular-verbs-present',
+		'definite-articles',
+		'indefinite-articles',
+		'accusative'
+	];
+
+	it.each(FILLED_POINTS)('has at least 8 items in %s', (id) => {
+		expect(content.grammar.find((p) => p.id === id)?.items.length).toBeGreaterThanOrEqual(8);
+	});
+
+	it('gives no sentence twice within a grammar point', () => {
+		const completed = (item: (typeof content.grammar)[number]['items'][number]) =>
+			item.type === 'order'
+				? item.translation
+				: item.sentence.replace(/\s*\([^()]*\)$/, '').replace('___', item.accepted[0] ?? '');
+
+		const repeats = content.grammar.flatMap((p) => {
+			const sentences = p.items.map(completed);
+			return p.items.filter((_, i) => sentences.indexOf(sentences[i]!) !== i).map((i) => i.id);
+		});
+
+		expect(repeats).toEqual([]);
 	});
 
 	it('keeps language names out of the nouns, so the gender drill skips them', () => {

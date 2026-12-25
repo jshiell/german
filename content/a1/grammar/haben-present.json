@@ -46,6 +46,31 @@
 			"translation": "The children are hungry.",
 			"accepted": ["haben"],
 			"reviewed": true
+		},
+		{
+			"id": "haben-present-vater",
+			"type": "typed",
+			"sentence": "Mein Vater ___ ein Auto. (haben)",
+			"translation": "My father has a car.",
+			"accepted": ["hat"],
+			"reviewed": false
+		},
+		{
+			"id": "haben-present-ihr",
+			"type": "choice",
+			"sentence": "Ihr ___ einen Garten. (haben)",
+			"translation": "You (all) have a garden.",
+			"accepted": ["habt"],
+			"distractors": ["haben", "hast", "hat"],
+			"reviewed": false
+		},
+		{
+			"id": "haben-present-frau",
+			"type": "typed",
+			"sentence": "Frau Weber, ___ Sie Kinder? (haben)",
+			"translation": "Ms Weber, do you have children?",
+			"accepted": ["haben"],
+			"reviewed": false
 		}
 	]
 }

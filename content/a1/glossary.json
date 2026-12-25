@@ -1268,6 +1268,18 @@
 			"form": "noch",
 			"meaning": "still, yet; another, more; nor",
 			"reviewed": true
+		},
+		{
+			"form": "arbeitest",
+			"base": "arbeiten, du form",
+			"meaning": "work",
+			"reviewed": false
+		},
+		{
+			"form": "tanzt",
+			"base": "tanzen, du, er and ihr form",
+			"meaning": "dance; dances",
+			"reviewed": false
 		}
 	]
 }

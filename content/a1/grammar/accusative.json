@@ -51,6 +51,34 @@
 			"accepted": ["keinen"],
 			"noun": { "word": "Bruder", "gender": "masculine" },
 			"reviewed": true
+		},
+		{
+			"id": "accusative-apfel",
+			"type": "typed",
+			"sentence": "Mein Bruder isst ___ Apfel. (ein)",
+			"translation": "My brother is eating an apple.",
+			"accepted": ["einen"],
+			"noun": { "word": "Apfel", "gender": "masculine" },
+			"reviewed": false
+		},
+		{
+			"id": "accusative-buch",
+			"type": "choice",
+			"sentence": "Wir lesen ___ Buch. (das)",
+			"translation": "We are reading the book.",
+			"accepted": ["das"],
+			"distractors": ["den", "die", "der"],
+			"noun": { "word": "Buch", "gender": "neuter" },
+			"reviewed": false
+		},
+		{
+			"id": "accusative-baum",
+			"type": "typed",
+			"sentence": "Siehst du ___ Baum? (der)",
+			"translation": "Do you see the tree?",
+			"accepted": ["den"],
+			"noun": { "word": "Baum", "gender": "masculine" },
+			"reviewed": false
 		}
 	]
 }
