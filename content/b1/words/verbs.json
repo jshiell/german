@@ -11,7 +11,13 @@
 				"de": "Wir wollen Streit vermeiden.",
 				"en": "We want to avoid an argument."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["vermeidet"],
+				"past": ["vermied"],
+				"perfect": ["hat vermieden"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "versuchen",
@@ -34,7 +40,13 @@
 				"de": "Kannst du mir ein Restaurant empfehlen?",
 				"en": "Can you recommend a restaurant to me?"
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["empfiehlt"],
+				"past": ["empfahl"],
+				"perfect": ["hat empfohlen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "passieren",
@@ -102,7 +114,13 @@
 				"de": "Der Arzt hat ihm das Rauchen verboten.",
 				"en": "The doctor has forbidden him to smoke."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["verbietet"],
+				"past": ["verbot"],
+				"perfect": ["hat verboten"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "aendern",

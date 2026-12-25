@@ -65,7 +65,13 @@
 				"de": "Ich lade das Programm herunter.",
 				"en": "I am downloading the program."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["lädt herunter"],
+				"past": ["lud herunter"],
+				"perfect": ["hat heruntergeladen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "speichern",

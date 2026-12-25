@@ -76,7 +76,13 @@
 				"de": "Ich brate das Fleisch in der Pfanne.",
 				"en": "I fry the meat in the pan."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["brät"],
+				"past": ["briet"],
+				"perfect": ["hat gebraten"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "backen",
@@ -87,7 +93,13 @@
 				"de": "Am Wochenende backe ich einen Kuchen.",
 				"en": "At the weekend I bake a cake."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["backt", "bäckt"],
+				"past": ["backte"],
+				"perfect": ["hat gebacken"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "schneiden",
@@ -98,7 +110,13 @@
 				"de": "Schneide das Brot in Scheiben.",
 				"en": "Cut the bread into slices."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["schneidet"],
+				"past": ["schnitt"],
+				"perfect": ["hat geschnitten"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "wuerzen",

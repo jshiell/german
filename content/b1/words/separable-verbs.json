@@ -11,7 +11,13 @@
 				"de": "Er schließt die Tür immer ab.",
 				"en": "He always locks the door."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["schließt ab"],
+				"past": ["schloss ab"],
+				"perfect": ["hat abgeschlossen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "durchfuehren",
@@ -44,7 +50,13 @@
 				"de": "Gib nicht so schnell auf!",
 				"en": "Do not give up so quickly!"
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["gibt auf"],
+				"past": ["gab auf"],
+				"perfect": ["hat aufgegeben"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "vorhaben",
@@ -55,7 +67,13 @@
 				"de": "Was hast du am Wochenende vor?",
 				"en": "What are you planning for the weekend?"
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["hat vor"],
+				"past": ["hatte vor"],
+				"perfect": ["hat vorgehabt"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "stattfinden",
@@ -66,7 +84,13 @@
 				"de": "Das Konzert findet im Park statt.",
 				"en": "The concert takes place in the park."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["findet statt"],
+				"past": ["fand statt"],
+				"perfect": ["hat stattgefunden"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "ausgeben",
@@ -77,7 +101,13 @@
 				"de": "Sie gibt viel Geld für Kleidung aus.",
 				"en": "She spends a lot of money on clothes."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["gibt aus"],
+				"past": ["gab aus"],
+				"perfect": ["hat ausgegeben"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "ausfuellen",
@@ -99,7 +129,13 @@
 				"de": "Ich muss das Buch morgen zurückgeben.",
 				"en": "I have to give the book back tomorrow."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["gibt zurück"],
+				"past": ["gab zurück"],
+				"perfect": ["hat zurückgegeben"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "auspacken",
@@ -121,7 +157,13 @@
 				"de": "Ich muss noch darüber nachdenken.",
 				"en": "I still have to think about it."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["denkt nach"],
+				"past": ["dachte nach"],
+				"perfect": ["hat nachgedacht"],
+				"reviewed": false
+			}
 		}
 	]
 }

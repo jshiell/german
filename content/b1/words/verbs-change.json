@@ -88,7 +88,13 @@
 				"de": "Er genoss den Abend im Garten.",
 				"en": "He enjoyed the evening in the garden."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["genießt"],
+				"past": ["genoss"],
+				"perfect": ["hat genossen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "verhindern",

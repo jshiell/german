@@ -22,7 +22,13 @@
 				"de": "Sie bewirbt sich um eine Stelle als Ärztin.",
 				"en": "She is applying for a job as a doctor."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["bewirbt sich"],
+				"past": ["bewarb sich"],
+				"perfect": ["hat sich beworben"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "sich-verabreden",
@@ -44,7 +50,13 @@
 				"de": "Die beiden unterhalten sich über das Wetter.",
 				"en": "The two of them are chatting about the weather."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["unterhält sich"],
+				"past": ["unterhielt sich"],
+				"perfect": ["hat sich unterhalten"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "sich-streiten",
@@ -56,7 +68,13 @@
 				"de": "Die Kinder streiten sich schon wieder.",
 				"en": "The children are arguing again."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["streitet sich"],
+				"past": ["stritt sich"],
+				"perfect": ["hat sich gestritten"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "sich-verletzen",
@@ -89,7 +107,13 @@
 				"de": "Ich kann mich nicht entscheiden.",
 				"en": "I cannot decide."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["entscheidet sich"],
+				"past": ["entschied sich"],
+				"perfect": ["hat sich entschieden"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "sich-beschweren",

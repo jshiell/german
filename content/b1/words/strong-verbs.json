@@ -11,7 +11,13 @@
 				"de": "Sie hat den Mann genau beschrieben.",
 				"en": "She described the man in detail."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["beschreibt"],
+				"past": ["beschrieb"],
+				"perfect": ["hat beschrieben"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "vergleichen",
@@ -22,7 +28,13 @@
 				"de": "Wir haben die Preise verglichen.",
 				"en": "We compared the prices."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["vergleicht"],
+				"past": ["verglich"],
+				"perfect": ["hat verglichen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "verbinden",
@@ -33,7 +45,13 @@
 				"de": "Die Brücke verband früher beide Ufer.",
 				"en": "The bridge used to connect both banks."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["verbindet"],
+				"past": ["verband"],
+				"perfect": ["hat verbunden"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "erfinden",
@@ -44,7 +62,13 @@
 				"de": "Wer hat das Telefon erfunden?",
 				"en": "Who invented the telephone?"
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["erfindet"],
+				"past": ["erfand"],
+				"perfect": ["hat erfunden"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "ziehen",
@@ -55,7 +79,13 @@
 				"de": "Er zog an der Tür, aber sie ging nicht auf.",
 				"en": "He pulled at the door, but it did not open."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["zieht"],
+				"past": ["zog"],
+				"perfect": ["hat gezogen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "entstehen",
@@ -66,7 +96,13 @@
 				"de": "Hier entstand ein neues Wohnviertel.",
 				"en": "A new residential district was built here."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["entsteht"],
+				"past": ["entstand"],
+				"perfect": ["ist entstanden"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "anbieten",
@@ -77,7 +113,13 @@
 				"de": "Sie bot mir einen Kaffee an.",
 				"en": "She offered me a coffee."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["bietet an"],
+				"past": ["bot an"],
+				"perfect": ["hat angeboten"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "halten",
@@ -88,7 +130,13 @@
 				"de": "Der Zug hielt nur in großen Städten.",
 				"en": "The train only stopped in big cities."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["hält"],
+				"past": ["hielt"],
+				"perfect": ["hat gehalten"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "steigen",
@@ -99,7 +147,13 @@
 				"de": "Die Preise sind wieder gestiegen.",
 				"en": "Prices have risen again."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["steigt"],
+				"past": ["stieg"],
+				"perfect": ["ist gestiegen"],
+				"reviewed": false
+			}
 		}
 	]
 }

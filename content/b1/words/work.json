@@ -156,7 +156,13 @@
 				"de": "Wegen der Krankheit müssen wir das Treffen auf Montag verschieben.",
 				"en": "Because of the illness we have to postpone the meeting to Monday."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["verschiebt"],
+				"past": ["verschob"],
+				"perfect": ["hat verschoben"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "erledigen",
