@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { gradeCards, lastReview } from './seed.ts';
+import { gradeCards, lastReview, makeCardsDue } from './seed.ts';
 import { cancels, ENGLISH, GERMAN, setBusy, setVoices, spoken, stubSpeech } from './speech.ts';
 
 const BROT = { text: 'das Brot', voice: 'Anna', lang: 'de-DE' };
@@ -257,6 +257,25 @@ test.describe('listen mode', () => {
 		expect(await lastReview(page)).toMatchObject({ key: 'card:e2e-brot:en-de', grade: 'good' });
 	});
 
+	test('the tick holds on the next card, and unticked leaves the Typed choice', async ({
+		page
+	}) => {
+		await page.getByRole('checkbox', listen).check();
+		await page.getByLabel('Answer').fill('das Brot');
+		await page.getByRole('button', { name: 'Check' }).click();
+		await page.getByRole('button', { name: 'Next' }).click();
+
+		await expect(page.getByTestId('front')).toHaveText('milk');
+		await expect(page.getByRole('checkbox', listen)).toBeChecked();
+		await expect(page.getByLabel('Answer')).toHaveValue('');
+		await expect(page.getByRole('checkbox', { name: 'Typed' })).not.toBeChecked();
+
+		await page.getByRole('checkbox', listen).uncheck();
+
+		await expect(page.getByLabel('Answer')).toHaveCount(0);
+		await expect(page.getByRole('button', { name: 'Reveal' })).toBeVisible();
+	});
+
 	test('the box and the answer field go when the voice does', async ({ page }) => {
 		await page.getByRole('checkbox', listen).check();
 		await expect(page.getByLabel('Answer')).toBeVisible();
@@ -277,4 +296,22 @@ test.describe('listen mode', () => {
 		await expect(page.getByRole('checkbox', listen)).toHaveCount(0);
 		await expect(page.getByRole('checkbox', { name: 'Typed' })).toBeVisible();
 	});
+});
+
+test('listen mode works in a review', async ({ page }) => {
+	await stubSpeech(page);
+	await makeCardsDue(page);
+	await page.goto('/review');
+	await gradeCards(page, 2);
+	await expect(page.getByTestId('front')).toHaveText('table');
+
+	await page.getByRole('checkbox', { name: 'Listen' }).check();
+	await page.getByRole('button', { name: 'Hear word' }).click();
+	await page.getByLabel('Answer').fill('der Tisch');
+	await page.getByRole('button', { name: 'Check' }).click();
+	await page.getByRole('button', { name: 'Next' }).click();
+
+	expect(await spoken(page)).toMatchObject([{ text: 'der Tisch' }]);
+	await expect(page.getByTestId('front')).toHaveText('lamp');
+	await expect(page.getByRole('checkbox', { name: 'Listen' })).toBeChecked();
 });
