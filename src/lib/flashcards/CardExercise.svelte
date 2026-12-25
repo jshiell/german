@@ -31,7 +31,11 @@
 	let revealed = $state(false);
 	let typedAnswer = $state('');
 	/** A wrong answer stays unsaved until it is moved on from, so it can still be overridden. */
-	let feedback = $state<{ result: MarkResult; answer: string; saved: boolean } | null>(null);
+	let feedback = $state<{
+		lines: { result: MarkResult; answer: string }[];
+		grade: GradeName;
+		saved: boolean;
+	} | null>(null);
 
 	const asksForms = $derived(card.direction === 'forms');
 	/** The verb forms card shows the lemma, as a `de-en` card does, so a cue tells them apart. */
@@ -68,8 +72,13 @@
 	async function checkTyped() {
 		const given = typedAnswer;
 		const result = markTyped(card, given);
-		if (result.outcome === 'wrong') feedback = { result, answer: given, saved: false };
-		else if (await save(autoGrade(result))) feedback = { result, answer: given, saved: true };
+		await show([{ result, answer: given }], autoGrade(result));
+	}
+
+	/** Shows what was marked, saving at once unless it was wrong. */
+	async function show(lines: { result: MarkResult; answer: string }[], chosen: GradeName) {
+		if (chosen === 'again') feedback = { lines, grade: chosen, saved: false };
+		else if (await save(chosen)) feedback = { lines, grade: chosen, saved: true };
 	}
 </script>
 
@@ -101,18 +110,14 @@
 	</p>
 {/if}
 <div role="status">
-	{#if feedback}
-		<Feedback result={feedback.result} answer={feedback.answer} typed />
-	{/if}
+	{#each feedback?.lines ?? [] as line, i (i)}
+		<Feedback result={line.result} answer={line.answer} typed />
+	{/each}
 </div>
 {#if feedback}
 	{@render details(card)}
-	{@const { result, saved } = feedback}
-	<button
-		type="button"
-		use:focusOnMount
-		onclick={() => (saved ? next() : finish(autoGrade(result)))}
-	>
+	{@const { grade: marked, saved } = feedback}
+	<button type="button" use:focusOnMount onclick={() => (saved ? next() : finish(marked))}>
 		Next
 	</button>
 	{#if !saved}
