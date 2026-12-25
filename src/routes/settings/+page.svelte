@@ -6,6 +6,7 @@
 	import { getProgressStore } from '#lib/progress/browser.ts';
 	import { parseExport } from '#lib/progress/export.ts';
 	import { exportReminderDue } from '#lib/progress/reminder.ts';
+	import { CARD_LIMITS, POINT_LIMITS, type Limits } from '#lib/scheduling/limits.ts';
 	import { requestPersistence, type PersistenceStatus } from '#lib/progress/persistence.ts';
 	import { systemClock } from '#lib/time/clock.ts';
 	import { createSavedChoice } from './saved-choice.svelte.ts';
@@ -14,6 +15,13 @@
 		const store = await getProgressStore();
 		await store.setLevel(chosen);
 	});
+	const limitChoice = (kind: keyof Limits) =>
+		createSavedChoice(async (chosen: number) => {
+			const store = await getProgressStore();
+			await store.setLimit(kind, chosen);
+		});
+	const cardLimit = limitChoice('cards');
+	const pointLimit = limitChoice('points');
 	let persistence = $state<PersistenceStatus | null>(null);
 	let storeError = $state<string | null>(null);
 	let exportError = $state<string | null>(null);
@@ -32,6 +40,9 @@
 		try {
 			const store = await getProgressStore();
 			level.load(await store.getLevel());
+			const limits = await store.getLimits();
+			cardLimit.load(limits.cards);
+			pointLimit.load(limits.points);
 			await refreshReminder();
 		} catch (error) {
 			storeError = errorMessage(error);
@@ -140,6 +151,41 @@
 {#if level.saved}
 	<p class="status">Level saved</p>
 {/if}
+
+{#snippet limitGroup(
+	legend: string,
+	name: string,
+	options: readonly number[],
+	choice: ReturnType<typeof limitChoice>,
+	noun: string
+)}
+	<fieldset>
+		<legend>{legend}</legend>
+		{#each options as option (option)}
+			<label>
+				<input
+					type="radio"
+					{name}
+					value={option}
+					checked={choice.value === option}
+					onchange={() => choice.choose(option)}
+				/>
+				{option}
+			</label>
+		{/each}
+	</fieldset>
+
+	{#if choice.error}
+		<p role="alert">{noun} limit not saved: {choice.error}</p>
+	{/if}
+
+	{#if choice.saved}
+		<p class="status">{noun} limit saved</p>
+	{/if}
+{/snippet}
+
+{@render limitGroup('New cards a day', 'card-limit', CARD_LIMITS, cardLimit, 'Card')}
+{@render limitGroup('New grammar points a day', 'point-limit', POINT_LIMITS, pointLimit, 'Grammar')}
 
 <button type="button" onclick={exportProgress}>Export progress</button>
 

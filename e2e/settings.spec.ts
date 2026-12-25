@@ -371,3 +371,38 @@ test('a reminder that cannot be read does not fail the export', async ({ page })
 		'Progress storage is unavailable: Quota exceeded'
 	);
 });
+
+const limitGroups = [
+	{ legend: 'New cards a day', name: 'Card', initial: '10', chosen: '20' },
+	{ legend: 'New grammar points a day', name: 'Grammar', initial: '5', chosen: '10' }
+];
+
+for (const { legend, name, initial, chosen } of limitGroups) {
+	const limitRadio = (page: Page, value: string) =>
+		page.getByRole('group', { name: legend }).getByRole('radio', { name: value, exact: true });
+
+	test(`a chosen limit of ${legend.toLowerCase()} is kept after a reload`, async ({ page }) => {
+		await page.goto('/settings');
+		await expect(limitRadio(page, initial)).toBeChecked();
+
+		await limitRadio(page, chosen).check();
+
+		await expect(page.getByText(`${name} limit saved`)).toBeVisible();
+		await page.reload();
+		await expect(limitRadio(page, chosen)).toBeChecked();
+	});
+
+	test(`a failed save of ${legend.toLowerCase()} is shown and keeps the stored one`, async ({
+		page
+	}) => {
+		await page.goto('/settings');
+		await expect(limitRadio(page, initial)).toBeChecked();
+		await breakStorage(page, 'put');
+
+		await limitRadio(page, chosen).click();
+
+		await expect(page.getByRole('alert')).toHaveText(`${name} limit not saved: Quota exceeded`);
+		await expect(limitRadio(page, initial)).toBeChecked();
+		await expect(page.getByText(`${name} limit saved`)).toHaveCount(0);
+	});
+}
