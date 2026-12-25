@@ -412,4 +412,20 @@ test.describe('the forecast', () => {
 				.getByRole('cell')
 		).toHaveText('1');
 	});
+
+	test('says so when nothing more is coming, beside what is due now', async ({ page }) => {
+		await makeCardsDue(page);
+		await page.goto('/');
+
+		await expect(page.getByRole('link', { name: 'Review 4 due' })).toBeVisible();
+		await expect(page.getByText('Nothing more due in the next 7 days')).toBeVisible();
+		await expect(page.getByRole('table')).toHaveCount(0);
+	});
+
+	test('says so with nothing stored', async ({ page }) => {
+		await page.goto('/');
+
+		await expect(page.getByText('Nothing more due in the next 7 days')).toBeVisible();
+		await expect(page.getByRole('table')).toHaveCount(0);
+	});
 });

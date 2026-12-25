@@ -71,6 +71,9 @@
 		loaded = true;
 	});
 
+	const comingUp = $derived(
+		forecast !== null && (forecast.laterToday > 0 || forecast.days.some(({ count }) => count > 0))
+	);
 	const unreadableText = $derived(
 		unreadable === 1
 			? '1 saved item could not be read and was treated as new.'
@@ -156,22 +159,26 @@
 
 {#if loaded && !storeError && forecast}
 	<div class="forecast">
-		<table>
-			<caption>Coming up in the next 7 days</caption>
-			<tbody>
-				{#if forecast.laterToday > 0}
-					<tr>
-						<th scope="row">Later today</th>
-						<td>{forecast.laterToday}</td>
-					</tr>
-				{/if}
-				{#each forecast.days as { day, count } (day)}
-					<tr>
-						<th scope="row">{dayLabel(day)}</th>
-						<td>{count}</td>
-					</tr>
-				{/each}
-			</tbody>
-		</table>
+		{#if comingUp}
+			<table>
+				<caption>Coming up in the next 7 days</caption>
+				<tbody>
+					{#if forecast.laterToday > 0}
+						<tr>
+							<th scope="row">Later today</th>
+							<td>{forecast.laterToday}</td>
+						</tr>
+					{/if}
+					{#each forecast.days as { day, count } (day)}
+						<tr>
+							<th scope="row">{dayLabel(day)}</th>
+							<td>{count}</td>
+						</tr>
+					{/each}
+				</tbody>
+			</table>
+		{:else}
+			<p>Nothing more due in the next 7 days</p>
+		{/if}
 	</div>
 {/if}
