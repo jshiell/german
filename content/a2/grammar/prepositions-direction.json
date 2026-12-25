@@ -77,7 +77,6 @@
 			"sentence": "Wir sind heute ___ Schwimmbad. (in + dem)",
 			"translation": "We are at the swimming pool today.",
 			"accepted": ["im"],
-			"noun": { "word": "Schwimmbad", "gender": "neuter" },
 			"reviewed": false
 		}
 	]

@@ -55,6 +55,9 @@ describe('seed content', () => {
 	const EXEMPT_FROM_NOUN = new Set([
 		'time-prepositions-im',
 		'time-prepositions-am',
+		'time-prepositions-freitag',
+		'time-prepositions-sommer',
+		'prepositions-direction-schwimmbad',
 		'possessives-seine',
 		'possessives-ihr'
 	]);

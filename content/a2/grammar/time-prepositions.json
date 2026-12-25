@@ -54,7 +54,6 @@
 			"translation": "I am off on Friday.",
 			"accepted": ["Am"],
 			"distractors": ["Im", "Um", "An"],
-			"noun": { "word": "Freitag", "gender": "masculine" },
 			"reviewed": false
 		},
 		{
@@ -64,7 +63,6 @@
 			"translation": "It is warm in summer.",
 			"accepted": ["Im"],
 			"distractors": ["Am", "Um", "An"],
-			"noun": { "word": "Sommer", "gender": "masculine" },
 			"reviewed": false
 		},
 		{
