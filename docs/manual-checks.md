@@ -81,3 +81,9 @@ Checks only a person can do. Never mark one verified without evidence.
 - **Check:** the German of 66 new B2 items is right. They were drafted by Claude, checked only by another model (the replacements that check proposed were not checked again), and are all `reviewed: false`, so no build shows them.
 - **Steps:** search `content/b2/grammar/` and `content/b2/glossary.json` for `"reviewed": false`. Read each sentence, translation, answer and distractor. Correct or replace a bad draft, but do not delete it, or the eight-item test fails. Set `reviewed` to `true` for a whole point together with the glossary entries its sentences use.
 - **Expected:** one defensible answer per item, natural German, and every word of a reviewed sentence still opens a definition in a build.
+
+### Speech by ear (plan 71)
+
+- **Check:** real German voices speak; the test browser has none, so the tests use a stand-in.
+- **Steps:** on a phone and on a desktop, press “Hear word” on a card, “Hear example” after revealing it and “Hear sentence” after a gap; try Listen mode. Repeat in flight mode. Try a device with no German voice. On iOS, press a button as the first thing after opening the app. In Firefox, press a button twice quickly.
+- **Expected:** every button speaks German with a German voice. In flight mode it still speaks (note any voice that does not). With no German voice there are no buttons and no Listen box. iOS speaks on the first tap. In Firefox both presses, or at least the second, are heard.

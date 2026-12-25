@@ -1,8 +1,8 @@
 # German Review
 
-A text-only German review site for levels A1 to B2. It has flashcards (German to English, and English to German with typed answers) and grammar gap and word-order exercises, scheduled with spaced repetition.
+A German review site for levels A1 to B2: text, with German read aloud where your browser has a German voice. It has flashcards (German to English, and English to German with typed answers) and grammar gap and word-order exercises, scheduled with spaced repetition.
 
-It is a SvelteKit single-page app that runs entirely in the browser. There is no server, no account and no web fonts, and the only image is the app icon. After the first visit it works offline. Your progress is stored on your device, so the export file is your only backup.
+It is a SvelteKit single-page app that runs entirely in the browser. There is no server, no account and no web fonts, and the only image is the app icon. Speech comes from the browser’s own voices, preferring one on your device; if it only has an online German voice, the text to be read is sent to that voice’s vendor. After the first visit it works offline. Your progress is stored on your device, so the export file is your only backup.
 
 ## Usage
 
@@ -32,6 +32,7 @@ The build is static files in `build/`. Any host works if it returns `200.html` f
 
 - Pick your level in Settings. The other pages show that level.
 - Flashcards: reveal the answer and grade yourself. English to German cards can be typed instead (with ä, ö, ü and ß buttons under the box), and a gender drill practises articles. Only a limited number of new cards is offered each day (10 unless you change it in Settings), and you can ask for more. Verbs that have their forms filled in and reviewed also get a verb forms card: you see the infinitive and type the present (er/sie/es), past and perfect in three boxes, or reveal them and grade yourself. A new word you already know can be marked “I know this”: it is checked in about a week and does not use up the limit.
+- Listening: “Hear word”, “Hear example” and “Hear sentence” read German aloud when pressed. On an English to German card, tick “Listen” to take the word down by ear: you still see the English meaning, press “Hear word” and type what you hear. Without a German voice on the device none of these appear.
 - When reviewed verb forms arrive for a level, the “x of N cards started” totals go up, and the home Study link goes back to decks you had finished.
 - Grammar: read the explanation, then fill gaps by typing or choosing, or build a sentence by tapping its words in order. Right answers count as Good, wrong ones as Again; after a wrong typed answer or word order you can press “I was right” to count it as Good, on cards too. New points are also limited each day (5 unless you change it).
 - Home shows your streak, your progress and what is due to study.
@@ -91,6 +92,6 @@ flowchart LR
 
 **App.** `src/routes` is a SvelteKit app with server-side rendering off, built by the static adapter into plain files with a `200.html` fallback. Pages cover the home dashboard, flashcards, grammar, review and settings.
 
-**Domain logic.** `src/lib` holds the behaviour, kept free of the UI and tested on its own: `flashcards` and `grammar` build study queues and sessions, `review` mixes what is due from both, `marking` checks typed answers, `scheduling` wraps `ts-fsrs` for spaced repetition, `stats` computes the streak, progress and what is due, and `time` supplies an injected clock and local-day arithmetic so tests control time.
+**Domain logic.** `src/lib` holds the behaviour, kept free of the UI and tested on its own: `flashcards` and `grammar` build study queues and sessions, `review` mixes what is due from both, `marking` checks typed answers, `scheduling` wraps `ts-fsrs` for spaced repetition, `stats` computes the streak, progress and what is due, `speech` reads German aloud, and `time` supplies an injected clock and local-day arithmetic so tests control time.
 
 **Progress.** Progress is stored in IndexedDB behind the `ProgressStore` interface in `src/lib/progress`. The export file carries a schema version, with a migration step for each older version, and is the only backup.

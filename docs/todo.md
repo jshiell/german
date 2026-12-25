@@ -18,10 +18,6 @@ From a review of the code at `191a2e6` on 2026-12-23. The structure is sound; no
 
 From a read of the app code, the roadmap and the content structure on 2026-12-23. The app was not run and the German was not re-reviewed. None of these is planned or approved yet.
 
-### Learning
-
-8. **Pronunciation and dictation.** Browser speech could read words and examples aloud with no audio files. Unverified: voice quality and offline support, which are likely to vary by device. Reverses the roadmap's "no audio" decision for v1.
-
 ### Useful additions
 
 9. **Mistakes and weak spots.** List often-missed words and grammar points, with a session to practise them. The review log already has the grades.
