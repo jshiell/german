@@ -65,16 +65,18 @@ test('reminds the user to export once progress exists and was never exported', a
 	await expect(page.getByTestId('export-reminder')).toBeVisible();
 });
 
+function limitRadio(page: Page, legend: string, value: string) {
+	return page.getByRole('group', { name: legend }).getByRole('radio', { name: value, exact: true });
+}
+
 test('exporting downloads the progress and clears the reminder', async ({ page }) => {
 	await page.goto('/settings');
 	await page.getByLabel('Import progress').setInputFiles(exportFile(validExport));
 	await expect(page.getByTestId('export-reminder')).toBeVisible();
 
-	const limit = (legend: string, value: string) =>
-		page.getByRole('group', { name: legend }).getByRole('radio', { name: value, exact: true });
-	await limit('New cards a day', '20').check();
+	await limitRadio(page, 'New cards a day', '20').check();
 	await expect(page.getByText('Card limit saved')).toBeVisible();
-	await limit('New grammar points a day', '3').check();
+	await limitRadio(page, 'New grammar points a day', '3').check();
 	await expect(page.getByText('Grammar limit saved')).toBeVisible();
 
 	const downloadPromise = page.waitForEvent('download');
@@ -386,37 +388,30 @@ const limitGroups = [
 ];
 
 for (const { legend, name, initial, chosen } of limitGroups) {
-	const limitRadio = (page: Page, value: string) =>
-		page.getByRole('group', { name: legend }).getByRole('radio', { name: value, exact: true });
-
 	test(`a chosen limit of ${legend.toLowerCase()} is kept after a reload`, async ({ page }) => {
 		await page.goto('/settings');
-		await expect(limitRadio(page, initial)).toBeChecked();
+		await expect(limitRadio(page, legend, initial)).toBeChecked();
 
-		await limitRadio(page, chosen).check();
+		await limitRadio(page, legend, chosen).check();
 
 		await expect(page.getByText(`${name} limit saved`)).toBeVisible();
 		await page.reload();
-		await expect(limitRadio(page, chosen)).toBeChecked();
+		await expect(limitRadio(page, legend, chosen)).toBeChecked();
 	});
 
 	test(`a failed save of ${legend.toLowerCase()} is shown and keeps the stored one`, async ({
 		page
 	}) => {
 		await page.goto('/settings');
-		await expect(limitRadio(page, initial)).toBeChecked();
+		await expect(limitRadio(page, legend, initial)).toBeChecked();
 		await breakStorage(page, 'put');
 
-		await limitRadio(page, chosen).click();
+		await limitRadio(page, legend, chosen).click();
 
 		await expect(page.getByRole('alert')).toHaveText(`${name} limit not saved: Quota exceeded`);
-		await expect(limitRadio(page, initial)).toBeChecked();
+		await expect(limitRadio(page, legend, initial)).toBeChecked();
 		await expect(page.getByText(`${name} limit saved`)).toHaveCount(0);
 	});
-}
-
-function limitRadio(page: Page, legend: string, value: string) {
-	return page.getByRole('group', { name: legend }).getByRole('radio', { name: value, exact: true });
 }
 
 for (const { version, settings, cards, points } of [
