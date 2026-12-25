@@ -46,6 +46,31 @@
 			"translation": "Despite the worsening of the weather they set off.",
 			"accepted": ["Verschlechterung"],
 			"reviewed": true
+		},
+		{
+			"id": "nominalisation-begruessung",
+			"type": "typed",
+			"sentence": "Bei der ___ der Gäste hielt er eine kurze Rede. (begrüßen)",
+			"translation": "He gave a short speech when welcoming the guests.",
+			"accepted": ["Begrüßung"],
+			"reviewed": false
+		},
+		{
+			"id": "nominalisation-oeffnung",
+			"type": "choice",
+			"sentence": "Seit der ___ der neuen Brücke gibt es weniger Staus.",
+			"translation": "Since the opening of the new bridge there have been fewer traffic jams.",
+			"accepted": ["Eröffnung"],
+			"distractors": ["eröffnen", "eröffnet", "eröffnend"],
+			"reviewed": false
+		},
+		{
+			"id": "nominalisation-erhoehung",
+			"type": "typed",
+			"sentence": "Wegen der ___ der Preise kaufen viele weniger. (erhöhen)",
+			"translation": "Because of the rise in prices many people are buying less.",
+			"accepted": ["Erhöhung"],
+			"reviewed": false
 		}
 	]
 }

@@ -148,7 +148,13 @@ describe('seed content', () => {
 		'konjunktiv1-indirect',
 		'passive-perfekt',
 		'passive-konjunktiv2',
-		'zustandspassiv'
+		'zustandspassiv',
+		'passive-substitutes',
+		'concessive-connectors',
+		'sodass-indem-falls',
+		'genitive-prepositions-b2',
+		'ohne-statt-zu',
+		'nominalisation'
 	];
 
 	it.each(FILLED_POINTS)('has at least 8 items in %s', (id) => {

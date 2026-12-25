@@ -47,6 +47,32 @@
 			"translation": "He succeeds by practising every day.",
 			"accepted": ["übt"],
 			"reviewed": true
+		},
+		{
+			"id": "sodass-indem-falls-sparen",
+			"type": "choice",
+			"sentence": "Sie spart Geld, ___ sie selbst kocht.",
+			"translation": "She saves money by cooking herself.",
+			"accepted": ["indem"],
+			"distractors": ["sodass", "falls", "obwohl"],
+			"reviewed": false
+		},
+		{
+			"id": "sodass-indem-falls-laut",
+			"type": "choice",
+			"sentence": "Die Musik war sehr laut, ___ ich nicht schlafen konnte.",
+			"translation": "The music was very loud, so that I could not sleep.",
+			"accepted": ["sodass"],
+			"distractors": ["indem", "falls", "sofern"],
+			"reviewed": false
+		},
+		{
+			"id": "sodass-indem-falls-brauchen",
+			"type": "typed",
+			"sentence": "Falls du Hilfe ___, ruf mich an. (brauchen)",
+			"translation": "If you need help, ring me.",
+			"accepted": ["brauchst"],
+			"reviewed": false
 		}
 	]
 }

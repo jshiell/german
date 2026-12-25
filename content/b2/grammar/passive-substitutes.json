@@ -47,6 +47,32 @@
 			"accepted": ["lässt"],
 			"distractors": ["lassen", "lasst", "lass"],
 			"reviewed": true
+		},
+		{
+			"id": "passive-substitutes-geraet",
+			"type": "typed",
+			"sentence": "Das Gerät ist leider nicht mehr ___. (reparieren, -bar)",
+			"translation": "Unfortunately the device can no longer be repaired.",
+			"accepted": ["reparierbar"],
+			"reviewed": false
+		},
+		{
+			"id": "passive-substitutes-fehler",
+			"type": "choice",
+			"sentence": "Solche Fehler ___ sich leicht vermeiden.",
+			"translation": "Such mistakes can easily be avoided.",
+			"accepted": ["lassen"],
+			"distractors": ["lässt", "lasst", "lass"],
+			"reviewed": false
+		},
+		{
+			"id": "passive-substitutes-formular",
+			"type": "choice",
+			"sentence": "Das Formular ist vollständig ___.",
+			"translation": "The form must be filled in completely.",
+			"accepted": ["auszufüllen"],
+			"distractors": ["ausfüllen", "auszufüllend", "ausfüllend"],
+			"reviewed": false
 		}
 	]
 }

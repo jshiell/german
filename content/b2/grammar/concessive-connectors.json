@@ -47,6 +47,32 @@
 			"translation": "She passed the exam, although she had hardly studied.",
 			"accepted": ["hatte"],
 			"reviewed": true
+		},
+		{
+			"id": "concessive-connectors-obgleich",
+			"type": "choice",
+			"sentence": "___ sie wenig Zeit hatte, half sie uns.",
+			"translation": "Although she had little time, she helped us.",
+			"accepted": ["Obgleich"],
+			"distractors": ["Weil", "Damit", "Falls"],
+			"reviewed": false
+		},
+		{
+			"id": "concessive-connectors-wohnung",
+			"type": "choice",
+			"sentence": "Die Wohnung ist zwar klein, ___ sehr gemütlich.",
+			"translation": "The flat may be small, but it is very cosy.",
+			"accepted": ["aber"],
+			"distractors": ["denn", "falls", "oder"],
+			"reviewed": false
+		},
+		{
+			"id": "concessive-connectors-regnen",
+			"type": "typed",
+			"sentence": "Wenngleich es stark ___, gingen sie spazieren. (regnen, past)",
+			"translation": "Although it was raining hard, they went for a walk.",
+			"accepted": ["regnete"],
+			"reviewed": false
 		}
 	]
 }

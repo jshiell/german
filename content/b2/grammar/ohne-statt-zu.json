@@ -47,6 +47,31 @@
 			"translation": "The thief disappeared without anyone noticing.",
 			"accepted": ["merkte"],
 			"reviewed": true
+		},
+		{
+			"id": "ohne-statt-zu-fruehstuecken",
+			"type": "choice",
+			"sentence": "Er ging zur Arbeit, ___ zu frühstücken.",
+			"translation": "He went to work without having breakfast.",
+			"accepted": ["ohne"],
+			"distractors": ["dass", "damit", "weil"],
+			"reviewed": false
+		},
+		{
+			"id": "ohne-statt-zu-anrufen",
+			"type": "typed",
+			"sentence": "Sie schrieb eine E-Mail, anstatt ___. (anrufen, with zu)",
+			"translation": "She wrote an email instead of ringing.",
+			"accepted": ["anzurufen"],
+			"reviewed": false
+		},
+		{
+			"id": "ohne-statt-zu-bitten",
+			"type": "typed",
+			"sentence": "Er half uns, ohne dass wir ihn darum ___. (bitten, simple past)",
+			"translation": "He helped us without our asking him to.",
+			"accepted": ["baten"],
+			"reviewed": false
 		}
 	]
 }

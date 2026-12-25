@@ -47,6 +47,31 @@
 			"translation": "The result will be available within a week.",
 			"accepted": ["innerhalb", "binnen"],
 			"reviewed": true
+		},
+		{
+			"id": "genitive-prepositions-b2-fehler",
+			"type": "typed",
+			"sentence": "___ eines technischen Fehlers fiel der Strom aus. (because of, one word)",
+			"translation": "The power went out because of a technical fault.",
+			"accepted": ["Aufgrund", "Infolge", "Wegen"],
+			"reviewed": false
+		},
+		{
+			"id": "genitive-prepositions-b2-probleme",
+			"type": "typed",
+			"sentence": "___ der vielen Probleme müssen wir den Plan ändern. (in view of, one word)",
+			"translation": "In view of the many problems we have to change the plan.",
+			"accepted": ["Angesichts"],
+			"reviewed": false
+		},
+		{
+			"id": "genitive-prepositions-b2-gebaeude",
+			"type": "choice",
+			"sentence": "___ des Gebäudes darf man nicht rauchen.",
+			"translation": "Smoking is not allowed inside the building.",
+			"accepted": ["Innerhalb"],
+			"distractors": ["Angesichts", "Dank", "Infolge"],
+			"reviewed": false
 		}
 	]
 }

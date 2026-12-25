@@ -5823,6 +5823,96 @@
 			"base": "müssen, Konjunktiv I",
 			"meaning": "must, would have to",
 			"reviewed": false
+		},
+		{
+			"form": "auszufüllen",
+			"base": "ausfüllen, zu form",
+			"meaning": "to fill in",
+			"reviewed": false
+		},
+		{
+			"form": "vollständig",
+			"base": "vollständig",
+			"meaning": "complete, completely",
+			"reviewed": false
+		},
+		{
+			"form": "half",
+			"base": "helfen, simple past",
+			"meaning": "helped",
+			"reviewed": false
+		},
+		{
+			"form": "gemütlich",
+			"base": "gemütlich",
+			"meaning": "cosy",
+			"reviewed": false
+		},
+		{
+			"form": "frühstücken",
+			"base": "frühstücken",
+			"meaning": "to have breakfast",
+			"reviewed": false
+		},
+		{
+			"form": "eröffnung",
+			"base": "Eröffnung",
+			"meaning": "opening",
+			"reviewed": false
+		},
+		{
+			"form": "erhöhung",
+			"base": "Erhöhung",
+			"meaning": "rise, increase",
+			"reviewed": false
+		},
+		{
+			"form": "reparierbar",
+			"base": "reparierbar",
+			"meaning": "repairable",
+			"reviewed": false
+		},
+		{
+			"form": "solche",
+			"base": "solch",
+			"meaning": "such",
+			"reviewed": false
+		},
+		{
+			"form": "technischen",
+			"base": "technisch",
+			"meaning": "technical",
+			"reviewed": false
+		},
+		{
+			"form": "fehlers",
+			"base": "Fehler, genitive",
+			"meaning": "of the mistake, fault",
+			"reviewed": false
+		},
+		{
+			"form": "gebäudes",
+			"base": "Gebäude, genitive",
+			"meaning": "of the building",
+			"reviewed": false
+		},
+		{
+			"form": "darum",
+			"base": "darum",
+			"meaning": "for it; therefore",
+			"reviewed": false
+		},
+		{
+			"form": "baten",
+			"base": "bitten, simple past",
+			"meaning": "asked",
+			"reviewed": false
+		},
+		{
+			"form": "begrüßung",
+			"base": "Begrüßung",
+			"meaning": "welcome, greeting",
+			"reviewed": false
 		}
 	]
 }
