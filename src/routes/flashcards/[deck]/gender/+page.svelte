@@ -8,6 +8,7 @@
 		afterAnswer,
 		checkGender,
 		genderKey,
+		genderPattern,
 		genderPrompts,
 		missedFirst,
 		type GenderPrompt
@@ -28,6 +29,7 @@
 	const answered: string[] = [];
 
 	const prompt = $derived(queue?.[0]);
+	const pattern = $derived(prompt && genderPattern(prompt));
 
 	// The root layout remounts the page for another deck.
 	onMount(async () => {
@@ -89,6 +91,9 @@
 			<p class="feedback" data-testid="feedback">
 				{result.outcome === 'correct' ? 'Correct' : `Wrong. Expected ${result.expected}`}
 			</p>
+			{#if pattern}
+				<p>Nouns ending in -{pattern.ending} are usually {pattern.article}</p>
+			{/if}
 		{/if}
 	</div>
 	{#if result}

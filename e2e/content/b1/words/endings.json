@@ -1,0 +1,16 @@
+{
+	"level": "B1",
+	"topic": "endings",
+	"words": [
+		{
+			"id": "e2e-zeitung",
+			"lemma": "Zeitung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Zeitungen",
+			"gloss": "newspaper",
+			"example": { "de": "Die Zeitung ist neu.", "en": "The newspaper is new." },
+			"reviewed": true
+		}
+	]
+}

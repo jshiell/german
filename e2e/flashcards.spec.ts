@@ -478,6 +478,24 @@ test('a drill whose log cannot be read runs in deck order and says so', async ({
 	await expect(page.getByTestId('feedback')).toHaveText('Correct');
 });
 
+test('the gender drill points out the ending after each answer', async ({ page }) => {
+	const pattern = page.getByRole('status').getByText('Nouns ending in -ung are usually die');
+	await page.goto('/flashcards/b1-endings/gender');
+	await expect(page.getByTestId('lemma')).toHaveText('Zeitung');
+	await expect(pattern).toHaveCount(0);
+
+	await page.getByRole('button', { name: 'der', exact: true }).click();
+	await expect(pattern).toBeVisible();
+	await expect(page.getByTestId('feedback')).toHaveText('Wrong. Expected die');
+
+	await page.getByRole('button', { name: 'Next' }).click();
+	await expect(page.getByTestId('lemma')).toHaveText('Zeitung');
+	await expect(pattern).toHaveCount(0);
+
+	await page.getByRole('button', { name: 'die', exact: true }).click();
+	await expect(pattern).toBeVisible();
+});
+
 test('the gender drill brings a missed noun round again', async ({ page }) => {
 	await page.goto('/flashcards/a1-food/gender');
 	await page.getByRole('button', { name: 'der', exact: true }).click();
