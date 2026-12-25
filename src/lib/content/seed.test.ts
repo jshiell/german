@@ -91,6 +91,14 @@ describe('seed content', () => {
 		}
 	});
 
+	const ORDER_POINTS = ['verb-second'];
+
+	it.each(ORDER_POINTS)('asks for a built sentence as items 2, 4 and 6 of %s', (id) => {
+		const items = content.grammar.find((p) => p.id === id)?.items ?? [];
+
+		expect([1, 3, 5].map((i) => items[i]?.type)).toEqual(['order', 'order', 'order']);
+	});
+
 	it('has an A1 deck with a word and an A1 grammar point', () => {
 		expect(content.decks.some((d) => d.level === 'A1' && d.words.length > 0)).toBe(true);
 		expect(content.grammar.some((p) => p.level === 'A1' && p.items.length > 0)).toBe(true);

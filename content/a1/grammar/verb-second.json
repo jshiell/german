@@ -15,6 +15,18 @@
 			"reviewed": true
 		},
 		{
+			"id": "verb-second-order-fussball",
+			"type": "order",
+			"translation": "Today we are playing football.",
+			"tiles": ["Fußball", "wir", "heute", "spielen"],
+			"accepted": [
+				"Heute spielen wir Fußball.",
+				"Wir spielen heute Fußball.",
+				"Fußball spielen wir heute."
+			],
+			"reviewed": true
+		},
+		{
 			"id": "verb-second-montag",
 			"type": "choice",
 			"sentence": "Am Montag ___ Fußball.",
@@ -24,12 +36,36 @@
 			"reviewed": true
 		},
 		{
+			"id": "verb-second-order-buch",
+			"type": "order",
+			"translation": "In the evening she reads a book.",
+			"tiles": ["sie", "am Abend", "ein Buch", "liest"],
+			"accepted": [
+				"Am Abend liest sie ein Buch.",
+				"Sie liest am Abend ein Buch.",
+				"Ein Buch liest sie am Abend."
+			],
+			"reviewed": true
+		},
+		{
 			"id": "verb-second-jetzt",
 			"type": "choice",
 			"sentence": "Jetzt ___ Deutsch.",
 			"translation": "Now we are learning German.",
 			"accepted": ["lernen wir"],
 			"distractors": ["wir lernen", "wir lernt"],
+			"reviewed": true
+		},
+		{
+			"id": "verb-second-order-berlin",
+			"type": "order",
+			"translation": "Tomorrow I am going to Berlin.",
+			"tiles": ["nach Berlin", "fahre", "morgen", "ich"],
+			"accepted": [
+				"Morgen fahre ich nach Berlin.",
+				"Ich fahre morgen nach Berlin.",
+				"Nach Berlin fahre ich morgen."
+			],
 			"reviewed": true
 		},
 		{
