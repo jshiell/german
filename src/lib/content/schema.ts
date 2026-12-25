@@ -148,7 +148,14 @@ export const GrammarItemSchema = z.discriminatedUnion('type', [
 			...itemFields,
 			type: z.literal('order'),
 			/** Shown in this order, so they are written already shuffled. */
-			tiles: z.array(z.string().min(1)).min(2)
+			tiles: z
+				.array(
+					z
+						.string()
+						.min(1)
+						.regex(/^[^.,;:!?]+$/, 'a tile holds no punctuation')
+				)
+				.min(2)
 		})
 		.superRefine((item, ctx) => {
 			item.accepted.forEach((sentence, i) => {

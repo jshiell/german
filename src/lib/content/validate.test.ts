@@ -730,6 +730,12 @@ describe('order items', () => {
 		expect(errors.map((e) => e.path)).toEqual(['items.0.tiles']);
 	});
 
+	it.each(['müde.', 'müde,', 'müde?'])('rejects the tile "%s"', (tile) => {
+		const { errors } = validateItem({ ...orderItem, tiles: [tile, 'ich', 'heute', 'bin'] });
+
+		expect(errors.map((e) => e.path)).toContain('items.0.tiles.0');
+	});
+
 	it('rejects a single tile', () => {
 		const { errors } = validateItem({ ...orderItem, tiles: ['müde'] });
 
