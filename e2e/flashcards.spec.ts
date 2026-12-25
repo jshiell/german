@@ -404,6 +404,21 @@ test('the gender drill marks the article and writes no progress', async ({ page 
 	await expect(page.getByTestId('export-reminder')).toHaveCount(0);
 });
 
+test('the gender drill brings a missed noun round again', async ({ page }) => {
+	await page.goto('/flashcards/a1-food/gender');
+	await page.getByRole('button', { name: 'der', exact: true }).click();
+	await page.getByRole('button', { name: 'Next' }).click();
+	await expect(page.getByTestId('lemma')).toHaveText('Milch');
+	await page.getByRole('button', { name: 'die', exact: true }).click();
+	await page.getByRole('button', { name: 'Next' }).click();
+
+	await expect(page.getByTestId('lemma')).toHaveText('Brot');
+	await page.getByRole('button', { name: 'das', exact: true }).click();
+	await page.getByRole('button', { name: 'Next' }).click();
+
+	await expect(page.getByRole('heading', { name: 'Drill complete' })).toBeVisible();
+});
+
 test('the gender outcome is announced through a status region that is there before it', async ({
 	page
 }) => {

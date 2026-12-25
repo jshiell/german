@@ -2,16 +2,22 @@
 	import { focusOnMount } from '#lib/focus.ts';
 	import GermanText from '#lib/glossary/GermanText.svelte';
 	import { ARTICLES } from '#lib/articles.ts';
-	import { checkGender, genderPrompts } from '#lib/flashcards/gender.ts';
+	import { afterAnswer, checkGender, genderPrompts } from '#lib/flashcards/gender.ts';
 	import type { ChoiceResult } from '#lib/marking/mark.ts';
 
 	let { data } = $props();
 
 	const prompts = $derived(genderPrompts(data.deck));
-	let position = $state(0);
+	// The nouns still to be answered right; the root layout remounts the page for another deck.
+	let queue = $derived(prompts);
 	let result = $state<ChoiceResult | null>(null);
 
-	const prompt = $derived(prompts[position]);
+	const prompt = $derived(queue[0]);
+
+	function next() {
+		queue = afterAnswer(queue, result?.outcome === 'correct');
+		result = null;
+	}
 </script>
 
 <svelte:head>
@@ -38,16 +44,7 @@
 		{/if}
 	</div>
 	{#if result}
-		<button
-			type="button"
-			use:focusOnMount
-			onclick={() => {
-				position += 1;
-				result = null;
-			}}
-		>
-			Next
-		</button>
+		<button type="button" use:focusOnMount onclick={next}>Next</button>
 	{:else}
 		<div class="grades" role="group" aria-label="Article" aria-describedby="gender-lemma">
 			{#each ARTICLES as article (article)}
