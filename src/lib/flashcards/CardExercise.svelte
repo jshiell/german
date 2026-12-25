@@ -116,6 +116,7 @@
 		{/if}
 	</div>
 	{@render hearWord()}
+	<SpeakButton {speech} text={example.de} label="Hear example" />
 {/snippet}
 
 {#if asksForms}

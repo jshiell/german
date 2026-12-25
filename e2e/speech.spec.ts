@@ -32,6 +32,18 @@ test.describe('with a German voice from the start', () => {
 		expect(await spoken(page)).toEqual([BROT]);
 	});
 
+	test('the example can be heard once the answer is out', async ({ page }) => {
+		await page.goto('/flashcards/a1-food/study');
+		const hear = page.getByRole('button', { name: 'Hear example' });
+		await expect(page.getByRole('button', { name: 'Reveal' })).toBeVisible();
+		await expect(hear).toHaveCount(0);
+
+		await page.getByRole('button', { name: 'Reveal' }).click();
+		await hear.click();
+
+		expect((await spoken(page)).map(({ text }) => text)).toEqual(['Ich esse Brot.']);
+	});
+
 	test('a verb forms card says the verb, not its forms', async ({ page }) => {
 		await page.goto('/flashcards/b1-verbs/study');
 		await gradeCards(page, 2);
