@@ -58,6 +58,26 @@ export function reviewLogCount(page: Page): Promise<number> {
 	);
 }
 
+/** The newest stored review. Call it only once the app has opened the progress database. */
+export function lastReview(page: Page): Promise<{ key: string; grade: string }> {
+	return page.evaluate(
+		() =>
+			new Promise<{ key: string; grade: string }>((resolve, reject) => {
+				const open = indexedDB.open('german-progress');
+				open.onerror = () => reject(open.error);
+				open.onsuccess = () => {
+					const database = open.result;
+					const all = database.transaction('reviewLog').objectStore('reviewLog').getAll();
+					all.onerror = () => reject(all.error);
+					all.onsuccess = () => {
+						database.close();
+						resolve(all.result.sort((a, b) => a.at - b.at).at(-1));
+					};
+				};
+			})
+	);
+}
+
 /** Two clicks in one task, so that the second cannot arrive after the first one's save. */
 export async function clickTwice(target: Locator) {
 	await target.evaluate((element: HTMLElement) => {

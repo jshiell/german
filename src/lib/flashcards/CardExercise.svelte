@@ -3,7 +3,13 @@
 	import GermanText from '#lib/glossary/GermanText.svelte';
 	import { cardDetails, spokenWord, type FlashCard } from '#lib/flashcards/cards.ts';
 	import FormsAnswerForm from '#lib/flashcards/FormsAnswerForm.svelte';
-	import { markForms, markTyped, typedAvailable } from '#lib/flashcards/typed.ts';
+	import {
+		listenAvailable,
+		markForms,
+		markHeard,
+		markTyped,
+		typedAvailable
+	} from '#lib/flashcards/typed.ts';
 	import AnswerForm from '#lib/marking/AnswerForm.svelte';
 	import { autoGrade } from '#lib/marking/grade.ts';
 	import Feedback from '#lib/marking/Feedback.svelte';
@@ -15,6 +21,7 @@
 	let {
 		card,
 		typed = $bindable(),
+		listen = $bindable(),
 		grade: save,
 		suspend: saveSuspended,
 		markKnown: saveKnown,
@@ -23,6 +30,8 @@
 		card: FlashCard;
 		/** Whether to type the answer; the parent holds it, so it outlives this component. */
 		typed: boolean;
+		/** Whether to take the German word down by ear; held by the parent, as `typed` is. */
+		listen: boolean;
 		/** Saves a grade; returns nothing if it was not saved. */
 		grade: (grade: GradeName) => Promise<object | undefined>;
 		suspend: () => Promise<boolean>;
@@ -48,6 +57,8 @@
 	/** An English prompt must not say the answer before it is out. */
 	const germanShown = $derived(card.direction !== 'en-de');
 	const answerOut = $derived(revealed || feedback !== null);
+	/** One value for the box, the button and the marking, so none shows without a voice. */
+	const listening = $derived(listen && listenAvailable(card) && speech.available);
 	const promptIds = $derived(asksForms ? 'card-cue card-front' : 'card-front');
 
 	type Line = { result: MarkResult; answer: string; label?: string | undefined };
@@ -84,7 +95,7 @@
 
 	async function checkTyped() {
 		const given = typedAnswer;
-		const result = markTyped(card, given);
+		const result = (listening ? markHeard : markTyped)(card, given);
 		await show([{ result, answer: given }], autoGrade(result));
 	}
 
@@ -141,7 +152,7 @@
 		<Feedback result={line.result} answer={line.answer} label={line.label} typed />
 	{/each}
 </div>
-{#if germanShown && !answerOut}
+{#if (germanShown || listening) && !answerOut}
 	{@render hearWord()}
 {/if}
 {#if feedback}
@@ -155,7 +166,7 @@
 	{/if}
 {:else if typed && asksForms}
 	<FormsAnswerForm bind:values={typedForms} describedby={promptIds} onsubmit={checkForms} />
-{:else if typed && typedAvailable(card)}
+{:else if (typed && typedAvailable(card)) || (listening && !revealed)}
 	<AnswerForm bind:value={typedAnswer} describedby="card-front" onsubmit={checkTyped} />
 {:else if revealed}
 	{#if card.direction === 'en-de'}
@@ -198,4 +209,7 @@
 {/if}
 {#if typedAvailable(card) && !feedback && !revealed}
 	<label><input type="checkbox" bind:checked={typed} /> Typed</label>
+{/if}
+{#if listenAvailable(card) && speech.available && !feedback && !revealed}
+	<label><input type="checkbox" bind:checked={listen} /> Listen</label>
 {/if}

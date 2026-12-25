@@ -23,6 +23,7 @@
 		}
 	});
 	let typed = $state(false);
+	let listen = $state(false);
 	// Review counts from the stored records; a save overrides one entry until the next reload.
 	let reps = $derived(storedReps(study.records));
 
@@ -50,6 +51,7 @@
 		<CardExercise
 			card={item.card}
 			bind:typed
+			bind:listen
 			grade={study.grade}
 			suspend={study.suspend}
 			advance={study.advance}

@@ -22,6 +22,7 @@
 		queueFor: (input) => buildQueue({ cards: cardsForDeck(data.deck), ...input })
 	});
 	let typed = $state(false);
+	let listen = $state(false);
 
 	const card = $derived(study.session ? currentItem(study.session) : undefined);
 	const cardsLeft = $derived(study.session?.queue.length ?? 0);
@@ -54,6 +55,7 @@
 	<CardExercise
 		{card}
 		bind:typed
+		bind:listen
 		grade={study.grade}
 		suspend={study.suspend}
 		markKnown={study.isNew(card.key) ? study.markKnown : undefined}

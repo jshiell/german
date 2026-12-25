@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { gradeCards } from './seed.ts';
+import { gradeCards, lastReview } from './seed.ts';
 import { cancels, ENGLISH, GERMAN, setBusy, setVoices, spoken, stubSpeech } from './speech.ts';
 
 const BROT = { text: 'das Brot', voice: 'Anna', lang: 'de-DE' };
@@ -208,5 +208,73 @@ test.describe('a grammar sentence', () => {
 
 		await expect(page).toHaveTitle('German Review');
 		expect(await cancels(page)).toBe(1);
+	});
+});
+
+test.describe('listen mode', () => {
+	const listen = { name: 'Listen' };
+	const hearWord = { name: 'Hear word' };
+
+	test.beforeEach(async ({ page }) => {
+		await stubSpeech(page);
+		await page.goto('/flashcards/a1-food/study');
+		await gradeCards(page, 3);
+		await expect(page.getByTestId('front')).toHaveText('bread');
+	});
+
+	test('asks for the word that is heard, saying nothing until asked', async ({ page }) => {
+		await expect(page.getByRole('button', hearWord)).toHaveCount(0);
+
+		await page.getByRole('checkbox', listen).check();
+
+		await expect(page.getByTestId('front')).toHaveText('bread');
+		await expect(page.getByLabel('Answer')).toBeVisible();
+		expect(await spoken(page)).toEqual([]);
+		await page.getByRole('button', hearWord).click();
+		expect(await spoken(page)).toMatchObject([{ text: 'das Brot' }]);
+	});
+
+	test('a right answer is saved as good', async ({ page }) => {
+		await page.getByRole('checkbox', listen).check();
+
+		await page.getByLabel('Answer').fill('das Brot');
+		await page.getByRole('button', { name: 'Check' }).click();
+
+		await expect(page.getByRole('button', { name: 'Next' })).toBeVisible();
+		expect(await lastReview(page)).toMatchObject({ key: 'card:e2e-brot:en-de', grade: 'good' });
+		await expect(page.getByRole('checkbox', listen)).toHaveCount(0);
+	});
+
+	test('a wrong answer can be overridden', async ({ page }) => {
+		await page.getByRole('checkbox', listen).check();
+
+		await page.getByLabel('Answer').fill('die Milch');
+		await page.getByRole('button', { name: 'Check' }).click();
+
+		await expect(page.getByRole('button', { name: 'I was right' })).toBeVisible();
+		await page.getByRole('button', { name: 'I was right' }).click();
+		await expect(page.getByTestId('front')).toHaveText('milk');
+		expect(await lastReview(page)).toMatchObject({ key: 'card:e2e-brot:en-de', grade: 'good' });
+	});
+
+	test('the box and the answer field go when the voice does', async ({ page }) => {
+		await page.getByRole('checkbox', listen).check();
+		await expect(page.getByLabel('Answer')).toBeVisible();
+
+		await setVoices(page, [ENGLISH]);
+
+		await expect(page.getByLabel('Answer')).toHaveCount(0);
+		await expect(page.getByRole('checkbox', listen)).toHaveCount(0);
+		await expect(page.getByRole('button', hearWord)).toHaveCount(0);
+		await expect(page.getByRole('button', { name: 'Reveal' })).toBeVisible();
+	});
+
+	test('there is no box without a German voice', async ({ page }) => {
+		await expect(page.getByRole('checkbox', listen)).toBeVisible();
+
+		await setVoices(page, [ENGLISH]);
+
+		await expect(page.getByRole('checkbox', listen)).toHaveCount(0);
+		await expect(page.getByRole('checkbox', { name: 'Typed' })).toBeVisible();
 	});
 });
