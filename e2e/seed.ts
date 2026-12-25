@@ -40,21 +40,31 @@ export async function useUpAllowance(
 
 /** How many reviews are stored. Call it only once the app has opened the progress database. */
 export function reviewLogCount(page: Page): Promise<number> {
+	return storeCount(page, 'reviewLog');
+}
+
+/** How many progress records are stored. Call it as `reviewLogCount` is called. */
+export function recordCount(page: Page): Promise<number> {
+	return storeCount(page, 'records');
+}
+
+function storeCount(page: Page, store: string): Promise<number> {
 	return page.evaluate(
-		() =>
+		(name) =>
 			new Promise<number>((resolve, reject) => {
 				const open = indexedDB.open('german-progress');
 				open.onerror = () => reject(open.error);
 				open.onsuccess = () => {
 					const database = open.result;
-					const count = database.transaction('reviewLog').objectStore('reviewLog').count();
+					const count = database.transaction(name).objectStore(name).count();
 					count.onerror = () => reject(count.error);
 					count.onsuccess = () => {
 						database.close();
 						resolve(count.result);
 					};
 				};
-			})
+			}),
+		store
 	);
 }
 

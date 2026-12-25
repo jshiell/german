@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { importMisses } from './seed.ts';
+import { importMisses, recordCount, reviewLogCount } from './seed.ts';
 
 test.use({ timezoneId: 'UTC' });
 
@@ -41,4 +41,43 @@ test('practice shows a card that offers nothing that would save', async ({ page 
 	await page.getByRole('button', { name: 'Reveal' }).click();
 	await expect(page.getByTestId('back')).toHaveText('bread');
 	await expect(page.getByRole('button', { name: 'I know this' })).toHaveCount(0);
+});
+
+test('a whole practice repeats a miss and saves nothing', async ({ page }) => {
+	await importMisses(page, MISSES);
+	await page.goto('/weak-spots');
+	await page.getByRole('button', { name: 'Practise these' }).click();
+
+	await page.getByRole('button', { name: 'Reveal' }).click();
+	await page.getByRole('button', { name: 'Again' }).click();
+	await expect(page.getByTestId('sentence')).toHaveText('Ich ___ Hunger.');
+	await page.getByLabel('Answer').fill('habe');
+	await page.getByRole('button', { name: 'Check' }).click();
+	await page.getByRole('button', { name: 'Next' }).click();
+	await expect(page.getByTestId('front')).toHaveText('das Brot');
+	await page.getByRole('button', { name: 'Reveal' }).click();
+	await page.getByRole('button', { name: 'Good' }).click();
+
+	await expect(page.getByTestId('reviewed')).toHaveText('3 reviewed');
+	expect(await reviewLogCount(page)).toBe(MISSES.length);
+	expect(await recordCount(page)).toBe(0);
+	await page.reload();
+	await expect(page.getByRole('listitem')).toHaveText([
+		'das Brot → bread, missed 3 times',
+		'haben in the present tense, missed 2 times'
+	]);
+});
+
+test('a repeated point moves on to its next sentence', async ({ page }) => {
+	await importMisses(page, ['point:e2e-sein', 'point:e2e-sein']);
+	await page.goto('/weak-spots');
+	await page.getByRole('button', { name: 'Practise these' }).click();
+	await expect(page.getByTestId('sentence')).toHaveText('Ich ___ müde.');
+
+	await page.getByLabel('Answer').fill('bist');
+	await page.getByRole('button', { name: 'Check' }).click();
+	await expect(page.getByTestId('feedback')).toBeVisible();
+	await page.getByRole('button', { name: 'Next' }).click();
+
+	await expect(page.getByTestId('sentence')).toHaveText('Du ___ mein Freund.');
 });
