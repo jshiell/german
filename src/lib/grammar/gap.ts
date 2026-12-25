@@ -1,5 +1,6 @@
 import { autoGrade } from '#lib/marking/grade.ts';
 import { GAP_MARKER, type GrammarItem } from '#lib/content/schema.ts';
+import { CUE } from '#lib/glossary/words.ts';
 import { normaliseOrder } from '#lib/grammar/order.ts';
 import { mark, markChoice, type MarkResult } from '#lib/marking/mark.ts';
 
@@ -29,4 +30,9 @@ function markOrder(answer: string, accepted: string[]): MarkResult {
 export function fillGap(item: GrammarItem, answer: string): string {
 	if (item.type === 'order') return answer;
 	return item.sentence.replace(GAP_MARKER, answer);
+}
+
+/** The completed sentence as it is read aloud: a cue is a hint to the learner, not part of it. */
+export function spokenText(item: GrammarItem, answer: string): string {
+	return fillGap(item, answer).replace(CUE, '').trim();
 }

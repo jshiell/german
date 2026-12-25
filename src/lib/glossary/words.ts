@@ -5,7 +5,7 @@ export interface Segment {
 
 const WORD = /\p{L}+(?:-\p{L}+)*/gu;
 /** The hint in brackets on a gap sentence, German or English: the data does not say which. */
-const CUE = /\([^)]*\)/g;
+export const CUE = /\([^)]*\)/g;
 
 /** `text` as words and the runs between them; joined, they give `text` back. */
 export function splitWords(text: string, { gap = false }: { gap?: boolean } = {}): Segment[] {

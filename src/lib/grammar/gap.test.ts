@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { GrammarItem } from '#lib/content/schema.ts';
-import { fillGap, gapGrade, markGap } from '#lib/grammar/gap.ts';
+import { fillGap, gapGrade, markGap, spokenText } from '#lib/grammar/gap.ts';
 
 const typed: GrammarItem = {
 	id: 'ich',
@@ -64,6 +64,27 @@ describe('gapGrade', () => {
 describe('fillGap', () => {
 	it('puts the expected answer in the gap', () => {
 		expect(fillGap(typed, 'bin')).toBe('Ich bin müde.');
+	});
+});
+
+describe('spokenText', () => {
+	it('is the completed sentence without its cue', () => {
+		const cued: GrammarItem = { ...typed, sentence: 'Ich ___ müde. (sein)' };
+
+		expect(spokenText(cued, 'bin')).toBe('Ich bin müde.');
+	});
+
+	it('is the whole answer to an order item', () => {
+		const order: GrammarItem = {
+			id: 'order',
+			type: 'order',
+			translation: 'I am tired.',
+			tiles: ['müde', 'ich', 'bin'],
+			accepted: ['Ich bin müde.'],
+			reviewed: true
+		};
+
+		expect(spokenText(order, 'Ich bin müde.')).toBe('Ich bin müde.');
 	});
 });
 
