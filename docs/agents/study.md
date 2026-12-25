@@ -2,7 +2,7 @@
 
 ## Flashcards and scheduling
 
-- A deck queues all its meaning cards (German to English, then English to German) before its verb forms cards.
+- A deck’s new cards come in deck order: all the meaning cards (German to English, then English to German), then the verb forms cards. Due cards come before new ones, by due time.
 - The stored schedule schema ignores unknown keys, so a `ts-fsrs` upgrade can add fields without a version bump. A schedule that cannot be read counts as new and the next grade overwrites it, so the learner is never locked out.
 - A wrong typed or word-order answer is saved on Next or “I was right”, not on Check, so it can still be overridden; leaving first saves nothing, and the review is timed at that press. Every other graded answer is saved as it is given.
 - A new card needs two Goods or one Easy to leave a session (or “I know this”, which grades nothing), and a new point two Goods. Repeats show immediately, with no timer.
