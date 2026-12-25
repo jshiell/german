@@ -47,6 +47,32 @@
 			"accepted": ["wurde"],
 			"distractors": ["war", "ist", "wird"],
 			"reviewed": true
+		},
+		{
+			"id": "zustandspassiv-wohnung",
+			"type": "choice",
+			"sentence": "Die Wohnung ___ schon vermietet. (state: someone already lives there)",
+			"translation": "The flat is already let.",
+			"accepted": ["ist"],
+			"distractors": ["wird", "wurde", "worden"],
+			"reviewed": false
+		},
+		{
+			"id": "zustandspassiv-zimmer",
+			"type": "choice",
+			"sentence": "Als wir ankamen, ___ das Zimmer schon geputzt. (state)",
+			"translation": "When we arrived, the room was already cleaned.",
+			"accepted": ["war"],
+			"distractors": ["wurde", "wird", "worden"],
+			"reviewed": false
+		},
+		{
+			"id": "zustandspassiv-oeffnen",
+			"type": "typed",
+			"sentence": "Die Fenster sind die ganze Nacht ___. (öffnen)",
+			"translation": "The windows are open all night.",
+			"accepted": ["geöffnet"],
+			"reviewed": false
 		}
 	]
 }

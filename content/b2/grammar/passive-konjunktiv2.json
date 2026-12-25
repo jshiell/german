@@ -46,6 +46,31 @@
 			"translation": "With more money the school would have been renovated long ago.",
 			"accepted": ["wäre"],
 			"reviewed": true
+		},
+		{
+			"id": "passive-konjunktiv2-muell",
+			"type": "typed",
+			"sentence": "Der Müll ___ besser getrennt werden. (können, Konjunktiv II)",
+			"translation": "The rubbish could be sorted better.",
+			"accepted": ["könnte"],
+			"reviewed": false
+		},
+		{
+			"id": "passive-konjunktiv2-retten",
+			"type": "typed",
+			"sentence": "Ohne ihre Hilfe wäre das Kind nicht ___ worden. (retten)",
+			"translation": "Without her help the child would not have been rescued.",
+			"accepted": ["gerettet"],
+			"reviewed": false
+		},
+		{
+			"id": "passive-konjunktiv2-unfall",
+			"type": "choice",
+			"sentence": "Der Unfall hätte verhindert werden ___.",
+			"translation": "The accident could have been prevented.",
+			"accepted": ["können"],
+			"distractors": ["gekonnt", "konnte", "könnte"],
+			"reviewed": false
 		}
 	]
 }

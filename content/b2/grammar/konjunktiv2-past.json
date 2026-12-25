@@ -47,6 +47,31 @@
 			"accepted": ["hätte"],
 			"distractors": ["wäre", "würde", "wurde"],
 			"reviewed": true
+		},
+		{
+			"id": "konjunktiv2-past-angerufen",
+			"type": "typed",
+			"sentence": "Wenn du mich gestern ___ hättest, wäre ich gekommen. (anrufen)",
+			"translation": "If you had called me yesterday, I would have come.",
+			"accepted": ["angerufen"],
+			"reviewed": false
+		},
+		{
+			"id": "konjunktiv2-past-stau",
+			"type": "choice",
+			"sentence": "Wenn wir den Stau früher bemerkt ___, hätten wir eine andere Straße genommen.",
+			"translation": "If we had noticed the traffic jam earlier, we would have taken a different road.",
+			"accepted": ["hätten"],
+			"distractors": ["wären", "würden", "wurden"],
+			"reviewed": false
+		},
+		{
+			"id": "konjunktiv2-past-gefragt",
+			"type": "typed",
+			"sentence": "Hättest du mich doch ___! (fragen)",
+			"translation": "If only you had asked me!",
+			"accepted": ["gefragt"],
+			"reviewed": false
 		}
 	]
 }

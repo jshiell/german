@@ -47,6 +47,31 @@
 			"accepted": ["habe"],
 			"distractors": ["haben", "habest", "habt"],
 			"reviewed": true
+		},
+		{
+			"id": "konjunktiv1-indirect-kommen",
+			"type": "typed",
+			"sentence": "Der Minister erklärte, er ___ zu dem Treffen. (kommen, Konjunktiv I)",
+			"translation": "The minister said that he would come to the meeting.",
+			"accepted": ["komme"],
+			"reviewed": false
+		},
+		{
+			"id": "konjunktiv1-indirect-wissen",
+			"type": "typed",
+			"sentence": "Sie sagt, sie ___ nichts davon. (wissen, Konjunktiv I)",
+			"translation": "She says she knows nothing about it.",
+			"accepted": ["wisse"],
+			"reviewed": false
+		},
+		{
+			"id": "konjunktiv1-indirect-gefahren",
+			"type": "choice",
+			"sentence": "Der Zeuge sagte, er ___ an dem Abend nach Hause gefahren.",
+			"translation": "The witness said he had driven home that evening.",
+			"accepted": ["sei"],
+			"distractors": ["seien", "seist", "seid"],
+			"reviewed": false
 		}
 	]
 }

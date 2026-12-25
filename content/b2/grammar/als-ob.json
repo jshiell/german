@@ -46,6 +46,31 @@
 			"translation": "She acted as if she had heard nothing.",
 			"accepted": ["hätte", "habe"],
 			"reviewed": true
+		},
+		{
+			"id": "als-ob-muessen",
+			"type": "typed",
+			"sentence": "Sie tut so, als ob sie nach Hause gehen ___. (müssen)",
+			"translation": "She is acting as if she had to go home.",
+			"accepted": ["müsste", "müsse"],
+			"reviewed": false
+		},
+		{
+			"id": "als-ob-geschlafen",
+			"type": "choice",
+			"sentence": "Du siehst aus, als ob du schlecht geschlafen ___.",
+			"translation": "You look as if you had slept badly.",
+			"accepted": ["hättest"],
+			"distractors": ["wärst", "würdest", "wurdest"],
+			"reviewed": false
+		},
+		{
+			"id": "als-ob-waere",
+			"type": "typed",
+			"sentence": "Sie lebt, als ___ jeder Tag der letzte. (sein)",
+			"translation": "She lives as if every day were the last.",
+			"accepted": ["wäre", "sei"],
+			"reviewed": false
 		}
 	]
 }

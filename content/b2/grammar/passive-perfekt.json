@@ -47,6 +47,32 @@
 			"accepted": ["war"],
 			"distractors": ["hatte", "wurde", "wird"],
 			"reviewed": true
+		},
+		{
+			"id": "passive-perfekt-bruecke",
+			"type": "choice",
+			"sentence": "Die Brücke ___ im letzten Jahr erneuert worden.",
+			"translation": "The bridge was renewed last year.",
+			"accepted": ["ist"],
+			"distractors": ["wurde", "hat", "wird"],
+			"reviewed": false
+		},
+		{
+			"id": "passive-perfekt-gaeste",
+			"type": "choice",
+			"sentence": "Alle Gäste ___ schon begrüßt worden, als er kam.",
+			"translation": "All the guests had already been welcomed when he arrived.",
+			"accepted": ["waren"],
+			"distractors": ["hatten", "wurden", "werden"],
+			"reviewed": false
+		},
+		{
+			"id": "passive-perfekt-stehlen",
+			"type": "typed",
+			"sentence": "Mein Fahrrad ist gestern ___ worden. (stehlen)",
+			"translation": "My bicycle was stolen yesterday.",
+			"accepted": ["gestohlen"],
+			"reviewed": false
 		}
 	]
 }

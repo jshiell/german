@@ -5775,6 +5775,54 @@
 			"form": "rund",
 			"meaning": "round; around; about, roughly",
 			"reviewed": true
+		},
+		{
+			"form": "erklärte",
+			"base": "erklären, simple past",
+			"meaning": "explained",
+			"reviewed": false
+		},
+		{
+			"form": "erneuert",
+			"base": "erneuern, past participle",
+			"meaning": "renewed",
+			"reviewed": false
+		},
+		{
+			"form": "gestohlen",
+			"base": "stehlen, past participle",
+			"meaning": "stolen",
+			"reviewed": false
+		},
+		{
+			"form": "verhindert",
+			"base": "verhindern, past participle",
+			"meaning": "prevented",
+			"reviewed": false
+		},
+		{
+			"form": "ankamen",
+			"base": "ankommen, simple past",
+			"meaning": "arrived",
+			"reviewed": false
+		},
+		{
+			"form": "getrennt",
+			"base": "trennen, past participle",
+			"meaning": "separated, sorted",
+			"reviewed": false
+		},
+		{
+			"form": "gerettet",
+			"base": "retten, past participle",
+			"meaning": "rescued, saved",
+			"reviewed": false
+		},
+		{
+			"form": "müsse",
+			"base": "müssen, Konjunktiv I",
+			"meaning": "must, would have to",
+			"reviewed": false
 		}
 	]
 }
