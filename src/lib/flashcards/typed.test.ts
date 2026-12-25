@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { Word } from '#lib/content/schema.ts';
 import type { FlashCard } from '#lib/flashcards/cards.ts';
-import { markTyped, typedAvailable } from '#lib/flashcards/typed.ts';
+import { markForms, markTyped, typedAvailable } from '#lib/flashcards/typed.ts';
 
 const word = (overrides: Partial<Word>): Word => ({
 	id: 'x',
@@ -113,6 +113,73 @@ describe('markTyped with alternatives', () => {
 			outcome: 'accepted-with-note',
 			rules: ['case'],
 			expected: 'das Team'
+		});
+	});
+});
+
+describe('markForms', () => {
+	const formsCard = (present: string[], past: string[], perfect: string[]): FlashCard => ({
+		...enDe(word({ pos: 'verb', forms: { present, past, perfect, reviewed: true } })),
+		direction: 'forms'
+	});
+	const gehen = formsCard(['geht'], ['ging'], ['ist gegangen']);
+	const outcomes = (card: FlashCard, answers: string[]) =>
+		markForms(card, answers).results.map(({ result }) => result.outcome);
+
+	it('marks each box against its own form', () => {
+		const marked = markForms(gehen, ['geht', 'gehte', 'ist gegangen']);
+
+		expect(marked.results.map(({ answer, result }) => [answer, result.outcome])).toEqual([
+			['geht', 'correct'],
+			['gehte', 'wrong'],
+			['ist gegangen', 'correct']
+		]);
+		expect(marked.grade).toBe('again');
+	});
+
+	it('grades all right as Good', () => {
+		expect(markForms(gehen, ['geht', 'ging', 'ist gegangen']).grade).toBe('good');
+	});
+
+	it('ignores a leading er, sie or es and shows the answer without it', () => {
+		const marked = markForms(gehen, ['  Er geht ', 'sie ging', 'ES ist gegangen']);
+
+		expect(marked.results.map(({ answer }) => answer)).toEqual(['geht', 'ging', 'ist gegangen']);
+		expect(marked.grade).toBe('good');
+	});
+
+	it('counts a bare pronoun as a blank box', () => {
+		const [first] = markForms(gehen, ['er', 'ging', 'ist gegangen']).results;
+
+		expect(first).toMatchObject({ answer: '', result: { outcome: 'wrong' } });
+	});
+
+	it('does not cut a form that only starts like a pronoun', () => {
+		const card = formsCard(['sieht'], ['erfand'], ['hat erfunden']);
+
+		expect(outcomes(card, ['sieht', 'erfand', 'hat erfunden'])).toEqual([
+			'correct',
+			'correct',
+			'correct'
+		]);
+	});
+
+	it('accepts any listed spelling', () => {
+		const card = formsCard(['hängt'], ['hing'], ['hat gehangen', 'ist gehangen']);
+
+		expect(outcomes(card, ['hängt', 'hing', 'ist gehangen'])).toEqual([
+			'correct',
+			'correct',
+			'correct'
+		]);
+	});
+
+	it('accepts ae for ä with a note', () => {
+		const card = formsCard(['fährt'], ['fuhr'], ['ist gefahren']);
+
+		expect(markForms(card, ['faehrt', 'fuhr', 'ist gefahren']).results[0]?.result).toMatchObject({
+			outcome: 'accepted-with-note',
+			rules: ['ae-for-ä']
 		});
 	});
 });
