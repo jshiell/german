@@ -248,3 +248,39 @@ test('a word-order sentence can be built and corrected with the keyboard alone',
 	await press('Enter', page.getByRole('button', { name: 'Next' }));
 	await expect(page.getByTestId('feedback')).toContainText('Correct');
 });
+
+test('the three verb forms can be typed with the keyboard alone', async ({ page }) => {
+	await page.goto('/flashcards/b1-verbs/study');
+	const reveal = page.getByRole('button', { name: 'Reveal' });
+	for (let card = 0; card < 2; card++) {
+		await expect(reveal).toBeFocused();
+		await page.keyboard.press('Enter');
+		await expect(page.getByRole('button', { name: 'Good' })).toBeFocused();
+		await page.keyboard.press('Tab');
+		await expect(page.getByRole('button', { name: 'Easy' })).toBeFocused();
+		await page.keyboard.press('Enter');
+	}
+	await expect(page.getByTestId('cue')).toBeVisible();
+	await page.getByRole('checkbox', { name: 'Typed' }).check();
+	const present = page.getByLabel('Present (er/sie/es)', { exact: true });
+	const past = page.getByLabel('Past', { exact: true });
+	const perfect = page.getByLabel('Perfect', { exact: true });
+
+	await expect(present).toBeFocused();
+	await page.keyboard.type('geht');
+	await page.keyboard.press('Enter');
+	await expect(past).toBeFocused();
+	await page.keyboard.type('ging');
+	await page.keyboard.press('Enter');
+	await expect(perfect).toBeFocused();
+	await expect(page.getByTestId('feedback')).toHaveCount(0);
+
+	await page.keyboard.type('ist gegangen');
+	await page.getByRole('button', { name: 'ß' }).press('Enter');
+	await expect(perfect).toBeFocused();
+	await page.keyboard.press('Backspace');
+	await page.keyboard.press('Enter');
+
+	await expect(page.getByTestId('feedback')).toHaveCount(3);
+	await expect(page.getByRole('button', { name: 'Next' })).toBeFocused();
+});

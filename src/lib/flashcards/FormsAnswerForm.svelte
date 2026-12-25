@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { focusOnMount } from '#lib/focus.ts';
 	import LetterButtons from '#lib/marking/LetterButtons.svelte';
 
 	let {
@@ -18,6 +19,13 @@
 	const inputs: HTMLInputElement[] = $state([]);
 	/** The box a letter button writes into. */
 	let lastUsed = 0;
+
+	/** Enter in a box before the last moves on; only the last one submits the form. */
+	function onkeydown(event: KeyboardEvent, i: number) {
+		if (event.key !== 'Enter' || i === BOXES.length - 1) return;
+		event.preventDefault();
+		inputs[i + 1]!.focus();
+	}
 
 	function submit(event: SubmitEvent) {
 		event.preventDefault();
@@ -39,6 +47,8 @@
 				lang="de"
 				aria-describedby={describedby}
 				onfocus={() => (lastUsed = i)}
+				onkeydown={(event) => onkeydown(event, i)}
+				use:focusOnMount={i === 0}
 			/>
 		</label>
 	{/each}
