@@ -1,5 +1,5 @@
 import { expect, test, type Locator } from '@playwright/test';
-import { useUpAllowance } from './seed.ts';
+import { reviewLogCount, useUpAllowance } from './seed.ts';
 
 // Every key press follows an `await expect(...).toBeFocused()`: saves are async, and a key sent
 // before the controls swap lands on the body.
@@ -274,6 +274,7 @@ test('the three verb forms can be typed with the keyboard alone', async ({ page 
 	await page.keyboard.press('Enter');
 	await expect(perfect).toBeFocused();
 	await expect(page.getByTestId('feedback')).toHaveCount(0);
+	expect(await reviewLogCount(page)).toBe(2);
 
 	await page.keyboard.type('ist gegangen');
 	await page.getByRole('button', { name: 'ß' }).press('Enter');

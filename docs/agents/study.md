@@ -2,10 +2,11 @@
 
 ## Flashcards and scheduling
 
+- A deck queues all its meaning cards (German to English, then English to German) before its verb forms cards.
 - The stored schedule schema ignores unknown keys, so a `ts-fsrs` upgrade can add fields without a version bump. A schedule that cannot be read counts as new and the next grade overwrites it, so the learner is never locked out.
 - A wrong typed or word-order answer is saved on Next or “I was right”, not on Check, so it can still be overridden; leaving first saves nothing, and the review is timed at that press. Every other graded answer is saved as it is given.
 - A new card needs two Goods or one Easy to leave a session (or “I know this”, which grades nothing), and a new point two Goods. Repeats show immediately, with no timer.
-- “I know this” (`markKnown` in `flashcards/review.ts`) schedules a card as an Easy with no log entry; nothing else writes a schedule without one. So the new-item limit does not count a key whose `schedule.reps` is higher than its number of log entries. When both directions of a word are marked, the second is due from the start of the next day. A verb forms card tests something else: marking a meaning card leaves it alone, and marking it leaves the meaning cards alone. Known limit: if the learner returns after both are due and nothing else is due between them, they still show back to back.
+- “I know this” (`markKnown` in `flashcards/review.ts`) schedules a card as an Easy with no log entry; nothing else writes a schedule without one. So the new-item limit does not count a key whose `schedule.reps` is higher than its number of log entries. When both directions of a word are marked, the second is due from the start of the next day. Known limit: if the learner returns after both are due and nothing else is due between them, they still show back to back. A verb forms card tests something else: marking a meaning card leaves it alone, and marking it leaves the meaning cards alone.
 - The review session (`src/routes/review/`) takes due cards and points from every level, and nothing new, so it has no allowance and no "more".
 - Known limit: the review session mixes all decks and shows no topic, so near-synonym English prompts can be confused when typing. A topic line was rejected, as it can hint at the answer.
 - The daily limits on new cards and new points are settings, one for all decks and levels; a change applies the next time a queue is built. Lowering one below today’s count can leave no “more” button for the rest of the day.

@@ -103,3 +103,5 @@ Existing tests that pin the old versions or counts and change with them:
 - `src/lib/content/vite-plugin.test.ts` (two decks in the e2e tree) — cycle 7.
 
 ## Deviations
+
+- `19f2506`: `anerkennen` also accepts the unseparated `anerkennt` and `anerkannte`, shown after `erkennt an` and `erkannte an`, although the Decisions write separable verbs apart. Both are in use, if rarer; check them when reviewing B2.
