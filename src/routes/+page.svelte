@@ -12,9 +12,11 @@
 	import { extraToday } from '#lib/scheduling/allowance.ts';
 	import { unreadableScheduleCount } from '#lib/scheduling/schedule.ts';
 	import { studyCounts, type StudyCounts } from '#lib/stats/due.ts';
+	import { reviewForecast, type Forecast } from '#lib/stats/forecast.ts';
 	import { levelProgress, type LevelProgress } from '#lib/stats/progress.ts';
 	import { currentStreak } from '#lib/stats/streak.ts';
 	import { systemClock } from '#lib/time/clock.ts';
+	import { dayLabel } from '#lib/time/day.ts';
 
 	interface Summary {
 		progress: LevelProgress;
@@ -29,6 +31,7 @@
 	let unreadable = $state(0);
 	let reviewDue = $state(0);
 	let weak = $state(0);
+	let forecast = $state<Forecast | null>(null);
 
 	onMount(async () => {
 		try {
@@ -47,6 +50,7 @@
 			streak = currentStreak(log, now);
 			reviewDue = buildReviewQueue({ content, records, now }).length;
 			weak = weakSpots({ content, records, log, now }).length;
+			forecast = reviewForecast({ content, records, now });
 			if (level !== null) {
 				summary = {
 					progress: levelProgress({ content, level, records }),
@@ -149,3 +153,19 @@
 <p class="actions"><a href={resolve('/grammar')}>Grammar</a></p>
 <p class="actions"><a href={resolve('/search')}>Search</a></p>
 <p class="actions"><a href={resolve('/settings')}>Settings</a></p>
+
+{#if loaded && !storeError && forecast}
+	<div class="forecast">
+		<table>
+			<caption>Coming up in the next 7 days</caption>
+			<tbody>
+				{#each forecast.days as { day, count } (day)}
+					<tr>
+						<th scope="row">{dayLabel(day)}</th>
+						<td>{count}</td>
+					</tr>
+				{/each}
+			</tbody>
+		</table>
+	</div>
+{/if}

@@ -374,3 +374,29 @@ test.describe('the weak spots link', () => {
 		await expect(page.getByRole('link', { name: /weak spot/ })).toHaveCount(0);
 	});
 });
+
+test.describe('the forecast', () => {
+	test.use({ timezoneId: 'UTC' });
+
+	const table = (page: Page) => page.getByRole('table', { name: 'Coming up in the next 7 days' });
+
+	test('lists the reviews of the next seven days, below the links', async ({ page }) => {
+		await page.clock.install({ time: new Date(SEED_TIME) });
+		await page.goto('/flashcards/a2-house/study');
+		await gradeCards(page, 4);
+		await expect(page.getByTestId('reviewed')).toHaveText('4 reviewed');
+		await page.clock.fastForward(DAY);
+
+		await page.goto('/');
+
+		await expect(table(page).getByRole('row')).toHaveCount(7);
+		await expect(
+			table(page)
+				.getByRole('row', { name: /Tue 9 Jun/ })
+				.getByRole('cell')
+		).toHaveText('4');
+		await expect(
+			page.getByRole('link', { name: 'Settings' }).locator('xpath=following::table')
+		).toHaveCount(1);
+	});
+});
