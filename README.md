@@ -38,6 +38,7 @@ The build is static files in `build/`. Any host works if it returns `200.html` f
 - Home shows your streak, your progress and what is due to study.
 - Review: when anything is due, home offers one mixed session of the due cards and grammar points of every level.
 - Weak spots: words and grammar points graded Again at least twice in the last 30 days, at any level, are listed on their own page, linked from home. “Practise these” goes through them without saving anything, so it changes no schedule and does not count towards your streak.
+- Search: words and grammar points of every level, by German or English, with or without umlauts. A word opens to its plural, forms and example; a word form from the glossary shows its definition. Searching by a verb form only finds verbs whose forms have been reviewed.
 - Offline and installing: shortly after the first visit, once the app has been stored, the site works with no network. To install it, use your browser's install button or "Add to Home Screen". On iPhone the installed app may keep its own storage, separate from Safari (unverified), so export your progress first and import it in the installed app.
 - Updates: a launch downloads a new version in the background, and it takes over once every tab and app window is then closed. This applies locally too: a rebuilt `build/` served on the same port shows the old version until both have happened.
 - Backing up: Settings can export your progress to a file and import it again. Progress lives only in this browser, so export regularly. The file also holds your level and daily limits. An older copy of the site cannot read a newer backup, so update the app before importing a backup made by a newer one.
@@ -91,8 +92,8 @@ flowchart LR
 
 **Content.** Decks and grammar points are JSON files. `src/lib/content` validates them with Zod schemas and extra rules, and a Vite plugin exposes the result to the app as the module `virtual:content`. On `build` the plugin drops unreviewed content; on `dev` it keeps everything. The app reads content only through that module.
 
-**App.** `src/routes` is a SvelteKit app with server-side rendering off, built by the static adapter into plain files with a `200.html` fallback. Pages cover the home dashboard, flashcards, grammar, review, weak spots and settings.
+**App.** `src/routes` is a SvelteKit app with server-side rendering off, built by the static adapter into plain files with a `200.html` fallback. Pages cover the home dashboard, flashcards, grammar, review, weak spots, search and settings.
 
-**Domain logic.** `src/lib` holds the behaviour, kept free of the UI and tested on its own: `flashcards` and `grammar` build study queues and sessions, `review` mixes what is due from both and finds the weak spots, `marking` checks typed answers, `scheduling` wraps `ts-fsrs` for spaced repetition, `stats` computes the streak, progress and what is due, `speech` reads German aloud, and `time` supplies an injected clock and local-day arithmetic so tests control time.
+**Domain logic.** `src/lib` holds the behaviour, kept free of the UI and tested on its own: `flashcards` and `grammar` build study queues and sessions, `review` mixes what is due from both and finds the weak spots, `marking` checks typed answers, `scheduling` wraps `ts-fsrs` for spaced repetition, `stats` computes the streak, progress and what is due, `search` looks up words and grammar points, `speech` reads German aloud, and `time` supplies an injected clock and local-day arithmetic so tests control time.
 
 **Progress.** Progress is stored in IndexedDB behind the `ProgressStore` interface in `src/lib/progress`. The export file carries a schema version, with a migration step for each older version, and is the only backup.

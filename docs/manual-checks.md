@@ -93,3 +93,9 @@ Checks only a person can do. Never mark one verified without evidence.
 - **Check:** a screen reader reads out both the verdict and the ending pattern.
 - **Steps:** with a screen reader on, open a gender drill and answer a noun ending in -ung, -heit, -keit, -schaft, -ion, -tät, -chen or -ment.
 - **Expected:** “Correct” or “Wrong. Expected …” is read, followed by “Nouns ending in … are usually …”.
+
+### Search on a phone (plan 74)
+
+- **Check:** the phone keyboard does not autocorrect the query, the list keeps up with typing and focus stays in the box. None of this is verified on a phone.
+- **Steps:** on a phone, open Search and type a word with umlauts, then again without them (“müde”, “mude”). Keep typing quickly. Open a grammar result and go back.
+- **Expected:** the text stays as typed, both spellings find the word, the box keeps focus while typing, and after going back the results show without the keyboard covering them.
