@@ -137,7 +137,12 @@ describe('seed content', () => {
 		'da-compounds',
 		'plusquamperfekt',
 		'passive-present',
-		'adjective-endings-no-article'
+		'adjective-endings-no-article',
+		'nachdem-bevor',
+		'infinitive-zu',
+		'wo-compounds',
+		'passive-modal-past',
+		'time-clauses'
 	];
 
 	it.each(FILLED_POINTS)('has at least 8 items in %s', (id) => {

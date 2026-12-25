@@ -46,6 +46,31 @@
 			"translation": "The letter was written yesterday.",
 			"accepted": ["geschrieben"],
 			"reviewed": true
+		},
+		{
+			"id": "passive-modal-past-formular",
+			"type": "typed",
+			"sentence": "Das Formular muss heute ___ werden. (unterschreiben)",
+			"translation": "The form has to be signed today.",
+			"accepted": ["unterschrieben"],
+			"reviewed": false
+		},
+		{
+			"id": "passive-modal-past-schule",
+			"type": "typed",
+			"sentence": "Die Schule ___ letztes Jahr renoviert. (werden, singular)",
+			"translation": "The school was renovated last year.",
+			"accepted": ["wurde"],
+			"reviewed": false
+		},
+		{
+			"id": "passive-modal-past-fenster",
+			"type": "choice",
+			"sentence": "Das Fenster kann nicht geöffnet ___.",
+			"translation": "The window cannot be opened.",
+			"accepted": ["werden"],
+			"distractors": ["worden", "geworden", "wurden"],
+			"reviewed": false
 		}
 	]
 }

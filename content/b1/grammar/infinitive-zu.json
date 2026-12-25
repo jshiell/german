@@ -55,6 +55,23 @@
 			"translation": "You do not need to come tomorrow.",
 			"accepted": ["brauchst"],
 			"reviewed": true
+		},
+		{
+			"id": "infinitive-zu-anrufen",
+			"type": "typed",
+			"sentence": "Vergiss nicht, deine Mutter ___. (anrufen, with zu)",
+			"translation": "Do not forget to ring your mother.",
+			"accepted": ["anzurufen"],
+			"reviewed": false
+		},
+		{
+			"id": "infinitive-zu-kochen",
+			"type": "choice",
+			"sentence": "Es macht Spaß, mit Freunden ___.",
+			"translation": "It is fun to cook with friends.",
+			"accepted": ["zu kochen"],
+			"distractors": ["kochen", "gekocht", "zu koche"],
+			"reviewed": false
 		}
 	]
 }

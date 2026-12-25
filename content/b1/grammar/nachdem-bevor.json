@@ -47,6 +47,31 @@
 			"accepted": ["war"],
 			"distractors": ["hatte", "wurde", "hat"],
 			"reviewed": true
+		},
+		{
+			"id": "nachdem-bevor-hausaufgaben",
+			"type": "choice",
+			"sentence": "___ du fernsiehst, machst du die Hausaufgaben. (before)",
+			"translation": "Before you watch television, you do your homework.",
+			"accepted": ["Bevor"],
+			"distractors": ["Nachdem", "Seit", "Obwohl"],
+			"reviewed": false
+		},
+		{
+			"id": "nachdem-bevor-geduscht",
+			"type": "typed",
+			"sentence": "Nachdem er ___ hatte, frühstückte er. (duschen)",
+			"translation": "After he had showered, he had breakfast.",
+			"accepted": ["geduscht"],
+			"reviewed": false
+		},
+		{
+			"id": "nachdem-bevor-konzert",
+			"type": "typed",
+			"sentence": "Bevor das Konzert ___, essen wir eine Pizza. (anfangen)",
+			"translation": "Before the concert starts, we are having a pizza.",
+			"accepted": ["anfängt"],
+			"reviewed": false
 		}
 	]
 }

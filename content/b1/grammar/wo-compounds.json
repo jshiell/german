@@ -47,6 +47,32 @@
 			"accepted": ["wem"],
 			"distractors": ["wen", "womit", "wo"],
 			"reviewed": true
+		},
+		{
+			"id": "wo-compounds-angst",
+			"type": "typed",
+			"sentence": "___ hast du Angst? Vor der Prüfung. (wo + preposition)",
+			"translation": "What are you afraid of? Of the exam.",
+			"accepted": ["Wovor"],
+			"reviewed": false
+		},
+		{
+			"id": "wo-compounds-denken",
+			"type": "choice",
+			"sentence": "___ denkst du? An die Prüfung.",
+			"translation": "What are you thinking about? About the exam.",
+			"accepted": ["Woran"],
+			"distractors": ["Womit", "Wofür", "Wovon"],
+			"reviewed": false
+		},
+		{
+			"id": "wo-compounds-wen",
+			"type": "choice",
+			"sentence": "Über ___ lacht ihr? Über unseren Lehrer.",
+			"translation": "Who are you (all) laughing at? At our teacher.",
+			"accepted": ["wen"],
+			"distractors": ["wem", "was", "wo"],
+			"reviewed": false
 		}
 	]
 }

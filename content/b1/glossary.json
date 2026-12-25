@@ -2748,6 +2748,59 @@
 			"base": "bauen, past participle",
 			"meaning": "built",
 			"reviewed": false
+		},
+		{
+			"form": "fernsiehst",
+			"base": "fernsehen, du form",
+			"meaning": "watch television",
+			"reviewed": false
+		},
+		{
+			"form": "frühstückte",
+			"base": "frühstücken, simple past",
+			"meaning": "had breakfast",
+			"reviewed": false
+		},
+		{
+			"form": "geduscht",
+			"base": "duschen, past participle",
+			"meaning": "showered",
+			"reviewed": false
+		},
+		{
+			"form": "anzurufen",
+			"base": "anrufen, zu form",
+			"meaning": "to ring, to phone",
+			"reviewed": false
+		},
+		{
+			"form": "aufhört",
+			"base": "aufhören, verb at the end",
+			"meaning": "stops",
+			"reviewed": false
+		},
+		{
+			"form": "anfängt",
+			"base": "anfangen, verb at the end",
+			"meaning": "starts",
+			"reviewed": false
+		},
+		{
+			"form": "wovor",
+			"meaning": "of what, what … of",
+			"reviewed": false
+		},
+		{
+			"form": "lacht",
+			"base": "lachen, ihr form",
+			"meaning": "laugh",
+			"reviewed": false
+		},
+		{
+			"form": "wen",
+			"base": "wer, accusative",
+			"meaning": "whom, who",
+			"reviewed": false
 		}
 	]
 }

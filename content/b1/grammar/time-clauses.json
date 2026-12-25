@@ -47,6 +47,32 @@
 			"translation": "Until the train arrives, we have a coffee.",
 			"accepted": ["ankommt"],
 			"reviewed": true
+		},
+		{
+			"id": "time-clauses-bleiben",
+			"type": "choice",
+			"sentence": "Wir bleiben im Haus, ___ der Regen aufhört. (until)",
+			"translation": "We are staying indoors until the rain stops.",
+			"accepted": ["bis"],
+			"distractors": ["seit", "während", "sobald"],
+			"reviewed": false
+		},
+		{
+			"id": "time-clauses-kochen",
+			"type": "choice",
+			"sentence": "___ ich koche, hört er Musik. (while)",
+			"translation": "While I cook, he listens to music.",
+			"accepted": ["Während"],
+			"distractors": ["Bis", "Ob", "Dass"],
+			"reviewed": false
+		},
+		{
+			"id": "time-clauses-zuhause",
+			"type": "typed",
+			"sentence": "Sobald wir zu Hause ___, rufen wir dich an. (sein)",
+			"translation": "As soon as we are home, we will ring you.",
+			"accepted": ["sind"],
+			"reviewed": false
 		}
 	]
 }
