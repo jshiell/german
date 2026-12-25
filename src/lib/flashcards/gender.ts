@@ -45,3 +45,16 @@ export function afterAnswer<T>(queue: T[], correct: boolean): T[] {
 	const [head, ...rest] = queue;
 	return head === undefined || correct ? rest : [...rest, head];
 }
+
+const PATTERNS: readonly { ending: string; article: Article }[] = [
+	...['ung', 'heit', 'keit', 'schaft', 'ion', 'tät'].map((ending) => ({
+		ending,
+		article: 'die' as const
+	})),
+	...['chen', 'ment'].map((ending) => ({ ending, article: 'das' as const }))
+];
+
+/** The ending that gives this noun its article; nothing for an exception to it. */
+export function genderPattern({ lemma, article }: GenderPrompt) {
+	return PATTERNS.find((pattern) => pattern.article === article && lemma.endsWith(pattern.ending));
+}

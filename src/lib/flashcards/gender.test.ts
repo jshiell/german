@@ -4,6 +4,7 @@ import {
 	afterAnswer,
 	checkGender,
 	genderKey,
+	genderPattern,
 	genderPrompts,
 	missedFirst,
 	type GenderPrompt
@@ -111,5 +112,29 @@ describe('afterAnswer', () => {
 
 	it('brings back the only noun left at once', () => {
 		expect(afterAnswer(['brot'], false)).toEqual(['brot']);
+	});
+});
+
+describe('genderPattern', () => {
+	it.each([
+		['die', 'Zeitung', 'ung'],
+		['die', 'Freiheit', 'heit'],
+		['die', 'Möglichkeit', 'keit'],
+		['die', 'Mannschaft', 'schaft'],
+		['die', 'Station', 'ion'],
+		['die', 'Universität', 'tät'],
+		['das', 'Mädchen', 'chen'],
+		['das', 'Parlament', 'ment']
+	] as const)('names the ending that makes %s %s', (article, lemma, ending) => {
+		expect(genderPattern({ wordId: 'x', lemma, article })).toEqual({ ending, article });
+	});
+
+	it.each([
+		['der', 'Kuchen'],
+		['der', 'Sprung'],
+		['der', 'Moment'],
+		['das', 'Brot']
+	] as const)('has nothing to say about %s %s', (article, lemma) => {
+		expect(genderPattern({ wordId: 'x', lemma, article })).toBeUndefined();
 	});
 });
