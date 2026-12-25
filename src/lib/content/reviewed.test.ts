@@ -60,6 +60,35 @@ describe('selectReviewed', () => {
 	});
 });
 
+describe('selectReviewed verb forms', () => {
+	const forms = (reviewed: boolean) => ({
+		present: ['isst'],
+		past: ['aß'],
+		perfect: ['hat gegessen'],
+		reviewed
+	});
+	const build = (reviewed: boolean) =>
+		selectReviewed({
+			decks: [
+				{
+					level: 'A1',
+					topic: 'food',
+					words: [{ ...word('essen', true), forms: forms(reviewed) }]
+				}
+			],
+			grammar: [],
+			released: []
+		}).decks[0]?.words[0];
+
+	it('removes unreviewed forms and keeps the word', () => {
+		expect(build(false)).toEqual(word('essen', true));
+	});
+
+	it('keeps reviewed forms', () => {
+		expect(build(true)?.forms).toEqual(forms(true));
+	});
+});
+
 describe('selectReviewed glossary', () => {
 	it('keeps reviewed entries only', () => {
 		const entry = { form: 'ist', meaning: 'is', reviewed: true };

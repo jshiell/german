@@ -769,6 +769,15 @@ describe('verb forms', () => {
 		expect(content.decks[0]?.words[0]).toMatchObject({ forms });
 	});
 
+	it('allows unreviewed forms in a released level', () => {
+		const { errors } = validateContent([
+			{ path: 'levels.json', data: { released: ['A1'] } },
+			{ path: 'a1/words/food.json', data: { ...food, words: [gehen] } }
+		]);
+
+		expect(errors).toEqual([]);
+	});
+
 	it.each([
 		['on a word that is not a verb', { ...gehen, pos: 'other' }, 'words.0.forms'],
 		['with an empty list', { ...gehen, forms: { ...forms, past: [] } }, 'words.0.forms.past'],

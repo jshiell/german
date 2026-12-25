@@ -1,8 +1,19 @@
-import type { Content } from '#lib/content/schema.ts';
+import type { Content, Word } from '#lib/content/schema.ts';
+
+/** Forms are reviewed on their own, so a reviewed word can ship without them. */
+function withoutDraftForms(word: Word): Word {
+	if (word.forms?.reviewed !== false) return word;
+	const kept = { ...word };
+	delete kept.forms;
+	return kept;
+}
 
 export function selectReviewed(content: Content): Content {
 	const decks = content.decks
-		.map((deck) => ({ ...deck, words: deck.words.filter((word) => word.reviewed) }))
+		.map((deck) => ({
+			...deck,
+			words: deck.words.filter((word) => word.reviewed).map(withoutDraftForms)
+		}))
 		.filter((deck) => deck.words.length > 0);
 
 	const grammar = content.grammar
