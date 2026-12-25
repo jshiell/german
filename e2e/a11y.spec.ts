@@ -1,7 +1,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
 import { pages } from './pages.ts';
-import { makeCardsDue, useUpAllowance } from './seed.ts';
+import { makeCardsDue, useUpAllowance, importMisses } from './seed.ts';
 import { stubSpeech } from './speech.ts';
 
 for (const colorScheme of ['light', 'dark'] as const) {
@@ -204,6 +204,29 @@ for (const colorScheme of ['light', 'dark'] as const) {
 				await page.getByTestId('sentence').getByRole('button', { name: 'Hunger' }).click();
 				await expect(page.getByText('Hunger: hunger')).toBeVisible();
 				await expectNoViolations(page);
+			});
+
+			test.describe('with weak spots', () => {
+				test.use({ timezoneId: 'UTC' });
+
+				test('the list, a revealed card and gap feedback in practice', async ({ page }) => {
+					const keys = ['card:e2e-brot:de-en', 'point:e2e-haben'];
+					await importMisses(page, [...keys, ...keys]);
+					await page.goto('/weak-spots');
+					await expect(page.getByRole('listitem')).toHaveCount(2);
+					await expectNoViolations(page);
+
+					await page.getByRole('button', { name: 'Practise these' }).click();
+					await page.getByRole('button', { name: 'Reveal' }).click();
+					await expect(page.getByTestId('back')).toBeVisible();
+					await expectNoViolations(page);
+
+					await page.getByRole('button', { name: 'Easy' }).click();
+					await page.getByLabel('Answer').fill('hast');
+					await page.getByRole('button', { name: 'Check' }).click();
+					await expect(page.getByTestId('feedback')).toBeVisible();
+					await expectNoViolations(page);
+				});
 			});
 
 			test('home with a level chosen', async ({ page }) => {

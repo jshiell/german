@@ -1,6 +1,6 @@
 import { expect, test, type Locator, type Page } from '@playwright/test';
 import { pages } from './pages.ts';
-import { useUpAllowance } from './seed.ts';
+import { importMisses, useUpAllowance } from './seed.ts';
 import { stubSpeech } from './speech.ts';
 
 const WIDTHS = [375, 768, 1280];
@@ -375,6 +375,29 @@ test.describe('the verb form boxes at 320px', () => {
 		for (const box of await boxes.all()) await expectReadableInput(box);
 		await expectInsideViewport(page, boxes);
 		await expectInsideViewport(page, page.getByRole('button'));
+	});
+});
+
+test.describe('weak spots at 320px', () => {
+	test.use({ viewport: { width: 320, height: 800 }, timezoneId: 'UTC' });
+
+	test('the home link, the list links and the button are tap targets inside the viewport', async ({
+		page
+	}) => {
+		const keys = ['card:e2e-brot:de-en', 'point:e2e-haben'];
+		await importMisses(page, [...keys, ...keys]);
+		await page.goto('/');
+		const home = page.getByRole('link', { name: '2 weak spots' });
+		await expectTapTarget(home);
+		await home.click();
+
+		await expectTapTarget(page.getByRole('link', { name: 'haben in the present tense' }));
+		await expectTapTarget(page.getByRole('button', { name: 'Practise these' }));
+		await expectInsideViewport(page, page.locator('main a, main button, main li'));
+		const overflow = await page.evaluate(
+			() => document.documentElement.scrollWidth - document.documentElement.clientWidth
+		);
+		expect(overflow).toBeLessThanOrEqual(0);
 	});
 });
 
