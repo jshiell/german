@@ -228,6 +228,26 @@ describe('markWordKnown', () => {
 		store.close();
 	});
 
+	const forms: FlashCard = { ...card, key: 'card:brot:forms', direction: 'forms' };
+
+	it.each([
+		['a meaning card marks only the meaning cards', english, [card.key, english.key]],
+		['a forms card marks only itself', forms, [forms.key]]
+	])('%s', async (_label, from, marked) => {
+		const store = await openStore();
+
+		const keys = await markWordKnown({
+			scheduler,
+			store,
+			card: from,
+			cards: [...cards, forms],
+			now
+		});
+
+		expect(keys).toEqual(marked);
+		store.close();
+	});
+
 	const word = (id: string): Word => ({
 		id,
 		lemma: id,

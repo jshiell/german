@@ -87,8 +87,13 @@ export async function markKnown(input: {
 	return true;
 }
 
+/** Whether knowing one card says the other is known: the meaning cards do, the forms card does not. */
+function testSameThing(a: FlashCard, b: FlashCard): boolean {
+	return a.word.id === b.word.id && (a.direction === 'forms') === (b.direction === 'forms');
+}
+
 /**
- * Marks each direction of `card`'s word that is still new. Returns the keys it marked. The second
+ * Marks each card of `card`'s word that tests the same thing and is still new. Returns the keys it marked. The second
  * one marked is due a day later, so neither check gives away the other.
  */
 export async function markWordKnown(input: {
@@ -100,7 +105,7 @@ export async function markWordKnown(input: {
 }): Promise<string[]> {
 	const { scheduler, store, card, cards, now } = input;
 	const marked: string[] = [];
-	for (const sibling of cards.filter(({ word }) => word.id === card.word.id)) {
+	for (const sibling of cards.filter((other) => testSameThing(card, other))) {
 		const delayToNextDay = marked.length > 0;
 		if (await markKnown({ scheduler, store, card: sibling, now, delayToNextDay })) {
 			marked.push(sibling.key);
