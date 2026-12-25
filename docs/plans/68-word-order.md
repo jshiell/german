@@ -108,3 +108,4 @@ None change what they expect. New strings are "Your sentence", "Words" and "Wron
 ## Deviations
 
 - `f7cd5bc`: `src/lib/content/vite-plugin.test.ts` counts the grammar points of the e2e content tree, so the new `e2e-order` fixture raises its count from 2 to 3. "Tests touched" did not list it.
+- `e556443`: `docs/manual-checks.md` also gets a screen reader check, beyond the phone check of cycle 18, because what a screen reader announces is an unverified assumption.

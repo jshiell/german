@@ -74,6 +74,7 @@ test('a wrong order is not saved until moved on from, and can count as right', a
 
 	await page.getByRole('button', { name: 'I was right' }).click();
 	await expect(words(page).getByRole('button')).toHaveCount(5);
+	expect(await reviewLogCount(page)).toBe(1);
 	await build(page, 'ich', 'lese', 'und', 'ich', 'schlafe');
 	await check(page).click();
 	await page.getByRole('button', { name: 'Next' }).click();
