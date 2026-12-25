@@ -350,6 +350,33 @@ test.describe('prompts and button groups', () => {
 	});
 });
 
+test.describe('the verb form boxes at 320px', () => {
+	test.use({ viewport: { width: 320, height: 800 } });
+
+	test('are tap targets and stay inside the viewport', async ({ page }) => {
+		await page.goto('/flashcards/b1-verbs/study');
+		for (let card = 0; card < 2; card++) {
+			await page.getByRole('button', { name: 'Reveal' }).click();
+			await page.getByRole('button', { name: 'Easy' }).click();
+		}
+		await page.getByRole('checkbox', { name: 'Typed' }).check();
+
+		const boxes = page.getByRole('textbox');
+		await expect(boxes).toHaveCount(3);
+		const letters = page.getByRole('group', { name: 'German letters' }).getByRole('button');
+		const targets = [
+			...(await boxes.all()),
+			...(await letters.all()),
+			page.getByRole('button', { name: 'Check' }),
+			page.getByRole('button', { name: 'Suspend' })
+		];
+		for (const target of targets) await expectTapTarget(target);
+		for (const box of await boxes.all()) await expectReadableInput(box);
+		await expectInsideViewport(page, boxes);
+		await expectInsideViewport(page, page.getByRole('button'));
+	});
+});
+
 async function expectInsideViewport(page: Page, targets: Locator) {
 	const width = await page.evaluate(() => document.documentElement.clientWidth);
 	const edges = await targets.evaluateAll((elements) =>

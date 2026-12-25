@@ -72,6 +72,25 @@ for (const colorScheme of ['light', 'dark'] as const) {
 				await expectNoViolations(page);
 			});
 
+			test('a verb forms card, its boxes and their wrong feedback', async ({ page }) => {
+				await page.goto('/flashcards/b1-verbs/study');
+				await reviewAllCardsEasy(page, 2);
+				await expect(page.getByTestId('cue')).toBeVisible();
+				await page.getByRole('button', { name: 'Reveal' }).click();
+				await expect(page.getByTestId('back')).toBeVisible();
+				await expectNoViolations(page);
+
+				await page.reload();
+				await page.getByRole('checkbox', { name: 'Typed' }).check();
+				await expect(page.getByLabel('Perfect', { exact: true })).toBeVisible();
+				await expectNoViolations(page);
+
+				await page.getByLabel('Past', { exact: true }).fill('gehte');
+				await page.getByRole('button', { name: 'Check' }).click();
+				await expect(page.getByTestId('feedback')).toHaveCount(3);
+				await expectNoViolations(page);
+			});
+
 			test('a wrong typed grammar gap', async ({ page }) => {
 				await page.goto('/grammar/e2e-sein/practice');
 				await page.getByLabel('Answer').fill('bist');
