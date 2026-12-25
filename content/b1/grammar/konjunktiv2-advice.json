@@ -47,6 +47,31 @@
 			"accepted": ["solltet"],
 			"distractors": ["sollt", "sollten", "sollst"],
 			"reviewed": true
+		},
+		{
+			"id": "konjunktiv2-advice-kinder",
+			"type": "typed",
+			"sentence": "Die Kinder ___ mehr Gemüse essen. (sollen, Konjunktiv II)",
+			"translation": "The children should eat more vegetables.",
+			"accepted": ["sollten"],
+			"reviewed": false
+		},
+		{
+			"id": "konjunktiv2-advice-koennten",
+			"type": "typed",
+			"sentence": "Wir ___ am Wochenende wandern gehen. (können, Konjunktiv II)",
+			"translation": "We could go hiking at the weekend.",
+			"accepted": ["könnten"],
+			"reviewed": false
+		},
+		{
+			"id": "konjunktiv2-advice-koenntet",
+			"type": "choice",
+			"sentence": "Ihr ___ uns mal besuchen. (können, Konjunktiv II)",
+			"translation": "You (all) could visit us some time.",
+			"accepted": ["könntet"],
+			"distractors": ["könnten", "könntest", "könnte"],
+			"reviewed": false
 		}
 	]
 }

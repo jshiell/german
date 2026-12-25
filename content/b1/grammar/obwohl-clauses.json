@@ -46,6 +46,31 @@
 			"translation": "Although he is tired, he still does homework.",
 			"accepted": ["macht"],
 			"reviewed": true
+		},
+		{
+			"id": "obwohl-clauses-fahrrad",
+			"type": "choice",
+			"sentence": "Sie fährt mit dem Fahrrad zur Arbeit, ___ sie ein Auto hat. (although)",
+			"translation": "She cycles to work although she has a car.",
+			"accepted": ["obwohl"],
+			"distractors": ["weil", "damit", "trotzdem"],
+			"reviewed": false
+		},
+		{
+			"id": "obwohl-clauses-haben",
+			"type": "typed",
+			"sentence": "Er ist glücklich, obwohl er wenig Geld ___. (haben)",
+			"translation": "He is happy although he has little money.",
+			"accepted": ["hat"],
+			"reviewed": false
+		},
+		{
+			"id": "obwohl-clauses-helfen",
+			"type": "typed",
+			"sentence": "Obwohl ich keine Zeit habe, ___ ich dir. (helfen)",
+			"translation": "Although I have no time, I will help you.",
+			"accepted": ["helfe"],
+			"reviewed": false
 		}
 	]
 }

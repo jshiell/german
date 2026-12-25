@@ -47,6 +47,32 @@
 			"accepted": ["wenn"],
 			"distractors": ["als", "wann", "weil"],
 			"reviewed": true
+		},
+		{
+			"id": "als-wenn-kind",
+			"type": "typed",
+			"sentence": "___ ich zehn Jahre alt war, bekam ich ein Fahrrad. (als or wenn)",
+			"translation": "When I was ten years old, I got a bicycle.",
+			"accepted": ["Als"],
+			"reviewed": false
+		},
+		{
+			"id": "als-wenn-krank",
+			"type": "choice",
+			"sentence": "Ich trinke gern Tee, ___ ich krank bin.",
+			"translation": "I like drinking tea when I am ill.",
+			"accepted": ["wenn"],
+			"distractors": ["als", "wann", "ob"],
+			"reviewed": false
+		},
+		{
+			"id": "als-wenn-wann",
+			"type": "choice",
+			"sentence": "Weißt du, ___ das Geschäft öffnet? (at what time)",
+			"translation": "Do you know when the shop opens?",
+			"accepted": ["wann"],
+			"distractors": ["als", "wenn", "bis"],
+			"reviewed": false
 		}
 	]
 }

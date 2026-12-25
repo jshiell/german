@@ -47,6 +47,31 @@
 			"accepted": ["würden"],
 			"distractors": ["würdet", "werden", "wurden"],
 			"reviewed": true
+		},
+		{
+			"id": "konjunktiv2-unreal-haettest",
+			"type": "choice",
+			"sentence": "Wenn du einen Hund ___, wärst du öfter draußen.",
+			"translation": "If you had a dog, you would be outside more often.",
+			"accepted": ["hättest"],
+			"distractors": ["hast", "hattest", "habest"],
+			"reviewed": false
+		},
+		{
+			"id": "konjunktiv2-unreal-nur",
+			"type": "typed",
+			"sentence": "Wenn ich nur besser kochen ___! (können, unreal)",
+			"translation": "If only I could cook better!",
+			"accepted": ["könnte"],
+			"reviewed": false
+		},
+		{
+			"id": "konjunktiv2-unreal-helfen",
+			"type": "typed",
+			"sentence": "Wenn er hier wäre, ___ er uns helfen. (werden, unreal)",
+			"translation": "If he were here, he would help us.",
+			"accepted": ["würde"],
+			"reviewed": false
 		}
 	]
 }

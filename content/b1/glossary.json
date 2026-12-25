@@ -2646,6 +2646,42 @@
 			"form": "ziehen",
 			"meaning": "to pull, to draw; to move (house); to take (into consideration)",
 			"reviewed": true
+		},
+		{
+			"form": "wärst",
+			"base": "sein, Konjunktiv II, du form",
+			"meaning": "would be, were",
+			"reviewed": false
+		},
+		{
+			"form": "wandern",
+			"base": "wandern",
+			"meaning": "to hike",
+			"reviewed": false
+		},
+		{
+			"form": "weiterschlafen",
+			"base": "weiterschlafen",
+			"meaning": "to go on sleeping",
+			"reviewed": false
+		},
+		{
+			"form": "fit",
+			"base": "fit",
+			"meaning": "fit",
+			"reviewed": false
+		},
+		{
+			"form": "einzukaufen",
+			"base": "einkaufen, zu form",
+			"meaning": "to go shopping",
+			"reviewed": false
+		},
+		{
+			"form": "könntet",
+			"base": "können, Konjunktiv II, ihr form",
+			"meaning": "could",
+			"reviewed": false
 		}
 	]
 }

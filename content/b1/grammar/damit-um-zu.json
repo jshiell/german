@@ -46,6 +46,32 @@
 			"translation": "We get up early so as not to miss the train.",
 			"accepted": ["zu"],
 			"reviewed": true
+		},
+		{
+			"id": "damit-um-zu-kinder",
+			"type": "choice",
+			"sentence": "Ich koche leise, ___ die Kinder weiterschlafen können. (purpose)",
+			"translation": "I am cooking quietly so that the children can go on sleeping.",
+			"accepted": ["damit"],
+			"distractors": ["um", "weil", "obwohl"],
+			"reviewed": false
+		},
+		{
+			"id": "damit-um-zu-fit",
+			"type": "choice",
+			"sentence": "Er läuft jeden Morgen, ___ fit zu bleiben.",
+			"translation": "He runs every morning to stay fit.",
+			"accepted": ["um"],
+			"distractors": ["damit", "weil", "dass"],
+			"reviewed": false
+		},
+		{
+			"id": "damit-um-zu-einkaufen",
+			"type": "typed",
+			"sentence": "Sie geht in die Stadt, um ___. (einkaufen, with zu)",
+			"translation": "She is going into town to go shopping.",
+			"accepted": ["einzukaufen"],
+			"reviewed": false
 		}
 	]
 }
