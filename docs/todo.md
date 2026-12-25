@@ -20,10 +20,6 @@ From a read of the app code, the roadmap and the content structure on 2026-12-23
 
 Suggested order: 5, as the first new exercise type.
 
-### Study flow
-
-3. **Daily new-item setting.** The limits are fixed at 10 cards and 5 grammar points. "Study more" raises them for one day only.
-
 ### Learning
 
 5. **Word-order exercises.** Build a sentence from shuffled words. Suits verb-second, `weil`/`dass` clauses, separable verbs and two-part connectors. The roadmap defers these past v1.

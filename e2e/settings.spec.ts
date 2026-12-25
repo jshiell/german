@@ -70,6 +70,13 @@ test('exporting downloads the progress and clears the reminder', async ({ page }
 	await page.getByLabel('Import progress').setInputFiles(exportFile(validExport));
 	await expect(page.getByTestId('export-reminder')).toBeVisible();
 
+	const limit = (legend: string, value: string) =>
+		page.getByRole('group', { name: legend }).getByRole('radio', { name: value, exact: true });
+	await limit('New cards a day', '20').check();
+	await expect(page.getByText('Card limit saved')).toBeVisible();
+	await limit('New grammar points a day', '3').check();
+	await expect(page.getByText('Grammar limit saved')).toBeVisible();
+
 	const downloadPromise = page.waitForEvent('download');
 	await page.getByRole('button', { name: 'Export progress' }).click();
 	const download = await downloadPromise;
@@ -78,6 +85,7 @@ test('exporting downloads the progress and clears the reminder', async ({ page }
 	const exported = JSON.parse(text);
 	expect(exported.schemaVersion).toBe(2);
 	expect(exported.settings.level).toBe('A2');
+	expect(exported.settings.newPerDay).toEqual({ cards: 20, points: 3 });
 	expect(exported.records.map((r: { key: string }) => r.key)).toEqual(['card:essen:de-en']);
 	await expect(page.getByTestId('export-reminder')).toHaveCount(0);
 });

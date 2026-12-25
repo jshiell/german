@@ -134,6 +134,19 @@ test.describe('controls at 375px', () => {
 				page.locator('label').filter({ has: page.getByRole('radio', { name: level }) })
 			);
 		}
+		for (const [legend, values] of [
+			['New cards a day', ['0', '5', '10', '20', '30']],
+			['New grammar points a day', ['0', '3', '5', '10']]
+		] as const) {
+			const group = page.getByRole('group', { name: legend });
+			for (const value of values) {
+				await expectTapTarget(
+					group
+						.locator('label')
+						.filter({ has: page.getByRole('radio', { name: value, exact: true }) })
+				);
+			}
+		}
 		await expectTapTarget(page.getByRole('button', { name: 'Export progress' }));
 		await expectTapTarget(
 			page.locator('label').filter({ has: page.getByLabel('Import progress') })
