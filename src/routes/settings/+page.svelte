@@ -8,12 +8,12 @@
 	import { exportReminderDue } from '#lib/progress/reminder.ts';
 	import { requestPersistence, type PersistenceStatus } from '#lib/progress/persistence.ts';
 	import { systemClock } from '#lib/time/clock.ts';
+	import { createSavedChoice } from './saved-choice.svelte.ts';
 
-	let level = $state<Level | null>(null);
-	let levelSaved = $state(false);
-	let levelError = $state<string | null>(null);
-	// The level in storage, which the radio returns to when a save fails.
-	let savedLevel: Level | null = null;
+	const level = createSavedChoice(async (chosen: Level) => {
+		const store = await getProgressStore();
+		await store.setLevel(chosen);
+	});
 	let persistence = $state<PersistenceStatus | null>(null);
 	let storeError = $state<string | null>(null);
 	let exportError = $state<string | null>(null);
@@ -31,33 +31,13 @@
 	onMount(async () => {
 		try {
 			const store = await getProgressStore();
-			savedLevel = await store.getLevel();
-			level ??= savedLevel;
+			level.load(await store.getLevel());
 			await refreshReminder();
 		} catch (error) {
 			storeError = errorMessage(error);
 		}
 		persistence = await requestPersistence(navigator.storage);
 	});
-
-	async function chooseLevel(chosen: Level) {
-		levelSaved = false;
-		levelError = null;
-		// Set before the first await, so that going back after a failure reaches the radio.
-		level = chosen;
-		try {
-			const store = await getProgressStore();
-			await store.setLevel(chosen);
-			// Set again: an earlier choice that failed, or the mount, may have moved the radio.
-			savedLevel = level = chosen;
-			levelError = null;
-			levelSaved = true;
-		} catch (error) {
-			level = savedLevel;
-			levelSaved = false;
-			levelError = errorMessage(error);
-		}
-	}
 
 	async function importProgress(event: Event & { currentTarget: HTMLInputElement }) {
 		const input = event.currentTarget;
@@ -75,13 +55,11 @@
 			}
 			const store = await getProgressStore();
 			await store.replaceAll(result.data);
-			savedLevel = level = result.data.settings.level;
+			level.replace(result.data.settings.level);
 		} catch (error) {
 			importError = errorMessage(error);
 			return;
 		}
-		levelSaved = false;
-		levelError = null;
 		imported = true;
 		await refreshReminder();
 	}
@@ -147,19 +125,19 @@
 				type="radio"
 				name="level"
 				value={option}
-				checked={level === option}
-				onchange={() => chooseLevel(option)}
+				checked={level.value === option}
+				onchange={() => level.choose(option)}
 			/>
 			{option}
 		</label>
 	{/each}
 </fieldset>
 
-{#if levelError}
-	<p role="alert">Level not saved: {levelError}</p>
+{#if level.error}
+	<p role="alert">Level not saved: {level.error}</p>
 {/if}
 
-{#if levelSaved}
+{#if level.saved}
 	<p class="status">Level saved</p>
 {/if}
 
