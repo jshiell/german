@@ -1,5 +1,12 @@
 import { expect, test, type Page } from '@playwright/test';
-import { gradeCards, importLimits, makeCardsDue, SEED_TIME, useUpAllowance } from './seed.ts';
+import {
+	gradeCards,
+	importLimits,
+	importMisses,
+	makeCardsDue,
+	SEED_TIME,
+	useUpAllowance
+} from './seed.ts';
 
 test('home page links to the settings page', async ({ page }) => {
 	await page.goto('/');
@@ -289,4 +296,26 @@ test('home offers no review when nothing is due', async ({ page }) => {
 	await expect(page.getByTestId('dashboard')).toBeVisible();
 
 	await expect(page.locator('a[href="/review"]')).toHaveCount(0);
+});
+
+test.describe('the weak spots link', () => {
+	test.use({ timezoneId: 'UTC' });
+
+	const KEYS = ['card:e2e-brot:de-en', 'point:e2e-haben'];
+
+	test('counts the weak spots and leads to them, with no level chosen', async ({ page }) => {
+		await importMisses(page, [...KEYS, ...KEYS]);
+		await page.goto('/');
+
+		await page.getByRole('link', { name: '2 weak spots' }).click();
+
+		await expect(page).toHaveURL('/weak-spots');
+	});
+
+	test('is absent with nothing missed', async ({ page }) => {
+		await page.goto('/');
+		await expect(page.getByTestId('dashboard')).toBeVisible();
+
+		await expect(page.getByRole('link', { name: /weak spot/ })).toHaveCount(0);
+	});
 });

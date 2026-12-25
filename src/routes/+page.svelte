@@ -5,6 +5,7 @@
 	import { deckSlug } from '#lib/flashcards/decks.ts';
 	import { plural } from '#lib/plural.ts';
 	import { buildReviewQueue } from '#lib/review/queue.ts';
+	import { weakSpots } from '#lib/review/weak-spots.ts';
 	import { LEVELS, type Level } from '#lib/levels.ts';
 	import { errorMessage } from '#lib/error-message.ts';
 	import { getProgressStore } from '#lib/progress/browser.ts';
@@ -27,6 +28,7 @@
 	let storedLevel = $state<Level | null>(null);
 	let unreadable = $state(0);
 	let reviewDue = $state(0);
+	let weak = $state(0);
 
 	onMount(async () => {
 		try {
@@ -44,6 +46,7 @@
 			const now = systemClock.now();
 			streak = currentStreak(log, now);
 			reviewDue = buildReviewQueue({ content, records, now }).length;
+			weak = weakSpots({ content, records, log, now }).length;
 			if (level !== null) {
 				summary = {
 					progress: levelProgress({ content, level, records }),
@@ -109,6 +112,9 @@
 		</div>
 		{#if reviewDue > 0}
 			<p class="actions"><a href={resolve('/review')}>Review {reviewDue} due</a></p>
+		{/if}
+		{#if weak > 0}
+			<p class="actions"><a href={resolve('/weak-spots')}>{plural(weak, 'weak spot')}</a></p>
 		{/if}
 		{#if summary}
 			{@const { counts } = summary}
