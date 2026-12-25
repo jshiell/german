@@ -16,8 +16,9 @@ export function germanSpeech(): GermanSpeech {
 		if (!synth) return;
 		const read = () => (voice = pickGermanVoice(synth.getVoices()));
 		read();
-		synth.addEventListener('voiceschanged', read);
-		return () => synth.removeEventListener('voiceschanged', read);
+		// Older browsers have the list but cannot say that it changed.
+		synth.addEventListener?.('voiceschanged', read);
+		return () => synth.removeEventListener?.('voiceschanged', read);
 	});
 
 	return {

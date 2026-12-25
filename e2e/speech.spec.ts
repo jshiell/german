@@ -1,43 +1,84 @@
 import { expect, test } from '@playwright/test';
 import { gradeCards } from './seed.ts';
-import { spoken, stubSpeech } from './speech.ts';
+import { ENGLISH, GERMAN, setVoices, spoken, stubSpeech } from './speech.ts';
 
 const BROT = { text: 'das Brot', voice: 'Anna', lang: 'de-DE' };
 
-test.beforeEach(async ({ page }) => {
-	await stubSpeech(page);
+test.describe('with a German voice from the start', () => {
+	test.beforeEach(async ({ page }) => {
+		await stubSpeech(page);
+	});
+
+	test('a German word on screen can be heard before the answer', async ({ page }) => {
+		await page.goto('/flashcards/a1-food/study');
+		await expect(page.getByTestId('front')).toHaveText('das Brot');
+
+		await page.getByRole('button', { name: 'Hear word' }).click();
+
+		expect(await spoken(page)).toEqual([BROT]);
+	});
+
+	test('an English prompt offers the word only after the answer', async ({ page }) => {
+		await page.goto('/flashcards/a1-food/study');
+		await gradeCards(page, 3);
+		await expect(page.getByTestId('front')).toHaveText('bread');
+		const hear = page.getByRole('button', { name: 'Hear word' });
+		await expect(page.getByRole('button', { name: 'Reveal' })).toBeVisible();
+		await expect(hear).toHaveCount(0);
+
+		await page.getByRole('button', { name: 'Reveal' }).click();
+		await hear.click();
+
+		expect(await spoken(page)).toEqual([BROT]);
+	});
+
+	test('a verb forms card says the verb, not its forms', async ({ page }) => {
+		await page.goto('/flashcards/b1-verbs/study');
+		await gradeCards(page, 2);
+		await expect(page.getByTestId('cue')).toBeVisible();
+		await page.getByRole('button', { name: 'Reveal' }).click();
+
+		await page.getByRole('button', { name: 'Hear word' }).click();
+
+		expect((await spoken(page)).map(({ text }) => text)).toEqual(['gehen']);
+	});
 });
 
-test('a German word on screen can be heard before the answer', async ({ page }) => {
-	await page.goto('/flashcards/a1-food/study');
-	await expect(page.getByTestId('front')).toHaveText('das Brot');
+test.describe('voices that are late or missing', () => {
+	const hear = { name: 'Hear word' };
 
-	await page.getByRole('button', { name: 'Hear word' }).click();
+	test('a voice that arrives after load adds the button, and takes it when it goes', async ({
+		page
+	}) => {
+		await stubSpeech(page, { voices: [] });
+		await page.goto('/flashcards/a1-food/study');
+		await expect(page.getByTestId('front')).toHaveText('das Brot');
+		await expect(page.getByRole('button', hear)).toHaveCount(0);
 
-	expect(await spoken(page)).toEqual([BROT]);
-});
+		await setVoices(page, [GERMAN]);
+		await expect(page.getByRole('button', hear)).toBeVisible();
 
-test('an English prompt offers the word only after the answer', async ({ page }) => {
-	await page.goto('/flashcards/a1-food/study');
-	await gradeCards(page, 3);
-	await expect(page.getByTestId('front')).toHaveText('bread');
-	const hear = page.getByRole('button', { name: 'Hear word' });
-	await expect(page.getByRole('button', { name: 'Reveal' })).toBeVisible();
-	await expect(hear).toHaveCount(0);
+		await setVoices(page, [ENGLISH]);
+		await expect(page.getByRole('button', hear)).toHaveCount(0);
+	});
 
-	await page.getByRole('button', { name: 'Reveal' }).click();
-	await hear.click();
+	test('there is no button without a German voice', async ({ page }) => {
+		await stubSpeech(page, { voices: [ENGLISH] });
+		await page.goto('/flashcards/a1-food/study');
 
-	expect(await spoken(page)).toEqual([BROT]);
-});
+		await expect(page.getByTestId('front')).toHaveText('das Brot');
+		await expect(page.getByRole('button', hear)).toHaveCount(0);
+	});
 
-test('a verb forms card says the verb, not its forms', async ({ page }) => {
-	await page.goto('/flashcards/b1-verbs/study');
-	await gradeCards(page, 2);
-	await expect(page.getByTestId('cue')).toBeVisible();
-	await page.getByRole('button', { name: 'Reveal' }).click();
+	test('a browser that cannot announce new voices still speaks', async ({ page }) => {
+		const errors: Error[] = [];
+		page.on('pageerror', (error) => errors.push(error));
+		await stubSpeech(page, { listeners: false });
+		await page.goto('/flashcards/a1-food/study');
 
-	await page.getByRole('button', { name: 'Hear word' }).click();
+		await page.getByRole('button', hear).click();
 
-	expect((await spoken(page)).map(({ text }) => text)).toEqual(['gehen']);
+		expect((await spoken(page)).map(({ text }) => text)).toEqual(['das Brot']);
+		expect(errors).toEqual([]);
+	});
 });

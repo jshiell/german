@@ -88,3 +88,12 @@ export async function stubSpeech(
 export function spoken(page: Page): Promise<Utterance[]> {
 	return page.evaluate(() => (window as unknown as FakeWindow).fakeSpeech.spoken);
 }
+
+/** Changes the voice list of a loaded page and says so, as a browser does. */
+export function setVoices(page: Page, voices: FakeVoice[]) {
+	return page.evaluate((next) => {
+		const state = (window as unknown as FakeWindow).fakeSpeech;
+		state.voices = next;
+		for (const listener of state.listeners) listener();
+	}, voices);
+}
