@@ -1,9 +1,12 @@
 <script lang="ts">
 	import { focusOnMount } from '#lib/focus.ts';
 	import GermanText from '#lib/glossary/GermanText.svelte';
-	import { ARTICLES } from '#lib/articles.ts';
-	import { afterAnswer, checkGender, genderPrompts } from '#lib/flashcards/gender.ts';
+	import { ARTICLES, type Article } from '#lib/articles.ts';
+	import { errorMessage } from '#lib/error-message.ts';
+	import { afterAnswer, checkGender, genderKey, genderPrompts } from '#lib/flashcards/gender.ts';
 	import type { ChoiceResult } from '#lib/marking/mark.ts';
+	import { getProgressStore } from '#lib/progress/browser.ts';
+	import { systemClock } from '#lib/time/clock.ts';
 
 	let { data } = $props();
 
@@ -12,7 +15,29 @@
 	let queue = $derived(prompts);
 	let result = $state<ChoiceResult | null>(null);
 
+	let storeError = $state<string | null>(null);
+	/** Nouns answered in this run: only the first answer of each is saved. */
+	const answered: string[] = [];
+
 	const prompt = $derived(queue[0]);
+
+	async function choose(article: Article) {
+		if (result || !prompt) return;
+		const at = systemClock.now();
+		const { wordId } = prompt;
+		result = checkGender(prompt, article);
+		// Marked before the save: after a failed one, a right repeat must not hide the miss.
+		if (answered.includes(wordId)) return;
+		answered.push(wordId);
+		const grade = result.outcome === 'correct' ? 'good' : 'again';
+		try {
+			const store = await getProgressStore();
+			await store.logReview({ key: genderKey(wordId), at, grade });
+			storeError = null;
+		} catch (error) {
+			storeError = errorMessage(error);
+		}
+	}
 
 	function next() {
 		queue = afterAnswer(queue, result?.outcome === 'correct');
@@ -25,6 +50,10 @@
 </svelte:head>
 
 <h1>Gender drill {data.deck.topic}</h1>
+
+{#if storeError}
+	<p role="alert">Progress storage is unavailable: {storeError}</p>
+{/if}
 
 {#if prompts.length === 0}
 	<p class="status">No nouns in this deck.</p>
@@ -48,7 +77,7 @@
 	{:else}
 		<div class="grades" role="group" aria-label="Article" aria-describedby="gender-lemma">
 			{#each ARTICLES as article (article)}
-				<button type="button" onclick={() => (result = checkGender(prompt, article))}>
+				<button type="button" onclick={() => choose(article)}>
 					{article}
 				</button>
 			{/each}

@@ -9,7 +9,7 @@ export interface GenderPrompt {
 	article: Article;
 }
 
-/** One prompt per noun. The drill is practice only: it is never scheduled or stored. */
+/** One prompt per noun. The drill is never scheduled; its first answers are logged. */
 export function genderPrompts(deck: Deck): GenderPrompt[] {
 	return deck.words.flatMap((word) =>
 		word.pos === 'noun' && word.article

@@ -4,7 +4,7 @@
 
 - The home page adds no `<li>`: `home.spec.ts` asserts the level list. Its study, practise and review link names must not contain "Flashcards", "Grammar" or "Settings", which that spec finds by substring.
 - The streak and progress lines share one panel and the links sit outside it. The review link follows the panel, and the weak spots link, which counts every level, follows the review link; with no level stored both sit between the panel and the status sentence, which is not a second Settings link.
-- The gender drill writes no log, so it does not extend the streak.
+- The gender drill logs each noun’s first answer in a run under a `gender:` key, so a drill day counts towards the streak.
 - Days follow the device's current time zone, so travel can merge or split days. This is a documented limit, not a bug to fix.
 
 ## Pages

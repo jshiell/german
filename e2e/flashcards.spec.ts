@@ -1,5 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
-import { clickTwice, reviewLogCount, useUpAllowance, importLimits } from './seed.ts';
+import { clickTwice, lastReview, reviewLogCount, useUpAllowance, importLimits } from './seed.ts';
 
 async function chooseLevel(page: Page, level: string) {
 	await page.goto('/settings');
@@ -386,7 +386,7 @@ test('a suspended card leaves the queue and can be unsuspended', async ({ page }
 	await expect(page.getByTestId('front')).toHaveText('das Brot');
 });
 
-test('the gender drill marks the article and writes no progress', async ({ page }) => {
+test('the gender drill marks the article and logs each first answer', async ({ page }) => {
 	await page.goto('/flashcards/a1-food');
 	await page.getByRole('link', { name: 'Gender drill' }).click();
 
@@ -398,10 +398,57 @@ test('the gender drill marks the article and writes no progress', async ({ page 
 	await expect(page.getByTestId('lemma')).toHaveText('Milch');
 	await page.getByRole('button', { name: 'der', exact: true }).click();
 	await expect(page.getByTestId('feedback')).toHaveText('Wrong. Expected die');
+	await expect.poll(() => reviewLogCount(page)).toBe(2);
+	expect(await lastReview(page)).toMatchObject({ key: 'gender:e2e-milch', grade: 'again' });
+
+	await page.getByRole('button', { name: 'Next' }).click();
+	await page.getByRole('button', { name: 'die', exact: true }).click();
+	await page.getByRole('button', { name: 'Next' }).click();
+	await expect(page.getByRole('heading', { name: 'Drill complete' })).toBeVisible();
+	expect(await reviewLogCount(page)).toBe(2);
 
 	await page.goto('/settings');
-	await expect(page.getByLabel('Import progress')).toBeVisible();
-	await expect(page.getByTestId('export-reminder')).toHaveCount(0);
+	await expect(page.getByTestId('export-reminder')).toBeVisible();
+});
+
+test('a double press on an article is logged once', async ({ page }) => {
+	await page.goto('/flashcards/a1-food/gender');
+	await expect(page.getByTestId('lemma')).toHaveText('Brot');
+	await clickTwice(page.getByRole('button', { name: 'das', exact: true }));
+	await page.getByRole('button', { name: 'Next' }).click();
+	await page.getByRole('button', { name: 'die', exact: true }).click();
+
+	await expect.poll(() => reviewLogCount(page)).toBe(2);
+});
+
+test('a drill answer that cannot be saved is reported and not replaced by its repeat', async ({
+	page
+}) => {
+	await page.goto('/flashcards/a1-food/gender');
+	await expect(page.getByTestId('lemma')).toHaveText('Brot');
+	await page.evaluate(() => {
+		const prototype = IDBObjectStore.prototype;
+		const original = prototype.add;
+		prototype.add = () => {
+			throw new DOMException('Quota exceeded', 'QuotaExceededError');
+		};
+		Object.assign(window, { repairStorage: () => (prototype.add = original) });
+	});
+
+	await page.getByRole('button', { name: 'der', exact: true }).click();
+	await expect(page.getByRole('alert')).toContainText('Progress storage is unavailable');
+	await page.getByRole('button', { name: 'Next' }).click();
+	await expect(page.getByTestId('lemma')).toHaveText('Milch');
+
+	await page.evaluate(() => (window as unknown as { repairStorage: () => void }).repairStorage());
+	await page.getByRole('button', { name: 'die', exact: true }).click();
+	await expect(page.getByRole('alert')).toHaveCount(0);
+	await page.getByRole('button', { name: 'Next' }).click();
+	await page.getByRole('button', { name: 'das', exact: true }).click();
+	await page.getByRole('button', { name: 'Next' }).click();
+
+	await expect(page.getByRole('heading', { name: 'Drill complete' })).toBeVisible();
+	expect(await reviewLogCount(page)).toBe(1);
 });
 
 test('the gender drill brings a missed noun round again', async ({ page }) => {
