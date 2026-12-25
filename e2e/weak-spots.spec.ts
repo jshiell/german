@@ -29,3 +29,16 @@ test('with nothing missed the page says so', async ({ page }) => {
 	await expect(page.getByText('No weak spots')).toBeVisible();
 	await expect(page.getByRole('heading', { level: 2 })).toHaveCount(0);
 });
+
+test('practice shows a card that offers nothing that would save', async ({ page }) => {
+	await importMisses(page, MISSES);
+	await page.goto('/weak-spots');
+
+	await page.getByRole('button', { name: 'Practise these' }).click();
+
+	await expect(page.getByTestId('front')).toHaveText('das Brot');
+	await expect(page.getByRole('button', { name: 'Suspend' })).toHaveCount(0);
+	await page.getByRole('button', { name: 'Reveal' }).click();
+	await expect(page.getByTestId('back')).toHaveText('bread');
+	await expect(page.getByRole('button', { name: 'I know this' })).toHaveCount(0);
+});

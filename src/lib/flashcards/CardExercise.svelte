@@ -34,7 +34,8 @@
 		listen: boolean;
 		/** Saves a grade; returns nothing if it was not saved. */
 		grade: (grade: GradeName) => Promise<object | undefined>;
-		suspend: () => Promise<boolean>;
+		/** Suspends the card; left out where nothing is saved. */
+		suspend?: () => Promise<boolean>;
 		/** Marks the word known; given only while the card can be. */
 		markKnown?: () => Promise<boolean>;
 		advance: () => void;
@@ -86,7 +87,7 @@
 	}
 
 	async function suspend() {
-		if (await saveSuspended()) next();
+		if (await saveSuspended?.()) next();
 	}
 
 	async function markKnown() {
@@ -204,7 +205,7 @@
 		Reveal
 	</button>
 {/if}
-{#if !feedback}
+{#if saveSuspended && !feedback}
 	<button type="button" class="secondary" onclick={suspend}>Suspend</button>
 {/if}
 {#if typedAvailable(card) && !feedback && !revealed}

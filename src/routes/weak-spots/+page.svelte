@@ -2,19 +2,32 @@
 	import { onMount } from 'svelte';
 	import { resolve } from '$app/paths';
 	import content from 'virtual:content';
+	import SessionDone from '#lib/SessionDone.svelte';
+	import CardExercise from '#lib/flashcards/CardExercise.svelte';
+	import GapExercise from '#lib/grammar/GapExercise.svelte';
+	import { storedReps } from '#lib/grammar/points.ts';
 	import { plural } from '#lib/plural.ts';
-	import { weakSpots } from '#lib/review/weak-spots.ts';
+	import { practiceReview, weakSpots } from '#lib/review/weak-spots.ts';
+	import { currentItem, summary } from '#lib/study/session.ts';
 	import { createStudySession } from '#lib/study/study-session.svelte.ts';
 
 	type WeakSpot = ReturnType<typeof weakSpots>[number];
 
-	const study = createStudySession<WeakSpot>({
-		queueFor: ({ records, log, now }) => weakSpots({ content, records, log, now })
+	const study = createStudySession<WeakSpot, { dueAt: number; reps: number }>({
+		queueFor: ({ records, log, now }) => weakSpots({ content, records, log, now }),
+		review: async ({ item, grade, now }) =>
+			practiceReview({ grade, now, reps: reps[item.key] ?? 0 })
 	});
+	let practising = $state(false);
+	let typed = $state(false);
+	let listen = $state(false);
+	// Review counts from the stored records; each practised sentence moves one on.
+	let reps: Record<string, number> = $derived(storedReps(study.records));
 
 	const spots = $derived(study.session?.queue ?? []);
 	const words = $derived(spots.filter((spot) => spot.kind === 'card'));
 	const points = $derived(spots.filter((spot) => spot.kind === 'point'));
+	const item = $derived(study.session ? currentItem(study.session) : undefined);
 
 	onMount(() => study.start());
 </script>
@@ -29,9 +42,30 @@
 
 {#if study.storeError}
 	<p role="alert">Progress storage is unavailable: {study.storeError}</p>
+{:else if practising && item}
+	{#if item.kind === 'card'}
+		<CardExercise
+			card={item.card}
+			bind:typed
+			bind:listen
+			grade={study.grade}
+			advance={study.advance}
+		/>
+	{:else}
+		<GapExercise
+			entry={item}
+			reps={reps[item.key] ?? 0}
+			grade={study.grade}
+			onreps={(key, count) => (reps = { ...reps, [key]: count })}
+			advance={study.advance}
+		/>
+	{/if}
+{:else if practising && study.session}
+	<SessionDone result={summary(study.session)} emptyText="No weak spots" />
 {:else if study.session && spots.length === 0}
 	<p class="status">No weak spots</p>
-{:else}
+{:else if study.session}
+	<button type="button" onclick={() => (practising = true)}>Practise these</button>
 	{#if words.length > 0}
 		<h2>Words</h2>
 		<ul role="list">
