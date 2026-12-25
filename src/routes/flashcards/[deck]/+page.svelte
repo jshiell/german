@@ -62,7 +62,7 @@
 	<ul>
 		{#each suspended as card (card.key)}
 			<li>
-				{card.front}
+				{card.direction === 'forms' ? `${card.front} (verb forms)` : card.front}
 				<button type="button" class="secondary" onclick={() => unsuspend(card)}>Unsuspend</button>
 			</li>
 		{/each}

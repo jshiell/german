@@ -639,3 +639,18 @@ test('a card limit of 0 offers no new cards until more are asked for', async ({ 
 	await page.getByRole('button', { name: 'Study more (up to 10)' }).click();
 	await expect(page.getByTestId('front')).toBeVisible();
 });
+
+test('a suspended forms card is told apart from the verb itself', async ({ page }) => {
+	await page.goto('/flashcards/b1-verbs/study');
+	for (let card = 0; card < 2; card++) {
+		await page.getByRole('button', { name: 'Reveal' }).click();
+		await page.getByRole('button', { name: 'Easy' }).click();
+	}
+	await expect(page.getByTestId('cue')).toBeVisible();
+	await page.getByRole('button', { name: 'Suspend' }).click();
+	await expect(page.getByTestId('reviewed')).toBeVisible();
+
+	await page.goto('/flashcards/b1-verbs');
+
+	await expect(page.getByRole('listitem')).toHaveText(/^gehen \(verb forms\)/);
+});
