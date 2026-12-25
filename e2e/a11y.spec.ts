@@ -2,6 +2,7 @@ import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
 import { pages } from './pages.ts';
 import { makeCardsDue, useUpAllowance } from './seed.ts';
+import { stubSpeech } from './speech.ts';
 
 for (const colorScheme of ['light', 'dark'] as const) {
 	test.describe(`${colorScheme} scheme`, () => {
@@ -139,6 +140,26 @@ for (const colorScheme of ['light', 'dark'] as const) {
 					await expect(page.getByRole('button', { name: 'Study more (up to 10)' })).toBeVisible();
 					await expectNoViolations(page);
 				});
+			});
+
+			test('speech buttons on a card and after a gap, and Listen mode', async ({ page }) => {
+				await stubSpeech(page);
+				await page.goto('/flashcards/a1-food/study');
+				await page.getByRole('button', { name: 'Reveal' }).click();
+				await expect(page.getByRole('button', { name: 'Hear example' })).toBeVisible();
+				await expectNoViolations(page);
+
+				await page.reload();
+				await reviewAllCardsEasy(page, 3);
+				await page.getByRole('checkbox', { name: 'Listen' }).check();
+				await expect(page.getByRole('button', { name: 'Hear word' })).toBeVisible();
+				await expectNoViolations(page);
+
+				await page.goto('/grammar/e2e-sein/practice');
+				await page.getByLabel('Answer').fill('bin');
+				await page.getByRole('button', { name: 'Check' }).click();
+				await expect(page.getByRole('button', { name: 'Hear sentence' })).toBeVisible();
+				await expectNoViolations(page);
 			});
 
 			test('gender drill feedback', async ({ page }) => {

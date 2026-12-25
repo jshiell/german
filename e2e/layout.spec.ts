@@ -1,6 +1,7 @@
 import { expect, test, type Locator, type Page } from '@playwright/test';
 import { pages } from './pages.ts';
 import { useUpAllowance } from './seed.ts';
+import { stubSpeech } from './speech.ts';
 
 const WIDTHS = [375, 768, 1280];
 
@@ -671,4 +672,53 @@ test('adding the first word of a word-order sentence does not move the words', a
 	await expect(words.getByRole('button')).toHaveCount(3);
 
 	expect(await top()).toBe(before);
+});
+
+test.describe('speech controls at 320px', () => {
+	test.use({ viewport: { width: 320, height: 800 } });
+
+	test.beforeEach(async ({ page }) => {
+		await stubSpeech(page);
+	});
+
+	async function expectUsable(page: Page, targets: Locator[]) {
+		for (const target of targets) await expectTapTarget(target);
+		await expectInsideViewport(page, page.locator('main button, main input, main label'));
+		const overflow = await page.evaluate(
+			() => document.documentElement.scrollWidth - document.documentElement.clientWidth
+		);
+		expect(overflow).toBeLessThanOrEqual(0);
+	}
+
+	test('on a revealed card', async ({ page }) => {
+		await page.goto('/flashcards/a1-food/study');
+		await page.getByRole('button', { name: 'Reveal' }).click();
+
+		await expectUsable(page, [
+			page.getByRole('button', { name: 'Hear word' }),
+			page.getByRole('button', { name: 'Hear example' })
+		]);
+	});
+
+	test('in Listen mode', async ({ page }) => {
+		await page.goto('/flashcards/a1-food/study');
+		for (let i = 0; i < 3; i++) {
+			await page.getByRole('button', { name: 'Reveal' }).click();
+			await page.getByRole('button', { name: 'Easy' }).click();
+		}
+		const listen = page
+			.locator('label')
+			.filter({ has: page.getByRole('checkbox', { name: 'Listen' }) });
+		await listen.click();
+
+		await expectUsable(page, [listen, page.getByRole('button', { name: 'Hear word' })]);
+	});
+
+	test('after a gap', async ({ page }) => {
+		await page.goto('/grammar/e2e-sein/practice');
+		await page.getByLabel('Answer').fill('bin');
+		await page.getByRole('button', { name: 'Check' }).click();
+
+		await expectUsable(page, [page.getByRole('button', { name: 'Hear sentence' })]);
+	});
 });
