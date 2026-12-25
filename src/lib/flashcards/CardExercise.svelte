@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { focusOnMount } from '#lib/focus.ts';
 	import GermanText from '#lib/glossary/GermanText.svelte';
-	import { cardDetails, type FlashCard } from '#lib/flashcards/cards.ts';
+	import { cardDetails, spokenWord, type FlashCard } from '#lib/flashcards/cards.ts';
 	import FormsAnswerForm from '#lib/flashcards/FormsAnswerForm.svelte';
 	import { markForms, markTyped, typedAvailable } from '#lib/flashcards/typed.ts';
 	import AnswerForm from '#lib/marking/AnswerForm.svelte';
@@ -9,6 +9,8 @@
 	import Feedback from '#lib/marking/Feedback.svelte';
 	import type { MarkResult } from '#lib/marking/mark.ts';
 	import type { GradeName } from '#lib/scheduling/scheduler.ts';
+	import { germanSpeech } from '#lib/speech/german-voice.svelte.ts';
+	import SpeakButton from '#lib/speech/SpeakButton.svelte';
 
 	let {
 		card,
@@ -29,6 +31,7 @@
 		advance: () => void;
 	} = $props();
 
+	const speech = germanSpeech();
 	let revealed = $state(false);
 	let typedAnswer = $state('');
 	let typedForms = $state(['', '', '']);
@@ -42,6 +45,9 @@
 
 	const asksForms = $derived(card.direction === 'forms');
 	/** The verb forms card shows the lemma, as a `de-en` card does, so a cue tells them apart. */
+	/** An English prompt must not say the answer before it is out. */
+	const germanShown = $derived(card.direction !== 'en-de');
+	const answerOut = $derived(revealed || feedback !== null);
 	const promptIds = $derived(asksForms ? 'card-cue card-front' : 'card-front');
 
 	type Line = { result: MarkResult; answer: string; label?: string | undefined };
@@ -96,6 +102,10 @@
 	}
 </script>
 
+{#snippet hearWord()}
+	<SpeakButton {speech} text={spokenWord(card.word)} label="Hear word" />
+{/snippet}
+
 {#snippet details(shown: FlashCard)}
 	{@const { example, pluralForm } = cardDetails(shown.word)}
 	<div data-testid="details">
@@ -105,6 +115,7 @@
 			<GermanText label="Plural: " text={pluralForm} lang="de" data-testid="plural" />
 		{/if}
 	</div>
+	{@render hearWord()}
 {/snippet}
 
 {#if asksForms}
@@ -128,6 +139,9 @@
 		<Feedback result={line.result} answer={line.answer} label={line.label} typed />
 	{/each}
 </div>
+{#if germanShown && !answerOut}
+	{@render hearWord()}
+{/if}
 {#if feedback}
 	{@render details(card)}
 	{@const { grade: marked, saved } = feedback}

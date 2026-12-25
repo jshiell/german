@@ -19,6 +19,11 @@
 - English text, grammar explanations, the `role="status"` region, choice options, gender buttons, deck titles and the Suspended list stay plain.
 - The definition line uses `aria-live="polite"`, not `role="status"`: specs find the one status region by role.
 
+## Speech
+
+- German is read aloud only on a button press, through `germanSpeech()` in `src/lib/speech/german-voice.svelte.ts`. `SpeakButton.svelte` renders nothing without a German voice.
+- The test browser has no voices at all, so only specs that call `stubSpeech` (`e2e/speech.ts`) see speech buttons. A full page load starts the stub’s record over.
+
 ## Styling
 
 - Colour tokens are hex values, so computed colours come out as RGB, which `layout.spec.ts` relies on.
