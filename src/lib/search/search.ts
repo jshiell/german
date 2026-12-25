@@ -21,6 +21,17 @@ function matches<T>(items: T[]): Matches<T> {
 	return { items, total: items.length };
 }
 
+/**
+ * The two ways a text may be typed without a German keyboard: umlauts and accents dropped
+ * ("mude"), or umlauts spelled out ("muede"). Both write ß as "ss".
+ */
+function folds(text: string): [string, string] {
+	const lower = text.normalize('NFC').toLowerCase().replaceAll('ß', 'ss');
+	const stripped = lower.normalize('NFD').replace(/\p{M}/gu, '');
+	const spelled = lower.replaceAll('ä', 'ae').replaceAll('ö', 'oe').replaceAll('ü', 'ue');
+	return [stripped, spelled];
+}
+
 /** Looks words up across every level of the content given. */
 export function createSearch(content: Content): (query: string) => SearchResults {
 	const words = content.decks.flatMap(({ level, topic, words }) =>
@@ -28,9 +39,11 @@ export function createSearch(content: Content): (query: string) => SearchResults
 	);
 
 	return (query) => {
-		const wanted = query.toLowerCase();
+		const wanted = folds(query);
 		const found = words.filter(({ word }) =>
-			[word.lemma, word.gloss].some((term) => term.toLowerCase().includes(wanted))
+			[word.lemma, word.gloss].some((term) =>
+				folds(term).some((folded) => wanted.some((part) => folded.includes(part)))
+			)
 		);
 		return { words: matches(found), points: matches<GrammarPoint>([]) };
 	};

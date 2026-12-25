@@ -46,3 +46,18 @@ describe('matching words', () => {
 		});
 	});
 });
+
+describe('umlauts and ß', () => {
+	it('finds an umlaut typed without it or spelled out', () => {
+		const tired = word('müde');
+
+		expect(lemmas('mude', tired)).toEqual(['müde']);
+		expect(lemmas('muede', tired)).toEqual(['müde']);
+		expect(lemmas('MÜDE', tired)).toEqual(['müde']);
+	});
+
+	it('finds ß typed as ss, and the other way round', () => {
+		expect(lemmas('strasse', word('Straße'))).toEqual(['Straße']);
+		expect(lemmas('Kuß', word('Kuss'))).toEqual(['Kuss']);
+	});
+});
