@@ -53,13 +53,13 @@
 			"reviewed": true
 		},
 		{
-			"id": "dieser-welcher-jeder-jacke",
+			"id": "dieser-welcher-jeder-hose",
 			"type": "choice",
-			"sentence": "___ Jacke gefällt dir? (which)",
-			"translation": "Which jacket do you like?",
+			"sentence": "___ Hose gefällt dir? (which)",
+			"translation": "Which trousers do you like?",
 			"accepted": ["Welche"],
 			"distractors": ["Welcher", "Welches", "Welchen"],
-			"noun": { "word": "Jacke", "gender": "feminine" },
+			"noun": { "word": "Hose", "gender": "feminine" },
 			"reviewed": false
 		},
 		{

@@ -59,3 +59,4 @@ None: no interface string changes. Existing tests that change: `src/lib/content/
 
 - The language check ran once per level, covering all of a level's batches before they were committed, not once per batch (commits 34c0473 to 0d1f6cb). The replacement sentences it proposed were not put through a second check.
 - A2 gaps for "am" and "im" were first committed with a noun note (391cd56, c97aa8d), against the writing rule. f9571d8 removes the notes and adds the ids to `EXEMPT_FROM_NOUN`, a commit of its own.
+- a8efb93 and a1eda17 also collapse the multi-line `noun` objects of older items in four B1 point files onto one line. No data changes.

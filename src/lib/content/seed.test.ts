@@ -83,6 +83,13 @@ describe('seed content', () => {
 		).toEqual([]);
 	});
 
+	it('accepts both genitive forms of Kind', () => {
+		const item = content.grammar
+			.flatMap((point) => point.items)
+			.find((i) => i.id === 'genitive-articles-kind');
+		expect(item?.type !== 'order' && item?.accepted).toEqual(['des Kindes', 'des Kinds']);
+	});
+
 	it.each(content.grammar.map((point) => point.id))('has at least 8 items in %s', (id) => {
 		expect(content.grammar.find((p) => p.id === id)?.items.length).toBeGreaterThanOrEqual(8);
 	});

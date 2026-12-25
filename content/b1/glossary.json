@@ -2793,13 +2793,19 @@
 		{
 			"form": "lacht",
 			"base": "lachen, ihr form",
-			"meaning": "laugh",
+			"meaning": "laugh, laughs",
 			"reviewed": false
 		},
 		{
 			"form": "wen",
 			"base": "wer, accusative",
 			"meaning": "whom, who",
+			"reviewed": false
+		},
+		{
+			"form": "kinds",
+			"base": "Kind, genitive",
+			"meaning": "of the child",
 			"reviewed": false
 		}
 	]

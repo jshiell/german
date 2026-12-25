@@ -73,7 +73,7 @@
 			"type": "typed",
 			"sentence": "Das ist das Zimmer ___. (the child)",
 			"translation": "That is the child's room.",
-			"accepted": ["des Kindes"],
+			"accepted": ["des Kindes", "des Kinds"],
 			"reviewed": false
 		}
 	]
