@@ -76,7 +76,7 @@ test('exporting downloads the progress and clears the reminder', async ({ page }
 
 	const text = await readFile((await download.path()) as string, 'utf8');
 	const exported = JSON.parse(text);
-	expect(exported.schemaVersion).toBe(1);
+	expect(exported.schemaVersion).toBe(2);
 	expect(exported.settings.level).toBe('A2');
 	expect(exported.records.map((r: { key: string }) => r.key)).toEqual(['card:essen:de-en']);
 	await expect(page.getByTestId('export-reminder')).toHaveCount(0);

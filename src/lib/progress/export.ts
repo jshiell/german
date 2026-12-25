@@ -10,7 +10,13 @@ export type ParseResult = { ok: true; data: ProgressExport } | { ok: false; erro
 export type Migrations = Record<number, (data: unknown) => unknown>;
 
 /** The steps the app imports with: add one here when `CURRENT_SCHEMA_VERSION` goes up. */
-export const MIGRATIONS: Migrations = {};
+export const MIGRATIONS: Migrations = {
+	// Version 2 added the daily limits. These are what the app did before it, not today's defaults.
+	1: (data) => {
+		const { settings, ...rest } = data as { settings?: object };
+		return { ...rest, settings: { ...settings, newPerDay: { cards: 10, points: 5 } } };
+	}
+};
 
 function migrate(json: unknown, migrations: Migrations): unknown {
 	if (typeof json !== 'object' || json === null) return json;

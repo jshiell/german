@@ -7,9 +7,9 @@ import { cardRecord } from '#lib/progress/store.contract.ts';
 import { parseSchedule } from '#lib/scheduling/schedule.ts';
 
 const valid: ProgressExport = {
-	schemaVersion: 1,
+	schemaVersion: 2,
 	exportedAt: '2026-01-01T00:00:00.000Z',
-	settings: { level: 'A2' },
+	settings: { level: 'A2', newPerDay: { cards: 10, points: 5 } },
 	records: [cardRecord('essen')],
 	reviewLog: [{ key: 'card:essen:de-en', at: 1, grade: 'good' }]
 };
@@ -27,7 +27,8 @@ describe('parseExport migrations', () => {
 		0: (data: unknown) => {
 			const { level, ...others } = data as { level: string };
 			return { ...others, settings: { level } };
-		}
+		},
+		1: MIGRATIONS[1]!
 	};
 
 	it('migrates an older export to the current version', () => {
@@ -44,7 +45,7 @@ describe('parseExport migrations', () => {
 	});
 
 	it.each([
-		['a version above the current one', { ...valid, schemaVersion: 2 }, migrations],
+		['a version above the current one', { ...valid, schemaVersion: 3 }, migrations],
 		['a missing version', { ...valid, schemaVersion: undefined }, migrations],
 		['a non-integer version', { ...valid, schemaVersion: 0.5 }, migrations],
 		['an older version with no migration step', old, {}]
@@ -56,6 +57,18 @@ describe('parseExport migrations', () => {
 describe('parseExport', () => {
 	it('accepts a valid export', () => {
 		expect(parseExport(JSON.stringify(valid))).toEqual({ ok: true, data: valid });
+	});
+
+	it('gives a version 1 backup the limits of the time, 10 and 5', () => {
+		const old = { ...valid, schemaVersion: 1, settings: { level: 'A2' } };
+
+		expect(parseExport(JSON.stringify(old))).toEqual({ ok: true, data: valid });
+	});
+
+	it('keeps the limits a backup holds', () => {
+		const file = { ...valid, settings: { level: 'A2', newPerDay: { cards: 20, points: 3 } } };
+
+		expect(parseExport(JSON.stringify(file))).toEqual({ ok: true, data: file });
 	});
 
 	it.each([
@@ -90,6 +103,7 @@ describe('backups of every version', () => {
 	/** What a learner would miss. `'unreadable'` is a schedule that would count as new. */
 	const held = ({ settings, records, reviewLog }: ProgressExport) => ({
 		level: settings.level,
+		newPerDay: settings.newPerDay,
 		records: records.map(({ key, suspended, schedule }) => {
 			if (Object.keys(schedule).length === 0) return { key, suspended, schedule: null };
 			const read = parseSchedule(schedule);
@@ -106,6 +120,7 @@ describe('backups of every version', () => {
 
 	const learner = {
 		level: 'B1',
+		newPerDay: { cards: 10, points: 5 },
 		records: [
 			{
 				key: 'card:essen:de-en',

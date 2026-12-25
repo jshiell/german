@@ -69,6 +69,10 @@ function toLimit(value: unknown, kind: keyof Limits): number {
 	return parsed.success ? parsed.data : DEFAULT_LIMITS[kind];
 }
 
+function toLimits(cards: unknown, points: unknown): Limits {
+	return { cards: toLimit(cards, 'cards'), points: toLimit(points, 'points') };
+}
+
 export async function openProgressStore({ name }: { name: string }): Promise<ProgressStore> {
 	let connection: Promise<Database> | undefined;
 	let closed = false;
@@ -147,6 +151,9 @@ export async function openProgressStore({ name }: { name: string }): Promise<Pro
 						? tx.objectStore('settings').delete('level')
 						: tx.objectStore('settings').put(data.settings.level, 'level')
 				);
+				for (const kind of ['cards', 'points'] as const) {
+					track(tx.objectStore('settings').put(data.settings.newPerDay[kind], LIMIT_KEYS[kind]));
+				}
 			});
 		},
 		async getLastExportAt() {
@@ -168,7 +175,7 @@ export async function openProgressStore({ name }: { name: string }): Promise<Pro
 				db.get('settings', LIMIT_KEYS.cards),
 				db.get('settings', LIMIT_KEYS.points)
 			]);
-			return { cards: toLimit(cards, 'cards'), points: toLimit(points, 'points') };
+			return toLimits(cards, points);
 		},
 		async setLimit(kind, value) {
 			const valid = LimitSchema.parse(value);
@@ -185,15 +192,17 @@ export async function openProgressStore({ name }: { name: string }): Promise<Pro
 		async exportData(exportedAt) {
 			const db = await connect();
 			const tx = db.transaction(['records', 'reviewLog', 'settings'], 'readonly');
-			const [records, reviewLog, level] = await Promise.all([
+			const [records, reviewLog, level, cards, points] = await Promise.all([
 				tx.objectStore('records').getAll(),
 				tx.objectStore('reviewLog').getAll(),
-				tx.objectStore('settings').get('level').then(toLevel)
+				tx.objectStore('settings').get('level').then(toLevel),
+				tx.objectStore('settings').get(LIMIT_KEYS.cards),
+				tx.objectStore('settings').get(LIMIT_KEYS.points)
 			]);
 			return {
 				schemaVersion: CURRENT_SCHEMA_VERSION,
 				exportedAt,
-				settings: { level },
+				settings: { level, newPerDay: toLimits(cards, points) },
 				records: validRecords(records),
 				reviewLog: validEntries(reviewLog)
 			};

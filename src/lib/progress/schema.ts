@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import { LEVELS } from '#lib/levels.ts';
+import { LimitSchema } from '#lib/scheduling/limits.ts';
 
 const DirectionSchema = z.enum(['de-en', 'en-de']);
 
@@ -53,13 +54,16 @@ export const ReviewLogEntrySchema = z.strictObject({
 
 export type ReviewLogEntry = z.infer<typeof ReviewLogEntrySchema>;
 
-export const CURRENT_SCHEMA_VERSION = 1;
+export const CURRENT_SCHEMA_VERSION = 2;
 
 export const ProgressExportSchema = z
 	.strictObject({
 		schemaVersion: z.literal(CURRENT_SCHEMA_VERSION),
 		exportedAt: z.string().min(1),
-		settings: z.strictObject({ level: z.enum(LEVELS).nullable() }),
+		settings: z.strictObject({
+			level: z.enum(LEVELS).nullable(),
+			newPerDay: z.strictObject({ cards: LimitSchema, points: LimitSchema })
+		}),
 		records: z.array(ProgressRecordSchema),
 		reviewLog: z.array(ReviewLogEntrySchema)
 	})

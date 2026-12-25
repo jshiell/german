@@ -116,9 +116,9 @@ export function runProgressStoreContract(name: string, makeHandle: () => StoreHa
 			const data = await store.exportData('2026-01-01T00:00:00.000Z');
 
 			expect(data).toEqual({
-				schemaVersion: 1,
+				schemaVersion: 2,
 				exportedAt: '2026-01-01T00:00:00.000Z',
-				settings: { level: 'A2' },
+				settings: { level: 'A2', newPerDay: DEFAULT_LIMITS },
 				records: [record],
 				reviewLog: [entry]
 			});
@@ -133,6 +133,8 @@ export function runProgressStoreContract(name: string, makeHandle: () => StoreHa
 				const record = cardRecord('essen');
 				await source.saveReview({ record, entry: { key: record.key, at: 1, grade: 'good' } });
 				await source.setLevel('A2');
+				await source.setLimit('cards', 20);
+				await source.setLimit('points', 3);
 				const data = await source.exportData(exportedAt);
 				source.close();
 
@@ -140,8 +142,11 @@ export function runProgressStoreContract(name: string, makeHandle: () => StoreHa
 				const old = cardRecord('trinken');
 				await target.saveReview({ record: old, entry: { key: old.key, at: 2, grade: 'again' } });
 				await target.setLevel('B2');
+				await target.setLimit('cards', 30);
+				await target.setLimit('points', 10);
 				await target.replaceAll(data);
 
+				expect(await target.getLimits()).toEqual({ cards: 20, points: 3 });
 				expect(await target.exportData(exportedAt)).toEqual(data);
 				expect(await target.getRecord(old.key)).toBeUndefined();
 				target.close();
