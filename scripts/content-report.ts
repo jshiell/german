@@ -13,6 +13,7 @@ for (const [level, counts] of Object.entries(contentReport(content))) {
 	const status = counts.released ? 'released' : 'not released';
 	console.log(
 		`${level}  words ${counts.wordsReviewed}/${counts.words} reviewed, ` +
+			`verb forms ${counts.formsReviewed}/${counts.forms} reviewed, ` +
 			`points ${counts.points}, items ${counts.itemsReviewed}/${counts.items} reviewed, ${status}`
 	);
 }

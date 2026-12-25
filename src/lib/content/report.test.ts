@@ -14,7 +14,8 @@ const content: Content = {
 					pos: 'verb',
 					gloss: 'to eat',
 					example: { de: 'x', en: 'x' },
-					reviewed: true
+					reviewed: true,
+					forms: { present: ['isst'], past: ['aß'], perfect: ['hat gegessen'], reviewed: true }
 				},
 				{
 					id: 'trinken',
@@ -22,7 +23,13 @@ const content: Content = {
 					pos: 'verb',
 					gloss: 'to drink',
 					example: { de: 'x', en: 'x' },
-					reviewed: false
+					reviewed: false,
+					forms: {
+						present: ['trinkt'],
+						past: ['trank'],
+						perfect: ['hat getrunken'],
+						reviewed: false
+					}
 				}
 			]
 		}
@@ -56,6 +63,8 @@ describe('contentReport', () => {
 		expect(report.A1).toEqual({
 			words: 2,
 			wordsReviewed: 1,
+			forms: 2,
+			formsReviewed: 1,
 			points: 1,
 			items: 1,
 			itemsReviewed: 1,
@@ -70,6 +79,8 @@ describe('contentReport', () => {
 		expect(report.B2).toEqual({
 			words: 0,
 			wordsReviewed: 0,
+			forms: 0,
+			formsReviewed: 0,
 			points: 0,
 			items: 0,
 			itemsReviewed: 0,
