@@ -33,3 +33,15 @@ Checks only a person can do. Never mark one verified without evidence.
 - **Check:** the button, below the grade buttons and next to Suspend, is not pressed by accident. There is no undo. Its tap-target size is already tested; its placement is judged only by hand.
 - **Steps:** on a phone, study a deck with new cards. Reveal and grade several one-handed, and use "I know this" on a few.
 - **Expected:** no press lands on "I know this" or Suspend when a grade was meant.
+
+### Word order on a phone (plan 68)
+
+- **Check:** the word tiles are easy to hit, and the page does not jump as words move between the two groups. Tap-target size is tested; the feel is judged only by hand.
+- **Steps:** on a phone, open the practice of "weil clauses" or "two-part connectors" until a sentence to build appears. Build a long one with one thumb, take a few words back and correct it.
+- **Expected:** no tap lands on the wrong word, Check and the words stay where you expect them, and no distracting focus ring or scroll jump follows a tap.
+
+### Word order with a screen reader (plan 68)
+
+- **Check:** what a screen reader says while a sentence is built. No live region was added, so it is an unverified assumption that the focus moves and Check's description say enough.
+- **Steps:** with VoiceOver, TalkBack or NVDA, build a sentence word by word, take one back, then move to Check.
+- **Expected:** each added word is followed by the name of the next word to choose, and Check is announced with the sentence built.

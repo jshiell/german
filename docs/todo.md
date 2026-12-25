@@ -18,11 +18,8 @@ From a review of the code at `191a2e6` on 2026-12-23. The structure is sound; no
 
 From a read of the app code, the roadmap and the content structure on 2026-12-23. The app was not run and the German was not re-reviewed. None of these is planned or approved yet.
 
-Suggested order: 5, as the first new exercise type.
-
 ### Learning
 
-5. **Word-order exercises.** Build a sentence from shuffled words. Suits verb-second, `weil`/`dass` clauses, separable verbs and two-part connectors. The roadmap defers these past v1.
 6. **Verb forms trainer.** Drill _gehen – geht – ging – ist gegangen_. Words store no verb forms or auxiliary, so this needs a schema change and content for about 310 verbs; the irregular ones could come first.
 7. **More sentences per grammar point.** Most have 5 or 6, shown in a fixed order, so learners may memorise answers instead of the rule. Content only.
 8. **Pronunciation and dictation.** Browser speech could read words and examples aloud with no audio files. Unverified: voice quality and offline support, which are likely to vary by device. Reverses the roadmap's "no audio" decision for v1.

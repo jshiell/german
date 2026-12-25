@@ -6,6 +6,7 @@
 - A word's `alternatives` are content only, so no version bump.
 - A grammar `explanation` is split into paragraphs at blank lines, so splitting a long one is a whitespace-only edit.
 - A grammar item's `noun` goes after `accepted` / `distractors` and before `reviewed`. It is content only: no export or IndexedDB change. `seed.test.ts` requires it on every determiner gap, apart from a few exempt ids, and pins the count per level, so a new determiner item needs `noun` and a bumped count.
+- An `order` item is a sentence built from `tiles`: `translation` is the prompt, `accepted` lists every natural word order as a written sentence, and it has no `sentence` or `noun`. Tiles hold no punctuation, are authored already scrambled, and are lower-case unless German always capitalises them (the first word built is capitalised on screen). Words that only move together may share a tile. The validator rejects an accepted sentence the tiles cannot build, and tiles listed in an accepted order.
 - A noun's `plural` is stored bare: the app adds `die`.
 - Everything in `e2e/content` must be reviewed. It releases no level, so validation accepts an unreviewed fixture and the build silently drops it.
 - A glossary entry gives the meaning of one form that the word lists do not spell out, or spell with the wrong sense: it wins over them at every level, so its `meaning` lists every sense a learner is likely to meet, a noun sense included. A form appears in one glossary only.

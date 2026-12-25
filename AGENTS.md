@@ -1,6 +1,6 @@
 # German review site
 
-Text-only German review site (A1–B2): flashcards and grammar gap exercises. Roadmap: `docs/plans/1-german-review-site.md`. SvelteKit 3 SPA, local-first, no server in v1.
+Text-only German review site (A1–B2): flashcards, and grammar gap and word-order exercises. Roadmap: `docs/plans/1-german-review-site.md`. SvelteKit 3 SPA, local-first, no server in v1.
 
 ## Verify gate
 

@@ -1,6 +1,6 @@
 # German Review
 
-A text-only German review site for levels A1 to B2. It has flashcards (German to English, and English to German with typed answers) and grammar gap exercises, scheduled with spaced repetition.
+A text-only German review site for levels A1 to B2. It has flashcards (German to English, and English to German with typed answers) and grammar gap and word-order exercises, scheduled with spaced repetition.
 
 It is a SvelteKit single-page app that runs entirely in the browser. There is no server, no account and no web fonts, and the only image is the app icon. After the first visit it works offline. Your progress is stored on your device, so the export file is your only backup.
 
@@ -32,7 +32,7 @@ The build is static files in `build/`. Any host works if it returns `200.html` f
 
 - Pick your level in Settings. The other pages show that level.
 - Flashcards: reveal the answer and grade yourself. English to German cards can be typed instead (with ä, ö, ü and ß buttons under the box), and a gender drill practises articles. Only a limited number of new cards is offered each day (10 unless you change it in Settings), and you can ask for more. A new word you already know can be marked “I know this”: it is checked in about a week and does not use up the limit.
-- Grammar: read the explanation, then fill gaps by typing or choosing. Right answers count as Good, wrong ones as Again; after a wrong typed answer you can press “I was right” to count it as Good, on cards too. New points are also limited each day (5 unless you change it).
+- Grammar: read the explanation, then fill gaps by typing or choosing, or build a sentence by tapping its words in order. Right answers count as Good, wrong ones as Again; after a wrong typed answer or word order you can press “I was right” to count it as Good, on cards too. New points are also limited each day (5 unless you change it).
 - Home shows your streak, your progress and what is due to study.
 - Review: when anything is due, home offers one mixed session of the due cards and grammar points of every level.
 - Offline and installing: shortly after the first visit, once the app has been stored, the site works with no network. To install it, use your browser's install button or "Add to Home Screen". On iPhone the installed app may keep its own storage, separate from Safari (unverified), so export your progress first and import it in the installed app.
