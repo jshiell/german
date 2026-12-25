@@ -131,7 +131,13 @@ describe('seed content', () => {
 		'praeteritum-verbs',
 		'futur-i',
 		'genitive-articles',
-		'genitive-prepositions'
+		'genitive-prepositions',
+		'n-declension',
+		'verbs-with-prepositions',
+		'da-compounds',
+		'plusquamperfekt',
+		'passive-present',
+		'adjective-endings-no-article'
 	];
 
 	it.each(FILLED_POINTS)('has at least 8 items in %s', (id) => {

@@ -47,6 +47,31 @@
 			"accepted": ["um"],
 			"distractors": ["für", "an", "auf"],
 			"reviewed": true
+		},
+		{
+			"id": "verbs-with-prepositions-hoffen",
+			"type": "typed",
+			"sentence": "Wir hoffen ___ gutes Wetter. (preposition)",
+			"translation": "We are hoping for good weather.",
+			"accepted": ["auf"],
+			"reviewed": false
+		},
+		{
+			"id": "verbs-with-prepositions-teilnehmen",
+			"type": "typed",
+			"sentence": "Er nimmt ___ einem Deutschkurs teil. (preposition)",
+			"translation": "He is taking part in a German course.",
+			"accepted": ["an"],
+			"reviewed": false
+		},
+		{
+			"id": "verbs-with-prepositions-achten",
+			"type": "choice",
+			"sentence": "Du musst mehr ___ deine Gesundheit achten.",
+			"translation": "You must take more care of your health.",
+			"accepted": ["auf"],
+			"distractors": ["für", "an", "über"],
+			"reviewed": false
 		}
 	]
 }

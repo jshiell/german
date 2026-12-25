@@ -2712,6 +2712,42 @@
 			"base": "Essen, genitive",
 			"meaning": "of the meal",
 			"reviewed": false
+		},
+		{
+			"form": "deutschkurs",
+			"base": "Deutschkurs",
+			"meaning": "German course",
+			"reviewed": false
+		},
+		{
+			"form": "interessiere",
+			"base": "interessieren, ich form",
+			"meaning": "interest",
+			"reviewed": false
+		},
+		{
+			"form": "hattest",
+			"base": "haben, past, du form",
+			"meaning": "had",
+			"reviewed": false
+		},
+		{
+			"form": "abgeholt",
+			"base": "abholen, past participle",
+			"meaning": "picked up",
+			"reviewed": false
+		},
+		{
+			"form": "luft",
+			"base": "Luft",
+			"meaning": "air",
+			"reviewed": false
+		},
+		{
+			"form": "gebaut",
+			"base": "bauen, past participle",
+			"meaning": "built",
+			"reviewed": false
 		}
 	]
 }

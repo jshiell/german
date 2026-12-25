@@ -47,6 +47,31 @@
 			"accepted": ["ihn"],
 			"distractors": ["daran", "es", "ihm"],
 			"reviewed": true
+		},
+		{
+			"id": "da-compounds-zufrieden",
+			"type": "typed",
+			"sentence": "Ich bin mit dem Ergebnis zufrieden. Ich bin ___ zufrieden. (da + preposition)",
+			"translation": "I am satisfied with the result. I am satisfied with it.",
+			"accepted": ["damit"],
+			"reviewed": false
+		},
+		{
+			"id": "da-compounds-traeumen",
+			"type": "choice",
+			"sentence": "Er träumt von einem neuen Auto. Er träumt ___.",
+			"translation": "He dreams of a new car. He dreams of it.",
+			"accepted": ["davon"],
+			"distractors": ["daran", "darauf", "dafür"],
+			"reviewed": false
+		},
+		{
+			"id": "da-compounds-interessieren",
+			"type": "typed",
+			"sentence": "Ich interessiere mich für Politik. Ich interessiere mich ___. (da + preposition)",
+			"translation": "I am interested in politics. I am interested in it.",
+			"accepted": ["dafür"],
+			"reviewed": false
 		}
 	]
 }

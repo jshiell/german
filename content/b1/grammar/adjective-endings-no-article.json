@@ -47,6 +47,30 @@
 			"accepted": ["Frische"],
 			"distractors": ["Frisches", "Frischer", "Frischen"],
 			"reviewed": true
+		},
+		{
+			"id": "adjective-endings-no-article-wein",
+			"type": "typed",
+			"sentence": "Zum Essen gibt es ___ Wein. (gut, accusative)",
+			"translation": "There is good wine with the meal.",
+			"accepted": ["guten"],
+			"reviewed": false
+		},
+		{
+			"id": "adjective-endings-no-article-luft",
+			"type": "typed",
+			"sentence": "Ich brauche ___ Luft. (frisch)",
+			"translation": "I need fresh air.",
+			"accepted": ["frische"],
+			"reviewed": false
+		},
+		{
+			"id": "adjective-endings-no-article-menschen",
+			"type": "typed",
+			"sentence": "Sie hilft ___ Menschen. (alt, dative plural)",
+			"translation": "She helps old people.",
+			"accepted": ["alten"],
+			"reviewed": false
 		}
 	]
 }

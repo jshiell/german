@@ -47,6 +47,31 @@
 			"accepted": ["hatte"],
 			"distractors": ["war", "wurde", "hat"],
 			"reviewed": true
+		},
+		{
+			"id": "plusquamperfekt-hattest",
+			"type": "choice",
+			"sentence": "Du ___ das Buch schon gelesen, bevor du den Film gesehen hast.",
+			"translation": "You had already read the book before you saw the film.",
+			"accepted": ["hattest"],
+			"distractors": ["warst", "wirst", "wurdest"],
+			"reviewed": false
+		},
+		{
+			"id": "plusquamperfekt-war",
+			"type": "typed",
+			"sentence": "Er ___ schon nach Hause gegangen, als ich ankam. (sein)",
+			"translation": "He had already gone home when I arrived.",
+			"accepted": ["war"],
+			"reviewed": false
+		},
+		{
+			"id": "plusquamperfekt-gekauft",
+			"type": "typed",
+			"sentence": "Nachdem wir die Karten ___ hatten, gingen wir ins Kino. (kaufen)",
+			"translation": "After we had bought the tickets, we went to the cinema.",
+			"accepted": ["gekauft"],
+			"reviewed": false
 		}
 	]
 }

@@ -46,6 +46,31 @@
 			"accepted": ["Herrn"],
 			"distractors": ["Herr", "Herren", "Herrens"],
 			"reviewed": true
+		},
+		{
+			"id": "n-declension-name",
+			"type": "typed",
+			"sentence": "Wie schreibt man den ___? (der Name)",
+			"translation": "How do you spell the name?",
+			"accepted": ["Namen"],
+			"reviewed": false
+		},
+		{
+			"id": "n-declension-nachbar",
+			"type": "typed",
+			"sentence": "Ich helfe dem ___ im Garten. (der Nachbar)",
+			"translation": "I am helping the neighbour in the garden.",
+			"accepted": ["Nachbarn"],
+			"reviewed": false
+		},
+		{
+			"id": "n-declension-kunde",
+			"type": "choice",
+			"sentence": "Die Adresse des ___ ist falsch.",
+			"translation": "The customer's address is wrong.",
+			"accepted": ["Kunden"],
+			"distractors": ["Kunde", "Kundes", "Kundens"],
+			"reviewed": false
 		}
 	]
 }

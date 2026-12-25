@@ -47,6 +47,32 @@
 			"accepted": ["werden"],
 			"distractors": ["wird", "werdet", "sind"],
 			"reviewed": true
+		},
+		{
+			"id": "passive-present-gebacken",
+			"type": "typed",
+			"sentence": "Das Brot wird jeden Morgen frisch ___. (backen)",
+			"translation": "The bread is baked fresh every morning.",
+			"accepted": ["gebacken"],
+			"reviewed": false
+		},
+		{
+			"id": "passive-present-autos",
+			"type": "choice",
+			"sentence": "In dieser Fabrik ___ Autos gebaut.",
+			"translation": "Cars are built in this factory.",
+			"accepted": ["werden"],
+			"distractors": ["wird", "werdet", "sind"],
+			"reviewed": false
+		},
+		{
+			"id": "passive-present-mutter",
+			"type": "choice",
+			"sentence": "Das Kind wird ___ der Mutter abgeholt. (by)",
+			"translation": "The child is picked up by the mother.",
+			"accepted": ["von"],
+			"distractors": ["für", "durch", "ohne"],
+			"reviewed": false
 		}
 	]
 }
