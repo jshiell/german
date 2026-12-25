@@ -87,3 +87,9 @@ Checks only a person can do. Never mark one verified without evidence.
 - **Check:** real German voices speak; the test browser has none, so the tests use a stand-in.
 - **Steps:** on a phone and on a desktop, press “Hear word” on a card, “Hear example” after revealing it and “Hear sentence” after a gap; try Listen mode. Repeat in flight mode. Try a device with no German voice. On iOS, press a button as the first thing after opening the app. In Firefox, press a button twice quickly.
 - **Expected:** every button speaks German with a German voice. In flight mode it still speaks (note any voice that does not). With no German voice there are no buttons and no Listen box. iOS speaks on the first tap. In Firefox both presses, or at least the second, are heard.
+
+### Gender pattern read aloud (plan 73)
+
+- **Check:** a screen reader reads out both the verdict and the ending pattern.
+- **Steps:** with a screen reader on, open a gender drill and answer a noun ending in -ung, -heit, -keit, -schaft, -ion, -tät, -chen or -ment.
+- **Expected:** “Correct” or “Wrong. Expected …” is read, followed by “Nouns ending in … are usually …”.

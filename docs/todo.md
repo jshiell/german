@@ -20,7 +20,6 @@ From a read of the app code, the roadmap and the content structure on 2026-12-23
 
 ### Useful additions
 
-10. **Gender drill that remembers.** It saves nothing today. It could repeat missed nouns and teach patterns such as _-ung_ → _die_.
 11. **Search.** Look up any word or grammar point across all levels.
 12. **Short reading texts with questions.** Most useful at B1 and B2, with the existing clickable definitions. Needs a lot of writing and review.
 13. **Clearer progress.** Home shows only "started"; add "learned" and a forecast of upcoming reviews.

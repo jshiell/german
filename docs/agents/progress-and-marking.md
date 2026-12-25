@@ -4,6 +4,7 @@
 
 - A stored row that fails `ProgressRecordSchema` is treated as absent by reads and left out of the export, so a bad record does not stop a backup re-importing, and the row is lost. Review log entries that fail `ReviewLogEntrySchema` are likewise left out of reads and the export, without a note, so they are lost from a backup. `hasProgress` still counts raw rows, so a damaged row can trigger the export reminder.
 - `idb` has no injectable factory, so store tests `import 'fake-indexeddb/auto'` and use a unique database name per test. The shared contract is `store.contract.ts`.
+- A `gender:` log entry has no record (`logReview`): it counts for the streak and the export reminder, and for no due count or daily limit.
 - The export file is the only backup path; there is no server. The level and the daily new-item limits are settings: exported, and replaced by an import. `lastExportAt` and `allowance` are device state: not exported, and they survive an import, so changing them needs no version bump.
 - Every Settings action catches its own failure and shows it, and a new action must too. A failure after the action has succeeded (recording the export date, refreshing the reminder) must not report the action as failed.
 - The store reopens a connection that closed, so callers may keep the store. In `idb-store.ts`, get the database from `connect()` for each call and never hold it.
