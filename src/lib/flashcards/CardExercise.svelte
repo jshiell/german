@@ -2,7 +2,8 @@
 	import { focusOnMount } from '#lib/focus.ts';
 	import GermanText from '#lib/glossary/GermanText.svelte';
 	import { cardDetails, type FlashCard } from '#lib/flashcards/cards.ts';
-	import { markTyped, typedAvailable } from '#lib/flashcards/typed.ts';
+	import FormsAnswerForm from '#lib/flashcards/FormsAnswerForm.svelte';
+	import { markForms, markTyped, typedAvailable } from '#lib/flashcards/typed.ts';
 	import AnswerForm from '#lib/marking/AnswerForm.svelte';
 	import { autoGrade } from '#lib/marking/grade.ts';
 	import Feedback from '#lib/marking/Feedback.svelte';
@@ -30,9 +31,11 @@
 
 	let revealed = $state(false);
 	let typedAnswer = $state('');
+	let typedForms = $state(['', '', '']);
+	const FORM_LABELS = ['Present', 'Past', 'Perfect'];
 	/** A wrong answer stays unsaved until it is moved on from, so it can still be overridden. */
 	let feedback = $state<{
-		lines: { result: MarkResult; answer: string }[];
+		lines: Line[];
 		grade: GradeName;
 		saved: boolean;
 	} | null>(null);
@@ -40,6 +43,8 @@
 	const asksForms = $derived(card.direction === 'forms');
 	/** The verb forms card shows the lemma, as a `de-en` card does, so a cue tells them apart. */
 	const promptIds = $derived(asksForms ? 'card-cue card-front' : 'card-front');
+
+	type Line = { result: MarkResult; answer: string; label?: string | undefined };
 
 	const GRADES: { grade: GradeName; label: string }[] = [
 		{ grade: 'again', label: 'Again' },
@@ -53,6 +58,7 @@
 		advance();
 		revealed = false;
 		typedAnswer = '';
+		typedForms = ['', '', ''];
 		feedback = null;
 	}
 
@@ -75,8 +81,16 @@
 		await show([{ result, answer: given }], autoGrade(result));
 	}
 
+	async function checkForms() {
+		const { results, grade: chosen } = markForms(card, typedForms);
+		await show(
+			results.map((line, i) => ({ ...line, label: FORM_LABELS[i] })),
+			chosen
+		);
+	}
+
 	/** Shows what was marked, saving at once unless it was wrong. */
-	async function show(lines: { result: MarkResult; answer: string }[], chosen: GradeName) {
+	async function show(lines: Line[], chosen: GradeName) {
 		if (chosen === 'again') feedback = { lines, grade: chosen, saved: false };
 		else if (await save(chosen)) feedback = { lines, grade: chosen, saved: true };
 	}
@@ -111,7 +125,7 @@
 {/if}
 <div role="status">
 	{#each feedback?.lines ?? [] as line, i (i)}
-		<Feedback result={line.result} answer={line.answer} typed />
+		<Feedback result={line.result} answer={line.answer} label={line.label} typed />
 	{/each}
 </div>
 {#if feedback}
@@ -123,6 +137,8 @@
 	{#if !saved}
 		<button type="button" class="secondary" onclick={() => finish('good')}>I was right</button>
 	{/if}
+{:else if typed && asksForms}
+	<FormsAnswerForm bind:values={typedForms} describedby={promptIds} onsubmit={checkForms} />
 {:else if typed && typedAvailable(card)}
 	<AnswerForm bind:value={typedAnswer} describedby="card-front" onsubmit={checkTyped} />
 {:else if revealed}

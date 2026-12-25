@@ -63,8 +63,9 @@ describe('markTyped', () => {
 });
 
 describe('typedAvailable', () => {
-	it('is offered on English to German cards only', () => {
+	it('is offered where the answer is German: English to German and verb forms', () => {
 		expect(typedAvailable(tisch)).toBe(true);
+		expect(typedAvailable({ ...tisch, direction: 'forms' })).toBe(true);
 		expect(typedAvailable({ ...tisch, direction: 'de-en' })).toBe(false);
 	});
 });

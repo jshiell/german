@@ -5,7 +5,7 @@ import { mark, normaliseAnswer, type MarkResult } from '#lib/marking/mark.ts';
 import type { GradeName } from '#lib/scheduling/scheduler.ts';
 
 export function typedAvailable(card: FlashCard): boolean {
-	return card.direction === 'en-de';
+	return card.direction !== 'de-en';
 }
 
 /**

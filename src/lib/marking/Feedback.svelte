@@ -7,7 +7,8 @@
 		result,
 		answer,
 		typed,
-		built = false
+		built = false,
+		label
 	}: {
 		result: MarkResult;
 		answer: string;
@@ -15,10 +16,14 @@
 		typed: boolean;
 		/** The answer was built from tiles, so a wrong one is quoted whole. */
 		built?: boolean;
+		/** Names the box answered, where a card has more than one. */
+		label?: string;
 	} = $props();
 </script>
 
 <p class="feedback" data-testid="feedback">
+	{#if label}{label}:
+	{/if}
 	{#if result.outcome === 'wrong' && typed}
 		<WrongTyped {answer} expected={result.expected} />
 	{:else if result.outcome === 'wrong' && built}
