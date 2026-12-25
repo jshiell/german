@@ -49,6 +49,42 @@ describe('cardsForDeck', () => {
 	});
 });
 
+describe('cardsForDeck with verb forms', () => {
+	const gehen = word({
+		id: 'gehen',
+		lemma: 'gehen',
+		pos: 'verb',
+		gloss: 'to go',
+		forms: {
+			present: ['geht'],
+			past: ['ging', 'gieng'],
+			perfect: ['ist gegangen'],
+			reviewed: true
+		}
+	});
+	const cards = cardsForDeck({ ...deck, words: [gehen, ...deck.words] });
+
+	it('adds a forms card after all the meaning cards, for a verb with forms only', () => {
+		expect(cards.map((card) => card.key)).toEqual([
+			'card:gehen:de-en',
+			'card:brot:de-en',
+			'card:trinken:de-en',
+			'card:gehen:en-de',
+			'card:brot:en-de',
+			'card:trinken:en-de',
+			'card:gehen:forms'
+		]);
+	});
+
+	it('asks for the lemma and answers with the first spelling of each form', () => {
+		expect(cards.at(-1)).toMatchObject({
+			direction: 'forms',
+			front: 'gehen',
+			back: 'geht · ging · ist gegangen'
+		});
+	});
+});
+
 describe('cardDetails', () => {
 	const example = { de: 'Ich esse Apfel.', en: 'I eat an apple.' };
 

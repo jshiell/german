@@ -9,15 +9,13 @@ export interface FlashCard {
 	word: Word;
 }
 
-const DIRECTIONS: Direction[] = ['de-en', 'en-de'];
+const MEANING_DIRECTIONS = ['de-en', 'en-de'] as const;
 
 function german(word: Word): string {
 	return word.article ? `${word.article} ${word.lemma}` : word.lemma;
 }
 
-function card(word: Word, direction: Direction): FlashCard {
-	const [front, back] =
-		direction === 'de-en' ? [german(word), word.gloss] : [word.gloss, german(word)];
+function card(word: Word, direction: Direction, front: string, back: string): FlashCard {
 	return {
 		key: recordKey({ kind: 'card', itemId: word.id, direction }),
 		direction,
@@ -25,6 +23,19 @@ function card(word: Word, direction: Direction): FlashCard {
 		back,
 		word
 	};
+}
+
+function meaningCard(word: Word, direction: (typeof MEANING_DIRECTIONS)[number]): FlashCard {
+	const [front, back] =
+		direction === 'de-en' ? [german(word), word.gloss] : [word.gloss, german(word)];
+	return card(word, direction, front, back);
+}
+
+function formsCards(word: Word): FlashCard[] {
+	if (!word.forms) return [];
+	const { present, past, perfect } = word.forms;
+	const back = [present, past, perfect].map(([first]) => first).join(' · ');
+	return [card(word, 'forms', word.lemma, back)];
 }
 
 export interface CardDetails {
@@ -38,7 +49,13 @@ export function cardDetails(word: Word): CardDetails {
 	return { example: word.example, pluralForm: `die ${word.plural}` };
 }
 
-/** All de-en cards in deck order, then all en-de cards, so a sibling never gives the answer away. */
+/**
+ * All de-en cards in deck order, then all en-de cards, so a sibling never gives the answer away.
+ * The verb forms cards come last, after the meanings they build on.
+ */
 export function cardsForDeck(deck: Deck): FlashCard[] {
-	return DIRECTIONS.flatMap((direction) => deck.words.map((word) => card(word, direction)));
+	const meanings = MEANING_DIRECTIONS.flatMap((direction) =>
+		deck.words.map((word) => meaningCard(word, direction))
+	);
+	return [...meanings, ...deck.words.flatMap(formsCards)];
 }
