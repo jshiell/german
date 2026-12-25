@@ -61,3 +61,5 @@ Settled by me (override at approval):
 - `src/lib/stats/progress.test.ts:85-86`, `:94-95`, `:126-127`, `:141-142` — exact `levelProgress` results (cycle 1).
 
 ## Deviations
+
+- Cycle 8 (`f9538b0`) also changed `e2e/home.spec.ts` and `e2e/seed.ts`: the `scheduledBrot` helper moved to `seed.ts` so that the accessibility and layout specs can use it.
