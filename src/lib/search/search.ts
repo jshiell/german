@@ -1,3 +1,4 @@
+import { ARTICLE_PREFIX } from '#lib/content/bare-form.ts';
 import type { Content, GrammarPoint, Word } from '#lib/content/schema.ts';
 import type { Level } from '#lib/levels.ts';
 
@@ -32,19 +33,49 @@ function folds(text: string): [string, string] {
 	return [stripped, spelled];
 }
 
+/** Each meaning in a gloss, without its bracketed notes and leading "to" or "the". */
+function meanings(gloss: string): string[] {
+	return gloss
+		.replace(/\([^()]*\)/g, '')
+		.split(/[,;/]/)
+		.map((meaning) => meaning.trim().replace(/^(to|the) /, ''))
+		.filter((meaning) => meaning !== '');
+}
+
+/** What a word can be looked up by, none of it with an article. */
+function terms({ lemma, plural, forms, alternatives = [], gloss }: Word): string[] {
+	const perfect = forms?.perfect ?? [];
+	return [
+		lemma,
+		...(lemma.startsWith('sich ') ? [lemma.slice('sich '.length)] : []),
+		...(plural ? [plural] : []),
+		...(forms ? [...forms.present, ...forms.past] : []),
+		...perfect,
+		...perfect.map((form) => form.replace(/^(hat|ist) /, '')),
+		...alternatives.map((alternative) => alternative.replace(ARTICLE_PREFIX, '')),
+		...meanings(gloss)
+	];
+}
+
+/** The query without an article or "to" in front of it, unless that is all there is. */
+function bareQuery(query: string): string {
+	const text = query.trim().replace(/\s+/g, ' ');
+	return text.replace(/^(der|die|das|to|the) (?=.)/i, '');
+}
+
 /** Looks words up across every level of the content given. */
 export function createSearch(content: Content): (query: string) => SearchResults {
 	const words = content.decks.flatMap(({ level, topic, words }) =>
-		words.map((word) => ({ word, level, topic }))
+		words.map((word) => ({ hit: { word, level, topic }, terms: terms(word).map(folds) }))
 	);
 
 	return (query) => {
-		const wanted = folds(query);
-		const found = words.filter(({ word }) =>
-			[word.lemma, word.gloss].some((term) =>
-				folds(term).some((folded) => wanted.some((part) => folded.includes(part)))
+		const wanted = folds(bareQuery(query));
+		const found = words
+			.filter(({ terms }) =>
+				terms.some((term) => term.some((folded) => wanted.some((part) => folded.includes(part))))
 			)
-		);
+			.map(({ hit }) => hit);
 		return { words: matches(found), points: matches<GrammarPoint>([]) };
 	};
 }

@@ -61,3 +61,51 @@ describe('umlauts and ß', () => {
 		expect(lemmas('Kuß', word('Kuss'))).toEqual(['Kuss']);
 	});
 });
+
+describe('the other spellings of a word', () => {
+	const bread = word('Brot', {
+		pos: 'noun',
+		article: 'das',
+		plural: 'Brote',
+		alternatives: ['der Laib']
+	});
+	const drink = word('trinken', { pos: 'verb', gloss: 'to drink' });
+	const go = word('gehen', {
+		pos: 'verb',
+		forms: {
+			present: ['geht'],
+			past: ['ging'],
+			perfect: ['ist gegangen'],
+			reviewed: true
+		}
+	});
+
+	it.each([
+		['das Brot', bread],
+		['die Brote', bread],
+		['der Brot', bread],
+		['Laib', bread],
+		['der Laib', bread],
+		['to drink', drink],
+		['the drink', drink],
+		['geht', go],
+		['ging', go],
+		['gegangen', go],
+		['ist gegangen', go]
+	])('finds "%s"', (query, expected) => {
+		expect(lemmas(query, bread, drink, go)).toContain(expected.lemma);
+	});
+
+	it('keeps a leading article that is all that was typed', () => {
+		expect(lemmas('die', word('sterben', { gloss: 'to die' }))).toEqual(['sterben']);
+	});
+
+	it('splits a gloss into meanings, without its bracketed notes', () => {
+		const than = word('als', { gloss: 'than / when (once, past)' });
+
+		expect(lemmas('than', than)).toEqual(['als']);
+		expect(lemmas('when', than)).toEqual(['als']);
+		expect(lemmas('past', than)).toEqual([]);
+		expect(lemmas('than / when', than)).toEqual([]);
+	});
+});
