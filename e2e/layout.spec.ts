@@ -632,3 +632,16 @@ test.describe('an open definition at 320px', () => {
 		expect(overflow).toBeLessThanOrEqual(0);
 	});
 });
+
+test('adding the first word of a word-order sentence does not move the words', async ({ page }) => {
+	await page.goto('/grammar/e2e-order/practice');
+	const words = page.getByRole('group', { name: 'Words' });
+	await expect(words.getByRole('button')).toHaveCount(4);
+	const top = async () => (await words.boundingBox())!.y;
+	const before = await top();
+
+	await words.getByRole('button').first().click();
+	await expect(words.getByRole('button')).toHaveCount(3);
+
+	expect(await top()).toBe(before);
+});

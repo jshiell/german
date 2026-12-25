@@ -124,6 +124,8 @@ a {
 }
 
 .order-sentence {
+	/* The height is of the whole box, so it counts the padding and border too. */
+	min-height: calc(2.75rem + var(--space-2) + 1px);
 	border-bottom: 1px solid var(--border);
 	padding-bottom: var(--space-2);
 }
