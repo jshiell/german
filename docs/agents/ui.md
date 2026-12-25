@@ -3,7 +3,7 @@
 ## Dashboard
 
 - The home page adds no `<li>`: `home.spec.ts` asserts the level list. Its study, practise and review link names must not contain "Flashcards", "Grammar" or "Settings", which that spec finds by substring.
-- The streak and progress lines share one panel and the links sit outside it. The review link follows the panel; with no level stored it sits between the panel and the status sentence, which is not a second Settings link.
+- The streak and progress lines share one panel and the links sit outside it. The review link follows the panel, and the weak spots link, which counts every level, follows the review link; with no level stored it sits between the panel and the status sentence, which is not a second Settings link.
 - The gender drill writes no log, so it does not extend the streak.
 - Days follow the device's current time zone, so travel can merge or split days. This is a documented limit, not a bug to fix.
 
@@ -44,7 +44,7 @@
 - `AnswerForm.svelte` owns the typed answer box. `FormsAnswerForm.svelte` owns the three verb forms boxes, where Enter moves to the next box and checks from the last. Both use `LetterButtons.svelte`, which types into the box last used. The buttons cancel `mousedown`, so that box keeps the focus and a phone keeps its keyboard (the latter unverified), and a keyboard press returns the focus to the box.
 - Settings, choice gaps, word-order items and the gender articles auto-focus nothing when they appear.
 - In a word-order item (`OrderAnswer.svelte`), adding a word to "Your sentence" moves focus to the word now in its place in "Words" (the last if none), then to Check when none are left; taking one back focuses it in "Words".
-- The "Back to home" link is first on every flashcards, grammar, review and settings page (on Settings before the `h1`), so it is the first Tab stop wherever nothing auto-focuses. In the section layouts it is a bare `<p><a>`, not a list item or nav: specs count list items.
+- The "Back to home" link is first on every flashcards, grammar, review, weak spots and settings page (on Settings before the `h1`), so it is the first Tab stop wherever nothing auto-focuses. In the section layouts it is a bare `<p><a>`, not a list item or nav: specs count list items.
 - Feedback sits in an always-present `<div role="status">` outside the `{#if}`, so the change is announced. That screen readers announce it is unverified.
 - Hosting, caching and offline use are in `docs/deploy.md`.
 
