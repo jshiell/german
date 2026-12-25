@@ -45,3 +45,15 @@ Checks only a person can do. Never mark one verified without evidence.
 - **Check:** what a screen reader says while a sentence is built. No live region was added, so it is an unverified assumption that the focus moves and Check's description say enough.
 - **Steps:** with VoiceOver, TalkBack or NVDA, build a sentence word by word, take one back, then move to Check.
 - **Expected:** each added word is followed by the name of the next word to choose, and Check is announced with the sentence built.
+
+### Verb forms (plan 69)
+
+- **Check:** the German forms of 129 verbs are right. They were written by Claude and are all `reviewed: false`, so no build shows them.
+- **Steps:** run `npm run content-report` to see what is left. Read the `forms` of each level's verbs in `content/<level>/words/` and set `reviewed` inside `forms` to `true` for the ones that are right.
+- **Expected:** each form is correct, including the auxiliary (`hat` or `ist`) and the separable or reflexive parts.
+
+### Verb forms on a phone (plan 69)
+
+- **Check:** the three boxes and the letter buttons work with an on-screen keyboard.
+- **Steps:** after reviewing some forms, on a phone open a verb forms card and type all three, using a letter button in at least two boxes.
+- **Expected:** each letter goes into the box in use, the keyboard stays open, and the Enter key moves to the next box.
