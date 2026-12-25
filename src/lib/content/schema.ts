@@ -1,7 +1,7 @@
 import { z } from 'zod';
 import { ARTICLES } from '#lib/articles.ts';
 import { ARTICLE_PREFIX, bareForm } from '#lib/content/bare-form.ts';
-import { canBuild } from '#lib/grammar/order.ts';
+import { canBuild, normaliseOrder } from '#lib/grammar/order.ts';
 import { LEVELS, type Level } from '#lib/levels.ts';
 
 export const LevelSchema = z.enum(LEVELS);
@@ -159,6 +159,14 @@ export const GrammarItemSchema = z.discriminatedUnion('type', [
 					message: `the tiles cannot build "${sentence}"`
 				});
 			});
+			const shown = normaliseOrder(item.tiles.join(' '));
+			if (item.accepted.some((sentence) => normaliseOrder(sentence) === shown)) {
+				ctx.addIssue({
+					code: 'custom',
+					path: ['tiles'],
+					message: 'the tiles are listed in an accepted order; shuffle them'
+				});
+			}
 		})
 ]);
 
