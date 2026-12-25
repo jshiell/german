@@ -48,6 +48,7 @@ test.describe('with a German voice from the start', () => {
 		await page.goto('/flashcards/b1-verbs/study');
 		await gradeCards(page, 2);
 		await expect(page.getByTestId('cue')).toBeVisible();
+		await expect(page.getByRole('button', { name: 'Hear word' })).toBeVisible();
 		await page.getByRole('button', { name: 'Reveal' }).click();
 
 		await page.getByRole('button', { name: 'Hear word' }).click();
@@ -243,6 +244,15 @@ test.describe('listen mode', () => {
 		await expect(page.getByRole('button', { name: 'Next' })).toBeVisible();
 		expect(await lastReview(page)).toMatchObject({ key: 'card:e2e-brot:en-de', grade: 'good' });
 		await expect(page.getByRole('checkbox', listen)).toHaveCount(0);
+	});
+
+	test('another word with the same meaning was not heard', async ({ page }) => {
+		await page.getByRole('checkbox', listen).check();
+
+		await page.getByLabel('Answer').fill('der Laib');
+		await page.getByRole('button', { name: 'Check' }).click();
+
+		await expect(page.getByTestId('feedback')).toContainText('Wrong.');
 	});
 
 	test('a wrong answer can be overridden', async ({ page }) => {

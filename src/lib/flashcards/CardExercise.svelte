@@ -53,12 +53,12 @@
 	} | null>(null);
 
 	const asksForms = $derived(card.direction === 'forms');
-	/** The verb forms card shows the lemma, as a `de-en` card does, so a cue tells them apart. */
 	/** An English prompt must not say the answer before it is out. */
 	const germanShown = $derived(card.direction !== 'en-de');
 	const answerOut = $derived(revealed || feedback !== null);
 	/** One value for the box, the button and the marking, so none shows without a voice. */
 	const listening = $derived(listen && listenAvailable(card) && speech.available);
+	/** The verb forms card shows the lemma, as a `de-en` card does, so a cue tells them apart. */
 	const promptIds = $derived(asksForms ? 'card-cue card-front' : 'card-front');
 
 	type Line = { result: MarkResult; answer: string; label?: string | undefined };
