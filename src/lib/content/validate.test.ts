@@ -742,3 +742,42 @@ describe('order items', () => {
 		expect(errors.map((e) => e.path)).toContain('items.0.tiles');
 	});
 });
+
+describe('verb forms', () => {
+	const forms = {
+		present: ['geht'],
+		past: ['ging'],
+		perfect: ['ist gegangen'],
+		reviewed: false
+	};
+	const gehen = {
+		id: 'gehen',
+		lemma: 'gehen',
+		pos: 'verb',
+		gloss: 'to go',
+		example: { de: 'Ich gehe.', en: 'I go.' },
+		reviewed: true,
+		forms
+	};
+	const validateWord = (word: object) =>
+		validateContent([{ path: 'a1/words/food.json', data: { ...food, words: [word] } }]);
+
+	it('accepts a verb with forms', () => {
+		const { errors, content } = validateWord(gehen);
+
+		expect(errors).toEqual([]);
+		expect(content.decks[0]?.words[0]).toMatchObject({ forms });
+	});
+
+	it.each([
+		['on a word that is not a verb', { ...gehen, pos: 'other' }, 'words.0.forms'],
+		['with an empty list', { ...gehen, forms: { ...forms, past: [] } }, 'words.0.forms.past'],
+		[
+			'with a perfect that names no auxiliary',
+			{ ...gehen, forms: { ...forms, perfect: ['ist gegangen', 'gegangen'] } },
+			'words.0.forms.perfect.1'
+		]
+	])('rejects forms %s', (_label, word, path) => {
+		expect(validateWord(word).errors).toMatchObject([{ path }]);
+	});
+});

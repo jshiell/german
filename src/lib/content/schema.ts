@@ -12,6 +12,17 @@ const id = z
 	.string()
 	.regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'an id is lowercase words joined by hyphens');
 
+const spellings = z.array(z.string().min(1)).min(1);
+
+/** A verb's er/sie/es forms. Each lists the accepted spellings, the first one shown. */
+const VerbFormsSchema = z.strictObject({
+	present: spellings,
+	past: spellings,
+	perfect: z.array(z.string().regex(/^(hat|ist) \S/, 'a perfect starts with hat or ist')).min(1),
+	/** An unreviewed set is left out of a build; the word stays. */
+	reviewed: z.boolean()
+});
+
 export const WordSchema = z
 	.strictObject({
 		id,
@@ -22,7 +33,12 @@ export const WordSchema = z
 		gloss: z.string().min(1),
 		alternatives: z.array(z.string()).optional(),
 		example: z.strictObject({ de: z.string().min(1), en: z.string().min(1) }),
-		reviewed: z.boolean()
+		reviewed: z.boolean(),
+		forms: VerbFormsSchema.optional()
+	})
+	.refine((word) => word.forms === undefined || word.pos === 'verb', {
+		path: ['forms'],
+		message: 'only a verb has forms'
 	})
 	.refine((word) => word.pos !== 'noun' || word.article !== undefined, {
 		path: ['article'],
@@ -224,6 +240,7 @@ export type ContentOrder = NonNullable<z.infer<typeof LevelsFileSchema>['order']
 
 export type { Level };
 export type Word = z.infer<typeof WordSchema>;
+export type VerbForms = z.infer<typeof VerbFormsSchema>;
 export type GrammarItem = z.infer<typeof GrammarItemSchema>;
 export type GrammarPoint = z.infer<typeof GrammarPointSchema>;
 
