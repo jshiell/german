@@ -51,3 +51,15 @@ test('a word tapped in the sentence goes back to the words', async ({ page }) =>
 	await expect(words(page).getByRole('button')).toHaveText(['lese']);
 	await expect(check(page)).toBeDisabled();
 });
+
+test('a wrong order shows the sentence built', async ({ page }) => {
+	await page.goto('/grammar/e2e-order/practice');
+	await expect(page.getByTestId('order-prompt')).toBeVisible();
+	await build(page, 'heute', 'ich', 'lese', 'ein Buch');
+
+	await check(page).click();
+
+	await expect(page.getByTestId('feedback')).toHaveText(
+		'Wrong. You built Heute ich lese ein Buch. Expected Heute lese ich ein Buch.'
+	);
+});

@@ -3,13 +3,26 @@
 	import { ruleText } from '#lib/marking/rule-text.ts';
 	import WrongTyped from '#lib/marking/WrongTyped.svelte';
 
-	/** `typed` says the answer was typed: only then does a wrong answer show what was written. */
-	let { result, answer, typed }: { result: MarkResult; answer: string; typed: boolean } = $props();
+	let {
+		result,
+		answer,
+		typed,
+		built = false
+	}: {
+		result: MarkResult;
+		answer: string;
+		/** The answer was typed, so a wrong one is shown against the expected one. */
+		typed: boolean;
+		/** The answer was built from tiles, so a wrong one is quoted whole. */
+		built?: boolean;
+	} = $props();
 </script>
 
 <p class="feedback" data-testid="feedback">
 	{#if result.outcome === 'wrong' && typed}
 		<WrongTyped {answer} expected={result.expected} />
+	{:else if result.outcome === 'wrong' && built}
+		Wrong. You built {answer}. Expected {result.expected}
 	{:else if result.outcome === 'wrong'}
 		Wrong. Expected {result.expected}
 	{:else if result.outcome === 'accepted-with-note'}

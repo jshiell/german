@@ -68,7 +68,7 @@
 	type="button"
 	aria-describedby={picked.map((index) => `order-tile-${index}`).join(' ')}
 	disabled={left.length > 0}
-	onclick={() => onsubmit(picked.map((i) => tiles[i]).join(' '))}
+	onclick={() => onsubmit(shown.join(' '))}
 >
 	Check
 </button>

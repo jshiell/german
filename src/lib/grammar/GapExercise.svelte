@@ -80,6 +80,7 @@
 			result={feedback.result}
 			answer={feedback.answer}
 			typed={feedback.item.type === 'typed'}
+			built={feedback.item.type === 'order'}
 		/>
 		{#if feedback.result.outcome === 'wrong' && genderNote(feedback.item)}
 			<p data-testid="gender-note">{genderNote(feedback.item)}</p>
