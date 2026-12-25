@@ -8,6 +8,25 @@ export function typedAvailable(card: FlashCard): boolean {
 	return card.direction !== 'de-en';
 }
 
+/** Dictation asks for the German word, so only the card that asks for it can be heard instead. */
+export function listenAvailable(card: FlashCard): boolean {
+	return card.direction === 'en-de';
+}
+
+const spelling = (text: string) => text.replace(/[\s\p{P}]/gu, '').toLowerCase();
+
+/**
+ * Marks dictation: as `markTyped`, but an alternative counts only if it spells the word that was
+ * said another way. A different word with the same meaning was not heard.
+ */
+export function markHeard(card: FlashCard, answer: string): MarkResult {
+	const { lemma, article, alternatives = [] } = card.word;
+	const spellings = alternatives.filter(
+		(alternative) => spelling(bareForm(alternative, article !== undefined)) === spelling(lemma)
+	);
+	return markTyped({ ...card, word: { ...card.word, alternatives: spellings } }, answer);
+}
+
 /**
  * A word with an article takes the lemma with or without it; every other word takes the lemma.
  * Each alternative is accepted as written, and for a word with an article also without its article.

@@ -1,7 +1,13 @@
 import { describe, expect, it } from 'vitest';
 import type { Word } from '#lib/content/schema.ts';
 import type { FlashCard } from '#lib/flashcards/cards.ts';
-import { markForms, markTyped, typedAvailable } from '#lib/flashcards/typed.ts';
+import {
+	listenAvailable,
+	markForms,
+	markHeard,
+	markTyped,
+	typedAvailable
+} from '#lib/flashcards/typed.ts';
 
 const word = (overrides: Partial<Word>): Word => ({
 	id: 'x',
@@ -182,5 +188,39 @@ describe('markForms', () => {
 			outcome: 'accepted-with-note',
 			rules: ['ae-for-ä']
 		});
+	});
+});
+
+describe('listenAvailable', () => {
+	it.each([
+		['en-de', true],
+		['de-en', false],
+		['forms', false]
+	] as const)('%s: %s', (direction, available) => {
+		expect(listenAvailable({ ...tisch, direction })).toBe(available);
+	});
+});
+
+describe('markHeard', () => {
+	const other = (lemma: string, alternatives: string[]) =>
+		enDe(word({ lemma, pos: 'other', alternatives }));
+
+	it.each([['der Tisch'], ['Tisch']])('accepts %j', (answer) => {
+		expect(markHeard(tisch, answer).outcome).toBe('correct');
+	});
+
+	it.each([
+		[other('sodass', ['so dass']), 'so dass'],
+		[other('entweder ... oder', ['entweder … oder', 'entweder oder']), 'entweder oder']
+	])('accepts another spelling of what was said: %#', (card, answer) => {
+		expect(markHeard(card, answer).outcome).toBe('correct');
+	});
+
+	it('rejects another word with the same meaning', () => {
+		const team = enDe(word({ lemma: 'Mannschaft', article: 'die', alternatives: ['das Team'] }));
+
+		expect(markTyped(team, 'das Team').outcome).toBe('correct');
+		expect(markHeard(team, 'das Team').outcome).toBe('wrong');
+		expect(markHeard(team, 'Team').outcome).toBe('wrong');
 	});
 });
