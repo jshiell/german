@@ -68,7 +68,13 @@
 			"pos": "verb",
 			"gloss": "to read",
 			"example": { "de": "Wir lesen gern Bücher.", "en": "We like reading books." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["liest"],
+				"past": ["las"],
+				"perfect": ["hat gelesen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "tanzen",
@@ -84,7 +90,13 @@
 			"pos": "verb",
 			"gloss": "to sing",
 			"example": { "de": "Sie singen ein Lied.", "en": "They sing a song." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["singt"],
+				"past": ["sang"],
+				"perfect": ["hat gesungen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "malen",

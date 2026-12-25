@@ -24,7 +24,13 @@
 			"pos": "verb",
 			"gloss": "to see",
 			"example": { "de": "Er sieht das Haus.", "en": "He sees the house." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["sieht"],
+				"past": ["sah"],
+				"perfect": ["hat gesehen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "hoeren",
@@ -48,7 +54,13 @@
 			"pos": "verb",
 			"gloss": "to write",
 			"example": { "de": "Du schreibst einen Brief.", "en": "You are writing a letter." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["schreibt"],
+				"past": ["schrieb"],
+				"perfect": ["hat geschrieben"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "sprechen",
@@ -56,7 +68,13 @@
 			"pos": "verb",
 			"gloss": "to speak",
 			"example": { "de": "Er spricht Deutsch.", "en": "He speaks German." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["spricht"],
+				"past": ["sprach"],
+				"perfect": ["hat gesprochen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "wohnen",
@@ -72,7 +90,13 @@
 			"pos": "verb",
 			"gloss": "to be called",
 			"example": { "de": "Ich heiße Müller.", "en": "My name is Müller." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["heißt"],
+				"past": ["hieß"],
+				"perfect": ["hat geheißen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "brauchen",
@@ -88,7 +112,13 @@
 			"pos": "verb",
 			"gloss": "to know (a fact)",
 			"example": { "de": "Ich weiß es nicht.", "en": "I do not know." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["weiß"],
+				"past": ["wusste"],
+				"perfect": ["hat gewusst"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "verstehen",
@@ -96,7 +126,13 @@
 			"pos": "verb",
 			"gloss": "to understand",
 			"example": { "de": "Sie versteht das nicht.", "en": "She does not understand that." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["versteht"],
+				"past": ["verstand"],
+				"perfect": ["hat verstanden"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "sein",
@@ -104,7 +140,13 @@
 			"pos": "verb",
 			"gloss": "to be",
 			"example": { "de": "Ich bin müde.", "en": "I am tired." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["ist"],
+				"past": ["war"],
+				"perfect": ["ist gewesen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "haben",
@@ -112,7 +154,13 @@
 			"pos": "verb",
 			"gloss": "to have",
 			"example": { "de": "Er hat einen Hund.", "en": "He has a dog." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["hat"],
+				"past": ["hatte"],
+				"perfect": ["hat gehabt"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "arbeiten",
@@ -136,7 +184,13 @@
 			"pos": "verb",
 			"gloss": "to take",
 			"example": { "de": "Er nimmt den Bus.", "en": "He takes the bus." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["nimmt"],
+				"past": ["nahm"],
+				"perfect": ["hat genommen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "schlafen",
@@ -144,7 +198,13 @@
 			"pos": "verb",
 			"gloss": "to sleep",
 			"example": { "de": "Das Baby schläft.", "en": "The baby is sleeping." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["schläft"],
+				"past": ["schlief"],
+				"perfect": ["hat geschlafen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "muessen",
@@ -152,7 +212,13 @@
 			"pos": "verb",
 			"gloss": "must / to have to",
 			"example": { "de": "Ich muss heute arbeiten.", "en": "I have to work today." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["muss"],
+				"past": ["musste"],
+				"perfect": ["hat gemusst"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "moegen",
@@ -160,7 +226,13 @@
 			"pos": "verb",
 			"gloss": "to like",
 			"example": { "de": "Ich mag Kaffee.", "en": "I like coffee." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["mag"],
+				"past": ["mochte"],
+				"perfect": ["hat gemocht"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "leben",
@@ -188,7 +260,13 @@
 				"de": "Ich kann heute leider nicht kommen.",
 				"en": "Unfortunately I cannot come today."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["kann"],
+				"past": ["konnte"],
+				"perfect": ["hat gekonnt"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "moechten",
@@ -207,7 +285,13 @@
 			"pos": "verb",
 			"gloss": "to call (by phone)",
 			"example": { "de": "Ich rufe dich heute Abend an.", "en": "I will call you this evening." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["ruft an"],
+				"past": ["rief an"],
+				"perfect": ["hat angerufen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "aufstehen",
@@ -218,7 +302,13 @@
 				"de": "Ich stehe jeden Tag um sieben Uhr auf.",
 				"en": "I get up at seven o'clock every day."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["steht auf"],
+				"past": ["stand auf"],
+				"perfect": ["ist aufgestanden"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "einkaufen",

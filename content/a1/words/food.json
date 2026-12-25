@@ -47,7 +47,13 @@
 			"pos": "verb",
 			"gloss": "to eat",
 			"example": { "de": "Wir essen zusammen.", "en": "We eat together." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["isst"],
+				"past": ["aß"],
+				"perfect": ["hat gegessen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "trinken",
@@ -55,7 +61,13 @@
 			"pos": "verb",
 			"gloss": "to drink",
 			"example": { "de": "Sie trinken Wasser.", "en": "They drink water." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["trinkt"],
+				"past": ["trank"],
+				"perfect": ["hat getrunken"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "wasser",

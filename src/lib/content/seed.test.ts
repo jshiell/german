@@ -110,3 +110,49 @@ describe('seed content', () => {
 		expect(content.grammar.some((p) => p.level === 'A1' && p.items.length > 0)).toBe(true);
 	});
 });
+
+/** The irregular verbs, which are the ones with forms to drill. */
+const VERBS_WITH_FORMS = {
+	A1: [
+		'essen',
+		'trinken',
+		'lesen',
+		'singen',
+		'gehen',
+		'fahren',
+		'kommen',
+		'fliegen',
+		'laufen',
+		'rennen',
+		'ankommen',
+		'abfahren',
+		'zurueckkommen',
+		'sehen',
+		'schreiben',
+		'sprechen',
+		'heissen',
+		'wissen',
+		'verstehen',
+		'sein',
+		'haben',
+		'nehmen',
+		'schlafen',
+		'muessen',
+		'moegen',
+		'koennen',
+		'anrufen',
+		'aufstehen'
+	]
+};
+
+describe('verb forms', () => {
+	it.each(Object.entries(VERBS_WITH_FORMS))('%s gives forms to its listed verbs', (level, ids) => {
+		const withForms = loadContentDir(seedDir)
+			.content.decks.filter((deck) => deck.level === level)
+			.flatMap((deck) => deck.words)
+			.filter((word) => word.forms)
+			.map((word) => word.id);
+
+		expect(withForms.sort()).toEqual([...ids].sort());
+	});
+});

@@ -8,7 +8,13 @@
 			"pos": "verb",
 			"gloss": "to go (on foot)",
 			"example": { "de": "Ich gehe zur Schule.", "en": "I am going to school." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["geht"],
+				"past": ["ging"],
+				"perfect": ["ist gegangen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "fahren",
@@ -16,7 +22,13 @@
 			"pos": "verb",
 			"gloss": "to go (by vehicle)",
 			"example": { "de": "Er fährt nach Hamburg.", "en": "He is going to Hamburg." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["fährt"],
+				"past": ["fuhr"],
+				"perfect": ["ist gefahren"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "kommen",
@@ -24,7 +36,13 @@
 			"pos": "verb",
 			"gloss": "to come",
 			"example": { "de": "Ich komme aus Berlin.", "en": "I come from Berlin." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["kommt"],
+				"past": ["kam"],
+				"perfect": ["ist gekommen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "fliegen",
@@ -32,7 +50,13 @@
 			"pos": "verb",
 			"gloss": "to fly",
 			"example": { "de": "Sie fliegt nach Wien.", "en": "She is flying to Vienna." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["fliegt"],
+				"past": ["flog"],
+				"perfect": ["ist geflogen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "laufen",
@@ -40,7 +64,13 @@
 			"pos": "verb",
 			"gloss": "to walk / to run",
 			"example": { "de": "Er läuft durch den Park.", "en": "He is walking through the park." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["läuft"],
+				"past": ["lief"],
+				"perfect": ["ist gelaufen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "rennen",
@@ -48,7 +78,13 @@
 			"pos": "verb",
 			"gloss": "to run fast",
 			"example": { "de": "Die Kinder rennen zum Bus.", "en": "The children run to the bus." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["rennt"],
+				"past": ["rannte"],
+				"perfect": ["ist gerannt"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "reisen",
@@ -67,7 +103,13 @@
 				"de": "Der Zug kommt um acht Uhr an.",
 				"en": "The train arrives at eight o'clock."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["kommt an"],
+				"past": ["kam an"],
+				"perfect": ["ist angekommen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "abfahren",
@@ -75,7 +117,13 @@
 			"pos": "verb",
 			"gloss": "to depart",
 			"example": { "de": "Du fährst um neun Uhr ab.", "en": "You depart at nine o'clock." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["fährt ab"],
+				"past": ["fuhr ab"],
+				"perfect": ["ist abgefahren"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "zurueckkommen",
@@ -83,7 +131,13 @@
 			"pos": "verb",
 			"gloss": "to come back",
 			"example": { "de": "Ich komme morgen zurück.", "en": "I am coming back tomorrow." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["kommt zurück"],
+				"past": ["kam zurück"],
+				"perfect": ["ist zurückgekommen"],
+				"reviewed": false
+			}
 		}
 	]
 }
