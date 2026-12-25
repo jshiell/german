@@ -451,6 +451,33 @@ test('a drill answer that cannot be saved is reported and not replaced by its re
 	expect(await reviewLogCount(page)).toBe(1);
 });
 
+test('the gender drill starts with the nouns missed last time', async ({ page }) => {
+	await page.goto('/flashcards/a1-food/gender');
+	await page.getByRole('button', { name: 'das', exact: true }).click();
+	await page.getByRole('button', { name: 'Next' }).click();
+	await expect(page.getByTestId('lemma')).toHaveText('Milch');
+	await page.getByRole('button', { name: 'der', exact: true }).click();
+	await expect.poll(() => reviewLogCount(page)).toBe(2);
+
+	await page.reload();
+
+	await expect(page.getByTestId('lemma')).toHaveText('Milch');
+});
+
+test('a drill whose log cannot be read runs in deck order and says so', async ({ page }) => {
+	await page.addInitScript(() => {
+		IDBObjectStore.prototype.getAll = () => {
+			throw new DOMException('Read refused', 'UnknownError');
+		};
+	});
+	await page.goto('/flashcards/a1-food/gender');
+
+	await expect(page.getByTestId('lemma')).toHaveText('Brot');
+	await expect(page.getByRole('alert')).toContainText('Progress storage is unavailable');
+	await page.getByRole('button', { name: 'das', exact: true }).click();
+	await expect(page.getByTestId('feedback')).toHaveText('Correct');
+});
+
 test('the gender drill brings a missed noun round again', async ({ page }) => {
 	await page.goto('/flashcards/a1-food/gender');
 	await page.getByRole('button', { name: 'der', exact: true }).click();

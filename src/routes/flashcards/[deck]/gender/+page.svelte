@@ -1,9 +1,17 @@
 <script lang="ts">
+	import { onMount } from 'svelte';
 	import { focusOnMount } from '#lib/focus.ts';
 	import GermanText from '#lib/glossary/GermanText.svelte';
 	import { ARTICLES, type Article } from '#lib/articles.ts';
 	import { errorMessage } from '#lib/error-message.ts';
-	import { afterAnswer, checkGender, genderKey, genderPrompts } from '#lib/flashcards/gender.ts';
+	import {
+		afterAnswer,
+		checkGender,
+		genderKey,
+		genderPrompts,
+		missedFirst,
+		type GenderPrompt
+	} from '#lib/flashcards/gender.ts';
 	import type { ChoiceResult } from '#lib/marking/mark.ts';
 	import { getProgressStore } from '#lib/progress/browser.ts';
 	import { systemClock } from '#lib/time/clock.ts';
@@ -11,15 +19,26 @@
 	let { data } = $props();
 
 	const prompts = $derived(genderPrompts(data.deck));
-	// The nouns still to be answered right; the root layout remounts the page for another deck.
-	let queue = $derived(prompts);
+	// The nouns still to be answered right, or null until the log has set their order.
+	let queue = $state.raw<GenderPrompt[] | null>(null);
 	let result = $state<ChoiceResult | null>(null);
 
 	let storeError = $state<string | null>(null);
 	/** Nouns answered in this run: only the first answer of each is saved. */
 	const answered: string[] = [];
 
-	const prompt = $derived(queue[0]);
+	const prompt = $derived(queue?.[0]);
+
+	// The root layout remounts the page for another deck.
+	onMount(async () => {
+		try {
+			const store = await getProgressStore();
+			queue = missedFirst(prompts, await store.listReviewLog());
+		} catch (error) {
+			storeError = errorMessage(error);
+			queue = prompts;
+		}
+	});
 
 	async function choose(article: Article) {
 		if (result || !prompt) return;
@@ -40,7 +59,7 @@
 	}
 
 	function next() {
-		queue = afterAnswer(queue, result?.outcome === 'correct');
+		queue = afterAnswer(queue ?? [], result?.outcome === 'correct');
 		result = null;
 	}
 </script>
@@ -83,6 +102,6 @@
 			{/each}
 		</div>
 	{/if}
-{:else}
+{:else if queue}
 	<h2>Drill complete</h2>
 {/if}

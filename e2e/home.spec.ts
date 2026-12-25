@@ -5,7 +5,8 @@ import {
 	importMisses,
 	makeCardsDue,
 	SEED_TIME,
-	useUpAllowance
+	useUpAllowance,
+	reviewLogCount
 } from './seed.ts';
 
 test('home page links to the settings page', async ({ page }) => {
@@ -199,6 +200,16 @@ test.describe('the streak', () => {
 		await page.reload();
 		await expect(page.getByTestId('dashboard')).toBeVisible();
 		await expect(page.getByTestId('streak')).toHaveText('Streak: 0 days');
+	});
+
+	test('counts a day spent only on the gender drill', async ({ page }) => {
+		await page.goto('/flashcards/a1-food/gender');
+		await page.getByRole('button', { name: 'das', exact: true }).click();
+		await expect.poll(() => reviewLogCount(page)).toBe(1);
+
+		await page.goto('/');
+
+		await expect(page.getByTestId('streak')).toHaveText('Streak: 1 day');
 	});
 });
 
