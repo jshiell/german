@@ -15,6 +15,21 @@
 			"reviewed": true
 		},
 		{
+			"id": "two-part-connectors-order-weder",
+			"type": "order",
+			"translation": "I drink neither coffee nor tea.",
+			"tiles": ["Tee", "ich", "noch", "trinke", "weder", "Kaffee"],
+			"accepted": [
+				"Ich trinke weder Kaffee noch Tee.",
+				"Ich trinke weder Tee noch Kaffee.",
+				"Weder Kaffee noch Tee trinke ich.",
+				"Weder Tee noch Kaffee trinke ich.",
+				"Weder trinke ich Kaffee noch Tee.",
+				"Weder trinke ich Tee noch Kaffee."
+			],
+			"reviewed": true
+		},
+		{
 			"id": "two-part-connectors-entweder",
 			"type": "choice",
 			"sentence": "___ nimmst du den Bus, oder du gehst zu Fuß.",
@@ -24,11 +39,31 @@
 			"reviewed": true
 		},
 		{
+			"id": "two-part-connectors-order-nicht-nur",
+			"type": "order",
+			"translation": "She speaks not only German but also English.",
+			"tiles": ["auch", "Englisch", "spricht", "nicht nur", "sie", "sondern", "Deutsch"],
+			"accepted": [
+				"Sie spricht nicht nur Deutsch, sondern auch Englisch.",
+				"Nicht nur Deutsch spricht sie, sondern auch Englisch.",
+				"Nicht nur Deutsch, sondern auch Englisch spricht sie."
+			],
+			"reviewed": true
+		},
+		{
 			"id": "two-part-connectors-sowohl",
 			"type": "typed",
 			"sentence": "Er spielt sowohl Gitarre ___ auch Klavier. (both ... and)",
 			"translation": "He plays both guitar and piano.",
 			"accepted": ["als", "wie"],
+			"reviewed": true
+		},
+		{
+			"id": "two-part-connectors-order-je",
+			"type": "order",
+			"translation": "The more I learn, the more I know.",
+			"tiles": ["ich", "desto", "mehr", "lerne", "je", "mehr", "ich", "weiß"],
+			"accepted": ["Je mehr ich lerne, desto mehr weiß ich."],
 			"reviewed": true
 		},
 		{
