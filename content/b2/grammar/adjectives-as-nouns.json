@@ -47,6 +47,31 @@
 			"accepted": ["Beamter"],
 			"distractors": ["Beamte", "Beamten", "Beamtes"],
 			"reviewed": true
+		},
+		{
+			"id": "adjectives-as-nouns-verwandte",
+			"type": "typed",
+			"sentence": "Am Wochenende besuchen uns viele ___. (verwandt)",
+			"translation": "Many relatives are visiting us at the weekend.",
+			"accepted": ["Verwandte"],
+			"reviewed": false
+		},
+		{
+			"id": "adjectives-as-nouns-interessantes",
+			"type": "typed",
+			"sentence": "Wir haben viel ___ gesehen. (interessant)",
+			"translation": "We saw a lot of interesting things.",
+			"accepted": ["Interessantes"],
+			"reviewed": false
+		},
+		{
+			"id": "adjectives-as-nouns-kranken",
+			"type": "choice",
+			"sentence": "Der Arzt spricht mit dem ___.",
+			"translation": "The doctor is talking to the sick man.",
+			"accepted": ["Kranken"],
+			"distractors": ["Kranke", "Kranker", "Krankes"],
+			"reviewed": false
 		}
 	]
 }

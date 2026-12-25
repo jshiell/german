@@ -46,6 +46,32 @@
 			"translation": "That is something I often think about.",
 			"accepted": ["woran"],
 			"reviewed": true
+		},
+		{
+			"id": "relative-was-wo-nichts",
+			"type": "choice",
+			"sentence": "Es gibt nichts, ___ ich lieber mache.",
+			"translation": "There is nothing I would rather do.",
+			"accepted": ["was"],
+			"distractors": ["wer", "dass", "wo"],
+			"reviewed": false
+		},
+		{
+			"id": "relative-was-wo-cafe",
+			"type": "typed",
+			"sentence": "Das Café, ___ wir uns immer treffen, hat heute zu. (where, one word)",
+			"translation": "The café where we always meet is closed today.",
+			"accepted": ["wo"],
+			"reviewed": false
+		},
+		{
+			"id": "relative-was-wo-freuen",
+			"type": "choice",
+			"sentence": "Er hat mir geholfen, ___ mich sehr gefreut hat.",
+			"translation": "He helped me, which made me very happy.",
+			"accepted": ["was"],
+			"distractors": ["wer", "wo", "wie"],
+			"reviewed": false
 		}
 	]
 }

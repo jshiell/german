@@ -5913,6 +5913,54 @@
 			"base": "Begrüßung",
 			"meaning": "welcome, greeting",
 			"reviewed": false
+		},
+		{
+			"form": "gefreut",
+			"base": "freuen, past participle",
+			"meaning": "pleased",
+			"reviewed": false
+		},
+		{
+			"form": "weinende",
+			"base": "weinen, Partizip I",
+			"meaning": "crying",
+			"reviewed": false
+		},
+		{
+			"form": "tröstet",
+			"base": "trösten, er/sie form",
+			"meaning": "comforts",
+			"reviewed": false
+		},
+		{
+			"form": "gekochtes",
+			"base": "kochen, past participle",
+			"meaning": "boiled, cooked",
+			"reviewed": false
+		},
+		{
+			"form": "geschriebenen",
+			"base": "schreiben, past participle",
+			"meaning": "written",
+			"reviewed": false
+		},
+		{
+			"form": "verwandte",
+			"base": "Verwandte",
+			"meaning": "relatives",
+			"reviewed": false
+		},
+		{
+			"form": "interessantes",
+			"base": "interessant",
+			"meaning": "interesting things",
+			"reviewed": false
+		},
+		{
+			"form": "kranken",
+			"base": "Kranke, weak ending",
+			"meaning": "sick person",
+			"reviewed": false
 		}
 	]
 }

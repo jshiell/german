@@ -47,6 +47,31 @@
 			"accepted": ["steigenden"],
 			"distractors": ["steigende", "steigender", "steigendes"],
 			"reviewed": true
+		},
+		{
+			"id": "partizip-attributes-weinen",
+			"type": "typed",
+			"sentence": "Die Mutter tröstet das ___ Kind. (weinen, Partizip I)",
+			"translation": "The mother comforts the crying child.",
+			"accepted": ["weinende"],
+			"reviewed": false
+		},
+		{
+			"id": "partizip-attributes-kochen",
+			"type": "typed",
+			"sentence": "Zum Frühstück esse ich ein ___ Ei. (kochen, Partizip II)",
+			"translation": "For breakfast I eat a boiled egg.",
+			"accepted": ["gekochtes"],
+			"reviewed": false
+		},
+		{
+			"id": "partizip-attributes-brief",
+			"type": "choice",
+			"sentence": "Er liest den gestern ___ Brief.",
+			"translation": "He is reading the letter that was written yesterday.",
+			"accepted": ["geschriebenen"],
+			"distractors": ["geschriebene", "geschriebener", "schreibenden"],
+			"reviewed": false
 		}
 	]
 }

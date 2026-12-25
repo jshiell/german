@@ -51,6 +51,33 @@
 			"distractors": ["dem", "der", "denen"],
 			"noun": { "word": "Park", "gender": "masculine" },
 			"reviewed": true
+		},
+		{
+			"id": "relative-with-preposition-stuhl",
+			"type": "typed",
+			"sentence": "Der Stuhl, auf ___ du sitzt, ist kaputt. (a form of der, die or das)",
+			"translation": "The chair you are sitting on is broken.",
+			"accepted": ["dem"],
+			"noun": { "word": "Stuhl", "gender": "masculine" },
+			"reviewed": false
+		},
+		{
+			"id": "relative-with-preposition-wohnung",
+			"type": "typed",
+			"sentence": "Die Wohnung, in ___ wir jetzt wohnen, hat einen Balkon. (a form of der, die or das)",
+			"translation": "The flat we live in now has a balcony.",
+			"accepted": ["der"],
+			"noun": { "word": "Wohnung", "gender": "feminine" },
+			"reviewed": false
+		},
+		{
+			"id": "relative-with-preposition-nachbarin",
+			"type": "choice",
+			"sentence": "Die Nachbarin, ___ Katze oft in unserem Garten ist, heißt Frau Weber.",
+			"translation": "The neighbour whose cat is often in our garden is called Ms Weber.",
+			"accepted": ["deren"],
+			"distractors": ["dessen", "die", "der"],
+			"reviewed": false
 		}
 	]
 }

@@ -65,7 +65,7 @@ describe('seed content', () => {
 		['A1', 39],
 		['A2', 23],
 		['B1', 26],
-		['B2', 3]
+		['B2', 5]
 	];
 
 	it.each(DETERMINER_ITEMS)('names the noun of every %s determiner gap', (level, count) => {
@@ -154,7 +154,12 @@ describe('seed content', () => {
 		'sodass-indem-falls',
 		'genitive-prepositions-b2',
 		'ohne-statt-zu',
-		'nominalisation'
+		'nominalisation',
+		'relative-with-preposition',
+		'relative-was-wo',
+		'partizip-attributes',
+		'adjectives-as-nouns',
+		'double-infinitive'
 	];
 
 	it.each(FILLED_POINTS)('has at least 8 items in %s', (id) => {

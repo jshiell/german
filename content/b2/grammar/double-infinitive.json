@@ -47,6 +47,31 @@
 			"accepted": ["hat kommen können"],
 			"distractors": ["kommen können hat", "hat kommen gekonnt", "hat gekonnt kommen"],
 			"reviewed": true
+		},
+		{
+			"id": "double-infinitive-arbeiten",
+			"type": "typed",
+			"sentence": "Sie hat am Samstag ___. (arbeiten, müssen)",
+			"translation": "She had to work on Saturday.",
+			"accepted": ["arbeiten müssen"],
+			"reviewed": false
+		},
+		{
+			"id": "double-infinitive-hoeren",
+			"type": "choice",
+			"sentence": "Ich habe sie im Garten singen ___.",
+			"translation": "I heard her singing in the garden.",
+			"accepted": ["hören"],
+			"distractors": ["höre", "hörte", "zu hören"],
+			"reviewed": false
+		},
+		{
+			"id": "double-infinitive-kaufen",
+			"type": "typed",
+			"sentence": "Du hättest das Auto nicht ___. (kaufen, dürfen)",
+			"translation": "You should not have bought the car.",
+			"accepted": ["kaufen dürfen"],
+			"reviewed": false
 		}
 	]
 }
