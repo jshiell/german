@@ -139,6 +139,10 @@ export async function openProgressStore({ name }: { name: string }): Promise<Pro
 				track(tx.objectStore('reviewLog').add(validEntry));
 			});
 		},
+		async logReview(entry) {
+			const valid = ReviewLogEntrySchema.parse(entry);
+			await (await connect()).add('reviewLog', valid);
+		},
 		async listReviewLog() {
 			return validEntries(await (await connect()).getAll('reviewLog'));
 		},

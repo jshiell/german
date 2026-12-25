@@ -101,6 +101,45 @@ export function runProgressStoreContract(name: string, makeHandle: () => StoreHa
 			store.close();
 		});
 
+		it('logs a review with no record, kept after reopen', async () => {
+			const handle = makeHandle();
+			const entry = { key: 'gender:brot', at: 5000, grade: 'again' } as const;
+			const first = await handle.open();
+			await first.logReview(entry);
+			first.close();
+
+			const second = await handle.open();
+
+			expect(await second.listReviewLog()).toEqual([entry]);
+			expect(await second.listRecords()).toEqual([]);
+			second.close();
+		});
+
+		it('rejects a bad entry logged on its own', async () => {
+			const store = await makeHandle().open();
+
+			await expect(
+				store.logReview({ key: 'gender:brot', at: 5000, grade: 'perfect' as never })
+			).rejects.toThrow();
+
+			expect(await store.listReviewLog()).toEqual([]);
+			store.close();
+		});
+
+		it('guard: imports an export holding an entry with no record', async () => {
+			const entry = { key: 'gender:brot', at: 5000, grade: 'good' } as const;
+			const source = await makeHandle().open();
+			await source.logReview(entry);
+			const data = await source.exportData('2026-01-01T00:00:00.000Z');
+			source.close();
+
+			const target = await makeHandle().open();
+			await target.replaceAll(data);
+
+			expect(await target.listReviewLog()).toEqual([entry]);
+			target.close();
+		});
+
 		it('keeps the chosen level and rejects an unknown one', async () => {
 			const handle = makeHandle();
 			const first = await handle.open();

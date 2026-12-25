@@ -10,6 +10,8 @@ export interface ProgressStore {
 	/** How many stored records fail the record schema and are left out of reads. */
 	countSkippedRecords(): Promise<number>;
 	saveReview(review: { record: ProgressRecord; entry: ReviewLogEntry }): Promise<void>;
+	/** Appends one log entry that belongs to no record. */
+	logReview(entry: ReviewLogEntry): Promise<void>;
 	listReviewLog(): Promise<ReviewLogEntry[]>;
 	exportData(exportedAt: string): Promise<ProgressExport>;
 	replaceAll(data: ProgressExport): Promise<void>;
