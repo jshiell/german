@@ -14,12 +14,36 @@ export interface Matches<T> {
 }
 
 export interface SearchResults {
+	/** Too little has been typed to search. */
+	short: boolean;
 	words: Matches<WordHit>;
 	points: Matches<GrammarPoint>;
 }
 
-function matches<T>(items: T[]): Matches<T> {
-	return { items, total: items.length };
+const MIN_LENGTH = 2;
+const MAX_WORDS = 20;
+const MAX_POINTS = 10;
+
+function matches<T>(items: T[], max: number): Matches<T> {
+	return { items: items.slice(0, max), total: items.length };
+}
+
+/** What the page says about the results, read out as they change. */
+export function statusText({ short, words, points }: SearchResults): string {
+	if (short) return '';
+	const counts = [
+		{ ...words, noun: 'word' },
+		{ ...points, noun: 'grammar point' }
+	].filter((count) => count.total > 0);
+	if (counts.length === 0) return 'No matches';
+	const capped = (count: (typeof counts)[number]) => count.total > count.items.length;
+	const anyCapped = counts.some(capped);
+	const sentences = counts.map((count) => {
+		const named = `${count.total} ${count.noun}${count.total === 1 ? '' : 's'}`;
+		if (capped(count)) return `Showing ${count.items.length} of ${named}. Type more to narrow.`;
+		return anyCapped ? `${named}.` : named;
+	});
+	return sentences.join(anyCapped ? ' ' : ', ');
 }
 
 const lower = (text: string) => text.normalize('NFC').toLowerCase();
@@ -119,7 +143,11 @@ export function createSearch(content: Content): (query: string) => SearchResults
 	}));
 
 	return (query) => {
-		const wanted = text(bareQuery(query));
+		const bare = bareQuery(query);
+		if (bare.length < MIN_LENGTH) {
+			return { short: true, words: matches([], 0), points: matches([], 0) };
+		}
+		const wanted = text(bare);
 		const found = words
 			.map(({ hit, terms }) => ({
 				hit,
@@ -136,6 +164,10 @@ export function createSearch(content: Content): (query: string) => SearchResults
 			.filter((match) => match.score < Infinity)
 			.sort((a, b) => a.score - b.score || byLevel(a.point, b.point))
 			.map((match) => match.point);
-		return { words: matches(found), points: matches(foundPoints) };
+		return {
+			short: false,
+			words: matches(found, MAX_WORDS),
+			points: matches(foundPoints, MAX_POINTS)
+		};
 	};
 }

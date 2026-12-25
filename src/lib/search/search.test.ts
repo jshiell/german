@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { Content, Deck, GrammarPoint, Word } from '#lib/content/schema.ts';
-import { createSearch } from '#lib/search/search.ts';
+import { createSearch, statusText } from '#lib/search/search.ts';
 
 const word = (lemma: string, overrides: Partial<Word> = {}): Word => ({
 	id: lemma,
@@ -199,5 +199,54 @@ describe('grammar points', () => {
 			'Reordering',
 			'Cases'
 		]);
+	});
+});
+
+describe('how much is shown', () => {
+	const many = (count: number, lemma: string) =>
+		Array.from({ length: count }, (_, i) => word(`${lemma} ${i}`));
+	const points = (count: number): GrammarPoint[] =>
+		Array.from({ length: count }, (_, i) => ({
+			id: `p${i}`,
+			level: 'A1',
+			title: `Haus ${i}`,
+			explanation: 'x',
+			reviewed: true,
+			items: []
+		}));
+	const run = (query: string, words: number, grammar: number) =>
+		createSearch(content({ decks: [deck(many(words, 'Haus'))], grammar: points(grammar) }))(query);
+
+	it('finds nothing for one character', () => {
+		const results = run(' h ', 3, 3);
+
+		expect(results.words.total).toBe(0);
+		expect(results.points.total).toBe(0);
+		expect(statusText(results)).toBe('');
+	});
+
+	it('caps words at 20 and points at 10, keeping the full totals', () => {
+		const results = run('haus', 25, 12);
+
+		expect([results.words.items.length, results.words.total]).toEqual([20, 25]);
+		expect([results.points.items.length, results.points.total]).toEqual([10, 12]);
+	});
+
+	it.each([
+		[0, 0, 'No matches'],
+		[1, 0, '1 word'],
+		[2, 0, '2 words'],
+		[0, 1, '1 grammar point'],
+		[3, 2, '3 words, 2 grammar points'],
+		[25, 0, 'Showing 20 of 25 words. Type more to narrow.'],
+		[0, 12, 'Showing 10 of 12 grammar points. Type more to narrow.'],
+		[25, 1, 'Showing 20 of 25 words. Type more to narrow. 1 grammar point.'],
+		[
+			25,
+			12,
+			'Showing 20 of 25 words. Type more to narrow. Showing 10 of 12 grammar points. Type more to narrow.'
+		]
+	])('says what %i words and %i points come to', (words, grammar, expected) => {
+		expect(statusText(run('haus', words, grammar))).toBe(expected);
 	});
 });
