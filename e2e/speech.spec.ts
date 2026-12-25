@@ -276,6 +276,38 @@ test.describe('listen mode', () => {
 		await expect(page.getByRole('button', { name: 'Reveal' })).toBeVisible();
 	});
 
+	test('can be worked from the keyboard', async ({ page }) => {
+		const box = page.getByRole('checkbox', listen);
+		const answer = page.getByLabel('Answer');
+		const hear = page.getByRole('button', hearWord);
+		await box.focus();
+		await expect(box).toBeFocused();
+		await page.keyboard.press('Space');
+		await expect(answer).toBeFocused();
+
+		await page.keyboard.press('Shift+Tab');
+		await expect(hear).toBeFocused();
+		await page.keyboard.press('Enter');
+		expect(await spoken(page)).toHaveLength(1);
+		await expect(hear).toBeFocused();
+
+		await page.keyboard.press('Tab');
+		await expect(answer).toBeFocused();
+		await page.keyboard.type('das Brot');
+		await page.keyboard.press('Enter');
+		await expect(page.getByRole('button', { name: 'Next' })).toBeFocused();
+	});
+
+	test('a press with the mouse leaves the focus in the answer box', async ({ page }) => {
+		await page.getByRole('checkbox', listen).check();
+		await expect(page.getByLabel('Answer')).toBeFocused();
+
+		await page.getByRole('button', hearWord).click();
+
+		expect(await spoken(page)).toHaveLength(1);
+		await expect(page.getByLabel('Answer')).toBeFocused();
+	});
+
 	test('the box and the answer field go when the voice does', async ({ page }) => {
 		await page.getByRole('checkbox', listen).check();
 		await expect(page.getByLabel('Answer')).toBeVisible();

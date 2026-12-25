@@ -5,5 +5,12 @@
 </script>
 
 {#if speech.available}
-	<button type="button" class="secondary" onclick={() => speech.speak(text)}>{label}</button>
+	<button
+		type="button"
+		class="secondary"
+		onmousedown={(event) => event.preventDefault()}
+		onclick={() => speech.speak(text)}
+	>
+		{label}
+	</button>
 {/if}
