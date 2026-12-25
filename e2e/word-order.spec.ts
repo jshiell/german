@@ -63,3 +63,20 @@ test('a wrong order shows the sentence built', async ({ page }) => {
 		'Wrong. You built Heute ich lese ein Buch. Expected Heute lese ich ein Buch.'
 	);
 });
+
+test('a wrong order is not saved until moved on from, and can count as right', async ({ page }) => {
+	await page.goto('/grammar/e2e-order/practice');
+	await expect(page.getByTestId('order-prompt')).toBeVisible();
+	await build(page, 'heute', 'ich', 'lese', 'ein Buch');
+	await check(page).click();
+	await expect(page.getByTestId('feedback')).toContainText('Wrong');
+	expect(await reviewLogCount(page)).toBe(0);
+
+	await page.getByRole('button', { name: 'I was right' }).click();
+	await expect(words(page).getByRole('button')).toHaveCount(5);
+	await build(page, 'ich', 'lese', 'und', 'ich', 'schlafe');
+	await check(page).click();
+	await page.getByRole('button', { name: 'Next' }).click();
+
+	await expect(page.getByTestId('grade-counts')).toContainText('Again 0, Hard 0, Good 2, Easy 0');
+});

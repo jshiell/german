@@ -31,7 +31,7 @@
 	} = $props();
 
 	let typedAnswer = $state('');
-	/** A wrong typed answer stays unsaved until it is moved on from, so it can still be overridden. */
+	/** A wrong typed or built answer stays unsaved until it is moved on from, so it can still be overridden. */
 	let feedback = $state<{
 		result: MarkResult;
 		answer: string;
@@ -45,7 +45,7 @@
 		const { key } = entry;
 		const answered = item;
 		const result = markGap(answered, given);
-		if (answered.type === 'typed' && result.outcome === 'wrong') {
+		if (answered.type !== 'choice' && result.outcome === 'wrong') {
 			feedback = { result, answer: given, item: answered, saved: false };
 			return;
 		}
