@@ -82,8 +82,8 @@ const pointRecord = (id: string, overrides: Partial<ProgressRecord> = {}): Progr
 describe('levelProgress', () => {
 	it('counts nothing started, out of two cards a word and every point of the level', () => {
 		expect(levelProgress({ content, level: 'A1', records: [] })).toEqual({
-			cards: { started: 0, total: 6 },
-			points: { started: 0, total: 2 }
+			cards: { started: 0, total: 6, learned: 0 },
+			points: { started: 0, total: 2, learned: 0 }
 		});
 	});
 
@@ -91,8 +91,8 @@ describe('levelProgress', () => {
 		const records = [cardRecord('brot', 'de-en'), pointRecord('sein')];
 
 		expect(levelProgress({ content, level: 'A1', records })).toEqual({
-			cards: { started: 1, total: 6 },
-			points: { started: 1, total: 2 }
+			cards: { started: 1, total: 6, learned: 0 },
+			points: { started: 1, total: 2, learned: 0 }
 		});
 	});
 
@@ -119,12 +119,38 @@ describe('levelProgress', () => {
 		expect(levelProgress({ content, level: 'A1', records }).cards.started).toBe(1);
 	});
 
+	it.each([
+		[21, 1],
+		[20, 0]
+	])('counts an interval of %i days as %i learned', (scheduledDays, learned) => {
+		const schedule = { ...stored(2), scheduledDays };
+		const records = [cardRecord('brot', 'de-en', { schedule }), pointRecord('sein', { schedule })];
+
+		const { cards, points } = levelProgress({ content, level: 'A1', records });
+
+		expect([cards.learned, points.learned]).toEqual([learned, learned]);
+	});
+
+	it('still counts a suspended card that was learned', () => {
+		const schedule = { ...stored(2), scheduledDays: 21 };
+		const records = [cardRecord('brot', 'de-en', { schedule, suspended: true })];
+
+		expect(levelProgress({ content, level: 'A1', records }).cards.learned).toBe(1);
+	});
+
+	it('does not count an unreadable schedule as learned', () => {
+		const schedule = { scheduledDays: 30 };
+		const records = [cardRecord('brot', 'de-en', { schedule })];
+
+		expect(levelProgress({ content, level: 'A1', records }).cards.learned).toBe(0);
+	});
+
 	it('ignores items of other levels', () => {
 		const records = [cardRecord('zug', 'de-en'), pointRecord('perfekt')];
 
 		expect(levelProgress({ content, level: 'A1', records })).toEqual({
-			cards: { started: 0, total: 6 },
-			points: { started: 0, total: 2 }
+			cards: { started: 0, total: 6, learned: 0 },
+			points: { started: 0, total: 2, learned: 0 }
 		});
 	});
 
@@ -138,8 +164,8 @@ describe('levelProgress', () => {
 
 	it('reports zero totals for a level with no content', () => {
 		expect(levelProgress({ content, level: 'B2', records: [] })).toEqual({
-			cards: { started: 0, total: 0 },
-			points: { started: 0, total: 0 }
+			cards: { started: 0, total: 0, learned: 0 },
+			points: { started: 0, total: 0, learned: 0 }
 		});
 	});
 });
