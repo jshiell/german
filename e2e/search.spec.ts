@@ -65,3 +65,14 @@ test('a verb opens to its forms', async ({ page }) => {
 
 	await expect(gehen.getByTestId('forms')).toHaveText('geht · ging · ist gegangen');
 });
+
+test('a grammar result leads to its point', async ({ page }) => {
+	await page.goto('/search');
+	await expect(box(page)).toBeFocused();
+	await box(page).fill('word order');
+
+	await page.getByRole('link', { name: 'word order' }).click();
+
+	await expect(page).toHaveURL(/\/grammar\/e2e-order$/);
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('word order');
+});

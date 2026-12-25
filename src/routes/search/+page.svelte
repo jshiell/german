@@ -68,9 +68,9 @@
 {/if}
 {#if results.points.total > 0}
 	<h2>Grammar points</h2>
-	<ul role="list">
+	<ul class="tiles" role="list">
 		{#each results.points.items as point (point.id)}
-			<li>{point.title}</li>
+			<li><a href={resolve('/grammar/[point]', { point: point.id })}>{point.title}</a></li>
 		{/each}
 	</ul>
 {/if}
