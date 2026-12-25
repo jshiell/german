@@ -8,6 +8,18 @@ import { queueWithin } from '#lib/scheduling/queue.ts';
 export type ReviewItem =
 	{ key: string; kind: 'card'; card: FlashCard } | ({ kind: 'point' } & PointEntry);
 
+/** Every card and point of every level, cards first, each in content order. */
+export function reviewItems(content: Content): ReviewItem[] {
+	const cards = content.decks
+		.flatMap(cardsForDeck)
+		.map((card): ReviewItem => ({ key: card.key, kind: 'card', card }));
+	const points = content.grammar.map((point): ReviewItem => ({
+		kind: 'point',
+		...pointEntry(point)
+	}));
+	return [...cards, ...points];
+}
+
 /** Every due card and point of every level, earliest first. Nothing new. */
 export function buildReviewQueue({
 	content,
@@ -18,12 +30,5 @@ export function buildReviewQueue({
 	records: ProgressRecord[];
 	now: number;
 }): ReviewItem[] {
-	const cards = content.decks
-		.flatMap(cardsForDeck)
-		.map((card): ReviewItem => ({ key: card.key, kind: 'card', card }));
-	const points = content.grammar.map((point): ReviewItem => ({
-		kind: 'point',
-		...pointEntry(point)
-	}));
-	return queueWithin({ entries: [...cards, ...points], records, now, allowance: 0 });
+	return queueWithin({ entries: reviewItems(content), records, now, allowance: 0 });
 }
