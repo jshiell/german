@@ -8,7 +8,13 @@
 			"pos": "verb",
 			"gloss": "to please (I like it)",
 			"example": { "de": "Das Hotel hat mir gut gefallen.", "en": "I liked the hotel a lot." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["gefällt"],
+				"past": ["gefiel"],
+				"perfect": ["hat gefallen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "gehoeren",
@@ -51,7 +57,13 @@
 			"pos": "verb",
 			"gloss": "to hurt (be painful)",
 			"example": { "de": "Mir tut der Kopf weh.", "en": "My head hurts." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["tut weh"],
+				"past": ["tat weh"],
+				"perfect": ["hat wehgetan"],
+				"reviewed": false
+			}
 		}
 	]
 }

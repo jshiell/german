@@ -62,7 +62,13 @@
 			"pos": "verb",
 			"gloss": "to swim",
 			"example": { "de": "Ich schwimme jeden Tag.", "en": "I swim every day." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["schwimmt"],
+				"past": ["schwamm"],
+				"perfect": ["ist geschwommen", "hat geschwommen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "trainieren",

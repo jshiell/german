@@ -12,7 +12,13 @@
 				"de": "Der Film fängt um acht Uhr an.",
 				"en": "The film begins at eight o'clock."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["fängt an"],
+				"past": ["fing an"],
+				"perfect": ["hat angefangen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "aufhoeren",
@@ -53,7 +59,13 @@
 				"de": "Sie ist in den falschen Zug eingestiegen.",
 				"en": "She got on the wrong train."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["steigt ein"],
+				"past": ["stieg ein"],
+				"perfect": ["ist eingestiegen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "aussteigen",
@@ -64,7 +76,13 @@
 				"de": "Ich muss am nächsten Halt aussteigen.",
 				"en": "I have to get off at the next stop."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["steigt aus"],
+				"past": ["stieg aus"],
+				"perfect": ["ist ausgestiegen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "umziehen",
@@ -75,7 +93,13 @@
 				"de": "Er ist letztes Jahr nach Hamburg umgezogen.",
 				"en": "He moved to Hamburg last year."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["zieht um"],
+				"past": ["zog um"],
+				"perfect": ["ist umgezogen"],
+				"reviewed": false
+			}
 		}
 	]
 }

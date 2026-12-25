@@ -54,7 +54,13 @@
 			"pos": "verb",
 			"gloss": "to call (summon)",
 			"example": { "de": "Er ruft den Arzt.", "en": "He calls the doctor." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["ruft"],
+				"past": ["rief"],
+				"perfect": ["hat gerufen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "bitten",
@@ -62,7 +68,13 @@
 			"pos": "verb",
 			"gloss": "to ask (for something, um + acc.)",
 			"example": { "de": "Ich bitte sie um Hilfe.", "en": "I ask her for help." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["bittet"],
+				"past": ["bat"],
+				"perfect": ["hat gebeten"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "einladen",
@@ -70,7 +82,13 @@
 			"pos": "verb",
 			"gloss": "to invite",
 			"example": { "de": "Ich lade dich zum Essen ein.", "en": "I invite you to dinner." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["lädt ein"],
+				"past": ["lud ein"],
+				"perfect": ["hat eingeladen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "vorschlagen",
@@ -78,7 +96,13 @@
 			"pos": "verb",
 			"gloss": "to suggest",
 			"example": { "de": "Er schlägt einen Film vor.", "en": "He suggests a film." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["schlägt vor"],
+				"past": ["schlug vor"],
+				"perfect": ["hat vorgeschlagen"],
+				"reviewed": false
+			}
 		}
 	]
 }

@@ -39,7 +39,13 @@
 			"pos": "verb",
 			"gloss": "to turn (off)",
 			"example": { "de": "Am Park biegen Sie links ab.", "en": "Turn left at the park." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["biegt ab"],
+				"past": ["bog ab"],
+				"perfect": ["ist abgebogen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "norden",

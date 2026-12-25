@@ -85,7 +85,13 @@
 			"pos": "verb",
 			"gloss": "to withdraw (money)",
 			"example": { "de": "Ich hebe hundert Euro ab.", "en": "I withdraw a hundred euros." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["hebt ab"],
+				"past": ["hob ab"],
+				"perfect": ["hat abgehoben"],
+				"reviewed": false
+			}
 		}
 	]
 }

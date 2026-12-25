@@ -11,7 +11,13 @@
 				"de": "Das Auto steht vor dem Haus.",
 				"en": "The car is standing in front of the house."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["steht"],
+				"past": ["stand"],
+				"perfect": ["hat gestanden", "ist gestanden"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "liegen",
@@ -19,7 +25,13 @@
 			"pos": "verb",
 			"gloss": "to lie (be lying)",
 			"example": { "de": "Mein Handy liegt auf dem Bett.", "en": "My phone is lying on the bed." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["liegt"],
+				"past": ["lag"],
+				"perfect": ["hat gelegen", "ist gelegen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "sitzen",
@@ -30,7 +42,13 @@
 				"de": "Sie sitzt im Garten und liest.",
 				"en": "She is sitting in the garden reading."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["sitzt"],
+				"past": ["saß"],
+				"perfect": ["hat gesessen", "ist gesessen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "haengen",
@@ -41,7 +59,13 @@
 				"de": "Die Jacke hängt im Schrank.",
 				"en": "The jacket is hanging in the wardrobe."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["hängt"],
+				"past": ["hing"],
+				"perfect": ["hat gehangen", "ist gehangen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "stellen",

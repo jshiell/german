@@ -19,7 +19,13 @@
 			"pos": "verb",
 			"gloss": "to wash (oneself)",
 			"example": { "de": "Er wäscht sich.", "en": "He washes (himself)." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["wäscht sich"],
+				"past": ["wusch sich"],
+				"perfect": ["hat sich gewaschen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "sich-setzen",
@@ -59,7 +65,13 @@
 			"pos": "verb",
 			"gloss": "to get dressed",
 			"example": { "de": "Er hat sich schnell angezogen.", "en": "He got dressed quickly." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["zieht sich an"],
+				"past": ["zog sich an"],
+				"perfect": ["hat sich angezogen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "sich-beeilen",

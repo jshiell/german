@@ -8,7 +8,13 @@
 			"pos": "verb",
 			"gloss": "to bring",
 			"example": { "de": "Ich habe dir Brot gebracht.", "en": "I brought you bread." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["bringt"],
+				"past": ["brachte"],
+				"perfect": ["hat gebracht"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "denken",
@@ -16,7 +22,13 @@
 			"pos": "verb",
 			"gloss": "to think",
 			"example": { "de": "Er hat an dich gedacht.", "en": "He thought of you." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["denkt"],
+				"past": ["dachte"],
+				"perfect": ["hat gedacht"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "geben",
@@ -27,7 +39,13 @@
 				"de": "Er gibt mir oft Tipps. Gestern hat er mir einen guten Tipp gegeben.",
 				"en": "He often gives me tips. Yesterday he gave me a good tip."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["gibt"],
+				"past": ["gab"],
+				"perfect": ["hat gegeben"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "finden",
@@ -35,7 +53,13 @@
 			"pos": "verb",
 			"gloss": "to find",
 			"example": { "de": "Ich habe den Schlüssel gefunden.", "en": "I found the key." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["findet"],
+				"past": ["fand"],
+				"perfect": ["hat gefunden"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "bleiben",
@@ -43,7 +67,13 @@
 			"pos": "verb",
 			"gloss": "to stay",
 			"example": { "de": "Er ist zu Hause geblieben.", "en": "He stayed at home." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["bleibt"],
+				"past": ["blieb"],
+				"perfect": ["ist geblieben"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "kennen",
@@ -51,7 +81,13 @@
 			"pos": "verb",
 			"gloss": "to know (a person or place)",
 			"example": { "de": "Ich habe ihn gut gekannt.", "en": "I knew him well." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["kennt"],
+				"past": ["kannte"],
+				"perfect": ["hat gekannt"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "helfen",
@@ -62,7 +98,13 @@
 				"de": "Er hilft mir oft. Gestern hat er mir auch geholfen.",
 				"en": "He often helps me. Yesterday he helped me too."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["hilft"],
+				"past": ["half"],
+				"perfect": ["hat geholfen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "treffen",
@@ -73,7 +115,13 @@
 				"de": "Er trifft sie oft. Gestern hat er sie auch getroffen.",
 				"en": "He often meets her. Yesterday he met her too."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["trifft"],
+				"past": ["traf"],
+				"perfect": ["hat getroffen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "tragen",
@@ -84,7 +132,13 @@
 				"de": "Sie trägt oft eine rote Jacke. Gestern hat sie eine blaue getragen.",
 				"en": "She often wears a red jacket. Yesterday she wore a blue one."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["trägt"],
+				"past": ["trug"],
+				"perfect": ["hat getragen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "lassen",
@@ -95,7 +149,13 @@
 				"de": "Er lässt sein Handy oft zu Hause. Gestern hat er es auch dort gelassen.",
 				"en": "He often leaves his phone at home. Yesterday he left it there too."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["lässt"],
+				"past": ["ließ"],
+				"perfect": ["hat gelassen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "gewinnen",
@@ -103,7 +163,13 @@
 			"pos": "verb",
 			"gloss": "to win",
 			"example": { "de": "Du hast das Spiel gewonnen.", "en": "You won the game." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["gewinnt"],
+				"past": ["gewann"],
+				"perfect": ["hat gewonnen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "bekommen",
@@ -111,7 +177,13 @@
 			"pos": "verb",
 			"gloss": "to get / to receive",
 			"example": { "de": "Ich habe einen Brief bekommen.", "en": "I received a letter." },
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["bekommt"],
+				"past": ["bekam"],
+				"perfect": ["hat bekommen"],
+				"reviewed": false
+			}
 		}
 	]
 }

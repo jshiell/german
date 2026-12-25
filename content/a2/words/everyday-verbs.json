@@ -11,7 +11,13 @@
 				"de": "Du darfst den Termin nicht vergessen.",
 				"en": "You must not forget the appointment."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["vergisst"],
+				"past": ["vergaß"],
+				"perfect": ["hat vergessen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "verlieren",
@@ -22,7 +28,13 @@
 				"de": "Unsere Mannschaft hat das Spiel verloren.",
 				"en": "Our team lost the game."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["verliert"],
+				"past": ["verlor"],
+				"perfect": ["hat verloren"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "suchen",
@@ -170,7 +182,13 @@
 				"de": "Der Unterricht begann um acht Uhr.",
 				"en": "The lesson began at eight o'clock."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["beginnt"],
+				"past": ["begann"],
+				"perfect": ["hat begonnen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "schliessen",
@@ -182,7 +200,13 @@
 				"de": "Das Geschäft schloss um sechs Uhr.",
 				"en": "The shop closed at six o'clock."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["schließt"],
+				"past": ["schloss"],
+				"perfect": ["hat geschlossen"],
+				"reviewed": false
+			}
 		}
 	]
 }

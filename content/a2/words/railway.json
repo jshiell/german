@@ -107,7 +107,13 @@
 				"de": "Du musst in Köln umsteigen.",
 				"en": "You have to change trains in Cologne."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["steigt um"],
+				"past": ["stieg um"],
+				"perfect": ["ist umgestiegen"],
+				"reviewed": false
+			}
 		}
 	]
 }
