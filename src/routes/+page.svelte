@@ -31,11 +31,12 @@
 	onMount(async () => {
 		try {
 			const store = await getProgressStore();
-			const [level, records, log, allowance, skipped] = await Promise.all([
+			const [level, records, log, allowance, limits, skipped] = await Promise.all([
 				store.getLevel(),
 				store.listRecords(),
 				store.listReviewLog(),
 				store.getAllowance(),
+				store.getLimits(),
 				store.countSkippedRecords()
 			]);
 			unreadable = skipped + unreadableScheduleCount(records);
@@ -52,6 +53,7 @@
 						records,
 						log,
 						now,
+						limits,
 						extra: extraToday(allowance, now)
 					})
 				};

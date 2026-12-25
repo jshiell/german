@@ -1,5 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
-import { gradeCards, makeCardsDue, SEED_TIME, useUpAllowance } from './seed.ts';
+import { gradeCards, importLimits, makeCardsDue, SEED_TIME, useUpAllowance } from './seed.ts';
 
 test('home page links to the settings page', async ({ page }) => {
 	await page.goto('/');
@@ -106,6 +106,20 @@ test.describe('progress and what to study', () => {
 			'Grammar: 1 of 2 points started, 1 to study'
 		);
 		await expect(page.getByRole('link', { name: 'Practise 1 point' })).toBeVisible();
+	});
+
+	test('counts no new items when both daily limits are 0', async ({ page }) => {
+		await importLimits(page, { cards: 0, points: 0 });
+		await page.goto('/');
+
+		await expect(page.getByTestId('flashcards-progress')).toHaveText(
+			'Flashcards: 0 of 6 cards started, 0 to study'
+		);
+		await expect(page.getByTestId('grammar-progress')).toHaveText(
+			'Grammar: 0 of 2 points started, 0 to study'
+		);
+		await expect(page.getByText('Nothing to study')).toBeVisible();
+		await expect(page.getByText('Nothing to practise')).toBeVisible();
 	});
 });
 
