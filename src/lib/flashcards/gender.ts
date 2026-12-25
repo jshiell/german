@@ -1,6 +1,7 @@
 import type { Article } from '#lib/articles.ts';
 import type { Deck } from '#lib/content/schema.ts';
 import { markChoice, type ChoiceResult } from '#lib/marking/mark.ts';
+import { KEY_PREFIX, type ReviewLogEntry } from '#lib/progress/schema.ts';
 
 export interface GenderPrompt {
 	wordId: string;
@@ -19,4 +20,22 @@ export function genderPrompts(deck: Deck): GenderPrompt[] {
 
 export function checkGender(prompt: GenderPrompt, chosen: string): ChoiceResult {
 	return markChoice(chosen, [prompt.article]);
+}
+
+export function genderKey(wordId: string): string {
+	return `${KEY_PREFIX.gender}${wordId}`;
+}
+
+/**
+ * The nouns whose latest drill answer was wrong, then the rest, each in the order given. Of two
+ * answers at the same time, the later one in the log counts.
+ */
+export function missedFirst(prompts: GenderPrompt[], log: ReviewLogEntry[]): GenderPrompt[] {
+	const latest = new Map<string, ReviewLogEntry>();
+	for (const entry of log) {
+		const seen = latest.get(entry.key);
+		if (!seen || entry.at >= seen.at) latest.set(entry.key, entry);
+	}
+	const missed = (prompt: GenderPrompt) => latest.get(genderKey(prompt.wordId))?.grade === 'again';
+	return [...prompts.filter(missed), ...prompts.filter((prompt) => !missed(prompt))];
 }

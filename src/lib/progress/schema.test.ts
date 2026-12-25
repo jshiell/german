@@ -29,7 +29,7 @@ describe('ProgressRecordSchema', () => {
 
 describe('KEY_PREFIX', () => {
 	it('is the literal prefix of each kind of key', () => {
-		expect(KEY_PREFIX).toEqual({ card: 'card:', point: 'point:' });
+		expect(KEY_PREFIX).toEqual({ card: 'card:', point: 'point:', gender: 'gender:' });
 	});
 
 	it('starts every key of its kind', () => {

@@ -6,8 +6,11 @@ const DirectionSchema = z.enum(['de-en', 'en-de', 'forms']);
 
 export type Direction = z.infer<typeof DirectionSchema>;
 
-/** The start of every record key and review-log key of each kind. */
-export const KEY_PREFIX = { card: 'card:', point: 'point:' } as const;
+/**
+ * The start of every record key and review-log key of each kind. A `gender:` key is a gender
+ * drill answer, which is logged but has no record.
+ */
+export const KEY_PREFIX = { card: 'card:', point: 'point:', gender: 'gender:' } as const;
 
 export function recordKey(parts: {
 	kind: 'card' | 'point';
