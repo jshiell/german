@@ -6,6 +6,7 @@ import { pointsForLevel } from '#lib/grammar/points.ts';
 import { buildPointQueue } from '#lib/grammar/queue.ts';
 import type { Level } from '#lib/levels.ts';
 import type { Extra } from '#lib/scheduling/allowance.ts';
+import type { Limits } from '#lib/scheduling/limits.ts';
 import { queueWithin } from '#lib/scheduling/queue.ts';
 import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
 import { runtimeTimeZone } from '#lib/time/day.ts';
@@ -27,6 +28,8 @@ export interface StudyCountsInput {
 	now: number;
 	/** Extra new cards and points the learner asked for today. */
 	extra?: Extra;
+	/** How many new items a day; the defaults when absent. */
+	limits?: Limits;
 	timeZone?: string;
 }
 
@@ -37,11 +40,19 @@ export function studyCounts({
 	log,
 	now,
 	extra,
+	limits,
 	timeZone = runtimeTimeZone()
 }: StudyCountsInput): StudyCounts {
 	const base = { records, log, now, timeZone };
 	const decks = decksForLevel(content, level);
-	const allowance = newCardAllowance({ records, log, now, extra: extra?.cards, timeZone });
+	const allowance = newCardAllowance({
+		records,
+		log,
+		now,
+		extra: extra?.cards,
+		newPerDay: limits?.cards,
+		timeZone
+	});
 	const queuedCards = (entries: FlashCard[]) =>
 		queueWithin({ entries, records, now, allowance }).length;
 
@@ -59,7 +70,8 @@ export function studyCounts({
 		points: buildPointQueue({
 			points: pointsForLevel(content, level),
 			...base,
-			extra: extra?.points
+			extra: extra?.points,
+			newPerDay: limits?.points
 		}).length,
 		firstDeck
 	};

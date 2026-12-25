@@ -95,6 +95,14 @@ describe('studyCounts', () => {
 		expect([counts.cards, counts.points]).toEqual([10, 5]);
 	});
 
+	it('counts within the limits it is given', () => {
+		const content = contentOf([deck('food', 8)], [point('p0')]);
+
+		const counts = studyCounts({ ...input(content), limits: { cards: 0, points: 0 } });
+
+		expect(counts).toEqual({ cards: 0, points: 0, firstDeck: undefined });
+	});
+
 	it('adds the extra allowance to the counts once the day’s limit is used', () => {
 		const content = contentOf(
 			[deck('food', 8)],
