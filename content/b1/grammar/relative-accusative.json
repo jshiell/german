@@ -12,10 +12,7 @@
 			"translation": "The film that I saw yesterday was great.",
 			"accepted": ["den"],
 			"distractors": ["der", "dem", "das"],
-			"noun": {
-				"word": "Film",
-				"gender": "masculine"
-			},
+			"noun": { "word": "Film", "gender": "masculine" },
 			"reviewed": true
 		},
 		{
@@ -24,10 +21,7 @@
 			"sentence": "Der Mann, ___ ich gestern getroffen habe, ist Arzt. (relative pronoun)",
 			"translation": "The man whom I met yesterday is a doctor.",
 			"accepted": ["den"],
-			"noun": {
-				"word": "Mann",
-				"gender": "masculine"
-			},
+			"noun": { "word": "Mann", "gender": "masculine" },
 			"reviewed": true
 		},
 		{
@@ -37,10 +31,7 @@
 			"translation": "The jacket that I bought is warm.",
 			"accepted": ["die"],
 			"distractors": ["den", "der", "das"],
-			"noun": {
-				"word": "Jacke",
-				"gender": "feminine"
-			},
+			"noun": { "word": "Jacke", "gender": "feminine" },
 			"reviewed": true
 		},
 		{
@@ -50,10 +41,7 @@
 			"translation": "The book that you lent me is exciting.",
 			"accepted": ["das"],
 			"distractors": ["den", "die", "dem"],
-			"noun": {
-				"word": "Buch",
-				"gender": "neuter"
-			},
+			"noun": { "word": "Buch", "gender": "neuter" },
 			"reviewed": true
 		},
 		{
@@ -62,11 +50,37 @@
 			"sentence": "Die Freunde, ___ ich eingeladen habe, kommen später. (relative pronoun)",
 			"translation": "The friends whom I invited are coming later.",
 			"accepted": ["die"],
-			"noun": {
-				"word": "Freunde",
-				"gender": "plural"
-			},
+			"noun": { "word": "Freunde", "gender": "plural" },
 			"reviewed": true
+		},
+		{
+			"id": "relative-accusative-kuchen",
+			"type": "typed",
+			"sentence": "Der Kuchen, ___ du gebacken hast, schmeckt sehr gut. (a form of der, die or das)",
+			"translation": "The cake you baked tastes very good.",
+			"accepted": ["den"],
+			"noun": { "word": "Kuchen", "gender": "masculine" },
+			"reviewed": false
+		},
+		{
+			"id": "relative-accusative-stadt",
+			"type": "choice",
+			"sentence": "Die Stadt, ___ wir besucht haben, ist sehr alt.",
+			"translation": "The town we visited is very old.",
+			"accepted": ["die"],
+			"distractors": ["der", "den", "das"],
+			"noun": { "word": "Stadt", "gender": "feminine" },
+			"reviewed": false
+		},
+		{
+			"id": "relative-accusative-auto",
+			"type": "choice",
+			"sentence": "Das Auto, ___ er fährt, ist sehr teuer.",
+			"translation": "The car he drives is very expensive.",
+			"accepted": ["das"],
+			"distractors": ["den", "der", "dem"],
+			"noun": { "word": "Auto", "gender": "neuter" },
+			"reviewed": false
 		}
 	]
 }

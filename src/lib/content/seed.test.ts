@@ -61,7 +61,7 @@ describe('seed content', () => {
 	const DETERMINER_ITEMS: [string, number][] = [
 		['A1', 39],
 		['A2', 23],
-		['B1', 20],
+		['B1', 26],
 		['B2', 3]
 	];
 
@@ -122,7 +122,13 @@ describe('seed content', () => {
 		'obwohl-clauses',
 		'damit-um-zu',
 		'als-wenn',
-		'relative-nominative'
+		'relative-nominative',
+		'relative-accusative',
+		'relative-dative',
+		'praeteritum-verbs',
+		'futur-i',
+		'genitive-articles',
+		'genitive-prepositions'
 	];
 
 	it.each(FILLED_POINTS)('has at least 8 items in %s', (id) => {

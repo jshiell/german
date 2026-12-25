@@ -12,10 +12,7 @@
 			"translation": "That is the teacher's car.",
 			"accepted": ["der"],
 			"distractors": ["die", "dem", "den"],
-			"noun": {
-				"word": "Lehrerin",
-				"gender": "feminine"
-			},
+			"noun": { "word": "Lehrerin", "gender": "feminine" },
 			"reviewed": true
 		},
 		{
@@ -24,10 +21,7 @@
 			"sentence": "Der Name ___ Stadt ist Bonn. (genitive article)",
 			"translation": "The name of the city is Bonn.",
 			"accepted": ["der"],
-			"noun": {
-				"word": "Stadt",
-				"gender": "feminine"
-			},
+			"noun": { "word": "Stadt", "gender": "feminine" },
 			"reviewed": true
 		},
 		{
@@ -36,10 +30,7 @@
 			"sentence": "Die Farbe ___ Autos gefällt mir. (genitive article)",
 			"translation": "I like the colour of the cars.",
 			"accepted": ["der"],
-			"noun": {
-				"word": "Autos",
-				"gender": "plural"
-			},
+			"noun": { "word": "Autos", "gender": "plural" },
 			"reviewed": true
 		},
 		{
@@ -67,6 +58,23 @@
 			"translation": "That is the new boss's office.",
 			"accepted": ["neuen"],
 			"reviewed": true
+		},
+		{
+			"id": "genitive-articles-schwester",
+			"type": "typed",
+			"sentence": "Die Wohnung ___ Schwester ist sehr klein. (mein)",
+			"translation": "My sister's flat is very small.",
+			"accepted": ["meiner"],
+			"noun": { "word": "Schwester", "gender": "feminine" },
+			"reviewed": false
+		},
+		{
+			"id": "genitive-articles-kind",
+			"type": "typed",
+			"sentence": "Das ist das Zimmer ___. (the child)",
+			"translation": "That is the child's room.",
+			"accepted": ["des Kindes"],
+			"reviewed": false
 		}
 	]
 }

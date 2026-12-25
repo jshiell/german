@@ -12,10 +12,7 @@
 			"translation": "The man to whom I gave the book is my neighbour.",
 			"accepted": ["dem"],
 			"distractors": ["den", "der", "denen"],
-			"noun": {
-				"word": "Mann",
-				"gender": "masculine"
-			},
+			"noun": { "word": "Mann", "gender": "masculine" },
 			"reviewed": true
 		},
 		{
@@ -24,10 +21,7 @@
 			"sentence": "Die Frau, ___ ich helfe, ist sehr nett. (relative pronoun)",
 			"translation": "The woman whom I am helping is very nice.",
 			"accepted": ["der"],
-			"noun": {
-				"word": "Frau",
-				"gender": "feminine"
-			},
+			"noun": { "word": "Frau", "gender": "feminine" },
 			"reviewed": true
 		},
 		{
@@ -37,10 +31,7 @@
 			"translation": "The child for whom I buy an ice cream is happy.",
 			"accepted": ["dem"],
 			"distractors": ["den", "der", "denen"],
-			"noun": {
-				"word": "Kind",
-				"gender": "neuter"
-			},
+			"noun": { "word": "Kind", "gender": "neuter" },
 			"reviewed": true
 		},
 		{
@@ -49,10 +40,7 @@
 			"sentence": "Die Freunde, mit ___ ich reise, kommen aus Spanien. (relative pronoun)",
 			"translation": "The friends with whom I travel come from Spain.",
 			"accepted": ["denen"],
-			"noun": {
-				"word": "Freunde",
-				"gender": "plural"
-			},
+			"noun": { "word": "Freunde", "gender": "plural" },
 			"reviewed": true
 		},
 		{
@@ -62,11 +50,37 @@
 			"translation": "The colleague with whom I work comes from Vienna.",
 			"accepted": ["der"],
 			"distractors": ["dem", "den", "die"],
-			"noun": {
-				"word": "Kollegin",
-				"gender": "feminine"
-			},
+			"noun": { "word": "Kollegin", "gender": "feminine" },
 			"reviewed": true
+		},
+		{
+			"id": "relative-dative-chef",
+			"type": "typed",
+			"sentence": "Der Chef, ___ ich die E-Mail geschickt habe, antwortet nicht. (a form of der, die or das)",
+			"translation": "The boss I sent the email to is not answering.",
+			"accepted": ["dem"],
+			"noun": { "word": "Chef", "gender": "masculine" },
+			"reviewed": false
+		},
+		{
+			"id": "relative-dative-nachbarin",
+			"type": "choice",
+			"sentence": "Die Nachbarin, ___ ich Blumen geschenkt habe, ist schon alt.",
+			"translation": "The neighbour I gave flowers to is already old.",
+			"accepted": ["der"],
+			"distractors": ["die", "den", "dem"],
+			"noun": { "word": "Nachbarin", "gender": "feminine" },
+			"reviewed": false
+		},
+		{
+			"id": "relative-dative-kinder",
+			"type": "choice",
+			"sentence": "Die Kinder, ___ das Spielzeug gehört, sind im Garten.",
+			"translation": "The children the toy belongs to are in the garden.",
+			"accepted": ["denen"],
+			"distractors": ["die", "den", "der"],
+			"noun": { "word": "Kinder", "gender": "plural" },
+			"reviewed": false
 		}
 	]
 }

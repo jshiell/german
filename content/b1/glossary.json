@@ -2682,6 +2682,36 @@
 			"base": "können, Konjunktiv II, ihr form",
 			"meaning": "could",
 			"reviewed": false
+		},
+		{
+			"form": "gebacken",
+			"base": "backen, past participle",
+			"meaning": "baked",
+			"reviewed": false
+		},
+		{
+			"form": "spielzeug",
+			"base": "Spielzeug",
+			"meaning": "toy",
+			"reviewed": false
+		},
+		{
+			"form": "lachten",
+			"base": "lachen, simple past",
+			"meaning": "laughed",
+			"reviewed": false
+		},
+		{
+			"form": "studieren",
+			"base": "studieren",
+			"meaning": "to study at university",
+			"reviewed": false
+		},
+		{
+			"form": "essens",
+			"base": "Essen, genitive",
+			"meaning": "of the meal",
+			"reviewed": false
 		}
 	]
 }

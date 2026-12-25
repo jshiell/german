@@ -47,6 +47,32 @@
 			"accepted": ["des Films"],
 			"distractors": ["dem Film", "den Film", "der Film"],
 			"reviewed": true
+		},
+		{
+			"id": "genitive-prepositions-sturm",
+			"type": "choice",
+			"sentence": "Wegen ___ ist der Flughafen geschlossen. (the storm)",
+			"translation": "The airport is closed because of the storm.",
+			"accepted": ["des Sturms"],
+			"distractors": ["des Sturm", "den Sturm", "der Sturm"],
+			"reviewed": false
+		},
+		{
+			"id": "genitive-prepositions-kaelte",
+			"type": "typed",
+			"sentence": "___ der Kälte schwimmt er im See. (despite)",
+			"translation": "Despite the cold he swims in the lake.",
+			"accepted": ["Trotz"],
+			"reviewed": false
+		},
+		{
+			"id": "genitive-prepositions-essen",
+			"type": "choice",
+			"sentence": "___ des Essens sprechen wir nicht über die Arbeit. (during)",
+			"translation": "We do not talk about work during the meal.",
+			"accepted": ["Während"],
+			"distractors": ["Wegen", "Trotz", "Seit"],
+			"reviewed": false
 		}
 	]
 }

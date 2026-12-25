@@ -47,6 +47,32 @@
 			"accepted": ["wirst"],
 			"distractors": ["wird", "werde", "werden"],
 			"reviewed": true
+		},
+		{
+			"id": "futur-i-wir",
+			"type": "choice",
+			"sentence": "Wir ___ dich im Krankenhaus besuchen.",
+			"translation": "We will visit you in hospital.",
+			"accepted": ["werden"],
+			"distractors": ["werdet", "wird", "wurden"],
+			"reviewed": false
+		},
+		{
+			"id": "futur-i-bruder",
+			"type": "typed",
+			"sentence": "Mein Bruder ___ im Herbst in Wien studieren. (werden)",
+			"translation": "My brother will study in Vienna in the autumn.",
+			"accepted": ["wird"],
+			"reviewed": false
+		},
+		{
+			"id": "futur-i-helfen",
+			"type": "choice",
+			"sentence": "Er wird uns beim Umzug ___.",
+			"translation": "He will help us with the move.",
+			"accepted": ["helfen"],
+			"distractors": ["hilft", "geholfen", "zu helfen"],
+			"reviewed": false
 		}
 	]
 }

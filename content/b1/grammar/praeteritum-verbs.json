@@ -46,6 +46,31 @@
 			"translation": "He came home very late yesterday.",
 			"accepted": ["kam"],
 			"reviewed": true
+		},
+		{
+			"id": "praeteritum-verbs-lachten",
+			"type": "typed",
+			"sentence": "Die Kinder ___ laut. (lachen, simple past)",
+			"translation": "The children laughed loudly.",
+			"accepted": ["lachten"],
+			"reviewed": false
+		},
+		{
+			"id": "praeteritum-verbs-blieb",
+			"type": "typed",
+			"sentence": "Anna ___ den ganzen Tag zu Hause. (bleiben, simple past)",
+			"translation": "Anna stayed at home all day.",
+			"accepted": ["blieb"],
+			"reviewed": false
+		},
+		{
+			"id": "praeteritum-verbs-brachte",
+			"type": "choice",
+			"sentence": "Der Kellner ___ uns die Rechnung.",
+			"translation": "The waiter brought us the bill.",
+			"accepted": ["brachte"],
+			"distractors": ["bringte", "brachten", "gebracht"],
+			"reviewed": false
 		}
 	]
 }
