@@ -1,6 +1,6 @@
 import { expect, test, type Locator, type Page } from '@playwright/test';
 import { pages } from './pages.ts';
-import { importMisses, useUpAllowance } from './seed.ts';
+import { importMisses, importRecords, scheduledBrot, SEED_TIME, useUpAllowance } from './seed.ts';
 import { stubSpeech } from './speech.ts';
 
 const WIDTHS = [375, 768, 1280];
@@ -435,6 +435,24 @@ test.describe('search results at 320px', () => {
 	});
 });
 
+test.describe('the forecast at 320px', () => {
+	test.use({ viewport: { width: 320, height: 800 }, timezoneId: 'UTC' });
+
+	test('the table fits', async ({ page }) => {
+		await page.clock.setFixedTime(new Date(SEED_TIME));
+		await importRecords(page, [scheduledBrot(1, '2026-06-01T18:00:00.000Z')]);
+		await page.goto('/');
+		const table = page.getByRole('table', { name: 'Coming up in the next 7 days' });
+		await expect(table).toBeVisible();
+
+		await expectInsideViewport(page, table.locator('th, td'));
+		const overflow = await page.evaluate(
+			() => document.documentElement.scrollWidth - document.documentElement.clientWidth
+		);
+		expect(overflow).toBeLessThanOrEqual(0);
+	});
+});
+
 async function expectInsideViewport(page: Page, targets: Locator) {
 	const width = await page.evaluate(() => document.documentElement.clientWidth);
 	const edges = await targets.evaluateAll((elements) =>
@@ -508,6 +526,15 @@ test.describe('secondary buttons, feedback and the session summary', () => {
 
 		expect(parseFloat(await styleOf(panel, 'border-top-width'))).toBeGreaterThanOrEqual(1);
 		await expect(panel.getByText('Choose a level to see your progress')).toHaveCount(0);
+	});
+
+	test('on the home page the forecast has a panel of its own', async ({ page }) => {
+		await page.goto('/');
+		const panel = page.getByText('Nothing more due in the next 7 days').locator('..');
+		await expect(panel).toBeVisible();
+
+		expect(parseFloat(await styleOf(panel, 'border-top-width'))).toBeGreaterThanOrEqual(1);
+		await expect(panel.getByRole('link')).toHaveCount(0);
 	});
 
 	test.describe('status messages', () => {

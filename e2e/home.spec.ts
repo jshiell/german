@@ -5,6 +5,7 @@ import {
 	importMisses,
 	importRecords,
 	makeCardsDue,
+	scheduledBrot,
 	SEED_TIME,
 	useUpAllowance,
 	reviewLogCount
@@ -139,31 +140,6 @@ test.describe('progress and what to study', () => {
 		await expect(page.getByText('Nothing to practise')).toBeVisible();
 	});
 });
-
-/** A reviewed `e2e-brot` card with this interval, next due at `dueAt`. */
-function scheduledBrot(scheduledDays: number, dueAt: string) {
-	return {
-		key: 'card:e2e-brot:de-en',
-		kind: 'card',
-		itemId: 'e2e-brot',
-		direction: 'de-en',
-		suspended: false,
-		schedule: {
-			cardId: 'e2e',
-			stability: 21,
-			difficulty: 5,
-			state: 2,
-			scheduleStatus: 'review',
-			dueAt,
-			lastReviewAt: SEED_TIME,
-			reps: 3,
-			lapses: 0,
-			scheduledDays,
-			learningStep: 0
-		},
-		updatedAt: 1
-	};
-}
 
 test('shows how many cards are learned', async ({ page }) => {
 	await page.clock.setFixedTime(new Date(SEED_TIME));

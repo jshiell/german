@@ -1,7 +1,14 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
 import { pages } from './pages.ts';
-import { makeCardsDue, useUpAllowance, importMisses } from './seed.ts';
+import {
+	makeCardsDue,
+	useUpAllowance,
+	importMisses,
+	importRecords,
+	scheduledBrot,
+	SEED_TIME
+} from './seed.ts';
 import { stubSpeech } from './speech.ts';
 
 for (const colorScheme of ['light', 'dark'] as const) {
@@ -251,6 +258,16 @@ for (const colorScheme of ['light', 'dark'] as const) {
 
 				await page.goto('/');
 				await expect(page.getByTestId('flashcards-progress')).toBeVisible();
+				await expectNoViolations(page);
+			});
+
+			test('home with the forecast table', async ({ page }) => {
+				await page.clock.setFixedTime(new Date(SEED_TIME));
+				await importRecords(page, [scheduledBrot(1, '2026-06-01T18:00:00.000Z')]);
+
+				await page.goto('/');
+
+				await expect(page.getByRole('table')).toBeVisible();
 				await expectNoViolations(page);
 			});
 

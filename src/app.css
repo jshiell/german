@@ -186,7 +186,8 @@ summary {
 }
 
 .summary,
-.progress {
+.progress,
+.forecast {
 	margin: 0 0 var(--space-3);
 	padding: var(--space-3);
 	border: 1px solid var(--border);
@@ -195,8 +196,27 @@ summary {
 }
 
 .summary p:last-child,
-.progress p:last-child {
+.progress p:last-child,
+.forecast p:last-child {
 	margin-bottom: 0;
+}
+
+.forecast table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+.forecast caption,
+.forecast th {
+	text-align: left;
+}
+
+.forecast th {
+	font-weight: normal;
+}
+
+.forecast td {
+	text-align: right;
 }
 
 .explanation {

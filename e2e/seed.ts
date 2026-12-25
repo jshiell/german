@@ -192,6 +192,31 @@ export async function importRecords(
 	});
 }
 
+/** A reviewed `e2e-brot` card with this interval, next due at `dueAt`. */
+export function scheduledBrot(scheduledDays: number, dueAt: string) {
+	return {
+		key: 'card:e2e-brot:de-en',
+		kind: 'card',
+		itemId: 'e2e-brot',
+		direction: 'de-en',
+		suspended: false,
+		schedule: {
+			cardId: 'e2e',
+			stability: 21,
+			difficulty: 5,
+			state: 2,
+			scheduleStatus: 'review',
+			dueAt,
+			lastReviewAt: SEED_TIME,
+			reps: 3,
+			lapses: 0,
+			scheduledDays,
+			learningStep: 0
+		},
+		updatedAt: 1
+	};
+}
+
 async function importExport(page: Page, data: object) {
 	await page.goto('/settings');
 	await page.getByLabel('Import progress').setInputFiles({
