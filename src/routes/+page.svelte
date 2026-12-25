@@ -159,6 +159,12 @@
 		<table>
 			<caption>Coming up in the next 7 days</caption>
 			<tbody>
+				{#if forecast.laterToday > 0}
+					<tr>
+						<th scope="row">Later today</th>
+						<td>{forecast.laterToday}</td>
+					</tr>
+				{/if}
 				{#each forecast.days as { day, count } (day)}
 					<tr>
 						<th scope="row">{dayLabel(day)}</th>

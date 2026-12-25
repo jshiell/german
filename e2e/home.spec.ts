@@ -399,4 +399,17 @@ test.describe('the forecast', () => {
 			page.getByRole('link', { name: 'Settings' }).locator('xpath=following::table')
 		).toHaveCount(1);
 	});
+
+	test('gives what falls due later today a row of its own', async ({ page }) => {
+		await page.clock.setFixedTime(new Date(SEED_TIME));
+		await importRecords(page, [scheduledBrot(1, '2026-06-01T18:00:00.000Z')]);
+
+		await page.goto('/');
+
+		await expect(
+			table(page)
+				.getByRole('row', { name: /Later today/ })
+				.getByRole('cell')
+		).toHaveText('1');
+	});
 });
