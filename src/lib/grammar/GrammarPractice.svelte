@@ -18,6 +18,7 @@
 			log: ReviewLogEntry[];
 			now: number;
 			extra: number;
+			newPerDay?: number;
 		}) => PointEntry[];
 		emptyText: string;
 		/** Points added per "more" request; leave out where asking for more makes no sense. */

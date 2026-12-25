@@ -114,6 +114,36 @@ describe('allowance', () => {
 	});
 });
 
+describe('daily limit', () => {
+	async function storeWithLimits() {
+		const store = await freshStore();
+		await store.setLimit('cards', 7);
+		await store.setLimit('points', 2);
+		return store;
+	}
+
+	it.each([
+		['cards', 7],
+		['points', 2]
+	] as const)('passes the stored %s limit to queueFor', async (kind, newPerDay) => {
+		const store = await storeWithLimits();
+		const { session, queueFor } = setup({ openStore: async () => store, kind });
+
+		await session.start();
+
+		expect(queueFor).toHaveBeenCalledWith(expect.objectContaining({ newPerDay }));
+	});
+
+	it('passes no limit to a session that has no kind', async () => {
+		const store = await storeWithLimits();
+		const { session, queueFor } = setup({ openStore: async () => store, kind: undefined });
+
+		await session.start();
+
+		expect(queueFor).toHaveBeenCalledWith(expect.objectContaining({ newPerDay: undefined }));
+	});
+});
+
 describe('more', () => {
 	it('stores a grant, reloads, and passes the larger extra to queueFor', async () => {
 		const store = await freshStore();
@@ -231,7 +261,13 @@ describe('start', () => {
 
 		expect(session.session?.queue).toEqual([{ key: 'a' }, { key: 'b' }]);
 		expect(session.records).toEqual([record]);
-		expect(queueFor).toHaveBeenCalledWith({ records: [record], log: [], now: NOW, extra: 0 });
+		expect(queueFor).toHaveBeenCalledWith({
+			records: [record],
+			log: [],
+			now: NOW,
+			extra: 0,
+			newPerDay: 10
+		});
 		expect(session.storeError).toBeNull();
 	});
 });

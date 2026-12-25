@@ -1,5 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
-import { clickTwice, reviewLogCount, useUpAllowance } from './seed.ts';
+import { clickTwice, reviewLogCount, useUpAllowance, importLimits } from './seed.ts';
 
 async function chooseLevel(page: Page, level: string) {
 	await page.goto('/settings');
@@ -628,4 +628,14 @@ test('a typed card does not offer “I know this”', async ({ page }) => {
 
 	await expect(page.getByTestId('feedback')).toBeVisible();
 	await expect(page.getByRole('button', { name: 'I know this' })).toHaveCount(0);
+});
+
+test('a card limit of 0 offers no new cards until more are asked for', async ({ page }) => {
+	await importLimits(page, { cards: 0, points: 0 });
+
+	await page.goto('/flashcards/a1-food/study');
+
+	await expect(page.getByText('Nothing to study')).toBeVisible();
+	await page.getByRole('button', { name: 'Study more (up to 10)' }).click();
+	await expect(page.getByTestId('front')).toBeVisible();
 });

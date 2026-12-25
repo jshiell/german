@@ -27,6 +27,8 @@ export interface StudySessionOptions<T extends { key: string }, R extends { dueA
 		log: ReviewLogEntry[];
 		now: number;
 		extra: number;
+		/** The daily limit for `kind`; absent with no kind. */
+		newPerDay?: number;
 	}) => T[];
 	/** Saves one graded item and returns when it is next due. */
 	review?: (input: {
@@ -83,13 +85,16 @@ export function createStudySession<
 
 	/** What is stored now, and the queue it gives for any amount of extra allowance. */
 	async function read(from: ProgressStore) {
-		const [storedRecords, log, stored] = await Promise.all([
+		const [storedRecords, log, stored, limits] = await Promise.all([
 			from.listRecords(),
 			from.listReviewLog(),
-			from.getAllowance()
+			from.getAllowance(),
+			from.getLimits()
 		]);
 		const now = clock.now();
-		const queueWith = (extra: number) => queueFor({ records: storedRecords, log, now, extra });
+		const newPerDay = options.kind && limits[options.kind];
+		const queueWith = (extra: number) =>
+			queueFor({ records: storedRecords, log, now, extra, newPerDay });
 		const offer = moreBy();
 		const extra = offer ? extraToday(stored, now)[offer.kind] : 0;
 		return { storedRecords, queueWith, extra, offer };

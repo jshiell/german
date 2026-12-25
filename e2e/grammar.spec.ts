@@ -1,5 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
-import { clickTwice, reviewLogCount, useUpAllowance } from './seed.ts';
+import { clickTwice, reviewLogCount, useUpAllowance, importLimits } from './seed.ts';
 
 async function chooseLevel(page: Page, level: string) {
 	await page.goto('/settings');
@@ -498,4 +498,14 @@ test('leaving before Next saves nothing', async ({ page }) => {
 
 	await expect(page.getByText('Ich ___ müde.')).toBeVisible();
 	expect(await reviewLogCount(page)).toBe(0);
+});
+
+test('a grammar limit of 0 offers no new points until more are asked for', async ({ page }) => {
+	await importLimits(page, { cards: 0, points: 0 });
+
+	await page.goto('/grammar/practice');
+
+	await expect(page.getByText('Nothing to practise')).toBeVisible();
+	await page.getByRole('button', { name: 'Practise more (up to 5)' }).click();
+	await expect(page.getByRole('button', { name: 'Check' })).toBeVisible();
 });

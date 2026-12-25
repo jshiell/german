@@ -16,8 +16,7 @@
 <WithLevel purpose="practise grammar">
 	{#snippet children(level)}
 		<GrammarPractice
-			queueFor={({ records, log, now, extra }) =>
-				buildPointQueue({ points: pointsForLevel(content, level), records, log, now, extra })}
+			queueFor={(input) => buildPointQueue({ points: pointsForLevel(content, level), ...input })}
 			emptyText="Nothing to practise"
 			moreStep={POINTS_STEP}
 		/>

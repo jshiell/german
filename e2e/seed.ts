@@ -106,3 +106,22 @@ export async function gradeCards(page: Page, count: number) {
 		await page.getByRole('button', { name: 'Easy' }).click();
 	}
 }
+
+/** Imports an export with level A1 and these daily limits, from the settings page. */
+export async function importLimits(page: Page, limits: { cards: number; points: number }) {
+	const data = {
+		schemaVersion: 2,
+		exportedAt: SEED_TIME,
+		settings: { level: 'A1', newPerDay: limits },
+		records: [],
+		reviewLog: []
+	};
+
+	await page.goto('/settings');
+	await page.getByLabel('Import progress').setInputFiles({
+		name: 'progress.json',
+		mimeType: 'application/json',
+		buffer: Buffer.from(JSON.stringify(data))
+	});
+	await expect(page.getByText('Progress imported')).toBeVisible();
+}
