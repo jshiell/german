@@ -97,3 +97,15 @@ export function setVoices(page: Page, voices: FakeVoice[]) {
 		for (const listener of state.listeners) listener();
 	}, voices);
 }
+
+export function cancels(page: Page): Promise<number> {
+	return page.evaluate(() => (window as unknown as FakeWindow).fakeSpeech.cancels);
+}
+
+/** What the browser says it is doing: speaking, holding a queued utterance, or neither. */
+export function setBusy(page: Page, { speaking = false, pending = false }) {
+	return page.evaluate(
+		(busy) => Object.assign((window as unknown as FakeWindow).fakeSpeech, busy),
+		{ speaking, pending }
+	);
+}

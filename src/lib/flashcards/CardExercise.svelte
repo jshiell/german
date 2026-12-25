@@ -61,6 +61,7 @@
 
 	// A repeated card does not remount this component, so it starts over here.
 	function next() {
+		speech.stop();
 		advance();
 		revealed = false;
 		typedAnswer = '';

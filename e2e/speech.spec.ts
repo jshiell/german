@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test';
 import { gradeCards } from './seed.ts';
-import { ENGLISH, GERMAN, setVoices, spoken, stubSpeech } from './speech.ts';
+import { cancels, ENGLISH, GERMAN, setBusy, setVoices, spoken, stubSpeech } from './speech.ts';
 
 const BROT = { text: 'das Brot', voice: 'Anna', lang: 'de-DE' };
 
@@ -92,5 +92,74 @@ test.describe('voices that are late or missing', () => {
 
 		expect((await spoken(page)).map(({ text }) => text)).toEqual(['das Brot']);
 		expect(errors).toEqual([]);
+	});
+});
+
+test.describe('stopping what is being said', () => {
+	test.beforeEach(async ({ page }) => {
+		await stubSpeech(page);
+		await page.goto('/flashcards/a1-food/study');
+		await expect(page.getByTestId('front')).toHaveText('das Brot');
+	});
+
+	const hearWord = { name: 'Hear word' };
+
+	test('a new press stops the last one, even one only queued', async ({ page }) => {
+		await page.getByRole('button', hearWord).click();
+		expect(await cancels(page)).toBe(0);
+
+		await page.getByRole('button', hearWord).click();
+		expect(await cancels(page)).toBe(1);
+
+		await setBusy(page, { pending: true });
+		await page.getByRole('button', hearWord).click();
+		expect(await cancels(page)).toBe(2);
+		expect(await spoken(page)).toHaveLength(3);
+	});
+
+	for (const name of ['Easy', 'I know this', 'Suspend']) {
+		test(`“${name}” stops it`, async ({ page }) => {
+			await page.getByRole('button', { name: 'Reveal' }).click();
+			await page.getByRole('button', hearWord).click();
+
+			await page.getByRole('button', { name }).click();
+
+			await expect(page.getByTestId('front')).toHaveText('die Milch');
+			expect(await cancels(page)).toBe(1);
+		});
+	}
+
+	test('“Next” stops it', async ({ page }) => {
+		await gradeCards(page, 3);
+		await page.getByRole('checkbox', { name: 'Typed' }).check();
+		await page.getByLabel('Answer').fill('das Brot');
+		await page.getByRole('button', { name: 'Check' }).click();
+		await page.getByRole('button', hearWord).click();
+
+		await page.getByRole('button', { name: 'Next' }).click();
+
+		await expect(page.getByTestId('front')).toHaveText('milk');
+		expect(await cancels(page)).toBe(1);
+	});
+
+	test('leaving the exercise stops it', async ({ page }) => {
+		await page.getByRole('button', hearWord).click();
+
+		await page.getByRole('link', { name: 'Back to home' }).click();
+
+		await expect(page).toHaveTitle('German Review');
+		expect(await cancels(page)).toBe(1);
+	});
+
+	test('nothing is cancelled when nothing is being said', async ({ page }) => {
+		await page.getByRole('button', hearWord).click();
+		await setBusy(page, {});
+
+		await gradeCards(page, 1);
+		await expect(page.getByTestId('front')).toHaveText('die Milch');
+		await page.getByRole('link', { name: 'Back to home' }).click();
+		await expect(page).toHaveTitle('German Review');
+
+		expect(await cancels(page)).toBe(0);
 	});
 });
