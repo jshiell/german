@@ -30,7 +30,7 @@ export interface StudySessionOptions<T extends { key: string }, R extends { dueA
 		/** The daily limit for `kind`; absent with no kind. */
 		newPerDay?: number;
 	}) => T[];
-	/** Saves one graded item and returns when it is next due. */
+	/** Takes one grade, saving it if the session saves, and returns when the item is next due. */
 	review?: (input: {
 		store: ProgressStore;
 		scheduler: Scheduler;
@@ -130,7 +130,7 @@ export function createStudySession<
 		}
 	}
 
-	/** Saves a grade for the current item. The item stays current until `advance()`. */
+	/** Grades the current item through `review`. The item stays current until `advance()`. */
 	async function grade(name: GradeName): Promise<R | undefined> {
 		const item = session ? currentItem(session) : undefined;
 		if (saving || kept || !session || !item || !store || !scheduler || !options.review)

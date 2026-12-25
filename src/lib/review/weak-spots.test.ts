@@ -1,7 +1,15 @@
+import 'fake-indexeddb/auto';
+import { randomUUID } from 'node:crypto';
 import { describe, expect, it } from 'vitest';
 import type { Content, Deck, GrammarPoint, Word } from '#lib/content/schema.ts';
+import { openProgressStore } from '#lib/progress/idb-store.ts';
 import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
-import { weakSpots } from '#lib/review/weak-spots.ts';
+import { cardRecord } from '#lib/progress/store.contract.ts';
+import { practiceReview, weakSpots } from '#lib/review/weak-spots.ts';
+import type { GradeName } from '#lib/scheduling/scheduler.ts';
+import { currentItem } from '#lib/study/session.ts';
+import { createStudySession } from '#lib/study/study-session.svelte.ts';
+import { fixedClock } from '#lib/time/clock.ts';
 
 const now = Date.parse('2026-06-15T12:00:00Z');
 const timeZone = 'UTC';
@@ -133,5 +141,56 @@ describe('weakSpots', () => {
 			'card:brot:de-en',
 			'card:zuerst:de-en'
 		]);
+	});
+});
+
+describe('practiceReview', () => {
+	async function practice() {
+		const store = await openProgressStore({ name: `weak-${randomUUID()}` });
+		await store.saveReview({
+			record: cardRecord('brot'),
+			entry: miss('card:brot:de-en', '2026-06-15T09:00:00Z')
+		});
+		const study = createStudySession<{ key: string }, { dueAt: number; reps: number }>({
+			queueFor: () => [{ key: 'a' }, { key: 'b' }],
+			review: async ({ grade, now }) => practiceReview({ grade, now, reps: 2 }),
+			openStore: async () => store,
+			clock: fixedClock(now)
+		});
+		await study.start();
+		const queued = () => study.session?.queue.map(({ key }) => key);
+		const current = () => study.session && currentItem(study.session)?.key;
+		return { store, study, queued, current };
+	}
+
+	it('sends an item graded Again to the back', async () => {
+		const { study, queued, current } = await practice();
+
+		await study.grade('again');
+		study.advance();
+
+		expect(current()).toBe('b');
+		expect(queued()).toEqual(['b', 'a']);
+	});
+
+	it.each<GradeName>(['hard', 'good', 'easy'])('drops an item graded %s', async (grade) => {
+		const { study, queued } = await practice();
+
+		await study.grade(grade);
+		study.advance();
+
+		expect(queued()).toEqual(['b']);
+	});
+
+	it('counts the sentence on and saves nothing', async () => {
+		const { store, study } = await practice();
+		const records = await store.listRecords();
+		const log = await store.listReviewLog();
+
+		const saved = await study.grade('good');
+
+		expect(saved?.reps).toBe(3);
+		expect(await store.listRecords()).toEqual(records);
+		expect(await store.listReviewLog()).toEqual(log);
 	});
 });

@@ -1,6 +1,7 @@
 import type { Content } from '#lib/content/schema.ts';
 import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
 import { reviewItems, type ReviewItem } from '#lib/review/queue.ts';
+import type { GradeName } from '#lib/scheduling/scheduler.ts';
 import { dayKey, daysBetween, runtimeTimeZone } from '#lib/time/day.ts';
 
 /** Days whose misses count: today and the 29 before it. */
@@ -44,4 +45,20 @@ export function weakSpots({
 		})
 		.sort((a, b) => b.misses - a.misses || b.latest - a.latest)
 		.map(({ item, misses }) => ({ ...item, misses }));
+}
+
+/**
+ * Grades an item in practice, which saves nothing: Again brings it round in the same session and
+ * any other grade drops it. A point moves on to its next sentence.
+ */
+export function practiceReview({
+	grade,
+	now,
+	reps
+}: {
+	grade: GradeName;
+	now: number;
+	reps: number;
+}) {
+	return { dueAt: grade === 'again' ? now : Infinity, reps: reps + 1 };
 }
