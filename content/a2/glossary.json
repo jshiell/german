@@ -1859,6 +1859,18 @@
 			"base": "sein, past, ihr form",
 			"meaning": "were; have been",
 			"reviewed": false
+		},
+		{
+			"form": "willst",
+			"base": "wollen, du form",
+			"meaning": "want, want to",
+			"reviewed": false
+		},
+		{
+			"form": "wärmer",
+			"base": "warm, comparative",
+			"meaning": "warmer",
+			"reviewed": false
 		}
 	]
 }

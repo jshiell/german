@@ -62,6 +62,14 @@
 			"translation": "Please wait a moment!",
 			"accepted": ["Warte"],
 			"reviewed": true
+		},
+		{
+			"id": "imperative-aufstehen",
+			"type": "typed",
+			"sentence": "___ bitte auf! (aufstehen, ihr)",
+			"translation": "Please get up!",
+			"accepted": ["Steht"],
+			"reviewed": false
 		}
 	]
 }

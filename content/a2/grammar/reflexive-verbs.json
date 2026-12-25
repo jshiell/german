@@ -54,6 +54,23 @@
 			"translation": "I wash my hands.",
 			"accepted": ["mir"],
 			"reviewed": true
+		},
+		{
+			"id": "reflexive-verbs-ihr",
+			"type": "typed",
+			"sentence": "Ihr interessiert ___ für Musik. (ihr)",
+			"translation": "You (all) are interested in music.",
+			"accepted": ["euch"],
+			"reviewed": false
+		},
+		{
+			"id": "reflexive-verbs-ferien",
+			"type": "choice",
+			"sentence": "Die Kinder freuen ___ auf die Ferien. (sie)",
+			"translation": "The children are looking forward to the holidays.",
+			"accepted": ["sich"],
+			"distractors": ["ihnen", "sie", "uns"],
+			"reviewed": false
 		}
 	]
 }

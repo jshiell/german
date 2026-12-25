@@ -51,6 +51,34 @@
 			"accepted": ["der"],
 			"noun": { "word": "Wand", "gender": "feminine" },
 			"reviewed": true
+		},
+		{
+			"id": "prepositions-direction-stellen",
+			"type": "typed",
+			"sentence": "Ich stelle den Stuhl in ___ Küche. (the)",
+			"translation": "I am putting the chair in the kitchen.",
+			"accepted": ["die"],
+			"noun": { "word": "Küche", "gender": "feminine" },
+			"reviewed": false
+		},
+		{
+			"id": "prepositions-direction-wohnung",
+			"type": "choice",
+			"sentence": "Die Kinder spielen in ___ Wohnung. (the)",
+			"translation": "The children are playing in the flat.",
+			"accepted": ["der"],
+			"distractors": ["die", "dem", "den"],
+			"noun": { "word": "Wohnung", "gender": "feminine" },
+			"reviewed": false
+		},
+		{
+			"id": "prepositions-direction-schwimmbad",
+			"type": "typed",
+			"sentence": "Wir sind heute ___ Schwimmbad. (in + dem)",
+			"translation": "We are at the swimming pool today.",
+			"accepted": ["im"],
+			"noun": { "word": "Schwimmbad", "gender": "neuter" },
+			"reviewed": false
 		}
 	]
 }

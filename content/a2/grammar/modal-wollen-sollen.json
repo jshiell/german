@@ -63,6 +63,14 @@
 			"translation": "My parents want to buy a house.",
 			"accepted": ["wollen"],
 			"reviewed": true
+		},
+		{
+			"id": "modal-wollen-sollen-willst",
+			"type": "typed",
+			"sentence": "___ du mit uns essen? (wollen)",
+			"translation": "Do you want to eat with us?",
+			"accepted": ["Willst"],
+			"reviewed": false
 		}
 	]
 }

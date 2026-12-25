@@ -62,6 +62,14 @@
 			"translation": "The mountain is higher than the tower.",
 			"accepted": ["höher"],
 			"reviewed": true
+		},
+		{
+			"id": "comparative-warm",
+			"type": "typed",
+			"sentence": "Heute ist es ___ als gestern. (warm)",
+			"translation": "Today it is warmer than yesterday.",
+			"accepted": ["wärmer"],
+			"reviewed": false
 		}
 	]
 }

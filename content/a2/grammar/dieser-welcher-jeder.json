@@ -51,6 +51,35 @@
 			"accepted": ["dieser"],
 			"noun": { "word": "Stadt", "gender": "feminine" },
 			"reviewed": true
+		},
+		{
+			"id": "dieser-welcher-jeder-jacke",
+			"type": "choice",
+			"sentence": "___ Jacke gefällt dir? (which)",
+			"translation": "Which jacket do you like?",
+			"accepted": ["Welche"],
+			"distractors": ["Welcher", "Welches", "Welchen"],
+			"noun": { "word": "Jacke", "gender": "feminine" },
+			"reviewed": false
+		},
+		{
+			"id": "dieser-welcher-jeder-sofa",
+			"type": "typed",
+			"sentence": "Ich kaufe ___ Sofa. (this)",
+			"translation": "I am buying this sofa.",
+			"accepted": ["dieses"],
+			"noun": { "word": "Sofa", "gender": "neuter" },
+			"reviewed": false
+		},
+		{
+			"id": "dieser-welcher-jeder-wohnung",
+			"type": "choice",
+			"sentence": "___ Wohnung hat ein Bad. (every)",
+			"translation": "Every flat has a bathroom.",
+			"accepted": ["Jede"],
+			"distractors": ["Jeder", "Jedes", "Jeden"],
+			"noun": { "word": "Wohnung", "gender": "feminine" },
+			"reviewed": false
 		}
 	]
 }
