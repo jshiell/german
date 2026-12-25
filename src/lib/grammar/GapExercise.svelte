@@ -100,7 +100,7 @@
 	{#if !saved}
 		<button type="button" class="secondary" onclick={() => finish('good')}>I was right</button>
 	{/if}
-{:else}
+{:else if item.type !== 'order'}
 	<GermanText
 		text={item.sentence}
 		gap

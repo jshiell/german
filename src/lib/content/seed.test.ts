@@ -69,6 +69,7 @@ describe('seed content', () => {
 		const determinerItems = content.grammar
 			.filter((p) => p.level === level)
 			.flatMap((p) => p.items)
+			.filter((item) => item.type !== 'order')
 			.filter((item) => item.accepted.some((answer) => DETERMINERS.has(answer.toLowerCase())));
 
 		expect(determinerItems).toHaveLength(count);

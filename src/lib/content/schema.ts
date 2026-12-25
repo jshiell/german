@@ -90,13 +90,18 @@ const NounSchema = z.strictObject({ word: z.string().min(1), gender: z.enum(GEND
 
 const itemFields = {
 	id,
+	translation: z.string().min(1),
+	accepted: z.array(z.string().min(1)).min(1),
+	reviewed: z.boolean()
+};
+
+/** An item asked as one sentence with a gap. */
+const gapFields = {
+	...itemFields,
 	sentence: z.string().refine((s) => s.split(GAP_MARKER).length === 2, {
 		message: `a sentence needs exactly one ${GAP_MARKER}`
 	}),
-	translation: z.string().min(1),
-	accepted: z.array(z.string().min(1)).min(1),
-	noun: NounSchema.optional(),
-	reviewed: z.boolean()
+	noun: NounSchema.optional()
 };
 
 const nounInSentence = (item: { sentence: string; noun?: { word: string } | undefined }) =>
@@ -111,10 +116,10 @@ const nounRule = {
 };
 
 export const GrammarItemSchema = z.discriminatedUnion('type', [
-	z.strictObject({ ...itemFields, type: z.literal('typed') }).refine(nounInSentence, nounRule),
+	z.strictObject({ ...gapFields, type: z.literal('typed') }).refine(nounInSentence, nounRule),
 	z
 		.strictObject({
-			...itemFields,
+			...gapFields,
 			type: z.literal('choice'),
 			distractors: z.array(z.string().min(1)).min(1)
 		})
@@ -136,7 +141,13 @@ export const GrammarItemSchema = z.discriminatedUnion('type', [
 				}
 				seen.add(key);
 			}
-		})
+		}),
+	z.strictObject({
+		...itemFields,
+		type: z.literal('order'),
+		/** Shown in this order, so they are written already shuffled. */
+		tiles: z.array(z.string().min(1)).min(2)
+	})
 ]);
 
 export const GrammarPointSchema = z.strictObject({

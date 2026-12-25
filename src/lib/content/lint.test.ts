@@ -96,6 +96,19 @@ describe('sentence-start gaps', () => {
 		);
 	});
 
+	it('leaves an order item alone', () => {
+		const item = {
+			id: 'sein-present-order',
+			type: 'order' as const,
+			translation: 'I am tired.',
+			tiles: ['müde', 'ich', 'bin'],
+			accepted: ['ich bin müde.'],
+			reviewed: true
+		};
+
+		expect(lintContent(contentWith({ grammar: [{ ...point, items: [item] }] }), order)).toEqual([]);
+	});
+
 	it('allows lower case when the gap is mid-sentence', () => {
 		expect(lintContent(withItem({ accepted: ['bin'] }), order)).toEqual([]);
 	});
@@ -198,5 +211,27 @@ describe('definition coverage', () => {
 	it('passes a level that is not listed', () => {
 		expect(messages()).toEqual([]);
 		expect(messages(['A2'])).toEqual([]);
+	});
+});
+
+describe('definition coverage of order items', () => {
+	it('names an undefined word of an accepted sentence', () => {
+		const item = {
+			id: 'sein-present-order',
+			type: 'order' as const,
+			translation: 'I am tired.',
+			tiles: ['bin', 'ich'],
+			accepted: ['Bin ich?'],
+			reviewed: true
+		};
+
+		const errors = lintContent(contentWith({ grammar: [{ ...point, items: [item] }] }), undefined, [
+			'A1'
+		]);
+
+		expect(errors.map((e) => `${e.path}: ${e.message}`)).toEqual([
+			'items.0: no definition for "Bin"',
+			'items.0: no definition for "ich"'
+		]);
 	});
 });

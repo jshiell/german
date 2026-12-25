@@ -52,12 +52,10 @@ function deckTexts(deck: Deck): Shown[] {
 function pointTexts(point: GrammarPoint): Shown[] {
 	const file = grammarFile(point);
 	return point.items.flatMap((item, i) =>
-		[item.sentence, ...item.accepted.map((accepted) => fillGap(item, accepted))].map((text) => ({
-			file,
-			path: `items.${i}`,
-			text,
-			gap: true
-		}))
+		[
+			...(item.type === 'order' ? [] : [item.sentence]),
+			...item.accepted.map((accepted) => fillGap(item, accepted))
+		].map((text) => ({ file, path: `items.${i}`, text, gap: item.type !== 'order' }))
 	);
 }
 
@@ -93,6 +91,7 @@ function longParagraphErrors(point: GrammarPoint): ContentError[] {
 
 function lowerCaseGapErrors(point: GrammarPoint): ContentError[] {
 	return point.items.flatMap((item, i) => {
+		if (item.type === 'order') return [];
 		const options = [...item.accepted, ...(item.type === 'choice' ? item.distractors : [])];
 		const startsSentence = item.sentence.startsWith(GAP_MARKER);
 		return startsSentence && options.some((option) => !/^\p{Lu}/u.test(option))

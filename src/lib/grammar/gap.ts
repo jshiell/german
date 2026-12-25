@@ -12,7 +12,11 @@ export function markGap(item: GrammarItem, answer: string): MarkResult {
 	return { outcome, rules: [], expected };
 }
 
-/** The sentence with the gap filled by `answer` (callers pass the expected answer, not the learner's). */
+/**
+ * The sentence with the gap filled by `answer` (callers pass the expected answer, not the learner's).
+ * The answer to an order item is the whole sentence.
+ */
 export function fillGap(item: GrammarItem, answer: string): string {
+	if (item.type === 'order') return answer;
 	return item.sentence.replace(GAP_MARKER, answer);
 }

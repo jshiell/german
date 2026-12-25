@@ -689,3 +689,36 @@ describe('glossary files', () => {
 		expect(errors).toEqual([]);
 	});
 });
+
+const orderItem = {
+	id: 'sein-present-order',
+	type: 'order',
+	translation: 'Today I am tired.',
+	tiles: ['müde', 'ich', 'heute', 'bin'],
+	accepted: ['Heute bin ich müde.', 'Ich bin heute müde.'],
+	reviewed: false
+};
+
+describe('order items', () => {
+	const validateItem = (item: unknown) =>
+		validateContent([
+			{ path: 'a1/grammar/sein-present.json', data: { ...seinPoint, items: [item] } }
+		]);
+
+	it('accepts a sentence given as tiles', () => {
+		expect(validateItem(orderItem).errors).toEqual([]);
+	});
+
+	it.each([
+		['a gap sentence', { sentence: 'Ich ___ müde.' }],
+		['a noun', { noun: { word: 'Bus', gender: 'masculine' } }]
+	])('rejects %s', (_name, extra) => {
+		expect(validateItem({ ...orderItem, ...extra }).errors[0]?.path).toBe('items.0');
+	});
+
+	it('rejects a single tile', () => {
+		const { errors } = validateItem({ ...orderItem, tiles: ['müde'] });
+
+		expect(errors.map((e) => e.path)).toContain('items.0.tiles');
+	});
+});
