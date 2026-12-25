@@ -100,11 +100,23 @@ function score(term: Text, query: Text): number {
 const byLevel = (a: { level: Level }, b: { level: Level }) =>
 	LEVELS.indexOf(a.level) - LEVELS.indexOf(b.level);
 
+/** Where a grammar point matches: its title (a word start first), then its explanation. */
+function pointScore(title: Text, explanation: Text, query: Text): number {
+	const inTitle = Math.floor(score(title, query) / 2);
+	if (inTitle < Infinity) return inTitle === 2 ? 1 : 0;
+	return Math.floor(score(explanation, query) / 2) <= 1 ? 2 : Infinity;
+}
+
 /** Looks words up across every level of the content given. */
 export function createSearch(content: Content): (query: string) => SearchResults {
 	const words = content.decks.flatMap(({ level, topic, words }) =>
 		words.map((word) => ({ hit: { word, level, topic }, terms: terms(word).map(text) }))
 	);
+	const points = content.grammar.map((point) => ({
+		point,
+		title: text(point.title),
+		explanation: text(point.explanation)
+	}));
 
 	return (query) => {
 		const wanted = text(bareQuery(query));
@@ -116,6 +128,14 @@ export function createSearch(content: Content): (query: string) => SearchResults
 			.filter((match) => match.score < Infinity)
 			.sort((a, b) => a.score - b.score || byLevel(a.hit, b.hit))
 			.map((match) => match.hit);
-		return { words: matches(found), points: matches<GrammarPoint>([]) };
+		const foundPoints = points
+			.map(({ point, title, explanation }) => ({
+				point,
+				score: pointScore(title, explanation, wanted)
+			}))
+			.filter((match) => match.score < Infinity)
+			.sort((a, b) => a.score - b.score || byLevel(a.point, b.point))
+			.map((match) => match.point);
+		return { words: matches(found), points: matches(foundPoints) };
 	};
 }

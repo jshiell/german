@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import type { Content, Deck, Word } from '#lib/content/schema.ts';
+import type { Content, Deck, GrammarPoint, Word } from '#lib/content/schema.ts';
 import { createSearch } from '#lib/search/search.ts';
 
 const word = (lemma: string, overrides: Partial<Word> = {}): Word => ({
@@ -164,6 +164,40 @@ describe('the order of words', () => {
 			'Haus vier',
 			'Haus eins',
 			'Haus drei'
+		]);
+	});
+});
+
+describe('grammar points', () => {
+	const point = (
+		title: string,
+		explanation = 'x',
+		level: GrammarPoint['level'] = 'A1'
+	): GrammarPoint => ({ id: title, level, title, explanation, reviewed: true, items: [] });
+	const titles = (query: string, ...grammar: GrammarPoint[]) =>
+		createSearch(content({ grammar }))(query).points.items.map((found) => found.title);
+
+	it('matches a title anywhere and an explanation only where a word starts', () => {
+		const order = point('Word order', 'The verb comes second.');
+
+		expect(titles('rde', order)).toEqual(['Word order']);
+		expect(titles('seco', order)).toEqual(['Word order']);
+		expect(titles('econd', order)).toEqual([]);
+	});
+
+	it('puts title matches first, a word start before the middle of one, then by level', () => {
+		const grammar = [
+			point('Cases', 'When the order matters.'),
+			point('Reordering', 'x', 'A1'),
+			point('Order in B1', 'x', 'B1'),
+			point('Order in A2', 'x', 'A2')
+		];
+
+		expect(titles('order', ...grammar)).toEqual([
+			'Order in A2',
+			'Order in B1',
+			'Reordering',
+			'Cases'
 		]);
 	});
 });
