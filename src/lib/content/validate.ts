@@ -161,13 +161,15 @@ function levelOf(file: ParsedFile): Level {
 }
 
 function unreviewedIn(file: ParsedFile): ContentError[] {
-	// The build drops unreviewed glossary entries, so they may wait in a released level.
+	// The build drops unreviewed glossary entries and grammar items, so they may wait in a released
+	// level. A point left with no item would vanish from the build, so it needs a reviewed one.
 	if (file.kind === 'glossary') return [];
-	const unreviewed = (path: string): ContentError => ({
+	const error = (path: string, problem: string): ContentError => ({
 		file: file.path,
 		path,
-		message: `${levelOf(file)} is released but this is not reviewed`
+		message: `${levelOf(file)} is released but ${problem}`
 	});
+	const unreviewed = (path: string) => error(path, 'this is not reviewed');
 	if (file.kind === 'words') {
 		return file.deck.words.flatMap((word, i) =>
 			word.reviewed ? [] : [unreviewed(`words.${i}.reviewed`)]
@@ -175,9 +177,9 @@ function unreviewedIn(file: ParsedFile): ContentError[] {
 	}
 	return [
 		...(file.point.reviewed ? [] : [unreviewed('reviewed')]),
-		...file.point.items.flatMap((item, i) =>
-			item.reviewed ? [] : [unreviewed(`items.${i}.reviewed`)]
-		)
+		...(file.point.items.some((item) => item.reviewed)
+			? []
+			: [error('items', 'this point has no reviewed item')])
 	];
 }
 

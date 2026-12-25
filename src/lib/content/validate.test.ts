@@ -125,16 +125,36 @@ describe('released levels', () => {
 		expect(errors[0]).toMatchObject({ file: 'a1/words/food.json', path: 'words.0.reviewed' });
 	});
 
-	it('rejects an unreviewed grammar item in a released level', () => {
-		const point = { ...reviewedPoint, items: [seinPoint.items[0]] };
+	function releasedPoint(point: unknown) {
+		return validateContent([released, { path: 'a1/grammar/sein-present.json', data: point }]);
+	}
 
-		const { errors } = validateContent([
-			released,
-			{ path: 'a1/grammar/sein-present.json', data: point }
+	it('accepts an unreviewed item beside a reviewed one in a released point', () => {
+		const items = [
+			reviewedPoint.items[0],
+			{ ...seinPoint.items[0], id: 'sein-present-du', sentence: 'Du ___ müde.' }
+		];
+
+		expect(releasedPoint({ ...reviewedPoint, items }).errors).toEqual([]);
+	});
+
+	it('rejects a released point with no reviewed item, which a build would drop', () => {
+		const { errors } = releasedPoint({ ...reviewedPoint, items: [seinPoint.items[0]] });
+
+		expect(errors).toEqual([
+			{
+				file: 'a1/grammar/sein-present.json',
+				path: 'items',
+				message: 'A1 is released but this point has no reviewed item'
+			}
 		]);
+	});
+
+	it('rejects an unreviewed point in a released level', () => {
+		const { errors } = releasedPoint({ ...reviewedPoint, reviewed: false });
 
 		expect(errors).toHaveLength(1);
-		expect(errors[0]).toMatchObject({ path: 'items.0.reviewed' });
+		expect(errors[0]).toMatchObject({ path: 'reviewed' });
 	});
 
 	it('accepts a released level whose content is all reviewed', () => {
