@@ -39,3 +39,9 @@ export function missedFirst(prompts: GenderPrompt[], log: ReviewLogEntry[]): Gen
 	const missed = (prompt: GenderPrompt) => latest.get(genderKey(prompt.wordId))?.grade === 'again';
 	return [...prompts.filter(missed), ...prompts.filter((prompt) => !missed(prompt))];
 }
+
+/** The drill queue after its first noun is answered: a miss comes round again at the end. */
+export function afterAnswer<T>(queue: T[], correct: boolean): T[] {
+	const [head, ...rest] = queue;
+	return head === undefined || correct ? rest : [...rest, head];
+}

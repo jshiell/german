@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { Deck, Word } from '#lib/content/schema.ts';
 import {
+	afterAnswer,
 	checkGender,
 	genderKey,
 	genderPrompts,
@@ -96,5 +97,19 @@ describe('missedFirst', () => {
 			'haus',
 			'kind'
 		]);
+	});
+});
+
+describe('afterAnswer', () => {
+	it('drops the noun answered right', () => {
+		expect(afterAnswer(['brot', 'milch'], true)).toEqual(['milch']);
+	});
+
+	it('sends a miss to the end', () => {
+		expect(afterAnswer(['brot', 'milch', 'haus'], false)).toEqual(['milch', 'haus', 'brot']);
+	});
+
+	it('brings back the only noun left at once', () => {
+		expect(afterAnswer(['brot'], false)).toEqual(['brot']);
 	});
 });
