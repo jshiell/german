@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { Deck, Word } from '#lib/content/schema.ts';
-import { cardDetails, cardsForDeck } from '#lib/flashcards/cards.ts';
+import { cardDetails, cardsForDeck, spokenWord } from '#lib/flashcards/cards.ts';
 
 const word = (overrides: Partial<Word>): Word => ({
 	id: 'x',
@@ -100,5 +100,15 @@ describe('cardDetails', () => {
 	it('leaves the plural out for a word that is not a noun', () => {
 		const details = cardDetails(word({ pos: 'verb', plural: 'x', example }));
 		expect(details).toEqual({ example });
+	});
+});
+
+describe('spokenWord', () => {
+	it('says a noun with its article', () => {
+		expect(spokenWord(word({ article: 'das', lemma: 'Brot' }))).toBe('das Brot');
+	});
+
+	it('reads a gap between two parts as a pause', () => {
+		expect(spokenWord(word({ pos: 'phrase', lemma: 'entweder ... oder' }))).toBe('entweder, oder');
 	});
 });

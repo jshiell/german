@@ -15,6 +15,11 @@ function german(word: Word): string {
 	return word.article ? `${word.article} ${word.lemma}` : word.lemma;
 }
 
+/** The word as read aloud: the gap in a two-part word is a pause. */
+export function spokenWord(word: Word): string {
+	return german(word).replace(/\s*(\.\.\.|…)\s*/g, ', ');
+}
+
 function card(word: Word, direction: Direction, front: string, back: string): FlashCard {
 	return {
 		key: recordKey({ kind: 'card', itemId: word.id, direction }),
