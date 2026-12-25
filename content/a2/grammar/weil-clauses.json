@@ -15,6 +15,17 @@
 			"reviewed": true
 		},
 		{
+			"id": "weil-clauses-order-krank",
+			"type": "order",
+			"translation": "He is not working because he is ill.",
+			"tiles": ["krank", "er", "nicht", "ist", "weil", "arbeitet", "er"],
+			"accepted": [
+				"Er arbeitet nicht, weil er krank ist.",
+				"Weil er krank ist, arbeitet er nicht."
+			],
+			"reviewed": true
+		},
+		{
 			"id": "weil-clauses-denn",
 			"type": "choice",
 			"sentence": "Ich bleibe zu Hause, ___ ich bin krank. (because, main clause)",
@@ -24,11 +35,34 @@
 			"reviewed": true
 		},
 		{
+			"id": "weil-clauses-order-lernen",
+			"type": "order",
+			"translation": "He is learning German because he lives in Berlin.",
+			"tiles": ["in Berlin", "weil", "Deutsch", "er", "wohnt", "lernt", "er"],
+			"accepted": [
+				"Er lernt Deutsch, weil er in Berlin wohnt.",
+				"Weil er in Berlin wohnt, lernt er Deutsch.",
+				"Deutsch lernt er, weil er in Berlin wohnt."
+			],
+			"reviewed": true
+		},
+		{
 			"id": "weil-clauses-wohnen",
 			"type": "typed",
 			"sentence": "Ich lerne Deutsch, weil ich in Berlin ___. (wohnen)",
 			"translation": "I am learning German because I live in Berlin.",
 			"accepted": ["wohne"],
+			"reviewed": true
+		},
+		{
+			"id": "weil-clauses-order-arbeiten",
+			"type": "order",
+			"translation": "We are not coming because we have to work.",
+			"tiles": ["wir", "arbeiten", "kommen", "weil", "müssen", "wir", "nicht"],
+			"accepted": [
+				"Wir kommen nicht, weil wir arbeiten müssen.",
+				"Weil wir arbeiten müssen, kommen wir nicht."
+			],
 			"reviewed": true
 		},
 		{
