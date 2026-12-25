@@ -30,6 +30,22 @@ export function nextDayKey(key: string): string {
 	return new Date(utcMidnight(key) + MS_PER_DAY).toISOString().slice(0, 10);
 }
 
+const labelFormatter = new Intl.DateTimeFormat('en-US', {
+	timeZone: 'UTC',
+	numberingSystem: 'latn',
+	weekday: 'short',
+	month: 'short',
+	day: 'numeric'
+});
+
+// The date of `key` as 'Tue 9 Jun'. The order is set here, so no locale or punctuation can change it.
+export function dayLabel(key: string): string {
+	const parts = labelFormatter.formatToParts(utcMidnight(key));
+	const part = (type: Intl.DateTimeFormatPartTypes) =>
+		parts.find((candidate) => candidate.type === type)?.value ?? '';
+	return `${part('weekday')} ${part('day')} ${part('month')}`;
+}
+
 // Whole calendar days from `from` to `to`; negative when `to` is earlier.
 export function daysBetween(from: string, to: string): number {
 	return Math.round((utcMidnight(to) - utcMidnight(from)) / MS_PER_DAY);

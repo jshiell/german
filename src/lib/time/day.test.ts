@@ -1,5 +1,14 @@
 import { describe, expect, it } from 'vitest';
-import { daysBetween, dayKey, nextDayKey, startOfNextDay } from '#lib/time/day.ts';
+import { daysBetween, dayKey, dayLabel, nextDayKey, startOfNextDay } from '#lib/time/day.ts';
+
+describe('dayLabel', () => {
+	it.each([
+		['2026-06-09', 'Tue 9 Jun'],
+		['2026-09-30', 'Wed 30 Sep']
+	])('names %s as %s', (key, label) => {
+		expect(dayLabel(key)).toBe(label);
+	});
+});
 
 describe('startOfNextDay', () => {
 	it.each([
