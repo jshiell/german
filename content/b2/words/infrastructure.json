@@ -86,7 +86,13 @@
 				"de": "Das neue Gewerbegebiet wird durch eine zweispurige Straße erschlossen.",
 				"en": "The new industrial estate is being opened up by a two-lane road."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["erschließt"],
+				"past": ["erschloss"],
+				"perfect": ["hat erschlossen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "verkehrsknotenpunkt",

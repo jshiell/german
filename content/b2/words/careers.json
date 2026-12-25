@@ -101,7 +101,13 @@
 				"de": "Wegen der schlechten Auftragslage entlässt der Chef mehrere Angestellte.",
 				"en": "Because of the poor order situation, the boss is dismissing several employees."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["entlässt"],
+				"past": ["entließ"],
+				"perfect": ["hat entlassen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "aufstieg",

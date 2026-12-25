@@ -123,7 +123,13 @@
 				"de": "Dem Beschluss gingen lange und schwierige Diskussionen voran.",
 				"en": "Long and difficult discussions preceded the decision."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["geht voran"],
+				"past": ["ging voran"],
+				"perfect": ["ist vorangegangen"],
+				"reviewed": false
+			}
 		}
 	]
 }

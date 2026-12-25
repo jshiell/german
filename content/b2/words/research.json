@@ -127,7 +127,13 @@
 				"de": "Den Zusammenhang zwischen Ernährung und Stimmung konnten die Forscher eindeutig nachweisen.",
 				"en": "The researchers were able to clearly demonstrate the connection between diet and mood."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["weist nach"],
+				"past": ["wies nach"],
+				"perfect": ["hat nachgewiesen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "schlussfolgern",

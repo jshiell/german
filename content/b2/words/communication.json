@@ -123,7 +123,13 @@
 				"de": "Der Kollege wandte ein, dass der Zeitplan zu knapp sei.",
 				"en": "The colleague objected that the schedule was too tight."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["wendet ein"],
+				"past": ["wandte ein", "wendete ein"],
+				"perfect": ["hat eingewandt", "hat eingewendet"],
+				"reviewed": false
+			}
 		}
 	]
 }

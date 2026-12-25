@@ -143,7 +143,13 @@
 				"de": "Der Staatsanwalt konnte die Schuld des Mannes nicht eindeutig beweisen.",
 				"en": "The public prosecutor could not clearly prove the man's guilt."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["beweist"],
+				"past": ["bewies"],
+				"perfect": ["hat bewiesen"],
+				"reviewed": false
+			}
 		}
 	]
 }

@@ -123,7 +123,13 @@
 				"de": "Seine Rede rief im Saal heftige Reaktionen hervor.",
 				"en": "His speech provoked fierce reactions in the hall."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["ruft hervor"],
+				"past": ["rief hervor"],
+				"perfect": ["hat hervorgerufen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "sich-ergeben",
@@ -134,7 +140,13 @@
 				"de": "Aus den Gesprächen ergaben sich mehrere neue Möglichkeiten.",
 				"en": "Several new possibilities resulted from the talks."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["ergibt sich"],
+				"past": ["ergab sich"],
+				"perfect": ["hat sich ergeben"],
+				"reviewed": false
+			}
 		}
 	]
 }

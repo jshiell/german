@@ -115,7 +115,13 @@
 				"de": "Am Samstag tritt unsere Mannschaft gegen den Tabellenführer an.",
 				"en": "On Saturday our team competes against the league leaders."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["tritt an"],
+				"past": ["trat an"],
+				"perfect": ["ist angetreten"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "spitzensport",

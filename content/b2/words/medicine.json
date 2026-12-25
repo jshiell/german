@@ -109,7 +109,13 @@
 				"de": "Wegen der Schmerzen hat mir mein Hausarzt ein stärkeres Mittel verschrieben.",
 				"en": "Because of the pain my family doctor prescribed me a stronger medicine."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["verschreibt"],
+				"past": ["verschrieb"],
+				"perfect": ["hat verschrieben"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "eingriff",

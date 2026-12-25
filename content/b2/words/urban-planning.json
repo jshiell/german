@@ -85,7 +85,13 @@
 				"de": "Man will die leerstehende Fabrik abreißen und dort neue Wohnungen bauen.",
 				"en": "They want to demolish the empty factory and build new flats there."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["reißt ab"],
+				"past": ["riss ab"],
+				"perfect": ["hat abgerissen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "renovieren",

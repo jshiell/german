@@ -63,7 +63,13 @@
 				"de": "Die beiden Brüder unterscheiden sich in ihrem Humor stark voneinander.",
 				"en": "The two brothers differ greatly from each other in their sense of humour."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["unterscheidet sich"],
+				"past": ["unterschied sich"],
+				"perfect": ["hat sich unterschieden"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "ueberwiegen",
@@ -74,7 +80,13 @@
 				"de": "Bei dieser Umfrage überwiegen die positiven Antworten klar.",
 				"en": "In this survey, the positive answers clearly predominate."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["überwiegt"],
+				"past": ["überwog"],
+				"perfect": ["hat überwogen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "entsprechen",
@@ -85,7 +97,13 @@
 				"de": "Das Ergebnis entspricht nicht ganz unseren Erwartungen.",
 				"en": "The result does not quite correspond to our expectations."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["entspricht"],
+				"past": ["entsprach"],
+				"perfect": ["hat entsprochen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "gegenpol",

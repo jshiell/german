@@ -33,7 +33,13 @@
 				"de": "Ob wir grillen können, hängt vom Wetter am Samstag ab.",
 				"en": "Whether we can have a barbecue depends on the weather on Saturday."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["hängt ab"],
+				"past": ["hing ab"],
+				"perfect": ["hat abgehangen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "bestehen-auf",
@@ -55,7 +61,13 @@
 				"de": "Der Lehrer weist die Schüler auf einen Fehler in der Aufgabe hin.",
 				"en": "The teacher points out a mistake in the exercise to the students."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["weist hin"],
+				"past": ["wies hin"],
+				"perfect": ["hat hingewiesen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "sich-beziehen-auf",
@@ -66,7 +78,13 @@
 				"de": "Ich beziehe mich in meiner Antwort auf Ihre E-Mail vom letzten Montag.",
 				"en": "In my reply I am referring to your email from last Monday."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["bezieht sich"],
+				"past": ["bezog sich"],
+				"perfect": ["hat sich bezogen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "sich-handeln-um",
@@ -99,7 +117,13 @@
 				"de": "Viele ältere Menschen leiden unter der Einsamkeit in großen Städten.",
 				"en": "Many older people suffer from loneliness in big cities."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["leidet"],
+				"past": ["litt"],
+				"perfect": ["hat gelitten"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "sich-ergeben-aus",

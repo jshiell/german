@@ -11,7 +11,13 @@
 				"de": "Der Verband erkennt die neuen Regeln offiziell an.",
 				"en": "The association officially recognises the new rules."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["erkennt an", "anerkennt"],
+				"past": ["erkannte an", "anerkannte"],
+				"perfect": ["hat anerkannt"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "ueberpruefen",
@@ -67,7 +73,13 @@
 				"de": "Er unterlässt es seit dem Streit, seine Nachbarin zu grüßen.",
 				"en": "Since the argument he refrains from greeting his neighbour."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["unterlässt"],
+				"past": ["unterließ"],
+				"perfect": ["hat unterlassen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "uebernehmen",
@@ -78,7 +90,13 @@
 				"de": "Nach dem Urlaub übernimmt Anna die Leitung der Abteilung.",
 				"en": "After the holiday, Anna will take over the management of the department."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["übernimmt"],
+				"past": ["übernahm"],
+				"perfect": ["hat übernommen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "vorsehen",
@@ -89,7 +107,13 @@
 				"de": "Der Vertrag sieht eine Probezeit von drei Monaten vor.",
 				"en": "The contract provides for a probation period of three months."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["sieht vor"],
+				"past": ["sah vor"],
+				"perfect": ["hat vorgesehen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "aufbauen",

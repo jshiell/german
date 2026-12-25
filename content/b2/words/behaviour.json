@@ -95,7 +95,13 @@
 				"de": "Auf der Hochzeit hat sich der Junge vorbildlich benommen.",
 				"en": "At the wedding the boy behaved in an exemplary way."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["benimmt sich"],
+				"past": ["benahm sich"],
+				"perfect": ["hat sich benommen"],
+				"reviewed": false
+			}
 		},
 		{
 			"id": "sich-anpassen",
@@ -128,7 +134,13 @@
 				"de": "Im Streit um das Budget gibt keiner nach.",
 				"en": "In the dispute over the budget, nobody gives in."
 			},
-			"reviewed": true
+			"reviewed": true,
+			"forms": {
+				"present": ["gibt nach"],
+				"past": ["gab nach"],
+				"perfect": ["hat nachgegeben"],
+				"reviewed": false
+			}
 		}
 	]
 }

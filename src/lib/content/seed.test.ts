@@ -223,6 +223,32 @@ const VERBS_WITH_FORMS = {
 		'wachsen',
 		'sterben',
 		'gelingen'
+	],
+	B2: [
+		'einwenden',
+		'vorangehen',
+		'abhaengen-von',
+		'hinweisen-auf',
+		'sich-beziehen-auf',
+		'leiden-unter',
+		'sich-ergeben',
+		'verschreiben',
+		'erschliessen',
+		'entlassen',
+		'anerkennen',
+		'unterlassen',
+		'uebernehmen',
+		'vorsehen',
+		'hervorrufen',
+		'sich-benehmen',
+		'nachgeben',
+		'antreten',
+		'abreissen',
+		'ueberwiegen',
+		'entsprechen',
+		'sich-unterscheiden',
+		'nachweisen',
+		'beweisen'
 	]
 };
 
