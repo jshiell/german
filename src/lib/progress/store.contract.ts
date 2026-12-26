@@ -500,3 +500,104 @@ export function runSyncStateContract(name: string, makeHandle: () => StoreHandle
 		});
 	});
 }
+
+export function runMergeContract(name: string, makeHandle: () => StoreHandle) {
+	describe(`${name} merge contract`, () => {
+		const CODE = '0123456789ABCDEF';
+		const entry = { key: 'card:essen:de-en', at: 5, grade: 'good' } as const;
+
+		/** The document of a store holding these records and this level. */
+		async function remoteDocument(records: ProgressRecord[], level: Level | null = null) {
+			const other = await makeHandle().open();
+			for (const record of records) await other.putRecord(record);
+			if (level !== null) await other.setLevel(level);
+			const document = await other.syncDocument();
+			other.close();
+			return document;
+		}
+
+		it('writes what the server has, and returns the document that results', async () => {
+			const remote = await remoteDocument([cardRecord('essen')], 'B1');
+			remote.progress.reviewLog.push(entry);
+			const store = await makeHandle().open();
+			await store.setSyncCode(CODE);
+			await store.putRecord(cardRecord('trinken'));
+
+			const result = await store.mergeDocument(remote, CODE);
+
+			expect(result?.changed).toBe(true);
+			expect(result?.document).toEqual(await store.syncDocument());
+			expect((await store.listRecords()).map((r) => r.itemId).sort()).toEqual(['essen', 'trinken']);
+			expect(await store.listReviewLog()).toEqual([entry]);
+			expect(await store.getLevel()).toBe('B1');
+			expect(result?.document.changedAt).toEqual(remote.changedAt);
+			store.close();
+		});
+
+		it('says when nothing came in', async () => {
+			const store = await makeHandle().open();
+			await store.putRecord(cardRecord('essen'));
+
+			const result = await store.mergeDocument(await store.syncDocument(), null);
+
+			expect(result?.changed).toBe(false);
+			store.close();
+		});
+
+		it('returns a document that an import straight after does not change', async () => {
+			const remote = await remoteDocument([cardRecord('essen')]);
+			const store = await makeHandle().open();
+			const empty = await store.exportData('2026-01-01T00:00:00.000Z');
+
+			const merging = store.mergeDocument(remote, null);
+			const importing = store.replaceAll(empty);
+			const result = await merging;
+			await importing;
+
+			expect(result?.document.progress.records).toEqual([cardRecord('essen')]);
+			store.close();
+		});
+
+		it.each([
+			['another code is stored', 'FEDCBA9876543210', CODE],
+			['the code was cleared', null, CODE],
+			['a code was stored while joining', CODE, null]
+		])('does nothing, and says so, when %s', async (_name, stored, expected) => {
+			const remote = await remoteDocument([cardRecord('essen')], 'B1');
+			const store = await makeHandle().open();
+			if (stored !== null) await store.setSyncCode(stored);
+
+			expect(await store.mergeDocument(remote, expected)).toBeNull();
+			expect(await store.listRecords()).toEqual([]);
+			expect(await store.getLevel()).toBeNull();
+			store.close();
+		});
+
+		it('leaves the store as it was when it fails part-way', async () => {
+			const remote = await remoteDocument([cardRecord('essen')], 'B1');
+			// A function cannot be stored, so the second write fails after the first.
+			remote.progress.reviewLog.push({ ...entry, at: (() => 0) as unknown as number });
+			const store = await makeHandle().open();
+
+			await expect(store.mergeDocument(remote, null)).rejects.toThrow();
+
+			expect(await store.listRecords()).toEqual([]);
+			expect(await store.listReviewLog()).toEqual([]);
+			expect(await store.getLevel()).toBeNull();
+			store.close();
+		});
+
+		it('keeps the date of the last export and the extra items of today', async () => {
+			const remote = await remoteDocument([cardRecord('essen')]);
+			const store = await makeHandle().open();
+			await store.setLastExportAt(700);
+			await store.setAllowance({ day: '2026-01-01', cards: 10, points: 0 });
+
+			await store.mergeDocument(remote, null);
+
+			expect(await store.getLastExportAt()).toBe(700);
+			expect(await store.getAllowance()).toEqual({ day: '2026-01-01', cards: 10, points: 0 });
+			store.close();
+		});
+	});
+}

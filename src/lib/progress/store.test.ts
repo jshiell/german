@@ -7,6 +7,7 @@ import { parseExport } from '#lib/progress/export.ts';
 import { openProgressStore } from '#lib/progress/idb-store.ts';
 import {
 	cardRecord,
+	runMergeContract,
 	runProgressStoreContract,
 	runSyncDocumentContract,
 	runSyncStateContract
@@ -25,6 +26,11 @@ runSyncDocumentContract('IndexedDB store', () => {
 });
 
 runSyncStateContract('IndexedDB store', () => {
+	const name = newName();
+	return { open: () => openProgressStore({ name }) };
+});
+
+runMergeContract('IndexedDB store', () => {
 	const name = newName();
 	return { open: () => openProgressStore({ name }) };
 });

@@ -12,6 +12,7 @@ import {
 } from '#lib/progress/schema.ts';
 import type { ProgressStore } from '#lib/progress/store.ts';
 import type { SyncDocument } from '#lib/sync/document.ts';
+import { changesFrom } from '#lib/sync/merge.ts';
 
 type StoreName = 'records' | 'reviewLog' | 'settings';
 type Database = IDBPDatabase;
@@ -91,7 +92,7 @@ const LAST_SYNC_AT_KEY = 'lastSyncAt';
 
 /** Everything a sync exchanges, read with requests on `tx` alone. */
 async function readSyncDocument(
-	tx: IDBPTransaction<unknown, StoreName[], 'readonly' | 'readwrite'>
+	tx: IDBPTransaction<unknown, string[], 'readonly' | 'readwrite'>
 ): Promise<SyncDocument> {
 	const settings = tx.objectStore('settings');
 	const limit = (value: unknown) => LimitSchema.safeParse(value).data ?? null;
@@ -306,6 +307,55 @@ export async function openProgressStore({
 			const tx = (await connect()).transaction('settings', 'readwrite');
 			if ((await tx.store.get(SYNC_CODE_KEY)) === code) await tx.store.put(at, LAST_SYNC_AT_KEY);
 			await tx.done;
+		},
+		async mergeDocument(remote, code) {
+			const db = await connect();
+			// Read, compute and write in one transaction, awaiting only its own requests, so that
+			// nothing else changes the store between them.
+			const tx = db.transaction(['records', 'reviewLog', 'settings'], 'readwrite');
+			const pending: Promise<unknown>[] = [tx.done];
+			try {
+				const settings = tx.objectStore('settings');
+				if (((await settings.get(SYNC_CODE_KEY)) ?? null) !== code) {
+					await tx.done;
+					return null;
+				}
+				const changes = changesFrom(await readSyncDocument(tx), remote);
+				for (const record of changes.records) {
+					pending.push(tx.objectStore('records').put(record));
+				}
+				for (const entry of changes.reviewLog) {
+					pending.push(tx.objectStore('reviewLog').add(entry));
+				}
+				const { level, cards, points } = changes.settings;
+				if (level) {
+					pending.push(
+						level.value === null ? settings.delete('level') : settings.put(level.value, 'level'),
+						settings.put(level.changedAt, CHANGED_AT_KEYS.level)
+					);
+				}
+				for (const [kind, limit] of [['cards', cards] as const, ['points', points] as const]) {
+					if (!limit) continue;
+					pending.push(
+						settings.put(limit.value, LIMIT_KEYS[kind]),
+						settings.put(limit.changedAt, CHANGED_AT_KEYS[kind])
+					);
+				}
+				const changed =
+					changes.records.length + changes.reviewLog.length > 0 ||
+					Object.keys(changes.settings).length > 0;
+				const document = await readSyncDocument(tx);
+				await Promise.all(pending);
+				return { changed, document };
+			} catch (error) {
+				try {
+					tx.abort();
+				} catch {
+					// already finished or aborted
+				}
+				await Promise.allSettled(pending);
+				throw error;
+			}
 		},
 		async syncDocument() {
 			const db = await connect();

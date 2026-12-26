@@ -35,5 +35,13 @@ export interface ProgressStore {
 	setLastSyncAt(at: number, code: string): Promise<void>;
 	/** What a sync exchanges, from one transaction. */
 	syncDocument(): Promise<SyncDocument>;
+	/**
+	 * Merges `remote` in, in one transaction, and returns whether anything came in and the document
+	 * that results. Does nothing, and returns null, unless the stored sync code is `code`.
+	 */
+	mergeDocument(
+		remote: SyncDocument,
+		code: string | null
+	): Promise<{ changed: boolean; document: SyncDocument } | null>;
 	close(): void;
 }
