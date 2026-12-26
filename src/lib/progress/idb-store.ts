@@ -127,10 +127,13 @@ async function readSyncDocument(
 
 export async function openProgressStore({
 	name,
-	clock = systemClock
+	clock = systemClock,
+	onWrite = () => {}
 }: {
 	name: string;
 	clock?: Clock;
+	/** Runs after each write of progress or settings made here, not after a merge. */
+	onWrite?: () => void;
 }): Promise<ProgressStore> {
 	let connection: Promise<Database> | undefined;
 	let closed = false;
@@ -175,6 +178,7 @@ export async function openProgressStore({
 			track(tx.objectStore('settings').put(value, key));
 			track(tx.objectStore('settings').put(clock.now(), changedAtKey));
 		});
+		onWrite();
 	}
 
 	// Opened now so that storage that cannot open at all is reported here.
@@ -189,6 +193,7 @@ export async function openProgressStore({
 		async putRecord(record) {
 			const valid = ProgressRecordSchema.parse(record);
 			await (await connect()).put('records', valid);
+			onWrite();
 		},
 		async listRecords() {
 			return validRecords(await (await connect()).getAll('records'));
@@ -204,10 +209,12 @@ export async function openProgressStore({
 				track(tx.objectStore('records').put(valid));
 				track(tx.objectStore('reviewLog').add(validEntry));
 			});
+			onWrite();
 		},
 		async logReview(entry) {
 			const valid = ReviewLogEntrySchema.parse(entry);
 			await (await connect()).add('reviewLog', valid);
+			onWrite();
 		},
 		async listReviewLog() {
 			return validEntries(await (await connect()).getAll('reviewLog'));
@@ -230,6 +237,7 @@ export async function openProgressStore({
 					track(tx.objectStore('settings').delete(key));
 				}
 			});
+			onWrite();
 		},
 		async getLastExportAt() {
 			const at = await (await connect()).get('settings', 'lastExportAt');

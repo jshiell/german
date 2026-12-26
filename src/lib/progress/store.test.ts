@@ -5,6 +5,7 @@ import { deleteDB, openDB } from 'idb';
 import { describe, expect, it, vi } from 'vitest';
 import { parseExport } from '#lib/progress/export.ts';
 import { openProgressStore } from '#lib/progress/idb-store.ts';
+import type { ProgressStore } from '#lib/progress/store.ts';
 import {
 	cardRecord,
 	runMergeContract,
@@ -416,6 +417,53 @@ describe('the time of a settings change', () => {
 			'records',
 			'reviewLog'
 		]);
+		store.close();
+	});
+});
+
+describe('onWrite', () => {
+	const record = cardRecord('essen');
+	const entry = { key: record.key, at: 1, grade: 'good' } as const;
+
+	async function watched() {
+		const onWrite = vi.fn();
+		const store = await openProgressStore({ name: newName(), onWrite });
+		return { store, onWrite };
+	}
+
+	it.each<[string, (store: ProgressStore) => Promise<unknown>]>([
+		['putRecord', (store) => store.putRecord(record)],
+		['saveReview', (store) => store.saveReview({ record, entry })],
+		['logReview', (store) => store.logReview(entry)],
+		[
+			'replaceAll',
+			async (store) => store.replaceAll(await store.exportData('2026-01-01T00:00:00.000Z'))
+		],
+		['setLevel', (store) => store.setLevel('A1')],
+		['setLimit', (store) => store.setLimit('cards', 5)]
+	])('runs after %s', async (_name, write) => {
+		const { store, onWrite } = await watched();
+
+		await write(store);
+
+		expect(onWrite).toHaveBeenCalledOnce();
+		store.close();
+	});
+
+	it.each<[string, (store: ProgressStore) => Promise<unknown>]>([
+		['mergeDocument', async (store) => store.mergeDocument(await store.syncDocument(), null)],
+		['setAllowance', (store) => store.setAllowance({ day: '2026-01-01', cards: 1, points: 0 })],
+		['setLastExportAt', (store) => store.setLastExportAt(1)],
+		['setSyncCode', (store) => store.setSyncCode('0123456789ABCDEF')],
+		['setLastSyncAt', (store) => store.setLastSyncAt(1, '0123456789ABCDEF')],
+		['clearSyncCode', (store) => store.clearSyncCode()],
+		['a failed write', (store) => store.setLimit('cards', -1).catch(() => {})]
+	])('does not run after %s', async (_name, act) => {
+		const { store, onWrite } = await watched();
+
+		await act(store);
+
+		expect(onWrite).not.toHaveBeenCalled();
 		store.close();
 	});
 });
