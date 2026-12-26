@@ -43,6 +43,9 @@ function fileFor(dir: string, code: string): string {
 /** Keeps one document per code in `dir`. */
 export function createSyncHandler({ dir }: { dir: string }) {
 	return async (request: IncomingMessage, response: ServerResponse) => {
+		response.setHeader('Sync-Service', '1');
+		response.setHeader('Cache-Control', 'no-store');
+
 		const code = BEARER.exec(request.headers.authorization ?? '')?.[1];
 		if (code === undefined) {
 			response.writeHead(401).end();

@@ -94,3 +94,22 @@ describe('the code', () => {
 		expect(names[0]).not.toContain(CODE);
 	});
 });
+
+describe('every answer', () => {
+	it('says that it is from the sync service and is not to be kept', async () => {
+		const server = await start();
+
+		const answers = [
+			await server.request({}),
+			await server.get(CODE),
+			await server.put(CODE, '{}', 'none'),
+			await server.get(CODE)
+		];
+
+		expect(answers.map((a) => a.status)).toEqual([401, 404, 204, 200]);
+		for (const answer of answers) {
+			expect(answer.headers.get('Sync-Service')).toBe('1');
+			expect(answer.headers.get('Cache-Control')).toBe('no-store');
+		}
+	});
+});
