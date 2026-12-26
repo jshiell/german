@@ -276,3 +276,25 @@ describe('no answer', () => {
 		expect(await items(store)).toEqual(['essen']);
 	});
 });
+
+describe('a document that cannot be used', () => {
+	it.each([
+		['newer', '{"format":2}', 'Another device has a newer version of the app.'],
+		['damaged', '{}', 'The synced progress on the server is damaged.']
+	])('is left alone when it is %s', async (_name, text, start) => {
+		const store = await oneCardEach();
+		requests.length = 0;
+		let sends = 0;
+		const unusable: typeof fetch = async (path, init) => {
+			if (init?.method === 'PUT') sends++;
+			return new Response(text, { headers: { 'Sync-Service': '1' } });
+		};
+
+		const result = await sync(store, unusable);
+
+		expect(result.merged).toBe(false);
+		expect(result.error).toContain(start);
+		expect(await items(store)).toEqual(['essen']);
+		expect(sends).toBe(0);
+	});
+});
