@@ -5,7 +5,7 @@ import { createServer } from 'node:http';
 import type { AddressInfo } from 'node:net';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { afterEach, beforeEach, describe, expect, it } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { openProgressStore } from '#lib/progress/idb-store.ts';
 import { cardRecord } from '#lib/progress/store.contract.ts';
 import type { ProgressStore } from '#lib/progress/store.ts';
@@ -230,5 +230,49 @@ describe('an answer that is an error', () => {
 		expect(await sync(store, answering('PUT', response))).toEqual({ merged: true, error });
 
 		expect(await items(store)).toEqual(['essen', 'trinken']);
+	});
+});
+
+describe('no answer', () => {
+	const noNetwork = () => Promise.reject(new TypeError('Failed to fetch'));
+	/** Never answers, but gives up when told to, as `fetch` does. */
+	const silent: typeof fetch = (_path, init) =>
+		new Promise((_resolve, reject) => {
+			init?.signal?.addEventListener('abort', () => reject(init.signal!.reason));
+		});
+
+	afterEach(() => vi.unstubAllGlobals());
+
+	it.each([
+		['there is no network', noNetwork, 'The server could not be reached.'],
+		['the server is silent', silent, 'The server did not answer in time.']
+	])('says so when %s', async (_name, fetch, error) => {
+		const store = await oneCardEach();
+
+		expect(await syncOnce({ store, code: CODE, fetch, timeout: 20 })).toEqual({
+			merged: false,
+			error
+		});
+		expect(await items(store)).toEqual(['essen']);
+	});
+
+	it('keeps what was merged when the send gets no answer', async () => {
+		const store = await oneCardEach();
+		const lost: typeof fetch = (path, init) =>
+			init?.method === 'PUT' ? noNetwork() : toServer(path, init);
+
+		expect(await sync(store, lost)).toEqual({
+			merged: true,
+			error: 'The server could not be reached.'
+		});
+		expect(await items(store)).toEqual(['essen', 'trinken']);
+	});
+
+	it('says that syncing needs HTTPS where there is no way to hash', async () => {
+		const store = await oneCardEach();
+		vi.stubGlobal('crypto', { randomUUID });
+
+		expect(await sync(store)).toEqual({ merged: false, error: 'Syncing needs HTTPS.' });
+		expect(await items(store)).toEqual(['essen']);
 	});
 });

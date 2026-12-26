@@ -14,17 +14,30 @@ interface SyncInput {
 	fetch: typeof fetch;
 	/** The code is not stored yet, and was typed in: there has to be a document under it. */
 	joining?: boolean;
+	/** How long each request may take, in milliseconds. */
+	timeout?: number;
 }
+
+/** So that a server that never answers does not block later syncs. */
+const TIMEOUT = 20_000;
 
 const ATTEMPTS = 5;
 
 /** Sends a request, and gives the answer if it is one of those `expected` of the service. */
 async function ask(
-	fetch: typeof globalThis.fetch,
+	{ fetch, timeout = TIMEOUT }: SyncInput,
 	init: RequestInit,
 	expected: number[]
 ): Promise<{ status: number; text: string }> {
-	const response = await fetch('/sync', init);
+	const signal = AbortSignal.timeout(timeout);
+	/** The network's own errors, in the app's words. */
+	const reaching = <T>(promise: Promise<T>) =>
+		promise.catch(() => {
+			throw new Error(
+				signal.aborted ? 'The server did not answer in time.' : 'The server could not be reached.'
+			);
+		});
+	const response = await reaching(fetch('/sync', { ...init, signal }));
 	const { status } = response;
 	// A proxy in front of the service answers these two itself, without the header.
 	if (status === 413) throw new Error('The progress is too large for the server.');
@@ -34,11 +47,12 @@ async function ask(
 	if (!expected.includes(status)) {
 		throw new Error(`The server answered with an error (${status}).`);
 	}
-	return { status, text: await response.text() };
+	return { status, text: await reaching(response.text()) };
 }
 
 /** The name the service gives a document: the SHA-256 of its text. */
 async function hashOf(text: string): Promise<string> {
+	if (!globalThis.crypto?.subtle) throw new Error('Syncing needs HTTPS.');
 	const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
 	return Array.from(new Uint8Array(digest), (byte) => byte.toString(16).padStart(2, '0')).join('');
 }
@@ -47,14 +61,12 @@ async function hashOf(text: string): Promise<string> {
  * Brings the store and the server to the same document. False if the server's changed between the
  * fetch and the send, so that it has to be done again.
  */
-async function exchange(
-	{ store, code, fetch, joining = false }: SyncInput,
-	result: { merged: boolean }
-): Promise<boolean> {
+async function exchange(input: SyncInput, result: { merged: boolean }): Promise<boolean> {
+	const { store, code, joining = false } = input;
 	const Authorization = `Bearer ${code}`;
 	let text = serialise(await store.syncDocument());
 	const response = await ask(
-		fetch,
+		input,
 		{ headers: { Authorization, 'Sync-Have': await hashOf(text) } },
 		[200, 204, 404]
 	);
@@ -76,7 +88,7 @@ async function exchange(
 		base = await hashOf(theirs);
 	}
 	const sent = await ask(
-		fetch,
+		input,
 		{ method: 'PUT', headers: { Authorization, 'Sync-Base': base }, body: text },
 		[204, 409]
 	);
