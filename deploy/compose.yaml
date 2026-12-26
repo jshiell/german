@@ -1,0 +1,19 @@
+name: german
+
+services:
+  web:
+    image: german-web
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+      args:
+        COMMIT: ${COMMIT:-unknown}
+    restart: unless-stopped
+    ports:
+      - '${GERMAN_BIND:-172.17.0.1}:8060:80'
+    healthcheck:
+      # Not localhost: it resolves to IPv6 first, where nginx is not listening.
+      test: ['CMD', 'wget', '-q', '-O', '/dev/null', 'http://127.0.0.1/']
+      interval: 5s
+      timeout: 3s
+      retries: 3
