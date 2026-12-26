@@ -16,6 +16,8 @@ interface SyncInput {
 	joining?: boolean;
 	/** How long each request may take, in milliseconds. */
 	timeout?: number;
+	/** Gives the sync up: nothing is merged once it is aborted. */
+	signal?: AbortSignal;
 }
 
 /** So that a server that never answers does not block later syncs. */
@@ -25,16 +27,17 @@ const ATTEMPTS = 5;
 
 /** Sends a request, and gives the answer if it is one of those `expected` of the service. */
 async function ask(
-	{ fetch, timeout = TIMEOUT }: SyncInput,
+	{ fetch, timeout = TIMEOUT, signal: cancelled }: SyncInput,
 	init: RequestInit,
 	expected: number[]
 ): Promise<{ status: number; text: string }> {
-	const signal = AbortSignal.timeout(timeout);
+	const limit = AbortSignal.timeout(timeout);
+	const signal = cancelled ? AbortSignal.any([limit, cancelled]) : limit;
 	/** The network's own errors, in the app's words. */
 	const reaching = <T>(promise: Promise<T>) =>
 		promise.catch(() => {
 			throw new Error(
-				signal.aborted ? 'The server did not answer in time.' : 'The server could not be reached.'
+				limit.aborted ? 'The server did not answer in time.' : 'The server could not be reached.'
 			);
 		});
 	const response = await reaching(fetch('/sync', { ...init, signal }));
@@ -79,6 +82,7 @@ async function exchange(input: SyncInput, result: { merged: boolean }): Promise<
 		const theirs = response.text;
 		const remote = parseDocument(theirs);
 		if (!remote.ok) throw new Error(remote.error);
+		if (input.signal?.aborted) return true;
 		const mergedDocument = await store.mergeDocument(remote.document, joining ? null : code);
 		// The code is no longer this one: syncing was stopped meanwhile.
 		if (mergedDocument === null) return true;

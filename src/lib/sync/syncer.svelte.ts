@@ -1,5 +1,6 @@
 import { errorMessage } from '#lib/error-message.ts';
 import type { ProgressStore } from '#lib/progress/store.ts';
+import { newCode, readCode } from '#lib/sync/code.ts';
 import { syncOnce } from '#lib/sync/exchange.ts';
 import { type Clock, systemClock } from '#lib/time/clock.ts';
 
@@ -24,6 +25,13 @@ export function createSyncer({
 	let timer: ReturnType<typeof setTimeout> | undefined;
 	let running: Promise<void> | undefined;
 	let again = false;
+	/** The begin or join under way, which stopping cancels: it has no stored code to compare. */
+	let pairing: AbortController | undefined;
+
+	const notify = () => {
+		for (const listener of listeners) listener();
+	};
+	const toServer: typeof fetch = (input, init) => globalThis.fetch(input, init);
 
 	/** Records a successful sync; the sync stands even if its time cannot be stored. */
 	async function succeeded(store: ProgressStore, synced: string) {
@@ -38,12 +46,8 @@ export function createSyncer({
 		const stored = await store.getSyncCode();
 		code = stored;
 		if (stored === null) return;
-		const result = await sync({
-			store,
-			code: stored,
-			fetch: (input, init) => globalThis.fetch(input, init)
-		});
-		if (result.merged) for (const listener of listeners) listener();
+		const result = await sync({ store, code: stored, fetch: toServer });
+		if (result.merged) notify();
 		// Syncing may have been stopped meanwhile, and then there is nothing to report.
 		if ((await store.getSyncCode()) !== stored) return;
 		if (result.error === null) await succeeded(store, stored);
@@ -72,7 +76,45 @@ export function createSyncer({
 		return running;
 	}
 
+	/** A first sync under `chosen`, which is stored only if that succeeds. */
+	async function pair(chosen: string, joining: boolean) {
+		pairing?.abort();
+		const { signal } = (pairing = new AbortController());
+		error = null;
+		try {
+			const store = await getStore();
+			const result = await sync({ store, code: chosen, fetch: toServer, joining, signal });
+			if (result.merged) notify();
+			if (signal.aborted) return;
+			if (result.error !== null) {
+				error = result.error;
+			} else if (await store.setSyncCode(chosen)) {
+				code = chosen;
+				await succeeded(store, chosen);
+			} else {
+				// Another tab started syncing meanwhile: theirs is the code.
+				code = await store.getSyncCode();
+			}
+		} catch (cause) {
+			error = errorMessage(cause);
+		}
+	}
+
 	return {
+		/** Starts syncing under a new code. */
+		begin: () => pair(newCode(), false),
+		/** Starts syncing under a code from another device. */
+		async join(text: string) {
+			const typed = readCode(text);
+			if (typed === null) error = 'That is not a sync code.';
+			else await pair(typed, true);
+		},
+		async stop() {
+			pairing?.abort();
+			clearTimeout(timer);
+			await (await getStore()).clearSyncCode();
+			code = lastSyncAt = error = null;
+		},
 		get code() {
 			return code;
 		},
