@@ -88,8 +88,9 @@ server {
 2. In `src/`, `git fetch --prune origin`.
 3. Resolve `origin/<ref>`, else `<ref>`, to a commit, and check it out detached. (Checking out the
    local `main` would rebuild the old commit every time.)
-4. If the running container is healthy, tag its image `german-web:previous`. An unhealthy one is
-   not tagged, so a second failed deploy cannot overwrite the good copy.
+4. If the running container is healthy and runs a different commit, keep its image, and tag it
+   `german-web:previous` once step 5 succeeds. So a rerun, a failed build or a second failed deploy
+   leaves the good previous copy alone.
 5. `docker compose build --pull`. A failure leaves the old site running.
 6. `docker compose up -d --wait`. This replaces the old container before checking the new one, so a
    failure here can leave the site down. Print the restore command and exit with an error:
@@ -181,3 +182,5 @@ No source changes, so no TDD cycles. The image is first built on the server.
 - The deployment files were also rehearsed on the development machine's rootless Docker before
   handover, publishing on 127.0.0.1 as it cannot bind 172.17.0.1. Port 8060 is the default written
   into `compose.yaml` and the proxy blocks.
+- Step 4 of "Updating" changed after the audit of e675c34 (this commit): tagging before the build
+  made `previous` the running version after a rerun or a failed build.
