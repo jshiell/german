@@ -4,6 +4,13 @@
 	import { formatCode } from '#lib/sync/code.ts';
 
 	let loaded = $state(false);
+	let typed = $state('');
+
+	async function join(event: SubmitEvent) {
+		event.preventDefault();
+		await syncer.join(typed);
+		if (syncer.error === null) typed = '';
+	}
 
 	onMount(async () => {
 		// Storage that cannot be read is reported by the page.
@@ -17,6 +24,18 @@
 {#if loaded}
 	{#if syncer.code === null}
 		<button type="button" onclick={() => syncer.begin()}>Start syncing</button>
+		<form onsubmit={join}>
+			<label>
+				Sync code from another device
+				<input
+					bind:value={typed}
+					autocomplete="off"
+					autocapitalize="characters"
+					spellcheck="false"
+				/>
+			</label>
+			<button type="submit" class="secondary">Join</button>
+		</form>
 	{:else}
 		<p data-testid="sync-code">{formatCode(syncer.code)}</p>
 		<p>

@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test';
+import { expect, test, type Browser, type Page } from '@playwright/test';
 import { mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -42,5 +42,56 @@ test('a site with no sync service says so', async ({ page }) => {
 	await startSyncing(page);
 
 	await expect(page.getByRole('alert')).toHaveText('Not synced: This site has no sync service.');
+	await expect(page.getByTestId('sync-code')).toHaveCount(0);
+});
+
+/** Another device: its own storage, on the same site. */
+async function device(browser: Browser) {
+	const context = await browser.newContext();
+	const page = await context.newPage();
+	await page.goto(`${server.url}/settings`);
+	return page;
+}
+
+const radio = (page: Page, group: string, name: string) =>
+	page.getByRole('group', { name: group }).getByRole('radio', { name, exact: true });
+
+/** Starts syncing on `page` and returns the code it shows. */
+async function codeFrom(page: Page) {
+	await startSyncing(page);
+	await expect(page.getByTestId('sync-code')).toHaveText(CODE);
+	return (await page.getByTestId('sync-code').textContent())!;
+}
+
+async function joinWith(page: Page, code: string) {
+	await page.getByLabel('Sync code from another device').fill(code);
+	await page.getByRole('button', { name: 'Join' }).click();
+}
+
+test('joining with the code brings the other device’s choices across at once', async ({
+	browser
+}) => {
+	const first = await device(browser);
+	await radio(first, 'Level', 'A2').check();
+	await radio(first, 'New cards a day', '20').check();
+	await expect(first.getByText('Card limit saved')).toBeVisible();
+	const code = await codeFrom(first);
+
+	const second = await device(browser);
+	await expect(radio(second, 'Level', 'A2')).not.toBeChecked();
+	await joinWith(second, code);
+
+	await expect(second.getByTestId('sync-code')).toHaveText(code);
+	await expect(radio(second, 'Level', 'A2')).toBeChecked();
+	await expect(radio(second, 'New cards a day', '20')).toBeChecked();
+});
+
+test('a code with nothing stored under it is refused', async ({ page }) => {
+	await page.goto(`${server.url}/settings`);
+	await joinWith(page, '0000-0000-0000-0000');
+
+	await expect(page.getByRole('alert')).toHaveText(
+		'Not synced: No progress is stored under this code.'
+	);
 	await expect(page.getByTestId('sync-code')).toHaveCount(0);
 });

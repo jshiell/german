@@ -9,6 +9,7 @@
 	import { CARD_LIMITS, POINT_LIMITS, type Limits } from '#lib/scheduling/limits.ts';
 	import { requestPersistence, type PersistenceStatus } from '#lib/progress/persistence.ts';
 	import { systemClock } from '#lib/time/clock.ts';
+	import { syncer } from '#lib/sync/browser.ts';
 	import { createSavedChoice } from './saved-choice.svelte.ts';
 	import Sync from './Sync.svelte';
 
@@ -50,6 +51,22 @@
 		}
 		persistence = await requestPersistence(navigator.storage);
 	});
+
+	// A sync can change the choices while the page is open.
+	onMount(() =>
+		syncer.onMerged(async () => {
+			try {
+				const store = await getProgressStore();
+				level.replace(await store.getLevel());
+				const limits = await store.getLimits();
+				cardLimit.replace(limits.cards);
+				pointLimit.replace(limits.points);
+				await refreshReminder();
+			} catch (error) {
+				storeError = errorMessage(error);
+			}
+		})
+	);
 
 	async function importProgress(event: Event & { currentTarget: HTMLInputElement }) {
 		const input = event.currentTarget;
