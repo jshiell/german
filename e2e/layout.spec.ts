@@ -1,4 +1,5 @@
 import { expect, test, type Locator, type Page } from '@playwright/test';
+import { fakeSyncService } from './fake-sync.ts';
 import { pages } from './pages.ts';
 import { importMisses, importRecords, scheduledBrot, SEED_TIME, useUpAllowance } from './seed.ts';
 import { stubSpeech } from './speech.ts';
@@ -613,6 +614,37 @@ test.describe('every control at 320px', () => {
 			await expectInsideViewport(page, page.locator('main a, main button, main input, main label'));
 		});
 	}
+});
+
+test.describe('syncing on Settings at 320px', () => {
+	test.use({ viewport: { width: 320, height: 800 } });
+
+	const overflow = (page: Page) =>
+		page.evaluate(
+			() => document.documentElement.scrollWidth - document.documentElement.clientWidth
+		);
+
+	test('has large tap targets and stays inside the viewport, off and on', async ({ page }) => {
+		await fakeSyncService(page);
+		await page.goto('/settings');
+		const button = (name: string) => page.getByRole('button', { name });
+		const code = page.getByLabel('Sync code from another device');
+		for (const control of [button('Start syncing'), code, button('Join')])
+			await expectTapTarget(control);
+		await expectReadableInput(code);
+
+		await button('Start syncing').click();
+		await expectTapTarget(button('Sync now'));
+		await expectTapTarget(button('Stop syncing'));
+		await expectInsideViewport(
+			page,
+			page
+				.getByTestId('sync-code')
+				.or(page.getByText('Syncing is on'))
+				.or(page.locator('main button'))
+		);
+		expect(await overflow(page)).toBeLessThanOrEqual(0);
+	});
 });
 
 test.describe('a word-order exercise at 320px', () => {

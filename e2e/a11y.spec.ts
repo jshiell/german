@@ -1,5 +1,6 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
+import { fakeSyncService } from './fake-sync.ts';
 import { pages } from './pages.ts';
 import {
 	makeCardsDue,
@@ -294,6 +295,19 @@ for (const colorScheme of ['light', 'dark'] as const) {
 				});
 
 				await expect(page.getByRole('alert')).toContainText('Import failed');
+				await expectNoViolations(page);
+			});
+
+			test('settings with sync on, and with a sync that failed', async ({ page }) => {
+				await fakeSyncService(page);
+				await page.goto('/settings');
+				await page.getByRole('button', { name: 'Start syncing' }).click();
+				await expect(page.getByText(/^Last synced: /)).toBeVisible();
+				await expectNoViolations(page);
+
+				await page.route(/\/sync$/, (route) => route.abort());
+				await page.getByRole('button', { name: 'Sync now' }).click();
+				await expect(page.getByRole('alert')).toContainText('Not synced');
 				await expectNoViolations(page);
 			});
 
