@@ -44,6 +44,8 @@ export function createSyncer({
 		const store = await getStore();
 		// Read for each sync: another tab may have started or stopped syncing.
 		const stored = await store.getSyncCode();
+		// Stopped in another tab: what failed before no longer matters. A failed join stays.
+		if (stored === null && code !== null) error = null;
 		code = stored;
 		if (stored === null) return;
 		const result = await sync({ store, code: stored, fetch: toServer });
@@ -129,6 +131,8 @@ export function createSyncer({
 			const store = await getStore();
 			code = await store.getSyncCode();
 			lastSyncAt = await store.getLastSyncAt();
+			// With syncing off, a failure is of an attempt made before the page was left.
+			if (code === null) error = null;
 		},
 		/** Runs `listener` whenever a sync brings something in. Returns how to remove it. */
 		onMerged(listener: () => void) {

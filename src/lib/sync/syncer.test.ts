@@ -136,6 +136,26 @@ describe('what a sync reports', () => {
 		expect(syncer.error).toBe('Closed.');
 	});
 
+	it('is forgotten once another tab has stopped syncing', async () => {
+		const { syncer } = await paired(failed());
+		await syncer.now();
+		await store.clearSyncCode();
+
+		await syncer.now();
+
+		expect(syncer.error).toBeNull();
+	});
+
+	it('of a join that failed is forgotten when the page is loaded again', async () => {
+		const { syncer } = await paired();
+		await store.clearSyncCode();
+		await syncer.join('hello');
+
+		await syncer.load();
+
+		expect(syncer.error).toBeNull();
+	});
+
 	it('is a success when only the time could not be stored', async () => {
 		const { syncer } = await paired(OK);
 		vi.spyOn(store, 'setLastSyncAt').mockRejectedValue(new Error('full'));
