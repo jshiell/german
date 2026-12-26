@@ -24,6 +24,9 @@ const sortKeys = (_key: string, value: unknown) =>
 		? Object.fromEntries(Object.entries(value).sort(([a], [b]) => compare(a, b)))
 		: value;
 
+/** A value as JSON with the keys of every object sorted. */
+export const canonical = (value: unknown): string => JSON.stringify(value, sortKeys);
+
 /** The one text for this progress: equal progress gives equal text. */
 export function serialise(document: SyncDocument): string {
 	const { records, reviewLog } = document.progress;
@@ -37,7 +40,7 @@ export function serialise(document: SyncDocument): string {
 			)
 		}
 	};
-	return JSON.stringify(ordered, sortKeys);
+	return canonical(ordered);
 }
 
 export type ParsedDocument = { ok: true; document: SyncDocument } | { ok: false; error: string };
