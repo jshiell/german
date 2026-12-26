@@ -4,6 +4,12 @@ Checks only a person can do. Never mark one verified without evidence.
 
 ## Unverified
 
+### The hosted site on real devices (plan 76)
+
+- **Check:** the site served from `german.local.infernus.org` is trusted, works offline, updates and survives a reboot.
+- **Steps:** on a phone, trust the Infernus CA (on iPhone, install the profile and enable full trust) and open the site. Install it and use it with no network. After running `update.sh` with a new commit, close every tab and app window and open it again. Reboot the server.
+- **Expected:** no certificate warning; the installed app works offline; the new version shows after the windows are closed; the site comes back after the reboot.
+
 ### Home page speed on a phone (plan 55)
 
 - **Check:** the home page stays quick with a large review log, including the count of what is due at every level (plan 64), of the weak spots from the whole log (plan 72) and of the forecast, which counts every level a second time (plan 75). Plan 55's part has been timed only in Node; the all-level count has not been timed.
