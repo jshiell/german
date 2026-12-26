@@ -1,6 +1,6 @@
 import 'fake-indexeddb/auto';
 import { randomUUID } from 'node:crypto';
-import { mkdtemp, rm } from 'node:fs/promises';
+import { mkdir, mkdtemp, rm } from 'node:fs/promises';
 import { createServer } from 'node:http';
 import type { AddressInfo } from 'node:net';
 import { tmpdir } from 'node:os';
@@ -123,5 +123,54 @@ describe('when another device got there first', () => {
 			error: 'The progress on the server kept changing. Try again.'
 		});
 		expect(sends).toBe(5);
+	});
+});
+
+describe('joining', () => {
+	const join_ = (store: ProgressStore) =>
+		syncOnce({ store, code: CODE, fetch: toServer, joining: true });
+
+	async function unpaired() {
+		const store = await openProgressStore({ name: `progress-${randomUUID()}` });
+		stores.push(store);
+		return store;
+	}
+
+	it('needs a stored document, so that a mistyped code is an error', async () => {
+		const store = await unpaired();
+		await store.putRecord(cardRecord('essen'));
+
+		expect(await join_(store)).toEqual({
+			merged: false,
+			error: 'No progress is stored under this code.'
+		});
+		expect(requests).toEqual(['GET']);
+	});
+
+	it('merges what is on the device with what is stored', async () => {
+		const phone = await paired();
+		await phone.putRecord(cardRecord('essen'));
+		await sync(phone);
+		const laptop = await unpaired();
+		await laptop.putRecord(cardRecord('trinken'));
+
+		expect(await join_(laptop)).toEqual({ merged: true, error: null });
+
+		expect(await items(laptop)).toEqual(['essen', 'trinken']);
+		await sync(phone);
+		expect(await items(phone)).toEqual(['essen', 'trinken']);
+		expect(await laptop.getSyncCode()).toBeNull();
+	});
+
+	it('is not needed to repair a server that lost the document', async () => {
+		const store = await paired();
+		await store.putRecord(cardRecord('essen'));
+		await sync(store);
+		await rm(dir, { recursive: true });
+		await mkdir(dir);
+		requests.length = 0;
+
+		expect(await sync(store)).toEqual({ merged: false, error: null });
+		expect(requests).toEqual(['GET', 'PUT']);
 	});
 });

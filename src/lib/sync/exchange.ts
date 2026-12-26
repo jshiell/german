@@ -12,6 +12,8 @@ interface SyncInput {
 	store: ProgressStore;
 	code: string;
 	fetch: typeof fetch;
+	/** The code is not stored yet, and was typed in: there has to be a document under it. */
+	joining?: boolean;
 }
 
 const ATTEMPTS = 5;
@@ -27,7 +29,7 @@ async function hashOf(text: string): Promise<string> {
  * fetch and the send, so that it has to be done again.
  */
 async function exchange(
-	{ store, code, fetch }: SyncInput,
+	{ store, code, fetch, joining = false }: SyncInput,
 	result: { merged: boolean }
 ): Promise<boolean> {
 	const Authorization = `Bearer ${code}`;
@@ -37,12 +39,14 @@ async function exchange(
 	});
 	if (response.status === 204) return true;
 
+	if (response.status === 404 && joining) throw new Error('No progress is stored under this code.');
+
 	let base = 'none';
 	if (response.status !== 404) {
 		const theirs = await response.text();
 		const remote = parseDocument(theirs);
 		if (!remote.ok) throw new Error(remote.error);
-		const mergedDocument = await store.mergeDocument(remote.document, code);
+		const mergedDocument = await store.mergeDocument(remote.document, joining ? null : code);
 		// The code is no longer this one: syncing was stopped meanwhile.
 		if (mergedDocument === null) return true;
 		result.merged ||= mergedDocument.changed;
