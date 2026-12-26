@@ -1,4 +1,4 @@
-import { mkdtemp, rm } from 'node:fs/promises';
+import { mkdtemp, readdir, rm } from 'node:fs/promises';
 import { createServer } from 'node:http';
 import type { AddressInfo } from 'node:net';
 import { tmpdir } from 'node:os';
@@ -34,6 +34,7 @@ async function start() {
 	const { port } = server.address() as AddressInfo;
 	const url = `http://127.0.0.1:${port}`;
 	return {
+		request: (init: RequestInit, path = '/sync') => fetch(`${url}${path}`, init),
 		get: (code: string, headers: Record<string, string> = {}) =>
 			fetch(`${url}/sync`, { headers: { Authorization: `Bearer ${code}`, ...headers } }),
 		put: (code: string, body: string, base: string) =>
@@ -62,5 +63,34 @@ describe('a stored document', () => {
 		await server.put(CODE, '{}', 'none');
 
 		expect((await server.get('FEDCBA9876543210')).status).toBe(404);
+	});
+});
+
+describe('the code', () => {
+	it.each([
+		['none', undefined],
+		['not a bearer token', CODE],
+		['too short', 'Bearer 0123456789ABCDE'],
+		['too long', 'Bearer 0123456789ABCDEF0'],
+		['outside the alphabet', 'Bearer 0123456789ABCDEU'],
+		['a path', 'Bearer ../../etc/passwd0']
+	])('is refused when it is %s', async (_name, authorization) => {
+		const server = await start();
+
+		const response = await server.request({
+			headers: authorization === undefined ? {} : { Authorization: authorization }
+		});
+
+		expect(response.status).toBe(401);
+	});
+
+	it('is in no file name', async () => {
+		const server = await start();
+
+		await server.put(CODE, '{}', 'none');
+
+		const names = await readdir(dir);
+		expect(names).toHaveLength(1);
+		expect(names[0]).not.toContain(CODE);
 	});
 });

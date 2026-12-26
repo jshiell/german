@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { closeSync, fsyncSync, openSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
 import type { IncomingMessage, ServerResponse } from 'node:http';
 import { join } from 'node:path';
@@ -31,11 +32,23 @@ async function readBody(request: IncomingMessage): Promise<Buffer> {
 	return Buffer.concat(chunks);
 }
 
+/** 16 characters of Crockford's base 32, as the app sends them. */
+const BEARER = /^Bearer ([0-9A-HJKMNP-TV-Z]{16})$/;
+
+/** Named by the code's hash, so that the files do not give the codes away. */
+function fileFor(dir: string, code: string): string {
+	return join(dir, createHash('sha256').update(code).digest('hex'));
+}
+
 /** Keeps one document per code in `dir`. */
 export function createSyncHandler({ dir }: { dir: string }) {
 	return async (request: IncomingMessage, response: ServerResponse) => {
-		const code = request.headers.authorization?.replace(/^Bearer /, '') ?? '';
-		const file = join(dir, code);
+		const code = BEARER.exec(request.headers.authorization ?? '')?.[1];
+		if (code === undefined) {
+			response.writeHead(401).end();
+			return;
+		}
+		const file = fileFor(dir, code);
 
 		if (request.method === 'PUT') {
 			write(file, await readBody(request));
