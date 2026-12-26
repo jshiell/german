@@ -95,3 +95,31 @@ test('a code with nothing stored under it is refused', async ({ page }) => {
 	);
 	await expect(page.getByTestId('sync-code')).toHaveCount(0);
 });
+
+/** Two devices syncing under one code. */
+async function pair(browser: Browser) {
+	const first = await device(browser);
+	const code = await codeFrom(first);
+	const second = await device(browser);
+	await joinWith(second, code);
+	await expect(second.getByTestId('sync-code')).toHaveText(code);
+	return { first, second };
+}
+
+const sent = (page: Page) =>
+	page.waitForResponse((response) => response.request().method() === 'PUT' && response.ok());
+
+const syncNow = (page: Page) => page.getByRole('button', { name: 'Sync now' }).click();
+
+test('“Sync now” on both brings a later change across', async ({ browser }) => {
+	const { first, second } = await pair(browser);
+
+	await radio(first, 'Level', 'B1').check();
+	await expect(first.getByText('Level saved')).toBeVisible();
+	const arrived = sent(first);
+	await syncNow(first);
+	await arrived;
+	await syncNow(second);
+
+	await expect(radio(second, 'Level', 'B1')).toBeChecked();
+});

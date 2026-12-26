@@ -45,6 +45,7 @@
 		{#if syncer.lastSyncAt !== null}
 			<p class="status">Last synced: {new Date(syncer.lastSyncAt).toLocaleString()}</p>
 		{/if}
+		<button type="button" onclick={() => syncer.now()}>Sync now</button>
 	{/if}
 
 	{#if syncer.error}
