@@ -6,6 +6,6 @@
 		"erasableSyntaxOnly": true,
 		"noUncheckedIndexedAccess": true
 	},
-	"include": ["src/**/*", "e2e/**/*", "scripts/**/*", "*.config.ts", "*.config.js"],
+	"include": ["src/**/*", "e2e/**/*", "scripts/**/*", "deploy/**/*", "*.config.ts", "*.config.js"],
 	"exclude": ["node_modules", "build", ".svelte-kit", "src/service-worker"]
 }

@@ -9,7 +9,7 @@ export default defineConfig({
 		createContentPlugin({ dir: process.env.CONTENT_DIR ?? 'content' })
 	],
 	test: {
-		include: ['src/**/*.test.ts'],
+		include: ['src/**/*.test.ts', 'deploy/**/*.test.ts'],
 		environment: 'node'
 	}
 });
