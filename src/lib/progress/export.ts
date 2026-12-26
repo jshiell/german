@@ -36,6 +36,16 @@ function migrate(json: unknown, migrations: Migrations): unknown {
 	return data;
 }
 
+/** Migrates and checks an export already parsed from its JSON. */
+export function readExport(json: unknown, migrations: Migrations = MIGRATIONS): ParseResult {
+	const parsed = ProgressExportSchema.safeParse(migrate(json, migrations));
+	if (!parsed.success) {
+		const [issue] = parsed.error.issues;
+		return { ok: false, error: `${issue?.path.join('.') || 'file'}: ${issue?.message}` };
+	}
+	return { ok: true, data: parsed.data };
+}
+
 export function parseExport(text: string, migrations: Migrations = MIGRATIONS): ParseResult {
 	let json: unknown;
 	try {
@@ -44,10 +54,5 @@ export function parseExport(text: string, migrations: Migrations = MIGRATIONS): 
 		return { ok: false, error: 'The file is not valid JSON.' };
 	}
 
-	const parsed = ProgressExportSchema.safeParse(migrate(json, migrations));
-	if (!parsed.success) {
-		const [issue] = parsed.error.issues;
-		return { ok: false, error: `${issue?.path.join('.') || 'file'}: ${issue?.message}` };
-	}
-	return { ok: true, data: parsed.data };
+	return readExport(json, migrations);
 }
