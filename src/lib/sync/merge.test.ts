@@ -102,3 +102,26 @@ describe('merging records', () => {
 		expect(written(suspendedLater, reviewed)).toEqual([merged]);
 	});
 });
+
+describe('merging the review log', () => {
+	const entry = (at: number, grade: 'good' | 'again' = 'good') => ({
+		key: 'card:essen:de-en',
+		at,
+		grade
+	});
+	const added = (mine: ReturnType<typeof entry>[], theirs: ReturnType<typeof entry>[]) =>
+		changesFrom(document({ reviewLog: mine }), document({ reviewLog: theirs })).reviewLog;
+
+	it('adds the entries this device lacks', () => {
+		expect(added([entry(1)], [entry(1), entry(2), entry(1, 'again')])).toEqual([
+			entry(2),
+			entry(1, 'again')
+		]);
+		expect(added([entry(1), entry(2)], [entry(1)])).toEqual([]);
+	});
+
+	it('keeps the larger number of copies of a repeated entry', () => {
+		expect(added([entry(1)], [entry(1), entry(1), entry(1)])).toEqual([entry(1), entry(1)]);
+		expect(added([entry(1), entry(1)], [entry(1)])).toEqual([]);
+	});
+});

@@ -1,10 +1,11 @@
-import type { ProgressRecord } from '#lib/progress/schema.ts';
+import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
 import { parseSchedule } from '#lib/scheduling/schedule.ts';
 import { canonical, type SyncDocument } from '#lib/sync/document.ts';
 
 /** What a device has to write to hold the merge of its own document and the server's. */
 export interface Changes {
 	records: ProgressRecord[];
+	reviewLog: ReviewLogEntry[];
 }
 
 const lastReview = (record: ProgressRecord) =>
@@ -17,6 +18,18 @@ function mergeRecord(local: ProgressRecord, remote: ProgressRecord): ProgressRec
 	return { ...later, schedule: reviewed.schedule };
 }
 
+/** The entries of `remote` beyond the number of copies of each that `local` holds. */
+function missingEntries(local: ReviewLogEntry[], remote: ReviewLogEntry[]): ReviewLogEntry[] {
+	const held = new Map<string, number>();
+	for (const entry of local) held.set(canonical(entry), (held.get(canonical(entry)) ?? 0) + 1);
+	return remote.filter((entry) => {
+		const id = canonical(entry);
+		const copies = held.get(id) ?? 0;
+		held.set(id, copies - 1);
+		return copies <= 0;
+	});
+}
+
 export function changesFrom(local: SyncDocument, remote: SyncDocument): Changes {
 	const mine = new Map(local.progress.records.map((record) => [record.key, record]));
 	const records = remote.progress.records.flatMap((theirs) => {
@@ -25,5 +38,8 @@ export function changesFrom(local: SyncDocument, remote: SyncDocument): Changes 
 		const merged = mergeRecord(own, theirs);
 		return canonical(merged) === canonical(own) ? [] : [merged];
 	});
-	return { records };
+	return {
+		records,
+		reviewLog: missingEntries(local.progress.reviewLog, remote.progress.reviewLog)
+	};
 }
