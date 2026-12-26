@@ -7,7 +7,7 @@ Checks only a person can do. Never mark one verified without evidence.
 ### The hosted site on real devices (plan 76)
 
 - **Check:** the site served from `german.local.infernus.org` is trusted, works offline, updates and survives a reboot.
-- **Steps:** on a phone, trust the Infernus CA (on iPhone, install the profile and enable full trust) and open the site. Install it and use it with no network. After running `update.sh` with a new commit, close every tab and app window and open it again. Reboot the server.
+- **Steps:** on a phone, trust the Infernus CA (on iPhone, install the profile and enable full trust) and open the site. Install it and use it with no network. After running `./deploy/update.sh` with a new commit, close every tab and app window and open it again. Reboot the server.
 - **Expected:** no certificate warning; the installed app works offline; the new version shows after the windows are closed; the site comes back after the reboot.
 
 ### Home page speed on a phone (plan 55)

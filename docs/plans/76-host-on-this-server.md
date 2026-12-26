@@ -25,6 +25,8 @@ No source changes are needed. A fresh clone builds with `npm ci && npm run build
 
 ## Deployment directory
 
+**Replaced by plan 77:** the files are in `deploy/` in this repository.
+
 On the server, beside the other services, as its own local git repository:
 
 ```
@@ -128,7 +130,7 @@ it. Browsers switch to a new version once every tab and app window has been clos
 Recommended answers; override any at approval.
 
 - **Which machine runs it?** `funnyitworkedlasttime` (confirmed).
-- **Where do the deployment files live?** On the server, outside this repository.
+- **Replaced by plan 77.** **Where do the deployment files live?** On the server, outside this repository.
 - **Where is the source taken from?** `git@github.com:jshiell/german.git`, so only pushed commits are
   deployed. The server's SSH key has access (confirmed); the user holding it runs `update.sh` and
   needs Docker permission.
@@ -153,12 +155,12 @@ directory, and the proxy's Compose service name.
 
 No source changes, so no TDD cycles. The image is first built on the server.
 
-1. Write the deployment files and hand them over.
+1. **Replaced by plan 77.** Write the deployment files and hand them over.
 2. Commit the user-only checks to `docs/manual-checks.md`, not yet pushed: on a phone, trust the CA
    (on iPhone, install the profile and enable full trust) and open the site with no warning; install
    the app and use it offline; after an update, close every window and see the new version; the site
    comes back after a server reboot.
-3. On the server: create the directory, `git init`, clone `src/`, pick a free port (`ss -ltn`, and
+3. **Replaced by plan 77.** On the server: create the directory, `git init`, clone `src/`, pick a free port (`ss -ltn`, and
    check the other Compose files, as stopped services do not show), run `./update.sh`.
 4. Check with `curl` against `http://172.17.0.1:<port>`:
 
@@ -171,11 +173,11 @@ No source changes, so no TDD cycles. The image is first built on the server.
    | a real `/_app/immutable/` script, asking for gzip | 200, gzipped | one year, `immutable` | JavaScript |
    | `/_app/immutable/x.js` | 404 | none | any |
 
-5. Check updating: push step 2's commit (you), run `./update.sh`, and see the printed hash equal
+5. **Replaced by plan 77.** Check updating: push step 2's commit (you), run `./update.sh`, and see the printed hash equal
    `origin/main`; a bad ref and a failed build (temporary `RUN false`) each leave the site up; the
    restore command and `./update.sh <older commit>` work. Finish on `main`.
 6. Make the proxy change, then repeat step 4 over HTTPS.
-7. Update `docs/deploy.md`: the nginx rule is verified, and where the site is hosted.
+7. **Replaced by plan 77.** Update `docs/deploy.md`: the nginx rule is verified, and where the site is hosted.
 
 ## Deviations
 

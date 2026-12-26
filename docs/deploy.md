@@ -31,7 +31,23 @@ These come from each host's documentation and have not been run against a real d
 - nginx: `location / { try_files $uri /200.html; }`.
 - Caddy: `try_files {path} /200.html`.
 
-No host-specific file is committed. Add the one for the chosen host when deploying.
+For these hosts, add the file for the chosen one when deploying.
+
+## With Docker
+
+`deploy/` holds everything that builds and runs the site in a container: `Dockerfile` and its `Dockerfile.dockerignore`, `nginx.conf`, `compose.yaml` and `update.sh`. The nginx rules in `deploy/nginx.conf` have been run in this container.
+
+The container serves plain HTTP on port 8060, by default on `172.17.0.1`, the Docker bridge address of a standard Linux install. Put a reverse proxy that provides HTTPS in front of it. On a machine without that address, export `GERMAN_BIND` in the shell for every command below and for every `docker compose` command:
+
+```sh
+export GERMAN_BIND=127.0.0.1
+```
+
+Deploy from a clone kept only for this. The script checks out what it deploys, which detaches `HEAD`, and it refuses to run with uncommitted or untracked files, because they would be built into the image.
+
+- **First deploy and updates:** `./deploy/update.sh` deploys `origin/main`. It prints the commit that was running and the one now deployed. A failed build leaves the running site as it is.
+- **Rollback:** `./deploy/update.sh <branch, tag or commit>` rebuilds that commit. It reaches back to the commit that added `deploy/update.sh`, and uses that commit's own script and `compose.yaml`.
+- **Restore:** if the new container does not become healthy, the script prints a command that checks out the previous commit and starts the image already built from it. Run it from the root of the clone. A first deploy has nothing to restore.
 
 ## Offline use
 

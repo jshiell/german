@@ -101,3 +101,11 @@ None. No app text changes. `src/readme.test.ts:111` expects the README to link `
 which is unchanged.
 
 ## Deviations
+
+- The branch was made from `plan-76-hosting`, not `main`, because this plan builds on it. Merging
+  brings plan 76's commits to `main` too.
+- `57780b0`: the script and the printed restore command run `up` with `--force-recreate`. Without it,
+  a rerun of the same commit moved `german-web` to a new image and left the old container running on
+  an image that no longer existed, so the next deploy failed at `docker tag`.
+- `57780b0`: if the running image cannot be tagged, the script carries on and keeps the older
+  `previous` (found by an interrupted run).
