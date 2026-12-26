@@ -14,7 +14,8 @@ wanted.
 
 From `docs/deploy.md` and `src/lib/offline/cache.ts`:
 
-- Static files only. No server code, database or volume.
+- Static files only. No server code, database or volume. **Replaced by plan 78**, which adds a
+  sync service and its volume.
 - A path that is not a file gets `/200.html` with status 200. No trailing-slash redirects.
 - A missing build file must be a 404, not the app page.
 - HTTPS with a trusted certificate, or the service worker does not run.
@@ -117,7 +118,7 @@ it. Browsers switch to a new version once every tab and app window has been clos
   image has).
 - Back up the proxy config, then add two server blocks copied from an existing service: port 80
   redirects to 443, which uses the shared certificate and passes to `http://172.17.0.1:<port>`.
-  `client_max_body_size` is not needed.
+  `client_max_body_size` is not needed. **Replaced by plan 78:** it is, at `32m`.
 - Test in a one-off container, as the running one may still see an old copy of the file:
   `docker compose run --rm --no-deps <service> nginx -T | grep -F german.local.infernus.org`. It
   must report no error and print the name.
@@ -143,7 +144,8 @@ Recommended answers; override any at approval.
 - **Automatic updates, CI, registry?** None.
 - **Host name?** `german.local.infernus.org`. Progress is stored per origin, so changing it later
   means exporting and importing progress.
-- **Access control?** None added. No user data is held on the server.
+- **Access control?** None added. No user data is held on the server. **Replaced by plan
+  78:** the progress of anyone who syncs is.
 - **Who works on the server?** You run the server commands; the files and commands are handed over.
 
 ## Still unknown

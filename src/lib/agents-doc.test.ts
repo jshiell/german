@@ -31,7 +31,7 @@ const EXCLUDED_SOURCES = ['src/lib/agents-doc.test.ts', 'AGENTS.md'];
 
 function isSourceFile(file: string): boolean {
 	if (EXCLUDED_SOURCES.includes(file)) return false;
-	if (/^(src|e2e|scripts)\//.test(file)) return true;
+	if (/^(src|e2e|scripts|deploy\/sync)\//.test(file)) return true;
 	return !file.includes('/') && !file.endsWith('.md') && !file.includes('lock');
 }
 

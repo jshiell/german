@@ -1,6 +1,6 @@
 # Deployment
 
-The site is a static single-page app. `npm run build` writes it to `build/`. There is no server code.
+The site is a static single-page app. `npm run build` writes it to `build/`. The site itself needs no server code; only the optional [syncing](#syncing) does.
 
 ## What the host must do
 
@@ -35,9 +35,9 @@ For these hosts, add the file for the chosen one when deploying.
 
 ## With Docker
 
-`deploy/` holds everything that builds and runs the site in a container: `Dockerfile` and its `Dockerfile.dockerignore`, `nginx.conf`, `compose.yaml` and `update.sh`. The nginx rules in `deploy/nginx.conf` have been run in this container.
+`deploy/` holds everything that builds and runs the site in a container: `Dockerfile` and its `Dockerfile.dockerignore`, `nginx.conf`, `compose.yaml`, `update.sh` and `sync/`. Compose runs two services from the one image: `web`, the site, and `sync`. The nginx rules in `deploy/nginx.conf` have been run in this container.
 
-The container serves plain HTTP on port 8060, by default on `172.17.0.1`, the Docker bridge address of a standard Linux install. Put a reverse proxy that provides HTTPS in front of it. On a machine without that address, export `GERMAN_BIND` in the shell for every command below and for every `docker compose` command:
+The container serves plain HTTP on port 8060, by default on `172.17.0.1`, the Docker bridge address of a standard Linux install. Put a reverse proxy that provides HTTPS in front of it, and let it take request bodies of 32 MB (in nginx, `client_max_body_size 32m;`). On a machine without that address, export `GERMAN_BIND` in the shell for every command below and for every `docker compose` command:
 
 ```sh
 export GERMAN_BIND=127.0.0.1
@@ -47,7 +47,16 @@ Deploy from a clone kept only for this. The script checks out what it deploys, w
 
 - **First deploy and updates:** `./deploy/update.sh` deploys `origin/main`. It prints the commit that was running and the one now deployed. A failed build leaves the running site as it is.
 - **Rollback:** `./deploy/update.sh <branch, tag or commit>` rebuilds that commit. It reaches back to the commit that added `deploy/update.sh`, and runs it with that commit's `compose.yaml`. A run that changes `update.sh`, forwards or back, still uses the old script; the new one applies from the next run.
-- **Restore:** if the new container does not become healthy, the script prints a command that checks out the previous commit and starts the image already built from it. Run it from the root of the clone. A first deploy has nothing to restore.
+- **Restore:** if a new container does not become healthy, the script prints a command that checks out the previous commit and starts the image already built from it. Run it from the root of the clone. A first deploy has nothing to restore.
+
+## Syncing
+
+The `sync` service keeps one file for each sync code in the `progress` volume of the Compose project. nginx passes `/sync` to it; the site works without it. Devices need HTTPS, or localhost.
+
+- **Copying the data out**, to a directory outside the clone (in it, the copy would stop the next deploy): `docker compose -f deploy/compose.yaml cp sync:/srv/progress /path/to/copy`.
+- **Deleting it:** `docker compose down -v` removes the volume. `update.sh` never does. Devices keep their own progress, and one that is still syncing stores it again.
+- **Rollback:** deploying a commit with no `sync` service removes its container and keeps the volume. After a rollback past a change of the document or export version, devices that have the newer one stop syncing until it is deployed again.
+- **Going back to a backup for good:** stop syncing on every device, import the backup on every device, then start syncing with a new code.
 
 ## Offline use
 
@@ -67,4 +76,4 @@ Safari deletes script-written storage, IndexedDB included, for a site that has n
 - It asks the browser for persistent storage with `navigator.storage.persist()`. Whether a granted request exempts a site from the 7-day deletion is unverified, as is how an installed app is treated.
 - It reminds the learner to export after 14 days without an export.
 
-Data Safari has already deleted cannot be recovered. **The export file is the only backup.**
+Data Safari has already deleted cannot be recovered from the browser. **The export file is the only backup:** the copy kept for syncing follows every change, a mistake included.

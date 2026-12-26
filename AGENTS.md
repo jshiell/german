@@ -1,6 +1,6 @@
 # German review site
 
-German review site (A1–B2): flashcards, and grammar gap and word-order exercises, in text with German read aloud by the browser. Roadmap: `docs/plans/1-german-review-site.md`. SvelteKit 3 SPA, local-first, no server in v1.
+German review site (A1–B2): flashcards, and grammar gap and word-order exercises, in text with German read aloud by the browser. Roadmap: `docs/plans/1-german-review-site.md`. SvelteKit 3 SPA, local-first; the only server code is the optional sync service in `deploy/sync/`.
 
 ## Verify gate
 
@@ -19,6 +19,7 @@ Read the file for an area before planning or changing it. More than one row can 
 | `src/lib/flashcards/`, `src/lib/grammar/`, `src/lib/study/`, `src/lib/review/`, `src/lib/scheduling/`, `src/lib/SessionDone.svelte`, `src/routes/flashcards/`, `src/routes/grammar/`, `src/routes/review/`, `src/routes/weak-spots/` | `docs/agents/study.md`                |
 | Any page or layout in `src/routes/` (including `src/routes/+page.svelte`), `src/lib/stats/`, `src/lib/glossary/`, `src/lib/search/`, `src/lib/speech/`, `src/lib/focus.ts`, `src/lib/WithLevel.svelte`, `src/app.css`, `e2e/`        | `docs/agents/ui.md`                   |
 | `src/service-worker/`, `src/lib/offline/`, `static/`, or anything cached for offline use                                                                                                                                             | `docs/agents/ui.md`                   |
+| `src/lib/sync/`, `deploy/sync/`, or anything sent between devices                                                                                                                                                                    | `docs/agents/sync.md`                 |
 
 ## Rules that apply everywhere
 

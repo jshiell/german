@@ -2,7 +2,7 @@
 
 A German review site for levels A1 to B2: text, with German read aloud where your browser has a German voice. It has flashcards (German to English, and English to German with typed answers) and grammar gap and word-order exercises, scheduled with spaced repetition.
 
-It is a SvelteKit single-page app that runs entirely in the browser. There is no server, no account and no web fonts, and the only image is the app icon. Speech comes from the browser’s own voices, preferring one on your device; if it only has an online German voice, the text to be read is sent to that voice’s vendor. After the first visit it works offline. Your progress is stored on your device, so the export file is your only backup.
+It is a SvelteKit single-page app that runs entirely in the browser. There is no account and no web fonts, and the only image is the app icon. Speech comes from the browser’s own voices, preferring one on your device; if it only has an online German voice, the text to be read is sent to that voice’s vendor. After the first visit it works offline. Your progress is stored on your device. Syncing between devices is optional and needs the small service that comes with the Docker deployment; with or without it, the export file is your only backup.
 
 ## Usage
 
@@ -42,6 +42,7 @@ The build is static files in `build/`. Any host works if it returns `200.html` f
 - Offline and installing: shortly after the first visit, once the app has been stored, the site works with no network. To install it, use your browser's install button or "Add to Home Screen". On iPhone the installed app may keep its own storage, separate from Safari (unverified), so export your progress first and import it in the installed app.
 - Updates: a launch downloads a new version in the background, and it takes over once every tab and app window is then closed. This applies locally too: a rebuilt `build/` served on the same port shows the old version until both have happened.
 - Backing up: Settings can export your progress to a file and import it again. Progress lives only in this browser, so export regularly. The file also holds your level and daily limits. An older copy of the site cannot read a newer backup, so update the app before importing a backup made by a newer one.
+- Syncing: on a site deployed with Docker, “Start syncing” in Settings shows a code; enter it under Settings on your other devices to share progress, the level and the daily limits. The app syncs when it opens, comes back into view or goes out of it, comes online, and shortly after you study. Anyone who has the code can read and change your progress. The server’s copy is not a backup, as a mistake syncs to it too. Importing while syncing adds back what your other devices have. To go back to a backup for good: stop syncing on every device, import the backup on every device, then start syncing with a new code.
 
 ## Development
 
@@ -59,7 +60,7 @@ Install the browser once with `npx playwright install chromium`. `npm run format
 
 ### Tests
 
-- Unit tests sit next to the code as `src/**/*.test.ts`.
+- Unit tests sit next to the code as `src/**/*.test.ts` and `deploy/**/*.test.ts`.
 - End-to-end tests are in `e2e/*.spec.ts`. They use a small, fully reviewed fixture, not the real content.
 
 ### Adding content
@@ -97,3 +98,5 @@ flowchart LR
 **Domain logic.** `src/lib` holds the behaviour, kept free of the UI and tested on its own: `flashcards` and `grammar` build study queues and sessions, `review` mixes what is due from both and finds the weak spots, `marking` checks typed answers, `scheduling` wraps `ts-fsrs` for spaced repetition, `stats` computes the streak, progress, what is due and the forecast of coming reviews, `search` looks up words and grammar points, `speech` reads German aloud, and `time` supplies an injected clock and local-day arithmetic so tests control time.
 
 **Progress.** Progress is stored in IndexedDB behind the `ProgressStore` interface in `src/lib/progress`. The export file carries a schema version, with a migration step for each older version, and is the only backup.
+
+**Sync.** Off unless turned on. `src/lib/sync` merges this device’s progress with a copy kept by the service in `deploy/sync`, which only stores it. See [docs/agents/sync.md](docs/agents/sync.md).

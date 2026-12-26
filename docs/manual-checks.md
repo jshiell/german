@@ -4,6 +4,18 @@ Checks only a person can do. Never mark one verified without evidence.
 
 ## Unverified
 
+### Syncing on the real server and devices (plan 78)
+
+- **Check:** two devices share progress through the hosted site. The service has only been rehearsed on a rootless Docker bound to `127.0.0.1`, without the HTTPS proxy.
+- **Steps:** add `client_max_body_size 32m;` to the site's HTTPS block in `/var/nginx` and deploy. Without it, nginx's 1 MB default refuses the progress after, say, 1500 cards and 8000 reviews. Turn syncing on in Settings on a laptop and enter the code on a phone. Study on one, leave the app, and open the other. Then do the same with the phone in flight mode while studying, and back online.
+- **Expected:** home on the other device shows the new numbers, both times.
+
+### Speed while syncing (plan 78)
+
+- **Check:** a sync does not hold up studying.
+- **Steps:** on a phone with a few thousand reviews imported and syncing on, study for some minutes.
+- **Expected:** no wait is noticeable when a sync runs.
+
 ### Deploying on the server (plan 77)
 
 - **Check:** `deploy/update.sh` works with the server's Docker, which has only been rehearsed on a rootless one bound to `127.0.0.1`.
