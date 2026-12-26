@@ -9,6 +9,8 @@ import { createSyncHandler } from './documents.ts';
 
 const CODE = '0123456789ABCDEF';
 
+const hashOf = (text: string) => createHash('sha256').update(text).digest('hex');
+
 let dir: string;
 const stops: (() => Promise<void>)[] = [];
 
@@ -116,8 +118,6 @@ describe('every answer', () => {
 });
 
 describe('a device that says what it has', () => {
-	const hashOf = (text: string) => createHash('sha256').update(text).digest('hex');
-
 	it('gets nothing when that is what is stored', async () => {
 		const server = await start();
 		await server.put(CODE, '{"a":"ü"}', 'none');
@@ -136,5 +136,49 @@ describe('a device that says what it has', () => {
 
 		expect(response.status).toBe(200);
 		expect(await response.text()).toBe('{}');
+	});
+});
+
+describe('a send from an out-of-date base', () => {
+	it.each([
+		['another document', hashOf('[]')],
+		['none, over an existing document', 'none']
+	])('is refused and changes nothing: %s', async (_name, base) => {
+		const server = await start();
+		await server.put(CODE, '{}', 'none');
+
+		const response = await server.put(CODE, '{"late":1}', base);
+
+		expect(response.status).toBe(409);
+		expect(await (await server.get(CODE)).text()).toBe('{}');
+	});
+
+	it('is refused when nothing is stored', async () => {
+		const server = await start();
+
+		expect((await server.put(CODE, '{}', hashOf('[]'))).status).toBe(409);
+		expect((await server.get(CODE)).status).toBe(404);
+	});
+
+	it('replaces the document it was based on', async () => {
+		const server = await start();
+		await server.put(CODE, '{}', 'none');
+
+		const response = await server.put(CODE, '[1]', hashOf('{}'));
+
+		expect(response.status).toBe(204);
+		expect(await (await server.get(CODE)).text()).toBe('[1]');
+	});
+
+	it('is one of two sends from the same base', async () => {
+		const server = await start();
+		await server.put(CODE, '{}', 'none');
+
+		const answers = await Promise.all([
+			server.put(CODE, '[1]', hashOf('{}')),
+			server.put(CODE, '[2]', hashOf('{}'))
+		]);
+
+		expect(answers.map((a) => a.status).sort()).toEqual([204, 409]);
 	});
 });

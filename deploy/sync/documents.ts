@@ -56,7 +56,14 @@ export function createSyncHandler({ dir }: { dir: string }) {
 		const file = fileFor(dir, code);
 
 		if (request.method === 'PUT') {
-			write(file, await readBody(request));
+			const body = await readBody(request);
+			// Nothing is awaited from here on, so that two sends cannot both see the same base.
+			const stored = read(file);
+			if (request.headers['sync-base'] !== (stored === null ? 'none' : hashOf(stored))) {
+				response.writeHead(409).end();
+				return;
+			}
+			write(file, body);
 			response.writeHead(204).end();
 			return;
 		}
