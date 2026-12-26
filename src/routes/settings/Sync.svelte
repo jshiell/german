@@ -13,9 +13,12 @@
 	}
 
 	onMount(async () => {
-		// Storage that cannot be read is reported by the page.
-		await syncer.load().catch(() => {});
-		loaded = true;
+		try {
+			await syncer.load();
+			loaded = true;
+		} catch {
+			// The page reports storage that cannot be read, and then there is nothing to offer here.
+		}
 	});
 </script>
 

@@ -3,6 +3,8 @@ import { mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { createSyncHandler } from '../deploy/sync/documents.ts';
+import { pages } from './pages.ts';
+import { recordCount } from './seed.ts';
 import { serve } from './serve.ts';
 
 const CODE = /^([0-9A-HJKMNP-TV-Z]{4}-){3}[0-9A-HJKMNP-TV-Z]{4}$/;
@@ -150,4 +152,81 @@ test('the warning about importing shows only while syncing', async ({ page }) =>
 
 	await page.getByRole('button', { name: 'Stop syncing' }).click();
 	await expect(warning).toHaveCount(0);
+});
+
+/** Opens the study screen with a clock the test can move, and grades one card. */
+async function gradeACard(page: Page) {
+	await page.clock.install();
+	await page.goto(`${server.url}/flashcards/a1-food/study`);
+	await page.getByRole('button', { name: 'Reveal' }).click();
+	await page.getByRole('button', { name: 'Easy' }).click();
+	await expect.poll(() => recordCount(page)).toBe(1);
+}
+
+test('a graded card is sent 30 seconds later, and arrives when the other app opens', async ({
+	browser
+}) => {
+	const { first, second } = await pair(browser);
+	await gradeACard(first);
+
+	const arrived = sent(first);
+	await first.clock.fastForward(30_000);
+	await arrived;
+	await second.reload();
+
+	await expect.poll(() => recordCount(second)).toBe(1);
+});
+
+test('going out of view sends a change, and coming online fetches it', async ({ browser }) => {
+	const { first, second } = await pair(browser);
+	await gradeACard(first);
+
+	const arrived = sent(first);
+	await first.evaluate(() => document.dispatchEvent(new Event('visibilitychange')));
+	await arrived;
+	await second.evaluate(() => window.dispatchEvent(new Event('online')));
+
+	await expect.poll(() => recordCount(second)).toBe(1);
+});
+
+test('studying works, with no alert, while the server cannot be reached', async ({ browser }) => {
+	const { first } = await pair(browser);
+	await first.route(/\/sync$/, (route) => route.abort());
+
+	await gradeACard(first);
+	const tried = first.waitForEvent('requestfailed');
+	await first.clock.fastForward(30_000);
+	await tried;
+
+	await expect(first.getByRole('button', { name: 'Reveal' })).toBeVisible();
+	await expect(first.getByRole('alert')).toHaveCount(0);
+});
+
+test('with sync off no page asks the server', async ({ page }) => {
+	test.slow();
+	const asked: string[] = [];
+	page.on('request', (request) => {
+		if (new URL(request.url()).pathname === '/sync') asked.push(page.url());
+	});
+
+	for (const [path, , loaded] of pages) {
+		await page.goto(`${server.url}${path}`);
+		await expect(loaded(page)).toBeVisible();
+		await page.waitForLoadState('networkidle');
+	}
+
+	expect(asked).toEqual([]);
+});
+
+test('storage that cannot be opened is not also reported as a failed sync', async ({ page }) => {
+	await page.addInitScript(() => {
+		indexedDB.open = () => {
+			throw new Error('blocked');
+		};
+	});
+	await page.goto('/settings');
+	await expect(page.getByTestId('persistence-status')).not.toBeEmpty();
+
+	await expect(page.getByRole('alert')).toHaveText('Progress storage is unavailable: blocked');
+	await expect(page.getByRole('button', { name: 'Start syncing' })).toHaveCount(0);
 });
