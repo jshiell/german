@@ -424,3 +424,79 @@ export function runSyncDocumentContract(name: string, makeHandle: () => StoreHan
 		});
 	});
 }
+
+export function runSyncStateContract(name: string, makeHandle: () => StoreHandle) {
+	describe(`${name} sync state contract`, () => {
+		const CODE = '0123456789ABCDEF';
+		const OTHER = 'FEDCBA9876543210';
+
+		it('has no code and no last sync at first', async () => {
+			const store = await makeHandle().open();
+
+			expect(await store.getSyncCode()).toBeNull();
+			expect(await store.getLastSyncAt()).toBeNull();
+			store.close();
+		});
+
+		it('keeps both after a reopen and an import', async () => {
+			const handle = makeHandle();
+			const first = await handle.open();
+			expect(await first.setSyncCode(CODE)).toBe(true);
+			await first.setLastSyncAt(500, CODE);
+			await first.replaceAll(await first.exportData('2026-01-01T00:00:00.000Z'));
+			first.close();
+
+			const second = await handle.open();
+
+			expect(await second.getSyncCode()).toBe(CODE);
+			expect(await second.getLastSyncAt()).toBe(500);
+			second.close();
+		});
+
+		it('can be cleared', async () => {
+			const store = await makeHandle().open();
+			await store.setSyncCode(CODE);
+			await store.setLastSyncAt(500, CODE);
+
+			await store.clearSyncCode();
+
+			expect(await store.getSyncCode()).toBeNull();
+			expect(await store.getLastSyncAt()).toBeNull();
+			store.close();
+		});
+
+		it('is in neither the export nor the sync document', async () => {
+			const store = await makeHandle().open();
+			await store.setSyncCode(CODE);
+			await store.setLastSyncAt(500, CODE);
+
+			const data = await store.exportData('2026-01-01T00:00:00.000Z');
+			const document = await store.syncDocument();
+
+			expect(JSON.stringify([data, document])).not.toContain(CODE);
+			expect(JSON.stringify([data, document])).not.toContain('500');
+			store.close();
+		});
+
+		it('does not replace a stored code', async () => {
+			const store = await makeHandle().open();
+			await store.setSyncCode(CODE);
+
+			expect(await store.setSyncCode(OTHER)).toBe(false);
+			expect(await store.getSyncCode()).toBe(CODE);
+			store.close();
+		});
+
+		it('records a sync only for the code still stored', async () => {
+			const store = await makeHandle().open();
+			await store.setLastSyncAt(100, CODE);
+			expect(await store.getLastSyncAt()).toBeNull();
+			await store.setSyncCode(CODE);
+
+			await store.setLastSyncAt(200, OTHER);
+
+			expect(await store.getLastSyncAt()).toBeNull();
+			store.close();
+		});
+	});
+}

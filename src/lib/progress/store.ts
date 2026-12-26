@@ -25,6 +25,14 @@ export interface ProgressStore {
 	hasProgress(): Promise<boolean>;
 	getLevel(): Promise<Level | null>;
 	setLevel(level: Level): Promise<void>;
+	getSyncCode(): Promise<string | null>;
+	/** Stores the code only if none is stored, and says whether it did. */
+	setSyncCode(code: string): Promise<boolean>;
+	/** Removes the code and the time of the last sync. */
+	clearSyncCode(): Promise<void>;
+	getLastSyncAt(): Promise<number | null>;
+	/** Records a sync, unless `code` is no longer the stored one. */
+	setLastSyncAt(at: number, code: string): Promise<void>;
 	/** What a sync exchanges, from one transaction. */
 	syncDocument(): Promise<SyncDocument>;
 	close(): void;

@@ -8,7 +8,8 @@ import { openProgressStore } from '#lib/progress/idb-store.ts';
 import {
 	cardRecord,
 	runProgressStoreContract,
-	runSyncDocumentContract
+	runSyncDocumentContract,
+	runSyncStateContract
 } from '#lib/progress/store.contract.ts';
 
 const newName = () => `progress-${randomUUID()}`;
@@ -19,6 +20,11 @@ runProgressStoreContract('IndexedDB store', () => {
 });
 
 runSyncDocumentContract('IndexedDB store', () => {
+	const name = newName();
+	return { open: () => openProgressStore({ name }) };
+});
+
+runSyncStateContract('IndexedDB store', () => {
 	const name = newName();
 	return { open: () => openProgressStore({ name }) };
 });

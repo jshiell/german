@@ -85,6 +85,10 @@ function toLimits(cards: unknown, points: unknown): Limits {
 	return { cards: toLimit(cards, 'cards'), points: toLimit(points, 'points') };
 }
 
+/** The `settings` keys of the sync state, which is this device's own. */
+const SYNC_CODE_KEY = 'syncCode';
+const LAST_SYNC_AT_KEY = 'lastSyncAt';
+
 /** Everything a sync exchanges, read with requests on `tx` alone. */
 async function readSyncDocument(
 	tx: IDBPTransaction<unknown, StoreName[], 'readonly' | 'readwrite'>
@@ -276,6 +280,32 @@ export async function openProgressStore({
 				records: validRecords(records),
 				reviewLog: validEntries(reviewLog)
 			};
+		},
+		async getSyncCode() {
+			const code = await (await connect()).get('settings', SYNC_CODE_KEY);
+			return typeof code === 'string' ? code : null;
+		},
+		async setSyncCode(code) {
+			const tx = (await connect()).transaction('settings', 'readwrite');
+			const free = typeof (await tx.store.get(SYNC_CODE_KEY)) !== 'string';
+			if (free) await tx.store.put(code, SYNC_CODE_KEY);
+			await tx.done;
+			return free;
+		},
+		async clearSyncCode() {
+			await writeAtomically(await connect(), ['settings'], (tx, track) => {
+				track(tx.objectStore('settings').delete(SYNC_CODE_KEY));
+				track(tx.objectStore('settings').delete(LAST_SYNC_AT_KEY));
+			});
+		},
+		async getLastSyncAt() {
+			const at = await (await connect()).get('settings', LAST_SYNC_AT_KEY);
+			return typeof at === 'number' ? at : null;
+		},
+		async setLastSyncAt(at, code) {
+			const tx = (await connect()).transaction('settings', 'readwrite');
+			if ((await tx.store.get(SYNC_CODE_KEY)) === code) await tx.store.put(at, LAST_SYNC_AT_KEY);
+			await tx.done;
 		},
 		async syncDocument() {
 			const db = await connect();
