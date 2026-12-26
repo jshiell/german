@@ -360,3 +360,6 @@ last heading, and `agents-doc.test.ts` that names in the agent docs exist.
 - `259ff7c` (after cycle 7), not in the plan: an error in the service's handler (a send cut off
   part-way, a file that cannot be read) is logged and answered 500, instead of ending the process as
   an unhandled rejection.
+- `fa7e966` (cycle 39), not in the plan: `deploy/update.sh` keeps an image as `previous` only when
+  every container is healthy, not only `web`. Otherwise a second deploy after a broken `sync`
+  service replaced the good image with the broken one.
