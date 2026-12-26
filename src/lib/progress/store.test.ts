@@ -5,13 +5,72 @@ import { deleteDB, openDB } from 'idb';
 import { describe, expect, it, vi } from 'vitest';
 import { parseExport } from '#lib/progress/export.ts';
 import { openProgressStore } from '#lib/progress/idb-store.ts';
-import { cardRecord, runProgressStoreContract } from '#lib/progress/store.contract.ts';
+import {
+	cardRecord,
+	runProgressStoreContract,
+	runSyncDocumentContract
+} from '#lib/progress/store.contract.ts';
 
 const newName = () => `progress-${randomUUID()}`;
 
 runProgressStoreContract('IndexedDB store', () => {
 	const name = newName();
 	return { open: () => openProgressStore({ name }) };
+});
+
+runSyncDocumentContract('IndexedDB store', () => {
+	const name = newName();
+	return { open: () => openProgressStore({ name }) };
+});
+
+describe('damaged settings in the sync document', () => {
+	it('have no time of change and a fixed value', async () => {
+		const name = newName();
+		const store = await openProgressStore({ name });
+		const raw = await openDB(name);
+		await raw.put('settings', 'C9', 'level');
+		await raw.put('settings', -1, 'newCardsPerDay');
+		await raw.put('settings', 'many', 'newPointsPerDay');
+		raw.close();
+		await store.putRecord(cardRecord('essen'));
+
+		const document = await store.syncDocument();
+
+		expect(document.changedAt).toEqual({ level: null, cards: null, points: null });
+		expect(document.progress.settings).toEqual({
+			level: null,
+			newPerDay: { cards: 0, points: 0 }
+		});
+		store.close();
+	});
+
+	it('have a time of 0 when they were stored before times were kept', async () => {
+		const name = newName();
+		const store = await openProgressStore({ name });
+		const raw = await openDB(name);
+		await raw.put('settings', 'B1', 'level');
+		await raw.put('settings', 5, 'newCardsPerDay');
+		raw.close();
+
+		const document = await store.syncDocument();
+
+		expect(document.changedAt).toEqual({ level: 0, cards: 0, points: null });
+		store.close();
+	});
+
+	it('leave out a damaged row', async () => {
+		const name = newName();
+		const store = await openProgressStore({ name });
+		const raw = await openDB(name);
+		await raw.put('records', { key: 'card:x:de-en' });
+		await raw.add('reviewLog', { key: 'x' });
+		raw.close();
+
+		const { progress } = await store.syncDocument();
+
+		expect(progress).toMatchObject({ records: [], reviewLog: [] });
+		store.close();
+	});
 });
 
 describe('export as text', () => {

@@ -2,6 +2,7 @@ import type { Level } from '#lib/levels.ts';
 import type { Allowance } from '#lib/scheduling/allowance.ts';
 import type { Limits } from '#lib/scheduling/limits.ts';
 import type { ProgressExport, ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
+import type { SyncDocument } from '#lib/sync/document.ts';
 
 export interface ProgressStore {
 	getRecord(key: string): Promise<ProgressRecord | undefined>;
@@ -24,5 +25,7 @@ export interface ProgressStore {
 	hasProgress(): Promise<boolean>;
 	getLevel(): Promise<Level | null>;
 	setLevel(level: Level): Promise<void>;
+	/** What a sync exchanges, from one transaction. */
+	syncDocument(): Promise<SyncDocument>;
 	close(): void;
 }

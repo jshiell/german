@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { Level } from '#lib/levels.ts';
 import type { ProgressRecord } from '#lib/progress/schema.ts';
-import { recordKey } from '#lib/progress/schema.ts';
+import { CURRENT_SCHEMA_VERSION, recordKey } from '#lib/progress/schema.ts';
 import type { ProgressStore } from '#lib/progress/store.ts';
 import { DEFAULT_LIMITS } from '#lib/scheduling/limits.ts';
 
@@ -383,6 +383,43 @@ export function runProgressStoreContract(name: string, makeHandle: () => StoreHa
 			await expect(store.putRecord(record)).rejects.toThrow();
 
 			expect(await store.getRecord(record.key)).toBeUndefined();
+			store.close();
+		});
+	});
+}
+
+export function runSyncDocumentContract(name: string, makeHandle: () => StoreHandle) {
+	describe(`${name} sync document contract`, () => {
+		it('is empty, with no time of change, for a new store', async () => {
+			const store = await makeHandle().open();
+
+			expect(await store.syncDocument()).toEqual({
+				format: 1,
+				changedAt: { level: null, cards: null, points: null },
+				progress: {
+					schemaVersion: CURRENT_SCHEMA_VERSION,
+					settings: { level: null, newPerDay: { cards: 0, points: 0 } },
+					records: [],
+					reviewLog: []
+				}
+			});
+			store.close();
+		});
+
+		it('holds the records, the log and the settings', async () => {
+			const store = await makeHandle().open();
+			const record = cardRecord('essen');
+			const entry = { key: record.key, at: 5000, grade: 'good' } as const;
+			await store.saveReview({ record, entry });
+			await store.setLevel('A2');
+			await store.setLimit('cards', 20);
+			await store.setLimit('points', 3);
+
+			const { progress } = await store.syncDocument();
+
+			expect(progress.records).toEqual([record]);
+			expect(progress.reviewLog).toEqual([entry]);
+			expect(progress.settings).toEqual({ level: 'A2', newPerDay: { cards: 20, points: 3 } });
 			store.close();
 		});
 	});

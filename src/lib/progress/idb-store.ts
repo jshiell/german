@@ -10,6 +10,7 @@ import {
 	ReviewLogEntrySchema
 } from '#lib/progress/schema.ts';
 import type { ProgressStore } from '#lib/progress/store.ts';
+import type { SyncDocument } from '#lib/sync/document.ts';
 
 type StoreName = 'records' | 'reviewLog' | 'settings';
 type Database = IDBPDatabase;
@@ -71,6 +72,32 @@ function toLimit(value: unknown, kind: keyof Limits): number {
 
 function toLimits(cards: unknown, points: unknown): Limits {
 	return { cards: toLimit(cards, 'cards'), points: toLimit(points, 'points') };
+}
+
+/** Everything a sync exchanges, read with requests on `tx` alone. */
+async function readSyncDocument(
+	tx: IDBPTransaction<unknown, StoreName[], 'readonly' | 'readwrite'>
+): Promise<SyncDocument> {
+	const settings = tx.objectStore('settings');
+	const [records, reviewLog, level, cards, points] = await Promise.all([
+		tx.objectStore('records').getAll(),
+		tx.objectStore('reviewLog').getAll(),
+		settings.get('level').then(toLevel),
+		settings.get(LIMIT_KEYS.cards).then((value) => LimitSchema.safeParse(value).data ?? null),
+		settings.get(LIMIT_KEYS.points).then((value) => LimitSchema.safeParse(value).data ?? null)
+	]);
+	const changedAt = (value: unknown) => (value === null ? null : 0);
+	return {
+		format: 1,
+		changedAt: { level: changedAt(level), cards: changedAt(cards), points: changedAt(points) },
+		progress: {
+			schemaVersion: CURRENT_SCHEMA_VERSION,
+			// A fixed value beside a null time, as app versions may differ in their defaults.
+			settings: { level, newPerDay: { cards: cards ?? 0, points: points ?? 0 } },
+			records: validRecords(records),
+			reviewLog: validEntries(reviewLog)
+		}
+	};
 }
 
 export async function openProgressStore({ name }: { name: string }): Promise<ProgressStore> {
@@ -212,6 +239,10 @@ export async function openProgressStore({ name }: { name: string }): Promise<Pro
 				records: validRecords(records),
 				reviewLog: validEntries(reviewLog)
 			};
+		},
+		async syncDocument() {
+			const db = await connect();
+			return readSyncDocument(db.transaction(['records', 'reviewLog', 'settings'], 'readonly'));
 		},
 		async setLevel(level) {
 			if (!isLevel(level)) throw new Error(`Unknown level: ${level}`);
