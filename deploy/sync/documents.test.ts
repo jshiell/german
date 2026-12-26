@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
-import { mkdtemp, readdir, rm } from 'node:fs/promises';
+import { mkdir, mkdtemp, readdir, rm } from 'node:fs/promises';
 import { createServer } from 'node:http';
-import type { AddressInfo } from 'node:net';
+import { type AddressInfo, connect } from 'node:net';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
@@ -37,6 +37,7 @@ async function start(options: { limit?: number } = {}) {
 	const { port } = server.address() as AddressInfo;
 	const url = `http://127.0.0.1:${port}`;
 	return {
+		port,
 		request: (init: RequestInit, path = '/sync') => fetch(`${url}${path}`, init),
 		get: (code: string, headers: Record<string, string> = {}) =>
 			fetch(`${url}/sync`, { headers: { Authorization: `Bearer ${code}`, ...headers } }),
@@ -225,5 +226,28 @@ describe('what is not asked for', () => {
 		const server = await start();
 
 		expect((await server.request({}, '/health')).status).toBe(200);
+	});
+});
+
+describe('a failure', () => {
+	it('of a send cut off part-way leaves the service up', async () => {
+		const server = await start();
+		const socket = connect(server.port, '127.0.0.1');
+		await new Promise((resolve) => socket.once('connect', resolve));
+		socket.write(
+			`PUT /sync HTTP/1.1\r\nHost: x\r\nAuthorization: Bearer ${CODE}\r\nContent-Length: 100\r\n\r\n{`
+		);
+		await new Promise((resolve) => setTimeout(resolve, 50));
+		socket.destroy();
+		await new Promise((resolve) => setTimeout(resolve, 50));
+
+		expect((await server.request({}, '/health')).status).toBe(200);
+	});
+
+	it('to read the stored document answers 500', async () => {
+		const server = await start();
+		await mkdir(join(dir, hashOf(CODE)));
+
+		expect((await server.get(CODE)).status).toBe(500);
 	});
 });

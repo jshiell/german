@@ -64,26 +64,20 @@ export function createSyncHandler({
 	dir: string;
 	limit?: number;
 }) {
-	return async (request: IncomingMessage, response: ServerResponse) => {
-		response.setHeader('Sync-Service', '1');
-		response.setHeader('Cache-Control', 'no-store');
-
+	async function handle(request: IncomingMessage, response: ServerResponse) {
 		const answer = (status: number) => void response.writeHead(status).end();
 		if (request.url === '/health') return answer(200);
 		if (request.url !== '/sync') return answer(404);
 		if (request.method !== 'GET' && request.method !== 'PUT') return answer(405);
 
 		const code = BEARER.exec(request.headers.authorization ?? '')?.[1];
-		if (code === undefined) {
-			return answer(401);
-		}
+		if (code === undefined) return answer(401);
 		const file = fileFor(dir, code);
 
 		if (request.method === 'PUT') {
 			const body = await readBody(request, limit);
-			if (body === null || !isJson(body)) {
-				return answer(body === null ? 413 : 400);
-			}
+			if (body === null) return answer(413);
+			if (!isJson(body)) return answer(400);
 			// Nothing is awaited from here on, so that two sends cannot both see the same base.
 			const stored = read(file);
 			if (request.headers['sync-base'] !== (stored === null ? 'none' : hashOf(stored))) {
@@ -94,12 +88,19 @@ export function createSyncHandler({
 		}
 
 		const stored = read(file);
-		if (stored === null) {
-			return answer(404);
-		}
-		if (request.headers['sync-have'] === hashOf(stored)) {
-			return answer(204);
-		}
+		if (stored === null) return answer(404);
+		if (request.headers['sync-have'] === hashOf(stored)) return answer(204);
 		response.writeHead(200, { 'Content-Type': 'application/json' }).end(stored);
+	}
+
+	return (request: IncomingMessage, response: ServerResponse) => {
+		response.setHeader('Sync-Service', '1');
+		response.setHeader('Cache-Control', 'no-store');
+		// A rejection left alone would end the process. The error holds no code or document.
+		handle(request, response).catch((error) => {
+			console.error(error);
+			if (!response.headersSent) response.writeHead(500);
+			response.end();
+		});
 	};
 }
