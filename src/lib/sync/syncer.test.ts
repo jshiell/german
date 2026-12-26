@@ -92,3 +92,82 @@ describe('when to sync', () => {
 		expect(most).toBe(1);
 	});
 });
+
+describe('what a sync reports', () => {
+	const failed = (merged = false): SyncResult => ({ merged, error: 'No.' });
+
+	/** A syncer whose syncs end as given, in turn. */
+	async function paired(...results: SyncResult[]) {
+		await store.setSyncCode(CODE);
+		const sync = vi.fn<typeof syncOnce>();
+		for (const result of results) sync.mockResolvedValueOnce(result);
+		const at = { now: 500 };
+		return {
+			at,
+			syncer: createSyncer({ getStore: async () => store, sync, clock: { now: () => at.now } })
+		};
+	}
+
+	it('is the failure, until a sync succeeds', async () => {
+		const { syncer } = await paired(failed(), OK);
+
+		await syncer.now();
+		expect(syncer.error).toBe('No.');
+		expect(syncer.lastSyncAt).toBeNull();
+
+		await syncer.now();
+		expect(syncer.error).toBeNull();
+		expect(syncer.lastSyncAt).toBe(500);
+		expect(await store.getLastSyncAt()).toBe(500);
+	});
+
+	it('is a failure to open the store', async () => {
+		const syncer = createSyncer({ getStore: () => Promise.reject(new Error('Closed.')) });
+
+		await syncer.now();
+
+		expect(syncer.error).toBe('Closed.');
+	});
+
+	it('is a success when only the time could not be stored', async () => {
+		const { syncer } = await paired(OK);
+		vi.spyOn(store, 'setLastSyncAt').mockRejectedValue(new Error('full'));
+
+		await syncer.now();
+
+		expect(syncer.error).toBeNull();
+		expect(syncer.lastSyncAt).toBe(500);
+	});
+
+	it('goes to listeners only when something came in, also when the send then failed', async () => {
+		const { syncer } = await paired(OK, { merged: true, error: null }, failed(true), failed());
+		const listener = vi.fn();
+		syncer.onMerged(listener);
+
+		for (const calls of [0, 1, 2, 2]) {
+			await syncer.now();
+			expect(listener).toHaveBeenCalledTimes(calls);
+		}
+	});
+
+	it('no longer goes to a removed listener', async () => {
+		const { syncer } = await paired({ merged: true, error: null });
+		const listener = vi.fn();
+		const remove = syncer.onMerged(listener);
+
+		remove();
+		await syncer.now();
+
+		expect(listener).not.toHaveBeenCalled();
+	});
+
+	it('includes the stored code and time once loaded', async () => {
+		const { syncer } = await paired();
+		await store.setLastSyncAt(42, CODE);
+
+		await syncer.load();
+
+		expect(syncer.code).toBe(CODE);
+		expect(syncer.lastSyncAt).toBe(42);
+	});
+});

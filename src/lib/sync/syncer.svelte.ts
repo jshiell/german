@@ -1,5 +1,7 @@
+import { errorMessage } from '#lib/error-message.ts';
 import type { ProgressStore } from '#lib/progress/store.ts';
 import { syncOnce } from '#lib/sync/exchange.ts';
+import { type Clock, systemClock } from '#lib/time/clock.ts';
 
 /** How long after the last change a sync follows, so that one does not run between two cards. */
 const QUIET = 30_000;
@@ -7,27 +9,53 @@ const QUIET = 30_000;
 /** Decides when this device syncs. One sync runs at a time. */
 export function createSyncer({
 	getStore,
-	sync = syncOnce
+	sync = syncOnce,
+	clock = systemClock
 }: {
 	getStore: () => Promise<ProgressStore>;
 	sync?: typeof syncOnce;
+	clock?: Clock;
 }) {
+	let code = $state<string | null>(null);
+	let lastSyncAt = $state<number | null>(null);
+	let error = $state<string | null>(null);
+	let listeners: (() => void)[] = [];
+
 	let timer: ReturnType<typeof setTimeout> | undefined;
 	let running: Promise<void> | undefined;
 	let again = false;
 
+	/** Records a successful sync; the sync stands even if its time cannot be stored. */
+	async function succeeded(store: ProgressStore, synced: string) {
+		error = null;
+		lastSyncAt = clock.now();
+		await store.setLastSyncAt(lastSyncAt, synced).catch(() => {});
+	}
+
 	async function once() {
 		const store = await getStore();
 		// Read for each sync: another tab may have started or stopped syncing.
-		const code = await store.getSyncCode();
-		if (code === null) return;
-		await sync({ store, code, fetch: (input, init) => globalThis.fetch(input, init) });
+		const stored = await store.getSyncCode();
+		code = stored;
+		if (stored === null) return;
+		const result = await sync({
+			store,
+			code: stored,
+			fetch: (input, init) => globalThis.fetch(input, init)
+		});
+		if (result.merged) for (const listener of listeners) listener();
+		// Syncing may have been stopped meanwhile, and then there is nothing to report.
+		if ((await store.getSyncCode()) !== stored) return;
+		if (result.error === null) await succeeded(store, stored);
+		else error = result.error;
 	}
 
 	async function run() {
 		do {
 			again = false;
-			await once();
+			await once().catch((cause) => {
+				error = errorMessage(cause);
+			});
 		} while (again);
 	}
 
@@ -45,6 +73,28 @@ export function createSyncer({
 	}
 
 	return {
+		get code() {
+			return code;
+		},
+		get lastSyncAt() {
+			return lastSyncAt;
+		},
+		get error() {
+			return error;
+		},
+		/** Reads what is stored, for the page that shows it. */
+		async load() {
+			const store = await getStore();
+			code = await store.getSyncCode();
+			lastSyncAt = await store.getLastSyncAt();
+		},
+		/** Runs `listener` whenever a sync brings something in. Returns how to remove it. */
+		onMerged(listener: () => void) {
+			listeners = [...listeners, listener];
+			return () => {
+				listeners = listeners.filter((other) => other !== listener);
+			};
+		},
 		now,
 		/** Something was written here; it is sent once things are quiet. */
 		changed() {
