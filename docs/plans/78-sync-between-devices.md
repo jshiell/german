@@ -356,3 +356,7 @@ README or docs sentences that cycle 40 changes; `src/readme.test.ts` checks its 
 last heading, and `agents-doc.test.ts` that names in the agent docs exist.
 
 ## Deviations
+
+- `259ff7c` (after cycle 7), not in the plan: an error in the service's handler (a send cut off
+  part-way, a file that cannot be read) is logged and answered 500, instead of ending the process as
+  an unhandled rejection.

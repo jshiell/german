@@ -27,7 +27,14 @@ export async function grade(
 	now: number
 ): Promise<Schedule> {
 	const at = new Date(now);
-	const card = schedule ?? scheduler.newCard({ now: at });
+	// A review dated after `now` comes from a clock set ahead, perhaps another device's. The
+	// library refuses one dated on a later day, so it is taken as made at `now`.
+	const card =
+		schedule === null
+			? scheduler.newCard({ now: at })
+			: schedule.lastReviewAt && schedule.lastReviewAt > at
+				? { ...schedule, lastReviewAt: at }
+				: schedule;
 	const result = await scheduler.review({
 		card: card as never,
 		grade: ratings[gradeName],

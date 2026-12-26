@@ -48,4 +48,18 @@ describe('scheduler', () => {
 		}
 		expect(schedule?.reps ?? 0).toBe(reps);
 	});
+
+	it.each(['again', 'hard', 'good', 'easy'] as const)(
+		'takes a last review from a clock set ahead as made now: %s',
+		async (name) => {
+			const reviewed = await grade(scheduler, null, 'easy', now);
+			const ahead = { ...reviewed, lastReviewAt: new Date(now + DAY) };
+			const atNow = { ...reviewed, lastReviewAt: new Date(now) };
+
+			const next = await grade(scheduler, ahead, name, now);
+
+			expect(next).toEqual(await grade(scheduler, atNow, name, now));
+			expect(next.lastReviewAt?.getTime()).toBe(now);
+		}
+	);
 });
