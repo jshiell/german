@@ -24,8 +24,8 @@ afterEach(async () => {
 });
 
 /** A server over `dir`, and a way to ask it for `/sync` with a code. */
-async function start() {
-	const server = createServer(createSyncHandler({ dir }));
+async function start(options: { limit?: number } = {}) {
+	const server = createServer(createSyncHandler({ dir, ...options }));
 	await new Promise<void>((resolve) => server.listen(0, '127.0.0.1', resolve));
 	stops.push(
 		() =>
@@ -180,5 +180,26 @@ describe('a send from an out-of-date base', () => {
 		]);
 
 		expect(answers.map((a) => a.status).sort()).toEqual([204, 409]);
+	});
+});
+
+describe('a body that is not a document', () => {
+	it.each([
+		['not JSON', '{"a":', 400],
+		['over the limit', JSON.stringify('x'.repeat(100)), 413]
+	])('is refused when it is %s, and the stored one stays', async (_name, body, status) => {
+		const server = await start({ limit: 50 });
+		await server.put(CODE, '{}', 'none');
+
+		const response = await server.put(CODE, body, hashOf('{}'));
+
+		expect(response.status).toBe(status);
+		expect(await (await server.get(CODE)).text()).toBe('{}');
+	});
+
+	it('is taken when it is exactly the limit', async () => {
+		const server = await start({ limit: 4 });
+
+		expect((await server.put(CODE, 'true', 'none')).status).toBe(204);
 	});
 });

@@ -26,10 +26,24 @@ function write(file: string, body: Buffer) {
 	renameSync(temporary, file);
 }
 
-async function readBody(request: IncomingMessage): Promise<Buffer> {
+/** The body, or null if it is over `limit` bytes. All of it is read, so that the answer arrives. */
+async function readBody(request: IncomingMessage, limit: number): Promise<Buffer | null> {
 	const chunks: Buffer[] = [];
-	for await (const chunk of request) chunks.push(chunk as Buffer);
-	return Buffer.concat(chunks);
+	let size = 0;
+	for await (const chunk of request) {
+		size += (chunk as Buffer).length;
+		if (size <= limit) chunks.push(chunk as Buffer);
+	}
+	return size <= limit ? Buffer.concat(chunks) : null;
+}
+
+function isJson(body: Buffer): boolean {
+	try {
+		JSON.parse(body.toString());
+		return true;
+	} catch {
+		return false;
+	}
 }
 
 /** 16 characters of Crockford's base 32, as the app sends them. */
@@ -43,7 +57,13 @@ function fileFor(dir: string, code: string): string {
 }
 
 /** Keeps one document per code in `dir`. */
-export function createSyncHandler({ dir }: { dir: string }) {
+export function createSyncHandler({
+	dir,
+	limit = 32 * 1024 * 1024
+}: {
+	dir: string;
+	limit?: number;
+}) {
 	return async (request: IncomingMessage, response: ServerResponse) => {
 		response.setHeader('Sync-Service', '1');
 		response.setHeader('Cache-Control', 'no-store');
@@ -56,7 +76,11 @@ export function createSyncHandler({ dir }: { dir: string }) {
 		const file = fileFor(dir, code);
 
 		if (request.method === 'PUT') {
-			const body = await readBody(request);
+			const body = await readBody(request, limit);
+			if (body === null || !isJson(body)) {
+				response.writeHead(body === null ? 413 : 400).end();
+				return;
+			}
 			// Nothing is awaited from here on, so that two sends cannot both see the same base.
 			const stored = read(file);
 			if (request.headers['sync-base'] !== (stored === null ? 'none' : hashOf(stored))) {
