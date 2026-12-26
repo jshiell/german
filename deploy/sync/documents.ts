@@ -68,38 +68,37 @@ export function createSyncHandler({
 		response.setHeader('Sync-Service', '1');
 		response.setHeader('Cache-Control', 'no-store');
 
+		const answer = (status: number) => void response.writeHead(status).end();
+		if (request.url === '/health') return answer(200);
+		if (request.url !== '/sync') return answer(404);
+		if (request.method !== 'GET' && request.method !== 'PUT') return answer(405);
+
 		const code = BEARER.exec(request.headers.authorization ?? '')?.[1];
 		if (code === undefined) {
-			response.writeHead(401).end();
-			return;
+			return answer(401);
 		}
 		const file = fileFor(dir, code);
 
 		if (request.method === 'PUT') {
 			const body = await readBody(request, limit);
 			if (body === null || !isJson(body)) {
-				response.writeHead(body === null ? 413 : 400).end();
-				return;
+				return answer(body === null ? 413 : 400);
 			}
 			// Nothing is awaited from here on, so that two sends cannot both see the same base.
 			const stored = read(file);
 			if (request.headers['sync-base'] !== (stored === null ? 'none' : hashOf(stored))) {
-				response.writeHead(409).end();
-				return;
+				return answer(409);
 			}
 			write(file, body);
-			response.writeHead(204).end();
-			return;
+			return answer(204);
 		}
 
 		const stored = read(file);
 		if (stored === null) {
-			response.writeHead(404).end();
-			return;
+			return answer(404);
 		}
 		if (request.headers['sync-have'] === hashOf(stored)) {
-			response.writeHead(204).end();
-			return;
+			return answer(204);
 		}
 		response.writeHead(200, { 'Content-Type': 'application/json' }).end(stored);
 	};

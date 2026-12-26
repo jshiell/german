@@ -203,3 +203,27 @@ describe('a body that is not a document', () => {
 		expect((await server.put(CODE, 'true', 'none')).status).toBe(204);
 	});
 });
+
+describe('what is not asked for', () => {
+	const authorized = { Authorization: `Bearer ${CODE}` };
+
+	it('is a method other than GET and PUT', async () => {
+		const server = await start();
+
+		const response = await server.request({ method: 'DELETE', headers: authorized });
+
+		expect(response.status).toBe(405);
+	});
+
+	it('is another path', async () => {
+		const server = await start();
+
+		expect((await server.request({ headers: authorized }, '/other')).status).toBe(404);
+	});
+
+	it('is not the health check, which needs no code', async () => {
+		const server = await start();
+
+		expect((await server.request({}, '/health')).status).toBe(200);
+	});
+});
