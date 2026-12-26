@@ -125,3 +125,51 @@ describe('merging the review log', () => {
 		expect(added([entry(1), entry(1)], [entry(1)])).toEqual([]);
 	});
 });
+
+describe('merging settings', () => {
+	type Setting = 'level' | 'cards' | 'points';
+	const values = { level: ['A1', 'B1'], cards: [5, 20], points: [3, 10] } as const;
+
+	/** A document with this one setting, changed at `at`; null is nothing stored. */
+	function withSetting(setting: Setting, value: unknown, at: number | null): SyncDocument {
+		const base = document();
+		base.changedAt[setting] = at;
+		if (at !== null) {
+			const { settings } = base.progress;
+			if (setting === 'level') settings.level = value as 'A1';
+			else settings.newPerDay[setting] = value as number;
+		}
+		return base;
+	}
+
+	describe.each(['level', 'cards', 'points'] as const)('%s', (setting) => {
+		const [first, second] = values[setting];
+		const change = (mine: number | null, theirs: number | null) =>
+			changesFrom(withSetting(setting, first, mine), withSetting(setting, second, theirs)).settings[
+				setting
+			];
+
+		it('takes the server value when it is later, or at the same time', () => {
+			expect(change(1, 2)).toEqual({ value: second, changedAt: 2 });
+			expect(change(2, 2)).toEqual({ value: second, changedAt: 2 });
+		});
+
+		it('keeps a later value of its own', () => {
+			expect(change(3, 2)).toBeUndefined();
+		});
+
+		it('takes any stored value over none, even one with no known time', () => {
+			expect(change(null, 0)).toEqual({ value: second, changedAt: 0 });
+			expect(change(0, null)).toBeUndefined();
+		});
+
+		it('changes nothing when neither side has one', () => {
+			expect(change(null, null)).toBeUndefined();
+		});
+
+		it('changes nothing when both sides already agree', () => {
+			const same = withSetting(setting, first, 2);
+			expect(changesFrom(same, structuredClone(same)).settings[setting]).toBeUndefined();
+		});
+	});
+});

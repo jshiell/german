@@ -1,11 +1,22 @@
+import type { Level } from '#lib/levels.ts';
 import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
 import { parseSchedule } from '#lib/scheduling/schedule.ts';
 import { canonical, type SyncDocument } from '#lib/sync/document.ts';
+
+interface Setting<Value> {
+	value: Value;
+	changedAt: number;
+}
 
 /** What a device has to write to hold the merge of its own document and the server's. */
 export interface Changes {
 	records: ProgressRecord[];
 	reviewLog: ReviewLogEntry[];
+	settings: {
+		level?: Setting<Level | null>;
+		cards?: Setting<number>;
+		points?: Setting<number>;
+	};
 }
 
 const lastReview = (record: ProgressRecord) =>
@@ -30,6 +41,38 @@ function missingEntries(local: ReviewLogEntry[], remote: ReviewLogEntry[]): Revi
 	});
 }
 
+/**
+ * The server's setting, if it replaces this device's: the later change wins, a tie goes to the
+ * server, and nothing stored loses to anything.
+ */
+function newer<Value>(
+	mine: { value: Value; changedAt: number | null },
+	theirs: { value: Value; changedAt: number | null }
+): Setting<Value> | undefined {
+	const { value, changedAt } = theirs;
+	if (changedAt === null) return undefined;
+	if (mine.changedAt !== null && mine.changedAt > changedAt) return undefined;
+	if (mine.changedAt === changedAt && mine.value === value) return undefined;
+	return { value, changedAt };
+}
+
+function changedSettings(local: SyncDocument, remote: SyncDocument): Changes['settings'] {
+	const level = (document: SyncDocument) => ({
+		value: document.progress.settings.level,
+		changedAt: document.changedAt.level
+	});
+	const limit = (document: SyncDocument, kind: 'cards' | 'points') => ({
+		value: document.progress.settings.newPerDay[kind],
+		changedAt: document.changedAt[kind]
+	});
+	const changed = {
+		level: newer(level(local), level(remote)),
+		cards: newer(limit(local, 'cards'), limit(remote, 'cards')),
+		points: newer(limit(local, 'points'), limit(remote, 'points'))
+	};
+	return Object.fromEntries(Object.entries(changed).filter(([, setting]) => setting !== undefined));
+}
+
 export function changesFrom(local: SyncDocument, remote: SyncDocument): Changes {
 	const mine = new Map(local.progress.records.map((record) => [record.key, record]));
 	const records = remote.progress.records.flatMap((theirs) => {
@@ -40,6 +83,7 @@ export function changesFrom(local: SyncDocument, remote: SyncDocument): Changes 
 	});
 	return {
 		records,
-		reviewLog: missingEntries(local.progress.reviewLog, remote.progress.reviewLog)
+		reviewLog: missingEntries(local.progress.reviewLog, remote.progress.reviewLog),
+		settings: changedSettings(local, remote)
 	};
 }
