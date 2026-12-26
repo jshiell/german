@@ -10,6 +10,7 @@
 	import { requestPersistence, type PersistenceStatus } from '#lib/progress/persistence.ts';
 	import { systemClock } from '#lib/time/clock.ts';
 	import { createSavedChoice } from './saved-choice.svelte.ts';
+	import Sync from './Sync.svelte';
 
 	const level = createSavedChoice(async (chosen: Level) => {
 		const store = await getProgressStore();
@@ -213,5 +214,7 @@
 {#if imported}
 	<p class="status">Progress imported</p>
 {/if}
+
+<Sync />
 
 <p data-testid="persistence-status">{persistence ? persistenceText[persistence] : ''}</p>
