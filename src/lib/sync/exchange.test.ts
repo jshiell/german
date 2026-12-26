@@ -174,3 +174,61 @@ describe('joining', () => {
 		expect(requests).toEqual(['GET', 'PUT']);
 	});
 });
+
+/** Answers requests of one method in place of the server. */
+const answering =
+	(method: 'GET' | 'PUT', response: () => Response): typeof fetch =>
+	async (path, init) =>
+		(init?.method ?? 'GET') === method ? response() : toServer(path, init);
+
+const fromService = (status: number) => () =>
+	new Response(null, { status, headers: { 'Sync-Service': '1' } });
+
+/** A paired device with a card of its own, and a server holding another device's card. */
+async function oneCardEach() {
+	const other = await paired();
+	await other.putRecord(cardRecord('trinken'));
+	await sync(other);
+	const store = await paired();
+	await store.putRecord(cardRecord('essen'));
+	return store;
+}
+
+describe('an answer that is an error', () => {
+	it.each([
+		[
+			'from no sync service',
+			() => new Response('<html>', { status: 200 }),
+			'This site has no sync service.'
+		],
+		['too large', fromService(413), 'The progress is too large for the server.'],
+		[
+			'too large, from a proxy',
+			() => new Response(null, { status: 413 }),
+			'The progress is too large for the server.'
+		],
+		[
+			'a proxy with no service behind it',
+			() => new Response(null, { status: 502 }),
+			'The sync service is not answering (502).'
+		],
+		['another status', fromService(500), 'The server answered with an error (500).']
+	])('gives its message and changes nothing: %s', async (_name, response, error) => {
+		const store = await oneCardEach();
+
+		expect(await sync(store, answering('GET', response))).toEqual({ merged: false, error });
+
+		expect(await items(store)).toEqual(['essen']);
+	});
+
+	it.each([
+		[fromService(413), 'The progress is too large for the server.'],
+		[() => new Response('<html>'), 'This site has no sync service.']
+	])('to a send keeps what was merged before it', async (response, error) => {
+		const store = await oneCardEach();
+
+		expect(await sync(store, answering('PUT', response))).toEqual({ merged: true, error });
+
+		expect(await items(store)).toEqual(['essen', 'trinken']);
+	});
+});

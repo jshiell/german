@@ -18,6 +18,25 @@ interface SyncInput {
 
 const ATTEMPTS = 5;
 
+/** Sends a request, and gives the answer if it is one of those `expected` of the service. */
+async function ask(
+	fetch: typeof globalThis.fetch,
+	init: RequestInit,
+	expected: number[]
+): Promise<{ status: number; text: string }> {
+	const response = await fetch('/sync', init);
+	const { status } = response;
+	// A proxy in front of the service answers these two itself, without the header.
+	if (status === 413) throw new Error('The progress is too large for the server.');
+	if (status === 502) throw new Error('The sync service is not answering (502).');
+	// Any other host of the app answers an unknown path with the app itself.
+	if (!response.headers.has('Sync-Service')) throw new Error('This site has no sync service.');
+	if (!expected.includes(status)) {
+		throw new Error(`The server answered with an error (${status}).`);
+	}
+	return { status, text: await response.text() };
+}
+
 /** The name the service gives a document: the SHA-256 of its text. */
 async function hashOf(text: string): Promise<string> {
 	const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
@@ -34,16 +53,18 @@ async function exchange(
 ): Promise<boolean> {
 	const Authorization = `Bearer ${code}`;
 	let text = serialise(await store.syncDocument());
-	const response = await fetch('/sync', {
-		headers: { Authorization, 'Sync-Have': await hashOf(text) }
-	});
+	const response = await ask(
+		fetch,
+		{ headers: { Authorization, 'Sync-Have': await hashOf(text) } },
+		[200, 204, 404]
+	);
 	if (response.status === 204) return true;
 
 	if (response.status === 404 && joining) throw new Error('No progress is stored under this code.');
 
 	let base = 'none';
 	if (response.status !== 404) {
-		const theirs = await response.text();
+		const theirs = response.text;
 		const remote = parseDocument(theirs);
 		if (!remote.ok) throw new Error(remote.error);
 		const mergedDocument = await store.mergeDocument(remote.document, joining ? null : code);
@@ -54,11 +75,11 @@ async function exchange(
 		if (text === theirs) return true;
 		base = await hashOf(theirs);
 	}
-	const sent = await fetch('/sync', {
-		method: 'PUT',
-		headers: { Authorization, 'Sync-Base': base },
-		body: text
-	});
+	const sent = await ask(
+		fetch,
+		{ method: 'PUT', headers: { Authorization, 'Sync-Base': base }, body: text },
+		[204, 409]
+	);
 	return sent.status !== 409;
 }
 
