@@ -136,3 +136,18 @@ test('“Stop syncing” brings the first form back, also after a reload', async
 	await expect(page.getByRole('button', { name: 'Start syncing' })).toBeVisible();
 	await expect(page.getByTestId('sync-code')).toHaveCount(0);
 });
+
+test('the warning about importing shows only while syncing', async ({ page }) => {
+	const warning = page.getByText(
+		'Syncing is on, so progress from your other devices will be added back.'
+	);
+	await page.goto(`${server.url}/settings`);
+	await expect(page.getByRole('button', { name: 'Start syncing' })).toBeVisible();
+	await expect(warning).toHaveCount(0);
+
+	await codeFrom(page);
+	await expect(warning).toBeVisible();
+
+	await page.getByRole('button', { name: 'Stop syncing' }).click();
+	await expect(warning).toHaveCount(0);
+});

@@ -218,6 +218,10 @@
 	<input type="file" accept="application/json,.json" onchange={importProgress} />
 </label>
 
+{#if syncer.code !== null}
+	<p class="status">Syncing is on, so progress from your other devices will be added back.</p>
+{/if}
+
 {#if reminderDue}
 	<p data-testid="export-reminder">
 		Your progress has not been exported in the last 14 days. Export a backup.
