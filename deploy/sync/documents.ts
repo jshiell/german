@@ -35,9 +35,11 @@ async function readBody(request: IncomingMessage): Promise<Buffer> {
 /** 16 characters of Crockford's base 32, as the app sends them. */
 const BEARER = /^Bearer ([0-9A-HJKMNP-TV-Z]{16})$/;
 
+const hashOf = (text: string | Buffer) => createHash('sha256').update(text).digest('hex');
+
 /** Named by the code's hash, so that the files do not give the codes away. */
 function fileFor(dir: string, code: string): string {
-	return join(dir, createHash('sha256').update(code).digest('hex'));
+	return join(dir, hashOf(code));
 }
 
 /** Keeps one document per code in `dir`. */
@@ -62,6 +64,10 @@ export function createSyncHandler({ dir }: { dir: string }) {
 		const stored = read(file);
 		if (stored === null) {
 			response.writeHead(404).end();
+			return;
+		}
+		if (request.headers['sync-have'] === hashOf(stored)) {
+			response.writeHead(204).end();
 			return;
 		}
 		response.writeHead(200, { 'Content-Type': 'application/json' }).end(stored);

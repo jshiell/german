@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { mkdtemp, readdir, rm } from 'node:fs/promises';
 import { createServer } from 'node:http';
 import type { AddressInfo } from 'node:net';
@@ -111,5 +112,29 @@ describe('every answer', () => {
 			expect(answer.headers.get('Sync-Service')).toBe('1');
 			expect(answer.headers.get('Cache-Control')).toBe('no-store');
 		}
+	});
+});
+
+describe('a device that says what it has', () => {
+	const hashOf = (text: string) => createHash('sha256').update(text).digest('hex');
+
+	it('gets nothing when that is what is stored', async () => {
+		const server = await start();
+		await server.put(CODE, '{"a":"ü"}', 'none');
+
+		const response = await server.get(CODE, { 'Sync-Have': hashOf('{"a":"ü"}') });
+
+		expect(response.status).toBe(204);
+		expect(await response.text()).toBe('');
+	});
+
+	it('gets the document when it has another', async () => {
+		const server = await start();
+		await server.put(CODE, '{}', 'none');
+
+		const response = await server.get(CODE, { 'Sync-Have': hashOf('[]') });
+
+		expect(response.status).toBe(200);
+		expect(await response.text()).toBe('{}');
 	});
 });
