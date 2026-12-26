@@ -6,13 +6,13 @@
 	import { plural } from '#lib/plural.ts';
 	import { buildReviewQueue } from '#lib/review/queue.ts';
 	import { weakSpots } from '#lib/review/weak-spots.ts';
-	import { LEVELS, type Level } from '#lib/levels.ts';
-	import { errorMessage } from '#lib/error-message.ts';
+	import { LEVELS } from '#lib/levels.ts';
 	import { getProgressStore } from '#lib/progress/browser.ts';
+	import { createReloader } from '#lib/reloader.svelte.ts';
 	import { extraToday } from '#lib/scheduling/allowance.ts';
 	import { unreadableScheduleCount } from '#lib/scheduling/schedule.ts';
 	import { studyCounts, type StudyCounts } from '#lib/stats/due.ts';
-	import { reviewForecast, type Forecast } from '#lib/stats/forecast.ts';
+	import { reviewForecast } from '#lib/stats/forecast.ts';
 	import { levelProgress, type LevelProgress } from '#lib/stats/progress.ts';
 	import { currentStreak } from '#lib/stats/streak.ts';
 	import { systemClock } from '#lib/time/clock.ts';
@@ -23,53 +23,55 @@
 		counts: StudyCounts;
 	}
 
-	let loaded = $state(false);
-	let streak = $state(0);
-	let summary = $state<Summary | null>(null);
-	let storeError = $state<string | null>(null);
-	let storedLevel = $state<Level | null>(null);
-	let unreadable = $state(0);
-	let reviewDue = $state(0);
-	let weak = $state(0);
-	let forecast = $state<Forecast | null>(null);
+	async function read() {
+		const store = await getProgressStore();
+		const [level, records, log, allowance, limits, skipped] = await Promise.all([
+			store.getLevel(),
+			store.listRecords(),
+			store.listReviewLog(),
+			store.getAllowance(),
+			store.getLimits(),
+			store.countSkippedRecords()
+		]);
+		const now = systemClock.now();
+		const summary: Summary | null =
+			level === null
+				? null
+				: {
+						progress: levelProgress({ content, level, records }),
+						counts: studyCounts({
+							content,
+							level,
+							records,
+							log,
+							now,
+							limits,
+							extra: extraToday(allowance, now)
+						})
+					};
+		return {
+			storedLevel: level,
+			summary,
+			unreadable: skipped + unreadableScheduleCount(records),
+			streak: currentStreak(log, now),
+			reviewDue: buildReviewQueue({ content, records, now }).length,
+			weak: weakSpots({ content, records, log, now }).length,
+			forecast: reviewForecast({ content, records, now })
+		};
+	}
 
-	onMount(async () => {
-		try {
-			const store = await getProgressStore();
-			const [level, records, log, allowance, limits, skipped] = await Promise.all([
-				store.getLevel(),
-				store.listRecords(),
-				store.listReviewLog(),
-				store.getAllowance(),
-				store.getLimits(),
-				store.countSkippedRecords()
-			]);
-			unreadable = skipped + unreadableScheduleCount(records);
-			storedLevel = level;
-			const now = systemClock.now();
-			streak = currentStreak(log, now);
-			reviewDue = buildReviewQueue({ content, records, now }).length;
-			weak = weakSpots({ content, records, log, now }).length;
-			forecast = reviewForecast({ content, records, now });
-			if (level !== null) {
-				summary = {
-					progress: levelProgress({ content, level, records }),
-					counts: studyCounts({
-						content,
-						level,
-						records,
-						log,
-						now,
-						limits,
-						extra: extraToday(allowance, now)
-					})
-				};
-			}
-		} catch (error) {
-			storeError = errorMessage(error);
-		}
-		loaded = true;
-	});
+	const home = createReloader(read);
+	onMount(home.load);
+
+	const loaded = $derived(home.value !== null || home.error !== null);
+	const storeError = $derived(home.error);
+	const storedLevel = $derived(home.value?.storedLevel ?? null);
+	const summary = $derived(home.value?.summary ?? null);
+	const unreadable = $derived(home.value?.unreadable ?? 0);
+	const streak = $derived(home.value?.streak ?? 0);
+	const reviewDue = $derived(home.value?.reviewDue ?? 0);
+	const weak = $derived(home.value?.weak ?? 0);
+	const forecast = $derived(home.value?.forecast ?? null);
 
 	const comingUp = $derived(
 		forecast !== null && (forecast.laterToday > 0 || forecast.days.some(({ count }) => count > 0))
