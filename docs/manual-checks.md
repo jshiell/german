@@ -4,6 +4,12 @@ Checks only a person can do. Never mark one verified without evidence.
 
 ## Unverified
 
+### Deploying on the server (plan 77)
+
+- **Check:** `deploy/update.sh` works with the server's Docker, which has only been rehearsed on a rootless one bound to `127.0.0.1`.
+- **Steps:** after pushing `main`, clone into a directory used only for deployment and check port 8060 is free. Run `./deploy/update.sh` twice, then plan 76's step 4 table against `http://172.17.0.1:8060`. After the next pushed commit, run it again and check that `docker images german-web` lists `latest` and `previous`. Then make plan 76's proxy change and repeat the table over HTTPS.
+- **Expected:** every run prints the deployed commit and the container stays healthy; the responses match the table over both addresses.
+
 ### The hosted site on real devices (plan 76)
 
 - **Check:** the site served from `german.local.infernus.org` is trusted, works offline, updates and survives a reboot.
