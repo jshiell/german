@@ -123,3 +123,16 @@ test('“Sync now” on both brings a later change across', async ({ browser }) 
 
 	await expect(radio(second, 'Level', 'B1')).toBeChecked();
 });
+
+test('“Stop syncing” brings the first form back, also after a reload', async ({ page }) => {
+	await page.goto(`${server.url}/settings`);
+	await codeFrom(page);
+
+	await page.getByRole('button', { name: 'Stop syncing' }).click();
+	await expect(page.getByRole('button', { name: 'Start syncing' })).toBeVisible();
+	await expect(page.getByTestId('sync-code')).toHaveCount(0);
+
+	await page.reload();
+	await expect(page.getByRole('button', { name: 'Start syncing' })).toBeVisible();
+	await expect(page.getByTestId('sync-code')).toHaveCount(0);
+});
