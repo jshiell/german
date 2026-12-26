@@ -350,3 +350,60 @@ describe('a connection that closes', () => {
 		}
 	});
 });
+
+describe('the time of a settings change', () => {
+	const openAt = (name: string, at: { now: number }) =>
+		openProgressStore({ name, clock: { now: () => at.now } });
+
+	it('is when the level and each limit were last set', async () => {
+		const at = { now: 100 };
+		const store = await openAt(newName(), at);
+		await store.setLevel('A1');
+		at.now = 200;
+		await store.setLimit('cards', 5);
+		at.now = 300;
+		await store.setLimit('points', 3);
+		at.now = 400;
+		await store.setLevel('B1');
+
+		expect((await store.syncDocument()).changedAt).toEqual({
+			level: 400,
+			cards: 200,
+			points: 300
+		});
+		store.close();
+	});
+
+	it('is 0 again after an import, and null for a level the import removes', async () => {
+		const at = { now: 100 };
+		const store = await openAt(newName(), at);
+		await store.setLevel('A1');
+		await store.setLimit('cards', 5);
+		await store.setLimit('points', 3);
+		const data = await store.exportData('2026-01-01T00:00:00.000Z');
+
+		await store.replaceAll(data);
+		expect((await store.syncDocument()).changedAt).toEqual({ level: 0, cards: 0, points: 0 });
+
+		await store.replaceAll({ ...data, settings: { ...data.settings, level: null } });
+		expect((await store.syncDocument()).changedAt.level).toBeNull();
+		store.close();
+	});
+
+	it('is not exported', async () => {
+		const store = await openAt(newName(), { now: 100 });
+		await store.setLevel('A1');
+
+		const data = await store.exportData('2026-01-01T00:00:00.000Z');
+
+		expect(data.settings).toEqual({ level: 'A1', newPerDay: { cards: 10, points: 5 } });
+		expect(Object.keys(data)).toEqual([
+			'schemaVersion',
+			'exportedAt',
+			'settings',
+			'records',
+			'reviewLog'
+		]);
+		store.close();
+	});
+});

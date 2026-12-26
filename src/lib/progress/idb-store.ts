@@ -1,4 +1,5 @@
 import { isLevel, type Level } from '#lib/levels.ts';
+import { type Clock, systemClock } from '#lib/time/clock.ts';
 import { parseAllowance } from '#lib/scheduling/allowance.ts';
 import { DEFAULT_LIMITS, type Limits, LimitSchema } from '#lib/scheduling/limits.ts';
 import { type IDBPDatabase, type IDBPTransaction, openDB } from 'idb';
@@ -62,6 +63,16 @@ function toLevel(value: unknown): Level | null {
 	return typeof value === 'string' && isLevel(value) ? value : null;
 }
 
+/**
+ * The `settings` key of each synced setting's time of change. Without one, a stored value is
+ * from before times were kept, or from an import.
+ */
+const CHANGED_AT_KEYS = {
+	level: 'levelChangedAt',
+	cards: 'cardLimitChangedAt',
+	points: 'pointLimitChangedAt'
+} as const;
+
 /** The `settings` key of each daily limit; one each, so that two saves cannot overwrite each other. */
 const LIMIT_KEYS = { cards: 'newCardsPerDay', points: 'newPointsPerDay' } as const;
 
@@ -79,17 +90,26 @@ async function readSyncDocument(
 	tx: IDBPTransaction<unknown, StoreName[], 'readonly' | 'readwrite'>
 ): Promise<SyncDocument> {
 	const settings = tx.objectStore('settings');
-	const [records, reviewLog, level, cards, points] = await Promise.all([
+	const limit = (value: unknown) => LimitSchema.safeParse(value).data ?? null;
+	const [records, reviewLog, level, cards, points, ...times] = await Promise.all([
 		tx.objectStore('records').getAll(),
 		tx.objectStore('reviewLog').getAll(),
 		settings.get('level').then(toLevel),
-		settings.get(LIMIT_KEYS.cards).then((value) => LimitSchema.safeParse(value).data ?? null),
-		settings.get(LIMIT_KEYS.points).then((value) => LimitSchema.safeParse(value).data ?? null)
+		settings.get(LIMIT_KEYS.cards).then(limit),
+		settings.get(LIMIT_KEYS.points).then(limit),
+		settings.get(CHANGED_AT_KEYS.level),
+		settings.get(CHANGED_AT_KEYS.cards),
+		settings.get(CHANGED_AT_KEYS.points)
 	]);
-	const changedAt = (value: unknown) => (value === null ? null : 0);
+	const changedAt = (value: unknown, time: unknown) =>
+		value === null ? null : Number.isFinite(time) ? (time as number) : 0;
 	return {
 		format: 1,
-		changedAt: { level: changedAt(level), cards: changedAt(cards), points: changedAt(points) },
+		changedAt: {
+			level: changedAt(level, times[0]),
+			cards: changedAt(cards, times[1]),
+			points: changedAt(points, times[2])
+		},
 		progress: {
 			schemaVersion: CURRENT_SCHEMA_VERSION,
 			// A fixed value beside a null time, as app versions may differ in their defaults.
@@ -100,7 +120,13 @@ async function readSyncDocument(
 	};
 }
 
-export async function openProgressStore({ name }: { name: string }): Promise<ProgressStore> {
+export async function openProgressStore({
+	name,
+	clock = systemClock
+}: {
+	name: string;
+	clock?: Clock;
+}): Promise<ProgressStore> {
 	let connection: Promise<Database> | undefined;
 	let closed = false;
 
@@ -136,6 +162,14 @@ export async function openProgressStore({ name }: { name: string }): Promise<Pro
 		});
 		connection = opening;
 		return opening;
+	}
+
+	/** Stores a synced setting and the time of the change together. */
+	async function putSetting(value: unknown, key: string, changedAtKey: string) {
+		await writeAtomically(await connect(), ['settings'], (tx, track) => {
+			track(tx.objectStore('settings').put(value, key));
+			track(tx.objectStore('settings').put(clock.now(), changedAtKey));
+		});
 	}
 
 	// Opened now so that storage that cannot open at all is reported here.
@@ -187,6 +221,9 @@ export async function openProgressStore({ name }: { name: string }): Promise<Pro
 				for (const kind of ['cards', 'points'] as const) {
 					track(tx.objectStore('settings').put(data.settings.newPerDay[kind], LIMIT_KEYS[kind]));
 				}
+				for (const key of Object.values(CHANGED_AT_KEYS)) {
+					track(tx.objectStore('settings').delete(key));
+				}
 			});
 		},
 		async getLastExportAt() {
@@ -212,7 +249,7 @@ export async function openProgressStore({ name }: { name: string }): Promise<Pro
 		},
 		async setLimit(kind, value) {
 			const valid = LimitSchema.parse(value);
-			await (await connect()).put('settings', valid, LIMIT_KEYS[kind]);
+			await putSetting(valid, LIMIT_KEYS[kind], CHANGED_AT_KEYS[kind]);
 		},
 		async hasProgress() {
 			const db = await connect();
@@ -246,7 +283,7 @@ export async function openProgressStore({ name }: { name: string }): Promise<Pro
 		},
 		async setLevel(level) {
 			if (!isLevel(level)) throw new Error(`Unknown level: ${level}`);
-			await (await connect()).put('settings', level, 'level');
+			await putSetting(level, 'level', CHANGED_AT_KEYS.level);
 		},
 		close() {
 			closed = true;
