@@ -230,3 +230,20 @@ test('storage that cannot be opened is not also reported as a failed sync', asyn
 	await expect(page.getByRole('alert')).toHaveText('Progress storage is unavailable: blocked');
 	await expect(page.getByRole('button', { name: 'Start syncing' })).toHaveCount(0);
 });
+
+test('an open home page shows what came in when it comes back into view', async ({ browser }) => {
+	const { first, second } = await pair(browser);
+	await second.getByRole('group', { name: 'Level' }).getByRole('radio', { name: 'A1' }).check();
+	await expect(second.getByText('Level saved')).toBeVisible();
+	await second.goto(`${server.url}/`);
+	const progress = second.getByTestId('flashcards-progress');
+	await expect(progress).toContainText('0 of');
+
+	await gradeACard(first);
+	const arrived = sent(first);
+	await first.clock.fastForward(30_000);
+	await arrived;
+	await second.evaluate(() => document.dispatchEvent(new Event('visibilitychange')));
+
+	await expect(progress).toContainText('1 of');
+});

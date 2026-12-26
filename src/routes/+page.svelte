@@ -9,6 +9,7 @@
 	import { LEVELS } from '#lib/levels.ts';
 	import { getProgressStore } from '#lib/progress/browser.ts';
 	import { createReloader } from '#lib/reloader.svelte.ts';
+	import { syncer } from '#lib/sync/browser.ts';
 	import { extraToday } from '#lib/scheduling/allowance.ts';
 	import { unreadableScheduleCount } from '#lib/scheduling/schedule.ts';
 	import { studyCounts, type StudyCounts } from '#lib/stats/due.ts';
@@ -61,7 +62,10 @@
 	}
 
 	const home = createReloader(read);
-	onMount(home.load);
+	onMount(() => {
+		void home.load();
+		return syncer.onMerged(() => void home.load());
+	});
 
 	const loaded = $derived(home.value !== null || home.error !== null);
 	const storeError = $derived(home.error);
