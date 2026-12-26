@@ -17,3 +17,23 @@ services:
       interval: 5s
       timeout: 3s
       retries: 3
+  sync:
+    image: german-web
+    # Built by the web service; never fetched from a registry.
+    pull_policy: never
+    user: nginx
+    command: ['node', '/srv/sync/main.ts']
+    # Node as the first process would ignore the signal, and the image's own is SIGQUIT.
+    init: true
+    stop_signal: SIGTERM
+    restart: unless-stopped
+    volumes:
+      - progress:/srv/progress
+    healthcheck:
+      test: ['CMD', 'wget', '-q', '-O', '/dev/null', 'http://127.0.0.1:8070/health']
+      interval: 5s
+      timeout: 3s
+      retries: 3
+
+volumes:
+  progress:

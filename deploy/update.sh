@@ -16,6 +16,14 @@ running_commit() {
 	docker inspect -f "$revision_label" "$id"
 }
 
+# Every container: a web server can be healthy beside a sync service that is not.
+all_healthy() {
+	local id
+	for id in $(docker compose ps -aq); do
+		[ "$(docker inspect -f '{{ .State.Health.Status }}' "$id")" = healthy ] || return 1
+	done
+}
+
 # The previous image needs the compose.yaml of its own commit, so restoring checks that out too.
 restore_hint() {
 	local commit root
@@ -25,7 +33,7 @@ restore_hint() {
 	fi
 	root=$(git rev-parse --show-toplevel)
 	echo "To restore the previous one, in $root:" >&2
-	echo "  git checkout --detach $commit && docker tag german-web:previous german-web && docker compose -f deploy/compose.yaml up -d --force-recreate --wait" >&2
+	echo "  git checkout --detach $commit && docker tag german-web:previous german-web && docker compose -f deploy/compose.yaml up -d --force-recreate --wait --remove-orphans" >&2
 }
 
 # In a function so that bash has read all of it before the checkout replaces this file.
@@ -58,7 +66,7 @@ main() {
 	# once another commit has been built, so a rerun or a failed build leaves "previous" alone. The
 	# temporary tag holds on to the image while the build takes "latest" away from it.
 	id=$(docker compose ps -q web)
-	if [ -n "$id" ] && [ "$(docker inspect -f '{{ .State.Health.Status }}' "$id")" = healthy ] &&
+	if [ -n "$id" ] && all_healthy &&
 		[ "$(running_commit)" != "$commit" ] &&
 		docker tag "$(docker inspect -f '{{ .Image }}' "$id")" german-web:candidate; then
 		keep=yes
@@ -72,8 +80,9 @@ main() {
 	fi
 
 	# Always a new container: a rebuild of the same commit moves "latest" without compose noticing,
-	# and the image the old container runs is then lost.
-	if ! docker compose up -d --force-recreate --wait; then
+	# and the image the old container runs is then lost. Orphans are removed so that going back to a
+	# commit with fewer services stops the others; volumes are kept.
+	if ! docker compose up -d --force-recreate --wait --remove-orphans; then
 		echo "The new container did not start or is not healthy." >&2
 		restore_hint
 		exit 1
