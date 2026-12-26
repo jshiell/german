@@ -86,3 +86,42 @@ describe('one sync', () => {
 		expect(requests).toEqual(['GET']);
 	});
 });
+
+describe('when another device got there first', () => {
+	it('merges again and sends again', async () => {
+		const phone = await paired();
+		const laptop = await paired();
+		await phone.putRecord(cardRecord('essen'));
+		await laptop.putRecord(cardRecord('trinken'));
+		let raced = false;
+		const racing: typeof fetch = async (path, init) => {
+			if (init?.method === 'PUT' && !raced) {
+				raced = true;
+				await sync(laptop);
+			}
+			return toServer(path, init);
+		};
+
+		expect(await sync(phone, racing)).toEqual({ merged: true, error: null });
+
+		expect(await items(phone)).toEqual(['essen', 'trinken']);
+		await sync(laptop);
+		expect(await items(laptop)).toEqual(['essen', 'trinken']);
+	});
+
+	it('gives up after five tries', async () => {
+		const store = await paired();
+		let sends = 0;
+		const refusing: typeof fetch = async (path, init) => {
+			if (init?.method !== 'PUT') return toServer(path, init);
+			sends++;
+			return new Response(null, { status: 409, headers: { 'Sync-Service': '1' } });
+		};
+
+		expect(await sync(store, refusing)).toEqual({
+			merged: false,
+			error: 'The progress on the server kept changing. Try again.'
+		});
+		expect(sends).toBe(5);
+	});
+});

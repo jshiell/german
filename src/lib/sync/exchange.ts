@@ -14,23 +14,28 @@ interface SyncInput {
 	fetch: typeof fetch;
 }
 
+const ATTEMPTS = 5;
+
 /** The name the service gives a document: the SHA-256 of its text. */
 async function hashOf(text: string): Promise<string> {
 	const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
 	return Array.from(new Uint8Array(digest), (byte) => byte.toString(16).padStart(2, '0')).join('');
 }
 
-/** Brings the store and the server to the same document. */
+/**
+ * Brings the store and the server to the same document. False if the server's changed between the
+ * fetch and the send, so that it has to be done again.
+ */
 async function exchange(
 	{ store, code, fetch }: SyncInput,
 	result: { merged: boolean }
-): Promise<void> {
+): Promise<boolean> {
 	const Authorization = `Bearer ${code}`;
 	let text = serialise(await store.syncDocument());
 	const response = await fetch('/sync', {
 		headers: { Authorization, 'Sync-Have': await hashOf(text) }
 	});
-	if (response.status === 204) return;
+	if (response.status === 204) return true;
 
 	let base = 'none';
 	if (response.status !== 404) {
@@ -39,25 +44,28 @@ async function exchange(
 		if (!remote.ok) throw new Error(remote.error);
 		const mergedDocument = await store.mergeDocument(remote.document, code);
 		// The code is no longer this one: syncing was stopped meanwhile.
-		if (mergedDocument === null) return;
+		if (mergedDocument === null) return true;
 		result.merged ||= mergedDocument.changed;
 		text = serialise(mergedDocument.document);
-		if (text === theirs) return;
+		if (text === theirs) return true;
 		base = await hashOf(theirs);
 	}
-	await fetch('/sync', {
+	const sent = await fetch('/sync', {
 		method: 'PUT',
 		headers: { Authorization, 'Sync-Base': base },
 		body: text
 	});
+	return sent.status !== 409;
 }
 
 /** One sync. It does not throw: what went wrong is in `error`. */
 export async function syncOnce(input: SyncInput): Promise<SyncResult> {
 	const result = { merged: false };
 	try {
-		await exchange(input, result);
-		return { ...result, error: null };
+		for (let attempt = 0; attempt < ATTEMPTS; attempt++) {
+			if (await exchange(input, result)) return { ...result, error: null };
+		}
+		return { ...result, error: 'The progress on the server kept changing. Try again.' };
 	} catch (error) {
 		return { ...result, error: errorMessage(error) };
 	}
