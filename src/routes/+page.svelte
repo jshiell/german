@@ -104,9 +104,9 @@
 	<p role="alert">Progress storage is unavailable: {storeError}</p>
 {:else if loaded}
 	<div data-testid="dashboard">
-		<div class="progress">
-			<p data-testid="streak">{streakText}</p>
-			{#if summary}
+		<p class="muted" data-testid="streak">{streakText}</p>
+		{#if summary}
+			<div class="progress">
 				<p data-testid="flashcards-progress">
 					Flashcards: {summary.progress.cards.started} of {plural(
 						summary.progress.cards.total,
@@ -123,8 +123,8 @@
 					{summary.progress.points.learned} learned,
 					{summary.counts.points} to study
 				</p>
-			{/if}
-		</div>
+			</div>
+		{/if}
 		{#if reviewDue > 0}
 			<p class="actions"><a href={resolve('/review')}>Review {reviewDue} due</a></p>
 		{/if}

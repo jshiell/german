@@ -525,18 +525,21 @@ test.describe('secondary buttons, feedback and the session summary', () => {
 		await expect(panel).toBeVisible();
 
 		expect(parseFloat(await styleOf(panel, 'border-top-width'))).toBeGreaterThanOrEqual(1);
-		await expect(panel.getByTestId('streak')).toBeVisible();
 		await expect(panel.getByTestId('grammar-progress')).toBeVisible();
+		await expect(panel.getByTestId('streak')).toHaveCount(0);
 		await expect(panel.getByRole('link')).toHaveCount(0);
+		await expect(page.getByTestId('streak')).toHaveCSS('color', await tokenColour(page, '--muted'));
 	});
 
-	test('on the home page without a level the panel holds the streak', async ({ page }) => {
+	test('on the home page without a level the streak is muted and there is no panel', async ({
+		page
+	}) => {
 		await page.goto('/');
-		const panel = page.getByTestId('streak').locator('..');
-		await expect(panel).toBeVisible();
+		const streak = page.getByTestId('streak');
+		await expect(streak).toBeVisible();
 
-		expect(parseFloat(await styleOf(panel, 'border-top-width'))).toBeGreaterThanOrEqual(1);
-		await expect(panel.getByText('Choose a level to see your progress')).toHaveCount(0);
+		await expect(page.locator('.progress')).toHaveCount(0);
+		await expect(streak).toHaveCSS('color', await tokenColour(page, '--muted'));
 	});
 
 	test('on the home page the forecast has a panel of its own', async ({ page }) => {

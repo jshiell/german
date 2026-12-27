@@ -3,7 +3,7 @@
 ## Dashboard
 
 - The home page adds no `<li>`: `home.spec.ts` asserts the level list. Its study, practise and review link names must not contain "Flashcards", "Grammar" or "Settings", which that spec finds by substring.
-- The streak and progress lines share one panel and the links sit outside it. The review link follows the panel, and the weak spots link, which counts every level, follows the review link; with no level stored both sit between the panel and the status sentence, which is not a second Settings link.
+- The streak sits muted above the panel, which holds only the two progress lines and is absent with no level stored; the links sit outside it. The review link follows the panel, and the weak spots link, which counts every level, follows the review link; with no level stored both sit between the streak and the status sentence, which is not a second Settings link.
 - The forecast of coming reviews sits below the home links, in its own block, so that it does not push them down. Like the review link, it counts every level.
 - The gender drill logs each noun’s first answer in a run under a `gender:` key, so a drill day counts towards the streak.
 - Days follow the device's current time zone, so travel can merge or split days. This is a documented limit, not a bug to fix.
