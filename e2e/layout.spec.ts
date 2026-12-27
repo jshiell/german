@@ -546,6 +546,26 @@ test.describe('secondary buttons, feedback and the session summary', () => {
 		await expect(cards).toHaveCSS('font-weight', '700');
 	});
 
+	test('on the home page the pending study links are filled', async ({ page }) => {
+		await page.goto('/settings');
+		await page.getByRole('radio', { name: 'A1' }).check();
+		await expect(page.getByText('Level saved')).toBeVisible();
+		await page.goto('/');
+		const study = page.getByRole('link', { name: 'Study 6 cards' });
+		await expect(study).toBeVisible();
+
+		const accent = await tokenColour(page, '--accent');
+		await expect(study).toHaveCSS('background-color', accent);
+		await expect(page.getByRole('link', { name: 'Practise 2 points' })).toHaveCSS(
+			'background-color',
+			accent
+		);
+		await expect(page.getByRole('link', { name: 'Settings' })).not.toHaveCSS(
+			'background-color',
+			accent
+		);
+	});
+
 	test('on the home page without a level the streak is muted and there is no panel', async ({
 		page
 	}) => {

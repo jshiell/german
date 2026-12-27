@@ -88,6 +88,13 @@ a {
 	text-decoration: none;
 }
 
+.actions.pending a {
+	border-color: var(--accent);
+	background: var(--accent);
+	color: var(--on-accent);
+	font-weight: 700;
+}
+
 .tiles {
 	margin: 0 0 var(--space-3);
 	padding: 0;

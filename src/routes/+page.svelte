@@ -134,7 +134,7 @@
 		{#if summary}
 			{@const { counts } = summary}
 			{#if counts.firstDeck}
-				<p class="actions">
+				<p class="actions pending">
 					<a href={resolve('/flashcards/[deck]/study', { deck: deckSlug(counts.firstDeck.deck) })}>
 						Study {plural(counts.firstDeck.cards, 'card')}
 					</a>
@@ -143,7 +143,7 @@
 				<p class="status">Nothing to study</p>
 			{/if}
 			{#if counts.points > 0}
-				<p class="actions">
+				<p class="actions pending">
 					<a href={resolve('/grammar/practice')}>Practise {plural(counts.points, 'point')}</a>
 				</p>
 			{:else}
