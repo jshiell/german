@@ -201,6 +201,14 @@ summary {
 	margin-bottom: 0;
 }
 
+/* Something to study. The edge sits in the panel's padding, so the text of all lines lines up. */
+.progress .pending {
+	margin-left: calc(-4px - var(--space-2));
+	padding-left: var(--space-2);
+	border-left: 4px solid var(--accent);
+	font-weight: 700;
+}
+
 .forecast table {
 	width: 100%;
 	border-collapse: collapse;

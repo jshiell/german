@@ -564,6 +564,21 @@ test.describe('secondary buttons, feedback and the session summary', () => {
 			expect(await styleOf(page.getByTestId('flashcards-progress'), 'color')).not.toBe(muted);
 		});
 
+		test('a grammar line with points to study is highlighted', async ({ page }) => {
+			await useUpAllowance(page, { kind: 'card', count: 10 });
+			await page.goto('/');
+			const grammar = page.getByTestId('grammar-progress');
+			await expect(grammar).toBeVisible();
+
+			const accent = await tokenColour(page, '--accent');
+			expect(parseFloat(await styleOf(grammar, 'border-left-width'))).toBeGreaterThanOrEqual(3);
+			await expect(grammar).toHaveCSS('border-left-color', accent);
+			expect(Number(await styleOf(grammar, 'font-weight'))).toBeGreaterThanOrEqual(600);
+			const cards = page.getByTestId('flashcards-progress');
+			await expect(cards).toHaveCSS('border-left-width', '0px');
+			await expect(cards).toHaveCSS('font-weight', '400');
+		});
+
 		test('the empty study screen and the settings confirmations are muted status messages', async ({
 			page
 		}) => {

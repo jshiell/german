@@ -115,7 +115,7 @@
 					{summary.progress.cards.learned} learned,
 					{summary.counts.cards} to study
 				</p>
-				<p data-testid="grammar-progress">
+				<p data-testid="grammar-progress" class:pending={summary.counts.points > 0}>
 					Grammar: {summary.progress.points.started} of {plural(
 						summary.progress.points.total,
 						'point'
