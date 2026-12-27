@@ -531,6 +531,21 @@ test.describe('secondary buttons, feedback and the session summary', () => {
 		await expect(page.getByTestId('streak')).toHaveCSS('color', await tokenColour(page, '--muted'));
 	});
 
+	test('on the home page a flashcards line with cards to study is highlighted', async ({
+		page
+	}) => {
+		await page.goto('/settings');
+		await page.getByRole('radio', { name: 'A1' }).check();
+		await expect(page.getByText('Level saved')).toBeVisible();
+		await page.goto('/');
+		const cards = page.getByTestId('flashcards-progress');
+		await expect(cards).toBeVisible();
+
+		await expect(cards).toHaveCSS('border-left-color', await tokenColour(page, '--accent'));
+		await expect(cards).toHaveCSS('border-left-width', '4px');
+		await expect(cards).toHaveCSS('font-weight', '700');
+	});
+
 	test('on the home page without a level the streak is muted and there is no panel', async ({
 		page
 	}) => {

@@ -107,7 +107,7 @@
 		<p class="muted" data-testid="streak">{streakText}</p>
 		{#if summary}
 			<div class="progress">
-				<p data-testid="flashcards-progress">
+				<p data-testid="flashcards-progress" class:pending={summary.counts.cards > 0}>
 					Flashcards: {summary.progress.cards.started} of {plural(
 						summary.progress.cards.total,
 						'card'
