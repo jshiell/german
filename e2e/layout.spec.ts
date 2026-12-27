@@ -1,7 +1,14 @@
 import { expect, test, type Locator, type Page } from '@playwright/test';
 import { fakeSyncService } from './fake-sync.ts';
 import { pages } from './pages.ts';
-import { importMisses, importRecords, scheduledBrot, SEED_TIME, useUpAllowance } from './seed.ts';
+import {
+	importMisses,
+	importRecords,
+	makeCardsDue,
+	scheduledBrot,
+	SEED_TIME,
+	useUpAllowance
+} from './seed.ts';
 import { stubSpeech } from './speech.ts';
 
 const WIDTHS = [375, 768, 1280];
@@ -564,6 +571,15 @@ test.describe('secondary buttons, feedback and the session summary', () => {
 			'background-color',
 			accent
 		);
+	});
+
+	test('on the home page a pending review link is filled', async ({ page }) => {
+		await makeCardsDue(page);
+		await page.goto('/');
+		const review = page.getByRole('link', { name: 'Review 4 due' });
+		await expect(review).toBeVisible();
+
+		await expect(review).toHaveCSS('background-color', await tokenColour(page, '--accent'));
 	});
 
 	test('on the home page without a level the streak is muted and there is no panel', async ({

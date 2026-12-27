@@ -126,7 +126,7 @@
 			</div>
 		{/if}
 		{#if reviewDue > 0}
-			<p class="actions"><a href={resolve('/review')}>Review {reviewDue} due</a></p>
+			<p class="actions pending"><a href={resolve('/review')}>Review {reviewDue} due</a></p>
 		{/if}
 		{#if weak > 0}
 			<p class="actions"><a href={resolve('/weak-spots')}>{plural(weak, 'weak spot')}</a></p>
