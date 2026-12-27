@@ -472,6 +472,16 @@ async function expectInsideViewport(page: Page, targets: Locator) {
 test.describe('secondary buttons, feedback and the session summary', () => {
 	const styleOf = (target: Locator, property: string) =>
 		target.evaluate((element, name) => getComputedStyle(element).getPropertyValue(name), property);
+	/** The computed colour of a colour token in `app.css`, such as `--muted`. */
+	const tokenColour = (page: Page, token: string) =>
+		page.evaluate((name) => {
+			const probe = document.createElement('span');
+			probe.style.color = `var(${name})`;
+			document.body.append(probe);
+			const colour = getComputedStyle(probe).color;
+			probe.remove();
+			return colour;
+		}, token);
 
 	test('Suspend is styled apart from the primary buttons', async ({ page }) => {
 		await page.goto('/flashcards/a1-food/study');
@@ -541,22 +551,12 @@ test.describe('secondary buttons, feedback and the session summary', () => {
 	test.describe('status messages', () => {
 		test.use({ timezoneId: 'UTC' });
 
-		const mutedColour = (page: Page) =>
-			page.evaluate(() => {
-				const probe = document.createElement('span');
-				probe.style.color = 'var(--muted)';
-				document.body.append(probe);
-				const colour = getComputedStyle(probe).color;
-				probe.remove();
-				return colour;
-			});
-
 		test('Nothing to study is muted, unlike the progress line', async ({ page }) => {
 			await useUpAllowance(page, { kind: 'card', count: 10 });
 			await page.goto('/');
 			await expect(page.getByTestId('dashboard')).toBeVisible();
 
-			const muted = await mutedColour(page);
+			const muted = await tokenColour(page, '--muted');
 			expect(await styleOf(page.getByText('Nothing to study'), 'color')).toBe(muted);
 			expect(await styleOf(page.getByTestId('flashcards-progress'), 'color')).not.toBe(muted);
 		});
@@ -565,7 +565,7 @@ test.describe('secondary buttons, feedback and the session summary', () => {
 			page
 		}) => {
 			await useUpAllowance(page, { kind: 'card', count: 10 });
-			const muted = await mutedColour(page);
+			const muted = await tokenColour(page, '--muted');
 			await expect(page.getByText('Progress imported')).toHaveCSS('color', muted);
 
 			await page.goto('/flashcards/a1-food/study');
