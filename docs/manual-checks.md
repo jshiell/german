@@ -4,6 +4,12 @@ Checks only a person can do. Never mark one verified without evidence.
 
 ## Unverified
 
+### Pending study on the home page (plan 79)
+
+- **Check:** it is obvious at a glance what there is to study, and that the streak is not a task.
+- **Steps:** on a phone, open home with cards, points and reviews all waiting, then with only some of them done, then with everything done. Look in both light and dark schemes.
+- **Expected:** waiting study stands out and finished study does not; the streak reads as information; three filled links at once are not too much.
+
 ### Syncing on the real server and devices (plan 78)
 
 - **Check:** two devices share progress through the hosted site. The service has only been rehearsed on a rootless Docker bound to `127.0.0.1`, without the HTTPS proxy.
