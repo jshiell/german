@@ -96,6 +96,32 @@ test('typed answers to English cards can be given with the keyboard alone', asyn
 	await expect(input).toBeFocused();
 });
 
+test('Suspend leaves focus on the next card', async ({ page }) => {
+	await page.goto('/flashcards/a1-food/study');
+	const reveal = page.getByRole('button', { name: 'Reveal' });
+	await expect(reveal).toBeFocused();
+	await page.keyboard.press('Tab');
+	await expect(page.getByRole('button', { name: 'Suspend' })).toBeFocused();
+	await page.keyboard.press('Enter');
+	await expect(page.getByTestId('front')).toHaveText('die Milch');
+	await expect(reveal).toBeFocused();
+});
+
+test('Suspend leaves focus in the answer box of the next card', async ({ page }) => {
+	await page.goto('/flashcards/a1-food/study');
+	const front = page.getByTestId('front');
+	const reveal = page.getByRole('button', { name: 'Reveal' });
+	for (let card = 0; card < 3; card++) {
+		await reveal.click();
+		await page.getByRole('button', { name: 'Easy' }).click();
+	}
+	await expect(front).toHaveText('bread');
+	await page.getByRole('checkbox', { name: 'Typed' }).check();
+	await page.getByRole('button', { name: 'Suspend' }).click();
+	await expect(front).toHaveText('milk');
+	await expect(page.getByLabel('Answer')).toBeFocused();
+});
+
 test('the gender drill can be answered with the keyboard alone', async ({ page }) => {
 	await page.goto('/flashcards/a1-food/gender');
 	const articles = page.getByRole('group', { name: 'Article' });

@@ -45,6 +45,8 @@
 	let revealed = $state(false);
 	let typedAnswer = $state('');
 	let typedForms = $state(['', '', '']);
+	/** Counts the cards moved past; the controls are rebuilt for each, so the new one takes focus. */
+	let turn = $state(0);
 	const FORM_LABELS = ['Present', 'Past', 'Perfect'];
 	/** A wrong answer stays unsaved until it is moved on from, so it can still be overridden. */
 	let feedback = $state<{
@@ -75,6 +77,7 @@
 	function next() {
 		speech.stop();
 		advance();
+		turn += 1;
 		revealed = false;
 		typedAnswer = '';
 		typedForms = ['', '', ''];
@@ -156,55 +159,57 @@
 {#if (germanShown || listening) && !answerOut}
 	{@render hearWord()}
 {/if}
-{#if feedback}
-	{@render details(card)}
-	{@const { grade: marked, saved } = feedback}
-	<button type="button" use:focusOnMount onclick={() => (saved ? next() : finish(marked))}>
-		Next
-	</button>
-	{#if !saved}
-		<button type="button" class="secondary" onclick={() => finish('good')}>I was right</button>
-	{/if}
-{:else if typed && asksForms}
-	<FormsAnswerForm bind:values={typedForms} describedby={promptIds} onsubmit={checkForms} />
-{:else if (typed && typedAvailable(card)) || (listening && !revealed)}
-	<AnswerForm bind:value={typedAnswer} describedby="card-front" onsubmit={checkTyped} />
-{:else if revealed}
-	{#if card.direction === 'en-de'}
-		<GermanText text={card.back} id="card-back" class="answer" data-testid="back" />
-	{:else}
-		<p id="card-back" class="answer" lang={asksForms ? 'de' : undefined} data-testid="back">
-			{card.back}
-		</p>
-	{/if}
-	{@render details(card)}
-	<div class="grades" role="group" aria-label="Grade">
-		{#each GRADES as { grade: name, label } (name)}
-			<button
-				type="button"
-				aria-describedby="card-back"
-				use:focusOnMount={name === 'good'}
-				onclick={() => finish(name)}
-			>
-				{label}
+{#key turn}
+	{#if feedback}
+		{@render details(card)}
+		{@const { grade: marked, saved } = feedback}
+		<button type="button" use:focusOnMount onclick={() => (saved ? next() : finish(marked))}>
+			Next
+		</button>
+		{#if !saved}
+			<button type="button" class="secondary" onclick={() => finish('good')}>I was right</button>
+		{/if}
+	{:else if typed && asksForms}
+		<FormsAnswerForm bind:values={typedForms} describedby={promptIds} onsubmit={checkForms} />
+	{:else if (typed && typedAvailable(card)) || (listening && !revealed)}
+		<AnswerForm bind:value={typedAnswer} describedby="card-front" onsubmit={checkTyped} />
+	{:else if revealed}
+		{#if card.direction === 'en-de'}
+			<GermanText text={card.back} id="card-back" class="answer" data-testid="back" />
+		{:else}
+			<p id="card-back" class="answer" lang={asksForms ? 'de' : undefined} data-testid="back">
+				{card.back}
+			</p>
+		{/if}
+		{@render details(card)}
+		<div class="grades" role="group" aria-label="Grade">
+			{#each GRADES as { grade: name, label } (name)}
+				<button
+					type="button"
+					aria-describedby="card-back"
+					use:focusOnMount={name === 'good'}
+					onclick={() => finish(name)}
+				>
+					{label}
+				</button>
+			{/each}
+		</div>
+		{#if saveKnown}
+			<button type="button" class="secondary" aria-describedby="card-back" onclick={markKnown}>
+				I know this
 			</button>
-		{/each}
-	</div>
-	{#if saveKnown}
-		<button type="button" class="secondary" aria-describedby="card-back" onclick={markKnown}>
-			I know this
+		{/if}
+	{:else}
+		<button
+			type="button"
+			aria-describedby={promptIds}
+			use:focusOnMount
+			onclick={() => (revealed = true)}
+		>
+			Reveal
 		</button>
 	{/if}
-{:else}
-	<button
-		type="button"
-		aria-describedby={promptIds}
-		use:focusOnMount
-		onclick={() => (revealed = true)}
-	>
-		Reveal
-	</button>
-{/if}
+{/key}
 {#if saveSuspended && !feedback}
 	<button type="button" class="secondary" onclick={suspend}>Suspend</button>
 {/if}
