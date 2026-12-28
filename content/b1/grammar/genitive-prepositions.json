@@ -36,7 +36,7 @@
 			"type": "typed",
 			"sentence": "Er bleibt ___ der Kälte im Bett. (because of)",
 			"translation": "He stays in bed because of the cold.",
-			"accepted": ["wegen"],
+			"accepted": ["wegen", "aufgrund", "auf Grund"],
 			"reviewed": true
 		},
 		{

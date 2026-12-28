@@ -153,6 +153,14 @@ describe('seed content', () => {
 		expect(offenders).toEqual([]);
 	});
 
+	it.each(['aufgrund', 'auf Grund'])('accepts %s for because of the cold', (answer) => {
+		const item = content.grammar
+			.flatMap((p) => p.items)
+			.find((i) => i.id === 'genitive-prepositions-wegen-kaelte');
+
+		expect(item?.type === 'typed' && item.accepted).toContain(answer);
+	});
+
 	it('keeps the past form out of the B1 strong-verbs glosses, so the en-de card does not give it away', () => {
 		const deck = content.decks.find((d) => d.level === 'B1' && d.topic === 'strong-verbs');
 		const offenders = (deck?.words ?? []).filter((w) => w.gloss.includes('(')).map((w) => w.id);
