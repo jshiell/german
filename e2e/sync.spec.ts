@@ -4,7 +4,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { createSyncHandler } from '../deploy/sync/documents.ts';
 import { pages } from './pages.ts';
-import { recordCount } from './seed.ts';
+import { breakStorage, recordCount, repairStorage } from './seed.ts';
 import { serve } from './serve.ts';
 
 const CODE = /^([0-9A-HJKMNP-TV-Z]{4}-){3}[0-9A-HJKMNP-TV-Z]{4}$/;
@@ -137,6 +137,24 @@ test('“Stop syncing” brings the first form back, also after a reload', async
 	await page.reload();
 	await expect(page.getByRole('button', { name: 'Start syncing' })).toBeVisible();
 	await expect(page.getByTestId('sync-code')).toHaveCount(0);
+});
+
+test('a failed “Stop syncing” says so, and can be pressed again', async ({ page }) => {
+	await page.goto(`${server.url}/settings`);
+	await startSyncing(page);
+	await expect(page.getByText(/^Last synced: /)).toBeVisible();
+	const stop = page.getByRole('button', { name: 'Stop syncing' });
+	await breakStorage(page, 'delete');
+
+	await stop.click();
+
+	await expect(page.getByRole('alert')).toHaveText('Syncing not stopped: Quota exceeded');
+	await expect(page.getByTestId('sync-code')).toHaveText(CODE);
+	await repairStorage(page);
+	await stop.click();
+
+	await expect(page.getByRole('button', { name: 'Start syncing' })).toBeVisible();
+	await expect(page.getByRole('alert')).toHaveCount(0);
 });
 
 test('the warning about importing shows only while syncing', async ({ page }) => {

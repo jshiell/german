@@ -1,15 +1,26 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
+	import { errorMessage } from '#lib/error-message.ts';
 	import { syncer } from '#lib/sync/browser.ts';
 	import { formatCode } from '#lib/sync/code.ts';
 
 	let loaded = $state(false);
 	let typed = $state('');
+	let stopError = $state<string | null>(null);
 
 	async function join(event: SubmitEvent) {
 		event.preventDefault();
 		await syncer.join(typed);
 		if (syncer.error === null) typed = '';
+	}
+
+	async function stop() {
+		stopError = null;
+		try {
+			await syncer.stop();
+		} catch (error) {
+			stopError = errorMessage(error);
+		}
 	}
 
 	onMount(async () => {
@@ -49,10 +60,13 @@
 			<p class="status">Last synced: {new Date(syncer.lastSyncAt).toLocaleString()}</p>
 		{/if}
 		<button type="button" onclick={() => syncer.now()}>Sync now</button>
-		<button type="button" class="secondary" onclick={() => syncer.stop()}>Stop syncing</button>
+		<button type="button" class="secondary" onclick={stop}>Stop syncing</button>
 	{/if}
 
 	{#if syncer.error}
 		<p role="alert">Not synced: {syncer.error}</p>
+	{/if}
+	{#if stopError}
+		<p role="alert">Syncing not stopped: {stopError}</p>
 	{/if}
 {/if}
