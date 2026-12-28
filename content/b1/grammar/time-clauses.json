@@ -58,10 +58,10 @@
 			"reviewed": false
 		},
 		{
-			"id": "time-clauses-kochen",
+			"id": "time-clauses-arbeiten",
 			"type": "choice",
-			"sentence": "___ ich koche, hört er Musik. (while)",
-			"translation": "While I cook, he listens to music.",
+			"sentence": "___ sie arbeitet, spielt ihr Sohn im Garten. (while)",
+			"translation": "While she works, her son plays in the garden.",
 			"accepted": ["Während"],
 			"distractors": ["Bis", "Ob", "Dass"],
 			"reviewed": false

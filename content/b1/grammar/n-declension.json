@@ -56,11 +56,11 @@
 			"reviewed": false
 		},
 		{
-			"id": "n-declension-nachbar",
+			"id": "n-declension-tourist",
 			"type": "typed",
-			"sentence": "Ich helfe dem ___ im Garten. (der Nachbar)",
-			"translation": "I am helping the neighbour in the garden.",
-			"accepted": ["Nachbarn"],
+			"sentence": "Sie zeigt dem ___ den Weg. (der Tourist)",
+			"translation": "She shows the tourist the way.",
+			"accepted": ["Touristen"],
 			"reviewed": false
 		},
 		{

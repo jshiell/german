@@ -17,7 +17,7 @@
 			"id": "modal-wollen-sollen-sollst",
 			"type": "typed",
 			"sentence": "Du ___ mehr Wasser trinken. (sollen)",
-			"translation": "You should drink more water.",
+			"translation": "You are supposed to drink more water.",
 			"accepted": ["sollst"],
 			"reviewed": true
 		},
@@ -51,7 +51,7 @@
 			"id": "modal-wollen-sollen-ihr",
 			"type": "choice",
 			"sentence": "Ihr ___ morgen früh kommen. (sollen)",
-			"translation": "You (all) are supposed to come early tomorrow.",
+			"translation": "You (all) are supposed to come tomorrow morning.",
 			"accepted": ["sollt"],
 			"distractors": ["soll", "sollen", "sollst"],
 			"reviewed": true
