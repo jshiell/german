@@ -6,3 +6,11 @@
 export function focusOnMount(node: HTMLElement, enabled: boolean = true) {
 	if (enabled) node.focus();
 }
+
+/**
+ * Window keydown handler: the repeats of a held Enter do nothing. Focus moves to the next
+ * control as each one is used, so a repeat would press that one too.
+ */
+export function ignoreRepeatedEnter(event: KeyboardEvent) {
+	if (event.key === 'Enter' && event.repeat) event.preventDefault();
+}

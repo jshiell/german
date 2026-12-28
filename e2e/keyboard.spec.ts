@@ -122,6 +122,22 @@ test('Suspend leaves focus in the answer box of the next card', async ({ page })
 	await expect(page.getByLabel('Answer')).toBeFocused();
 });
 
+test('a held Enter does nothing more on a card', async ({ page }) => {
+	await page.goto('/flashcards/a1-food/study');
+	const reveal = page.getByRole('button', { name: 'Reveal' });
+	await expect(reveal).toBeFocused();
+	await page.keyboard.press('Tab');
+	await expect(page.getByRole('button', { name: 'Suspend' })).toBeFocused();
+	await page.keyboard.down('Enter');
+	await expect(reveal).toBeFocused();
+	await page.keyboard.down('Enter');
+	await expect(reveal).toBeFocused();
+	await expect(page.getByTestId('back')).toHaveCount(0);
+	await page.keyboard.up('Enter');
+	await page.keyboard.press('Enter');
+	await expect(page.getByTestId('back')).toBeVisible();
+});
+
 test('the gender drill can be answered with the keyboard alone', async ({ page }) => {
 	await page.goto('/flashcards/a1-food/gender');
 	const articles = page.getByRole('group', { name: 'Article' });

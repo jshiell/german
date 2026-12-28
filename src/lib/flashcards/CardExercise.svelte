@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { focusOnMount } from '#lib/focus.ts';
+	import { focusOnMount, ignoreRepeatedEnter } from '#lib/focus.ts';
 	import GermanText from '#lib/glossary/GermanText.svelte';
 	import { cardDetails, spokenWord, type FlashCard } from '#lib/flashcards/cards.ts';
 	import FormsAnswerForm from '#lib/flashcards/FormsAnswerForm.svelte';
@@ -117,6 +117,8 @@
 		else if (await save(chosen)) feedback = { lines, grade: chosen, saved: true };
 	}
 </script>
+
+<svelte:window onkeydown={ignoreRepeatedEnter} />
 
 {#snippet hearWord()}
 	<SpeakButton {speech} text={spokenWord(card.word)} label="Hear word" />
