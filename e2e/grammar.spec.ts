@@ -1,5 +1,12 @@
 import { expect, test, type Page } from '@playwright/test';
-import { clickTwice, reviewLogCount, useUpAllowance, importLimits } from './seed.ts';
+import {
+	clickTwice,
+	reviewLogCount,
+	useUpAllowance,
+	importLimits,
+	importRecords,
+	scheduledSein
+} from './seed.ts';
 
 async function chooseLevel(page: Page, level: string) {
 	await page.goto('/settings');
@@ -124,6 +131,21 @@ test('a choice gap offers rotated options and explains a wrong pick', async ({ p
 	await expect(page.getByTestId('feedback')).toHaveText('Wrong. Expected bist');
 	await expect(page.getByText('Du bist mein Freund.')).toBeVisible();
 	await expect(page.getByText('sein is irregular: ich bin, du bist.')).toBeVisible();
+});
+
+test('a choice gap moves the right option on when its sentence comes round again', async ({
+	page
+}) => {
+	await importRecords(page, [scheduledSein(3)]);
+	await page.goto('/grammar/e2e-sein/practice');
+
+	await expect(page.getByTestId('sentence')).toContainText('mein Freund.');
+	await expect(page.getByRole('group', { name: 'Options' }).getByRole('button')).toHaveText([
+		'ist',
+		'seid',
+		'bist',
+		'bin'
+	]);
 });
 
 test('a typed answer that differs only in case is accepted with a note', async ({ page }) => {

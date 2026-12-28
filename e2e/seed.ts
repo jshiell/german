@@ -217,6 +217,19 @@ export function scheduledBrot(scheduledDays: number, dueAt: string) {
 	};
 }
 
+/** `e2e-sein` reviewed this many times, for `importRecords`. */
+export function scheduledSein(reps: number) {
+	const { schedule } = scheduledBrot(1, SEED_TIME);
+	return {
+		key: 'point:e2e-sein',
+		kind: 'point',
+		itemId: 'e2e-sein',
+		suspended: false,
+		schedule: { ...schedule, reps },
+		updatedAt: 1
+	};
+}
+
 async function importExport(page: Page, data: object) {
 	await page.goto('/settings');
 	await page.getByLabel('Import progress').setInputFiles({

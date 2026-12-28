@@ -7,7 +7,7 @@
 	import { fillGap, gapGrade, markGap, spokenText } from '#lib/grammar/gap.ts';
 	import { choiceOptions } from '#lib/grammar/options.ts';
 	import OrderAnswer from '#lib/grammar/OrderAnswer.svelte';
-	import { itemFor, type PointEntry } from '#lib/grammar/points.ts';
+	import { itemFor, optionShift, type PointEntry } from '#lib/grammar/points.ts';
 	import AnswerForm from '#lib/marking/AnswerForm.svelte';
 	import Feedback from '#lib/marking/Feedback.svelte';
 	import type { MarkResult } from '#lib/marking/mark.ts';
@@ -130,7 +130,7 @@
 		/>
 	{:else}
 		<div class="grades" role="group" aria-label="Options" aria-describedby="gap-sentence">
-			{#each choiceOptions(item, reps) as option (option)}
+			{#each choiceOptions(item, optionShift(entry.point, reps)) as option (option)}
 				<button type="button" onclick={() => check(option)}>{option}</button>
 			{/each}
 		</div>
