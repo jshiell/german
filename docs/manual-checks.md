@@ -4,30 +4,6 @@ Checks only a person can do. Never mark one verified without evidence.
 
 ## Unverified
 
-### Pending study on the home page (plan 79)
-
-- **Check:** it is obvious at a glance what there is to study, and that the streak is not a task.
-- **Steps:** on a phone, open home with cards, points and reviews all waiting, then with only some of them done, then with everything done. Look in both light and dark schemes.
-- **Expected:** waiting study stands out and finished study does not; the streak reads as information; three filled links at once are not too much.
-
-### Syncing on the real server and devices (plan 78)
-
-- **Check:** two devices share progress through the hosted site. The service has only been rehearsed on a rootless Docker bound to `127.0.0.1`, without the HTTPS proxy.
-- **Steps:** add `client_max_body_size 32m;` to the site's HTTPS block in `/var/nginx` and deploy. Without it, nginx's 1 MB default refuses the progress after, say, 1500 cards and 8000 reviews. Turn syncing on in Settings on a laptop and enter the code on a phone. Study on one, leave the app, and open the other. Then do the same with the phone in flight mode while studying, and back online.
-- **Expected:** home on the other device shows the new numbers, both times.
-
-### Speed while syncing (plan 78)
-
-- **Check:** a sync does not hold up studying.
-- **Steps:** on a phone with a few thousand reviews imported and syncing on, study for some minutes.
-- **Expected:** no wait is noticeable when a sync runs.
-
-### Deploying on the server (plan 77)
-
-- **Check:** `deploy/update.sh` works with the server's Docker, which has only been rehearsed on a rootless one bound to `127.0.0.1`.
-- **Steps:** after pushing `main`, clone into a directory used only for deployment and check port 8060 is free. Run `./deploy/update.sh` twice, then plan 76's step 4 table against `http://172.17.0.1:8060`. After the next pushed commit, run it again and check that `docker images german-web` lists `latest` and `previous`. Then make plan 76's proxy change and repeat the table over HTTPS.
-- **Expected:** every run prints the deployed commit and the container stays healthy; the responses match the table over both addresses.
-
 ### The hosted site on real devices (plan 76)
 
 - **Check:** the site served from `german.local.infernus.org` is trusted, works offline, updates and survives a reboot.
@@ -135,3 +111,33 @@ Checks only a person can do. Never mark one verified without evidence.
 - **Check:** the phone keyboard does not autocorrect the query, the list keeps up with typing and focus stays in the box. None of this is verified on a phone.
 - **Steps:** on a phone, open Search and type a word with umlauts, then again without them (“müde”, “mude”). Keep typing quickly. Open a grammar result and go back.
 - **Expected:** the text stays as typed, both spellings find the word, the box keeps focus while typing, and after going back the results show without the keyboard covering them.
+
+## Verified
+
+### Pending study on the home page (plan 79)
+
+- **Check:** it is obvious at a glance what there is to study, and that the streak is not a task.
+- **Steps:** on a phone, open home with cards, points and reviews all waiting, then with only some of them done, then with everything done. Look in both light and dark schemes.
+- **Expected:** waiting study stands out and finished study does not; the streak reads as information; three filled links at once are not too much.
+- **Verified:** 2026-12-28, reported by the user after deploying.
+
+### Syncing on the real server and devices (plan 78)
+
+- **Check:** two devices share progress through the hosted site. The service has only been rehearsed on a rootless Docker bound to `127.0.0.1`, without the HTTPS proxy.
+- **Steps:** add `client_max_body_size 32m;` to the site's HTTPS block in `/var/nginx` and deploy. Without it, nginx's 1 MB default refuses the progress after, say, 1500 cards and 8000 reviews. Turn syncing on in Settings on a laptop and enter the code on a phone. Study on one, leave the app, and open the other. Then do the same with the phone in flight mode while studying, and back online.
+- **Expected:** home on the other device shows the new numbers, both times.
+- **Verified:** 2026-12-28, reported by the user after deploying.
+
+### Speed while syncing (plan 78)
+
+- **Check:** a sync does not hold up studying.
+- **Steps:** on a phone with a few thousand reviews imported and syncing on, study for some minutes.
+- **Expected:** no wait is noticeable when a sync runs.
+- **Verified:** 2026-12-28, reported by the user after deploying.
+
+### Deploying on the server (plan 77)
+
+- **Check:** `deploy/update.sh` works with the server's Docker, which has only been rehearsed on a rootless one bound to `127.0.0.1`.
+- **Steps:** after pushing `main`, clone into a directory used only for deployment and check port 8060 is free. Run `./deploy/update.sh` twice, then plan 76's step 4 table against `http://172.17.0.1:8060`. After the next pushed commit, run it again and check that `docker images german-web` lists `latest` and `previous`. Then make plan 76's proxy change and repeat the table over HTTPS.
+- **Expected:** every run prints the deployed commit and the container stays healthy; the responses match the table over both addresses.
+- **Verified:** 2026-12-28, reported by the user after deploying.
