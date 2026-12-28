@@ -239,3 +239,22 @@ async function importExport(page: Page, data: object) {
 	});
 	await expect(page.getByText('Progress imported')).toBeVisible();
 }
+
+/** Makes every call of one object store method throw, until `repairStorage`. */
+export async function breakStorage(
+	page: Page,
+	method: 'put' | 'add' | 'delete' | 'getAll' | 'count'
+) {
+	await page.evaluate((name) => {
+		const prototype = IDBObjectStore.prototype as unknown as Record<string, unknown>;
+		const original = prototype[name];
+		prototype[name] = () => {
+			throw new DOMException('Quota exceeded', 'QuotaExceededError');
+		};
+		Object.assign(window, { repairStorage: () => (prototype[name] = original) });
+	}, method);
+}
+
+export async function repairStorage(page: Page) {
+	await page.evaluate(() => (window as unknown as { repairStorage: () => void }).repairStorage());
+}

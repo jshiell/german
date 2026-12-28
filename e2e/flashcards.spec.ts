@@ -1,5 +1,13 @@
 import { expect, test, type Page } from '@playwright/test';
-import { clickTwice, lastReview, reviewLogCount, useUpAllowance, importLimits } from './seed.ts';
+import {
+	breakStorage,
+	clickTwice,
+	importLimits,
+	lastReview,
+	repairStorage,
+	reviewLogCount,
+	useUpAllowance
+} from './seed.ts';
 
 async function chooseLevel(page: Page, level: string) {
 	await page.goto('/settings');
@@ -445,21 +453,14 @@ test('a drill answer that cannot be saved is reported and not replaced by its re
 }) => {
 	await page.goto('/flashcards/a1-food/gender');
 	await expect(page.getByTestId('lemma')).toHaveText('Brot');
-	await page.evaluate(() => {
-		const prototype = IDBObjectStore.prototype;
-		const original = prototype.add;
-		prototype.add = () => {
-			throw new DOMException('Quota exceeded', 'QuotaExceededError');
-		};
-		Object.assign(window, { repairStorage: () => (prototype.add = original) });
-	});
+	await breakStorage(page, 'add');
 
 	await page.getByRole('button', { name: 'der', exact: true }).click();
 	await expect(page.getByRole('alert')).toContainText('Progress storage is unavailable');
 	await page.getByRole('button', { name: 'Next' }).click();
 	await expect(page.getByTestId('lemma')).toHaveText('Milch');
 
-	await page.evaluate(() => (window as unknown as { repairStorage: () => void }).repairStorage());
+	await repairStorage(page);
 	await page.getByRole('button', { name: 'die', exact: true }).click();
 	await expect(page.getByRole('alert')).toHaveCount(0);
 	await page.getByRole('button', { name: 'Next' }).click();

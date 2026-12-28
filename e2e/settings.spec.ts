@@ -1,5 +1,6 @@
 import { readFile } from 'node:fs/promises';
 import { expect, test, type Page } from '@playwright/test';
+import { breakStorage, repairStorage } from './seed.ts';
 
 test('the settings page links back to the home page', async ({ page }) => {
 	await page.goto('/settings');
@@ -150,22 +151,6 @@ test('importing a valid export confirms it and selects the imported level', asyn
 	).toBeChecked();
 });
 
-async function breakStorage(page: Page, method: 'put' | 'getAll' | 'count') {
-	await expect(page.getByTestId('persistence-status')).not.toBeEmpty();
-	await page.evaluate((name) => {
-		const prototype = IDBObjectStore.prototype as unknown as Record<string, unknown>;
-		const original = prototype[name];
-		prototype[name] = () => {
-			throw new DOMException('Quota exceeded', 'QuotaExceededError');
-		};
-		Object.assign(window, { repairStorage: () => (prototype[name] = original) });
-	}, method);
-}
-
-async function repairStorage(page: Page) {
-	await page.evaluate(() => (window as unknown as { repairStorage: () => void }).repairStorage());
-}
-
 function levelRadio(page: Page, level: string) {
 	return page.getByRole('group', { name: 'Level' }).getByRole('radio', { name: level });
 }
@@ -175,6 +160,7 @@ test('a failed level save is shown and the saved level stays selected', async ({
 	await levelRadio(page, 'A2').check();
 	await expect(page.getByText('Level saved')).toBeVisible();
 	await page.reload();
+	await expect(page.getByTestId('persistence-status')).not.toBeEmpty();
 	await breakStorage(page, 'put');
 
 	await levelRadio(page, 'B1').click();
@@ -206,6 +192,7 @@ test('two failed level saves go back to the saved level', async ({ page }) => {
 	await page.goto('/settings');
 	await levelRadio(page, 'A2').check();
 	await expect(page.getByText('Level saved')).toBeVisible();
+	await expect(page.getByTestId('persistence-status')).not.toBeEmpty();
 	await breakStorage(page, 'put');
 
 	await clickLevels(page, 'A1', 'B1');
@@ -216,6 +203,7 @@ test('two failed level saves go back to the saved level', async ({ page }) => {
 
 test('a failed first level save leaves no level selected', async ({ page }) => {
 	await page.goto('/settings');
+	await expect(page.getByTestId('persistence-status')).not.toBeEmpty();
 	await breakStorage(page, 'put');
 
 	await levelRadio(page, 'A1').click();
@@ -269,6 +257,7 @@ test('a failed export is shown and nothing is downloaded', async ({ page }) => {
 	await page.goto('/settings');
 	await page.getByLabel('Import progress').setInputFiles(exportFile(validExport));
 	await expect(page.getByTestId('export-reminder')).toBeVisible();
+	await expect(page.getByTestId('persistence-status')).not.toBeEmpty();
 	await breakStorage(page, 'getAll');
 	let downloads = 0;
 	page.on('download', () => downloads++);
@@ -291,6 +280,7 @@ test('a backup that downloads but is not recorded says so', async ({ page }) => 
 	await page.goto('/settings');
 	await page.getByLabel('Import progress').setInputFiles(exportFile(validExport));
 	await expect(page.getByTestId('export-reminder')).toBeVisible();
+	await expect(page.getByTestId('persistence-status')).not.toBeEmpty();
 	await breakStorage(page, 'put');
 
 	const download = page.waitForEvent('download');
@@ -307,6 +297,7 @@ test('a failed import write is shown and keeps the existing data', async ({ page
 	await page.goto('/settings');
 	await page.getByLabel('Import progress').setInputFiles(exportFile(validExport));
 	await expect(page.getByText('Progress imported')).toBeVisible();
+	await expect(page.getByTestId('persistence-status')).not.toBeEmpty();
 	await breakStorage(page, 'put');
 
 	await page
@@ -323,6 +314,7 @@ test('a failed import write is shown and keeps the existing data', async ({ page
 
 test('an import clears an earlier level error', async ({ page }) => {
 	await page.goto('/settings');
+	await expect(page.getByTestId('persistence-status')).not.toBeEmpty();
 	await breakStorage(page, 'put');
 	await levelRadio(page, 'B1').click();
 	await expect(page.getByRole('alert')).toContainText('Level not saved');
@@ -350,6 +342,7 @@ test('a file that failed to import can be chosen again', async ({ page }) => {
 
 test('a reminder that cannot be read does not fail the import', async ({ page }) => {
 	await page.goto('/settings');
+	await expect(page.getByTestId('persistence-status')).not.toBeEmpty();
 	await breakStorage(page, 'count');
 
 	await page.getByLabel('Import progress').setInputFiles(exportFile(validExport));
@@ -371,6 +364,7 @@ test('a reminder that cannot be read does not fail the export', async ({ page })
 	await page.goto('/settings');
 	await page.getByLabel('Import progress').setInputFiles(exportFile(validExport));
 	await expect(page.getByTestId('export-reminder')).toBeVisible();
+	await expect(page.getByTestId('persistence-status')).not.toBeEmpty();
 	await breakStorage(page, 'count');
 
 	const download = page.waitForEvent('download');
@@ -404,6 +398,7 @@ for (const { legend, name, initial, chosen } of limitGroups) {
 	}) => {
 		await page.goto('/settings');
 		await expect(limitRadio(page, legend, initial)).toBeChecked();
+		await expect(page.getByTestId('persistence-status')).not.toBeEmpty();
 		await breakStorage(page, 'put');
 
 		await limitRadio(page, legend, chosen).click();
@@ -450,6 +445,7 @@ for (const { version, settings, cards, points } of [
 test('an import clears an earlier limit error', async ({ page }) => {
 	await page.goto('/settings');
 	await expect(limitRadio(page, 'New cards a day', '10')).toBeChecked();
+	await expect(page.getByTestId('persistence-status')).not.toBeEmpty();
 	await breakStorage(page, 'put');
 	await limitRadio(page, 'New cards a day', '20').click();
 	await expect(page.getByRole('alert')).toContainText('Card limit not saved');
