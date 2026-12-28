@@ -103,6 +103,7 @@
 			"lemma": "sich entscheiden",
 			"pos": "verb",
 			"gloss": "to decide",
+			"alternatives": ["beschließen"],
 			"example": {
 				"de": "Ich kann mich nicht entscheiden.",
 				"en": "I cannot decide."
@@ -165,7 +166,7 @@
 			"lemma": "sich bedanken",
 			"pos": "verb",
 			"gloss": "to say thank you",
-			"alternatives": ["sich bedanken bei"],
+			"alternatives": ["sich bedanken bei", "danken"],
 			"example": {
 				"de": "Er hat sich bei mir für das Geschenk bedankt.",
 				"en": "He thanked me for the present."

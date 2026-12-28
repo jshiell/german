@@ -23,7 +23,13 @@
 			"article": "der",
 			"plural": "Arbeitnehmer",
 			"gloss": "employee",
-			"alternatives": ["die Arbeitnehmerin", "der Mitarbeiter", "die Mitarbeiterin"],
+			"alternatives": [
+				"die Arbeitnehmerin",
+				"der Mitarbeiter",
+				"die Mitarbeiterin",
+				"der Angestellte",
+				"die Angestellte"
+			],
 			"example": {
 				"de": "Die Arbeitnehmer haben Anspruch auf Urlaub.",
 				"en": "Employees are entitled to holiday."

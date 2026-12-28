@@ -19,6 +19,7 @@
 			"lemma": "gerecht",
 			"pos": "adjective",
 			"gloss": "fair",
+			"alternatives": ["fair"],
 			"example": {
 				"de": "Der Lehrer ist streng, aber gerecht.",
 				"en": "The teacher is strict but fair."

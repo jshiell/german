@@ -102,6 +102,7 @@
 			"article": "die",
 			"plural": "Waren",
 			"gloss": "goods",
+			"alternatives": ["die Waren"],
 			"example": {
 				"de": "Die Ware wird morgen geliefert.",
 				"en": "The goods will be delivered tomorrow."

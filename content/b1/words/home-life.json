@@ -140,6 +140,7 @@
 			"article": "die",
 			"plural": "Gegenden",
 			"gloss": "area / region",
+			"alternatives": ["das Gebiet"],
 			"example": {
 				"de": "Wir wohnen in einer ruhigen Gegend.",
 				"en": "We live in a quiet area."

@@ -22,7 +22,7 @@
 			"article": "der",
 			"plural": "Geschirrspüler",
 			"gloss": "dishwasher",
-			"alternatives": ["die Spülmaschine"],
+			"alternatives": ["die Spülmaschine", "die Geschirrspülmaschine"],
 			"example": {
 				"de": "Der Geschirrspüler läuft schon.",
 				"en": "The dishwasher is already running."

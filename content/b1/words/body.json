@@ -87,6 +87,7 @@
 			"article": "das",
 			"plural": "Gehirne",
 			"gloss": "brain",
+			"alternatives": ["das Hirn"],
 			"example": {
 				"de": "Das Gehirn steuert den ganzen Körper.",
 				"en": "The brain controls the whole body."

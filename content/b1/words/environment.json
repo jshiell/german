@@ -47,6 +47,7 @@
 			"article": "die",
 			"plural": "Verschmutzungen",
 			"gloss": "pollution",
+			"alternatives": ["die Umweltverschmutzung"],
 			"example": {
 				"de": "Die Verschmutzung der Flüsse nimmt ab.",
 				"en": "The pollution of the rivers is decreasing."
@@ -137,6 +138,7 @@
 			"article": "die",
 			"plural": "Überschwemmungen",
 			"gloss": "flood",
+			"alternatives": ["das Hochwasser"],
 			"example": {
 				"de": "Die Überschwemmung zerstörte viele Häuser.",
 				"en": "The flood destroyed many houses."

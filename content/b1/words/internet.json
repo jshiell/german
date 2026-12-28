@@ -9,7 +9,7 @@
 			"article": "die",
 			"plural": "Webseiten",
 			"gloss": "web page / website",
-			"alternatives": ["die Website"],
+			"alternatives": ["die Website", "die Internetseite"],
 			"example": {
 				"de": "Die Webseite lädt sehr langsam.",
 				"en": "The web page loads very slowly."
@@ -61,6 +61,7 @@
 			"lemma": "herunterladen",
 			"pos": "verb",
 			"gloss": "to download",
+			"alternatives": ["downloaden"],
 			"example": {
 				"de": "Ich lade das Programm herunter.",
 				"en": "I am downloading the program."

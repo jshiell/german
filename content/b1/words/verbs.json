@@ -65,6 +65,7 @@
 			"lemma": "bedeuten",
 			"pos": "verb",
 			"gloss": "to mean",
+			"alternatives": ["heißen"],
 			"example": {
 				"de": "Was bedeutet dieses Wort?",
 				"en": "What does this word mean?"
@@ -127,6 +128,7 @@
 			"lemma": "ändern",
 			"pos": "verb",
 			"gloss": "to change (something)",
+			"alternatives": ["verändern"],
 			"example": {
 				"de": "Er hat seine Meinung geändert.",
 				"en": "He has changed his mind."

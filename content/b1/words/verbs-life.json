@@ -7,6 +7,7 @@
 			"lemma": "leihen",
 			"pos": "verb",
 			"gloss": "to lend / to borrow",
+			"alternatives": ["ausleihen"],
 			"example": {
 				"de": "Er lieh mir sein Fahrrad.",
 				"en": "He lent me his bicycle."

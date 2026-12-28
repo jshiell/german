@@ -100,6 +100,7 @@
 			"article": "das",
 			"plural": "Gebiete",
 			"gloss": "territory",
+			"alternatives": ["die Gegend"],
 			"example": {
 				"de": "In diesem Gebiet leben viele seltene Vögel.",
 				"en": "Many rare birds live in this area."

@@ -9,6 +9,7 @@
 			"article": "das",
 			"plural": "Reiseziele",
 			"gloss": "destination",
+			"alternatives": ["das Ziel"],
 			"example": {
 				"de": "Unser Reiseziel ist Griechenland.",
 				"en": "Our destination is Greece."

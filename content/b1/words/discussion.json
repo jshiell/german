@@ -32,6 +32,7 @@
 			"lemma": "diskutieren",
 			"pos": "verb",
 			"gloss": "to discuss",
+			"alternatives": ["besprechen"],
 			"example": {
 				"de": "Wir diskutieren oft über Politik.",
 				"en": "We often discuss politics."

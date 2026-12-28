@@ -18,6 +18,7 @@
 			"lemma": "besonders",
 			"pos": "adverb",
 			"gloss": "especially",
+			"alternatives": ["vor allem"],
 			"example": {
 				"de": "Ich mag Obst, besonders Äpfel.",
 				"en": "I like fruit, especially apples."
@@ -52,6 +53,7 @@
 			"lemma": "plötzlich",
 			"pos": "adverb",
 			"gloss": "suddenly",
+			"alternatives": ["auf einmal"],
 			"example": {
 				"de": "Plötzlich ging das Licht aus.",
 				"en": "Suddenly the light went out."
@@ -131,6 +133,7 @@
 			"lemma": "sogar",
 			"pos": "adverb",
 			"gloss": "even",
+			"alternatives": ["selbst"],
 			"example": {
 				"de": "Sogar mein Opa spielt Computerspiele.",
 				"en": "Even my grandad plays computer games."

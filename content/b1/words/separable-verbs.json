@@ -63,6 +63,7 @@
 			"lemma": "vorhaben",
 			"pos": "verb",
 			"gloss": "to plan / to intend",
+			"alternatives": ["planen"],
 			"example": {
 				"de": "Was hast du am Wochenende vor?",
 				"en": "What are you planning for the weekend?"
@@ -153,6 +154,7 @@
 			"lemma": "nachdenken",
 			"pos": "verb",
 			"gloss": "to think (something over) / to reflect",
+			"alternatives": ["überlegen"],
 			"example": {
 				"de": "Ich muss noch darüber nachdenken.",
 				"en": "I still have to think about it."
