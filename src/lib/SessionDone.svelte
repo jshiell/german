@@ -1,4 +1,6 @@
 <script lang="ts">
+	import { tick } from 'svelte';
+	import type { Action } from 'svelte/action';
 	import { resolve } from '$app/paths';
 	import { focusOnMount } from '#lib/focus.ts';
 	import type { SessionSummary } from '#lib/study/session.ts';
@@ -12,12 +14,28 @@
 
 	let { result, emptyText, more }: { result: SessionSummary; emptyText: string; more?: More } =
 		$props();
+
+	/** A button loses focus while disabled: give it back if the request leaves it on screen. */
+	const refocusAfter: Action<HTMLButtonElement, boolean> = (node) => ({
+		async update(pending) {
+			// The button is still disabled until the page is redrawn.
+			await tick();
+			if (!pending && document.activeElement === document.body) node.focus();
+		}
+	});
 </script>
 
 {#if result.reviewed === 0}
 	<p class="status">{emptyText}</p>
 	{#if more}
-		<button type="button" disabled={more.pending} onclick={more.onclick}>{more.label}</button>
+		<button
+			type="button"
+			use:refocusAfter={more.pending}
+			disabled={more.pending}
+			onclick={more.onclick}
+		>
+			{more.label}
+		</button>
 	{/if}
 	<p class="actions"><a href={resolve('/')}>Back to home</a></p>
 {:else}
@@ -30,7 +48,13 @@
 		</p>
 	</div>
 	{#if more}
-		<button type="button" use:focusOnMount disabled={more.pending} onclick={more.onclick}>
+		<button
+			type="button"
+			use:focusOnMount
+			use:refocusAfter={more.pending}
+			disabled={more.pending}
+			onclick={more.onclick}
+		>
 			{more.label}
 		</button>
 	{/if}

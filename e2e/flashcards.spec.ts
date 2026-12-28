@@ -2,8 +2,10 @@ import { expect, test, type Page } from '@playwright/test';
 import {
 	breakStorage,
 	clickTwice,
+	holdSettings,
 	importLimits,
 	lastReview,
+	releaseSettings,
 	repairStorage,
 	reviewLogCount,
 	useUpAllowance
@@ -819,6 +821,25 @@ test.describe('asking for more when the grant cannot be saved', () => {
 
 		await expect(page.getByTestId('front')).toBeVisible();
 		await expect(page.getByRole('alert')).toHaveCount(0);
+	});
+
+	test('gives the button focus again after a slow failure', async ({ page }) => {
+		await useUpAllowance(page, { kind: 'card', count: 10 });
+		await page.goto('/flashcards/a1-food/study');
+		const more = page.getByRole('button', { name: 'Study more (up to 10)' });
+		await expect(more).toBeVisible();
+		await breakStorage(page, 'put');
+		await holdSettings(page);
+
+		await more.focus();
+		await page.keyboard.press('Enter');
+		// Only a button that was left disabled long enough to lose focus proves anything.
+		await expect(more).toBeDisabled();
+		await expect(more).not.toBeFocused();
+		await releaseSettings(page);
+
+		await expect(page.getByRole('alert')).toBeVisible();
+		await expect(more).toBeFocused();
 	});
 });
 

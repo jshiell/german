@@ -136,3 +136,5 @@ To-do items 17, 18 and 19 (`docs/todo.md`).
   failed save. Cycles 2 and 3 change them to `saveError`, because the behaviour changes.
 
 ## Deviations
+
+- Cycle 4's `SessionDone` focus step landed after cycle 6, in "Give Study more its focus back after a slow failure". Its condition did fire: the focus test in "Keep the screen when Suspend, I know this or Study more cannot be saved" passes only when the failure is quick, so that commit's suite can fail on it.

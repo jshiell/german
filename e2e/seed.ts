@@ -258,3 +258,34 @@ export async function breakStorage(
 export async function repairStorage(page: Page) {
 	await page.evaluate(() => (window as unknown as { repairStorage: () => void }).repairStorage());
 }
+
+/** Makes every later read of the settings wait, until `releaseSettings`. */
+export async function holdSettings(page: Page) {
+	await page.evaluate(
+		() =>
+			new Promise<void>((held) => {
+				const open = indexedDB.open('german-progress');
+				open.onsuccess = () => {
+					const store = open.result.transaction('settings', 'readwrite').objectStore('settings');
+					let released = false;
+					Object.assign(window, { releaseSettings: () => (released = true) });
+					// A transaction stays open while it has a request outstanding.
+					const wait = () => {
+						const read = store.count();
+						read.onsuccess = () => {
+							held();
+							if (released) open.result.close();
+							else wait();
+						};
+					};
+					wait();
+				};
+			})
+	);
+}
+
+export async function releaseSettings(page: Page) {
+	await page.evaluate(() =>
+		(window as unknown as { releaseSettings: () => void }).releaseSettings()
+	);
+}
