@@ -71,9 +71,12 @@ describe('mark', () => {
 		});
 	});
 
-	it('guard: whitespace inside the answer still counts', () => {
-		expect(mark('Guten  Morgen', ['Guten Morgen'])).toEqual({
-			outcome: 'wrong',
+	it.each([
+		['in the answer', 'Guten \t Morgen', 'Guten Morgen'],
+		['in the accepted answer', 'Guten Morgen', 'Guten  Morgen']
+	])('counts a run of spaces as one: %s', (_label, answer, accepted) => {
+		expect(mark(answer, [accepted])).toEqual({
+			outcome: 'correct',
 			rules: [],
 			expected: 'Guten Morgen'
 		});

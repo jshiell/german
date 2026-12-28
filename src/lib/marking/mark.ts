@@ -46,12 +46,12 @@ function matchWithRules(answer: string, variant: string): MarkingRule[] | null {
 }
 
 export function normaliseAnswer(rawAnswer: string): string {
-	return rawAnswer.trim().normalize('NFC');
+	return rawAnswer.trim().replace(/\s+/g, ' ').normalize('NFC');
 }
 
 export function mark(rawAnswer: string, rawAccepted: string[]): MarkResult {
 	const answer = normaliseAnswer(rawAnswer);
-	const accepted = rawAccepted.map((variant) => variant.normalize('NFC'));
+	const accepted = rawAccepted.map(normaliseAnswer);
 	const [first] = accepted;
 	if (first === undefined) throw new Error('mark needs at least one accepted answer');
 	const exact = accepted.find((variant) => variant === answer);

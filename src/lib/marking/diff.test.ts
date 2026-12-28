@@ -104,12 +104,17 @@ describe('diffAnswer', () => {
 	it.each([
 		['tschuss', 'tschüss'],
 		['Brott', 'Brot'],
-		['  das  Brot ', 'das Brot'],
 		['', 'bin'],
 		['😀a', 'a😁']
 	])('keeps every character: %j against %j', (answer, expected) => {
 		const result = diffAnswer(answer, expected);
 		expect(joined(result.answer)).toBe(answer.trim().normalize('NFC'));
 		expect(joined(result.expected)).toBe(expected);
+	});
+
+	it('counts a run of spaces as one', () => {
+		expect(diffAnswer('  das  Brot ', 'das Brot').answer).toEqual([
+			{ text: 'das Brot', wrong: false }
+		]);
 	});
 });
