@@ -28,7 +28,7 @@
 		{
 			"id": "relative-nominative-das",
 			"type": "typed",
-			"sentence": "Das Kind, ___ im Garten spielt, heißt Tim. (relative pronoun)",
+			"sentence": "Das Kind, ___ im Garten spielt, heißt Tim. (a form of der, die or das)",
 			"translation": "The child who is playing in the garden is called Tim.",
 			"accepted": ["das"],
 			"noun": { "word": "Kind", "gender": "neuter" },
@@ -37,7 +37,7 @@
 		{
 			"id": "relative-nominative-plural",
 			"type": "typed",
-			"sentence": "Die Kinder, ___ im Garten spielen, sind meine Nichten. (relative pronoun)",
+			"sentence": "Die Kinder, ___ im Garten spielen, sind meine Nichten. (a form of der, die or das)",
 			"translation": "The children who are playing in the garden are my nieces.",
 			"accepted": ["die"],
 			"noun": { "word": "Kinder", "gender": "plural" },

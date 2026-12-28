@@ -18,7 +18,7 @@
 		{
 			"id": "relative-accusative-mann",
 			"type": "typed",
-			"sentence": "Der Mann, ___ ich gestern getroffen habe, ist Arzt. (relative pronoun)",
+			"sentence": "Der Mann, ___ ich gestern getroffen habe, ist Arzt. (a form of der, die or das)",
 			"translation": "The man whom I met yesterday is a doctor.",
 			"accepted": ["den"],
 			"noun": { "word": "Mann", "gender": "masculine" },
@@ -47,7 +47,7 @@
 		{
 			"id": "relative-accusative-freunde",
 			"type": "typed",
-			"sentence": "Die Freunde, ___ ich eingeladen habe, kommen später. (relative pronoun)",
+			"sentence": "Die Freunde, ___ ich eingeladen habe, kommen später. (a form of der, die or das)",
 			"translation": "The friends whom I invited are coming later.",
 			"accepted": ["die"],
 			"noun": { "word": "Freunde", "gender": "plural" },

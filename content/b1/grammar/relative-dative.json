@@ -18,7 +18,7 @@
 		{
 			"id": "relative-dative-frau",
 			"type": "typed",
-			"sentence": "Die Frau, ___ ich helfe, ist sehr nett. (relative pronoun)",
+			"sentence": "Die Frau, ___ ich helfe, ist sehr nett. (a form of der, die or das)",
 			"translation": "The woman whom I am helping is very nice.",
 			"accepted": ["der"],
 			"noun": { "word": "Frau", "gender": "feminine" },
@@ -37,7 +37,7 @@
 		{
 			"id": "relative-dative-freunde",
 			"type": "typed",
-			"sentence": "Die Freunde, mit ___ ich reise, kommen aus Spanien. (relative pronoun)",
+			"sentence": "Die Freunde, mit ___ ich reise, kommen aus Spanien. (a form of der, die or das)",
 			"translation": "The friends with whom I travel come from Spain.",
 			"accepted": ["denen"],
 			"noun": { "word": "Freunde", "gender": "plural" },

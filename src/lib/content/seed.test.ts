@@ -144,6 +144,15 @@ describe('seed content', () => {
 		expect(typedOutcome('A1', 'restaurant', 'kellnerin', 'die Kellnerin')).toBe('correct');
 	});
 
+	it('asks for a relative pronoun as a form of der, die or das, as welcher is not accepted', () => {
+		const offenders = content.grammar
+			.flatMap((p) => p.items)
+			.filter((item) => item.type !== 'order' && item.sentence.includes('(relative pronoun)'))
+			.map((item) => item.id);
+
+		expect(offenders).toEqual([]);
+	});
+
 	it('keeps the past form out of the B1 strong-verbs glosses, so the en-de card does not give it away', () => {
 		const deck = content.decks.find((d) => d.level === 'B1' && d.topic === 'strong-verbs');
 		const offenders = (deck?.words ?? []).filter((w) => w.gloss.includes('(')).map((w) => w.id);
