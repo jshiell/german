@@ -191,8 +191,30 @@ describe('more', () => {
 
 		await session.more();
 
-		expect(session.storeError).toBe('disk full');
+		expect(session.saveError).toBe('disk full');
+		expect(session.storeError).toBeNull();
 		expect(session.morePending).toBe(false);
+	});
+
+	it('reports a failed read after the grant as a failed load', async () => {
+		const store = await freshStore();
+		let granted = false;
+		const { session } = setup({
+			openStore: async () => ({
+				...store,
+				setAllowance: async () => {
+					granted = true;
+				},
+				listRecords: () => (granted ? Promise.reject(new Error('corrupt')) : store.listRecords())
+			}),
+			step: 10
+		});
+		await session.start();
+
+		await session.more();
+
+		expect(session.storeError).toBe('corrupt');
+		expect(session.saveError).toBeNull();
 	});
 
 	it('does nothing without a step', async () => {
@@ -382,7 +404,8 @@ describe('suspend', () => {
 		await expect(session.suspend()).resolves.toBe(false);
 		session.advance();
 
-		expect(session.storeError).toBe('disk full');
+		expect(session.saveError).toBe('disk full');
+		expect(session.storeError).toBeNull();
 		expect(session.session?.queue[0]).toEqual({ key: 'a' });
 	});
 });
@@ -503,8 +526,30 @@ describe('markKnown', () => {
 		await expect(session.markKnown()).resolves.toBe(false);
 		session.advance();
 
-		expect(session.storeError).toBe('disk full');
+		expect(session.saveError).toBe('disk full');
+		expect(session.storeError).toBeNull();
 		expect(session.session?.queue[0]).toEqual({ key: 'a' });
+	});
+
+	it('reports a failed read after marking as a failed load', async () => {
+		const store = await freshStore();
+		let marked = false;
+		const { session } = setup({
+			openStore: async () => ({
+				...store,
+				listRecords: () => (marked ? Promise.reject(new Error('corrupt')) : store.listRecords())
+			}),
+			markKnown: async () => {
+				marked = true;
+				return ['a'];
+			}
+		});
+		await session.start();
+
+		await expect(session.markKnown()).resolves.toBe(false);
+
+		expect(session.storeError).toBe('corrupt');
+		expect(session.saveError).toBeNull();
 	});
 
 	it('excludes every other save, and they exclude it, until advance()', async () => {

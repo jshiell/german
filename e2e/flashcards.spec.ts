@@ -798,3 +798,42 @@ test('a grade that cannot be saved keeps the card, and can be given again', asyn
 	await expect(page.getByTestId('front')).not.toHaveText('das Brot');
 	await expect(page.getByRole('alert')).toHaveCount(0);
 });
+
+test.describe('asking for more when the grant cannot be saved', () => {
+	test.use({ timezoneId: 'UTC' });
+
+	test('keeps the button, focused, to be pressed again', async ({ page }) => {
+		await useUpAllowance(page, { kind: 'card', count: 10 });
+		await page.goto('/flashcards/a1-food/study');
+		const more = page.getByRole('button', { name: 'Study more (up to 10)' });
+		await expect(more).toBeVisible();
+		await breakStorage(page, 'put');
+
+		await more.focus();
+		await page.keyboard.press('Enter');
+
+		await expect(page.getByRole('alert')).toHaveText('Not saved, try again: Quota exceeded');
+		await expect(more).toBeFocused();
+		await repairStorage(page);
+		await page.keyboard.press('Enter');
+
+		await expect(page.getByTestId('front')).toBeVisible();
+		await expect(page.getByRole('alert')).toHaveCount(0);
+	});
+});
+
+test('a Suspend that cannot be saved can be pressed again at once', async ({ page }) => {
+	await page.goto('/flashcards/a1-food/study');
+	await expect(page.getByTestId('front')).toHaveText('das Brot');
+	const suspend = page.getByRole('button', { name: 'Suspend' });
+	await breakStorage(page, 'put');
+
+	await suspend.click();
+
+	await expect(page.getByRole('alert')).toHaveText('Not saved, try again: Quota exceeded');
+	await repairStorage(page);
+	await suspend.click();
+
+	await expect(page.getByTestId('front')).not.toHaveText('das Brot');
+	await expect(page.getByRole('alert')).toHaveCount(0);
+});

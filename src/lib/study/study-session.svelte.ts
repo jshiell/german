@@ -122,9 +122,15 @@ export function createStudySession<
 		const offer = moreBy();
 		if (!store || !offer || morePending) return;
 		morePending = true;
+		saveError = null;
 		try {
-			const stored = await store.getAllowance();
-			await store.setAllowance(grantMore(stored, offer.kind, offer.step, clock.now()));
+			try {
+				const stored = await store.getAllowance();
+				await store.setAllowance(grantMore(stored, offer.kind, offer.step, clock.now()));
+			} catch (error) {
+				saveError = errorMessage(error);
+				return;
+			}
 			await load();
 		} catch (error) {
 			fail(error);
@@ -165,12 +171,13 @@ export function createStudySession<
 		const item = session ? currentItem(session) : undefined;
 		if (saving || kept || !session || !item || !store || !options.suspend) return false;
 		saving = true;
+		saveError = null;
 		try {
 			await options.suspend({ store, item, now: clock.now() });
 			kept = removeCurrent(session);
 			return true;
 		} catch (error) {
-			fail(error);
+			saveError = errorMessage(error);
 			return false;
 		} finally {
 			saving = false;
@@ -183,8 +190,15 @@ export function createStudySession<
 		if (saving || kept || !session || !item || !store || !scheduler || !options.markKnown)
 			return false;
 		saving = true;
+		saveError = null;
 		try {
-			const keys = await options.markKnown({ store, scheduler, item, now: clock.now() });
+			let keys: string[];
+			try {
+				keys = await options.markKnown({ store, scheduler, item, now: clock.now() });
+			} catch (error) {
+				saveError = errorMessage(error);
+				return false;
+			}
 			const { storedRecords, queueWith, extra, offer } = await read(store);
 			records = storedRecords;
 			canAskForMore = offer !== undefined && stepAddsItems(queueWith, extra, offer.step);

@@ -97,6 +97,8 @@
 		if (event.timeStamp - suspendedAt < 500) return;
 		suspendedAt = event.timeStamp;
 		if (await saveSuspended?.()) next();
+		// Nothing was suspended, so the next press is a retry and not the rest of a double one.
+		else suspendedAt = -Infinity;
 	}
 
 	async function markKnown() {
