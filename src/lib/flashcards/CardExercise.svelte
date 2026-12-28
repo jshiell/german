@@ -89,7 +89,13 @@
 		if (await save(chosen)) next();
 	}
 
-	async function suspend() {
+	/** When the last Suspend press that counted was made. */
+	let suspendedAt = -Infinity;
+
+	/** The button stays put for the next card, so the rest of a double press is ignored. */
+	async function suspend(event: MouseEvent) {
+		if (event.timeStamp - suspendedAt < 500) return;
+		suspendedAt = event.timeStamp;
 		if (await saveSuspended?.()) next();
 	}
 

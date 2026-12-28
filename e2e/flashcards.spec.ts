@@ -386,6 +386,25 @@ test('a suspended card leaves the queue and can be unsuspended', async ({ page }
 	await expect(page.getByTestId('front')).toHaveText('das Brot');
 });
 
+test('a double click on Suspend suspends one card', async ({ page }) => {
+	await page.clock.install({ time: new Date('2026-03-01T09:00:00Z') });
+	await page.goto('/flashcards/a1-food/study');
+	const front = page.getByTestId('front');
+	await expect(front).toHaveText('das Brot');
+	await page.clock.pauseAt(new Date('2026-03-01T10:00:00Z'));
+	const suspend = page.getByRole('button', { name: 'Suspend' });
+	await suspend.click();
+	await expect(front).toHaveText('die Milch');
+	await suspend.click();
+	await page.clock.runFor(1000);
+	await suspend.click();
+	await expect(front).toHaveText('trinken');
+	await page.clock.resume();
+	await page.goto('/flashcards/a1-food');
+	const suspended = page.getByRole('listitem').filter({ hasText: 'Unsuspend' });
+	await expect(suspended).toHaveText([/Brot/, /Milch/]);
+});
+
 test('the gender drill marks the article and logs each first answer', async ({ page }) => {
 	await page.goto('/flashcards/a1-food');
 	await page.getByRole('link', { name: 'Gender drill' }).click();
