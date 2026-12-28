@@ -247,6 +247,17 @@ describe('markHeard', () => {
 		expect(markHeard(card, answer).outcome).toBe('correct');
 	});
 
+	it('rejects the noun under an article that was not said', () => {
+		const chef = enDe(
+			word({ lemma: 'Vorgesetzte', article: 'der', alternatives: ['die Vorgesetzte'] })
+		);
+
+		expect(markTyped(chef, 'die Vorgesetzte').outcome).toBe('correct');
+		expect(markHeard(chef, 'die Vorgesetzte').outcome).toBe('wrong');
+		expect(markHeard(chef, 'der Vorgesetzte').outcome).toBe('correct');
+		expect(markHeard(chef, 'Vorgesetzte').outcome).toBe('correct');
+	});
+
 	it('rejects another word with the same meaning', () => {
 		const team = enDe(word({ lemma: 'Mannschaft', article: 'die', alternatives: ['das Team'] }));
 

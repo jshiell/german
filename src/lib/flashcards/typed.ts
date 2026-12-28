@@ -26,8 +26,11 @@ const spelling = (text: string) => text.replace(/[\s\p{P}]/gu, '').toLowerCase()
  */
 export function markHeard(card: FlashCard, answer: string): MarkResult {
 	const { lemma, article, alternatives = [] } = card.word;
+	// "die Vorgesetzte" beside der Vorgesetzte is spelt like the lemma, but was not said.
 	const spellings = alternatives.filter(
-		(alternative) => spelling(bareForm(alternative, article !== undefined)) === spelling(lemma)
+		(alternative) =>
+			spelling(bareForm(alternative, article !== undefined)) === spelling(lemma) &&
+			!(bareForm(alternative, true) === lemma && !alternative.startsWith(`${article} `))
 	);
 	return markTyped({ ...card, word: { ...card.word, alternatives: spellings } }, answer);
 }
