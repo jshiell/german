@@ -1,7 +1,12 @@
 import type { FlashCard } from '#lib/flashcards/cards.ts';
 import { bareForm } from '#lib/content/bare-form.ts';
 import { autoGrade } from '#lib/marking/grade.ts';
-import { mark, markWritten, normaliseAnswer, type MarkResult } from '#lib/marking/mark.ts';
+import {
+	markWritten,
+	normaliseAnswer,
+	withoutFinalPunctuation,
+	type MarkResult
+} from '#lib/marking/mark.ts';
 import type { GradeName } from '#lib/scheduling/scheduler.ts';
 
 export function typedAvailable(card: FlashCard): boolean {
@@ -45,7 +50,7 @@ const LEADING_PRONOUN = /^(er|sie|es)(\s+|$)/i;
 
 export interface MarkedForm {
 	result: MarkResult;
-	/** What was marked: the answer without a leading pronoun. */
+	/** What was marked: the answer without a leading pronoun or a final mark. */
 	answer: string;
 }
 
@@ -56,8 +61,9 @@ export function markForms(
 ): { results: MarkedForm[]; grade: GradeName } {
 	const { present, past, perfect } = card.word.forms!;
 	const results = [present, past, perfect].map((accepted, i) => {
-		const answer = normaliseAnswer(answers[i]!).replace(LEADING_PRONOUN, '');
-		return { result: mark(answer, accepted), answer };
+		const given = withoutFinalPunctuation(normaliseAnswer(answers[i]!));
+		const answer = given.replace(LEADING_PRONOUN, '');
+		return { result: markWritten(answer, accepted), answer };
 	});
 	const failed = results.find(({ result }) => result.outcome === 'wrong');
 	return { results, grade: autoGrade((failed ?? results[0]!).result) };

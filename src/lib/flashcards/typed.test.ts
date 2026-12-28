@@ -176,6 +176,22 @@ describe('markForms', () => {
 		expect(first).toMatchObject({ answer: '', result: { outcome: 'wrong' } });
 	});
 
+	it('ignores a final mark and reports the answer without it', () => {
+		const marked = markForms(gehen, ['er geht.', 'ging!', 'ist gegangen?']);
+
+		expect(marked.results.map(({ answer, result }) => [answer, result.outcome])).toEqual([
+			['geht', 'correct'],
+			['ging', 'correct'],
+			['ist gegangen', 'correct']
+		]);
+	});
+
+	it('counts a pronoun with only a mark as a blank box', () => {
+		const [first] = markForms(gehen, ['er.', 'ging', 'ist gegangen']).results;
+
+		expect(first).toMatchObject({ answer: '', result: { outcome: 'wrong' } });
+	});
+
 	it('does not cut a form that only starts like a pronoun', () => {
 		const card = formsCard(['sieht'], ['erfand'], ['hat erfunden']);
 
