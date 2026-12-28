@@ -17,7 +17,7 @@
 			"id": "deshalb-trotzdem-test",
 			"type": "typed",
 			"sentence": "Der Test ist schwer, trotzdem ___ sie keine Angst. (haben)",
-			"translation": "The test is hard, but she is not afraid anyway.",
+			"translation": "The test is hard, but she is still not afraid.",
 			"accepted": ["hat"],
 			"reviewed": true
 		},

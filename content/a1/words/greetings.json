@@ -22,8 +22,8 @@
 			"id": "guten-tag",
 			"lemma": "Guten Tag",
 			"pos": "phrase",
-			"gloss": "good day (formal greeting)",
-			"example": { "de": "Guten Tag, Herr Müller.", "en": "Good day, Mr Müller." },
+			"gloss": "hello (formal greeting)",
+			"example": { "de": "Guten Tag, Herr Müller.", "en": "Hello, Mr Müller." },
 			"reviewed": true
 		},
 		{
@@ -31,7 +31,7 @@
 			"lemma": "Guten Abend",
 			"pos": "phrase",
 			"gloss": "good evening",
-			"example": { "de": "Guten Abend, Frau Weber.", "en": "Good evening, Mrs Weber." },
+			"example": { "de": "Guten Abend, Frau Weber.", "en": "Good evening, Ms Weber." },
 			"reviewed": true
 		},
 		{
@@ -56,7 +56,7 @@
 			"lemma": "Auf Wiedersehen",
 			"pos": "phrase",
 			"gloss": "goodbye (formal)",
-			"example": { "de": "Auf Wiedersehen, Frau Weber.", "en": "Goodbye, Mrs Weber." },
+			"example": { "de": "Auf Wiedersehen, Frau Weber.", "en": "Goodbye, Ms Weber." },
 			"reviewed": true
 		},
 		{

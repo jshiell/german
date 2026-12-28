@@ -52,7 +52,7 @@
 			"id": "sodass-indem-falls-sparen",
 			"type": "choice",
 			"sentence": "Sie spart Geld, ___ sie selbst kocht.",
-			"translation": "She saves money by cooking herself.",
+			"translation": "She saves money by doing her own cooking.",
 			"accepted": ["indem"],
 			"distractors": ["sodass", "falls", "obwohl"],
 			"reviewed": false

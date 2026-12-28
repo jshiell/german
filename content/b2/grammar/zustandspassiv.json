@@ -61,7 +61,7 @@
 			"id": "zustandspassiv-zimmer",
 			"type": "choice",
 			"sentence": "Als wir ankamen, ___ das Zimmer schon geputzt. (state)",
-			"translation": "When we arrived, the room was already cleaned.",
+			"translation": "When we arrived, the room had already been cleaned.",
 			"accepted": ["war"],
 			"distractors": ["wurde", "wird", "worden"],
 			"reviewed": false

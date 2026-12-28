@@ -46,10 +46,10 @@
 			"pos": "noun",
 			"article": "der",
 			"plural": "Bebauungspläne",
-			"gloss": "zoning plan",
+			"gloss": "local development plan",
 			"example": {
 				"de": "Laut Bebauungsplan dürfen in diesem Viertel keine Gebäude höher als fünf Stockwerke entstehen.",
-				"en": "According to the zoning plan, no buildings taller than five storeys may be built in this district."
+				"en": "Under the local development plan, no building in this district may be taller than five storeys."
 			},
 			"reviewed": true
 		},

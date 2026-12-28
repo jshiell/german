@@ -36,7 +36,7 @@
 			"id": "time-clauses-seit",
 			"type": "typed",
 			"sentence": "Seit er hier ___, kennt er viele Leute. (wohnen)",
-			"translation": "Since he has lived here, he knows many people.",
+			"translation": "Since he has been living here, he has got to know a lot of people.",
 			"accepted": ["wohnt"],
 			"reviewed": true
 		},
@@ -44,7 +44,7 @@
 			"id": "time-clauses-ankommen",
 			"type": "typed",
 			"sentence": "Bis der Zug ___, trinken wir einen Kaffee. (ankommen)",
-			"translation": "Until the train arrives, we have a coffee.",
+			"translation": "Until the train arrives, we'll have a coffee.",
 			"accepted": ["ankommt"],
 			"reviewed": true
 		},

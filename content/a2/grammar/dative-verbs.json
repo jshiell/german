@@ -51,7 +51,7 @@
 			"id": "dative-verbs-ihnen",
 			"type": "typed",
 			"sentence": "Kann ich ___ helfen, Frau Schmidt? (Sie, formal)",
-			"translation": "Can I help you, Mrs Schmidt?",
+			"translation": "Can I help you, Ms Schmidt?",
 			"accepted": ["Ihnen"],
 			"reviewed": true
 		},

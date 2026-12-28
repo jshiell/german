@@ -47,7 +47,7 @@
 			"id": "separable-verbs-einkaufen",
 			"type": "typed",
 			"sentence": "Wir ___ heute im Supermarkt ein. (einkaufen)",
-			"translation": "We shop at the supermarket today.",
+			"translation": "We are doing our shopping at the supermarket today.",
 			"accepted": ["kaufen"],
 			"reviewed": true
 		},

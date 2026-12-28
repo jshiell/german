@@ -52,7 +52,7 @@
 			"id": "passive-perfekt-bruecke",
 			"type": "choice",
 			"sentence": "Die Brücke ___ im letzten Jahr erneuert worden.",
-			"translation": "The bridge was renewed last year.",
+			"translation": "The bridge was renovated last year.",
 			"accepted": ["ist"],
 			"distractors": ["wurde", "hat", "wird"],
 			"reviewed": false

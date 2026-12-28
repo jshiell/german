@@ -37,7 +37,7 @@
 			"gloss": "share (proportion of a whole)",
 			"example": {
 				"de": "Der Anteil der Frauen im Vorstand liegt bei vierzig Prozent.",
-				"en": "The share of women on the board is forty percent."
+				"en": "The share of women on the board is forty per cent."
 			},
 			"reviewed": true
 		},
@@ -124,7 +124,7 @@
 			"pos": "noun",
 			"article": "die",
 			"plural": "Gemeinsamkeiten",
-			"gloss": "commonality",
+			"gloss": "thing in common",
 			"example": {
 				"de": "Trotz aller Unterschiede haben die beiden Städte einige Gemeinsamkeiten.",
 				"en": "Despite all the differences, the two cities have some things in common."

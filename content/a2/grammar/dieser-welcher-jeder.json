@@ -18,7 +18,7 @@
 			"id": "dieser-welcher-jeder-welchen",
 			"type": "choice",
 			"sentence": "___ Bus nimmst du?",
-			"translation": "Which bus do you take?",
+			"translation": "Which bus are you taking?",
 			"accepted": ["Welchen"],
 			"distractors": ["Welcher", "Welches", "Welchem"],
 			"noun": { "word": "Bus", "gender": "masculine" },

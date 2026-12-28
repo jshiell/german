@@ -77,7 +77,7 @@
 			"id": "weil-clauses-ankommen",
 			"type": "typed",
 			"sentence": "Wir warten, weil der Zug später ___. (ankommen)",
-			"translation": "We are waiting because the train arrives later.",
+			"translation": "We are waiting because the train is getting in later.",
 			"accepted": ["ankommt"],
 			"reviewed": true
 		}

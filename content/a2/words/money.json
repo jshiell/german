@@ -65,7 +65,10 @@
 			"article": "der",
 			"plural": "Rabatte",
 			"gloss": "discount",
-			"example": { "de": "Es gibt zehn Prozent Rabatt.", "en": "There is a ten percent discount." },
+			"example": {
+				"de": "Es gibt zehn Prozent Rabatt.",
+				"en": "There is a ten per cent discount."
+			},
 			"reviewed": true
 		},
 		{

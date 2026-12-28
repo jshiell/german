@@ -34,7 +34,7 @@
 			"id": "als-ob-gearbeitet",
 			"type": "choice",
 			"sentence": "Er sieht aus, als ob er die ganze Nacht gearbeitet ___.",
-			"translation": "He looks as if he had worked all night.",
+			"translation": "He looks as if he has been working all night.",
 			"accepted": ["hätte"],
 			"distractors": ["wäre", "würde", "wurde"],
 			"reviewed": true
@@ -59,7 +59,7 @@
 			"id": "als-ob-geschlafen",
 			"type": "choice",
 			"sentence": "Du siehst aus, als ob du schlecht geschlafen ___.",
-			"translation": "You look as if you had slept badly.",
+			"translation": "You look as if you slept badly.",
 			"accepted": ["hättest"],
 			"distractors": ["wärst", "würdest", "wurdest"],
 			"reviewed": false
