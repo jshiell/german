@@ -222,6 +222,20 @@ test.describe('the streak', () => {
 		await expect(page.getByTestId('streak')).toHaveText('Streak: 0 days');
 	});
 
+	test('is brought up to date when the page comes back into view', async ({ page }) => {
+		await page.clock.install({ time: new Date('2026-06-01T10:00:00Z') });
+		await page.goto('/');
+		await expect(page.getByTestId('dashboard')).toBeVisible();
+		await reviewHaben(page);
+		await page.goto('/');
+		await expect(page.getByTestId('streak')).toHaveText('Streak: 1 day');
+
+		await page.clock.setSystemTime(new Date('2026-06-03T10:00:00Z'));
+		await page.evaluate(() => document.dispatchEvent(new Event('visibilitychange')));
+
+		await expect(page.getByTestId('streak')).toHaveText('Streak: 0 days');
+	});
+
 	test('counts a day spent only on the gender drill', async ({ page }) => {
 		await page.goto('/flashcards/a1-food/gender');
 		await page.getByRole('button', { name: 'das', exact: true }).click();

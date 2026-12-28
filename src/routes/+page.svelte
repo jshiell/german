@@ -88,6 +88,9 @@
 	const streakText = $derived(`Streak: ${streak} ${streak === 1 ? 'day' : 'days'}`);
 </script>
 
+<!-- A page left open would otherwise keep yesterday's counts and streak. -->
+<svelte:document onvisibilitychange={() => void home.load()} />
+
 <svelte:head>
 	<title>German Review</title>
 </svelte:head>
