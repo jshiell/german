@@ -65,6 +65,16 @@ export const WordSchema = z
 	})
 	.superRefine((word, ctx) => {
 		const hasArticle = word.article !== undefined;
+		// The app adds the article itself, so one written here is shown twice.
+		for (const field of ['lemma', 'plural'] as const) {
+			if (hasArticle && ARTICLE_PREFIX.test(word[field]?.toLowerCase() ?? '')) {
+				ctx.addIssue({
+					code: 'custom',
+					path: [field],
+					message: `a ${field} is written without der, die or das`
+				});
+			}
+		}
 		const seen = new Set([bareForm(word.lemma, false)]);
 		word.alternatives?.forEach((alternative, i) => {
 			const bare = bareForm(alternative, hasArticle);

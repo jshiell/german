@@ -823,11 +823,41 @@ describe('verb forms', () => {
 	});
 });
 
+describe('an article in a noun', () => {
+	const bread = food.words[0]!;
+	const validate = (word: object) =>
+		validateContent([{ path: 'a1/words/food.json', data: { ...food, words: [word] } }]);
+
+	it.each([
+		['lemma', 'das Brot'],
+		['lemma', 'Das Brot'],
+		['plural', 'die Brote'],
+		['plural', 'Die Brote']
+	])('rejects the %s "%s"', (field, value) => {
+		const { errors } = validate({ ...bread, [field]: value });
+
+		expect(errors).toMatchObject([{ path: `words.0.${field}` }]);
+	});
+
+	it('accepts an article inside a phrase that has none of its own', () => {
+		const phrase = {
+			id: 'die-verantwortung-uebernehmen',
+			lemma: 'die Verantwortung übernehmen',
+			pos: 'phrase',
+			gloss: 'to take responsibility',
+			example: bread.example,
+			reviewed: false
+		};
+
+		expect(validate(phrase).errors).toEqual([]);
+	});
+});
+
 describe('tidy text', () => {
 	const LINE = 'text is trimmed, with single spaces, NFC and no invisible characters';
 	const PARAGRAPHS = 'an explanation is trimmed, NFC and has no invisible characters';
 
-	const bread = food.words[0];
+	const bread = food.words[0]!;
 	const verb = {
 		id: 'gehen',
 		lemma: 'gehen',
