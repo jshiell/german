@@ -20,6 +20,15 @@ export function itemFor(point: GrammarPoint, reps: number): GrammarItem {
 	return point.items[reps % point.items.length]!;
 }
 
+/**
+ * How far to rotate the options of the sentence `itemFor` gives: one further each time that
+ * sentence comes round, so its right answer takes every position in turn.
+ */
+export function optionShift(point: GrammarPoint, reps: number): number {
+	const count = point.items.length;
+	return (reps % count) + Math.floor(reps / count);
+}
+
 export function pointKey(point: GrammarPoint): string {
 	return recordKey({ kind: 'point', itemId: point.id });
 }
