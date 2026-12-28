@@ -6,11 +6,10 @@ Proposals from a technical, language, UX and feature review at `021fedb` on 2026
 
 ## Suggested order
 
-1. Item 20 (validator) before reviewing the 129 verb-form sets.
-2. Items 17, 18 and 19: small fixes.
-3. Items 25 to 29: wrong or misleading content, then missing accepted answers.
-4. Items 37 to 40: `lang="de"`, the new-point introduction, feedback and home.
-5. Item 32 (core vocabulary): the largest gain for a learner, and the most writing.
+1. Items 17, 18 and 19: small fixes.
+2. Items 25 to 29: wrong or misleading content, then missing accepted answers.
+3. Items 37 to 40: `lang="de"`, the new-point introduction, feedback and home.
+4. Item 32 (core vocabulary): the largest gain for a learner, and the most writing.
 
 ## Technical review
 
@@ -19,7 +18,6 @@ Proposals from a technical, language, UX and feature review at `021fedb` on 2026
 17. **Home goes stale if left open overnight.** Reproduced. It loads only on opening and after a sync, so the due counts and streak stay on yesterday. Reload when the page becomes visible again.
 18. **One failed save ends the session.** Reproduced. Any save error replaces the exercise with "Progress storage is unavailable". Show the error above the card and keep the card, so the answer can be tried again; keep the full replacement for a failure to load.
 19. **A failed "Stop syncing" says nothing.** Reproduced. `stop()` in `syncer.svelte.ts` does not catch the error, which breaks the rule in `docs/agents/progress-and-marking.md`. The "Not synced:" prefix in `Sync.svelte` will not suit this message.
-20. **The validator accepts content nobody can answer.** Examples: a stray space in an accepted answer, a verb form with its pronoun ("er geht"), an article inside a noun's lemma or plural, or a distractor "ist " beside the accepted "ist". No current content does this. Use one shared text rule in `src/lib/content/schema.ts` (trimmed, single spaces, NFC), plus no-pronoun and no-article rules.
 21. **Focus and wording at the end of a session.** Unsuspend drops focus to the page body. The finished screen focuses nothing when there is no "more" button or nothing was reviewed. After suspending every card it says "Nothing to study", as if there had been no session.
 22. **Smaller fixes.**
     - Importing a file that is not JSON shows a double full stop. Importing a newer backup shows "schemaVersion: Invalid input: expected 3"; sync already has a clear message for this.

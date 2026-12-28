@@ -1,6 +1,7 @@
 # Content
 
 - Content is `content/levels.json` plus one file per deck and per grammar point under `content/<level>/`, and an optional `content/<level>/glossary.json`. The rules are in `src/lib/content/schema.ts` and `validate.ts`; `npm run validate-content` adds the ones in `lint.ts`. The dev server, the build and `content-report` skip the lint tier, so unfinished content still builds.
+- Every one-line string that is shown or marked is tidy: trimmed, single ordinary spaces, NFC and no invisible format characters (soft hyphen, zero-width space). A grammar `explanation` only has to be trimmed and NFC, with none of those characters.
 - Choice distractors may not repeat, because equal options crash the keyed each. Glosses are unique within a deck, because an en-de card shows the gloss and accepts one lemma.
 - The order in `content/levels.json` decides the home study link, the new-card and new-point order, and the lists. List each new file in the commit that adds it.
 - A word's `alternatives` are content only, so no version bump.
@@ -15,8 +16,8 @@
 - A new sentence uses words in senses their definitions already cover. A new glossary entry overrides the word lists at every level, so widening a reviewed entry is its own visible change.
 - Item ids are `<point-id>-<word>`, ASCII, unique across the tree.
 - An `order` item is a sentence built from `tiles`: `translation` is the prompt, `accepted` lists every natural word order as a written sentence, and it has no `sentence` or `noun`. Tiles hold no punctuation, are authored already scrambled, and are lower-case unless German always capitalises them (the first word built is capitalised on screen). Words that only move together may share a tile. The validator rejects an accepted sentence the tiles cannot build, and tiles listed in an accepted order.
-- A verb may have `forms`: `present` (er/sie/es), `past` and `perfect` (with `hat` or `ist`), written without the pronoun. Each is a list of accepted spellings with the first one shown; add a variant only if it is right for the sense in the entry’s gloss. They have their own `reviewed` flag: unreviewed forms are allowed even in a released level, and the build drops them, which leaves the word and its other cards. Only reviewed forms make a verb forms card.
-- A noun's `plural` is stored bare: the app adds `die`.
+- A verb may have `forms`: `present` (er/sie/es), `past` and `perfect` (with `hat` or `ist`), written without the pronoun (the validator rejects `er`, `sie` or `es` at the start of a `present` or `past`). Each is a list of accepted spellings with the first one shown; add a variant only if it is right for the sense in the entry’s gloss. They have their own `reviewed` flag: unreviewed forms are allowed even in a released level, and the build drops them, which leaves the word and its other cards. Only reviewed forms make a verb forms card.
+- A noun's `lemma` and `plural` are stored bare: the app adds the article, and the validator rejects one written there.
 - Everything in `e2e/content` must be reviewed. It releases no level, so validation accepts an unreviewed fixture and the build silently drops it.
 - A glossary entry gives the meaning of one form that the word lists do not spell out, or spell with the wrong sense: it wins over them at every level, so its `meaning` lists every sense a learner is likely to meet, a noun sense included. A form appears in one glossary only.
 - A glossary `meaning` is English only, with no case, gender, number or person label and no article: it shows before a gap is answered. Notes go in `base`.
