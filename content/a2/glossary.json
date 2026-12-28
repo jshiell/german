@@ -1893,6 +1893,7 @@
 		{
 			"form": "ticket",
 			"base": "Ticket",
+			"article": "das",
 			"meaning": "ticket",
 			"reviewed": false
 		}

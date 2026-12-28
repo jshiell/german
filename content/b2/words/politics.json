@@ -115,7 +115,7 @@
 			"pos": "noun",
 			"article": "der",
 			"plural": "Beschlüsse",
-			"gloss": "resolution",
+			"gloss": "resolution (formal decision of a body)",
 			"example": {
 				"de": "Der Stadtrat fasste nach hitziger Debatte einen einstimmigen Beschluss.",
 				"en": "After a heated debate, the city council passed a unanimous resolution."
@@ -128,7 +128,7 @@
 			"pos": "noun",
 			"article": "die",
 			"plural": "Abstimmungen",
-			"gloss": "vote",
+			"gloss": "vote (a ballot on a question)",
 			"example": {
 				"de": "Bei der Abstimmung im Bundestag fehlten mehrere Abgeordnete der Koalition.",
 				"en": "Several coalition members were missing from the vote in the Bundestag."

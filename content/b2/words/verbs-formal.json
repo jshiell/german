@@ -6,7 +6,7 @@
 			"id": "beantragen",
 			"lemma": "beantragen",
 			"pos": "verb",
-			"gloss": "to apply for",
+			"gloss": "to apply for (a visa or permit)",
 			"example": {
 				"de": "Wir müssen rechtzeitig ein Visum für die Reise beantragen.",
 				"en": "We have to apply for a visa for the trip in good time."
@@ -39,7 +39,7 @@
 			"id": "veranlassen",
 			"lemma": "veranlassen",
 			"pos": "verb",
-			"gloss": "to arrange",
+			"gloss": "to arrange for (something to be done)",
 			"example": {
 				"de": "Der Chef veranlasste, dass alle Rechnungen sofort geprüft werden.",
 				"en": "The boss arranged for all invoices to be checked immediately."
@@ -83,7 +83,7 @@
 			"id": "beanstanden",
 			"lemma": "beanstanden",
 			"pos": "verb",
-			"gloss": "to complain about",
+			"gloss": "to find fault with (formal)",
 			"example": {
 				"de": "Der Gast beanstandete, dass das Zimmer nicht gereinigt worden war.",
 				"en": "The guest complained that the room had not been cleaned."

@@ -1469,7 +1469,7 @@
 		{
 			"form": "erkennt",
 			"base": "erkennen, er and ihr form; also part of anerkennen",
-			"meaning": "recognizes, realizes, sees; acknowledges, accepts officially",
+			"meaning": "recognises, realises, sees; acknowledges, accepts officially",
 			"reviewed": true
 		},
 		{
@@ -1972,7 +1972,7 @@
 		{
 			"form": "genehmigt",
 			"base": "genehmigen, past participle; also er and ihr form",
-			"meaning": "approved, authorized; approves; approve",
+			"meaning": "approved, authorised; approves; approve",
 			"reviewed": true
 		},
 		{
@@ -5887,19 +5887,19 @@
 		{
 			"form": "fehlers",
 			"base": "Fehler, genitive",
-			"meaning": "of the mistake, fault",
+			"meaning": "mistake's, fault's",
 			"reviewed": false
 		},
 		{
 			"form": "gebäudes",
 			"base": "Gebäude, genitive",
-			"meaning": "of the building",
+			"meaning": "building's",
 			"reviewed": false
 		},
 		{
 			"form": "darum",
 			"base": "darum",
-			"meaning": "for it; therefore",
+			"meaning": "for it; about it; therefore",
 			"reviewed": false
 		},
 		{
@@ -5917,7 +5917,7 @@
 		{
 			"form": "gefreut",
 			"base": "freuen, past participle",
-			"meaning": "pleased",
+			"meaning": "pleased; looked forward",
 			"reviewed": false
 		},
 		{
@@ -5977,7 +5977,7 @@
 		{
 			"form": "lasse",
 			"base": "lassen, ich form",
-			"meaning": "let, have (something done)",
+			"meaning": "let, have (something done); leave",
 			"reviewed": false
 		},
 		{

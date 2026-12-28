@@ -22,7 +22,7 @@
 			"pos": "noun",
 			"article": "der",
 			"plural": "Anlässe",
-			"gloss": "occasion",
+			"gloss": "occasion (what prompts an event)",
 			"example": {
 				"de": "Anlass des Treffens war das zehnjährige Jubiläum der Firma.",
 				"en": "The occasion for the meeting was the company's tenth anniversary."
@@ -35,7 +35,7 @@
 			"pos": "noun",
 			"article": "die",
 			"plural": "Bedingungen",
-			"gloss": "condition",
+			"gloss": "condition (requirement to be met)",
 			"example": {
 				"de": "Sie nahm das Angebot unter der Bedingung an, flexibel arbeiten zu können.",
 				"en": "She accepted the offer on the condition that she could work flexibly."
