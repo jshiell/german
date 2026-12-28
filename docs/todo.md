@@ -27,7 +27,7 @@ Proposals from a technical, language, UX and feature review at `021fedb` on 2026
     - Searching "man" lists "der Mann" above "man": its meaning is "man", so they tie, and the tie goes to the lower level. Prefer a match on the German word.
     - A double click on a word-order tile also adds its neighbour.
     - The Rollback section of `docs/deploy.md` should warn that rolling back past an IndexedDB version bump makes progress unavailable until the newer version is back. This is reasoned from how IndexedDB works, not tested, and cannot happen with today's versions.
-51. **The first showing of a choice question is predictable.** The right answer of a point's first choice question is always first, and 41 of the 88 points open with one. A new point's second sentence has it last if it is a choice. An offset made from the item's id would vary it, but would change the order that two e2e specs pin.
+51. **The first showing of a choice question is predictable.** A point that opens with a choice question offers the right answer first on its first showing; 41 of the 88 points do. A new point's second sentence has it last if it is a choice. An offset made from the item's id would vary it, but would change the order that two e2e specs pin.
 
 ### Architecture
 

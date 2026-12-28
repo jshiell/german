@@ -139,7 +139,7 @@ test('a choice gap moves the right option on when its sentence comes round again
 	await importRecords(page, [scheduledSein(3)]);
 	await page.goto('/grammar/e2e-sein/practice');
 
-	await expect(page.getByTestId('sentence')).toContainText('mein Freund.');
+	await expect(page.getByTestId('sentence')).toHaveText('Du ___ mein Freund.');
 	await expect(page.getByRole('group', { name: 'Options' }).getByRole('button')).toHaveText([
 		'ist',
 		'seid',
