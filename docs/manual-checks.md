@@ -118,6 +118,18 @@ Checks only a person can do. Never mark one verified without evidence.
 - **Steps:** on a phone, open Search and type a word with umlauts, then again without them (“müde”, “mude”). Keep typing quickly. Open a grammar result and go back.
 - **Expected:** the text stays as typed, both spellings find the word, the box keeps focus while typing, and after going back the results show without the keyboard covering them.
 
+### A save that fails twice (plan 83)
+
+- **Check:** a screen reader announces "Not saved" again on a second failure. Tests can only check that the message is there.
+- **Steps:** with a screen reader on, open a deck's study page. In the browser's devtools console run `IDBObjectStore.prototype.put = () => { throw new DOMException('Quota exceeded', 'QuotaExceededError') }`. Reveal the card and press Good twice.
+- **Expected:** each press is announced with "Not saved, try again".
+
+### Home the next day (plan 83)
+
+- **Check:** a real phone tells the page it is back in view, so home shows the new day's counts.
+- **Steps:** on a phone, open home, leave the browser in the background until the next day, then return to it without reloading.
+- **Expected:** the due counts and streak are those of the new day.
+
 ## Verified
 
 ### Pending study on the home page (plan 79)
@@ -147,15 +159,3 @@ Checks only a person can do. Never mark one verified without evidence.
 - **Steps:** after pushing `main`, clone into a directory used only for deployment and check port 8060 is free. Run `./deploy/update.sh` twice, then plan 76's step 4 table against `http://172.17.0.1:8060`. After the next pushed commit, run it again and check that `docker images german-web` lists `latest` and `previous`. Then make plan 76's proxy change and repeat the table over HTTPS.
 - **Expected:** every run prints the deployed commit and the container stays healthy; the responses match the table over both addresses.
 - **Verified:** 2026-12-28, reported by the user after deploying.
-
-### A save that fails twice (plan 83)
-
-- **Check:** a screen reader announces "Not saved" again on a second failure. Tests can only check that the message is there.
-- **Steps:** with a screen reader on, open a deck's study page. In the browser's devtools console run `IDBObjectStore.prototype.put = () => { throw new DOMException('Quota exceeded', 'QuotaExceededError') }`. Reveal the card and press Good twice.
-- **Expected:** each press is announced with "Not saved, try again".
-
-### Home the next day (plan 83)
-
-- **Check:** a real phone tells the page it is back in view, so home shows the new day's counts.
-- **Steps:** on a phone, open home, leave the browser in the background until the next day, then return to it without reloading.
-- **Expected:** the due counts and streak are those of the new day.
