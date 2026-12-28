@@ -6,9 +6,8 @@ Proposals from a technical, language, UX and feature review at `021fedb` on 2026
 
 ## Suggested order
 
-1. Items 25 to 29: wrong or misleading content, then missing accepted answers.
-2. Items 37 to 40: `lang="de"`, the new-point introduction, feedback and home.
-3. Item 32 (core vocabulary): the largest gain for a learner, and the most writing.
+1. Items 37 to 40: `lang="de"`, the new-point introduction, feedback and home.
+2. Item 32 (core vocabulary): the largest gain for a learner, and the most writing.
 
 ## Technical review
 
@@ -44,56 +43,13 @@ Sound; no restructuring is needed. Merging, sync, day arithmetic across clock ch
 
 ## Language review
 
-The German is very good. No wrong article, plural or verb form was found, and no choice question has a distractor that is also correct. The weaknesses are English to German cards that reject a correct synonym, everyday words with no card, a few explanations that are too absolute, and some examples above their level.
+The German is very good. No wrong article, plural or verb form was found, and no choice question has a distractor that is also correct. The weaknesses are everyday words with no card and some examples above their level.
 
 The 224 draft grammar items and 129 draft verb-form sets still need your own review (`docs/manual-checks.md`). Problems found in drafts are marked "(draft)".
 
 ### Corrections
 
-25. **Explanations that are wrong or too absolute.**
-    - A1 accusative: "never the noun" is false for weak nouns (den Herrn, den Jungen).
-    - A1 `prepositions-place`: "When it answers wo? they" should be "When they answer wo?, they".
-    - A1 regular verbs: could mention the extra e in öffnet and regnet. Stem changes: laufen, nehmen and schlafen are missing, though a draft tests läufst.
-    - A1 `sein-present`: "Sie sind Herr Müller; Sie sind Anna und Peter" hides the difference between Sie and sie.
-    - A2 `adjective-endings`: the plural ending is -en only after an article.
-    - A2 `dass-clauses` and `weil-clauses`: a comma does not "always" come before the word (Dass er kommt, …).
-    - A2 `praeteritum-sein-haben`: ihr wart, ihr hattet and the sie/Sie forms are missing.
-    - A2 `perfekt-haben`: the prefix list leaves out ge-, ent-, emp- and zer-.
-    - A2 `superlative`: leaves out am höchsten and am nächsten.
-    - B1 `nachdem-bevor`: "Bevor takes the same tense" is too absolute, and `plusquamperfekt` contradicts it.
-    - B1 `praeteritum-verbs`: "-te: arbeiten, arbeitete" illustrates the rule with its exception.
-    - B1 `wo-compounds`: saying the answer often uses a da-compound is misleading.
-    - B1 `genitive-articles`: should mention weak nouns.
-    - B2 `passive-konjunktiv2`: gives only "würde gebaut werden"; the usual "würde gebaut" is missing.
-26. **Exercises whose prompt misleads.**
-    - A2 `modal-wollen-sollen-sollst`: "You should drink more water" suggests solltest, but only sollst is accepted. Use "You are supposed to…".
-    - A2 `modal-wollen-sollen-ihr`: "morgen früh" is "tomorrow morning".
-    - A2 phrases with Können Sie and Könnten Sie need "(formal)" in the gloss.
-    - B1 relative pronouns: six typed items cue "(relative pronoun)" but reject welcher, welche and welches. Use the drafts' cue, "(a form of der, die or das)".
-    - B1 `genitive-prepositions-wegen-kaelte`: aufgrund probably also fits.
-    - B1 `n-declension-nachbar` (draft): uninflected "Nachbar" is defensible.
-    - B1 `time-clauses-kochen` (draft): repeats an example sentence from the linking deck.
-27. **Glosses that are wrong, or that point to a different word.**
-    - A1: Kellner accepts "die Kellnerin" for "waiter" (use "waiter (male)" and add a Kellnerin card); Freund "friend (male) / boyfriend"; Stadt "town / city"; Uhr add "watch"; Teppich "rug / carpet"; use Ms throughout for Frau.
-    - A2: Stock shows its own answer ("im ersten Stock"); Besprechung "meeting (at work)"; aufhören "to stop (doing something)"; Ferien "(school) holidays"; Krankenkasse "health insurance company"; oben "upstairs / at the top"; unten "downstairs / at the bottom"; Post "post / post office".
-    - B1: wahrscheinlich add "probably"; Gebiet "area / territory"; Glück add "happiness"; wählen add "choose"; sich vorstellen add "imagine"; Zeugnis add "school report"; Arbeitsplatz add "job".
-    - B2, too vague to answer: Anteil, Anbindung, Laufzeit, Bedingung, Abstimmung, anerkennen, beantragen, veranlassen, beanstanden, nachweisen, Figur, Genuss, Brennstoff, Überzeugung, Rücksicht, Aufführung, Anlass, Auflage, Beschluss, sich verändern.
-    - Glossary (draft): lasse add "leave"; gefreut add "looked forward"; darum add "about it"; fehlers and gebäudes start with "of the", which breaks the rule in `docs/agents/content.md`; ticket lacks its article note.
-28. **English that is wrong or unnatural.**
-    - A1: `separable-verbs-einkaufen` ("We are shopping … today"); Guten Tag as "good day" is dated.
-    - A2: the bei example ("lived" should be "stayed"), `deshalb-trotzdem-test`, `weil-clauses-ankommen`, `dieser-welcher-jeder-welchen`.
-    - B1: erledigen translates Behördengänge as "important paperwork"; Erfolg ("every success"); `time-clauses-seit`; `time-clauses-ankommen`.
-    - B2: `sodass-indem-falls-sparen` (draft, "saves money by cooking herself"); sich handeln um ("turned out to be"); Vorsorge ("stop" should be "prevent"); `als-ob-gearbeitet`; and the drafts `als-ob-geschlafen`, `passive-perfekt-bruecke` and `zustandspassiv-zimmer`.
-    - British usage: "per cent" (Rabatt, Anteil, Beteiligung), Kraftwerk ("power station"), Bebauungsplan (not "zoning plan"), -ise in the glossary (erkannte, erkennt, genehmigt). Also Gemeinsamkeit ("commonality") and einen Fehler begehen ("commit an error").
-
-### Missing accepted answers
-
-29. **Accept correct synonyms, or narrow the gloss so only one word fits.** "I was right" rescues the learner, but only if they already know they were right. Each pair is card, then answer to accept. A few of these may be better solved by a sharper gloss.
-    - **A1:** welcher/welche, welches; Hausaufgabe/die Hausaufgaben.
-    - **A2:** Ich hätte gern/Ich möchte; Das stimmt/Das ist richtig, Stimmt; Das macht nichts/Macht nichts; Herzlichen Glückwunsch/Glückwunsch, Herzliche Glückwünsche; Besprechung/Sitzung, Treffen; Ofen/Backofen; schicken/senden; bekommen/erhalten, kriegen; allein/alleine; wieder/noch einmal; zuerst/erst; Hähnchen/Huhn; Firma/Unternehmen; Leute/Menschen; putzen/sauber machen, reinigen; lustig/witzig; Quittung/Bon.
-    - **B1:** gerecht/fair; diskutieren/besprechen; nachdenken/überlegen; leihen/ausleihen; ändern/verändern; bedeuten/heißen; besonders/vor allem; Geschirrspüler/Geschirrspülmaschine; Arbeitnehmer/Angestellte; herunterladen/downloaden; sich entscheiden/beschließen; sich bedanken/danken; vorhaben/planen. Less certain: Ware/Waren; Überschwemmung/Hochwasser; Verschmutzung/Umweltverschmutzung; sogar/selbst; plötzlich/auf einmal; Innenstadt/Zentrum; Webseite/Internetseite; Reiseziel/Ziel; Fahrkartenautomat/Ticketautomat; Gehirn/Hirn.
-    - **B2:** leiden unter/leiden an; Beteiligung/Teilnahme; beruhen auf/basieren auf; Vorstellungsgespräch/Bewerbungsgespräch; dagegen/andererseits; bedauern/bereuen; Heimat/Heimatland; Verbrauch/Konsum; einsparen/sparen; Ausstoß/Emission; Produktion/Herstellung; Benehmen/Verhalten; Zins/Zinsen; Aufenthaltserlaubnis/Aufenthaltsgenehmigung; Bündnis/Allianz; Einstellung/Haltung; Begeisterung/Enthusiasmus; Gleichgewicht/Balance; hervorrufen/provozieren; vorangehen/vorausgehen; Urlaubsort/Ferienort; Anreise/Hinreise; sich ergeben aus/resultieren aus; ausbauen/erweitern; Branche/Sektor; Wandel/Änderung; unerlässlich/unverzichtbar; ausreichend/genügend; vorläufig/provisorisch; umstritten/kontrovers; grundsätzlich/prinzipiell; begrenzt/beschränkt; Herkunft/Ursprung; Wohnungsnot/Wohnungsmangel; and the feminine of Vorgesetzte and Abgeordnete.
-    - Do not add: Besatzung/Besetzung, Reich/Imperium, beziehen auf/verweisen auf. They are not close enough.
+53. **Glossary meanings that start "of the".** `docs/agents/content.md` allows no article in a `meaning`. Nineteen reviewed genitive entries at B1 and B2 (from hauses to senders) and the drafts essens and kinds read "of the X, X's"; only the first half needs to go.
 
 ### Level
 

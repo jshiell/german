@@ -5,6 +5,7 @@
 - Choice distractors may not repeat, because equal options crash the keyed each. Glosses are unique within a deck, because an en-de card shows the gloss and accepts one lemma.
 - The order in `content/levels.json` decides the home study link, the new-card and new-point order, and the lists. List each new file in the commit that adds it.
 - A word's `alternatives` are content only, so no version bump.
+- An alternative repeats neither the lemma nor another alternative, comparing without the article. The one exception is a noun for a man and for a woman, which differ only as der and die (der and die Vorgesetzte); the validator cannot tell that the noun is of that kind. Dictation marks only the article that was said.
 - A grammar `explanation` is split into paragraphs at blank lines, so splitting a long one is a whitespace-only edit.
 - A grammar item's `noun` goes after `accepted` / `distractors` and before `reviewed`. It is content only: no export or IndexedDB change. `seed.test.ts` requires it on every determiner gap and pins the count per level, so a new determiner item (relative pronouns included) needs `noun` and a bumped count. Where the usual mistake is not gender (`im`, `am`, `seine`, `ihr` and the like), it has none and its id joins `EXEMPT_FROM_NOUN`; it still raises the count.
 - Use `noun` only where the noun stands in the form `der`/`die`/`das` takes, because the note prints `<article> <word>`: "die Kindern" would be wrong. Otherwise pick another noun, or gap article and noun together.
