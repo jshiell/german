@@ -112,6 +112,11 @@ describe('diffAnswer', () => {
 		expect(joined(result.expected)).toBe(expected);
 	});
 
+	it('leaves the final mark out of the answer', () => {
+		const { answer } = diffAnswer('Gutn Morgen!', 'Guten Morgen');
+		expect(joined(answer)).toBe('Gutn Morgen');
+	});
+
 	it('counts a run of spaces as one', () => {
 		expect(diffAnswer('  das  Brot ', 'das Brot').answer).toEqual([
 			{ text: 'das Brot', wrong: false }

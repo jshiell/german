@@ -1,4 +1,4 @@
-import { normaliseAnswer } from '#lib/marking/mark.ts';
+import { normaliseAnswer, withoutFinalPunctuation } from '#lib/marking/mark.ts';
 
 export interface Segment {
 	text: string;
@@ -60,7 +60,7 @@ function toSegments(units: string[], wrong: boolean[]): Segment[] {
  * and flags the characters on each side that have no counterpart.
  */
 export function diffAnswer(rawAnswer: string, expected: string): AnswerDiff {
-	const answerUnits = [...normaliseAnswer(rawAnswer)];
+	const answerUnits = [...withoutFinalPunctuation(normaliseAnswer(rawAnswer))];
 	const expectedUnits = [...expected];
 	const { a, b } = unmatched(
 		answerUnits.map((unit) => unit.toLowerCase()),
