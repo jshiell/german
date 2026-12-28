@@ -87,6 +87,7 @@
 			"article": "die",
 			"plural": "Hausaufgaben",
 			"gloss": "homework",
+			"alternatives": ["die Hausaufgaben"],
 			"example": { "de": "Ich mache meine Hausaufgaben.", "en": "I am doing my homework." },
 			"reviewed": true
 		},

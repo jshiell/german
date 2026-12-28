@@ -71,6 +71,7 @@
 			"lemma": "welcher",
 			"pos": "other",
 			"gloss": "which",
+			"alternatives": ["welche", "welches"],
 			"example": { "de": "Welcher Bus fährt zum Bahnhof?", "en": "Which bus goes to the station?" },
 			"reviewed": true
 		},

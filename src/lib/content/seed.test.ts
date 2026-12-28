@@ -43,6 +43,16 @@ describe('seed content', () => {
 		return card && markTyped(card, answer).outcome;
 	};
 
+	const SYNONYMS: [Level, string, string, string][] = [
+		['A1', 'questions', 'welcher', 'welche'],
+		['A1', 'questions', 'welcher', 'welches'],
+		['A1', 'school', 'hausaufgabe', 'die Hausaufgaben']
+	];
+
+	it.each(SYNONYMS)('accepts %s %s %s answered with %s', (level, topic, id, answer) => {
+		expect(typedOutcome(level, topic, id, answer)).toBe('correct');
+	});
+
 	it('asks for the waiter and the waitress on separate cards', () => {
 		expect(typedOutcome('A1', 'restaurant', 'kellner', 'die Kellnerin')).toBe('wrong');
 		expect(typedOutcome('A1', 'restaurant', 'kellnerin', 'die Kellnerin')).toBe('correct');
