@@ -22,7 +22,7 @@
 
 	/** Enter in a box before the last moves on; only the last one submits the form. */
 	function onkeydown(event: KeyboardEvent, i: number) {
-		if (event.key !== 'Enter' || i === BOXES.length - 1) return;
+		if (event.key !== 'Enter' || event.repeat || i === BOXES.length - 1) return;
 		event.preventDefault();
 		inputs[i + 1]!.focus();
 	}

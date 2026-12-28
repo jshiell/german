@@ -291,6 +291,22 @@ test('a word-order sentence can be built and corrected with the keyboard alone',
 	await expect(page.getByTestId('feedback')).toContainText('Correct');
 });
 
+test('a held Enter stays in one verb form box', async ({ page }) => {
+	await page.goto('/flashcards/b1-verbs/study');
+	for (let card = 0; card < 2; card++) {
+		await page.getByRole('button', { name: 'Reveal' }).click();
+		await page.getByRole('button', { name: 'Easy' }).click();
+	}
+	await page.getByRole('checkbox', { name: 'Typed' }).check();
+	const boxes = page.getByRole('textbox');
+	await boxes.nth(0).focus();
+	await page.keyboard.down('Enter');
+	await expect(boxes.nth(1)).toBeFocused();
+	await page.keyboard.down('Enter');
+	await expect(boxes.nth(1)).toBeFocused();
+	await page.keyboard.up('Enter');
+});
+
 test('the three verb forms can be typed with the keyboard alone', async ({ page }) => {
 	await page.goto('/flashcards/b1-verbs/study');
 	const reveal = page.getByRole('button', { name: 'Reveal' });
