@@ -29,9 +29,21 @@
 			"pos": "noun",
 			"article": "der",
 			"plural": "Kellner",
-			"gloss": "waiter",
-			"alternatives": ["die Kellnerin"],
+			"gloss": "waiter (male)",
 			"example": { "de": "Der Kellner bringt das Essen.", "en": "The waiter brings the food." },
+			"reviewed": true
+		},
+		{
+			"id": "kellnerin",
+			"lemma": "Kellnerin",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Kellnerinnen",
+			"gloss": "waitress",
+			"example": {
+				"de": "Die Kellnerin bringt das Essen.",
+				"en": "The waitress brings the food."
+			},
 			"reviewed": true
 		},
 		{

@@ -1,6 +1,9 @@
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { loadContentDir } from '#lib/content/load.ts';
+import type { Level } from '#lib/levels.ts';
+import { cardsForDeck } from '#lib/flashcards/cards.ts';
+import { markTyped } from '#lib/flashcards/typed.ts';
 
 const seedDir = path.join(import.meta.dirname, '..', '..', '..', 'content');
 
@@ -33,6 +36,17 @@ describe('seed content', () => {
 			expect(offenders).toEqual([]);
 		}
 	);
+
+	const typedOutcome = (level: Level, topic: string, id: string, answer: string) => {
+		const deck = content.decks.find((d) => d.level === level && d.topic === topic)!;
+		const card = cardsForDeck(deck).find((c) => c.word.id === id && c.direction === 'en-de');
+		return card && markTyped(card, answer).outcome;
+	};
+
+	it('asks for the waiter and the waitress on separate cards', () => {
+		expect(typedOutcome('A1', 'restaurant', 'kellner', 'die Kellnerin')).toBe('wrong');
+		expect(typedOutcome('A1', 'restaurant', 'kellnerin', 'die Kellnerin')).toBe('correct');
+	});
 
 	it('keeps the past form out of the B1 strong-verbs glosses, so the en-de card does not give it away', () => {
 		const deck = content.decks.find((d) => d.level === 'B1' && d.topic === 'strong-verbs');
