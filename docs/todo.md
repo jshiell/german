@@ -6,7 +6,7 @@ Proposals from a technical, language, UX and feature review at `021fedb` on 2026
 
 ## Suggested order
 
-1. Item 16 (option position) before releasing more draft grammar, and item 20 (validator) before reviewing the 129 verb-form sets.
+1. Item 20 (validator) before reviewing the 129 verb-form sets.
 2. Items 17, 18 and 19: small fixes.
 3. Items 25 to 29: wrong or misleading content, then missing accepted answers.
 4. Items 37 to 40: `lang="de"`, the new-point introduction, feedback and home.
@@ -16,7 +16,6 @@ Proposals from a technical, language, UX and feature review at `021fedb` on 2026
 
 ### Bugs
 
-16. **Some choice questions always show the right option in the same place.** The item and the option order both come from the review count (`itemFor` in `src/lib/grammar/points.ts`, `choiceOptions` in `src/lib/grammar/options.ts`), so they move in step when the number of items is a multiple of the number of options. Today this affects 16 of 225 reviewed choice items, in 8 points. With every draft released it would be 292 of 317, in 82 points. Shift by `reps + Math.floor(reps / itemCount)` instead, and test over a whole point.
 17. **Home goes stale if left open overnight.** Reproduced. It loads only on opening and after a sync, so the due counts and streak stay on yesterday. Reload when the page becomes visible again.
 18. **One failed save ends the session.** Reproduced. Any save error replaces the exercise with "Progress storage is unavailable". Show the error above the card and keep the card, so the answer can be tried again; keep the full replacement for a failure to load.
 19. **A failed "Stop syncing" says nothing.** Reproduced. `stop()` in `syncer.svelte.ts` does not catch the error, which breaks the rule in `docs/agents/progress-and-marking.md`. The "Not synced:" prefix in `Sync.svelte` will not suit this message.
@@ -28,6 +27,7 @@ Proposals from a technical, language, UX and feature review at `021fedb` on 2026
     - Searching "man" lists "der Mann" above "man": its meaning is "man", so they tie, and the tie goes to the lower level. Prefer a match on the German word.
     - A double click on a word-order tile also adds its neighbour.
     - The Rollback section of `docs/deploy.md` should warn that rolling back past an IndexedDB version bump makes progress unavailable until the newer version is back. This is reasoned from how IndexedDB works, not tested, and cannot happen with today's versions.
+51. **The first showing of a choice question is predictable.** The right answer of a point's first choice question is always first, and 41 of the 88 points open with one. A new point's second sentence has it last if it is a choice. An offset made from the item's id would vary it, but would change the order that two e2e specs pin.
 
 ### Architecture
 
