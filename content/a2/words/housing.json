@@ -57,7 +57,7 @@
 			"lemma": "Stock",
 			"pos": "noun",
 			"article": "der",
-			"gloss": "storey (im ersten Stock)",
+			"gloss": "storey / floor of a building",
 			"alternatives": ["die Etage", "das Stockwerk"],
 			"example": { "de": "Wir wohnen im zweiten Stock.", "en": "We live on the second floor." },
 			"reviewed": true
@@ -101,7 +101,7 @@
 			"pos": "noun",
 			"article": "die",
 			"plural": "Krankenkassen",
-			"gloss": "health insurance",
+			"gloss": "health insurance company",
 			"example": {
 				"de": "Meine Krankenkasse bezahlt den Arzt.",
 				"en": "My health insurance pays for the doctor."

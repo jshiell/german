@@ -128,7 +128,7 @@
 			"id": "oben",
 			"lemma": "oben",
 			"pos": "adverb",
-			"gloss": "up / above",
+			"gloss": "upstairs / at the top",
 			"example": { "de": "Die Küche ist oben.", "en": "The kitchen is upstairs." },
 			"reviewed": true
 		},
@@ -136,7 +136,7 @@
 			"id": "unten",
 			"lemma": "unten",
 			"pos": "adverb",
-			"gloss": "down / below",
+			"gloss": "downstairs / at the bottom",
 			"example": { "de": "Unten wartet ein Taxi.", "en": "A taxi is waiting downstairs." },
 			"reviewed": true
 		},

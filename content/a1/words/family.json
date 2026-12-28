@@ -131,7 +131,7 @@
 			"pos": "noun",
 			"article": "der",
 			"plural": "Freunde",
-			"gloss": "friend",
+			"gloss": "friend (male) / boyfriend",
 			"example": { "de": "Mein Freund heißt Tom.", "en": "My friend is called Tom." },
 			"reviewed": true
 		},
@@ -173,7 +173,7 @@
 			"pos": "noun",
 			"article": "die",
 			"plural": "Freundinnen",
-			"gloss": "friend (female)",
+			"gloss": "friend (female) / girlfriend",
 			"example": { "de": "Meine Freundin wohnt in Wien.", "en": "My friend lives in Vienna." },
 			"reviewed": true
 		}

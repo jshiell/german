@@ -95,7 +95,7 @@
 			"pos": "noun",
 			"article": "das",
 			"plural": "Zeugnisse",
-			"gloss": "reference / certificate",
+			"gloss": "reference / certificate / school report",
 			"example": {
 				"de": "Bitte schicken Sie Ihre Zeugnisse mit.",
 				"en": "Please send your certificates with it."
@@ -146,7 +146,7 @@
 			"pos": "noun",
 			"article": "der",
 			"plural": "Arbeitsplätze",
-			"gloss": "workplace",
+			"gloss": "workplace / job (position held)",
 			"example": {
 				"de": "Mein Arbeitsplatz ist in der Innenstadt.",
 				"en": "My workplace is in the city centre."

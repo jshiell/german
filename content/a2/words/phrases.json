@@ -68,7 +68,7 @@
 			"id": "koennten-sie-mir-bitte-helfen",
 			"lemma": "Könnten Sie mir bitte helfen",
 			"pos": "phrase",
-			"gloss": "Could you help me, please?",
+			"gloss": "Could you help me, please? (formal)",
 			"example": {
 				"de": "Entschuldigung, könnten Sie mir bitte helfen?",
 				"en": "Excuse me, could you help me, please?"
@@ -80,7 +80,7 @@
 			"id": "koennen-sie-das-bitte-wiederholen",
 			"lemma": "Können Sie das bitte wiederholen",
 			"pos": "phrase",
-			"gloss": "Can you repeat that, please?",
+			"gloss": "Can you repeat that, please? (formal)",
 			"example": {
 				"de": "Können Sie das bitte wiederholen? Ich habe es nicht verstanden.",
 				"en": "Can you repeat that, please? I did not understand it."

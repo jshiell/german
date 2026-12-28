@@ -24,7 +24,7 @@
 			"id": "aufhoeren",
 			"lemma": "aufhören",
 			"pos": "verb",
-			"gloss": "to stop",
+			"gloss": "to stop (doing something)",
 			"example": { "de": "Es hat aufgehört zu regnen.", "en": "It has stopped raining." },
 			"reviewed": true
 		},
