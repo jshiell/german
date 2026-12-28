@@ -1,6 +1,6 @@
 import { z } from 'zod';
 import { ARTICLES } from '#lib/articles.ts';
-import { ARTICLE_PREFIX, bareForm } from '#lib/content/bare-form.ts';
+import { ARTICLE_PREFIX, bareForm, LEADING_PRONOUN } from '#lib/content/bare-form.ts';
 import { canBuild, normaliseOrder } from '#lib/grammar/order.ts';
 import { LEVELS, type Level } from '#lib/levels.ts';
 import { normaliseAnswer } from '#lib/marking/mark.ts';
@@ -29,12 +29,14 @@ const paragraphs = z
 		message: 'an explanation is trimmed, NFC and has no invisible characters'
 	});
 
-const spellings = z.array(line).min(1);
+const bareSpellings = z
+	.array(line.refine((s) => !LEADING_PRONOUN.test(s), { message: 'a form has no er, sie or es' }))
+	.min(1);
 
 /** A verb's er/sie/es forms. Each lists the accepted spellings, the first one shown. */
 const VerbFormsSchema = z.strictObject({
-	present: spellings,
-	past: spellings,
+	present: bareSpellings,
+	past: bareSpellings,
 	perfect: z.array(tidy.regex(/^(hat|ist) \S/, 'a perfect starts with hat or ist')).min(1),
 	/** An unreviewed set is left out of a build; the word stays. */
 	reviewed: z.boolean()

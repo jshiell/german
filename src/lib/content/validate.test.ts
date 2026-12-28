@@ -799,6 +799,28 @@ describe('verb forms', () => {
 	])('rejects forms %s', (_label, word, path) => {
 		expect(validateWord(word).errors).toMatchObject([{ path }]);
 	});
+
+	it.each([
+		['present', 'er geht'],
+		['past', 'Sie ging']
+	])('rejects a %s form written with its pronoun', (tense, spelling) => {
+		const word = { ...gehen, forms: { ...forms, [tense]: [spelling] } };
+
+		expect(validateWord(word).errors).toMatchObject([{ path: `words.0.forms.${tense}.0` }]);
+	});
+
+	it('accepts reflexive forms and a perfect with es after the auxiliary', () => {
+		const word = {
+			...gehen,
+			forms: {
+				...forms,
+				present: ['freut sich'],
+				perfect: ['hat sich gefreut', 'hat es geschafft']
+			}
+		};
+
+		expect(validateWord(word).errors).toEqual([]);
+	});
 });
 
 describe('tidy text', () => {

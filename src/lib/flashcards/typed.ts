@@ -1,5 +1,5 @@
 import type { FlashCard } from '#lib/flashcards/cards.ts';
-import { bareForm } from '#lib/content/bare-form.ts';
+import { bareForm, LEADING_PRONOUN } from '#lib/content/bare-form.ts';
 import { autoGrade } from '#lib/marking/grade.ts';
 import {
 	markWritten,
@@ -45,8 +45,6 @@ export function markTyped(card: FlashCard, answer: string): MarkResult {
 	const lemmaForms = hasArticle ? [`${article} ${lemma}`, lemma] : [lemma];
 	return markWritten(answer, [...lemmaForms, ...alternativeForms]);
 }
-
-const LEADING_PRONOUN = /^(er|sie|es)(\s+|$)/i;
 
 export interface MarkedForm {
 	result: MarkResult;
