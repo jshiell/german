@@ -6,20 +6,16 @@ Proposals from a technical, language, UX and feature review at `021fedb` on 2026
 
 ## Suggested order
 
-1. Item 13 (Suspend hits two cards) and item 14 (right answers marked wrong): they affect daily study now.
-2. Item 16 (option position) before releasing more draft grammar, and item 20 (validator) before reviewing the 129 verb-form sets.
-3. Items 15, 17, 18 and 19: small fixes.
-4. Items 25 to 29: wrong or misleading content, then missing accepted answers.
-5. Items 37 to 40: `lang="de"`, the new-point introduction, feedback and home.
-6. Item 32 (core vocabulary): the largest gain for a learner, and the most writing.
+1. Item 16 (option position) before releasing more draft grammar, and item 20 (validator) before reviewing the 129 verb-form sets.
+2. Items 17, 18 and 19: small fixes.
+3. Items 25 to 29: wrong or misleading content, then missing accepted answers.
+4. Items 37 to 40: `lang="de"`, the new-point introduction, feedback and home.
+5. Item 32 (core vocabulary): the largest gain for a learner, and the most writing.
 
 ## Technical review
 
 ### Bugs
 
-13. **A double click on Suspend suspends two cards.** Reproduced; Enter does the same. The button stays in place and focused when the next card appears (`src/lib/flashcards/CardExercise.svelte`). Move focus to the next card's own control, and ignore a second press for a moment or offer Undo.
-14. **Extra spaces and final punctuation make a right answer wrong.** "der  Hund" with two spaces, "Guten Morgen!" and "Viel Spaß!" are all marked wrong. `normaliseAnswer` in `src/lib/marking/mark.ts` only trims the ends. Three A2 phrases list a "?" alternative to work around it. Collapse spaces, and drop a final `.`, `!` or `?` in the caller, since `docs/agents/progress-and-marking.md` makes punctuation the caller's concern.
-15. **Holding Enter on a wrong typed answer skips the feedback and saves Again.** Reproduced with simulated key repeat. Ignore `event.repeat` on Next.
 16. **Some choice questions always show the right option in the same place.** The item and the option order both come from the review count (`itemFor` in `src/lib/grammar/points.ts`, `choiceOptions` in `src/lib/grammar/options.ts`), so they move in step when the number of items is a multiple of the number of options. Today this affects 16 of 225 reviewed choice items, in 8 points. With every draft released it would be 292 of 317, in 82 points. Shift by `reps + Math.floor(reps / itemCount)` instead, and test over a whole point.
 17. **Home goes stale if left open overnight.** Reproduced. It loads only on opening and after a sync, so the due counts and streak stay on yesterday. Reload when the page becomes visible again.
 18. **One failed save ends the session.** Reproduced. Any save error replaces the exercise with "Progress storage is unavailable". Show the error above the card and keep the card, so the answer can be tried again; keep the full replacement for a failure to load.
@@ -37,7 +33,7 @@ Proposals from a technical, language, UX and feature review at `021fedb` on 2026
 
 Sound; no restructuring is needed. Merging, sync, day arithmetic across clock changes, the service worker and scheduling were all checked and held up.
 
-23. **Share the card-or-gap exercise.** `src/routes/review/+page.svelte` and `src/routes/weak-spots/+page.svelte` repeat the same switch between card and grammar exercises, and `GrammarPractice.svelte` repeats part of it. One shared component would mean items 13 and 18 are fixed once.
+23. **Share the card-or-gap exercise.** `src/routes/review/+page.svelte` and `src/routes/weak-spots/+page.svelte` repeat the same switch between card and grammar exercises, and `GrammarPractice.svelte` repeats part of it. One shared component would mean item 18 is fixed once.
 24. **Move `src/lib/agents-doc.ts` out of the app library.** Only its test uses it. Low value.
 
 ### Leave alone
@@ -159,7 +155,7 @@ The layout is clean and readable on a phone and on a desktop, in light and dark 
 Added on 2026-12-28, most useful first:
 
 45. **Study a whole level in one session.** New and due cards from every deck of the level, within the daily limit. Today each deck is its own session, so a daily routine means opening several.
-46. **Undo the last grade, Suspend or "I know this".** None can be undone in the session now. It would also soften item 13.
+46. **Undo the last grade, Suspend or "I know this".** None can be undone in the session now.
 47. **Next interval and number keys on the grades.** Show when each grade brings the card back ("Good, 4 days") and accept keys 1 to 4.
 48. **A word list for each deck.** Browse the words with meaning, example, audio and progress before studying or to revise. Today a deck's words are visible only one card at a time or through search.
 49. **Listening practice with sentences.** Hear an example and type it. The sentences and speech exist; it needs a German voice and a marking rule for whole sentences.

@@ -12,7 +12,7 @@
 
 ## Marking and time
 
-- `mark` applies its spelling and case rules to the accepted variant only, never to what the learner typed. Articles and punctuation are the caller's concern.
+- `mark` applies its spelling and case rules to the accepted variant only, never to what the learner typed. Articles and punctuation are the caller's concern. A run of spaces counts as one, in the answer and in the accepted ones. Typed answers go through `markWritten`, which drops a final `.`, `!` or `?` from both sides.
 - “I was right” grades a wrong typed or word-order answer Good. Marking itself is unchanged, and the log does not record that it was used.
 - A case-only difference is accepted with a note for every word, because `mark` does not know word class: a lower-case noun passes, and so would the wrong one of `Sie`/`sie` in a grammar gap.
 - A wrong typed answer is diffed against the displayed first form only, so for a noun a bare miss also marks the article as missing, and a near-miss of an alternative shows extra red.

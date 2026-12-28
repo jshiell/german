@@ -4,6 +4,12 @@ Checks only a person can do. Never mark one verified without evidence.
 
 ## Unverified
 
+### A double tap on Suspend on a phone (plan 80)
+
+- **Check:** a double tap suspends one card. Tests can only check a double click in desktop Chromium.
+- **Steps:** on a phone, start a study session and double-tap Suspend quickly. Open the deck page.
+- **Expected:** one card is listed as suspended.
+
 ### The hosted site on real devices (plan 76)
 
 - **Check:** the site served from `german.local.infernus.org` is trusted, works offline, updates and survives a reboot.
