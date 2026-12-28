@@ -2,14 +2,14 @@ import { autoGrade } from '#lib/marking/grade.ts';
 import { GAP_MARKER, type GrammarItem } from '#lib/content/schema.ts';
 import { CUE } from '#lib/glossary/words.ts';
 import { normaliseOrder } from '#lib/grammar/order.ts';
-import { mark, markChoice, type MarkResult } from '#lib/marking/mark.ts';
+import { markChoice, markWritten, type MarkResult } from '#lib/marking/mark.ts';
 
 /** Right (exactly or with a note) is Good, wrong is Again; grammar has no self-grade. */
 export const gapGrade = autoGrade;
 
 /** A typed item is marked as text, a choice by exact membership, an order item by its words. */
 export function markGap(item: GrammarItem, answer: string): MarkResult {
-	if (item.type === 'typed') return mark(answer, item.accepted);
+	if (item.type === 'typed') return markWritten(answer, item.accepted);
 	if (item.type === 'order') return markOrder(answer, item.accepted);
 	const { outcome, expected } = markChoice(answer, item.accepted);
 	return { outcome, rules: [], expected };
