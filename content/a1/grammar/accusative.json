@@ -2,7 +2,7 @@
 	"id": "accusative",
 	"level": "A1",
 	"title": "The accusative case",
-	"explanation": "The thing that receives the action (the direct object) is in the accusative. Only the masculine articles change, never the noun: der becomes den, ein becomes einen, kein becomes keinen, mein becomes meinen. Feminine, neuter and plural stay the same: die Frau, das Buch, eine Lampe.",
+	"explanation": "The thing that receives the action (the direct object) is in the accusative. Only the masculine articles change: der becomes den, ein becomes einen, kein becomes keinen, mein becomes meinen. Feminine, neuter and plural stay the same: die Frau, das Buch, eine Lampe.\n\nThe noun itself rarely changes. A few masculine nouns add -n or -en: den Jungen, den Herrn.",
 	"reviewed": true,
 	"items": [
 		{
