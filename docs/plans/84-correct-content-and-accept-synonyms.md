@@ -362,3 +362,5 @@ The two phrase glosses with Sie are in the first gloss table (cycle 11). The two
 None.
 
 ## Deviations
+
+- "Close to-do items 25 to 29 and document der and die forms" wrote to-do item 53 as one fix for all its entries. A later commit, "Correct to-do item 53 and a stale sentence", says which entries need a different fix, and drops the sentence about "(draft)" marks, which no item uses now.

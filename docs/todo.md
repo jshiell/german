@@ -45,11 +45,11 @@ Sound; no restructuring is needed. Merging, sync, day arithmetic across clock ch
 
 The German is very good. No wrong article, plural or verb form was found, and no choice question has a distractor that is also correct. The weaknesses are everyday words with no card and some examples above their level.
 
-The 224 draft grammar items and 129 draft verb-form sets still need your own review (`docs/manual-checks.md`). Problems found in drafts are marked "(draft)".
+The 224 draft grammar items and 129 draft verb-form sets still need your own review (`docs/manual-checks.md`).
 
 ### Corrections
 
-53. **Glossary meanings that start "of the".** `docs/agents/content.md` allows no article in a `meaning`. Nineteen reviewed genitive entries at B1 and B2 (from hauses to senders) and the drafts essens and kinds read "of the X, X's"; only the first half needs to go.
+53. **Glossary meanings that start "of the".** `docs/agents/content.md` allows no article in a `meaning`. Nineteen reviewed genitive entries at B1 and B2 (from films to senders) and the drafts essens and kinds start with an article. Most read "of the X, X's", where only the first half needs to go. essens, kinds and online-shops have no "X's" form to keep, and landes, motors and senders have a second "of the" later in the meaning.
 
 ### Level
 
