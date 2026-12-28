@@ -9,6 +9,7 @@
 	import { plural } from '#lib/plural.ts';
 	import { CARDS_STEP } from '#lib/scheduling/allowance.ts';
 	import { createStudySession } from '#lib/study/study-session.svelte.ts';
+	import SaveError from '#lib/study/SaveError.svelte';
 
 	let { data } = $props();
 
@@ -35,6 +36,8 @@
 </svelte:head>
 
 <h1>Study {data.deck.topic}</h1>
+
+<SaveError message={study.saveError} />
 
 {#if study.storeError}
 	<p role="alert">Progress storage is unavailable: {study.storeError}</p>

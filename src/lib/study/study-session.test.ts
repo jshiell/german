@@ -326,10 +326,12 @@ describe('grade', () => {
 		await expect(session.grade('good')).resolves.toBeUndefined();
 		session.advance();
 
-		expect(session.storeError).toBe('disk full');
+		expect(session.saveError).toBe('disk full');
+		expect(session.storeError).toBeNull();
 		expect(session.session?.queue[0]).toEqual({ key: 'a' });
 		await session.grade('good');
 		expect(review).toHaveBeenCalledTimes(2);
+		expect(session.saveError).toBeNull();
 	});
 });
 

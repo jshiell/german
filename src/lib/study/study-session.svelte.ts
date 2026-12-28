@@ -76,7 +76,10 @@ export function createStudySession<
 	let graded = $state.raw<readonly string[]>([]);
 	let morePending = $state(false);
 	let canAskForMore = $state(false);
+	/** A load that failed, which leaves nothing to study. */
 	let storeError = $state<string | null>(null);
+	/** A save that failed: the item stays, so it can be tried again. */
+	let saveError = $state<string | null>(null);
 	let store: ProgressStore | undefined;
 	let scheduler: Scheduler | undefined;
 	/** The session as it will be after the item just saved; `advance()` makes it current. */
@@ -136,6 +139,7 @@ export function createStudySession<
 		if (saving || kept || !session || !item || !store || !scheduler || !options.review)
 			return undefined;
 		saving = true;
+		saveError = null;
 		try {
 			const now = clock.now();
 			const saved = await options.review({ store, scheduler, item, grade: name, now });
@@ -143,7 +147,7 @@ export function createStudySession<
 			graded = [...graded, item.key];
 			return saved;
 		} catch (error) {
-			fail(error);
+			saveError = errorMessage(error);
 			return undefined;
 		} finally {
 			saving = false;
@@ -230,6 +234,9 @@ export function createStudySession<
 		},
 		get storeError() {
 			return storeError;
+		},
+		get saveError() {
+			return saveError;
 		},
 		start,
 		fail,

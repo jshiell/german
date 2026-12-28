@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { gradeCards, makeCardsDue } from './seed.ts';
+import { breakStorage, gradeCards, makeCardsDue, repairStorage } from './seed.ts';
 
 test('the empty review page links back home, first on the page', async ({ page }) => {
 	await page.goto('/review');
@@ -78,4 +78,22 @@ test('the typed toggle stays on across a point', async ({ page }) => {
 
 	await expect(front).toHaveText('lamp');
 	await expect(typed).toBeChecked();
+});
+
+test('a grade that cannot be saved keeps the item, and can be given again', async ({ page }) => {
+	await makeCardsDue(page);
+	await page.goto('/review');
+	await expect(page.getByTestId('progress')).toHaveText('4 items left');
+	await page.getByRole('button', { name: 'Reveal' }).click();
+	await breakStorage(page, 'put');
+
+	await page.getByRole('button', { name: 'Good' }).click();
+
+	await expect(page.getByRole('alert')).toHaveText('Not saved, try again: Quota exceeded');
+	await expect(page.getByTestId('progress')).toHaveText('4 items left');
+	await repairStorage(page);
+	await page.getByRole('button', { name: 'Good' }).click();
+
+	await expect(page.getByTestId('progress')).toHaveText('3 items left');
+	await expect(page.getByRole('alert')).toHaveCount(0);
 });

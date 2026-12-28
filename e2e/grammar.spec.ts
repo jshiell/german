@@ -1,11 +1,13 @@
 import { expect, test, type Page } from '@playwright/test';
 import {
+	breakStorage,
 	clickTwice,
 	reviewLogCount,
 	useUpAllowance,
 	importLimits,
 	importRecords,
-	scheduledSein
+	scheduledSein,
+	repairStorage
 } from './seed.ts';
 
 async function chooseLevel(page: Page, level: string) {
@@ -530,4 +532,44 @@ test('a grammar limit of 0 offers no new points until more are asked for', async
 	await expect(page.getByText('Nothing to practise')).toBeVisible();
 	await page.getByRole('button', { name: 'Practise more (up to 5)' }).click();
 	await expect(page.getByRole('button', { name: 'Check' })).toBeVisible();
+});
+
+test('an answer that cannot be saved stays in the box, and can be checked again', async ({
+	page
+}) => {
+	await page.goto('/grammar/e2e-haben/practice');
+	await expect(page.getByText('Ich ___ Hunger.')).toBeVisible();
+	await page.getByLabel('Answer').fill('habe');
+	await breakStorage(page, 'put');
+
+	await page.getByRole('button', { name: 'Check' }).click();
+
+	await expect(page.getByRole('alert')).toHaveText('Not saved, try again: Quota exceeded');
+	await expect(page.getByLabel('Answer')).toHaveValue('habe');
+	await repairStorage(page);
+	await page.getByRole('button', { name: 'Check' }).click();
+
+	await expect(page.getByTestId('feedback')).toHaveText('Correct');
+	await expect(page.getByRole('alert')).toHaveCount(0);
+});
+
+test('a failed save is in view from the button that was pressed', async ({ page }) => {
+	await page.setViewportSize({ width: 375, height: 250 });
+	await page.goto('/grammar/e2e-sein/practice');
+	await page.getByLabel('Answer').fill('bist');
+	await page.getByRole('button', { name: 'Check' }).click();
+	await expect(page.getByTestId('feedback')).toBeVisible();
+	await breakStorage(page, 'put');
+
+	await page.getByRole('button', { name: 'Next' }).click();
+	// However far down the button was, the message must still be in view.
+	await expect(page.getByRole('alert')).toBeAttached();
+	await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+
+	await expect(page.getByRole('alert')).toBeInViewport();
+	await repairStorage(page);
+	await page.getByRole('button', { name: 'Next' }).click();
+
+	await expect(page.getByText('Du ___ mein Freund.')).toBeVisible();
+	await expect(page.getByRole('alert')).toHaveCount(0);
 });

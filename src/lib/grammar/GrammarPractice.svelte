@@ -6,6 +6,7 @@
 	import { reviewPoint } from '#lib/grammar/review.ts';
 	import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
 	import { createStudySession } from '#lib/study/study-session.svelte.ts';
+	import SaveError from '#lib/study/SaveError.svelte';
 	import SessionDone from '#lib/SessionDone.svelte';
 
 	let {
@@ -40,6 +41,8 @@
 
 	onMount(() => study.start());
 </script>
+
+<SaveError message={study.saveError} />
 
 {#if study.storeError}
 	<p role="alert">Progress storage is unavailable: {study.storeError}</p>

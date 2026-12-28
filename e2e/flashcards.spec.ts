@@ -781,3 +781,20 @@ test('a suspended forms card is told apart from the verb itself', async ({ page 
 
 	await expect(page.getByRole('listitem')).toHaveText(/^gehen \(verb forms\)/);
 });
+
+test('a grade that cannot be saved keeps the card, and can be given again', async ({ page }) => {
+	await page.goto('/flashcards/a1-food/study');
+	await expect(page.getByTestId('front')).toHaveText('das Brot');
+	await page.getByRole('button', { name: 'Reveal' }).click();
+	await breakStorage(page, 'put');
+
+	await page.getByRole('button', { name: 'Good' }).click();
+
+	await expect(page.getByRole('alert')).toHaveText('Not saved, try again: Quota exceeded');
+	await expect(page.getByTestId('front')).toHaveText('das Brot');
+	await repairStorage(page);
+	await page.getByRole('button', { name: 'Good' }).click();
+
+	await expect(page.getByTestId('front')).not.toHaveText('das Brot');
+	await expect(page.getByRole('alert')).toHaveCount(0);
+});

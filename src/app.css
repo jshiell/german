@@ -173,6 +173,15 @@ summary {
 	margin: 0;
 }
 
+/* Stays in view: the button that failed can be far below the top of a phone screen. */
+.save-error {
+	position: sticky;
+	top: 0;
+	z-index: 1;
+	padding: var(--space-2) 0;
+	background: var(--bg);
+}
+
 .feedback {
 	margin: 0 0 var(--space-3);
 	padding: var(--space-2) var(--space-3);

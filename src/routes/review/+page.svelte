@@ -12,6 +12,7 @@
 	import { reviewDueItem } from '#lib/review/review.ts';
 	import { currentItem, summary } from '#lib/study/session.ts';
 	import { createStudySession } from '#lib/study/study-session.svelte.ts';
+	import SaveError from '#lib/study/SaveError.svelte';
 
 	const study = createStudySession<ReviewItem, { dueAt: number; reps: number }>({
 		queueFor: ({ records, now }) => buildReviewQueue({ content, records, now }),
@@ -40,6 +41,8 @@
 <p class="actions"><a href={resolve('/')}>Back to home</a></p>
 
 <h1>Review</h1>
+
+<SaveError message={study.saveError} />
 
 {#if study.storeError}
 	<p role="alert">Progress storage is unavailable: {study.storeError}</p>
