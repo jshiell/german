@@ -41,6 +41,7 @@
 			"pos": "other",
 			"article": "die",
 			"gloss": "people",
+			"alternatives": ["die Menschen"],
 			"example": { "de": "Die Leute sind freundlich.", "en": "The people are friendly." },
 			"reviewed": true
 		},

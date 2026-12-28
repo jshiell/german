@@ -41,6 +41,7 @@
 			"article": "das",
 			"plural": "Hähnchen",
 			"gloss": "chicken",
+			"alternatives": ["das Huhn"],
 			"example": {
 				"de": "Heute Abend gibt es Hähnchen mit Reis.",
 				"en": "Tonight there is chicken with rice."

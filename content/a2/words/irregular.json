@@ -176,6 +176,7 @@
 			"lemma": "bekommen",
 			"pos": "verb",
 			"gloss": "to get / to receive",
+			"alternatives": ["erhalten", "kriegen"],
 			"example": { "de": "Ich habe einen Brief bekommen.", "en": "I received a letter." },
 			"reviewed": true,
 			"forms": {

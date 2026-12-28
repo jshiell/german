@@ -77,6 +77,7 @@
 			"lemma": "zuerst",
 			"pos": "other",
 			"gloss": "first (of all)",
+			"alternatives": ["erst"],
 			"example": { "de": "Zuerst trinke ich Kaffee.", "en": "First of all I drink coffee." },
 			"reviewed": true
 		},

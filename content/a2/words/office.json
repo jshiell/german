@@ -35,7 +35,7 @@
 			"article": "die",
 			"plural": "Besprechungen",
 			"gloss": "meeting",
-			"alternatives": ["das Meeting"],
+			"alternatives": ["das Meeting", "die Sitzung", "das Treffen"],
 			"example": {
 				"de": "Die Besprechung beginnt um zehn Uhr.",
 				"en": "The meeting starts at ten o'clock."
@@ -92,6 +92,7 @@
 			"article": "die",
 			"plural": "Firmen",
 			"gloss": "company",
+			"alternatives": ["das Unternehmen"],
 			"example": { "de": "Die Firma ist in München.", "en": "The company is in Munich." },
 			"reviewed": true
 		},

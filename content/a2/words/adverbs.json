@@ -55,6 +55,7 @@
 			"lemma": "wieder",
 			"pos": "other",
 			"gloss": "again",
+			"alternatives": ["noch einmal"],
 			"example": { "de": "Ich sehe ihn morgen wieder.", "en": "I will see him again tomorrow." },
 			"reviewed": true
 		},
@@ -79,6 +80,7 @@
 			"lemma": "allein",
 			"pos": "other",
 			"gloss": "alone",
+			"alternatives": ["alleine"],
 			"example": { "de": "Sie wohnt allein.", "en": "She lives alone." },
 			"reviewed": true
 		}

@@ -23,6 +23,7 @@
 			"lemma": "lustig",
 			"pos": "adjective",
 			"gloss": "funny",
+			"alternatives": ["witzig"],
 			"example": { "de": "Er ist sehr lustig.", "en": "He is very funny." },
 			"reviewed": true
 		},

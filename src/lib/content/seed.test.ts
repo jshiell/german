@@ -46,7 +46,29 @@ describe('seed content', () => {
 	const SYNONYMS: [Level, string, string, string][] = [
 		['A1', 'questions', 'welcher', 'welche'],
 		['A1', 'questions', 'welcher', 'welches'],
-		['A1', 'school', 'hausaufgabe', 'die Hausaufgaben']
+		['A1', 'school', 'hausaufgabe', 'die Hausaufgaben'],
+		['A2', 'phrases', 'ich-haette-gern', 'Ich möchte'],
+		['A2', 'phrases', 'das-stimmt', 'Das ist richtig'],
+		['A2', 'phrases', 'das-stimmt', 'Stimmt'],
+		['A2', 'phrases', 'das-macht-nichts', 'Macht nichts'],
+		['A2', 'phrases', 'herzlichen-glueckwunsch', 'Glückwunsch'],
+		['A2', 'phrases', 'herzlichen-glueckwunsch', 'Herzliche Glückwünsche'],
+		['A2', 'office', 'besprechung', 'die Sitzung'],
+		['A2', 'office', 'besprechung', 'das Treffen'],
+		['A2', 'office', 'firma', 'das Unternehmen'],
+		['A2', 'kitchen', 'ofen', 'der Backofen'],
+		['A2', 'mail', 'schicken', 'senden'],
+		['A2', 'irregular', 'bekommen', 'erhalten'],
+		['A2', 'irregular', 'bekommen', 'kriegen'],
+		['A2', 'adverbs', 'allein', 'alleine'],
+		['A2', 'adverbs', 'wieder', 'noch einmal'],
+		['A2', 'connectors', 'zuerst', 'erst'],
+		['A2', 'food', 'haehnchen', 'das Huhn'],
+		['A2', 'people', 'leute', 'die Menschen'],
+		['A2', 'everyday-verbs', 'putzen', 'sauber machen'],
+		['A2', 'everyday-verbs', 'putzen', 'reinigen'],
+		['A2', 'character', 'lustig', 'witzig'],
+		['A2', 'money', 'quittung', 'der Bon']
 	];
 
 	it.each(SYNONYMS)('accepts %s %s %s answered with %s', (level, topic, id, answer) => {

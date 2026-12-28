@@ -28,6 +28,7 @@
 			"lemma": "Das macht nichts",
 			"pos": "phrase",
 			"gloss": "It does not matter",
+			"alternatives": ["Macht nichts"],
 			"example": {
 				"de": "Das macht nichts, ich warte gern.",
 				"en": "It does not matter, I am happy to wait."
@@ -47,6 +48,7 @@
 			"lemma": "Das stimmt",
 			"pos": "phrase",
 			"gloss": "That is right",
+			"alternatives": ["Das ist richtig", "Stimmt"],
 			"example": { "de": "Ja, das stimmt.", "en": "Yes, that is right." },
 			"reviewed": true
 		},
@@ -55,7 +57,7 @@
 			"lemma": "Ich hätte gern",
 			"pos": "phrase",
 			"gloss": "I would like",
-			"alternatives": ["Ich hätte gerne"],
+			"alternatives": ["Ich hätte gerne", "Ich möchte"],
 			"example": {
 				"de": "Ich hätte gern ein Glas Wasser.",
 				"en": "I would like a glass of water."
@@ -113,6 +115,7 @@
 			"lemma": "Herzlichen Glückwunsch",
 			"pos": "phrase",
 			"gloss": "Congratulations",
+			"alternatives": ["Glückwunsch", "Herzliche Glückwünsche"],
 			"example": {
 				"de": "Herzlichen Glückwunsch zum Geburtstag!",
 				"en": "Congratulations on your birthday!"

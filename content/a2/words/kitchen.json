@@ -95,6 +95,7 @@
 			"article": "der",
 			"plural": "Öfen",
 			"gloss": "oven",
+			"alternatives": ["der Backofen"],
 			"example": { "de": "Der Kuchen ist im Ofen.", "en": "The cake is in the oven." },
 			"reviewed": true
 		}

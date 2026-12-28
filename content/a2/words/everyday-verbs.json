@@ -96,6 +96,7 @@
 			"lemma": "putzen",
 			"pos": "verb",
 			"gloss": "to clean",
+			"alternatives": ["sauber machen", "reinigen"],
 			"example": {
 				"de": "Ich muss noch das Bad putzen.",
 				"en": "I still have to clean the bathroom."
