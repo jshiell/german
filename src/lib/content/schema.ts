@@ -3,6 +3,7 @@ import { ARTICLES } from '#lib/articles.ts';
 import { ARTICLE_PREFIX, bareForm } from '#lib/content/bare-form.ts';
 import { canBuild, normaliseOrder } from '#lib/grammar/order.ts';
 import { LEVELS, type Level } from '#lib/levels.ts';
+import { normaliseAnswer } from '#lib/marking/mark.ts';
 
 export const LevelSchema = z.enum(LEVELS);
 
@@ -12,13 +13,29 @@ const id = z
 	.string()
 	.regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'an id is lowercase words joined by hyphens');
 
-const spellings = z.array(z.string().min(1)).min(1);
+/** Characters that cannot be seen or typed, such as a soft hyphen or a zero-width space. */
+const INVISIBLE = /\p{Cf}/u;
+
+/** One line as marking compares it, so nothing in it is beyond what a learner can type. */
+const tidy = z.string().refine((s) => s === normaliseAnswer(s) && !INVISIBLE.test(s), {
+	message: 'text is trimmed, with single spaces, NFC and no invisible characters'
+});
+const line = tidy.min(1);
+
+const paragraphs = z
+	.string()
+	.min(1)
+	.refine((s) => s === s.trim().normalize('NFC') && !INVISIBLE.test(s), {
+		message: 'an explanation is trimmed, NFC and has no invisible characters'
+	});
+
+const spellings = z.array(line).min(1);
 
 /** A verb's er/sie/es forms. Each lists the accepted spellings, the first one shown. */
 const VerbFormsSchema = z.strictObject({
 	present: spellings,
 	past: spellings,
-	perfect: z.array(z.string().regex(/^(hat|ist) \S/, 'a perfect starts with hat or ist')).min(1),
+	perfect: z.array(tidy.regex(/^(hat|ist) \S/, 'a perfect starts with hat or ist')).min(1),
 	/** An unreviewed set is left out of a build; the word stays. */
 	reviewed: z.boolean()
 });
@@ -26,13 +43,13 @@ const VerbFormsSchema = z.strictObject({
 export const WordSchema = z
 	.strictObject({
 		id,
-		lemma: z.string().min(1),
+		lemma: line,
 		pos: z.enum(['noun', 'verb', 'adjective', 'adverb', 'phrase', 'other']),
 		article: z.enum(ARTICLES).optional(),
-		plural: z.string().min(1).optional(),
-		gloss: z.string().min(1),
-		alternatives: z.array(z.string()).optional(),
-		example: z.strictObject({ de: z.string().min(1), en: z.string().min(1) }),
+		plural: line.optional(),
+		gloss: line,
+		alternatives: z.array(tidy).optional(),
+		example: z.strictObject({ de: line, en: line }),
 		reviewed: z.boolean(),
 		forms: VerbFormsSchema.optional()
 	})
@@ -87,7 +104,7 @@ export const WordFileSchema = z
 		});
 		const firstIndexByGloss = new Map<string, number>();
 		deck.words.forEach((word, i) => {
-			const key = word.gloss.trim().toLowerCase();
+			const key = word.gloss.toLowerCase();
 			const first = firstIndexByGloss.get(key);
 			if (first === undefined) {
 				firstIndexByGloss.set(key, i);
@@ -103,19 +120,19 @@ export const WordFileSchema = z
 
 export const GENDERS = ['masculine', 'feminine', 'neuter', 'plural'] as const;
 
-const NounSchema = z.strictObject({ word: z.string().min(1), gender: z.enum(GENDERS) });
+const NounSchema = z.strictObject({ word: line, gender: z.enum(GENDERS) });
 
 const itemFields = {
 	id,
-	translation: z.string().min(1),
-	accepted: z.array(z.string().min(1)).min(1),
+	translation: line,
+	accepted: z.array(line).min(1),
 	reviewed: z.boolean()
 };
 
 /** An item asked as one sentence with a gap. */
 const gapFields = {
 	...itemFields,
-	sentence: z.string().refine((s) => s.split(GAP_MARKER).length === 2, {
+	sentence: tidy.refine((s) => s.split(GAP_MARKER).length === 2, {
 		message: `a sentence needs exactly one ${GAP_MARKER}`
 	}),
 	noun: NounSchema.optional()
@@ -138,7 +155,7 @@ export const GrammarItemSchema = z.discriminatedUnion('type', [
 		.strictObject({
 			...gapFields,
 			type: z.literal('choice'),
-			distractors: z.array(z.string().min(1)).min(1)
+			distractors: z.array(line).min(1)
 		})
 		.refine(nounInSentence, nounRule)
 		.refine((item) => !item.distractors.some((d) => item.accepted.includes(d)), {
@@ -148,15 +165,14 @@ export const GrammarItemSchema = z.discriminatedUnion('type', [
 		.superRefine((item, ctx) => {
 			const seen = new Set<string>();
 			for (const distractor of item.distractors) {
-				const key = distractor.trim().normalize('NFC');
-				if (seen.has(key)) {
+				if (seen.has(distractor)) {
 					ctx.addIssue({
 						code: 'custom',
 						path: ['distractors'],
 						message: `a distractor repeats "${distractor}"`
 					});
 				}
-				seen.add(key);
+				seen.add(distractor);
 			}
 		}),
 	z
@@ -164,14 +180,7 @@ export const GrammarItemSchema = z.discriminatedUnion('type', [
 			...itemFields,
 			type: z.literal('order'),
 			/** Shown in this order, so they are written already shuffled. */
-			tiles: z
-				.array(
-					z
-						.string()
-						.min(1)
-						.regex(/^[^.,;:!?]+$/, 'a tile holds no punctuation')
-				)
-				.min(2)
+			tiles: z.array(line.regex(/^[^.,;:!?]+$/, 'a tile holds no punctuation')).min(2)
 		})
 		.superRefine((item, ctx) => {
 			item.accepted.forEach((sentence, i) => {
@@ -199,8 +208,8 @@ export const GrammarPointSchema = z.strictObject({
 		message: '"practice" is the mixed practice page, so a point may not use it'
 	}),
 	level: LevelSchema,
-	title: z.string().min(1),
-	explanation: z.string().min(1),
+	title: line,
+	explanation: paragraphs,
 	reviewed: z.boolean(),
 	items: z.array(GrammarItemSchema).min(1)
 });
@@ -213,9 +222,9 @@ export const GlossaryEntrySchema = z.strictObject({
 		.refine((form) => form === form.normalize('NFC').toLocaleLowerCase('de'), {
 			message: 'a form is lower-case and NFC'
 		}),
-	base: z.string().min(1).optional(),
+	base: line.optional(),
 	article: z.enum(ARTICLES).optional(),
-	meaning: z.string().min(1),
+	meaning: line,
 	reviewed: z.boolean()
 });
 

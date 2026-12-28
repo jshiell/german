@@ -349,16 +349,6 @@ describe('choice items', () => {
 		expect(errors[0]?.message).toContain('"ist"');
 	});
 
-	it.each([
-		['surrounding whitespace', ['ist', ' ist ']],
-		['composed against decomposed umlauts', ['grüßen', 'grüßen']]
-	])('rejects distractors that differ only by %s', (_name, distractors) => {
-		const { errors } = validateItem({ ...choiceItem, distractors });
-
-		expect(errors).toHaveLength(1);
-		expect(errors[0]).toMatchObject({ path: 'items.0.distractors' });
-	});
-
 	it('rejects distractors on a typed item', () => {
 		const { errors } = validateItem({ ...seinPoint.items[0], distractors: ['ist'] });
 
@@ -491,8 +481,8 @@ describe('word files', () => {
 		expect(errors[0]?.message).toContain('words.0');
 	});
 
-	it('treats glosses differing in case or surrounding whitespace as the same', () => {
-		const twin = { ...food.words[0], id: 'brot-2', lemma: 'Laib', gloss: ' Bread ' };
+	it('treats glosses differing only in case as the same', () => {
+		const twin = { ...food.words[0], id: 'brot-2', lemma: 'Laib', gloss: 'BREAD' };
 
 		const { errors } = validateContent([
 			{ path: 'a1/words/food.json', data: { ...food, words: [food.words[0], twin] } }
@@ -547,7 +537,7 @@ describe('word files', () => {
 
 		it.each([
 			['an empty alternative', ['']],
-			['a blank alternative', ['das ']],
+			['a blank alternative', ['das']],
 			['two alternatives equal without the article', ['das Team', 'der Team']],
 			['an alternative equal to the lemma', ['die Mannschaft']]
 		])('rejects %s', (_name, alternatives) => {
@@ -808,5 +798,116 @@ describe('verb forms', () => {
 		]
 	])('rejects forms %s', (_label, word, path) => {
 		expect(validateWord(word).errors).toMatchObject([{ path }]);
+	});
+});
+
+describe('tidy text', () => {
+	const LINE = 'text is trimmed, with single spaces, NFC and no invisible characters';
+	const PARAGRAPHS = 'an explanation is trimmed, NFC and has no invisible characters';
+
+	const bread = food.words[0];
+	const verb = {
+		id: 'gehen',
+		lemma: 'gehen',
+		pos: 'verb',
+		gloss: 'to go',
+		example: { de: 'Ich gehe.', en: 'I go.' },
+		forms: { present: ['geht'], past: ['ging'], perfect: ['ist gegangen'], reviewed: false },
+		reviewed: false
+	};
+	const typed = seinPoint.items[0];
+	const choice = { ...typed, type: 'choice', distractors: ['ist'] };
+	const order = {
+		id: 'sein-order',
+		type: 'order',
+		translation: 'I am tired.',
+		tiles: ['müde', 'ich', 'bin'],
+		accepted: ['Ich bin müde'],
+		reviewed: false
+	};
+	const entry = { form: 'brote', base: 'Brot', meaning: 'bread', reviewed: false };
+
+	const inWord = (word: object) => ({
+		path: 'a1/words/food.json',
+		data: { ...food, words: [word] }
+	});
+	const inPoint = (fields: object) => ({
+		path: 'a1/grammar/sein-present.json',
+		data: { ...seinPoint, ...fields }
+	});
+	const inItem = (item: object) => inPoint({ items: [item] });
+	const inGlossary = (fields: object) => ({
+		path: 'a1/glossary.json',
+		data: { level: 'A1', entries: [{ ...entry, ...fields }] }
+	});
+
+	it.each([
+		['lemma', 'words.0.lemma', inWord({ ...bread, lemma: ' Brot' })],
+		['plural', 'words.0.plural', inWord({ ...bread, plural: 'Brote ' })],
+		['gloss', 'words.0.gloss', inWord({ ...bread, gloss: 'brown  bread' })],
+		['alternative', 'words.0.alternatives.0', inWord({ ...bread, alternatives: ['das Laib '] })],
+		[
+			'German example',
+			'words.0.example.de',
+			inWord({ ...bread, example: { de: 'Ich esse Bro\u00adt.', en: 'I eat bread.' } })
+		],
+		[
+			'English example',
+			'words.0.example.en',
+			inWord({ ...bread, example: { de: 'Ich esse Brot.', en: ' I eat bread.' } })
+		],
+		[
+			'present form',
+			'words.0.forms.present.0',
+			inWord({ ...verb, forms: { ...verb.forms, present: ['geht '] } })
+		],
+		[
+			'past form',
+			'words.0.forms.past.0',
+			inWord({ ...verb, forms: { ...verb.forms, past: [' ging'] } })
+		],
+		[
+			'perfect form',
+			'words.0.forms.perfect.0',
+			inWord({ ...verb, forms: { ...verb.forms, perfect: ['ist gegangen '] } })
+		],
+		['sentence', 'items.0.sentence', inItem({ ...typed, sentence: 'Ich  ___ müde.' })],
+		['translation', 'items.0.translation', inItem({ ...typed, translation: 'I am tired. ' })],
+		['accepted answer', 'items.0.accepted.0', inItem({ ...typed, accepted: ['bin '] })],
+		['distractor', 'items.0.distractors.0', inItem({ ...choice, distractors: ['ist '] })],
+		['tile', 'items.0.tiles.0', inItem({ ...order, tiles: ['mu\u0308de', 'ich', 'bin'] })],
+		[
+			'noun word',
+			'items.0.noun.word',
+			inItem({
+				...typed,
+				sentence: 'Das Mädchen ___ müde.',
+				noun: { word: 'Ma\u0308dchen', gender: 'neuter' }
+			})
+		],
+		['point title', 'title', inPoint({ title: 'sein in the present\u200b tense' })],
+		['glossary base', 'entries.0.base', inGlossary({ base: 'Brot ' })],
+		['glossary meaning', 'entries.0.meaning', inGlossary({ meaning: ' bread' })]
+	])('rejects an untidy %s', (_name, path, file) => {
+		const { errors } = validateContent([file]);
+
+		expect(errors).toContainEqual(expect.objectContaining({ path, message: LINE }));
+	});
+
+	it.each([
+		['outer space', 'sein is irregular.\n'],
+		['a decomposed umlaut', 'Sei mu\u0308de.']
+	])('rejects an explanation with %s', (_name, explanation) => {
+		const { errors } = validateContent([inPoint({ explanation })]);
+
+		expect(errors).toContainEqual(
+			expect.objectContaining({ path: 'explanation', message: PARAGRAPHS })
+		);
+	});
+
+	it('accepts an explanation of several paragraphs', () => {
+		const explanation = 'sein is irregular.\n\nich bin, du bist.';
+
+		expect(validateContent([inPoint({ explanation })]).errors).toEqual([]);
 	});
 });
