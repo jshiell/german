@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { focusOnMount } from '#lib/focus.ts';
+	import { focusOnMount, ignoreRepeatedEnter } from '#lib/focus.ts';
 	import GermanText from '#lib/glossary/GermanText.svelte';
 	import type { GrammarItem } from '#lib/content/schema.ts';
 	import Explanation from '#lib/grammar/Explanation.svelte';
@@ -77,6 +77,8 @@
 		feedback = null;
 	}
 </script>
+
+<svelte:window onkeydown={ignoreRepeatedEnter} />
 
 <div role="status">
 	{#if feedback}

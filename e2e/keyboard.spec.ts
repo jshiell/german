@@ -307,6 +307,20 @@ test('a held Enter stays in one verb form box', async ({ page }) => {
 	await page.keyboard.up('Enter');
 });
 
+test('a held Enter does not move past grammar feedback', async ({ page }) => {
+	await page.goto('/grammar/e2e-sein/practice');
+	const answer = page.getByRole('textbox', { name: 'Answer' });
+	await expect(answer).toBeFocused();
+	await page.keyboard.type('bin');
+	await page.keyboard.down('Enter');
+	await expect(page.getByRole('button', { name: 'Next' })).toBeFocused();
+	await page.keyboard.down('Enter');
+	await expect(page.getByTestId('feedback')).toBeVisible();
+	await page.keyboard.up('Enter');
+	await page.keyboard.press('Enter');
+	await expect(page.getByTestId('feedback')).toHaveCount(0);
+});
+
 test('the three verb forms can be typed with the keyboard alone', async ({ page }) => {
 	await page.goto('/flashcards/b1-verbs/study');
 	const reveal = page.getByRole('button', { name: 'Reveal' });

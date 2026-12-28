@@ -151,3 +151,6 @@ None: no string changes. Behaviour changes touch these:
   unchanged.
 
 ## Deviations
+
+- "Ignore a held Enter on a grammar exercise": the test types the right answer, not a wrong one. After
+  a wrong answer Next saves before moving on, so "feedback still shown" passed without the change.
