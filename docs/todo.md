@@ -6,18 +6,14 @@ Proposals from a technical, language, UX and feature review at `021fedb` on 2026
 
 ## Suggested order
 
-1. Items 17, 18 and 19: small fixes.
-2. Items 25 to 29: wrong or misleading content, then missing accepted answers.
-3. Items 37 to 40: `lang="de"`, the new-point introduction, feedback and home.
-4. Item 32 (core vocabulary): the largest gain for a learner, and the most writing.
+1. Items 25 to 29: wrong or misleading content, then missing accepted answers.
+2. Items 37 to 40: `lang="de"`, the new-point introduction, feedback and home.
+3. Item 32 (core vocabulary): the largest gain for a learner, and the most writing.
 
 ## Technical review
 
 ### Bugs
 
-17. **Home goes stale if left open overnight.** Reproduced. It loads only on opening and after a sync, so the due counts and streak stay on yesterday. Reload when the page becomes visible again.
-18. **One failed save ends the session.** Reproduced. Any save error replaces the exercise with "Progress storage is unavailable". Show the error above the card and keep the card, so the answer can be tried again; keep the full replacement for a failure to load.
-19. **A failed "Stop syncing" says nothing.** Reproduced. `stop()` in `syncer.svelte.ts` does not catch the error, which breaks the rule in `docs/agents/progress-and-marking.md`. The "Not synced:" prefix in `Sync.svelte` will not suit this message.
 21. **Focus and wording at the end of a session.** Unsuspend drops focus to the page body. The finished screen focuses nothing when there is no "more" button or nothing was reviewed. After suspending every card it says "Nothing to study", as if there had been no session.
 22. **Smaller fixes.**
     - Importing a file that is not JSON shows a double full stop. Importing a newer backup shows "schemaVersion: Invalid input: expected 3"; sync already has a clear message for this.
@@ -26,12 +22,13 @@ Proposals from a technical, language, UX and feature review at `021fedb` on 2026
     - A double click on a word-order tile also adds its neighbour.
     - The Rollback section of `docs/deploy.md` should warn that rolling back past an IndexedDB version bump makes progress unavailable until the newer version is back. This is reasoned from how IndexedDB works, not tested, and cannot happen with today's versions.
 51. **The first showing of a choice question is predictable.** A point that opens with a choice question offers the right answer first on its first showing; 41 of the 88 points do. A new point's second sentence has it last if it is a choice. An offset made from the item's id would vary it, but would change the order that two e2e specs pin.
+52. **"I know this" can half-save.** A word's two cards are written one at a time (`markWordKnown` in `src/lib/flashcards/review.ts`). If the second write fails, pressing again marks only the second, which can leave the first on screen, and it loses its one-day delay. Writing both in one transaction would fix it. From reading the source.
 
 ### Architecture
 
 Sound; no restructuring is needed. Merging, sync, day arithmetic across clock changes, the service worker and scheduling were all checked and held up.
 
-23. **Share the card-or-gap exercise.** `src/routes/review/+page.svelte` and `src/routes/weak-spots/+page.svelte` repeat the same switch between card and grammar exercises, and `GrammarPractice.svelte` repeats part of it. One shared component would mean item 18 is fixed once.
+23. **Share the card-or-gap exercise.** `src/routes/review/+page.svelte` and `src/routes/weak-spots/+page.svelte` repeat the same switch between card and grammar exercises, and `GrammarPractice.svelte` repeats part of it.
 24. **Move `src/lib/agents-doc.ts` out of the app library.** Only its test uses it. Low value.
 
 ### Leave alone

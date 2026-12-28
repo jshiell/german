@@ -38,7 +38,7 @@ Checks only a person can do. Never mark one verified without evidence.
 
 - **Check:** a real browser reports the closed connection, so open pages recover without a reload. That clearing site data closes it is an unverified assumption.
 - **Steps:** (a) open grammar practice, clear site data in the browser's devtools without reloading, then answer the item correctly (a wrong typed answer is not saved until Next). (b) Open Settings, clear site data, then choose a level.
-- **Expected:** (a) feedback appears with no error. If an error shows, go to the home page and back without reloading: it loads, and asks for a level because the data is gone. (b) "Level saved" shows. If the first try fails, a second works.
+- **Expected:** (a) feedback appears with no error. If “Not saved” shows, press again. If an error replaces the exercise, go to the home page and back without reloading: it loads, and asks for a level because the data is gone. (b) "Level saved" shows. If the first try fails, a second works.
 
 ### Typing on a phone (plan 65)
 
@@ -147,3 +147,15 @@ Checks only a person can do. Never mark one verified without evidence.
 - **Steps:** after pushing `main`, clone into a directory used only for deployment and check port 8060 is free. Run `./deploy/update.sh` twice, then plan 76's step 4 table against `http://172.17.0.1:8060`. After the next pushed commit, run it again and check that `docker images german-web` lists `latest` and `previous`. Then make plan 76's proxy change and repeat the table over HTTPS.
 - **Expected:** every run prints the deployed commit and the container stays healthy; the responses match the table over both addresses.
 - **Verified:** 2026-12-28, reported by the user after deploying.
+
+### A save that fails twice (plan 83)
+
+- **Check:** a screen reader announces "Not saved" again on a second failure. Tests can only check that the message is there.
+- **Steps:** with a screen reader on, open a deck's study page. In the browser's devtools console run `IDBObjectStore.prototype.put = () => { throw new DOMException('Quota exceeded', 'QuotaExceededError') }`. Reveal the card and press Good twice.
+- **Expected:** each press is announced with "Not saved, try again".
+
+### Home the next day (plan 83)
+
+- **Check:** a real phone tells the page it is back in view, so home shows the new day's counts.
+- **Steps:** on a phone, open home, leave the browser in the background until the next day, then return to it without reloading.
+- **Expected:** the due counts and streak are those of the new day.

@@ -2,6 +2,7 @@
 
 ## Dashboard
 
+- Home reloads on every `visibilitychange`, so a page left open does not keep yesterday’s counts and streak.
 - The home page adds no `<li>`: `home.spec.ts` asserts the level list. Its study, practise and review link names must not contain "Flashcards", "Grammar" or "Settings", which that spec finds by substring.
 - The streak sits muted above the panel, which holds only the two progress lines and is absent with no level stored; the links sit outside it. The review link follows the panel, and the weak spots link, which counts every level, follows the review link; with no level stored both sit between the streak and the status sentence, which is not a second Settings link.
 - Pending study is highlighted: a progress line with something to study takes `.pending`, and so do the study, practise and review links, which are then filled. The weak spots link stays plain, as that practice saves nothing.
