@@ -108,6 +108,7 @@
 			"article": "der",
 			"plural": "Urlaubsorte",
 			"gloss": "holiday resort",
+			"alternatives": ["der Ferienort"],
 			"example": {
 				"de": "Dieser kleine Urlaubsort an der Ostsee ist besonders bei Familien beliebt.",
 				"en": "This small holiday resort on the Baltic Sea is especially popular with families."
@@ -121,6 +122,7 @@
 			"article": "die",
 			"plural": "Anreisen",
 			"gloss": "journey there",
+			"alternatives": ["die Hinreise"],
 			"example": {
 				"de": "Die Anreise mit dem Zug dauerte wegen der Bauarbeiten fast zehn Stunden.",
 				"en": "The journey there by train took almost ten hours because of the engineering works."

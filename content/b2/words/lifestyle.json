@@ -8,6 +8,7 @@
 			"pos": "noun",
 			"article": "das",
 			"gloss": "balance",
+			"alternatives": ["die Balance"],
 			"example": {
 				"de": "Zwischen Arbeit und Freizeit sollte man immer ein gesundes Gleichgewicht halten.",
 				"en": "One should always keep a healthy balance between work and leisure."

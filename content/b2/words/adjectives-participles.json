@@ -85,6 +85,7 @@
 			"lemma": "begrenzt",
 			"pos": "adjective",
 			"gloss": "limited",
+			"alternatives": ["beschränkt"],
 			"example": {
 				"de": "Die Zahl der Plätze im Kurs ist leider begrenzt.",
 				"en": "The number of places in the course is unfortunately limited."

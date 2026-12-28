@@ -123,6 +123,7 @@
 			"lemma": "nachweisen",
 			"pos": "verb",
 			"gloss": "to establish (prove)",
+			"alternatives": ["beweisen"],
 			"example": {
 				"de": "Den Zusammenhang zwischen Ernährung und Stimmung konnten die Forscher eindeutig nachweisen.",
 				"en": "The researchers were able to clearly demonstrate the connection between diet and mood."

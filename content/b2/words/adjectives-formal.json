@@ -19,6 +19,7 @@
 			"lemma": "unerlässlich",
 			"pos": "adjective",
 			"gloss": "indispensable",
+			"alternatives": ["unverzichtbar"],
 			"example": {
 				"de": "Für diese Arbeit ist gute Kommunikation unerlässlich.",
 				"en": "Good communication is indispensable for this job."
@@ -41,6 +42,7 @@
 			"lemma": "umstritten",
 			"pos": "adjective",
 			"gloss": "controversial",
+			"alternatives": ["kontrovers"],
 			"example": {
 				"de": "Das neue Gesetz bleibt in der Bevölkerung weiterhin umstritten.",
 				"en": "The new law remains controversial among the population."
@@ -63,6 +65,7 @@
 			"lemma": "ausreichend",
 			"pos": "adjective",
 			"gloss": "sufficient",
+			"alternatives": ["genügend"],
 			"example": {
 				"de": "Die vorhandenen Mittel sind für das Projekt nicht ausreichend.",
 				"en": "The available funds are not sufficient for the project."
@@ -96,6 +99,7 @@
 			"lemma": "vorläufig",
 			"pos": "adjective",
 			"gloss": "provisional",
+			"alternatives": ["provisorisch"],
 			"example": {
 				"de": "Das Ergebnis der Zählung ist noch vorläufig und kann sich ändern.",
 				"en": "The result of the count is still provisional and may change."
@@ -107,6 +111,7 @@
 			"lemma": "grundsätzlich",
 			"pos": "adjective",
 			"gloss": "fundamental / in principle",
+			"alternatives": ["prinzipiell"],
 			"example": {
 				"de": "Ich bin grundsätzlich bereit zu helfen, aber nicht heute.",
 				"en": "In principle I am willing to help, but not today."

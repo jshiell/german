@@ -73,6 +73,7 @@
 			"pos": "noun",
 			"article": "der",
 			"gloss": "consumption",
+			"alternatives": ["der Konsum"],
 			"example": {
 				"de": "Der Verbrauch meines neuen Autos liegt bei nur fünf Litern auf hundert Kilometer.",
 				"en": "The consumption of my new car is only five litres per hundred kilometres."
@@ -121,6 +122,7 @@
 			"lemma": "einsparen",
 			"pos": "verb",
 			"gloss": "to save (cut consumption)",
+			"alternatives": ["sparen"],
 			"example": {
 				"de": "Mit besserer Dämmung lässt sich jedes Jahr viel Heizenergie einsparen.",
 				"en": "With better insulation a lot of heating energy can be saved every year."
@@ -133,6 +135,7 @@
 			"pos": "noun",
 			"article": "der",
 			"gloss": "output (of emissions)",
+			"alternatives": ["die Emission"],
 			"example": {
 				"de": "Der Ausstoß von Kohlendioxid muss in den nächsten Jahren deutlich sinken.",
 				"en": "Carbon dioxide emissions must fall significantly in the coming years."

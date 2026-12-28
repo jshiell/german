@@ -9,6 +9,7 @@
 			"article": "das",
 			"plural": "Vorstellungsgespräche",
 			"gloss": "job interview",
+			"alternatives": ["das Bewerbungsgespräch"],
 			"example": {
 				"de": "Zum Vorstellungsgespräch sollten Sie pünktlich und gut vorbereitet erscheinen.",
 				"en": "You should arrive on time and well prepared for the job interview."
@@ -35,6 +36,7 @@
 			"article": "der",
 			"plural": "Vorgesetzten",
 			"gloss": "superior (at work)",
+			"alternatives": ["die Vorgesetzte"],
 			"example": {
 				"de": "Mein Vorgesetzter lobt mich selten, aber er hört mir immer aufmerksam zu.",
 				"en": "My superior rarely praises me, but he always listens to me attentively."

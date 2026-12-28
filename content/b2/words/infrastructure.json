@@ -71,6 +71,7 @@
 			"lemma": "ausbauen",
 			"pos": "verb",
 			"gloss": "to expand",
+			"alternatives": ["erweitern"],
 			"example": {
 				"de": "Bis 2030 will der Bund das Glasfasernetz in allen Gemeinden ausbauen.",
 				"en": "By 2030 the federal government wants to expand the fibre-optic network in all municipalities."

@@ -119,6 +119,7 @@
 			"lemma": "vorangehen",
 			"pos": "verb",
 			"gloss": "to precede",
+			"alternatives": ["vorausgehen"],
 			"example": {
 				"de": "Dem Beschluss gingen lange und schwierige Diskussionen voran.",
 				"en": "Long and difficult discussions preceded the decision."

@@ -119,6 +119,7 @@
 			"lemma": "hervorrufen",
 			"pos": "verb",
 			"gloss": "to provoke",
+			"alternatives": ["provozieren"],
 			"example": {
 				"de": "Seine Rede rief im Saal heftige Reaktionen hervor.",
 				"en": "His speech provoked fierce reactions in the hall."

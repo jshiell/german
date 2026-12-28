@@ -7,6 +7,7 @@
 			"lemma": "beruhen auf",
 			"pos": "verb",
 			"gloss": "to be based on (+ dat.)",
+			"alternatives": ["basieren auf"],
 			"example": {
 				"de": "Die Studie beruht auf Daten, die über mehrere Jahre gesammelt wurden.",
 				"en": "The study is based on data that was collected over several years."
@@ -113,6 +114,7 @@
 			"lemma": "leiden unter",
 			"pos": "verb",
 			"gloss": "to suffer from (+ dat.)",
+			"alternatives": ["leiden an"],
 			"example": {
 				"de": "Viele ältere Menschen leiden unter der Einsamkeit in großen Städten.",
 				"en": "Many older people suffer from loneliness in big cities."
@@ -130,6 +132,7 @@
 			"lemma": "sich ergeben aus",
 			"pos": "verb",
 			"gloss": "to result from (+ dat.)",
+			"alternatives": ["resultieren aus"],
 			"example": {
 				"de": "Die hohen Kosten ergeben sich vor allem aus den teuren Materialien.",
 				"en": "The high costs result mainly from the expensive materials."

@@ -139,6 +139,7 @@
 			"lemma": "beweisen",
 			"pos": "verb",
 			"gloss": "to prove",
+			"alternatives": ["nachweisen"],
 			"example": {
 				"de": "Der Staatsanwalt konnte die Schuld des Mannes nicht eindeutig beweisen.",
 				"en": "The public prosecutor could not clearly prove the man's guilt."

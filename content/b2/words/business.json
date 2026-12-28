@@ -48,6 +48,7 @@
 			"article": "die",
 			"plural": "Branchen",
 			"gloss": "sector",
+			"alternatives": ["der Sektor"],
 			"example": {
 				"de": "In dieser Branche werden dringend gut ausgebildete Fachkräfte gesucht.",
 				"en": "Well-trained specialists are urgently sought in this sector."
@@ -60,6 +61,7 @@
 			"pos": "noun",
 			"article": "die",
 			"gloss": "production",
+			"alternatives": ["die Herstellung"],
 			"example": {
 				"de": "Die Produktion wurde wegen fehlender Bauteile für eine Woche gestoppt.",
 				"en": "Production was halted for a week because of missing components."

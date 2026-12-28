@@ -22,6 +22,7 @@
 			"article": "der",
 			"plural": "Abgeordneten",
 			"gloss": "member of parliament",
+			"alternatives": ["die Abgeordnete"],
 			"example": {
 				"de": "Ein Abgeordneter der Opposition stellte eine Frage.",
 				"en": "An opposition member of parliament asked a question."
@@ -101,6 +102,7 @@
 			"article": "das",
 			"plural": "Bündnisse",
 			"gloss": "alliance",
+			"alternatives": ["die Allianz"],
 			"example": {
 				"de": "Die beiden Parteien schlossen vor der Wahl ein überraschendes Bündnis.",
 				"en": "The two parties formed a surprising alliance before the election."

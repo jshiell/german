@@ -30,7 +30,7 @@
 			"lemma": "dagegen",
 			"pos": "adverb",
 			"gloss": "on the other hand",
-			"alternatives": ["hingegen"],
+			"alternatives": ["hingegen", "andererseits"],
 			"example": {
 				"de": "Mein Bruder liebt die Hitze, ich dagegen mag den Winter lieber.",
 				"en": "My brother loves the heat, whereas I prefer the winter."

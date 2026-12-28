@@ -46,6 +46,7 @@
 			"pos": "noun",
 			"article": "die",
 			"gloss": "home country",
+			"alternatives": ["das Heimatland"],
 			"example": {
 				"de": "Nach zwanzig Jahren im Ausland sehnte sie sich nach ihrer Heimat zurück.",
 				"en": "After twenty years abroad she longed to return to her home country."
@@ -99,6 +100,7 @@
 			"article": "die",
 			"plural": "Aufenthaltserlaubnisse",
 			"gloss": "residence permit",
+			"alternatives": ["die Aufenthaltsgenehmigung"],
 			"example": {
 				"de": "Seine Aufenthaltserlaubnis läuft im März ab, deshalb muss er sie verlängern lassen.",
 				"en": "His residence permit expires in March, so he has to have it renewed."
@@ -125,6 +127,7 @@
 			"pos": "noun",
 			"article": "die",
 			"gloss": "origin",
+			"alternatives": ["der Ursprung"],
 			"example": {
 				"de": "Die Herkunft eines Kindes sollte nicht über seinen Schulerfolg entscheiden.",
 				"en": "A child's origin should not determine their success at school."

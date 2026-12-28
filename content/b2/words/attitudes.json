@@ -9,6 +9,7 @@
 			"article": "die",
 			"plural": "Einstellungen",
 			"gloss": "attitude",
+			"alternatives": ["die Haltung"],
 			"example": {
 				"de": "Eine positive Einstellung hilft bei schwierigen Aufgaben enorm.",
 				"en": "A positive attitude helps enormously with difficult tasks."
@@ -46,6 +47,7 @@
 			"pos": "noun",
 			"article": "die",
 			"gloss": "enthusiasm",
+			"alternatives": ["der Enthusiasmus"],
 			"example": {
 				"de": "Die Kinder sprangen voller Begeisterung ins kalte Wasser.",
 				"en": "The children jumped into the cold water full of enthusiasm."
@@ -131,6 +133,7 @@
 			"lemma": "bedauern",
 			"pos": "verb",
 			"gloss": "to regret",
+			"alternatives": ["bereuen"],
 			"example": {
 				"de": "Wir bedauern sehr, dass Sie so lange warten mussten.",
 				"en": "We very much regret that you had to wait so long."
