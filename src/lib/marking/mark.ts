@@ -49,6 +49,16 @@ export function normaliseAnswer(rawAnswer: string): string {
 	return rawAnswer.trim().replace(/\s+/g, ' ').normalize('NFC');
 }
 
+/** The text without the full stops, exclamation marks and question marks that end it. */
+export function withoutFinalPunctuation(text: string): string {
+	return text.replace(/[\s.!?]+$/, '');
+}
+
+/** Marks typed text, where a final mark on either side does not count. */
+export function markWritten(answer: string, accepted: string[]): MarkResult {
+	return mark(withoutFinalPunctuation(answer), accepted.map(withoutFinalPunctuation));
+}
+
 export function mark(rawAnswer: string, rawAccepted: string[]): MarkResult {
 	const answer = normaliseAnswer(rawAnswer);
 	const accepted = rawAccepted.map(normaliseAnswer);

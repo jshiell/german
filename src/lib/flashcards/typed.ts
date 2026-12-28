@@ -1,7 +1,7 @@
 import type { FlashCard } from '#lib/flashcards/cards.ts';
 import { bareForm } from '#lib/content/bare-form.ts';
 import { autoGrade } from '#lib/marking/grade.ts';
-import { mark, normaliseAnswer, type MarkResult } from '#lib/marking/mark.ts';
+import { mark, markWritten, normaliseAnswer, type MarkResult } from '#lib/marking/mark.ts';
 import type { GradeName } from '#lib/scheduling/scheduler.ts';
 
 export function typedAvailable(card: FlashCard): boolean {
@@ -38,7 +38,7 @@ export function markTyped(card: FlashCard, answer: string): MarkResult {
 		hasArticle ? [alternative, bareForm(alternative, true)] : [alternative]
 	);
 	const lemmaForms = hasArticle ? [`${article} ${lemma}`, lemma] : [lemma];
-	return mark(answer, [...lemmaForms, ...alternativeForms]);
+	return markWritten(answer, [...lemmaForms, ...alternativeForms]);
 }
 
 const LEADING_PRONOUN = /^(er|sie|es)(\s+|$)/i;

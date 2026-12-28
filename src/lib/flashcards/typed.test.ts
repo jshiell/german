@@ -68,6 +68,21 @@ describe('markTyped', () => {
 	});
 });
 
+describe('markTyped with a final mark', () => {
+	const morgen = enDe(
+		word({ id: 'morgen', lemma: 'Guten Morgen', pos: 'phrase', alternatives: ['Morgen!'] })
+	);
+
+	it.each([
+		['Guten Morgen!', 'Guten Morgen'],
+		['Guten Morgen. ', 'Guten Morgen'],
+		['Guten Morgen ?!', 'Guten Morgen'],
+		['Morgen', 'Morgen']
+	])('takes %j', (answer, expected) => {
+		expect(markTyped(morgen, answer)).toEqual({ outcome: 'correct', rules: [], expected });
+	});
+});
+
 describe('typedAvailable', () => {
 	it('is offered where the answer is German: English to German and verb forms', () => {
 		expect(typedAvailable(tisch)).toBe(true);

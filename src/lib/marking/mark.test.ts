@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { mark, markChoice } from '#lib/marking/mark.ts';
+import { mark, markChoice, markWritten } from '#lib/marking/mark.ts';
 
 describe('markChoice', () => {
 	it.each([
@@ -91,6 +91,10 @@ describe('mark', () => {
 		['a decomposed variant', composed, [decomposed], composed]
 	])('trims and normalises: %s', (_label, answer, accepted, expected) => {
 		expect(mark(answer, accepted)).toEqual({ outcome: 'correct', rules: [], expected });
+	});
+
+	it('guard: a mark alone is not an answer', () => {
+		expect(markWritten('.', ['bin']).outcome).toBe('wrong');
 	});
 
 	it('reports the normalised first variant when wrong', () => {
