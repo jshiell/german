@@ -539,12 +539,28 @@ describe('word files', () => {
 			['an empty alternative', ['']],
 			['a blank alternative', ['das']],
 			['two alternatives equal without the article', ['das Team', 'der Team']],
-			['an alternative equal to the lemma', ['die Mannschaft']]
+			['an alternative equal to the lemma', ['die Mannschaft']],
+			['the same alternative twice', ['der Team', 'der Team']],
+			['das beside die', ['die Team', 'das Team']],
+			['the lemma under das', ['das Mannschaft']]
 		])('rejects %s', (_name, alternatives) => {
 			const errors = errorsFor(alternatives);
 
 			expect(errors).toHaveLength(1);
 			expect(errors[0]).toMatchObject({ path: expect.stringMatching(/^words\.0\.alternatives/) });
+		});
+
+		it.each([
+			['the lemma under die when it is der', 'der', 'Vorgesetzte', ['die Vorgesetzte']],
+			['a der and die pair', 'der', 'Arbeitnehmer', ['der Angestellte', 'die Angestellte']]
+		])('accepts %s', (_name, article, lemma, alternatives) => {
+			const word = { ...team, article, lemma, alternatives };
+
+			const { errors } = validateContent([
+				{ path: 'a1/words/food.json', data: { ...food, words: [word] } }
+			]);
+
+			expect(errors).toEqual([]);
 		});
 	});
 

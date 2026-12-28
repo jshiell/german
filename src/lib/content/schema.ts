@@ -42,6 +42,10 @@ const VerbFormsSchema = z.strictObject({
 	reviewed: z.boolean()
 });
 
+function isDerDiePair(first: string | undefined, second: string | undefined): boolean {
+	return (first === 'der' && second === 'die') || (first === 'die' && second === 'der');
+}
+
 export const WordSchema = z
 	.strictObject({
 		id,
@@ -75,10 +79,12 @@ export const WordSchema = z
 				});
 			}
 		}
-		const seen = new Set([bareForm(word.lemma, false)]);
+		// One noun for a man and for a woman differs only as der and die, so both may be listed.
+		const seen = new Map([[bareForm(word.lemma, false), [word.article as string | undefined]]]);
 		word.alternatives?.forEach((alternative, i) => {
 			const bare = bareForm(alternative, hasArticle);
-			const prefixed = ARTICLE_PREFIX.test(alternative.trim());
+			const article = ARTICLE_PREFIX.exec(alternative.trim())?.[1];
+			const prefixed = article !== undefined;
 			const problem =
 				bare === ''
 					? 'an alternative may not be empty'
@@ -86,10 +92,10 @@ export const WordSchema = z
 						? 'an alternative of a word with an article starts with der, die or das'
 						: !hasArticle && prefixed
 							? 'a word without an article may not use an article prefix'
-							: seen.has(bare)
+							: seen.get(bare)?.some((other) => !isDerDiePair(other, article))
 								? 'an alternative repeats the lemma or another alternative'
 								: undefined;
-			seen.add(bare);
+			seen.set(bare, [...(seen.get(bare) ?? []), article]);
 			if (problem) ctx.addIssue({ code: 'custom', path: ['alternatives', i], message: problem });
 		});
 	});
