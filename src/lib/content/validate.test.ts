@@ -118,11 +118,21 @@ describe('released levels', () => {
 		expect(errors[0]).toMatchObject({ file: 'levels.json', path: 'released.0' });
 	});
 
-	it('rejects an unreviewed word in a released level', () => {
+	it('lets an unreviewed word wait alone in its deck in a released level', () => {
 		const { errors } = validateContent([released, { path: 'a1/words/food.json', data: food }]);
 
-		expect(errors).toHaveLength(1);
-		expect(errors[0]).toMatchObject({ file: 'a1/words/food.json', path: 'words.0.reviewed' });
+		expect(errors).toEqual([]);
+	});
+
+	it('lets an unreviewed word wait beside a reviewed one in a released level', () => {
+		const cheese = { ...food.words[0], id: 'kaese', lemma: 'Käse', gloss: 'cheese' };
+		const words = [reviewedFood.words[0], cheese];
+		const { errors } = validateContent([
+			released,
+			{ path: 'a1/words/food.json', data: { ...food, words } }
+		]);
+
+		expect(errors).toEqual([]);
 	});
 
 	function releasedPoint(point: unknown) {

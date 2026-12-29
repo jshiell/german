@@ -24,5 +24,5 @@
 - A glossary `meaning` is English only, with no case, gender, number or person label and no article: it shows before a gap is answered. Notes go in `base`.
 - A level listed in `glossed` in `content/levels.json` needs a definition for every clickable word; `npm run validate-content` names the missing ones.
 - Unreviewed glossary entries are allowed in a released level. The build drops them, so their words cannot be clicked in production until reviewed.
-- A level listed in `released` may contain no unreviewed word or grammar point. Unreviewed grammar items may wait in it, as long as each point keeps a reviewed one. The dev server shows unreviewed content and the build drops it.
+- A level listed in `released` may contain no unreviewed grammar point. Unreviewed words and grammar items may wait in it, as long as each point keeps a reviewed item. Nothing fails if a word already live is marked unreviewed by mistake: it just drops out of the build. The dev server shows unreviewed content and the build drops it.
 - Restart the dev server after adding a content file: it watches only the files that existed at start, because watching the directory breaks `npm run dev` on Vite 8.
