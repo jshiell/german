@@ -156,6 +156,18 @@
 				"en": "Small deviations from the plan are normal in a building project."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "andererseits",
+			"lemma": "andererseits",
+			"pos": "adverb",
+			"gloss": "on the other hand (second of two sides)",
+			"alternatives": ["dagegen"],
+			"example": {
+				"de": "Einerseits ist die Wohnung schön, andererseits ist sie teuer.",
+				"en": "On the one hand the flat is nice; on the other hand it is expensive."
+			},
+			"reviewed": false
 		}
 	]
 }

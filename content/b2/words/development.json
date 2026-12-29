@@ -143,6 +143,20 @@
 				"en": "The company has been struggling with stagnating sales for two years."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "sinken",
+			"lemma": "sinken",
+			"pos": "verb",
+			"gloss": "to sink, to fall",
+			"example": { "de": "Die Preise sinken.", "en": "Prices are falling." },
+			"reviewed": false,
+			"forms": {
+				"present": ["sinkt"],
+				"past": ["sank"],
+				"perfect": ["ist gesunken"],
+				"reviewed": false
+			}
 		}
 	]
 }

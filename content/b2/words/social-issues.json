@@ -137,6 +137,18 @@
 				"en": "The new school system must not disadvantage children from poorer families."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "bildung",
+			"lemma": "Bildung",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "education",
+			"example": {
+				"de": "Bildung ist wichtig für die Zukunft.",
+				"en": "Education is important for the future."
+			},
+			"reviewed": false
 		}
 	]
 }

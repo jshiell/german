@@ -147,7 +147,10 @@ describe('seed content', () => {
 		['B1', 'society', 'rentner', 'die Rentnerin'],
 		['B1', 'opinions', 'ueberlegen', 'nachdenken'],
 		['B1', 'work', 'besprechen', 'diskutieren'],
-		['B1', 'leisure', 'ausleihen', 'leihen']
+		['B1', 'leisure', 'ausleihen', 'leihen'],
+		['B2', 'business', 'unternehmen', 'die Firma'],
+		['B2', 'connectors-adverbs', 'dennoch', 'trotzdem'],
+		['B2', 'comparison', 'andererseits', 'dagegen']
 	];
 
 	it.each(SYNONYMS)('accepts %s %s %s answered with %s', (level, topic, id, answer) => {
@@ -350,6 +353,32 @@ describe('seed content', () => {
 				'schlimm',
 				'nämlich',
 				'kaum'
+			]
+		],
+		[
+			'B2',
+			[
+				'Herausforderung',
+				'Maßnahme',
+				'Zusammenhang',
+				'Gelegenheit',
+				'Zustand',
+				'Gegenteil',
+				'Unternehmen',
+				'Leistung',
+				'vereinbaren',
+				'Kompromiss',
+				'Standpunkt',
+				'Bildung',
+				'Umweltschutz',
+				'nachhaltig',
+				'erneuerbar',
+				'effizient',
+				'vermuten',
+				'erkennen',
+				'sinken',
+				'dennoch',
+				'andererseits'
 			]
 		]
 	];
@@ -638,7 +667,9 @@ const VERBS_WITH_FORMS = {
 		'entsprechen',
 		'sich-unterscheiden',
 		'nachweisen',
-		'beweisen'
+		'beweisen',
+		'erkennen',
+		'sinken'
 	]
 };
 

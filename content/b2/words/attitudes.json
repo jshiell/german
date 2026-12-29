@@ -139,6 +139,19 @@
 				"en": "We very much regret that you had to wait so long."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "standpunkt",
+			"lemma": "Standpunkt",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Standpunkte",
+			"gloss": "point of view",
+			"example": {
+				"de": "Ich kann deinen Standpunkt verstehen.",
+				"en": "I can understand your point of view."
+			},
+			"reviewed": false
 		}
 	]
 }

@@ -147,6 +147,84 @@
 				"en": "An important aspect of the planning is the safety of the guests."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "herausforderung",
+			"lemma": "Herausforderung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Herausforderungen",
+			"gloss": "challenge",
+			"example": {
+				"de": "Die neue Stelle ist eine große Herausforderung.",
+				"en": "The new job is a great challenge."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "massnahme",
+			"lemma": "Maßnahme",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Maßnahmen",
+			"gloss": "measure (step taken)",
+			"example": {
+				"de": "Die Regierung plant neue Maßnahmen.",
+				"en": "The government is planning new measures."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zusammenhang",
+			"lemma": "Zusammenhang",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Zusammenhänge",
+			"gloss": "connection, context",
+			"example": {
+				"de": "Zwischen den beiden Fällen besteht kein Zusammenhang.",
+				"en": "There is no connection between the two cases."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gelegenheit",
+			"lemma": "Gelegenheit",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Gelegenheiten",
+			"gloss": "opportunity",
+			"example": {
+				"de": "Bei dieser Gelegenheit möchte ich mich bedanken.",
+				"en": "I would like to take this opportunity to say thank you."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "zustand",
+			"lemma": "Zustand",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Zustände",
+			"gloss": "condition, state",
+			"example": {
+				"de": "Das Haus ist in einem guten Zustand.",
+				"en": "The house is in good condition."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gegenteil",
+			"lemma": "Gegenteil",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Gegenteile",
+			"gloss": "opposite",
+			"example": {
+				"de": "Er ist nicht faul, im Gegenteil.",
+				"en": "He is not lazy, quite the opposite."
+			},
+			"reviewed": false
 		}
 	]
 }

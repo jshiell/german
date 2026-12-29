@@ -100,6 +100,28 @@
 				"en": "The documents must be submitted to the office by Friday."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "vermuten",
+			"lemma": "vermuten",
+			"pos": "verb",
+			"gloss": "to suspect, to assume",
+			"example": { "de": "Ich vermute, dass er krank ist.", "en": "I suspect that he is ill." },
+			"reviewed": false
+		},
+		{
+			"id": "erkennen",
+			"lemma": "erkennen",
+			"pos": "verb",
+			"gloss": "to recognise, to realise",
+			"example": { "de": "Ich habe dich sofort erkannt.", "en": "I recognised you immediately." },
+			"reviewed": false,
+			"forms": {
+				"present": ["erkennt"],
+				"past": ["erkannte"],
+				"perfect": ["hat erkannt"],
+				"reviewed": false
+			}
 		}
 	]
 }

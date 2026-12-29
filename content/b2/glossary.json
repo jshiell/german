@@ -5985,6 +5985,30 @@
 			"base": "beschweren, past participle",
 			"meaning": "complained",
 			"reviewed": false
+		},
+		{
+			"form": "erneuerbare",
+			"base": "erneuerbar",
+			"meaning": "renewable",
+			"reviewed": false
+		},
+		{
+			"form": "fällen",
+			"base": "Fall",
+			"meaning": "cases; to fell",
+			"reviewed": false
+		},
+		{
+			"form": "vermute",
+			"base": "vermuten",
+			"meaning": "suspect, assume",
+			"reviewed": false
+		},
+		{
+			"form": "erkannt",
+			"base": "erkennen",
+			"meaning": "recognised",
+			"reviewed": false
 		}
 	]
 }

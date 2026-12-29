@@ -130,6 +130,18 @@
 				"en": "First of all, I would like to thank all the guests for coming."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "dennoch",
+			"lemma": "dennoch",
+			"pos": "adverb",
+			"gloss": "nevertheless",
+			"alternatives": ["trotzdem"],
+			"example": {
+				"de": "Es regnete, dennoch gingen wir spazieren.",
+				"en": "It was raining; nevertheless we went for a walk."
+			},
+			"reviewed": false
 		}
 	]
 }

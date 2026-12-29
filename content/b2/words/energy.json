@@ -141,6 +141,28 @@
 				"en": "Carbon dioxide emissions must fall significantly in the coming years."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "erneuerbar",
+			"lemma": "erneuerbar",
+			"pos": "adjective",
+			"gloss": "renewable",
+			"example": {
+				"de": "Wind ist eine erneuerbare Energie.",
+				"en": "Wind is a renewable source of energy."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "effizient",
+			"lemma": "effizient",
+			"pos": "adjective",
+			"gloss": "efficient",
+			"example": {
+				"de": "Die neue Heizung ist sehr effizient.",
+				"en": "The new heating system is very efficient."
+			},
+			"reviewed": false
 		}
 	]
 }

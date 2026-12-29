@@ -147,6 +147,19 @@
 				"en": "During her term of office, the mayor had numerous new cycle paths built."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "kompromiss",
+			"lemma": "Kompromiss",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Kompromisse",
+			"gloss": "compromise",
+			"example": {
+				"de": "Die Parteien haben einen Kompromiss gefunden.",
+				"en": "The parties have found a compromise."
+			},
+			"reviewed": false
 		}
 	]
 }

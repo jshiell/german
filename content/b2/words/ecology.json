@@ -137,6 +137,26 @@
 				"en": "The factory is said to have polluted the river with toxic waste water for years."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "umweltschutz",
+			"lemma": "Umweltschutz",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "environmental protection",
+			"example": {
+				"de": "Der Umweltschutz geht alle an.",
+				"en": "Environmental protection concerns everyone."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "nachhaltig",
+			"lemma": "nachhaltig",
+			"pos": "adjective",
+			"gloss": "sustainable",
+			"example": { "de": "Wir wollen nachhaltig leben.", "en": "We want to live sustainably." },
+			"reviewed": false
 		}
 	]
 }

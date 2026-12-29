@@ -130,6 +130,44 @@
 				"en": "The company's balance sheet shows a small profit for the first time in years."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "unternehmen",
+			"lemma": "Unternehmen",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Unternehmen",
+			"gloss": "company, enterprise",
+			"alternatives": ["die Firma"],
+			"example": {
+				"de": "Das Unternehmen sucht neue Mitarbeiter.",
+				"en": "The company is looking for new staff."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "leistung",
+			"lemma": "Leistung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Leistungen",
+			"gloss": "performance, achievement",
+			"example": {
+				"de": "Die Firma bezahlt nach Leistung.",
+				"en": "The firm pays by performance."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "vereinbaren",
+			"lemma": "vereinbaren",
+			"pos": "verb",
+			"gloss": "to agree on, to arrange",
+			"example": {
+				"de": "Wir möchten einen Termin vereinbaren.",
+				"en": "We would like to arrange an appointment."
+			},
+			"reviewed": false
 		}
 	]
 }
