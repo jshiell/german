@@ -137,6 +137,28 @@
 				"en": "Abroad she often felt homesick."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "reagieren",
+			"lemma": "reagieren",
+			"pos": "verb",
+			"gloss": "to react",
+			"example": {
+				"de": "Wie hat er auf die Nachricht reagiert?",
+				"en": "How did he react to the news?"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ueberraschen",
+			"lemma": "überraschen",
+			"pos": "verb",
+			"gloss": "to surprise",
+			"example": {
+				"de": "Wir wollen sie mit einer Party überraschen.",
+				"en": "We want to surprise her with a party."
+			},
+			"reviewed": false
 		}
 	]
 }

@@ -227,6 +227,17 @@
 				"en": "Opposite the station there is a café."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "naemlich",
+			"lemma": "nämlich",
+			"pos": "adverb",
+			"gloss": "you see, namely",
+			"example": {
+				"de": "Ich kann nicht kommen, ich bin nämlich krank.",
+				"en": "I cannot come; you see, I am ill."
+			},
+			"reviewed": false
 		}
 	]
 }

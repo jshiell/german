@@ -60,6 +60,28 @@
 				"en": "Our love of music unites us."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "verantwortlich",
+			"lemma": "verantwortlich",
+			"pos": "adjective",
+			"gloss": "responsible (for something)",
+			"example": {
+				"de": "Wer ist für das Projekt verantwortlich?",
+				"en": "Who is responsible for the project?"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "vernuenftig",
+			"lemma": "vernünftig",
+			"pos": "adjective",
+			"gloss": "sensible, reasonable",
+			"example": {
+				"de": "Das ist eine vernünftige Entscheidung.",
+				"en": "That is a sensible decision."
+			},
+			"reviewed": false
 		}
 	]
 }

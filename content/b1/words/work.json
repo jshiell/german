@@ -206,6 +206,24 @@
 				"en": "I am still in contact with my colleagues."
 			},
 			"reviewed": false
+		},
+		{
+			"id": "besprechen",
+			"lemma": "besprechen",
+			"pos": "verb",
+			"gloss": "to discuss, to talk through",
+			"alternatives": ["diskutieren"],
+			"example": {
+				"de": "Wir besprechen das Problem morgen.",
+				"en": "We will discuss the problem tomorrow."
+			},
+			"reviewed": false,
+			"forms": {
+				"present": ["bespricht"],
+				"past": ["besprach"],
+				"perfect": ["hat besprochen"],
+				"reviewed": false
+			}
 		}
 	]
 }

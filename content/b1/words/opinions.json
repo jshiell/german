@@ -144,6 +144,23 @@
 				"en": "There are several possibilities."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "ueberlegen",
+			"lemma": "überlegen",
+			"pos": "verb",
+			"gloss": "to think about, to consider",
+			"alternatives": ["nachdenken"],
+			"example": { "de": "Ich muss noch überlegen.", "en": "I still have to think about it." },
+			"reviewed": false
+		},
+		{
+			"id": "einverstanden",
+			"lemma": "einverstanden",
+			"pos": "adjective",
+			"gloss": "in agreement",
+			"example": { "de": "Bist du damit einverstanden?", "en": "Do you agree with that?" },
+			"reviewed": false
 		}
 	]
 }

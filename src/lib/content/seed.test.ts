@@ -144,7 +144,10 @@ describe('seed content', () => {
 		['A2', 'everyday-verbs', 'duschen', 'sich duschen'],
 		['B1', 'society', 'jugendliche', 'die Jugendliche'],
 		['B1', 'society', 'erwachsene', 'die Erwachsene'],
-		['B1', 'society', 'rentner', 'die Rentnerin']
+		['B1', 'society', 'rentner', 'die Rentnerin'],
+		['B1', 'opinions', 'ueberlegen', 'nachdenken'],
+		['B1', 'work', 'besprechen', 'diskutieren'],
+		['B1', 'leisure', 'ausleihen', 'leihen']
 	];
 
 	it.each(SYNONYMS)('accepts %s %s %s answered with %s', (level, topic, id, answer) => {
@@ -318,6 +321,35 @@ describe('seed content', () => {
 				'Jugendliche',
 				'Erwachsene',
 				'Rentner'
+			]
+		],
+		[
+			'B1',
+			[
+				'überlegen',
+				'einverstanden',
+				'besprechen',
+				'versprechen',
+				'informieren',
+				'bestätigen',
+				'reagieren',
+				'überraschen',
+				'verlassen',
+				'schaffen',
+				'aufpassen',
+				'merken',
+				'ausleihen',
+				'verpassen',
+				'lügen',
+				'gemeinsam',
+				'dringend',
+				'schriftlich',
+				'mündlich',
+				'verantwortlich',
+				'vernünftig',
+				'schlimm',
+				'nämlich',
+				'kaum'
 			]
 		]
 	];
@@ -575,7 +607,12 @@ const VERBS_WITH_FORMS = {
 		'abnehmen',
 		'wachsen',
 		'sterben',
-		'gelingen'
+		'gelingen',
+		'besprechen',
+		'versprechen',
+		'verlassen',
+		'ausleihen',
+		'luegen'
 	],
 	B2: [
 		'einwenden',

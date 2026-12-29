@@ -2819,6 +2819,48 @@
 			"base": "verursachen",
 			"meaning": "causes, caused",
 			"reviewed": false
+		},
+		{
+			"form": "mündliche",
+			"base": "mündlich",
+			"meaning": "oral",
+			"reviewed": false
+		},
+		{
+			"form": "reagiert",
+			"base": "reagieren",
+			"meaning": "reacts, reacted",
+			"reviewed": false
+		},
+		{
+			"form": "leihe",
+			"base": "leihen",
+			"meaning": "lend; borrow",
+			"reviewed": false
+		},
+		{
+			"form": "verspreche",
+			"base": "versprechen",
+			"meaning": "promise",
+			"reviewed": false
+		},
+		{
+			"form": "verlässt",
+			"base": "verlassen",
+			"meaning": "leaves",
+			"reviewed": false
+		},
+		{
+			"form": "gemerkt",
+			"base": "merken",
+			"meaning": "noticed",
+			"reviewed": false
+		},
+		{
+			"form": "vernünftige",
+			"base": "vernünftig",
+			"meaning": "sensible",
+			"reviewed": false
 		}
 	]
 }

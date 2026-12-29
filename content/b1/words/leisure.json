@@ -132,6 +132,21 @@
 				"en": "She does voluntary work at the sports club."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "ausleihen",
+			"lemma": "ausleihen",
+			"pos": "verb",
+			"gloss": "to borrow; to lend",
+			"alternatives": ["leihen"],
+			"example": { "de": "Ich leihe mir ein Buch aus.", "en": "I am borrowing a book." },
+			"reviewed": false,
+			"forms": {
+				"present": ["leiht aus"],
+				"past": ["lieh aus"],
+				"perfect": ["hat ausgeliehen"],
+				"reviewed": false
+			}
 		}
 	]
 }

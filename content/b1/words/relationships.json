@@ -159,6 +159,28 @@
 				"en": "After the long conversation he felt much better."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "luegen",
+			"lemma": "lügen",
+			"pos": "verb",
+			"gloss": "to lie (tell an untruth)",
+			"example": { "de": "Du sollst nicht lügen.", "en": "You should not lie." },
+			"reviewed": false,
+			"forms": {
+				"present": ["lügt"],
+				"past": ["log"],
+				"perfect": ["hat gelogen"],
+				"reviewed": false
+			}
+		},
+		{
+			"id": "gemeinsam",
+			"lemma": "gemeinsam",
+			"pos": "adjective",
+			"gloss": "together; shared",
+			"example": { "de": "Wir kochen gemeinsam.", "en": "We cook together." },
+			"reviewed": false
 		}
 	]
 }

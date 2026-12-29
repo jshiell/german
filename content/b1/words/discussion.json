@@ -122,6 +122,45 @@
 				"en": "His behaviour was not polite."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "versprechen",
+			"lemma": "versprechen",
+			"pos": "verb",
+			"gloss": "to promise",
+			"example": {
+				"de": "Ich verspreche dir, pünktlich zu sein.",
+				"en": "I promise you I will be on time."
+			},
+			"reviewed": false,
+			"forms": {
+				"present": ["verspricht"],
+				"past": ["versprach"],
+				"perfect": ["hat versprochen"],
+				"reviewed": false
+			}
+		},
+		{
+			"id": "informieren",
+			"lemma": "informieren",
+			"pos": "verb",
+			"gloss": "to inform",
+			"example": {
+				"de": "Bitte informieren Sie uns rechtzeitig.",
+				"en": "Please inform us in good time."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "bestaetigen",
+			"lemma": "bestätigen",
+			"pos": "verb",
+			"gloss": "to confirm",
+			"example": {
+				"de": "Können Sie den Termin bestätigen?",
+				"en": "Can you confirm the appointment?"
+			},
+			"reviewed": false
 		}
 	]
 }

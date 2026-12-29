@@ -100,6 +100,14 @@
 				"en": "Careful, the road is slippery!"
 			},
 			"reviewed": true
+		},
+		{
+			"id": "schlimm",
+			"lemma": "schlimm",
+			"pos": "adjective",
+			"gloss": "bad, serious",
+			"example": { "de": "Das ist nicht so schlimm.", "en": "That is not so bad." },
+			"reviewed": false
 		}
 	]
 }

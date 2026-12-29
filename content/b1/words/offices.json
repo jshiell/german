@@ -180,6 +180,36 @@
 				"en": "The consultation is free of charge."
 			},
 			"reviewed": false
+		},
+		{
+			"id": "dringend",
+			"lemma": "dringend",
+			"pos": "adjective",
+			"gloss": "urgent",
+			"example": {
+				"de": "Ich brauche dringend einen Termin.",
+				"en": "I urgently need an appointment."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "schriftlich",
+			"lemma": "schriftlich",
+			"pos": "adjective",
+			"gloss": "written, in writing",
+			"example": { "de": "Bitte antworten Sie schriftlich.", "en": "Please reply in writing." },
+			"reviewed": false
+		},
+		{
+			"id": "muendlich",
+			"lemma": "mündlich",
+			"pos": "adjective",
+			"gloss": "oral, spoken",
+			"example": {
+				"de": "Morgen habe ich die mündliche Prüfung.",
+				"en": "Tomorrow I have the oral exam."
+			},
+			"reviewed": false
 		}
 	]
 }
