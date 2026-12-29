@@ -6,6 +6,7 @@
 	import { plural } from '#lib/plural.ts';
 	import { buildReviewQueue } from '#lib/review/queue.ts';
 	import { weakSpots } from '#lib/review/weak-spots.ts';
+	import { errorMessage } from '#lib/error-message.ts';
 	import { LEVELS, type Level } from '#lib/levels.ts';
 	import { getProgressStore } from '#lib/progress/browser.ts';
 	import { createReloader } from '#lib/reloader.svelte.ts';
@@ -67,8 +68,16 @@
 		return syncer.onMerged(() => void home.load());
 	});
 
+	let saveError = $state<string | null>(null);
+
 	async function choose(level: Level) {
-		await (await getProgressStore()).setLevel(level);
+		saveError = null;
+		try {
+			await (await getProgressStore()).setLevel(level);
+		} catch (error) {
+			saveError = errorMessage(error);
+			return;
+		}
 		await home.load();
 	}
 
@@ -115,6 +124,10 @@
 		</li>
 	{/each}
 </ul>
+
+{#if saveError}
+	<p role="alert">Level not saved: {saveError}</p>
+{/if}
 
 {#if storeError}
 	<p role="alert">Progress storage is unavailable: {storeError}</p>

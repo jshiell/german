@@ -1,5 +1,7 @@
 import { expect, test, type Page } from '@playwright/test';
 import {
+	breakStorage,
+	repairStorage,
 	gradeCards,
 	importLimits,
 	importMisses,
@@ -110,6 +112,26 @@ test('the level buttons are disabled when storage cannot be read', async ({ page
 		return getComputedStyle(probe).backgroundColor;
 	});
 	await expect(levelButton(page, 'A1')).toHaveCSS('background-color', greyed);
+});
+
+test('a failed level save on home is shown and the stored level stays pressed', async ({
+	page
+}) => {
+	await chooseLevel(page, 'A2');
+	await page.goto('/');
+	await expectPressed(page, 'A2');
+	await breakStorage(page, 'put');
+
+	await levelButton(page, 'B1').click();
+
+	await expect(page.getByRole('alert')).toHaveText('Level not saved: Quota exceeded');
+	await expectPressed(page, 'A2');
+
+	await repairStorage(page);
+	await levelButton(page, 'B1').click();
+
+	await expectPressed(page, 'B1');
+	await expect(page.getByRole('alert')).toHaveCount(0);
 });
 
 function levelButton(page: Page, level: string) {
