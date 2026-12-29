@@ -215,6 +215,87 @@
 				"en": "For breakfast I eat two bread rolls."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "wurst",
+			"lemma": "Wurst",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Würste",
+			"gloss": "sausage",
+			"example": { "de": "Ich esse gern Wurst.", "en": "I like eating sausage." },
+			"reviewed": false
+		},
+		{
+			"id": "schinken",
+			"lemma": "Schinken",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Schinken",
+			"gloss": "ham",
+			"example": { "de": "Ein Brötchen mit Schinken, bitte.", "en": "A roll with ham, please." },
+			"reviewed": false
+		},
+		{
+			"id": "birne",
+			"lemma": "Birne",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Birnen",
+			"gloss": "pear",
+			"example": { "de": "Die Birne ist sehr gut.", "en": "The pear is very good." },
+			"reviewed": false
+		},
+		{
+			"id": "banane",
+			"lemma": "Banane",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Bananen",
+			"gloss": "banana",
+			"example": { "de": "Ich esse eine Banane.", "en": "I am eating a banana." },
+			"reviewed": false
+		},
+		{
+			"id": "eis",
+			"lemma": "Eis",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "ice cream; ice",
+			"example": {
+				"de": "Die Kinder essen ein Eis.",
+				"en": "The children are eating an ice cream."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "oel",
+			"lemma": "Öl",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Öle",
+			"gloss": "oil",
+			"example": { "de": "Der Salat braucht Öl.", "en": "The salad needs oil." },
+			"reviewed": false
+		},
+		{
+			"id": "pizza",
+			"lemma": "Pizza",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Pizzen",
+			"gloss": "pizza",
+			"example": { "de": "Wir essen heute Pizza.", "en": "We are eating pizza today." },
+			"reviewed": false
+		},
+		{
+			"id": "schokolade",
+			"lemma": "Schokolade",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "chocolate",
+			"example": { "de": "Ich mag Schokolade.", "en": "I like chocolate." },
+			"reviewed": false
 		}
 	]
 }

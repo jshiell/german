@@ -145,6 +145,22 @@
 			"gloss": "cheap",
 			"example": { "de": "Das Brot ist billig.", "en": "The bread is cheap." },
 			"reviewed": true
+		},
+		{
+			"id": "frei",
+			"lemma": "frei",
+			"pos": "adjective",
+			"gloss": "free, vacant",
+			"example": { "de": "Ist der Platz frei?", "en": "Is the seat free?" },
+			"reviewed": false
+		},
+		{
+			"id": "fertig",
+			"lemma": "fertig",
+			"pos": "adjective",
+			"gloss": "ready, finished",
+			"example": { "de": "Ich bin fertig.", "en": "I am ready." },
+			"reviewed": false
 		}
 	]
 }

@@ -137,7 +137,8 @@ describe('seed content', () => {
 		['A1', 'amounts', 'jeder', 'jedes'],
 		['A1', 'amounts', 'kein', 'keine'],
 		['A1', 'amounts', 'ein-bisschen', 'bisschen'],
-		['A1', 'numbers', 'tausend', 'eintausend']
+		['A1', 'numbers', 'tausend', 'eintausend'],
+		['A1', 'verbs', 'kennenlernen', 'kennen lernen']
 	];
 
 	it.each(SYNONYMS)('accepts %s %s %s answered with %s', (level, topic, id, answer) => {
@@ -206,6 +207,31 @@ describe('seed content', () => {
 				'U-Bahn',
 				'Baby',
 				'Großeltern'
+			]
+		],
+		[
+			'A1',
+			[
+				'Wurst',
+				'Schinken',
+				'Birne',
+				'Banane',
+				'Eis',
+				'Öl',
+				'Pizza',
+				'Schokolade',
+				'Zahn',
+				'Hals',
+				'Knie',
+				'Gesicht',
+				'fernsehen',
+				'aussehen',
+				'kennenlernen',
+				'holen',
+				'tun',
+				'rauchen',
+				'frei',
+				'fertig'
 			]
 		]
 	];
@@ -377,7 +403,10 @@ const VERBS_WITH_FORMS = {
 		'koennen',
 		'anrufen',
 		'aufstehen',
-		'unterschreiben'
+		'unterschreiben',
+		'fernsehen',
+		'aussehen',
+		'tun'
 	],
 	A2: [
 		'rufen',

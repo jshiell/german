@@ -121,6 +121,49 @@
 			"gloss": "back",
 			"example": { "de": "Der Rücken tut mir weh.", "en": "My back hurts." },
 			"reviewed": true
+		},
+		{
+			"id": "zahn",
+			"lemma": "Zahn",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Zähne",
+			"gloss": "tooth",
+			"example": { "de": "Mein Zahn tut weh.", "en": "My tooth hurts." },
+			"reviewed": false
+		},
+		{
+			"id": "hals",
+			"lemma": "Hals",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Hälse",
+			"gloss": "neck; throat",
+			"example": { "de": "Mein Hals tut weh.", "en": "My throat hurts." },
+			"reviewed": false
+		},
+		{
+			"id": "knie",
+			"lemma": "Knie",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Knie",
+			"gloss": "knee",
+			"example": { "de": "Mein Knie tut weh.", "en": "My knee hurts." },
+			"reviewed": false
+		},
+		{
+			"id": "gesicht",
+			"lemma": "Gesicht",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Gesichter",
+			"gloss": "face",
+			"example": {
+				"de": "Das Kind hat ein schönes Gesicht.",
+				"en": "The child has a beautiful face."
+			},
+			"reviewed": false
 		}
 	]
 }

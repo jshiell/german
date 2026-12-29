@@ -105,6 +105,20 @@
 			"gloss": "to paint",
 			"example": { "de": "Wir malen ein Bild.", "en": "We paint a picture." },
 			"reviewed": true
+		},
+		{
+			"id": "fernsehen",
+			"lemma": "fernsehen",
+			"pos": "verb",
+			"gloss": "to watch television",
+			"example": { "de": "Am Abend sehe ich fern.", "en": "In the evening I watch television." },
+			"reviewed": false,
+			"forms": {
+				"present": ["sieht fern"],
+				"past": ["sah fern"],
+				"perfect": ["hat ferngesehen"],
+				"reviewed": false
+			}
 		}
 	]
 }
