@@ -62,3 +62,59 @@ test('word-order tiles are marked German before and after they are picked', asyn
 	const picked = page.getByRole('group', { name: 'Your sentence' }).getByRole('button');
 	await expect(picked).toHaveAttribute('lang', 'de');
 });
+
+test.describe('German quoted in feedback', () => {
+	const quoted = (page: Page) => page.getByTestId('feedback').locator('[lang="de"]');
+
+	async function typeAnswer(page: Page, answer: string) {
+		await page.getByLabel('Answer').fill(answer);
+		await page.getByRole('button', { name: 'Check' }).click();
+	}
+
+	async function typeCardAnswer(page: Page, answer: string) {
+		await reachEnglishCards(page);
+		await page.getByRole('checkbox', { name: 'Typed' }).check();
+		await typeAnswer(page, answer);
+	}
+
+	test('both answers after a wrong typed card', async ({ page }) => {
+		await typeCardAnswer(page, 'Käse');
+
+		await expect(quoted(page)).toHaveText(['Käse', 'das Brot']);
+	});
+
+	test('not the English "nothing" after an empty one', async ({ page }) => {
+		await typeCardAnswer(page, '');
+
+		await expect(page.getByTestId('typed')).toHaveText('nothing');
+		await expect(quoted(page)).toHaveText(['das Brot']);
+	});
+
+	test('the expected word of an answer accepted with a note', async ({ page }) => {
+		await page.goto('/grammar/e2e-sein/practice');
+		await typeAnswer(page, 'Bin');
+
+		await expect(quoted(page)).toHaveText(['bin']);
+	});
+
+	test('the expected word after a wrong choice', async ({ page }) => {
+		await page.goto('/grammar/e2e-sein/practice');
+		await typeAnswer(page, 'bin');
+		await page.getByRole('button', { name: 'Next' }).click();
+
+		await page.getByRole('button', { name: 'seid' }).click();
+
+		await expect(quoted(page)).toHaveText(['bist']);
+	});
+
+	test('both sentences after a wrong word order', async ({ page }) => {
+		await page.goto('/grammar/e2e-order/practice');
+		const words = page.getByRole('group', { name: 'Words' });
+		for (const name of ['heute', 'ich', 'lese', 'ein Buch']) {
+			await words.getByRole('button', { name }).click();
+		}
+		await page.getByRole('button', { name: 'Check' }).click();
+
+		await expect(quoted(page)).toHaveText(['Heute ich lese ein Buch', 'Heute lese ich ein Buch.']);
+	});
+});

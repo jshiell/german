@@ -27,11 +27,13 @@
 	{#if result.outcome === 'wrong' && typed}
 		<WrongTyped {answer} expected={result.expected} />
 	{:else if result.outcome === 'wrong' && built}
-		Wrong. You built {answer}. Expected {result.expected}
+		Wrong. You built <span lang="de">{answer}</span>. Expected
+		<span lang="de">{result.expected}</span>
 	{:else if result.outcome === 'wrong'}
-		Wrong. Expected {result.expected}
+		Wrong. Expected <span lang="de">{result.expected}</span>
 	{:else if result.outcome === 'accepted-with-note'}
-		Correct, written with {result.rules.map(ruleText).join(', ')}. Expected {result.expected}
+		Correct, written with {result.rules.map(ruleText).join(', ')}. Expected
+		<span lang="de">{result.expected}</span>
 	{:else}
 		Correct
 	{/if}
