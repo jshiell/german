@@ -287,12 +287,16 @@ summary {
 	gap: var(--space-3);
 	margin: 0 0 var(--space-3);
 	padding: 0;
-	color: var(--muted);
 	list-style: none;
 }
 
-.levels [aria-current='true'] {
-	color: var(--text);
+.levels button {
+	margin: 0;
+}
+
+/* The chosen level. No colours here: a disabled button must still look it. */
+.levels [aria-pressed='true'] {
+	border-width: 3px;
 	font-weight: 700;
 	text-decoration: underline;
 }

@@ -191,12 +191,14 @@ test('the stored level is bold and underlined in the home list', async ({ page }
 	await page.goto('/');
 	await expect(page.getByTestId('dashboard')).toBeVisible();
 
-	const current = page.locator('.levels li', { hasText: 'A2' });
-	const other = page.locator('.levels li', { hasText: 'A1' });
+	const current = page.locator('.levels button', { hasText: 'A2' });
+	const other = page.locator('.levels button', { hasText: 'A1' });
 	await expect(current).toHaveCSS('font-weight', '700');
 	await expect(current).toHaveCSS('text-decoration-line', 'underline');
+	await expect(current).toHaveCSS('border-top-width', '3px');
 	await expect(other).toHaveCSS('font-weight', '400');
 	await expect(other).toHaveCSS('text-decoration-line', 'none');
+	await expect(other).toHaveCSS('border-top-width', '1px');
 });
 
 test.describe('home links at 375px', () => {

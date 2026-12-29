@@ -6,7 +6,7 @@
 	import { plural } from '#lib/plural.ts';
 	import { buildReviewQueue } from '#lib/review/queue.ts';
 	import { weakSpots } from '#lib/review/weak-spots.ts';
-	import { LEVELS } from '#lib/levels.ts';
+	import { LEVELS, type Level } from '#lib/levels.ts';
 	import { getProgressStore } from '#lib/progress/browser.ts';
 	import { createReloader } from '#lib/reloader.svelte.ts';
 	import { syncer } from '#lib/sync/browser.ts';
@@ -67,6 +67,11 @@
 		return syncer.onMerged(() => void home.load());
 	});
 
+	async function choose(level: Level) {
+		await (await getProgressStore()).setLevel(level);
+		await home.load();
+	}
+
 	const loaded = $derived(home.value !== null || home.error !== null);
 	const storeError = $derived(home.error);
 	const storedLevel = $derived(home.value?.storedLevel ?? null);
@@ -95,9 +100,18 @@
 
 <h1>German Review</h1>
 
-<ul class="levels" role="list">
+<ul class="levels" role="list" aria-label="Your level">
 	{#each LEVELS as level (level)}
-		<li aria-current={level === storedLevel ? 'true' : undefined}>{level}</li>
+		<li>
+			<button
+				type="button"
+				class="secondary"
+				aria-pressed={level === storedLevel}
+				onclick={() => choose(level)}
+			>
+				{level}
+			</button>
+		</li>
 	{/each}
 </ul>
 
