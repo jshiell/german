@@ -4,6 +4,8 @@ export interface MarkResult {
 	outcome: 'correct' | 'accepted-with-note' | 'wrong';
 	rules: MarkingRule[];
 	expected: string;
+	/** Wrong, but only a slip away from the expected word. */
+	nearMiss?: true;
 }
 
 const RULE_ORDER: MarkingRule[] = ['ae-for-ä', 'oe-for-ö', 'ue-for-ü', 'ss-for-ß', 'case'];

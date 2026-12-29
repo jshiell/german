@@ -1,6 +1,7 @@
 import type { FlashCard } from '#lib/flashcards/cards.ts';
 import { bareForm, LEADING_PRONOUN } from '#lib/content/bare-form.ts';
 import { autoGrade } from '#lib/marking/grade.ts';
+import { isNearMiss } from '#lib/marking/near-miss.ts';
 import {
 	markWritten,
 	normaliseAnswer,
@@ -46,7 +47,10 @@ export function markTyped(card: FlashCard, answer: string): MarkResult {
 		hasArticle ? [alternative, bareForm(alternative, true)] : [alternative]
 	);
 	const lemmaForms = hasArticle ? [`${article} ${lemma}`, lemma] : [lemma];
-	return markWritten(answer, [...lemmaForms, ...alternativeForms]);
+	const result = markWritten(answer, [...lemmaForms, ...alternativeForms]);
+	return result.outcome === 'wrong' && isNearMiss(answer, lemmaForms)
+		? { ...result, nearMiss: true }
+		: result;
 }
 
 export interface MarkedForm {

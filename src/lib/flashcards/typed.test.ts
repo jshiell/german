@@ -52,6 +52,21 @@ describe('markTyped', () => {
 		});
 	});
 
+	it.each([['der Tsich'], ['Tisc']])('reports %j as a near miss, still wrong', (answer) => {
+		expect(markTyped(tisch, answer)).toEqual({
+			outcome: 'wrong',
+			rules: [],
+			expected: 'der Tisch',
+			nearMiss: true
+		});
+	});
+
+	it('reports no near miss for a wrong article or a slip in an alternative', () => {
+		const team = enDe(word({ lemma: 'Mannschaft', article: 'die', alternatives: ['das Team'] }));
+		expect(markTyped(tisch, 'die Tisch').nearMiss).toBeUndefined();
+		expect(markTyped(team, 'das Taem').nearMiss).toBeUndefined();
+	});
+
 	it('accepts the lemma only for a verb', () => {
 		expect(markTyped(trinken, 'trinken').outcome).toBe('correct');
 		expect(markTyped(trinken, 'zu trinken').outcome).toBe('wrong');
@@ -235,6 +250,10 @@ describe('listenAvailable', () => {
 describe('markHeard', () => {
 	const other = (lemma: string, alternatives: string[]) =>
 		enDe(word({ lemma, pos: 'other', alternatives }));
+
+	it('reports a near miss in dictation', () => {
+		expect(markHeard(tisch, 'der Tsich').nearMiss).toBe(true);
+	});
 
 	it.each([['der Tisch'], ['Tisch']])('accepts %j', (answer) => {
 		expect(markHeard(tisch, answer).outcome).toBe('correct');
