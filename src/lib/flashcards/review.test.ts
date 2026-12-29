@@ -1,6 +1,6 @@
 import 'fake-indexeddb/auto';
 import { randomUUID } from 'node:crypto';
-import { beforeAll, describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it, vi } from 'vitest';
 import type { Content, Deck, Word } from '#lib/content/schema.ts';
 import { cardsForDeck, type FlashCard } from '#lib/flashcards/cards.ts';
 import { buildQueue } from '#lib/flashcards/queue.ts';
@@ -10,6 +10,7 @@ import type { ProgressStore } from '#lib/progress/store.ts';
 import { buildReviewQueue } from '#lib/review/queue.ts';
 import { parseSchedule, serialiseSchedule } from '#lib/scheduling/schedule.ts';
 import { createScheduler, grade, type Scheduler } from '#lib/scheduling/scheduler.ts';
+import { startOfNextDay } from '#lib/time/day.ts';
 
 const now = Date.parse('2026-06-01T10:00:00Z');
 const card: FlashCard = {
@@ -225,6 +226,30 @@ describe('markWordKnown', () => {
 		const keys = await markWordKnown({ scheduler, store, card, cards, now });
 
 		expect(keys).toEqual([card.key]);
+		store.close();
+	});
+
+	it('marks neither card when the second write fails, so the delay is kept', async () => {
+		const store = await openStore();
+		const input = { scheduler, store, card, cards, now };
+		const put = IDBObjectStore.prototype.put;
+		const spy = vi
+			.spyOn(IDBObjectStore.prototype, 'put')
+			.mockImplementationOnce(put)
+			.mockThrowOnce(new Error('put failed'));
+
+		try {
+			await expect(markWordKnown(input)).rejects.toThrow('put failed');
+		} finally {
+			spy.mockRestore();
+		}
+		expect(await store.listRecords()).toEqual([]);
+
+		await expect(markWordKnown(input)).resolves.toEqual([card.key, english.key]);
+
+		const dueAt = async (key: string) =>
+			parseSchedule((await store.getRecord(key))?.schedule)!.dueAt.getTime();
+		expect(await dueAt(english.key)).toBe(startOfNextDay(await dueAt(card.key)));
 		store.close();
 	});
 

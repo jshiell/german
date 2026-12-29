@@ -62,29 +62,22 @@ export function reviewCard(input: {
 	});
 }
 
-/**
- * Schedules a card the learner already knows as an Easy, with no log entry, so it does not use
- * the day's new-card limit. Returns whether it wrote.
- */
-export async function markKnown(input: {
+/** The record that marks a card known, or nothing for one that is suspended or no longer new. */
+async function knownRecord(input: {
 	scheduler: Scheduler;
 	store: ProgressStore;
 	card: FlashCard;
 	now: number;
 	/** Makes it due from the start of the following day, to keep it apart from its sibling. */
-	delayToNextDay?: boolean;
-	timeZone?: string;
-}): Promise<boolean> {
-	const { scheduler, store, card, now, delayToNextDay, timeZone } = input;
+	delayToNextDay: boolean;
+}): Promise<ProgressRecord | undefined> {
+	const { scheduler, store, card, now, delayToNextDay } = input;
 	const existing = await store.getRecord(card.key);
-	if (existing?.suspended || !isNewSchedule(existing?.schedule)) return false;
+	if (existing?.suspended || !isNewSchedule(existing?.schedule)) return undefined;
 	const next = await gradeSchedule(scheduler, null, 'easy', now);
-	const dueAt = delayToNextDay
-		? new Date(startOfNextDay(next.dueAt.getTime(), timeZone))
-		: next.dueAt;
+	const dueAt = delayToNextDay ? new Date(startOfNextDay(next.dueAt.getTime())) : next.dueAt;
 	const schedule = serialiseSchedule({ ...next, dueAt });
-	await store.putRecord(cardRecord(card, { suspended: false, schedule, updatedAt: now }));
-	return true;
+	return cardRecord(card, { suspended: false, schedule, updatedAt: now });
 }
 
 /** Whether knowing one card says the other is known: the meaning cards do, the forms card does not. */
@@ -93,8 +86,9 @@ function testSameThing(a: FlashCard, b: FlashCard): boolean {
 }
 
 /**
- * Marks each card of `card`'s word that tests the same thing and is still new. Returns the keys it marked. The second
- * one marked is due a day later, so neither check gives away the other.
+ * Schedules each card of `card`'s word that tests the same thing and is still new as an Easy, with
+ * no log entry, so it does not use the day's new-card limit. They are written together. The second
+ * one marked is due a day later, so neither check gives away the other. Returns the keys it marked.
  */
 export async function markWordKnown(input: {
 	scheduler: Scheduler;
@@ -104,12 +98,12 @@ export async function markWordKnown(input: {
 	now: number;
 }): Promise<string[]> {
 	const { scheduler, store, card, cards, now } = input;
-	const marked: string[] = [];
+	const marked: ProgressRecord[] = [];
 	for (const sibling of cards.filter((other) => testSameThing(card, other))) {
 		const delayToNextDay = marked.length > 0;
-		if (await markKnown({ scheduler, store, card: sibling, now, delayToNextDay })) {
-			marked.push(sibling.key);
-		}
+		const record = await knownRecord({ scheduler, store, card: sibling, now, delayToNextDay });
+		if (record) marked.push(record);
 	}
-	return marked;
+	await store.putRecords(marked);
+	return marked.map((record) => record.key);
 }

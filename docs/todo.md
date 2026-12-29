@@ -16,7 +16,6 @@ Proposals from a technical, language, UX and feature review at `021fedb` on 2026
     - A double click on a word-order tile also adds its neighbour.
     - The Rollback section of `docs/deploy.md` should warn that rolling back past an IndexedDB version bump makes progress unavailable until the newer version is back. This is reasoned from how IndexedDB works, not tested, and cannot happen with today's versions.
 51. **The first showing of a choice question is predictable.** A point that opens with a choice question offers the right answer first on its first showing; 41 of the 88 points do. A new point's second sentence has it last if it is a choice. An offset made from the item's id would vary it, but would change the order that two e2e specs pin.
-52. **"I know this" can half-save.** A word's two cards are written one at a time (`markWordKnown` in `src/lib/flashcards/review.ts`). If the second write fails, pressing again marks only the second, which can leave the first on screen, and it loses its one-day delay. Writing both in one transaction would fix it. From reading the source.
 
 ### Architecture
 
