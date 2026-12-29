@@ -151,6 +151,7 @@
 {#if card.direction === 'de-en'}
 	<GermanText
 		text={card.front}
+		lang="de"
 		clickable={revealed || feedback !== null}
 		id="card-front"
 		class="prompt"
@@ -185,7 +186,7 @@
 		<AnswerForm bind:value={typedAnswer} describedby="card-front" onsubmit={checkTyped} />
 	{:else if revealed}
 		{#if card.direction === 'en-de'}
-			<GermanText text={card.back} id="card-back" class="answer" data-testid="back" />
+			<GermanText text={card.back} lang="de" id="card-back" class="answer" data-testid="back" />
 		{:else}
 			<p id="card-back" class="answer" lang={asksForms ? 'de' : undefined} data-testid="back">
 				{card.back}

@@ -1,0 +1,31 @@
+import { expect, test, type Page } from '@playwright/test';
+import { gradeCards } from './seed.ts';
+
+// The page is English, so German needs its own `lang` for a screen reader to read it as German.
+
+/** Grades the three German-to-English cards of `a1-food`, so that an English front is next. */
+async function reachEnglishCards(page: Page) {
+	await page.goto('/flashcards/a1-food/study');
+	await expect(page.getByTestId('front')).toHaveText('das Brot');
+	await gradeCards(page, 3);
+	await expect(page.getByTestId('front')).toHaveText('bread');
+}
+
+test('a German card front is marked German, its English back is not', async ({ page }) => {
+	await page.goto('/flashcards/a1-food/study');
+	await expect(page.getByTestId('front')).toHaveAttribute('lang', 'de');
+
+	await page.getByRole('button', { name: 'Reveal' }).click();
+
+	await expect(page.getByTestId('back')).toHaveText('bread');
+	await expect(page.getByTestId('back')).not.toHaveAttribute('lang');
+});
+
+test('a German card back is marked German, its English front is not', async ({ page }) => {
+	await reachEnglishCards(page);
+	await expect(page.getByTestId('front')).not.toHaveAttribute('lang');
+
+	await page.getByRole('button', { name: 'Reveal' }).click();
+
+	await expect(page.getByTestId('back')).toHaveAttribute('lang', 'de');
+});
