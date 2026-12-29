@@ -201,6 +201,7 @@ for (const colorScheme of ['light', 'dark'] as const) {
 
 				await page.getByLabel('Answer').fill('bin');
 				await page.getByRole('button', { name: 'Check' }).click();
+				await page.locator('summary', { hasText: 'Explanation' }).click();
 				await expect(page.getByTestId('explanation')).toBeVisible();
 				await expectNoViolations(page);
 
@@ -277,6 +278,7 @@ for (const colorScheme of ['light', 'dark'] as const) {
 				await page.goto('/review');
 				await page.getByLabel('Answer').fill('bin');
 				await page.getByRole('button', { name: 'Check' }).click();
+				await page.locator('summary', { hasText: 'Explanation' }).click();
 				await expect(page.getByTestId('explanation')).toBeVisible();
 				await expectNoViolations(page);
 

@@ -84,7 +84,18 @@ test('a typed gap is checked and explained', async ({ page }) => {
 	await expect(page.getByTestId('feedback')).toHaveText('Correct');
 	await expect(page.getByText('Ich habe Hunger.')).toBeVisible();
 	await expect(page.getByText('I am hungry.')).toBeVisible();
+	// A right answer needs no explanation, so it is folded away until asked for.
+	await expect(page.getByText('haben: ich habe, du hast.')).toBeHidden();
+	await page.locator('summary', { hasText: 'Explanation' }).click();
 	await expect(page.getByText('haben: ich habe, du hast.')).toBeVisible();
+});
+
+test('guard: a wrong answer shows its explanation unfolded', async ({ page }) => {
+	await page.goto('/grammar/e2e-sein/practice');
+	await page.getByLabel('Answer').fill('bist');
+	await page.getByRole('button', { name: 'Check' }).click();
+
+	await expect(page.getByText('sein is irregular: ich bin, du bist.')).toBeVisible();
 });
 
 test('a blank line in an explanation starts a new paragraph on the point page', async ({

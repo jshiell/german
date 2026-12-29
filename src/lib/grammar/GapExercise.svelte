@@ -101,7 +101,10 @@
 		data-testid="filled"
 	/>
 	<p data-testid="translation">{feedback.item.translation}</p>
-	<Explanation text={entry.point.explanation} />
+	<details open={feedback.result.outcome === 'wrong'}>
+		<summary>Explanation</summary>
+		<Explanation text={entry.point.explanation} />
+	</details>
 	<SpeakButton
 		{speech}
 		text={spokenText(feedback.item, feedback.result.expected)}
