@@ -113,6 +113,29 @@
 			"gloss": "station",
 			"example": { "de": "Der Bahnhof ist groß.", "en": "The station is big." },
 			"reviewed": true
+		},
+		{
+			"id": "s-bahn",
+			"lemma": "S-Bahn",
+			"pos": "noun",
+			"article": "die",
+			"plural": "S-Bahnen",
+			"gloss": "suburban train",
+			"example": { "de": "Ich fahre mit der S-Bahn.", "en": "I travel by suburban train." },
+			"reviewed": false
+		},
+		{
+			"id": "u-bahn",
+			"lemma": "U-Bahn",
+			"pos": "noun",
+			"article": "die",
+			"plural": "U-Bahnen",
+			"gloss": "underground (train)",
+			"example": {
+				"de": "Die U-Bahn kommt um acht Uhr.",
+				"en": "The underground comes at eight o'clock."
+			},
+			"reviewed": false
 		}
 	]
 }

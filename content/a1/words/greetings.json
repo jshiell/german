@@ -85,6 +85,29 @@
 				"en": "Excuse me, where is the station?"
 			},
 			"reviewed": true
+		},
+		{
+			"id": "herr",
+			"lemma": "Herr",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Herren",
+			"gloss": "Mr; gentleman",
+			"example": { "de": "Guten Tag, Herr Müller.", "en": "Good day, Mr Müller." },
+			"reviewed": false
+		},
+		{
+			"id": "dame",
+			"lemma": "Dame",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Damen",
+			"gloss": "lady",
+			"example": {
+				"de": "Guten Abend, meine Damen und Herren.",
+				"en": "Good evening, ladies and gentlemen."
+			},
+			"reviewed": false
 		}
 	]
 }

@@ -112,6 +112,67 @@
 				"en": "Lessons begin at eight o'clock."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "wort",
+			"lemma": "Wort",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Wörter",
+			"gloss": "word",
+			"example": { "de": "Wie schreibt man das Wort?", "en": "How do you spell the word?" },
+			"reviewed": false
+		},
+		{
+			"id": "text",
+			"lemma": "Text",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Texte",
+			"gloss": "text",
+			"example": { "de": "Ich lese den Text.", "en": "I am reading the text." },
+			"reviewed": false
+		},
+		{
+			"id": "papier",
+			"lemma": "Papier",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Papiere",
+			"gloss": "paper",
+			"example": { "de": "Hast du Papier?", "en": "Do you have any paper?" },
+			"reviewed": false
+		},
+		{
+			"id": "bleistift",
+			"lemma": "Bleistift",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Bleistifte",
+			"gloss": "pencil",
+			"example": { "de": "Ich schreibe mit dem Bleistift.", "en": "I write with the pencil." },
+			"reviewed": false
+		},
+		{
+			"id": "kindergarten",
+			"lemma": "Kindergarten",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Kindergärten",
+			"gloss": "kindergarten",
+			"example": {
+				"de": "Mein Sohn geht in den Kindergarten.",
+				"en": "My son goes to kindergarten."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "studieren",
+			"lemma": "studieren",
+			"pos": "verb",
+			"gloss": "to study (at university)",
+			"example": { "de": "Ich studiere in Berlin.", "en": "I study in Berlin." },
+			"reviewed": false
 		}
 	]
 }

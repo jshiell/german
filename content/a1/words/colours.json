@@ -81,6 +81,16 @@
 			"gloss": "pink",
 			"example": { "de": "Das Kleid ist rosa.", "en": "The dress is pink." },
 			"reviewed": true
+		},
+		{
+			"id": "farbe",
+			"lemma": "Farbe",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Farben",
+			"gloss": "colour",
+			"example": { "de": "Welche Farbe hat das Auto?", "en": "What colour is the car?" },
+			"reviewed": false
 		}
 	]
 }

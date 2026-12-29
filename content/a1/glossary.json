@@ -1292,6 +1292,18 @@
 			"base": "laufen, du form",
 			"meaning": "run; walk",
 			"reviewed": false
+		},
+		{
+			"form": "studiere",
+			"base": "studieren",
+			"meaning": "study (at university)",
+			"reviewed": false
+		},
+		{
+			"form": "welchem",
+			"base": "welcher",
+			"meaning": "which",
+			"reviewed": false
 		}
 	]
 }

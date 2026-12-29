@@ -176,6 +176,28 @@
 			"gloss": "friend (female) / girlfriend",
 			"example": { "de": "Meine Freundin wohnt in Wien.", "en": "My friend lives in Vienna." },
 			"reviewed": true
+		},
+		{
+			"id": "baby",
+			"lemma": "Baby",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Babys",
+			"gloss": "baby",
+			"example": { "de": "Das Baby schläft.", "en": "The baby is sleeping." },
+			"reviewed": false
+		},
+		{
+			"id": "grosseltern",
+			"lemma": "Großeltern",
+			"pos": "other",
+			"article": "die",
+			"gloss": "grandparents",
+			"example": {
+				"de": "Meine Großeltern wohnen in Hamburg.",
+				"en": "My grandparents live in Hamburg."
+			},
+			"reviewed": false
 		}
 	]
 }

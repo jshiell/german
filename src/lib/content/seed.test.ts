@@ -174,6 +174,39 @@ describe('seed content', () => {
 				'Euro',
 				'Cent'
 			]
+		],
+		[
+			'A1',
+			[
+				'Farbe',
+				'Größe',
+				'Bluse',
+				'T-Shirt',
+				'Anzug',
+				'Wort',
+				'Text',
+				'Papier',
+				'Bleistift',
+				'Kindergarten',
+				'studieren',
+				'Land',
+				'Großbritannien',
+				'Türkei',
+				'USA',
+				'Europa',
+				'Herr',
+				'Dame',
+				'Anfang',
+				'Ende',
+				'Anruf',
+				'Radio',
+				'natürlich',
+				'genau',
+				'S-Bahn',
+				'U-Bahn',
+				'Baby',
+				'Großeltern'
+			]
 		]
 	];
 

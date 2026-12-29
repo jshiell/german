@@ -112,6 +112,46 @@
 			"gloss": "bag",
 			"example": { "de": "Meine Tasche ist schwer.", "en": "My bag is heavy." },
 			"reviewed": true
+		},
+		{
+			"id": "groesse",
+			"lemma": "Größe",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Größen",
+			"gloss": "size",
+			"example": { "de": "Welche Größe haben Sie?", "en": "What size are you?" },
+			"reviewed": false
+		},
+		{
+			"id": "bluse",
+			"lemma": "Bluse",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Blusen",
+			"gloss": "blouse",
+			"example": { "de": "Die Bluse ist weiß.", "en": "The blouse is white." },
+			"reviewed": false
+		},
+		{
+			"id": "t-shirt",
+			"lemma": "T-Shirt",
+			"pos": "noun",
+			"article": "das",
+			"plural": "T-Shirts",
+			"gloss": "T-shirt",
+			"example": { "de": "Das T-Shirt ist blau.", "en": "The T-shirt is blue." },
+			"reviewed": false
+		},
+		{
+			"id": "anzug",
+			"lemma": "Anzug",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Anzüge",
+			"gloss": "suit",
+			"example": { "de": "Mein Vater trägt einen Anzug.", "en": "My father is wearing a suit." },
+			"reviewed": false
 		}
 	]
 }
