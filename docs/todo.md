@@ -6,8 +6,7 @@ Proposals from a technical, language, UX and feature review at `021fedb` on 2026
 
 ## Suggested order
 
-1. Items 37 to 40: `lang="de"`, the new-point introduction, feedback and home.
-2. Item 32 (core vocabulary): the largest gain for a learner, and the most writing.
+1. Item 32 (core vocabulary): the largest gain for a learner, and the most writing.
 
 ## Technical review
 
@@ -85,17 +84,12 @@ The 224 draft grammar items and 129 draft verb-form sets still need your own rev
 The layout is clean and readable on a phone and on a desktop, in light and dark mode. The main problems are missing guidance and weak feedback.
 
 36. **Make a level choice possible from home.** With no level set, home shows only "Choose a level to see your progress", with no link and no explanation of the app. The A1 to B2 row looks like a picker but is plain text. Make it the picker, and add a line on how to start.
-37. **Mark German text as German for screen readers.** The page is `lang="en"`, and `lang="de"` is missing on card fronts and backs, gap sentences, choice options, word-order tiles, the answer box, answers in feedback, and the gender drill. An English voice would probably read them; not tried with a screen reader.
-38. **Introduce a new grammar point before testing it.** "Practise N points" asks about a new point without naming it, and the explanation appears only after the answer. Show the title and explanation first the first time. Also show how many are left, as cards and review do.
-39. **Make feedback clearer and shorter.**
-    - Right and wrong answers use the same blue box. Give them different colours and a word or symbol, not colour alone.
-    - A wrong choice does not show which option was picked.
-    - The whole explanation appears after every answer, which pushes Next about 870px down on a phone. Fold it away after a correct answer.
-40. **Make home's counts match its links.** Home can say "8 to study" while the link says "Study 2 cards", because the link covers only the first deck. Item 45 is the better fix; naming the deck in the link is the quick one.
 41. **Make the deck and grammar lists easier to scan.** B1 has about 25 decks in one flat list with nothing to show which are started, due or finished. Topics appear as raw slugs ("public-transport", "Study greetings", "food" as a heading). Give them proper titles and a short progress note, and make "Practise due" look like the main action; its label should also say it includes new points.
 42. **Tidy the card controls.** Suspend sits beside Reveal before the answer is shown, with no explanation. Move it away from the main action and say what it does. The four grade buttons look the same and do not hint at what they do; item 47 covers intervals and keys.
 43. **Split up Settings.** Study options, sync, backup and import share one long page. Group them under headings, put the storage warning beside Export instead of under Sync, and explain what "Start syncing" does before it is pressed. The last-sync time uses the browser's date format, unlike the rest of the site.
 44. **Small points.** Weak spots repeats "missed 2 times" on every row and its words are not links. Search results show both a bullet and a triangle.
+54. **English hints are read as German.** A gap sentence is marked `lang="de"` as a whole, so a hint such as "(the)" gets the German voice. The data does not say which language a hint is in.
+55. **German still unmarked for screen readers.** German inside grammar explanations, definition lines, the grammar gender note and the deck page’s Suspended list has no `lang="de"`.
 
 ## Feature suggestions
 

@@ -130,6 +130,18 @@ Checks only a person can do. Never mark one verified without evidence.
 - **Steps:** on a phone, open home, leave the browser in the background until the next day, then return to it without reloading.
 - **Expected:** the due counts and streak are those of the new day.
 
+### German read with a German voice by a screen reader (plan 85)
+
+- **Check:** a screen reader reads German in a German voice and English in an English one. Tests only check the `lang` attributes.
+- **Steps:** with a screen reader on, and a German voice installed, study a card in each direction, answer a typed and a choice grammar gap, and play one round of the gender drill.
+- **Expected:** card faces, sentences, options, word tiles, typed letters and quoted answers sound German; the rest sounds English.
+
+### The right and wrong edge colours (plan 85)
+
+- **Check:** right and wrong feedback are easy to tell apart.
+- **Steps:** on a phone and a laptop, answer one question right and one wrong, in both light and dark schemes.
+- **Expected:** the green and red edges are clearly different at a glance.
+
 ## Verified
 
 ### Pending study on the home page (plan 79)
