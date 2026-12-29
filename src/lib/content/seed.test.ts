@@ -132,11 +132,58 @@ describe('seed content', () => {
 		['B2', 'adjectives-formal', 'umstritten', 'kontrovers'],
 		['B2', 'adjectives-formal', 'grundsaetzlich', 'prinzipiell'],
 		['B2', 'adjectives-participles', 'begrenzt', 'beschränkt'],
-		['B2', 'urban-planning', 'wohnungsnot', 'der Wohnungsmangel']
+		['B2', 'urban-planning', 'wohnungsnot', 'der Wohnungsmangel'],
+		['A1', 'amounts', 'jeder', 'jede'],
+		['A1', 'amounts', 'jeder', 'jedes'],
+		['A1', 'amounts', 'kein', 'keine'],
+		['A1', 'amounts', 'ein-bisschen', 'bisschen'],
+		['A1', 'numbers', 'tausend', 'eintausend']
 	];
 
 	it.each(SYNONYMS)('accepts %s %s %s answered with %s', (level, topic, id, answer) => {
 		expect(typedOutcome(level, topic, id, answer)).toBe('correct');
+	});
+
+	const CORE_WORDS: [Level, string[]][] = [
+		[
+			'A1',
+			[
+				'Vorname',
+				'Nachname',
+				'Alter',
+				'Hausnummer',
+				'Postleitzahl',
+				'Geburtsort',
+				'verheiratet',
+				'ledig',
+				'geschieden',
+				'unterschreiben',
+				'Kilo',
+				'Gramm',
+				'Liter',
+				'Meter',
+				'Grad',
+				'viel',
+				'wenig',
+				'alle',
+				'jeder',
+				'kein',
+				'ein bisschen',
+				'tausend',
+				'Million',
+				'Euro',
+				'Cent'
+			]
+		]
+	];
+
+	it.each(CORE_WORDS)('has the %s core words, group %#', (level, lemmas) => {
+		const found = content.decks
+			.filter((deck) => deck.level === level)
+			.flatMap((deck) => deck.words)
+			.map((word) => word.lemma);
+
+		expect(lemmas.filter((lemma) => !found.includes(lemma))).toEqual([]);
 	});
 
 	it('asks for the waiter and the waitress on separate cards', () => {
@@ -296,7 +343,8 @@ const VERBS_WITH_FORMS = {
 		'moegen',
 		'koennen',
 		'anrufen',
-		'aufstehen'
+		'aufstehen',
+		'unterschreiben'
 	],
 	A2: [
 		'rufen',

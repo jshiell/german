@@ -1,0 +1,104 @@
+{
+	"level": "A1",
+	"topic": "amounts",
+	"words": [
+		{
+			"id": "kilo",
+			"lemma": "Kilo",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "kilo",
+			"example": { "de": "Ein Kilo Äpfel, bitte.", "en": "A kilo of apples, please." },
+			"reviewed": false
+		},
+		{
+			"id": "gramm",
+			"lemma": "Gramm",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "gram",
+			"example": { "de": "Ich möchte 200 Gramm Käse.", "en": "I would like 200 grams of cheese." },
+			"reviewed": false
+		},
+		{
+			"id": "liter",
+			"lemma": "Liter",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Liter",
+			"gloss": "litre",
+			"example": { "de": "Ein Liter Milch, bitte.", "en": "A litre of milk, please." },
+			"reviewed": false
+		},
+		{
+			"id": "meter",
+			"lemma": "Meter",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Meter",
+			"gloss": "metre",
+			"example": { "de": "Das Zimmer ist vier Meter lang.", "en": "The room is four metres long." },
+			"reviewed": false
+		},
+		{
+			"id": "grad",
+			"lemma": "Grad",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "degree",
+			"example": { "de": "Heute sind es 20 Grad.", "en": "It is 20 degrees today." },
+			"reviewed": false
+		},
+		{
+			"id": "viel",
+			"lemma": "viel",
+			"pos": "other",
+			"gloss": "much, a lot",
+			"example": { "de": "Ich trinke viel Wasser.", "en": "I drink a lot of water." },
+			"reviewed": false
+		},
+		{
+			"id": "wenig",
+			"lemma": "wenig",
+			"pos": "other",
+			"gloss": "little, not much",
+			"example": { "de": "Ich habe wenig Zeit.", "en": "I have little time." },
+			"reviewed": false
+		},
+		{
+			"id": "alle",
+			"lemma": "alle",
+			"pos": "other",
+			"gloss": "all, everyone",
+			"example": { "de": "Alle Kinder sind hier.", "en": "All the children are here." },
+			"reviewed": false
+		},
+		{
+			"id": "jeder",
+			"lemma": "jeder",
+			"pos": "other",
+			"gloss": "every, each",
+			"alternatives": ["jede", "jedes"],
+			"example": { "de": "Jeder Tag ist schön.", "en": "Every day is nice." },
+			"reviewed": false
+		},
+		{
+			"id": "kein",
+			"lemma": "kein",
+			"pos": "other",
+			"gloss": "no, not a",
+			"alternatives": ["keine"],
+			"example": { "de": "Ich habe kein Auto.", "en": "I have no car." },
+			"reviewed": false
+		},
+		{
+			"id": "ein-bisschen",
+			"lemma": "ein bisschen",
+			"pos": "phrase",
+			"gloss": "a little bit",
+			"alternatives": ["bisschen"],
+			"example": { "de": "Ich spreche ein bisschen Deutsch.", "en": "I speak a little German." },
+			"reviewed": false
+		}
+	]
+}

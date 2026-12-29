@@ -102,6 +102,24 @@
 			"alternatives": ["zahlen"],
 			"example": { "de": "Wir bezahlen an der Kasse.", "en": "We pay at the checkout." },
 			"reviewed": true
+		},
+		{
+			"id": "euro",
+			"lemma": "Euro",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "euro",
+			"example": { "de": "Das kostet fünf Euro.", "en": "That costs five euros." },
+			"reviewed": false
+		},
+		{
+			"id": "cent",
+			"lemma": "Cent",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "cent",
+			"example": { "de": "Das Brötchen kostet 50 Cent.", "en": "The roll costs 50 cents." },
+			"reviewed": false
 		}
 	]
 }

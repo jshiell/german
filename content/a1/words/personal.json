@@ -1,0 +1,103 @@
+{
+	"level": "A1",
+	"topic": "personal",
+	"words": [
+		{
+			"id": "vorname",
+			"lemma": "Vorname",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Vornamen",
+			"gloss": "first name",
+			"example": { "de": "Mein Vorname ist Anna.", "en": "My first name is Anna." },
+			"reviewed": false
+		},
+		{
+			"id": "nachname",
+			"lemma": "Nachname",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Nachnamen",
+			"gloss": "surname",
+			"example": { "de": "Wie ist Ihr Nachname?", "en": "What is your surname?" },
+			"reviewed": false
+		},
+		{
+			"id": "alter",
+			"lemma": "Alter",
+			"pos": "noun",
+			"article": "das",
+			"gloss": "age",
+			"example": { "de": "Alter: 25 Jahre.", "en": "Age: 25 years." },
+			"reviewed": false
+		},
+		{
+			"id": "hausnummer",
+			"lemma": "Hausnummer",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Hausnummern",
+			"gloss": "house number",
+			"example": { "de": "Die Hausnummer ist zehn.", "en": "The house number is ten." },
+			"reviewed": false
+		},
+		{
+			"id": "postleitzahl",
+			"lemma": "Postleitzahl",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Postleitzahlen",
+			"gloss": "postcode",
+			"example": { "de": "Wie ist die Postleitzahl?", "en": "What is the postcode?" },
+			"reviewed": false
+		},
+		{
+			"id": "geburtsort",
+			"lemma": "Geburtsort",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Geburtsorte",
+			"gloss": "place of birth",
+			"example": { "de": "Mein Geburtsort ist Berlin.", "en": "My place of birth is Berlin." },
+			"reviewed": false
+		},
+		{
+			"id": "verheiratet",
+			"lemma": "verheiratet",
+			"pos": "adjective",
+			"gloss": "married",
+			"example": { "de": "Ich bin verheiratet.", "en": "I am married." },
+			"reviewed": false
+		},
+		{
+			"id": "ledig",
+			"lemma": "ledig",
+			"pos": "adjective",
+			"gloss": "single (not married)",
+			"example": { "de": "Er ist noch ledig.", "en": "He is still single." },
+			"reviewed": false
+		},
+		{
+			"id": "geschieden",
+			"lemma": "geschieden",
+			"pos": "adjective",
+			"gloss": "divorced",
+			"example": { "de": "Sie ist geschieden.", "en": "She is divorced." },
+			"reviewed": false
+		},
+		{
+			"id": "unterschreiben",
+			"lemma": "unterschreiben",
+			"pos": "verb",
+			"gloss": "to sign",
+			"example": { "de": "Bitte unterschreiben Sie hier.", "en": "Please sign here." },
+			"reviewed": false,
+			"forms": {
+				"present": ["unterschreibt"],
+				"past": ["unterschrieb"],
+				"perfect": ["hat unterschrieben"],
+				"reviewed": false
+			}
+		}
+	]
+}

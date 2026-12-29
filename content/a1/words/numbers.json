@@ -87,6 +87,28 @@
 			"gloss": "ten",
 			"example": { "de": "Ich kaufe zehn Äpfel.", "en": "I buy ten apples." },
 			"reviewed": true
+		},
+		{
+			"id": "tausend",
+			"lemma": "tausend",
+			"pos": "other",
+			"gloss": "thousand",
+			"alternatives": ["eintausend"],
+			"example": { "de": "Das Auto kostet tausend Euro.", "en": "The car costs a thousand euros." },
+			"reviewed": false
+		},
+		{
+			"id": "million",
+			"lemma": "Million",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Millionen",
+			"gloss": "million",
+			"example": {
+				"de": "Die Stadt hat eine Million Einwohner.",
+				"en": "The city has a million inhabitants."
+			},
+			"reviewed": false
 		}
 	]
 }
