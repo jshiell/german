@@ -578,7 +578,7 @@ test('an answer that cannot be saved stays in the box, and can be checked again'
 });
 
 test('a failed save is in view from the button that was pressed', async ({ page }) => {
-	await page.setViewportSize({ width: 375, height: 220 });
+	await page.setViewportSize({ width: 375, height: 250 });
 	await page.goto('/grammar/e2e-sein/practice');
 	await page.getByLabel('Answer').fill('bist');
 	await page.getByRole('button', { name: 'Check' }).click();
@@ -640,8 +640,23 @@ test('guard: practice of one point, chosen from its page, has no introduction', 
 	await expect(page.getByRole('button', { name: 'Start' })).toHaveCount(0);
 });
 
+test('guard: a point answered on an earlier day has no introduction', async ({ page }) => {
+	await page.clock.install({ time: new Date('2026-06-01T12:00:00Z') });
+	await chooseLevel(page, 'A1');
+	await page.goto('/grammar/e2e-haben/practice');
+	await answerTyped(page, 'Ich ___ Hunger.', 'habe');
+	await answerTyped(page, 'Ich ___ Hunger.', 'habe');
+	await expect(page.getByTestId('reviewed')).toHaveText('2 reviewed');
+
+	await page.clock.setSystemTime(new Date('2026-07-01T12:00:00Z'));
+	await page.goto('/grammar/practice');
+
+	await expect(page.getByTestId('sentence')).toContainText('___');
+	await expect(page.getByRole('button', { name: 'Start' })).toHaveCount(0);
+});
+
 test.describe('the introduction on a small screen', () => {
-	test.use({ viewport: { width: 375, height: 220 } });
+	test.use({ viewport: { width: 375, height: 180 } });
 
 	test('shows the title of each new point, from the top or after Next', async ({ page }) => {
 		await chooseLevel(page, 'A1');

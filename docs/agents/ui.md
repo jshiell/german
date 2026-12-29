@@ -21,7 +21,7 @@
 - Nothing that could give an answer away is clickable: card and gender drill prompts before the answer, and the bracketed cue of a gap sentence. Before a gap is answered a definition gives the meaning only, without article, base form, plural tag or any bracketed note naming a case. A word-list gloss can still name a gender or an answer in other words.
 - English text, grammar explanations, the `role="status"` region, choice options, gender buttons, the gender drill’s ending pattern, deck titles and the Suspended list stay plain (no word lookup). The pattern line is inside the status region, so it is announced with the verdict.
 - The definition line uses `aria-live="polite"`, not `role="status"`: specs find the one status region by role.
-- The page is `lang="en"`, so German shown or typed during study and the gender drill carries `lang="de"`: card faces, gap sentences, options, word tiles, the answer box and answers quoted in feedback. Put it on the smallest element that holds only German.
+- The page is `lang="en"`, so German shown or typed during study and the gender drill carries `lang="de"`: card faces, gap sentences, options, word tiles, the answer box and answers quoted in feedback. Put it on the smallest element that holds only German. A gap sentence is the exception: it is marked whole, English hint included.
 
 ## Feedback
 
