@@ -140,12 +140,12 @@
 			"gloss": "to borrow; to lend",
 			"alternatives": ["leihen"],
 			"example": { "de": "Ich leihe mir ein Buch aus.", "en": "I am borrowing a book." },
-			"reviewed": false,
+			"reviewed": true,
 			"forms": {
 				"present": ["leiht aus"],
 				"past": ["lieh aus"],
 				"perfect": ["hat ausgeliehen"],
-				"reviewed": false
+				"reviewed": true
 			}
 		}
 	]

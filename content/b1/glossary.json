@@ -2651,216 +2651,216 @@
 			"form": "wärst",
 			"base": "sein, Konjunktiv II, du form",
 			"meaning": "would be, were",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "wandern",
 			"base": "wandern",
 			"meaning": "to hike",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "weiterschlafen",
 			"base": "weiterschlafen",
 			"meaning": "to go on sleeping",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "fit",
 			"base": "fit",
 			"meaning": "fit",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "einzukaufen",
 			"base": "einkaufen, zu form",
 			"meaning": "to go shopping",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "könntet",
 			"base": "können, Konjunktiv II, ihr form",
 			"meaning": "could",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "gebacken",
 			"base": "backen, past participle",
 			"meaning": "baked",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "spielzeug",
 			"base": "Spielzeug",
 			"meaning": "toy",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "lachten",
 			"base": "lachen, simple past",
 			"meaning": "laughed",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "studieren",
 			"base": "studieren",
 			"meaning": "to study at university",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "essens",
 			"base": "Essen, genitive",
 			"meaning": "meal's; food's",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "deutschkurs",
 			"base": "Deutschkurs",
 			"meaning": "German course",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "interessiere",
 			"base": "interessieren, ich form",
 			"meaning": "interest",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "hattest",
 			"base": "haben, past, du form",
 			"meaning": "had",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "abgeholt",
 			"base": "abholen, past participle",
 			"meaning": "picked up",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "luft",
 			"base": "Luft",
 			"meaning": "air",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "gebaut",
 			"base": "bauen, past participle",
 			"meaning": "built",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "fernsiehst",
 			"base": "fernsehen, du form",
 			"meaning": "watch television",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "frühstückte",
 			"base": "frühstücken, simple past",
 			"meaning": "had breakfast",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "geduscht",
 			"base": "duschen, past participle",
 			"meaning": "showered",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "anzurufen",
 			"base": "anrufen, zu form",
 			"meaning": "to ring, to phone",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "aufhört",
 			"base": "aufhören, verb at the end",
 			"meaning": "stops",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "anfängt",
 			"base": "anfangen, verb at the end",
 			"meaning": "starts",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "wovor",
 			"meaning": "of what, what … of",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "lacht",
 			"base": "lachen, er/sie and ihr form",
 			"meaning": "laugh, laughs",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "wen",
 			"base": "wer, accusative",
 			"meaning": "whom, who",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "kinds",
 			"base": "Kind, genitive",
 			"meaning": "child's",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "sohnes",
 			"base": "Sohn",
 			"meaning": "son's",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "verursacht",
 			"base": "verursachen",
 			"meaning": "causes, caused",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "mündliche",
 			"base": "mündlich",
 			"meaning": "oral",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "reagiert",
 			"base": "reagieren",
 			"meaning": "reacts, reacted",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "leihe",
 			"base": "leihen",
 			"meaning": "lend; borrow",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "verspreche",
 			"base": "versprechen",
 			"meaning": "promise",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "verlässt",
 			"base": "verlassen",
 			"meaning": "leaves",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "gemerkt",
 			"base": "merken",
 			"meaning": "noticed",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "vernünftige",
 			"base": "vernünftig",
 			"meaning": "sensible",
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

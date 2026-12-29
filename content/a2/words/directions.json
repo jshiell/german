@@ -102,7 +102,7 @@
 			"pos": "adverb",
 			"gloss": "outside",
 			"example": { "de": "Die Kinder spielen draußen.", "en": "The children are playing outside." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zurueck",
@@ -110,7 +110,7 @@
 			"pos": "adverb",
 			"gloss": "back",
 			"example": { "de": "Wann kommst du zurück?", "en": "When are you coming back?" },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ueberall",
@@ -118,7 +118,7 @@
 			"pos": "adverb",
 			"gloss": "everywhere",
 			"example": { "de": "Ich habe überall gesucht.", "en": "I have looked everywhere." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

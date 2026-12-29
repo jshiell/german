@@ -194,7 +194,7 @@
 				"de": "Seit der Geburt ihres Sohnes arbeitet sie weniger.",
 				"en": "Since the birth of her son she has been working less."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "tod",
@@ -207,7 +207,7 @@
 				"de": "Nach dem Tod ihres Mannes ist sie umgezogen.",
 				"en": "After the death of her husband she moved."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "jugendliche",
@@ -221,7 +221,7 @@
 				"de": "Viele Jugendliche spielen gern Fußball.",
 				"en": "Many teenagers like playing football."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "erwachsene",
@@ -235,7 +235,7 @@
 				"de": "Der Eintritt für Erwachsene kostet zehn Euro.",
 				"en": "Admission for adults costs ten euros."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "rentner",
@@ -246,7 +246,7 @@
 			"gloss": "pensioner",
 			"alternatives": ["die Rentnerin"],
 			"example": { "de": "Mein Großvater ist Rentner.", "en": "My grandfather is a pensioner." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

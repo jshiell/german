@@ -97,7 +97,7 @@
 			"pos": "verb",
 			"gloss": "to hike",
 			"example": { "de": "Am Wochenende wandern wir.", "en": "At the weekend we go hiking." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

@@ -153,7 +153,7 @@
 				"de": "Ich bezahle die Miete per Überweisung.",
 				"en": "I pay the rent by bank transfer."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bescheinigung",
@@ -166,7 +166,7 @@
 				"de": "Ich brauche eine Bescheinigung vom Arzt.",
 				"en": "I need a certificate from the doctor."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "beratung",
@@ -179,7 +179,7 @@
 				"de": "Die Beratung ist kostenlos.",
 				"en": "The consultation is free of charge."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "dringend",
@@ -190,7 +190,7 @@
 				"de": "Ich brauche dringend einen Termin.",
 				"en": "I urgently need an appointment."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schriftlich",
@@ -198,7 +198,7 @@
 			"pos": "adjective",
 			"gloss": "written, in writing",
 			"example": { "de": "Bitte antworten Sie schriftlich.", "en": "Please reply in writing." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "muendlich",
@@ -209,7 +209,7 @@
 				"de": "Morgen habe ich die mündliche Prüfung.",
 				"en": "Tomorrow I have the oral exam."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

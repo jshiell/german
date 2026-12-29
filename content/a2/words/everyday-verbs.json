@@ -215,12 +215,12 @@
 			"pos": "verb",
 			"gloss": "to bring along",
 			"example": { "de": "Ich bringe einen Kuchen mit.", "en": "I will bring a cake." },
-			"reviewed": false,
+			"reviewed": true,
 			"forms": {
 				"present": ["bringt mit"],
 				"past": ["brachte mit"],
 				"perfect": ["hat mitgebracht"],
-				"reviewed": false
+				"reviewed": true
 			}
 		},
 		{
@@ -229,12 +229,12 @@
 			"pos": "verb",
 			"gloss": "to take along",
 			"example": { "de": "Ich nehme ein Buch mit.", "en": "I am taking a book with me." },
-			"reviewed": false,
+			"reviewed": true,
 			"forms": {
 				"present": ["nimmt mit"],
 				"past": ["nahm mit"],
 				"perfect": ["hat mitgenommen"],
-				"reviewed": false
+				"reviewed": true
 			}
 		},
 		{
@@ -244,7 +244,7 @@
 			"gloss": "to plan",
 			"alternatives": ["vorhaben"],
 			"example": { "de": "Wir planen eine Reise.", "en": "We are planning a trip." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wuenschen",
@@ -252,7 +252,7 @@
 			"pos": "verb",
 			"gloss": "to wish",
 			"example": { "de": "Ich wünsche dir viel Glück.", "en": "I wish you lots of luck." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "hoffen",
@@ -260,7 +260,7 @@
 			"pos": "verb",
 			"gloss": "to hope",
 			"example": { "de": "Ich hoffe, du kommst bald.", "en": "I hope you will come soon." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "duschen",
@@ -269,7 +269,7 @@
 			"gloss": "to shower",
 			"alternatives": ["sich duschen"],
 			"example": { "de": "Ich dusche am Morgen.", "en": "I shower in the morning." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

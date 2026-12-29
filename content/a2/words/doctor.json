@@ -127,7 +127,7 @@
 				"de": "Der Arzt untersucht das Kind.",
 				"en": "The doctor is examining the child."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

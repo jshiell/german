@@ -119,7 +119,7 @@
 			"pos": "verb",
 			"gloss": "to laugh",
 			"example": { "de": "Die Kinder lachen.", "en": "The children are laughing." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

@@ -160,7 +160,7 @@
 			"plural": "Anrufe",
 			"gloss": "phone call",
 			"example": { "de": "Danke für deinen Anruf.", "en": "Thank you for your call." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "radio",
@@ -170,7 +170,7 @@
 			"plural": "Radios",
 			"gloss": "radio",
 			"example": { "de": "Ich höre Radio.", "en": "I listen to the radio." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "natuerlich",
@@ -178,7 +178,7 @@
 			"pos": "other",
 			"gloss": "of course",
 			"example": { "de": "Natürlich komme ich.", "en": "Of course I will come." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "genau",
@@ -186,7 +186,7 @@
 			"pos": "other",
 			"gloss": "exactly",
 			"example": { "de": "Ja, genau!", "en": "Yes, exactly!" },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

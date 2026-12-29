@@ -327,12 +327,12 @@
 			"pos": "verb",
 			"gloss": "to look (like), to appear",
 			"example": { "de": "Wie soll das Haus aussehen?", "en": "What should the house look like?" },
-			"reviewed": false,
+			"reviewed": true,
 			"forms": {
 				"present": ["sieht aus"],
 				"past": ["sah aus"],
 				"perfect": ["hat ausgesehen"],
-				"reviewed": false
+				"reviewed": true
 			}
 		},
 		{
@@ -345,7 +345,7 @@
 				"de": "Ich möchte die Stadt kennenlernen.",
 				"en": "I would like to get to know the city."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "holen",
@@ -353,7 +353,7 @@
 			"pos": "verb",
 			"gloss": "to fetch, to get",
 			"example": { "de": "Ich hole das Brot.", "en": "I will fetch the bread." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "tun",
@@ -361,12 +361,12 @@
 			"pos": "verb",
 			"gloss": "to do",
 			"example": { "de": "Was kann ich für Sie tun?", "en": "What can I do for you?" },
-			"reviewed": false,
+			"reviewed": true,
 			"forms": {
 				"present": ["tut"],
 				"past": ["tat"],
 				"perfect": ["hat getan"],
-				"reviewed": false
+				"reviewed": true
 			}
 		},
 		{
@@ -378,7 +378,7 @@
 				"de": "Hier darf man nicht rauchen.",
 				"en": "You are not allowed to smoke here."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

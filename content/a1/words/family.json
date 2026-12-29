@@ -185,7 +185,7 @@
 			"plural": "Babys",
 			"gloss": "baby",
 			"example": { "de": "Das Baby schläft.", "en": "The baby is sleeping." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "grosseltern",
@@ -197,7 +197,7 @@
 				"de": "Meine Großeltern wohnen in Hamburg.",
 				"en": "My grandparents live in Hamburg."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

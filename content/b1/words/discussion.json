@@ -132,12 +132,12 @@
 				"de": "Ich verspreche dir, pünktlich zu sein.",
 				"en": "I promise you I will be on time."
 			},
-			"reviewed": false,
+			"reviewed": true,
 			"forms": {
 				"present": ["verspricht"],
 				"past": ["versprach"],
 				"perfect": ["hat versprochen"],
-				"reviewed": false
+				"reviewed": true
 			}
 		},
 		{
@@ -149,7 +149,7 @@
 				"de": "Bitte informieren Sie uns rechtzeitig.",
 				"en": "Please inform us in good time."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bestaetigen",
@@ -160,7 +160,7 @@
 				"de": "Können Sie den Termin bestätigen?",
 				"en": "Can you confirm the appointment?"
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

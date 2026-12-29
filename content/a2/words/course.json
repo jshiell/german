@@ -115,7 +115,7 @@
 			"plural": "Seiten",
 			"gloss": "page; side",
 			"example": { "de": "Bitte lesen Sie Seite zehn.", "en": "Please read page ten." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "beispiel",
@@ -128,7 +128,7 @@
 				"de": "Können Sie mir ein Beispiel geben?",
 				"en": "Can you give me an example?"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gruppe",
@@ -138,7 +138,7 @@
 			"plural": "Gruppen",
 			"gloss": "group",
 			"example": { "de": "Wir arbeiten in einer Gruppe.", "en": "We work in a group." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

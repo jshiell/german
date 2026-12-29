@@ -130,7 +130,7 @@
 			"plural": "Zähne",
 			"gloss": "tooth",
 			"example": { "de": "Mein Zahn tut weh.", "en": "My tooth hurts." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "hals",
@@ -140,7 +140,7 @@
 			"plural": "Hälse",
 			"gloss": "neck; throat",
 			"example": { "de": "Mein Hals tut weh.", "en": "My throat hurts." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "knie",
@@ -150,7 +150,7 @@
 			"plural": "Knie",
 			"gloss": "knee",
 			"example": { "de": "Mein Knie tut weh.", "en": "My knee hurts." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gesicht",
@@ -163,7 +163,7 @@
 				"de": "Das Kind hat ein schönes Gesicht.",
 				"en": "The child has a beautiful face."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

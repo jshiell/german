@@ -107,7 +107,7 @@
 			"plural": "Länder",
 			"gloss": "country",
 			"example": { "de": "Aus welchem Land kommst du?", "en": "Which country do you come from?" },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "grossbritannien",
@@ -115,7 +115,7 @@
 			"pos": "other",
 			"gloss": "Great Britain",
 			"example": { "de": "Er kommt aus Großbritannien.", "en": "He comes from Great Britain." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "tuerkei",
@@ -124,7 +124,7 @@
 			"article": "die",
 			"gloss": "Turkey",
 			"example": { "de": "Sie kommt aus der Türkei.", "en": "She comes from Turkey." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "usa",
@@ -133,7 +133,7 @@
 			"article": "die",
 			"gloss": "USA",
 			"example": { "de": "Ich wohne in den USA.", "en": "I live in the USA." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "europa",
@@ -141,7 +141,7 @@
 			"pos": "other",
 			"gloss": "Europe",
 			"example": { "de": "Deutschland ist in Europa.", "en": "Germany is in Europe." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

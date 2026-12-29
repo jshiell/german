@@ -148,7 +148,7 @@
 				"de": "Der Umweltschutz ist wichtig.",
 				"en": "Environmental protection is important."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "nachhaltig",
@@ -156,7 +156,7 @@
 			"pos": "adjective",
 			"gloss": "sustainable",
 			"example": { "de": "Wir wollen nachhaltig leben.", "en": "We want to live sustainably." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

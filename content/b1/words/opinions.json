@@ -152,7 +152,7 @@
 			"gloss": "to think about, to consider",
 			"alternatives": ["nachdenken", "sich überlegen"],
 			"example": { "de": "Ich muss noch überlegen.", "en": "I still have to think about it." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "einverstanden",
@@ -160,7 +160,7 @@
 			"pos": "adjective",
 			"gloss": "in agreement",
 			"example": { "de": "Ich bin einverstanden.", "en": "I agree." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

@@ -100,7 +100,7 @@
 			"plural": "Anfänge",
 			"gloss": "beginning",
 			"example": { "de": "Der Anfang ist gut.", "en": "The beginning is good." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ende",
@@ -110,7 +110,7 @@
 			"plural": "Enden",
 			"gloss": "end",
 			"example": { "de": "Am Ende bin ich müde.", "en": "At the end I am tired." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

@@ -122,7 +122,7 @@
 			"plural": "S-Bahnen",
 			"gloss": "suburban train",
 			"example": { "de": "Ich fahre mit der S-Bahn.", "en": "I travel by suburban train." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "u-bahn",
@@ -135,7 +135,7 @@
 				"de": "Die U-Bahn kommt um acht Uhr.",
 				"en": "The underground comes at eight o'clock."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

@@ -151,7 +151,7 @@
 				"de": "Diese Energie ist erneuerbar.",
 				"en": "This energy is renewable."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "effizient",
@@ -162,7 +162,7 @@
 				"de": "Die neue Heizung ist sehr effizient.",
 				"en": "The new heating system is very efficient."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

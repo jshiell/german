@@ -150,12 +150,12 @@
 			"pos": "verb",
 			"gloss": "to sink, to fall",
 			"example": { "de": "Die Preise sinken.", "en": "Prices are falling." },
-			"reviewed": false,
+			"reviewed": true,
 			"forms": {
 				"present": ["sinkt"],
 				"past": ["sank"],
 				"perfect": ["ist gesunken"],
-				"reviewed": false
+				"reviewed": true
 			}
 		}
 	]

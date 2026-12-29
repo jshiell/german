@@ -112,12 +112,12 @@
 			"pos": "verb",
 			"gloss": "to watch television",
 			"example": { "de": "Am Abend sehe ich fern.", "en": "In the evening I watch television." },
-			"reviewed": false,
+			"reviewed": true,
 			"forms": {
 				"present": ["sieht fern"],
 				"past": ["sah fern"],
 				"perfect": ["hat ferngesehen"],
-				"reviewed": false
+				"reviewed": true
 			}
 		}
 	]

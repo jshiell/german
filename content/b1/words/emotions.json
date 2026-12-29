@@ -147,7 +147,7 @@
 				"de": "Wie hat er auf die Nachricht reagiert?",
 				"en": "How did he react to the news?"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ueberraschen",
@@ -158,7 +158,7 @@
 				"de": "Wir wollen sie mit einer Party überraschen.",
 				"en": "We want to surprise her with a party."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

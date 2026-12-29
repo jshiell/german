@@ -136,12 +136,12 @@
 				"de": "Er verlässt das Haus um sieben Uhr.",
 				"en": "He leaves the house at seven o'clock."
 			},
-			"reviewed": false,
+			"reviewed": true,
 			"forms": {
 				"present": ["verlässt"],
 				"past": ["verließ"],
 				"perfect": ["hat verlassen"],
-				"reviewed": false
+				"reviewed": true
 			}
 		},
 		{
@@ -150,7 +150,7 @@
 			"pos": "verb",
 			"gloss": "to manage (to do)",
 			"example": { "de": "Wir schaffen das.", "en": "We can manage that." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "aufpassen",
@@ -161,7 +161,7 @@
 				"de": "Kannst du auf die Kinder aufpassen?",
 				"en": "Can you look after the children?"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "merken",
@@ -172,7 +172,7 @@
 				"de": "Ich habe den Fehler nicht gemerkt.",
 				"en": "I did not notice the mistake."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

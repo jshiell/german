@@ -93,7 +93,7 @@
 			"pos": "adjective",
 			"gloss": "angry; wicked",
 			"example": { "de": "Bist du mir böse?", "en": "Are you angry with me?" },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sympathisch",
@@ -104,7 +104,7 @@
 				"de": "Mein neuer Nachbar ist sehr sympathisch.",
 				"en": "My new neighbour is very likeable."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

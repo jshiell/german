@@ -110,7 +110,7 @@
 			"article": "der",
 			"gloss": "euro",
 			"example": { "de": "Das kostet fünf Euro.", "en": "That costs five euros." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "cent",
@@ -119,7 +119,7 @@
 			"article": "der",
 			"gloss": "cent",
 			"example": { "de": "Das Brötchen kostet 50 Cent.", "en": "The roll costs 50 cents." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

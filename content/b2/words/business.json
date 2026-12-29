@@ -143,7 +143,7 @@
 				"de": "Das Unternehmen sucht neue Mitarbeiter.",
 				"en": "The company is looking for new staff."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "leistung",
@@ -156,7 +156,7 @@
 				"de": "Die Firma bezahlt nach Leistung.",
 				"en": "The firm pays by performance."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vereinbaren",
@@ -167,7 +167,7 @@
 				"de": "Wir möchten einen Termin vereinbaren.",
 				"en": "We would like to arrange an appointment."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

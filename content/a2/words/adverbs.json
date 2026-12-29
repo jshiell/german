@@ -91,7 +91,7 @@
 			"pos": "adverb",
 			"gloss": "rarely, seldom",
 			"example": { "de": "Ich gehe selten ins Kino.", "en": "I rarely go to the cinema." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "meistens",
@@ -102,7 +102,7 @@
 				"de": "Ich stehe meistens um sieben Uhr auf.",
 				"en": "I usually get up at seven o'clock."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sofort",
@@ -110,7 +110,7 @@
 			"pos": "adverb",
 			"gloss": "immediately",
 			"example": { "de": "Ich komme sofort.", "en": "I am coming immediately." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "frueher",
@@ -118,7 +118,7 @@
 			"pos": "adverb",
 			"gloss": "in the past; earlier",
 			"example": { "de": "Früher habe ich in Köln gewohnt.", "en": "I used to live in Cologne." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "uebermorgen",
@@ -126,7 +126,7 @@
 			"pos": "adverb",
 			"gloss": "the day after tomorrow",
 			"example": { "de": "Übermorgen habe ich frei.", "en": "I have the day after tomorrow off." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "sonst",
@@ -134,7 +134,7 @@
 			"pos": "adverb",
 			"gloss": "otherwise, else",
 			"example": { "de": "Möchten Sie sonst noch etwas?", "en": "Would you like anything else?" },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

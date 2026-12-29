@@ -140,7 +140,7 @@
 			"gloss": "passport",
 			"alternatives": ["der Reisepass"],
 			"example": { "de": "Vergiss deinen Pass nicht!", "en": "Don't forget your passport!" },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

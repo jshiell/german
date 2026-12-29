@@ -5780,235 +5780,229 @@
 			"form": "erklärte",
 			"base": "erklären, simple past",
 			"meaning": "explained; said, stated",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "erneuert",
 			"base": "erneuern, past participle",
 			"meaning": "renewed",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "gestohlen",
 			"base": "stehlen, past participle",
 			"meaning": "stolen",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "verhindert",
 			"base": "verhindern, past participle",
 			"meaning": "prevented",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "ankamen",
 			"base": "ankommen, simple past",
 			"meaning": "arrived",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "getrennt",
 			"base": "trennen, past participle",
 			"meaning": "separated, sorted",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "gerettet",
 			"base": "retten, past participle",
 			"meaning": "rescued, saved",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "müsse",
 			"base": "müssen, Konjunktiv I",
 			"meaning": "must, would have to",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "auszufüllen",
 			"base": "ausfüllen, zu form",
 			"meaning": "to fill in",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "vollständig",
 			"base": "vollständig",
 			"meaning": "complete, completely",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "half",
 			"base": "helfen, simple past",
 			"meaning": "helped",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "gemütlich",
 			"base": "gemütlich",
 			"meaning": "cosy",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "frühstücken",
 			"base": "frühstücken",
 			"meaning": "to have breakfast",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "eröffnung",
 			"base": "Eröffnung",
 			"meaning": "opening",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "erhöhung",
 			"base": "Erhöhung",
 			"meaning": "rise, increase",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "reparierbar",
 			"base": "reparierbar",
 			"meaning": "repairable",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "solche",
 			"base": "solch",
 			"meaning": "such",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "technischen",
 			"base": "technisch",
 			"meaning": "technical",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "fehlers",
 			"base": "Fehler, genitive",
 			"meaning": "mistake's, fault's",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "gebäudes",
 			"base": "Gebäude, genitive",
 			"meaning": "building's",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "darum",
 			"base": "darum",
 			"meaning": "for it; about it; therefore",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "baten",
 			"base": "bitten, simple past",
 			"meaning": "asked",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "begrüßung",
 			"base": "Begrüßung",
 			"meaning": "welcome, greeting",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "gefreut",
 			"base": "freuen, past participle",
 			"meaning": "pleased; looked forward",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "weinende",
 			"base": "weinen, Partizip I",
 			"meaning": "crying",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "tröstet",
 			"base": "trösten, er/sie form",
 			"meaning": "comforts",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "gekochtes",
 			"base": "kochen, past participle",
 			"meaning": "boiled, cooked",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "geschriebenen",
 			"base": "schreiben, past participle",
 			"meaning": "written",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "verwandte",
 			"base": "Verwandte",
 			"meaning": "relatives",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "interessantes",
 			"base": "interessant",
 			"meaning": "interesting; interesting things",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "kranken",
 			"base": "Kranke, weak ending",
 			"meaning": "sick person; sick",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "erinnert",
 			"base": "erinnern",
 			"meaning": "remembers, reminds",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "spielern",
 			"base": "Spieler, dative plural",
 			"meaning": "players",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "lasse",
 			"base": "lassen, ich form",
 			"meaning": "let, have (something done); leave",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "beschwert",
 			"base": "beschweren, past participle",
 			"meaning": "complained",
-			"reviewed": false
-		},
-		{
-			"form": "erneuerbare",
-			"base": "erneuerbar",
-			"meaning": "renewable",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "fällen",
 			"base": "Fall",
 			"meaning": "cases; to fell",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "vermute",
 			"base": "vermuten",
 			"meaning": "suspect, assume",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "erkannt",
 			"base": "erkennen",
 			"meaning": "recognised",
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

@@ -140,7 +140,7 @@
 			"pos": "adjective",
 			"gloss": "high, tall",
 			"example": { "de": "Der Turm ist sehr hoch.", "en": "The tower is very high." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "stark",
@@ -148,7 +148,7 @@
 			"pos": "adjective",
 			"gloss": "strong",
 			"example": { "de": "Mein Bruder ist sehr stark.", "en": "My brother is very strong." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schwach",
@@ -159,7 +159,7 @@
 				"de": "Nach der Grippe bin ich noch schwach.",
 				"en": "After the flu I am still weak."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "toll",
@@ -167,7 +167,7 @@
 			"pos": "adjective",
 			"gloss": "great, fantastic",
 			"example": { "de": "Das war ein toller Abend.", "en": "That was a great evening." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bequem",
@@ -175,7 +175,7 @@
 			"pos": "adjective",
 			"gloss": "comfortable",
 			"example": { "de": "Das Sofa ist sehr bequem.", "en": "The sofa is very comfortable." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

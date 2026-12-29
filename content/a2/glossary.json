@@ -1858,68 +1858,68 @@
 			"form": "wart",
 			"base": "sein, past, ihr form",
 			"meaning": "were; have been",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "willst",
 			"base": "wollen, du form",
 			"meaning": "want, want to",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "wärmer",
 			"base": "warm, comparative",
 			"meaning": "warmer",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "musstest",
 			"base": "müssen, past, du form",
 			"meaning": "had to",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "wärmsten",
 			"base": "warm, superlative",
 			"meaning": "warmest",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "jüngsten",
 			"base": "jung, superlative",
 			"meaning": "youngest; most recent",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "ticket",
 			"base": "Ticket",
 			"article": "das",
 			"meaning": "ticket",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "wünsche",
 			"base": "die Wünsche, plural of Wunsch; also wünschen, ich form",
 			"meaning": "wishes; wish",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "dusche",
 			"base": "die Dusche; also duschen, ich form",
 			"meaning": "shower",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "warme",
 			"base": "warm",
 			"meaning": "warm",
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"form": "toller",
 			"base": "toll",
 			"meaning": "great",
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

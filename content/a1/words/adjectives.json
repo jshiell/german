@@ -152,7 +152,7 @@
 			"pos": "adjective",
 			"gloss": "free, vacant",
 			"example": { "de": "Ist der Platz frei?", "en": "Is the seat free?" },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "fertig",
@@ -160,7 +160,7 @@
 			"pos": "adjective",
 			"gloss": "ready, finished",
 			"example": { "de": "Ich bin fertig.", "en": "I am finished." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

@@ -113,7 +113,7 @@
 			"plural": "Lichter",
 			"gloss": "light (lamp, daylight)",
 			"example": { "de": "Mach bitte das Licht an.", "en": "Please turn on the light." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

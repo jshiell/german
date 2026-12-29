@@ -224,7 +224,7 @@
 			"plural": "Würste",
 			"gloss": "sausage",
 			"example": { "de": "Ich esse gern Wurst.", "en": "I like eating sausage." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schinken",
@@ -234,7 +234,7 @@
 			"plural": "Schinken",
 			"gloss": "ham",
 			"example": { "de": "Ein Brötchen mit Schinken, bitte.", "en": "A roll with ham, please." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "birne",
@@ -244,7 +244,7 @@
 			"plural": "Birnen",
 			"gloss": "pear",
 			"example": { "de": "Die Birne ist sehr gut.", "en": "The pear is very good." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "banane",
@@ -254,7 +254,7 @@
 			"plural": "Bananen",
 			"gloss": "banana",
 			"example": { "de": "Ich esse eine Banane.", "en": "I am eating a banana." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "eis",
@@ -266,7 +266,7 @@
 				"de": "Die Kinder essen ein Eis.",
 				"en": "The children are eating an ice cream."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "oel",
@@ -276,7 +276,7 @@
 			"plural": "Öle",
 			"gloss": "oil",
 			"example": { "de": "Der Salat braucht Öl.", "en": "The salad needs oil." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "pizza",
@@ -286,7 +286,7 @@
 			"plural": "Pizzen",
 			"gloss": "pizza",
 			"example": { "de": "Wir essen heute Pizza.", "en": "We are eating pizza today." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schokolade",
@@ -295,7 +295,7 @@
 			"article": "die",
 			"gloss": "chocolate",
 			"example": { "de": "Ich mag Schokolade.", "en": "I like chocolate." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

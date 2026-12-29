@@ -121,7 +121,7 @@
 			"plural": "Werkstätten",
 			"gloss": "workshop, garage (for repairs)",
 			"example": { "de": "Das Auto ist in der Werkstatt.", "en": "The car is at the garage." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

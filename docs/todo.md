@@ -40,7 +40,7 @@ Sound; no restructuring is needed. Merging, sync, day arithmetic across clock ch
 
 The German is very good. No wrong article, plural or verb form was found, and no choice question has a distractor that is also correct. The weakness is some examples above their level.
 
-The 224 draft grammar items and 142 draft verb-form sets still need your own review, as do the 183 words added by plan 86 (`docs/manual-checks.md`).
+The 224 draft grammar items and 129 draft verb-form sets still need your own review (`docs/manual-checks.md`).
 
 ### Corrections
 

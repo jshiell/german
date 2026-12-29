@@ -107,7 +107,7 @@
 			"pos": "adjective",
 			"gloss": "bad (of a problem or event)",
 			"example": { "de": "Das ist nicht so schlimm.", "en": "That is not so bad." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

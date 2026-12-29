@@ -159,7 +159,7 @@
 				"de": "Die neue Stelle ist eine große Herausforderung.",
 				"en": "The new job is a great challenge."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "massnahme",
@@ -172,7 +172,7 @@
 				"de": "Die Regierung plant neue Maßnahmen.",
 				"en": "The government is planning new measures."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zusammenhang",
@@ -185,7 +185,7 @@
 				"de": "Zwischen den beiden Fällen besteht kein Zusammenhang.",
 				"en": "There is no connection between the two cases."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gelegenheit",
@@ -198,7 +198,7 @@
 				"de": "Bei dieser Gelegenheit möchte ich mich bedanken.",
 				"en": "I would like to take this opportunity to say thank you."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "zustand",
@@ -211,7 +211,7 @@
 				"de": "Das Haus ist in einem guten Zustand.",
 				"en": "The house is in good condition."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gegenteil",
@@ -224,7 +224,7 @@
 				"de": "Er ist nicht faul, im Gegenteil.",
 				"en": "He is not lazy, quite the opposite."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

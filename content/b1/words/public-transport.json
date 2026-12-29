@@ -152,7 +152,7 @@
 			"pos": "verb",
 			"gloss": "to miss (a train, a chance)",
 			"example": { "de": "Ich habe den Bus verpasst.", "en": "I missed the bus." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

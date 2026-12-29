@@ -155,7 +155,7 @@
 				"de": "Das Thema ist wichtig.",
 				"en": "The topic is important."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "regel",
@@ -165,7 +165,7 @@
 			"plural": "Regeln",
 			"gloss": "rule",
 			"example": { "de": "Jedes Spiel hat Regeln.", "en": "Every game has rules." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "situation",
@@ -175,7 +175,7 @@
 			"plural": "Situationen",
 			"gloss": "situation",
 			"example": { "de": "Die Situation ist schwierig.", "en": "The situation is difficult." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ereignis",
@@ -188,7 +188,7 @@
 				"de": "Die Hochzeit war ein schönes Ereignis.",
 				"en": "The wedding was a lovely event."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "schaden",
@@ -201,7 +201,7 @@
 				"de": "Der Sturm hat großen Schaden verursacht.",
 				"en": "The storm caused great damage."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

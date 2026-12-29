@@ -172,7 +172,7 @@
 				"de": "Lebensmittel sind teurer geworden.",
 				"en": "Food has become more expensive."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "produkt",
@@ -182,7 +182,7 @@
 			"plural": "Produkte",
 			"gloss": "product",
 			"example": { "de": "Dieses Produkt ist neu.", "en": "This product is new." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "reklamation",
@@ -195,7 +195,7 @@
 				"de": "Ich habe eine Reklamation: Das Gerät ist kaputt.",
 				"en": "I have a complaint: the device is broken."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ermaessigung",
@@ -208,7 +208,7 @@
 				"de": "Studenten bekommen eine Ermäßigung.",
 				"en": "Students get a reduced rate."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

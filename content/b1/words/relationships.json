@@ -166,12 +166,12 @@
 			"pos": "verb",
 			"gloss": "to lie (tell an untruth)",
 			"example": { "de": "Du sollst nicht lügen.", "en": "You should not lie." },
-			"reviewed": false,
+			"reviewed": true,
 			"forms": {
 				"present": ["lügt"],
 				"past": ["log"],
 				"perfect": ["hat gelogen"],
-				"reviewed": false
+				"reviewed": true
 			}
 		},
 		{
@@ -181,7 +181,7 @@
 			"gloss": "together; shared",
 			"alternatives": ["zusammen"],
 			"example": { "de": "Wir kochen gemeinsam.", "en": "We cook together." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

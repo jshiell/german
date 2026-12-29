@@ -192,7 +192,7 @@
 				"de": "Wir arbeiten an einem neuen Projekt.",
 				"en": "We are working on a new project."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kontakt",
@@ -205,7 +205,7 @@
 				"de": "Ich habe viel Kontakt zu meinen Kollegen.",
 				"en": "I have a lot of contact with my colleagues."
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "besprechen",
@@ -217,12 +217,12 @@
 				"de": "Wir besprechen das Problem morgen.",
 				"en": "We will discuss the problem tomorrow."
 			},
-			"reviewed": false,
+			"reviewed": true,
 			"forms": {
 				"present": ["bespricht"],
 				"past": ["besprach"],
 				"perfect": ["hat besprochen"],
-				"reviewed": false
+				"reviewed": true
 			}
 		}
 	]

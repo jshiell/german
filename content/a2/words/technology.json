@@ -119,7 +119,7 @@
 			"pos": "verb",
 			"gloss": "to repair",
 			"example": { "de": "Er repariert mein Fahrrad.", "en": "He is repairing my bicycle." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "funktionieren",
@@ -127,7 +127,7 @@
 			"pos": "verb",
 			"gloss": "to work, to function",
 			"example": { "de": "Der Computer funktioniert nicht.", "en": "The computer is not working." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

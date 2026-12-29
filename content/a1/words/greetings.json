@@ -94,7 +94,7 @@
 			"plural": "Herren",
 			"gloss": "Mr; gentleman",
 			"example": { "de": "Guten Tag, Herr Müller.", "en": "Good day, Mr Müller." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "dame",
@@ -107,7 +107,7 @@
 				"de": "Guten Abend, meine Damen und Herren.",
 				"en": "Good evening, ladies and gentlemen."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

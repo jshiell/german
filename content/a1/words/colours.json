@@ -90,7 +90,7 @@
 			"plural": "Farben",
 			"gloss": "colour",
 			"example": { "de": "Welche Farbe hat das Auto?", "en": "What colour is the car?" },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

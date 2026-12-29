@@ -70,7 +70,7 @@
 				"de": "Wer ist für das Projekt verantwortlich?",
 				"en": "Who is responsible for the project?"
 			},
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "vernuenftig",
@@ -81,7 +81,7 @@
 				"de": "Das ist eine vernünftige Entscheidung.",
 				"en": "That is a sensible decision."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

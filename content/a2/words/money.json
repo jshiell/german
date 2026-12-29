@@ -102,7 +102,7 @@
 			"pos": "verb",
 			"gloss": "to change (money, job, place)",
 			"example": { "de": "Kann ich hier Geld wechseln?", "en": "Can I change money here?" },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "guenstig",
@@ -110,7 +110,7 @@
 			"pos": "adjective",
 			"gloss": "good value, inexpensive",
 			"example": { "de": "Das Angebot ist sehr günstig.", "en": "The offer is very good value." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kostenlos",
@@ -119,7 +119,7 @@
 			"gloss": "free of charge",
 			"alternatives": ["gratis"],
 			"example": { "de": "Der Eintritt ist kostenlos.", "en": "Admission is free of charge." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

@@ -120,7 +120,7 @@
 			"article": "der",
 			"gloss": "admission, entry fee",
 			"example": { "de": "Der Eintritt kostet fünf Euro.", "en": "Admission costs five euros." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

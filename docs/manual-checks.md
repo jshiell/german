@@ -66,7 +66,7 @@ Checks only a person can do. Never mark one verified without evidence.
 
 ### Verb forms (plan 69)
 
-- **Check:** the German forms of 142 verbs are right. They were written by Claude and are all `reviewed: false`, so no build shows them.
+- **Check:** the German forms of 129 verbs are right. They were written by Claude and are all `reviewed: false`, so no build shows them.
 - **Steps:** run `npm run content-report` to see what is left. Read the `forms` of each level's verbs in `content/<level>/words/` and set `reviewed` inside `forms` to `true` for the ones that are right.
 - **Expected:** each form is correct, including the auxiliary (`hat` or `ist`) and the separable or reflexive parts.
 
@@ -142,29 +142,11 @@ Checks only a person can do. Never mark one verified without evidence.
 - **Steps:** on a phone and a laptop, answer one question right and one wrong, in both light and dark schemes.
 - **Expected:** the green and red edges are clearly different at a glance.
 
-### A1 core words (plan 86)
+### Core words (plan 86)
 
-- **Check:** the German and English of 73 new A1 words are right. They were written by Claude and are all `reviewed: false`, so no build shows them.
-- **Steps:** run `npm run dev`. Read each new word's lemma, article, plural, gloss, alternatives, example and forms in `content/a1/words/`, and the `"reviewed": false` entries in `content/a1/glossary.json`. Set `reviewed` to `true` on those that are right, together with the glossary entries and other new words their examples use.
-- **Expected:** natural German, a gloss that fits one card only, and every word of a reviewed example still opens a definition in a build.
-
-### A2 core words (plan 86)
-
-- **Check:** the German and English of 45 new A2 words are right. They were written by Claude and are all `reviewed: false`, so no build shows them.
-- **Steps:** run `npm run dev`. Read each new word's lemma, article, plural, gloss, alternatives, example and forms in `content/a2/words/`, and the `"reviewed": false` entries in `content/a2/glossary.json`. Set `reviewed` to `true` on those that are right, together with the glossary entries and other new words their examples use.
-- **Expected:** natural German, a gloss that fits one card only, and every word of a reviewed example still opens a definition in a build.
-
-### B1 core words (plan 86)
-
-- **Check:** the German and English of 44 new B1 words are right. They were written by Claude and are all `reviewed: false`, so no build shows them.
-- **Steps:** run `npm run dev`. Read each new word's lemma, article, plural, gloss, alternatives, example and forms in `content/b1/words/`, and the `"reviewed": false` entries in `content/b1/glossary.json`. Set `reviewed` to `true` on those that are right, together with the glossary entries and other new words their examples use. The entries for `wandern` and `studieren` in `content/b1/glossary.json` were already unreviewed; review them too.
-- **Expected:** natural German, a gloss that fits one card only, and every word of a reviewed example still opens a definition in a build.
-
-### B2 core words (plan 86)
-
-- **Check:** the German and English of 21 new B2 words are right. They were written by Claude and are all `reviewed: false`, so no build shows them.
-- **Steps:** run `npm run dev`. Read each new word's lemma, article, plural, gloss, alternatives, example and forms in `content/b2/words/`, and the `"reviewed": false` entries in `content/b2/glossary.json`. Set `reviewed` to `true` on those that are right, together with the glossary entries and other new words their examples use.
-- **Expected:** natural German, a gloss that fits one card only, and every word of a reviewed example still opens a definition in a build.
+- **Check:** the German and English of the 183 core words are right. Claude wrote them; Claude also reviewed them on 2026-12-29 and marked them `reviewed: true` with the user's approval, so builds show them. No German speaker has checked them.
+- **Steps:** while studying, look out for a wrong article, plural, verb form or gloss, and for an example that sounds unnatural.
+- **Expected:** natural German, and a gloss that fits one card only.
 
 ## Verified
 

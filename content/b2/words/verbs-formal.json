@@ -107,7 +107,7 @@
 			"pos": "verb",
 			"gloss": "to suspect, to assume",
 			"example": { "de": "Ich vermute, dass er krank ist.", "en": "I suspect that he is ill." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "erkennen",
@@ -115,12 +115,12 @@
 			"pos": "verb",
 			"gloss": "to recognise, to realise",
 			"example": { "de": "Ich habe dich sofort erkannt.", "en": "I recognised you immediately." },
-			"reviewed": false,
+			"reviewed": true,
 			"forms": {
 				"present": ["erkennt"],
 				"past": ["erkannte"],
 				"perfect": ["hat erkannt"],
-				"reviewed": false
+				"reviewed": true
 			}
 		}
 	]

@@ -109,7 +109,7 @@
 				"de": "Ich möchte mich für den Kurs anmelden.",
 				"en": "I would like to sign up for the course."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

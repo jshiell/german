@@ -9,7 +9,7 @@
 			"article": "das",
 			"gloss": "kilo",
 			"example": { "de": "Ein Kilo Äpfel, bitte.", "en": "A kilo of apples, please." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "gramm",
@@ -18,7 +18,7 @@
 			"article": "das",
 			"gloss": "gram",
 			"example": { "de": "Ich möchte 200 Gramm Käse.", "en": "I would like 200 grams of cheese." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "liter",
@@ -28,7 +28,7 @@
 			"plural": "Liter",
 			"gloss": "litre",
 			"example": { "de": "Ein Liter Milch, bitte.", "en": "A litre of milk, please." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "meter",
@@ -38,7 +38,7 @@
 			"plural": "Meter",
 			"gloss": "metre",
 			"example": { "de": "Das Zimmer ist vier Meter lang.", "en": "The room is four metres long." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "grad",
@@ -47,7 +47,7 @@
 			"article": "der",
 			"gloss": "degree",
 			"example": { "de": "Heute sind es 20 Grad.", "en": "It is 20 degrees today." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "viel",
@@ -55,7 +55,7 @@
 			"pos": "other",
 			"gloss": "much, a lot",
 			"example": { "de": "Ich trinke viel Wasser.", "en": "I drink a lot of water." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "wenig",
@@ -63,7 +63,7 @@
 			"pos": "other",
 			"gloss": "little, not much",
 			"example": { "de": "Ich habe wenig Zeit.", "en": "I have little time." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "alle",
@@ -71,7 +71,7 @@
 			"pos": "other",
 			"gloss": "all, everyone",
 			"example": { "de": "Alle Kinder sind hier.", "en": "All the children are here." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "jeder",
@@ -80,7 +80,7 @@
 			"gloss": "every, each",
 			"alternatives": ["jede", "jedes"],
 			"example": { "de": "Jeder Tag ist schön.", "en": "Every day is nice." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "kein",
@@ -89,7 +89,7 @@
 			"gloss": "no, not a",
 			"alternatives": ["keine"],
 			"example": { "de": "Ich habe kein Auto.", "en": "I have no car." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "ein-bisschen",
@@ -98,7 +98,7 @@
 			"gloss": "a little bit",
 			"alternatives": ["bisschen"],
 			"example": { "de": "Ich spreche ein bisschen Deutsch.", "en": "I speak a little German." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

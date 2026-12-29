@@ -181,7 +181,7 @@
 			"pos": "adverb",
 			"gloss": "hardly, scarcely",
 			"example": { "de": "Ich habe kaum geschlafen.", "en": "I hardly slept." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

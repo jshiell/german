@@ -121,7 +121,7 @@
 			"plural": "Größen",
 			"gloss": "size",
 			"example": { "de": "Welche Größe haben Sie?", "en": "What size are you?" },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "bluse",
@@ -131,7 +131,7 @@
 			"plural": "Blusen",
 			"gloss": "blouse",
 			"example": { "de": "Die Bluse ist weiß.", "en": "The blouse is white." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "t-shirt",
@@ -141,7 +141,7 @@
 			"plural": "T-Shirts",
 			"gloss": "T-shirt",
 			"example": { "de": "Das T-Shirt ist blau.", "en": "The T-shirt is blue." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "anzug",
@@ -151,7 +151,7 @@
 			"plural": "Anzüge",
 			"gloss": "suit",
 			"example": { "de": "Mein Vater trägt einen Anzug.", "en": "My father is wearing a suit." },
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }

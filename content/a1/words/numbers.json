@@ -95,7 +95,7 @@
 			"gloss": "thousand",
 			"alternatives": ["eintausend"],
 			"example": { "de": "Das Auto kostet tausend Euro.", "en": "The car costs a thousand euros." },
-			"reviewed": false
+			"reviewed": true
 		},
 		{
 			"id": "million",
@@ -108,7 +108,7 @@
 				"de": "Die Stadt hat eine Million Einwohner.",
 				"en": "The city has a million inhabitants."
 			},
-			"reviewed": false
+			"reviewed": true
 		}
 	]
 }
