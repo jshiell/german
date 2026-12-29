@@ -44,7 +44,7 @@ The 224 draft grammar items and 142 draft verb-form sets still need your own rev
 
 ### Corrections
 
-53. **Glossary meanings that start "of the".** `docs/agents/content.md` allows no article in a `meaning`. Nineteen reviewed genitive entries at B1 and B2 (from films to senders) and the drafts essens and kinds start with an article. Most read "of the X, X's", where only the first half needs to go. essens, kinds and online-shops have no "X's" form to keep, and landes, motors and senders have a second "of the" later in the meaning.
+53. **Glossary meanings that start "of the".** `docs/agents/content.md` allows no article in a `meaning`. Nineteen reviewed genitive entries at B1 and B2 (from films to senders) start with an article. Most read "of the X, X's", where only the first half needs to go. online-shops has no "X's" form to keep, and landes, motors and senders have a second "of the" later in the meaning.
 
 ### Level
 

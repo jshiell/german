@@ -148,8 +148,8 @@
 			"pos": "adjective",
 			"gloss": "renewable",
 			"example": {
-				"de": "Wind ist eine erneuerbare Energie.",
-				"en": "Wind is a renewable source of energy."
+				"de": "Diese Energie ist erneuerbar.",
+				"en": "This energy is renewable."
 			},
 			"reviewed": false
 		},

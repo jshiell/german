@@ -2710,7 +2710,7 @@
 		{
 			"form": "essens",
 			"base": "Essen, genitive",
-			"meaning": "of the meal",
+			"meaning": "meal's; food's",
 			"reviewed": false
 		},
 		{
@@ -2792,7 +2792,7 @@
 		},
 		{
 			"form": "lacht",
-			"base": "lachen, ihr form",
+			"base": "lachen, er/sie and ihr form",
 			"meaning": "laugh, laughs",
 			"reviewed": false
 		},
@@ -2805,7 +2805,7 @@
 		{
 			"form": "kinds",
 			"base": "Kind, genitive",
-			"meaning": "of the child",
+			"meaning": "child's",
 			"reviewed": false
 		},
 		{
