@@ -141,6 +141,13 @@
 	<p role="alert">Level not saved: {saveError}</p>
 {/if}
 
+{#if home.value !== null && storedLevel === null}
+	<p class="status">
+		Pick your level above to start. You then get German flashcards and grammar practice to do each
+		day.
+	</p>
+{/if}
+
 {#if storeError}
 	<p role="alert">Progress storage is unavailable: {storeError}</p>
 {:else if loaded}
@@ -190,8 +197,6 @@
 			{:else}
 				<p class="status">Nothing to practise</p>
 			{/if}
-		{:else}
-			<p class="status">Choose a level to see your progress</p>
 		{/if}
 		{#if unreadable > 0}
 			<p class="status">{unreadableText}</p>

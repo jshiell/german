@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test';
+import { expect, test, type Locator, type Page } from '@playwright/test';
 import {
 	breakStorage,
 	repairStorage,
@@ -328,7 +328,12 @@ test('without a chosen level the home page shows the streak and asks for a level
 
 	await expect(page.getByTestId('dashboard')).toBeVisible();
 	await expect(page.getByTestId('streak')).toHaveText('Streak: 0 days');
-	await expect(page.getByText('Choose a level to see your progress')).toBeVisible();
+	const start = page.getByText(
+		'Pick your level above to start. You then get German flashcards and grammar practice to do each day.'
+	);
+	await expect(start).toBeVisible();
+	const top = async (target: Locator) => (await target.boundingBox())!.y;
+	expect(await top(start)).toBeLessThan(await top(page.getByTestId('streak')));
 	await expect(page.getByTestId('flashcards-progress')).toHaveCount(0);
 	await expect(page.getByTestId('grammar-progress')).toHaveCount(0);
 	await expect(page.getByRole('link', { name: /^(Study|Practise)/ })).toHaveCount(0);

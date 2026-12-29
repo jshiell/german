@@ -723,7 +723,13 @@ test.describe('secondary buttons, feedback and the session summary', () => {
 		await page.goto('/');
 		await expect(page.getByTestId('streak')).toBeVisible();
 		expect(
-			parseFloat(await edge(page.getByText('Choose a level to see your progress')))
+			parseFloat(
+				await edge(
+					page.getByText(
+						'Pick your level above to start. You then get German flashcards and grammar practice to do each day.'
+					)
+				)
+			)
 		).toBeGreaterThan(0);
 
 		await page.goto('/settings');
