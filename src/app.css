@@ -8,6 +8,8 @@
 	--on-accent: #ffffff;
 	--error: #b3261e;
 	--success: #1e6b34;
+	--success-bg: #e6f4ea;
+	--error-bg: #fdeceb;
 	--space-1: 0.25rem;
 	--space-2: 0.5rem;
 	--space-3: 1rem;
@@ -29,6 +31,8 @@
 		--on-accent: #0b1220;
 		--error: #ff8a80;
 		--success: #7dd69b;
+		--success-bg: #17301f;
+		--error-bg: #3a1f1d;
 	}
 }
 
@@ -195,10 +199,12 @@ summary {
 
 .feedback.right {
 	border-left-color: var(--success);
+	background: var(--success-bg);
 }
 
 .feedback.wrong {
 	border-left-color: var(--error);
+	background: var(--error-bg);
 }
 
 .typed {

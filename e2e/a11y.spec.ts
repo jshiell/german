@@ -199,6 +199,11 @@ for (const colorScheme of ['light', 'dark'] as const) {
 
 				await expect(page.getByTestId('feedback')).toHaveText('Correct');
 				await expectNoViolations(page);
+
+				await page.getByRole('button', { name: 'Next' }).click();
+				await page.getByRole('button', { name: 'der', exact: true }).click();
+				await expect(page.getByTestId('feedback')).toContainText('Wrong.');
+				await expectNoViolations(page);
 			});
 
 			test('a grammar typed gap, its feedback, a choice gap and the finished session', async ({
