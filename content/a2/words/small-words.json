@@ -7,6 +7,7 @@
 			"lemma": "trotzdem",
 			"pos": "adverb",
 			"gloss": "nevertheless",
+			"alternatives": ["dennoch"],
 			"example": {
 				"de": "Es regnet, aber wir gehen trotzdem spazieren.",
 				"en": "It is raining, but we are going for a walk anyway."

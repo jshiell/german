@@ -117,6 +117,7 @@
 			"lemma": "kostenlos",
 			"pos": "adjective",
 			"gloss": "free of charge",
+			"alternatives": ["gratis"],
 			"example": { "de": "Der Eintritt ist kostenlos.", "en": "Admission is free of charge." },
 			"reviewed": false
 		}

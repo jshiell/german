@@ -150,7 +150,14 @@ describe('seed content', () => {
 		['B1', 'leisure', 'ausleihen', 'leihen'],
 		['B2', 'business', 'unternehmen', 'die Firma'],
 		['B2', 'connectors-adverbs', 'dennoch', 'trotzdem'],
-		['B2', 'comparison', 'andererseits', 'dagegen']
+		['B2', 'comparison', 'andererseits', 'dagegen'],
+		['A1', 'personal', 'nachname', 'der Familienname'],
+		['A2', 'small-words', 'trotzdem', 'dennoch'],
+		['A2', 'adverbs', 'zusammen', 'gemeinsam'],
+		['A2', 'places', 'offen-geoeffnet', 'geöffnet'],
+		['A2', 'money', 'kostenlos', 'gratis'],
+		['B1', 'opinions', 'ueberlegen', 'sich überlegen'],
+		['B1', 'relationships', 'gemeinsam', 'zusammen']
 	];
 
 	it.each(SYNONYMS)('accepts %s %s %s answered with %s', (level, topic, id, answer) => {

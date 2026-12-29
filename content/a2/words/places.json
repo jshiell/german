@@ -135,6 +135,7 @@
 			"lemma": "offen",
 			"pos": "adjective",
 			"gloss": "open (not closed)",
+			"alternatives": ["geöffnet"],
 			"example": { "de": "Das Geschäft ist heute offen.", "en": "The shop is open today." },
 			"reviewed": false
 		},

@@ -179,6 +179,7 @@
 			"lemma": "gemeinsam",
 			"pos": "adjective",
 			"gloss": "together; shared",
+			"alternatives": ["zusammen"],
 			"example": { "de": "Wir kochen gemeinsam.", "en": "We cook together." },
 			"reviewed": false
 		}

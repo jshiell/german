@@ -72,6 +72,7 @@
 			"lemma": "zusammen",
 			"pos": "other",
 			"gloss": "together",
+			"alternatives": ["gemeinsam"],
 			"example": { "de": "Wir lernen zusammen.", "en": "We study together." },
 			"reviewed": true
 		},

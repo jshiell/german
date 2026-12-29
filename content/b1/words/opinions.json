@@ -150,7 +150,7 @@
 			"lemma": "überlegen",
 			"pos": "verb",
 			"gloss": "to think about, to consider",
-			"alternatives": ["nachdenken"],
+			"alternatives": ["nachdenken", "sich überlegen"],
 			"example": { "de": "Ich muss noch überlegen.", "en": "I still have to think about it." },
 			"reviewed": false
 		},

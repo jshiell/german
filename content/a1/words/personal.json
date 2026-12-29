@@ -19,6 +19,7 @@
 			"article": "der",
 			"plural": "Nachnamen",
 			"gloss": "surname",
+			"alternatives": ["der Familienname"],
 			"example": { "de": "Wie ist Ihr Nachname?", "en": "What is your surname?" },
 			"reviewed": false
 		},
