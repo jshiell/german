@@ -9,10 +9,10 @@ import type { Extra } from '#lib/scheduling/allowance.ts';
 import type { Limits } from '#lib/scheduling/limits.ts';
 import { queueWithin } from '#lib/scheduling/queue.ts';
 import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
-import { runtimeTimeZone } from '#lib/time/day.ts';
+import { runtimeTimeZone, startOfNextDay } from '#lib/time/day.ts';
 
 export interface StudyCounts {
-	/** Cards the level's queue holds: due plus the new ones still allowed today. */
+	/** Cards the level's queue holds: due today plus the new ones still allowed today. */
 	cards: number;
 	/** Points the level's queue holds. */
 	points: number;
@@ -53,8 +53,9 @@ export function studyCounts({
 		newPerDay: limits?.cards,
 		timeZone
 	});
+	const dueBefore = startOfNextDay(now, timeZone);
 	const queuedCards = (entries: FlashCard[]) =>
-		queueWithin({ entries, records, now, allowance }).length;
+		queueWithin({ entries, records, dueBefore, allowance }).length;
 
 	let firstDeck: StudyCounts['firstDeck'];
 	for (const deck of decks) {

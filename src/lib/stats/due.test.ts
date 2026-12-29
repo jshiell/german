@@ -129,10 +129,18 @@ describe('studyCounts', () => {
 		expect(counts.firstDeck?.cards).toBe(4);
 	});
 
+	it('counts a card due later today', () => {
+		const content = contentOf([deck('food', 1)]);
+
+		const counts = studyCounts(input(content, [cardRecord('food0', now + HOUR)]));
+
+		expect(counts.cards).toBe(2);
+	});
+
 	it('counts a due card and leaves a not-yet-due one out', () => {
 		const content = contentOf([deck('food', 1)]);
 		const records = [cardRecord('food0', now - HOUR)];
-		const notDue = [cardRecord('food0', now + HOUR)];
+		const notDue = [cardRecord('food0', now + 24 * HOUR)];
 
 		// de-en is stored, so only the new en-de card is left when it is not due.
 		expect(studyCounts(input(content, records)).cards).toBe(2);
@@ -172,8 +180,12 @@ describe('studyCounts', () => {
 	it('skips a first deck with nothing to study', () => {
 		const content = contentOf([deck('food', 1), deck('home', 1)]);
 		const records = [
-			cardRecord('food0', now + HOUR),
-			{ ...cardRecord('food0', now + HOUR), key: 'card:food0:en-de', direction: 'en-de' as const },
+			cardRecord('food0', now + 24 * HOUR),
+			{
+				...cardRecord('food0', now + 24 * HOUR),
+				key: 'card:food0:en-de',
+				direction: 'en-de' as const
+			},
 			cardRecord('home0', now - HOUR)
 		];
 
@@ -186,8 +198,12 @@ describe('studyCounts', () => {
 	it('has no first deck when nothing is due or new', () => {
 		const content = contentOf([deck('food', 1)]);
 		const records = [
-			cardRecord('food0', now + HOUR),
-			{ ...cardRecord('food0', now + HOUR), key: 'card:food0:en-de', direction: 'en-de' as const }
+			cardRecord('food0', now + 24 * HOUR),
+			{
+				...cardRecord('food0', now + 24 * HOUR),
+				key: 'card:food0:en-de',
+				direction: 'en-de' as const
+			}
 		];
 
 		const counts = studyCounts(input(content, records));
@@ -199,7 +215,7 @@ describe('studyCounts', () => {
 		const content = contentOf([deck('food', 6), deck('home', 6)]);
 		const records = [
 			cardRecord('food0', now - HOUR),
-			cardRecord('food1', now + HOUR),
+			cardRecord('food1', now + 24 * HOUR),
 			{ ...cardRecord('food2', now - HOUR), suspended: true },
 			cardRecord('home0', now - HOUR)
 		];
@@ -305,8 +321,10 @@ describe('the runtime time zone in studyCounts', () => {
 			return formats.mock.calls.length;
 		};
 
-		// Ten first reviews and today for the cards, then today for the points.
-		expect([formatsFor(1), formatsFor(5)]).toEqual([12, 12]);
+		// The log and the end of today are each read once, not once per deck.
+		const once = formatsFor(1);
+		expect(once).toBeGreaterThan(0);
+		expect(formatsFor(5)).toBe(once);
 	});
 
 	it('is looked up once', () => {

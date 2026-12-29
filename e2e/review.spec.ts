@@ -1,5 +1,13 @@
 import { expect, test } from '@playwright/test';
-import { breakStorage, gradeCards, makeCardsDue, repairStorage } from './seed.ts';
+import {
+	breakStorage,
+	gradeCards,
+	importRecords,
+	makeCardsDue,
+	repairStorage,
+	scheduledBrot,
+	SEED_TIME
+} from './seed.ts';
 
 test('the empty review page links back home, first on the page', async ({ page }) => {
 	await page.goto('/review');
@@ -20,6 +28,19 @@ test('due cards are reviewed and then nothing is left', async ({ page }) => {
 	await expect(page.getByTestId('reviewed')).toHaveText('4 reviewed');
 	await page.reload();
 	await expect(page.getByText('Nothing to review')).toBeVisible();
+});
+
+test.describe('in UTC', () => {
+	test.use({ timezoneId: 'UTC' });
+
+	test('a card due later today is offered now', async ({ page }) => {
+		await page.clock.setFixedTime(new Date(SEED_TIME));
+		await importRecords(page, [scheduledBrot(1, '2026-06-01T18:00:00.000Z')]);
+
+		await page.goto('/review');
+
+		await expect(page.getByTestId('progress')).toHaveText('1 item left');
+	});
 });
 
 test('a due point is reviewed among the cards, and repeats with its next sentence', async ({

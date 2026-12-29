@@ -3,6 +3,7 @@ import { cardsForDeck, type FlashCard } from '#lib/flashcards/cards.ts';
 import { pointEntry, type PointEntry } from '#lib/grammar/points.ts';
 import type { ProgressRecord } from '#lib/progress/schema.ts';
 import { queueWithin } from '#lib/scheduling/queue.ts';
+import { runtimeTimeZone, startOfNextDay } from '#lib/time/day.ts';
 
 /** A card or a grammar point, as the mixed review session holds them. */
 export type ReviewItem =
@@ -22,19 +23,28 @@ export function reviewItems(content: Content): ReviewItem[] {
 
 /** Every card and point with a schedule that Review would ever offer, however far ahead it is due. */
 export function scheduledReviews(content: Content, records: ProgressRecord[]): ReviewItem[] {
-	// With no upper bound on `now`, the queue holds everything.
-	return buildReviewQueue({ content, records, now: Number.POSITIVE_INFINITY });
+	return reviewsDueBefore(content, records, Number.POSITIVE_INFINITY);
 }
 
-/** Every due card and point of every level, earliest first. Nothing new. */
+/** Every card and point of every level due today, earliest first. Nothing new. */
 export function buildReviewQueue({
 	content,
 	records,
-	now
+	now,
+	timeZone = runtimeTimeZone()
 }: {
 	content: Content;
 	records: ProgressRecord[];
 	now: number;
+	timeZone?: string;
 }): ReviewItem[] {
-	return queueWithin({ entries: reviewItems(content), records, now, allowance: 0 });
+	return reviewsDueBefore(content, records, startOfNextDay(now, timeZone));
+}
+
+function reviewsDueBefore(
+	content: Content,
+	records: ProgressRecord[],
+	dueBefore: number
+): ReviewItem[] {
+	return queueWithin({ entries: reviewItems(content), records, dueBefore, allowance: 0 });
 }

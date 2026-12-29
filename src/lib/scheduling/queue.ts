@@ -1,6 +1,6 @@
 import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
 import { parseSchedule } from '#lib/scheduling/schedule.ts';
-import { dayKey, runtimeTimeZone } from '#lib/time/day.ts';
+import { dayKey, runtimeTimeZone, startOfNextDay } from '#lib/time/day.ts';
 
 const NEW_STATE = 0;
 
@@ -82,16 +82,19 @@ export function newAllowance({
 	return Math.max(0, newPerDay + extra - newItemsToday(log, records, keyPrefix, now, timeZone));
 }
 
-/** Due items by due time, then new items in order up to `allowance`. Suspended items are skipped. */
+/**
+ * Items due today by due time, then new items in order up to `allowance`. Suspended items are
+ * skipped. `dueBefore` is the first instant that is not due.
+ */
 export function queueWithin<T extends { key: string }>({
 	entries,
 	records,
-	now,
+	dueBefore,
 	allowance
 }: {
 	entries: T[];
 	records: ProgressRecord[];
-	now: number;
+	dueBefore: number;
 	allowance: number;
 }): T[] {
 	const byKey = new Map(records.map((record) => [record.key, record]));
@@ -105,7 +108,7 @@ export function queueWithin<T extends { key: string }>({
 			continue;
 		}
 		const dueAt = parseSchedule(record?.schedule)!.dueAt.getTime();
-		if (dueAt <= now) due.push({ entry, dueAt });
+		if (dueAt < dueBefore) due.push({ entry, dueAt });
 	}
 	due.sort((a, b) => a.dueAt - b.dueAt);
 	return [...due.map(({ entry }) => entry), ...fresh.slice(0, allowance)];
@@ -123,5 +126,5 @@ export function buildKeyedQueue<T extends { key: string }>({
 	timeZone = runtimeTimeZone()
 }: KeyedQueueInput<T>): T[] {
 	const allowance = newAllowance({ records, log, now, keyPrefix, newPerDay, extra, timeZone });
-	return queueWithin({ entries, records, now, allowance });
+	return queueWithin({ entries, records, dueBefore: startOfNextDay(now, timeZone), allowance });
 }

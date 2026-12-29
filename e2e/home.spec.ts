@@ -115,15 +115,30 @@ test.describe('progress and what to study', () => {
 		);
 	});
 
-	test('a point answered right leaves the count and counts as started', async ({ page }) => {
-		await chooseLevel(page, 'A1');
-		await reviewHaben(page);
-		await page.goto('/');
+	test.describe('in UTC', () => {
+		test.use({ timezoneId: 'UTC' });
 
-		await expect(page.getByTestId('grammar-progress')).toHaveText(
-			'Grammar: 1 of 2 points started, 0 learned, 1 to study'
-		);
-		await expect(page.getByRole('link', { name: 'Practise 1 point' })).toBeVisible();
+		test('a point answered right leaves the count and counts as started', async ({ page }) => {
+			await page.clock.setFixedTime(new Date(SEED_TIME));
+			await chooseLevel(page, 'A1');
+			await reviewHaben(page);
+			await page.goto('/');
+
+			// One right answer brings the point back the same day, so it is still to study.
+			await expect(page.getByTestId('grammar-progress')).toHaveText(
+				'Grammar: 1 of 2 points started, 0 learned, 2 to study'
+			);
+			await expect(page.getByRole('link', { name: 'Practise 2 points' })).toBeVisible();
+
+			// A second right answer moves it to a later day.
+			await reviewHaben(page);
+			await page.goto('/');
+
+			await expect(page.getByTestId('grammar-progress')).toHaveText(
+				'Grammar: 1 of 2 points started, 0 learned, 1 to study'
+			);
+			await expect(page.getByRole('link', { name: 'Practise 1 point' })).toBeVisible();
+		});
 	});
 
 	test('counts no new items when both daily limits are 0', async ({ page }) => {

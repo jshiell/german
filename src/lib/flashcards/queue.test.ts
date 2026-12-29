@@ -97,9 +97,18 @@ describe('buildQueue', () => {
 		]);
 	});
 
-	it('leaves out a card that is not yet due', () => {
+	it('offers a card due later today', () => {
 		const cards = deckCards(1);
 		const records = [dueAt('card:w0:de-en', now + HOUR)];
+		expect(keys(buildQueue({ cards, records, log: [], now, timeZone }))).toEqual([
+			'card:w0:de-en',
+			'card:w0:en-de'
+		]);
+	});
+
+	it('leaves out a card that is not yet due', () => {
+		const cards = deckCards(1);
+		const records = [dueAt('card:w0:de-en', now + 24 * HOUR)];
 		expect(keys(buildQueue({ cards, records, log: [], now, timeZone }))).toEqual(['card:w0:en-de']);
 	});
 

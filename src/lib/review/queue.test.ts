@@ -68,7 +68,7 @@ function record(key: string, hours: number, suspended = false): ProgressRecord {
 }
 
 const keys = (records: ProgressRecord[]) =>
-	buildReviewQueue({ content, records, now }).map(({ key }) => key);
+	buildReviewQueue({ content, records, now, timeZone: 'UTC' }).map(({ key }) => key);
 
 describe('buildReviewQueue', () => {
 	it('returns due cards and points from every level, earliest first', () => {
@@ -89,10 +89,14 @@ describe('buildReviewQueue', () => {
 	it('guard: leaves out new, suspended and not-yet-due items', () => {
 		const records = [
 			record('card:brot:de-en', -1, true),
-			record('card:zuerst:de-en', 1),
+			record('card:zuerst:de-en', 24),
 			record('point:sein', -1)
 		];
 
 		expect(keys(records)).toEqual(['point:sein']);
+	});
+
+	it('returns an item due later today', () => {
+		expect(keys([record('card:zuerst:de-en', 1)])).toEqual(['card:zuerst:de-en']);
 	});
 });

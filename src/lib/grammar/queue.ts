@@ -14,7 +14,7 @@ export interface PointQueueInput {
 	timeZone?: string;
 }
 
-/** Due points by due time, then new points in content order up to the day's allowance (`point:` log keys only). */
+/** Points due today by due time, then new points in content order up to the day's allowance (`point:` log keys only). */
 export function buildPointQueue({
 	points,
 	records,
