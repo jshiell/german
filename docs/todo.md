@@ -4,10 +4,6 @@ Proposals from a technical, language, UX and feature review at `021fedb` on 2026
 
 **How it was checked.** The code and content were read, part of the unit suite was run, and the built app was driven in Chromium with screenshots at phone and desktop width. "Reproduced" means seen happening; the rest comes from reading the source. Not run: `npm run verify`, the full e2e suite, the Docker image, a real phone, or a screen reader. Judgements about CEFR level come from general knowledge of the Goethe lists, not from checking a list.
 
-## Suggested order
-
-1. Item 32 (core vocabulary): the largest gain for a learner, and the most writing.
-
 ## Technical review
 
 ### Bugs
@@ -42,9 +38,9 @@ Sound; no restructuring is needed. Merging, sync, day arithmetic across clock ch
 
 ## Language review
 
-The German is very good. No wrong article, plural or verb form was found, and no choice question has a distractor that is also correct. The weaknesses are everyday words with no card and some examples above their level.
+The German is very good. No wrong article, plural or verb form was found, and no choice question has a distractor that is also correct. The weakness is some examples above their level.
 
-The 224 draft grammar items and 129 draft verb-form sets still need your own review (`docs/manual-checks.md`).
+The 224 draft grammar items and 142 draft verb-form sets still need your own review, as do the 183 words added by plan 86 (`docs/manual-checks.md`).
 
 ### Corrections
 
@@ -55,23 +51,11 @@ The 224 draft grammar items and 129 draft verb-form sets still need your own rev
 30. **Simplify examples that are above their level.**
     - A1: Geburtstag (Perfekt and dative), Junge (weak noun), regnen ("Morgen soll es regnen"), links (a wenn clause; use "Gehen Sie nach links."). The examples for Obst, Stunde, Monat, Woche, Jahr, kurz and Friseur are stilted.
     - A2: beginnen and schließen use the simple past, taught at B1. The A2 verb-form drafts ask for past forms too, so decide whether that is intended.
-    - B1: Kultur, König (causative lassen), erledigen, `n-declension-mensch`. The words sodass, indem and falls are B1 cards, but their grammar point is B2. Preisnachlass duplicates Rabatt; Ermäßigung would be more useful.
+    - B1: Kultur, König (causative lassen), erledigen, `n-declension-mensch`. The words sodass, indem and falls are B1 cards, but their grammar point is B2. Preisnachlass duplicates Rabatt; Ermäßigung now has its own card.
 31. **Everyday words placed late.** Many A1 words are at A2: geben, finden, helfen, fragen, stehen, liegen, suchen, bleiben, wollen, mit, für, von, zu, nach, aus, bei, auch, nur, dann, noch, schon, Toilette, Fahrkarte, Post, Polizei. At B1 but easier: ausfüllen, Unterschrift, Einladung, breit, backen, Glück. Before moving any, check what happens to stored progress; ids must stay the same and never be reused.
 
 ### Coverage
 
-32. **Add the core words that have no card at any level.** Checked against all 1725 words.
-    - **A1, personal details:** Vorname, Nachname, Alter, Hausnummer, Postleitzahl, Geburtsort, verheiratet, ledig, geschieden, unterschreiben.
-    - **A1, quantities:** Euro, Cent, Kilo, Gramm, Liter, Meter, Grad, tausend, Million, viel, wenig, alle, jeder, kein, bisschen.
-    - **A1, things and people:** Farbe, Größe, Wort, Text, Land, Herr, Dame, Anfang, Ende, Anruf, Radio, Papier, Bleistift, S-Bahn, U-Bahn, Baby, Großeltern, Kindergarten, Großbritannien, Türkei, USA, Europa.
-    - **A1, food, clothes and body:** Wurst, Schinken, Birne, Banane, Eis, Öl, Pizza, Schokolade, Bluse, T-Shirt, Anzug, Zahn, Hals, Knie, Gesicht.
-    - **A1, verbs and others:** studieren, fernsehen, aussehen, kennenlernen, holen, tun, rauchen, frei, fertig, natürlich, genau.
-    - **A2, nouns:** Tier, Seite, Beispiel, Kleidung, Licht, Gruppe, Information, Anzeige, Eintritt, Pass, Werkstatt.
-    - **A2, verbs:** (sich) anmelden, mitbringen, mitnehmen, wechseln, reparieren, funktionieren, planen, wünschen, hoffen, duschen, wandern, lachen, untersuchen.
-    - **A2, adjectives and adverbs:** offen (open), geschlossen, besetzt, günstig, hoch, stark, schwach, böse, toll, bequem, sympathisch, kostenlos, selten, meistens, sofort, draußen, zurück, früher, übermorgen, überall, sonst.
-    - **B1, nouns:** Thema, Regel, Lebensmittel, Produkt, Projekt, Situation, Kontakt, Ereignis, Schaden, Panne, Überweisung, Bescheinigung, Beratung, Reklamation, Ermäßigung, Geburt, Tod, Jugendliche, Erwachsene, Rentner.
-    - **B1, verbs and others:** überlegen, besprechen, versprechen, reagieren, überraschen, informieren, bestätigen, merken, verlassen, verpassen, lügen, schaffen, aufpassen, ausleihen, einverstanden, dringend, gemeinsam, verantwortlich, vernünftig, schlimm, schriftlich, mündlich, nämlich, kaum.
-    - **B2:** Herausforderung, Maßnahme, Zusammenhang, Unternehmen, Kompromiss, Leistung, Gelegenheit, Zustand, Bildung, Gegenteil, Standpunkt, Umweltschutz, vermuten, erkennen, vereinbaren, sinken, dennoch, andererseits, nachhaltig, erneuerbar, effizient.
 33. **Add the missing grammar points.**
     - A1: um, am and im with times; the imperative; müssen (already an A1 word) and wollen. All are at A2 now.
     - A2 or B1: the superlative before a noun (der schnellste Zug), which no level teaches.
