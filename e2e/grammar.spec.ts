@@ -234,6 +234,11 @@ async function answerTyped(page: Page, sentence: string, answer: string) {
 	await page.getByRole('button', { name: 'Next' }).click();
 }
 
+/** Leaves the introduction that mixed practice shows before a new point. */
+async function startPoint(page: Page) {
+	await page.getByRole('button', { name: 'Start' }).click();
+}
+
 test('level practice asks for a level when none is chosen', async ({ page }) => {
 	await page.goto('/grammar/practice');
 
@@ -247,7 +252,9 @@ test('level practice runs the due points to a summary, then has nothing left', a
 	await page.goto('/grammar/practice');
 
 	await expect(page.getByRole('heading', { level: 1, name: 'Grammar practice' })).toBeVisible();
+	await startPoint(page);
 	await answerTyped(page, 'Ich ___ Hunger.', 'habe');
+	await startPoint(page);
 	await answerTyped(page, 'Ich ___ müde.', 'bin');
 	await answerTyped(page, 'Ich ___ Hunger.', 'habe');
 	await expect(page.getByTestId('sentence')).toHaveText('Du ___ mein Freund.');
@@ -265,7 +272,9 @@ test('level practice runs the due points to a summary, then has nothing left', a
 async function finishLevelPractice(page: Page) {
 	await chooseLevel(page, 'A1');
 	await page.goto('/grammar/practice');
+	await startPoint(page);
 	await answerTyped(page, 'Ich ___ Hunger.', 'habe');
+	await startPoint(page);
 	await answerTyped(page, 'Ich ___ müde.', 'bin');
 	await answerTyped(page, 'Ich ___ Hunger.', 'habe');
 	await page.getByRole('group', { name: 'Options' }).getByRole('button', { name: 'bist' }).click();
@@ -308,6 +317,7 @@ test('level practice queues only the points not yet answered', async ({ page }) 
 	await expect(page.getByTestId('reviewed')).toHaveText('2 reviewed');
 
 	await page.goto('/grammar/practice');
+	await startPoint(page);
 
 	await expect(page.getByTestId('sentence')).toHaveText('Ich ___ müde.');
 });
@@ -343,9 +353,11 @@ test.describe('asking for more points', () => {
 		await expect(page.getByText('Nothing to practise')).toBeVisible();
 
 		await page.getByRole('button', { name: 'Practise more (up to 5)' }).click();
+		await startPoint(page);
 
 		await expect(page.getByTestId('sentence')).toBeVisible();
 		await page.reload();
+		await startPoint(page);
 		await expect(page.getByTestId('sentence')).toBeVisible();
 	});
 
@@ -542,6 +554,7 @@ test('a grammar limit of 0 offers no new points until more are asked for', async
 
 	await expect(page.getByText('Nothing to practise')).toBeVisible();
 	await page.getByRole('button', { name: 'Practise more (up to 5)' }).click();
+	await startPoint(page);
 	await expect(page.getByRole('button', { name: 'Check' })).toBeVisible();
 });
 
@@ -565,7 +578,7 @@ test('an answer that cannot be saved stays in the box, and can be checked again'
 });
 
 test('a failed save is in view from the button that was pressed', async ({ page }) => {
-	await page.setViewportSize({ width: 375, height: 250 });
+	await page.setViewportSize({ width: 375, height: 220 });
 	await page.goto('/grammar/e2e-sein/practice');
 	await page.getByLabel('Answer').fill('bist');
 	await page.getByRole('button', { name: 'Check' }).click();
@@ -596,4 +609,50 @@ test('mixed practice counts the points left', async ({ page }) => {
 	await page.goto('/grammar/practice');
 
 	await expect(page.getByTestId('progress')).toHaveText('2 points left');
+});
+
+const HABEN = 'haben in the present tense';
+const SEIN = 'sein in the present tense';
+
+test('a new point is introduced before it is asked about', async ({ page }) => {
+	await chooseLevel(page, 'A1');
+	await page.goto('/grammar/practice');
+
+	await expect(page.getByRole('heading', { level: 2, name: HABEN })).toBeVisible();
+	await expect(page.getByTestId('sentence')).toHaveCount(0);
+	await expect(page.getByTestId('progress')).toHaveText('2 points left');
+	const start = page.getByRole('button', { name: 'Start' });
+	await expect(start).toBeFocused();
+	await expect(start).toHaveAccessibleDescription(/ich habe, du hast\..*what you have\./);
+
+	await start.click();
+
+	await expect(page.getByTestId('sentence')).toHaveText('Ich ___ Hunger.');
+	await expect(page.getByLabel('Answer')).toBeFocused();
+});
+
+test('guard: practice of one point, chosen from its page, has no introduction', async ({
+	page
+}) => {
+	await page.goto('/grammar/e2e-haben/practice');
+
+	await expect(page.getByTestId('sentence')).toBeVisible();
+	await expect(page.getByRole('button', { name: 'Start' })).toHaveCount(0);
+});
+
+test.describe('the introduction on a small screen', () => {
+	test.use({ viewport: { width: 375, height: 220 } });
+
+	test('shows the title of each new point, from the top or after Next', async ({ page }) => {
+		await chooseLevel(page, 'A1');
+		await page.goto('/grammar/practice');
+		await expect(page.getByRole('button', { name: 'Start' })).toBeFocused();
+		await expect(page.getByRole('heading', { level: 2, name: HABEN })).toBeInViewport();
+
+		await page.getByRole('button', { name: 'Start' }).click();
+		await answerTyped(page, 'Ich ___ Hunger.', 'habe');
+
+		await expect(page.getByRole('button', { name: 'Start' })).toBeFocused();
+		await expect(page.getByRole('heading', { level: 2, name: SEIN })).toBeInViewport();
+	});
 });

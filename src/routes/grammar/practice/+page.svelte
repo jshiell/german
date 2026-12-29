@@ -19,6 +19,7 @@
 			queueFor={(input) => buildPointQueue({ points: pointsForLevel(content, level), ...input })}
 			emptyText="Nothing to practise"
 			moreStep={POINTS_STEP}
+			introduce
 		/>
 	{/snippet}
 </WithLevel>

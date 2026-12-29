@@ -173,7 +173,9 @@ test('offers no grammar practice once every point has graduated', async ({ page 
 		['Ich ___ müde.', 'bin'],
 		['Ich ___ Hunger.', 'habe']
 	];
-	for (const [sentence, answer] of typedAnswers) {
+	for (const [index, [sentence, answer]] of typedAnswers.entries()) {
+		// The first two are each a new point, introduced before it is asked about.
+		if (index < 2) await page.getByRole('button', { name: 'Start' }).click();
 		await expect(page.getByTestId('sentence')).toHaveText(sentence);
 		await page.getByLabel('Answer').fill(answer);
 		await page.getByRole('button', { name: 'Check' }).click();

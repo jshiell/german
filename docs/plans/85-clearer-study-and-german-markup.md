@@ -65,3 +65,5 @@ New language tests go in `e2e/lang.spec.ts`. They assert the `lang` attribute, w
 - Unchanged text, guarded by cycle 4: `e2e/word-order.spec.ts:63`, `e2e/verb-forms.spec.ts:81`, `e2e/flashcards.spec.ts:269`, `:304`, `:376`, `e2e/grammar.spec.ts:159`.
 
 ## Deviations
+
+- "Introduce a new grammar point before testing it": `preventScroll` alone leaves the title off screen when the page is already scrolled or very low, so the introduction also scrolls its heading into view. The small-screen test is 220px high and covers the introduction after Next too.

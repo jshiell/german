@@ -321,6 +321,27 @@ test('a held Enter does not move past grammar feedback', async ({ page }) => {
 	await expect(page.getByTestId('feedback')).toHaveCount(0);
 });
 
+test('a held Enter on Next does not skip the next point’s introduction', async ({ page }) => {
+	await page.goto('/settings');
+	await page.getByRole('radio', { name: 'A1' }).check();
+	await expect(page.getByText('Level saved')).toBeVisible();
+	await page.goto('/grammar/practice');
+	const start = page.getByRole('button', { name: 'Start' });
+	await expect(start).toBeFocused();
+	await page.keyboard.press('Enter');
+	await expect(page.getByRole('textbox', { name: 'Answer' })).toBeFocused();
+	await page.keyboard.type('habe');
+	await page.keyboard.press('Enter');
+	await expect(page.getByRole('button', { name: 'Next' })).toBeFocused();
+
+	await page.keyboard.down('Enter');
+	await expect(start).toBeFocused();
+	await page.keyboard.down('Enter');
+
+	await expect(start).toBeVisible();
+	await page.keyboard.up('Enter');
+});
+
 test('the three verb forms can be typed with the keyboard alone', async ({ page }) => {
 	await page.goto('/flashcards/b1-verbs/study');
 	const reveal = page.getByRole('button', { name: 'Reveal' });

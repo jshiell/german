@@ -2,6 +2,7 @@
 	import { onMount } from 'svelte';
 	import { currentItem, summary } from '#lib/study/session.ts';
 	import GapExercise from '#lib/grammar/GapExercise.svelte';
+	import PointIntro from '#lib/grammar/PointIntro.svelte';
 	import { storedReps, type PointEntry } from '#lib/grammar/points.ts';
 	import { plural } from '#lib/plural.ts';
 	import { reviewPoint } from '#lib/grammar/review.ts';
@@ -13,7 +14,8 @@
 	let {
 		queueFor,
 		emptyText,
-		moreStep
+		moreStep,
+		introduce = false
 	}: {
 		queueFor: (input: {
 			records: ProgressRecord[];
@@ -25,6 +27,8 @@
 		emptyText: string;
 		/** Points added per "more" request; leave out where asking for more makes no sense. */
 		moreStep?: number;
+		/** Show a new point’s explanation before its first question. */
+		introduce?: boolean;
 	} = $props();
 
 	const study = createStudySession<PointEntry, { dueAt: number; reps: number }>({
@@ -39,6 +43,11 @@
 	let reps = $derived(storedReps(study.records));
 
 	const entry = $derived(study.session ? currentItem(study.session) : undefined);
+	/** Keys whose introduction has been read, as a wrong answer leaves a point new until Next. */
+	let started = $state<string[]>([]);
+	const introducing = $derived(
+		introduce && entry !== undefined && study.isNew(entry.key) && !started.includes(entry.key)
+	);
 
 	onMount(() => study.start());
 </script>
@@ -63,11 +72,19 @@
 	<p class="muted" data-testid="progress">
 		{plural(study.session?.queue.length ?? 0, 'point')} left
 	</p>
-	<GapExercise
-		{entry}
-		reps={reps[entry.key] ?? 0}
-		grade={study.grade}
-		onreps={(key, count) => (reps = { ...reps, [key]: count })}
-		advance={study.advance}
-	/>
+	{#if introducing}
+		<PointIntro
+			title={entry.point.title}
+			explanation={entry.point.explanation}
+			onstart={() => (started = [...started, entry.key])}
+		/>
+	{:else}
+		<GapExercise
+			{entry}
+			reps={reps[entry.key] ?? 0}
+			grade={study.grade}
+			onreps={(key, count) => (reps = { ...reps, [key]: count })}
+			advance={study.advance}
+		/>
+	{/if}
 {/if}

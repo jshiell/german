@@ -184,6 +184,15 @@ for (const colorScheme of ['light', 'dark'] as const) {
 				await expectNoViolations(page);
 			});
 
+			test('the introduction to a new grammar point', async ({ page }) => {
+				await page.goto('/settings');
+				await page.getByRole('radio', { name: 'A1' }).check();
+				await expect(page.getByText('Level saved')).toBeVisible();
+				await page.goto('/grammar/practice');
+				await expect(page.getByRole('button', { name: 'Start' })).toBeFocused();
+				await expectNoViolations(page);
+			});
+
 			test('gender drill feedback', async ({ page }) => {
 				await page.goto('/flashcards/a1-food/gender');
 				await page.getByRole('button', { name: 'das', exact: true }).click();
