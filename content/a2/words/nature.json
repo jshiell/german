@@ -118,6 +118,19 @@
 				"en": "The temperature falls below zero degrees."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "tier",
+			"lemma": "Tier",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Tiere",
+			"gloss": "animal",
+			"example": {
+				"de": "Das Tier ist sehr klein.",
+				"en": "The animal is very small."
+			},
+			"reviewed": false
 		}
 	]
 }

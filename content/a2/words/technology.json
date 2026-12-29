@@ -112,6 +112,22 @@
 			"gloss": "charger",
 			"example": { "de": "Wo ist mein Ladegerät?", "en": "Where is my charger?" },
 			"reviewed": true
+		},
+		{
+			"id": "reparieren",
+			"lemma": "reparieren",
+			"pos": "verb",
+			"gloss": "to repair",
+			"example": { "de": "Er repariert mein Fahrrad.", "en": "He is repairing my bicycle." },
+			"reviewed": false
+		},
+		{
+			"id": "funktionieren",
+			"lemma": "funktionieren",
+			"pos": "verb",
+			"gloss": "to work, to function",
+			"example": { "de": "Der Computer funktioniert nicht.", "en": "The computer is not working." },
+			"reviewed": false
 		}
 	]
 }

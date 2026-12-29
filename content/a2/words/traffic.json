@@ -112,6 +112,16 @@
 				"en": "The pedestrian waits at the traffic light."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "werkstatt",
+			"lemma": "Werkstatt",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Werkstätten",
+			"gloss": "workshop, garage (for repairs)",
+			"example": { "de": "Das Auto ist in der Werkstatt.", "en": "The car is at the garage." },
+			"reviewed": false
 		}
 	]
 }

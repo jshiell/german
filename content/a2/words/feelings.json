@@ -112,6 +112,14 @@
 			"gloss": "to love",
 			"example": { "de": "Ich liebe dich.", "en": "I love you." },
 			"reviewed": true
+		},
+		{
+			"id": "lachen",
+			"lemma": "lachen",
+			"pos": "verb",
+			"gloss": "to laugh",
+			"example": { "de": "Die Kinder lachen.", "en": "The children are laughing." },
+			"reviewed": false
 		}
 	]
 }

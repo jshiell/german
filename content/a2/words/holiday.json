@@ -130,6 +130,17 @@
 			"gloss": "to visit (a sight)",
 			"example": { "de": "Ich besichtige das Schloss.", "en": "I am visiting the castle." },
 			"reviewed": true
+		},
+		{
+			"id": "pass",
+			"lemma": "Pass",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Pässe",
+			"gloss": "passport",
+			"alternatives": ["der Reisepass"],
+			"example": { "de": "Vergiss deinen Pass nicht!", "en": "Don't forget your passport!" },
+			"reviewed": false
 		}
 	]
 }

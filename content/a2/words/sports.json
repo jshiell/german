@@ -90,6 +90,14 @@
 			"gloss": "club",
 			"example": { "de": "Er spielt in einem Verein.", "en": "He plays in a club." },
 			"reviewed": true
+		},
+		{
+			"id": "wandern",
+			"lemma": "wandern",
+			"pos": "verb",
+			"gloss": "to hike",
+			"example": { "de": "Am Wochenende wandern wir.", "en": "At the weekend we go hiking." },
+			"reviewed": false
 		}
 	]
 }

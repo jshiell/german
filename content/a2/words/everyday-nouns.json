@@ -134,6 +134,18 @@
 				"en": "In my free time I read a lot."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "kleidung",
+			"lemma": "Kleidung",
+			"pos": "noun",
+			"article": "die",
+			"gloss": "clothing",
+			"example": {
+				"de": "Im Winter brauche ich warme Kleidung.",
+				"en": "In winter I need warm clothing."
+			},
+			"reviewed": false
 		}
 	]
 }

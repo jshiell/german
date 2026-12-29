@@ -1896,6 +1896,24 @@
 			"article": "das",
 			"meaning": "ticket",
 			"reviewed": false
+		},
+		{
+			"form": "wünsche",
+			"base": "wünschen",
+			"meaning": "wish",
+			"reviewed": false
+		},
+		{
+			"form": "dusche",
+			"base": "duschen",
+			"meaning": "shower",
+			"reviewed": false
+		},
+		{
+			"form": "warme",
+			"base": "warm",
+			"meaning": "warm",
+			"reviewed": false
 		}
 	]
 }

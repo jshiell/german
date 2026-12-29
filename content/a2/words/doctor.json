@@ -117,6 +117,17 @@
 			"gloss": "waiting room",
 			"example": { "de": "Das Wartezimmer ist voll.", "en": "The waiting room is full." },
 			"reviewed": true
+		},
+		{
+			"id": "untersuchen",
+			"lemma": "untersuchen",
+			"pos": "verb",
+			"gloss": "to examine",
+			"example": {
+				"de": "Der Arzt untersucht das Kind.",
+				"en": "The doctor is examining the child."
+			},
+			"reviewed": false
 		}
 	]
 }

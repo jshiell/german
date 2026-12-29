@@ -99,6 +99,17 @@
 			"gloss": "to apologise",
 			"example": { "de": "Er entschuldigt sich bei ihr.", "en": "He apologises to her." },
 			"reviewed": true
+		},
+		{
+			"id": "sich-anmelden",
+			"lemma": "sich anmelden",
+			"pos": "verb",
+			"gloss": "to register, to sign up",
+			"example": {
+				"de": "Ich möchte mich für den Kurs anmelden.",
+				"en": "I would like to sign up for the course."
+			},
+			"reviewed": false
 		}
 	]
 }

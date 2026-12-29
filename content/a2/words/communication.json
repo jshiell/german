@@ -103,6 +103,29 @@
 				"perfect": ["hat vorgeschlagen"],
 				"reviewed": false
 			}
+		},
+		{
+			"id": "information",
+			"lemma": "Information",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Informationen",
+			"gloss": "piece of information",
+			"example": { "de": "Ich brauche eine Information.", "en": "I need some information." },
+			"reviewed": false
+		},
+		{
+			"id": "anzeige",
+			"lemma": "Anzeige",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Anzeigen",
+			"gloss": "advertisement",
+			"example": {
+				"de": "Ich habe die Anzeige in der Zeitung gelesen.",
+				"en": "I read the advertisement in the newspaper."
+			},
+			"reviewed": false
 		}
 	]
 }

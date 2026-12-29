@@ -95,6 +95,14 @@
 				"perfect": ["hat abgehoben"],
 				"reviewed": false
 			}
+		},
+		{
+			"id": "wechseln",
+			"lemma": "wechseln",
+			"pos": "verb",
+			"gloss": "to change (money, job, place)",
+			"example": { "de": "Kann ich hier Geld wechseln?", "en": "Can I change money here?" },
+			"reviewed": false
 		}
 	]
 }

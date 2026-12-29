@@ -138,7 +138,10 @@ describe('seed content', () => {
 		['A1', 'amounts', 'kein', 'keine'],
 		['A1', 'amounts', 'ein-bisschen', 'bisschen'],
 		['A1', 'numbers', 'tausend', 'eintausend'],
-		['A1', 'verbs', 'kennenlernen', 'kennen lernen']
+		['A1', 'verbs', 'kennenlernen', 'kennen lernen'],
+		['A2', 'holiday', 'pass', 'der Reisepass'],
+		['A2', 'everyday-verbs', 'planen', 'vorhaben'],
+		['A2', 'everyday-verbs', 'duschen', 'sich duschen']
 	];
 
 	it.each(SYNONYMS)('accepts %s %s %s answered with %s', (level, topic, id, answer) => {
@@ -232,6 +235,35 @@ describe('seed content', () => {
 				'rauchen',
 				'frei',
 				'fertig'
+			]
+		],
+		[
+			'A2',
+			[
+				'Tier',
+				'Seite',
+				'Beispiel',
+				'Gruppe',
+				'sich anmelden',
+				'Kleidung',
+				'Licht',
+				'Information',
+				'Anzeige',
+				'Eintritt',
+				'Pass',
+				'Werkstatt',
+				'mitbringen',
+				'mitnehmen',
+				'planen',
+				'wünschen',
+				'hoffen',
+				'duschen',
+				'wechseln',
+				'reparieren',
+				'funktionieren',
+				'wandern',
+				'lachen',
+				'untersuchen'
 			]
 		]
 	];
@@ -448,7 +480,9 @@ const VERBS_WITH_FORMS = {
 		'gefallen',
 		'wehtun',
 		'sich-waschen',
-		'sich-anziehen'
+		'sich-anziehen',
+		'mitbringen',
+		'mitnehmen'
 	],
 	B1: [
 		'braten',

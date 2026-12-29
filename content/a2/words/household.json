@@ -104,6 +104,16 @@
 			"gloss": "wall (inside)",
 			"example": { "de": "Die Wand ist weiß.", "en": "The wall is white." },
 			"reviewed": true
+		},
+		{
+			"id": "licht",
+			"lemma": "Licht",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Lichter",
+			"gloss": "light (lamp, daylight)",
+			"example": { "de": "Mach bitte das Licht an.", "en": "Please turn on the light." },
+			"reviewed": false
 		}
 	]
 }

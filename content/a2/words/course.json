@@ -106,6 +106,39 @@
 			"gloss": "to practise",
 			"example": { "de": "Ich übe jeden Tag.", "en": "I practise every day." },
 			"reviewed": true
+		},
+		{
+			"id": "seite",
+			"lemma": "Seite",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Seiten",
+			"gloss": "page; side",
+			"example": { "de": "Bitte lesen Sie Seite zehn.", "en": "Please read page ten." },
+			"reviewed": false
+		},
+		{
+			"id": "beispiel",
+			"lemma": "Beispiel",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Beispiele",
+			"gloss": "example",
+			"example": {
+				"de": "Können Sie mir ein Beispiel geben?",
+				"en": "Can you give me an example?"
+			},
+			"reviewed": false
+		},
+		{
+			"id": "gruppe",
+			"lemma": "Gruppe",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Gruppen",
+			"gloss": "group",
+			"example": { "de": "Wir arbeiten in einer Gruppe.", "en": "We work in a group." },
+			"reviewed": false
 		}
 	]
 }

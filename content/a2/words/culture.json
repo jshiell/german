@@ -112,6 +112,15 @@
 			"gloss": "newspaper",
 			"example": { "de": "Er liest die Zeitung.", "en": "He reads the newspaper." },
 			"reviewed": true
+		},
+		{
+			"id": "eintritt",
+			"lemma": "Eintritt",
+			"pos": "noun",
+			"article": "der",
+			"gloss": "admission, entry fee",
+			"example": { "de": "Der Eintritt kostet fünf Euro.", "en": "Admission costs five euros." },
+			"reviewed": false
 		}
 	]
 }
