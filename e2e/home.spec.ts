@@ -202,6 +202,27 @@ test('the last of two quick presses wins, even back to the stored level', async 
 	await expectPressed(page, 'A1');
 });
 
+test('choosing a level on home asks to keep the data', async ({ page }) => {
+	await page.addInitScript(() => {
+		const asked = { times: 0 };
+		Object.assign(window, { asked });
+		navigator.storage.persisted = async () => false;
+		navigator.storage.persist = async () => {
+			asked.times++;
+			return true;
+		};
+	});
+	const asked = () =>
+		page.evaluate(() => (window as unknown as { asked: { times: number } }).asked.times);
+	await page.goto('/');
+	await expect(page.getByTestId('dashboard')).toBeVisible();
+	expect(await asked()).toBe(0);
+
+	await levelButton(page, 'A2').click();
+
+	await expect.poll(asked).toBe(1);
+});
+
 function levelButton(page: Page, level: string) {
 	return page.getByRole('list', { name: 'Your level' }).getByRole('button', { name: level });
 }

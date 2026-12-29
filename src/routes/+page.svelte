@@ -9,6 +9,7 @@
 	import { errorMessage } from '#lib/error-message.ts';
 	import { LEVELS, type Level } from '#lib/levels.ts';
 	import { getProgressStore } from '#lib/progress/browser.ts';
+	import { requestPersistence } from '#lib/progress/persistence.ts';
 	import { createReloader } from '#lib/reloader.svelte.ts';
 	import { syncer } from '#lib/sync/browser.ts';
 	import { extraToday } from '#lib/scheduling/allowance.ts';
@@ -82,6 +83,8 @@
 			await (await getProgressStore()).setLevel(level);
 			// An earlier press may have failed since this one cleared the message.
 			saveError = null;
+			// Settings asks too, but someone who chooses here may never open it.
+			void requestPersistence(navigator.storage);
 			await home.load();
 		} catch (error) {
 			saveError = errorMessage(error);
