@@ -105,7 +105,7 @@ test.describe('progress and what to study', () => {
 		await expect(page.getByTestId('grammar-progress')).toHaveText(
 			'Grammar: 0 of 2 points started, 0 learned, 2 to study'
 		);
-		await expect(page.getByRole('link', { name: 'Study 6 cards' })).toHaveAttribute(
+		await expect(page.getByRole('link', { name: 'Study 6 cards in food' })).toHaveAttribute(
 			'href',
 			'/flashcards/a1-food/study'
 		);

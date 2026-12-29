@@ -139,7 +139,7 @@
 			{#if counts.firstDeck}
 				<p class="actions pending">
 					<a href={resolve('/flashcards/[deck]/study', { deck: deckSlug(counts.firstDeck.deck) })}>
-						Study {plural(counts.firstDeck.cards, 'card')}
+						Study {plural(counts.firstDeck.cards, 'card')} in {counts.firstDeck.deck.topic}
 					</a>
 				</p>
 			{:else}

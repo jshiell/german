@@ -213,7 +213,7 @@ test.describe('home links at 375px', () => {
 			/^Grammar$/,
 			/^Search$/,
 			/^Settings$/,
-			/^Study \d+ cards?$/,
+			/^Study \d+ cards? in food$/,
 			/^Practise \d+ points?$/
 		]) {
 			await expectTapTarget(page.getByRole('link', { name }));
