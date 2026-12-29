@@ -4,7 +4,9 @@
 
 - Home reloads on every `visibilitychange`, so a page left open does not keep yesterday’s counts and streak.
 - The home page adds no `<li>`: `home.spec.ts` asserts the level list. Its study, practise and review link names must not contain "Flashcards", "Grammar" or "Settings", which that spec finds by substring.
-- The streak sits muted above the panel, which holds only the two progress lines and is absent with no level stored; the links sit outside it. The review link follows the panel, and the weak spots link, which counts every level, follows the review link; with no level stored both sit between the streak and the status sentence, which is not a second Settings link.
+- The level row is the picker: outlined buttons in the `<li>`s, the stored one `aria-pressed`, bold, underlined and thicker-edged, not filled, since filled on home means waiting to study. They are disabled until storage is read. A choice saves and reloads, and asks the browser to keep the data, as Settings does. Pressing the chosen level saves nothing, so it cannot override a newer choice from another device.
+- With no level stored, a line under the row says how to start. It links nowhere.
+- The streak sits muted above the panel, which holds only the two progress lines and is absent with no level stored; the links sit outside it. The review link follows the panel, and the weak spots link, which counts every level, follows the review link; with no level stored both follow the streak.
 - Pending study is highlighted: a progress line with something to study takes `.pending`, and so do the study, practise and review links, which are then filled. The weak spots link stays plain, as that practice saves nothing.
 - The forecast of coming reviews sits below the home links, in its own block, so that it does not push them down. Like the review link, it counts every level.
 - The gender drill logs each noun’s first answer in a run under a `gender:` key, so a drill day counts towards the streak.

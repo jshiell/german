@@ -204,6 +204,14 @@ test('the stored level is bold and underlined in the home list', async ({ page }
 test.describe('home links at 375px', () => {
 	test.use({ viewport: { width: 375, height: 800 } });
 
+	test('the level buttons on home', async ({ page }) => {
+		await page.goto('/');
+
+		for (const level of ['A1', 'A2', 'B1', 'B2']) {
+			await expectTapTarget(page.getByRole('button', { name: level }));
+		}
+	});
+
 	test('the home page with a level chosen', async ({ page }) => {
 		await page.goto('/settings');
 		await page.getByRole('radio', { name: 'A1' }).check();

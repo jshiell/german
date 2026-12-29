@@ -378,3 +378,19 @@ test('the three verb forms can be typed with the keyboard alone', async ({ page 
 	await expect(page.getByTestId('feedback')).toHaveCount(3);
 	await expect(page.getByRole('button', { name: 'Next' })).toBeFocused();
 });
+
+test('a level can be chosen on home with the keyboard alone', async ({ page }) => {
+	await page.goto('/');
+	const a1 = page.getByRole('button', { name: 'A1' });
+	const a2 = page.getByRole('button', { name: 'A2' });
+	await expect(a1).toBeEnabled();
+
+	await page.keyboard.press('Tab');
+	await expect(a1).toBeFocused();
+	await page.keyboard.press('Tab');
+	await expect(a2).toBeFocused();
+	await page.keyboard.press('Enter');
+
+	await expect(a2).toHaveAttribute('aria-pressed', 'true');
+	await expect(a2).toBeFocused();
+});

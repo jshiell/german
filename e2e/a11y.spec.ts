@@ -3,6 +3,7 @@ import { expect, test, type Page } from '@playwright/test';
 import { fakeSyncService } from './fake-sync.ts';
 import { pages } from './pages.ts';
 import {
+	breakStorage,
 	makeCardsDue,
 	useUpAllowance,
 	importMisses,
@@ -286,6 +287,17 @@ for (const colorScheme of ['light', 'dark'] as const) {
 
 				await page.goto('/');
 				await expect(page.getByTestId('flashcards-progress')).toBeVisible();
+				await expectNoViolations(page);
+			});
+
+			test('home with a level that could not be saved', async ({ page }) => {
+				await page.goto('/');
+				const a2 = page.getByRole('button', { name: 'A2' });
+				await expect(a2).toBeEnabled();
+				await breakStorage(page, 'put');
+				await a2.click();
+
+				await expect(page.getByRole('alert')).toContainText('Level not saved');
 				await expectNoViolations(page);
 			});
 

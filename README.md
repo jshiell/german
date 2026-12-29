@@ -30,7 +30,7 @@ The build is static files in `build/`. Any host works if it returns `200.html` f
 
 ### Using the site
 
-- Pick your level in Settings. The other pages show that level.
+- Pick your level on the home page or in Settings. The other pages show that level.
 - Flashcards: reveal the answer and grade yourself. English to German cards can be typed instead (with ä, ö, ü and ß buttons under the box). A typed answer that is one small typo from the word reads “Wrong, but nearly”; it still counts as Again unless you press “I was right”. A gender drill practises articles: a missed noun comes round again and goes first next time, and noun endings that usually give the article are pointed out. Only a limited number of new cards is offered each day (10 unless you change it in Settings), and you can ask for more. Verbs that have their forms filled in and reviewed also get a verb forms card: you see the infinitive and type the present (er/sie/es), past and perfect in three boxes, or reveal them and grade yourself. A new word you already know can be marked “I know this”: it is checked in about a week and does not use up the limit.
 - Listening: “Hear word”, “Hear example” and “Hear sentence” read German aloud when pressed. On an English to German card, tick “Listen” to take the word down by ear: you still see the English meaning, press “Hear word” and type what you hear. Without a German voice in your browser none of these appear.
 - When newly reviewed words or verb forms arrive for a level, the “x of N cards started” totals go up, and the home Study link goes back to decks you had finished.

@@ -177,3 +177,11 @@ Checks only a person can do. Never mark one verified without evidence.
 - **Steps:** after pushing `main`, clone into a directory used only for deployment and check port 8060 is free. Run `./deploy/update.sh` twice, then plan 76's step 4 table against `http://172.17.0.1:8060`. After the next pushed commit, run it again and check that `docker images german-web` lists `latest` and `previous`. Then make plan 76's proxy change and repeat the table over HTTPS.
 - **Expected:** every run prints the deployed commit and the container stays healthy; the responses match the table over both addresses.
 - **Verified:** 2026-12-28, reported by the user after deploying.
+
+### Choosing the level on home (plan 89)
+
+- **Check:** the level buttons on home look and feel right on a real phone.
+- **Steps:** on a phone with no level stored, open home in light and then dark. Press a level, then another. With a few thousand reviews imported, press again. Scroll the page with a thumb starting on the buttons.
+- **Expected:** the chosen level is easy to tell from the others; the line on how to start goes once a level is chosen; a press shows without a noticeable wait; scrolling chooses nothing; no storage prompt gets in the way.
+- **Verified:** not yet.
+
