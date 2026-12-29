@@ -23,11 +23,11 @@
 	const LOOKS = { correct: 'right', 'accepted-with-note': 'close', wrong: 'wrong' } as const;
 </script>
 
-<p class={['feedback', LOOKS[result.outcome]]} data-testid="feedback">
+<p class={['feedback', result.nearMiss ? 'close' : LOOKS[result.outcome]]} data-testid="feedback">
 	{#if label}{label}:
 	{/if}
 	{#if result.outcome === 'wrong' && typed}
-		<WrongTyped {answer} expected={result.expected} />
+		<WrongTyped {answer} expected={result.expected} nearly={result.nearMiss} />
 	{:else if result.outcome === 'wrong' && built}
 		Wrong. You built <span lang="de">{answer}</span>. Expected
 		<span lang="de">{result.expected}</span>

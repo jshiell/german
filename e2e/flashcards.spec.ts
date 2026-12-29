@@ -355,6 +355,10 @@ test('a near-miss typed answer marks the differing characters on both sides', as
 
 	await expect(page.getByTestId('typed').locator('.miss')).toHaveText(['d']);
 	await expect(page.getByTestId('expected').locator('.miss')).toHaveText(['das ', 't']);
+	await expect(page.getByTestId('feedback')).toHaveText(
+		'Wrong, but nearly. You wrote Brod. Expected das Brot'
+	);
+	await expect(page.getByRole('button', { name: 'I was right' })).toBeVisible();
 });
 
 test('an empty typed answer says nothing was written', async ({ page }) => {

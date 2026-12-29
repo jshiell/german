@@ -564,6 +564,27 @@ test.describe('secondary buttons, feedback and the session summary', () => {
 		);
 	});
 
+	test('a near miss is amber and another word is red', async ({ page }) => {
+		const tint = () => styleOf(page.getByTestId('feedback'), 'background-color');
+		await reachEnglishCards(page);
+		await page.getByRole('checkbox', { name: 'Typed' }).check();
+		await page.getByLabel('Answer').fill('Brod');
+		await page.getByRole('button', { name: 'Check' }).click();
+
+		await expect(page.getByTestId('feedback')).toContainText('Brod');
+		expect(await edge(page)).toBe(await tokenColour(page, '--warning'));
+		expect(await tint()).toBe(await tokenColour(page, '--warning-bg'));
+
+		await page.getByRole('button', { name: 'Next' }).click();
+		await page.getByRole('checkbox', { name: 'Typed' }).check();
+		await page.getByLabel('Answer').fill('Käse');
+		await page.getByRole('button', { name: 'Check' }).click();
+
+		await expect(page.getByTestId('feedback')).toContainText('Käse');
+		expect(await edge(page)).toBe(await tokenColour(page, '--error'));
+		expect(await tint()).toBe(await tokenColour(page, '--error-bg'));
+	});
+
 	test('an explanation is a panel with generous line spacing', async ({ page }) => {
 		await page.goto('/grammar/e2e-haben');
 		const block = page.getByTestId('explanation');

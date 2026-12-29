@@ -103,6 +103,7 @@ for (const colorScheme of ['light', 'dark'] as const) {
 				await page.getByRole('button', { name: 'Check' }).click();
 
 				await expect(page.getByTestId('typed').locator('.miss')).toHaveText(['d']);
+				await expect(page.getByTestId('feedback')).toContainText('Wrong, but nearly.');
 				await expectNoViolations(page);
 			});
 
