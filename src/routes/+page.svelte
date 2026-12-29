@@ -70,15 +70,22 @@
 
 	let saveError = $state<string | null>(null);
 
+	// The latest press still being saved.
+	let saving: { level: Level } | null = null;
+
 	async function choose(level: Level) {
 		saveError = null;
+		// A re-save would be dated now, and could override a newer choice made on another device.
+		if (level === (saving?.level ?? storedLevel)) return;
+		const mine = (saving = { level });
 		try {
 			await (await getProgressStore()).setLevel(level);
+			await home.load();
 		} catch (error) {
 			saveError = errorMessage(error);
-			return;
+		} finally {
+			if (saving === mine) saving = null;
 		}
-		await home.load();
 	}
 
 	const loaded = $derived(home.value !== null || home.error !== null);

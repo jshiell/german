@@ -71,3 +71,5 @@ What the code does now:
 - `src/lib/agents-doc.test.ts:67`: quotes `.levels [aria-current='true']` as a sample string for its own parser, not checked against the source; unchanged.
 
 ## Deviations
+
+- "Save nothing when the chosen level is pressed again": the planned test (no alert with `put` broken) passed before any change, as it did not wait for the save. The test instead records the levels written, presses A2 again and then B1, and expects only B1.

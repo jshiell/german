@@ -134,6 +134,48 @@ test('a failed level save on home is shown and the stored level stays pressed', 
 	await expect(page.getByRole('alert')).toHaveCount(0);
 });
 
+test('pressing the chosen level again saves nothing', async ({ page }) => {
+	await chooseLevel(page, 'A2');
+	await page.goto('/');
+	await expectPressed(page, 'A2');
+	await page.evaluate(() => {
+		const put = IDBObjectStore.prototype.put;
+		const saved: unknown[] = [];
+		Object.assign(window, { savedLevels: saved });
+		IDBObjectStore.prototype.put = function (value, key) {
+			if (key === 'level') saved.push(value);
+			return put.call(this, value, key);
+		};
+	});
+
+	await levelButton(page, 'A2').click();
+	// Saves happen in the order of the presses, so once B1 shows, an A2 save would have too.
+	await levelButton(page, 'B1').click();
+	await expectPressed(page, 'B1');
+
+	expect(
+		await page.evaluate(() => (window as unknown as { savedLevels: unknown }).savedLevels)
+	).toEqual(['B1']);
+});
+
+test('the last of two quick presses wins, even back to the stored level', async ({ page }) => {
+	await chooseLevel(page, 'A1');
+	await page.goto('/');
+	await expectPressed(page, 'A1');
+
+	// Both in one task, so that the second lands before the first is saved.
+	await page.getByRole('list', { name: 'Your level' }).evaluate((list) => {
+		const buttons = [...list.querySelectorAll('button')];
+		for (const level of ['A2', 'A1']) {
+			buttons.find((button) => button.textContent === level)!.click();
+		}
+	});
+
+	await expectPressed(page, 'A1');
+	await page.reload();
+	await expectPressed(page, 'A1');
+});
+
 function levelButton(page: Page, level: string) {
 	return page.getByRole('list', { name: 'Your level' }).getByRole('button', { name: level });
 }
