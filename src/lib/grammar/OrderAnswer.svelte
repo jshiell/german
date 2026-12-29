@@ -45,7 +45,7 @@
 
 <div class="order-words order-sentence" role="group" aria-label="Your sentence">
 	{#each picked as index, place (index)}
-		<button id="order-tile-{index}" type="button" onclick={() => takeBack(place)}>
+		<button id="order-tile-{index}" type="button" lang="de" onclick={() => takeBack(place)}>
 			{shown[place]}
 		</button>
 	{/each}
@@ -58,7 +58,7 @@
 	aria-describedby={describedby}
 >
 	{#each left as index (index)}
-		<button type="button" class="secondary" onclick={() => add(index)}>
+		<button type="button" class="secondary" lang="de" onclick={() => add(index)}>
 			{tiles[index]}
 		</button>
 	{/each}

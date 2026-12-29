@@ -94,7 +94,12 @@
 	{/if}
 </div>
 {#if feedback}
-	<GermanText text={fillGap(feedback.item, feedback.result.expected)} gap data-testid="filled" />
+	<GermanText
+		text={fillGap(feedback.item, feedback.result.expected)}
+		gap
+		lang="de"
+		data-testid="filled"
+	/>
 	<p data-testid="translation">{feedback.item.translation}</p>
 	<Explanation text={entry.point.explanation} />
 	<SpeakButton
@@ -118,6 +123,7 @@
 		text={item.sentence}
 		gap
 		answered={false}
+		lang="de"
 		id="gap-sentence"
 		class="prompt"
 		data-testid="sentence"
@@ -131,7 +137,7 @@
 	{:else}
 		<div class="grades" role="group" aria-label="Options" aria-describedby="gap-sentence">
 			{#each choiceOptions(item, optionShift(entry.point, reps)) as option (option)}
-				<button type="button" onclick={() => check(option)}>{option}</button>
+				<button type="button" lang="de" onclick={() => check(option)}>{option}</button>
 			{/each}
 		</div>
 	{/if}

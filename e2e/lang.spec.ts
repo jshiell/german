@@ -35,3 +35,30 @@ test('the answer box of a typed gap is marked German', async ({ page }) => {
 
 	await expect(page.getByLabel('Answer')).toHaveAttribute('lang', 'de');
 });
+
+test('a gap sentence, its options and the filled sentence are marked German', async ({ page }) => {
+	await page.goto('/grammar/e2e-sein/practice');
+	await expect(page.getByTestId('sentence')).toHaveAttribute('lang', 'de');
+	await page.getByLabel('Answer').fill('bin');
+	await page.getByRole('button', { name: 'Check' }).click();
+	await expect(page.getByTestId('filled')).toHaveAttribute('lang', 'de');
+	await page.getByRole('button', { name: 'Next' }).click();
+
+	const options = page.getByRole('group', { name: 'Options' }).getByRole('button');
+	await expect(options).toHaveCount(4);
+	for (const option of await options.all()) await expect(option).toHaveAttribute('lang', 'de');
+});
+
+test('word-order tiles are marked German before and after they are picked', async ({ page }) => {
+	await page.goto('/grammar/e2e-order/practice');
+	const words = page.getByRole('group', { name: 'Words' });
+	await expect(words.getByRole('button')).toHaveCount(4);
+	for (const tile of await words.getByRole('button').all()) {
+		await expect(tile).toHaveAttribute('lang', 'de');
+	}
+
+	await words.getByRole('button', { name: 'heute' }).click();
+
+	const picked = page.getByRole('group', { name: 'Your sentence' }).getByRole('button');
+	await expect(picked).toHaveAttribute('lang', 'de');
+});
