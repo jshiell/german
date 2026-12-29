@@ -134,6 +134,32 @@ test('a failed level save on home is shown and the stored level stays pressed', 
 	await expect(page.getByRole('alert')).toHaveCount(0);
 });
 
+test('a level save on home that works clears an earlier failure', async ({ page }) => {
+	await chooseLevel(page, 'A1');
+	await page.goto('/');
+	await expectPressed(page, 'A1');
+	await page.evaluate(() => {
+		const put = IDBObjectStore.prototype.put;
+		IDBObjectStore.prototype.put = function (value, key) {
+			if (key === 'level' && value === 'A2') {
+				throw new DOMException('Quota exceeded', 'QuotaExceededError');
+			}
+			return put.call(this, value, key);
+		};
+	});
+
+	// Both in one task, so that the second is pressed before the first has failed.
+	await page.getByRole('list', { name: 'Your level' }).evaluate((list) => {
+		const buttons = [...list.querySelectorAll('button')];
+		for (const level of ['A2', 'B1']) {
+			buttons.find((button) => button.textContent === level)!.click();
+		}
+	});
+
+	await expectPressed(page, 'B1');
+	await expect(page.getByRole('alert')).toHaveCount(0);
+});
+
 test('pressing the chosen level again saves nothing', async ({ page }) => {
 	await chooseLevel(page, 'A2');
 	await page.goto('/');

@@ -73,3 +73,4 @@ What the code does now:
 ## Deviations
 
 - "Save nothing when the chosen level is pressed again": the planned test (no alert with `put` broken) passed before any change, as it did not wait for the save. The test instead records the levels written, presses A2 again and then B1, and expects only B1.
+- Added "Clear a failed level save when a later one works": the plan cleared the message only when a press starts, so a failure arriving after that press stayed on screen beside the level that was saved. Settings already clears it on success.

@@ -80,6 +80,8 @@
 		const mine = (saving = { level });
 		try {
 			await (await getProgressStore()).setLevel(level);
+			// An earlier press may have failed since this one cleared the message.
+			saveError = null;
 			await home.load();
 		} catch (error) {
 			saveError = errorMessage(error);
