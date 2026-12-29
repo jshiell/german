@@ -89,6 +89,29 @@ test.describe('the level list', () => {
 	});
 });
 
+test('the level buttons are disabled when storage cannot be read', async ({ page }) => {
+	await page.addInitScript(() => {
+		IDBObjectStore.prototype.get = () => {
+			throw new DOMException('Quota exceeded', 'QuotaExceededError');
+		};
+	});
+	await page.goto('/');
+	await expect(page.getByRole('alert')).toHaveText(
+		'Progress storage is unavailable: Quota exceeded'
+	);
+
+	for (const level of ['A1', 'A2', 'B1', 'B2']) {
+		await expect(levelButton(page, level)).toBeDisabled();
+	}
+	// It looks disabled too, not only is.
+	const greyed = await page.evaluate(() => {
+		const probe = document.body.appendChild(document.createElement('div'));
+		probe.style.background = 'var(--border)';
+		return getComputedStyle(probe).backgroundColor;
+	});
+	await expect(levelButton(page, 'A1')).toHaveCSS('background-color', greyed);
+});
+
 function levelButton(page: Page, level: string) {
 	return page.getByRole('list', { name: 'Your level' }).getByRole('button', { name: level });
 }

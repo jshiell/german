@@ -107,6 +107,7 @@
 				type="button"
 				class="secondary"
 				aria-pressed={level === storedLevel}
+				disabled={home.value === null}
 				onclick={() => choose(level)}
 			>
 				{level}
