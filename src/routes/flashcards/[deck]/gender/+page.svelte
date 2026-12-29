@@ -23,6 +23,8 @@
 	// The nouns still to be answered right, or null until the log has set their order.
 	let queue = $state.raw<GenderPrompt[] | null>(null);
 	let result = $state<ChoiceResult | null>(null);
+	/** The article pressed for the noun showing. */
+	let chosen = $state<Article | null>(null);
 
 	let storeError = $state<string | null>(null);
 	/** Nouns answered in this run: only the first answer of each is saved. */
@@ -47,6 +49,7 @@
 		const at = systemClock.now();
 		const { wordId } = prompt;
 		result = checkGender(prompt, article);
+		chosen = article;
 		// Marked before the save: after a failed one, a right repeat must not hide the miss.
 		if (answered.includes(wordId)) return;
 		answered.push(wordId);
@@ -96,7 +99,8 @@
 				{#if result.outcome === 'correct'}
 					Correct
 				{:else}
-					Wrong. Expected <span lang="de">{result.expected}</span>
+					Wrong. You chose <span lang="de">{chosen}</span>. Expected
+					<span lang="de">{result.expected}</span>
 				{/if}
 			</p>
 			{#if pattern}

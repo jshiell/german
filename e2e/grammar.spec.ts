@@ -130,7 +130,7 @@ test('a choice gap offers rotated options and explains a wrong pick', async ({ p
 	await expect(options).toHaveText(['bin', 'ist', 'seid', 'bist']);
 	await options.filter({ hasText: 'bin' }).click();
 
-	await expect(page.getByTestId('feedback')).toHaveText('Wrong. Expected bist');
+	await expect(page.getByTestId('feedback')).toHaveText('Wrong. You chose bin. Expected bist');
 	await expect(page.getByText('Du bist mein Freund.')).toBeVisible();
 	await expect(page.getByText('sein is irregular: ich bin, du bist.')).toBeVisible();
 });
@@ -193,7 +193,7 @@ test('a wrong choice gap names the noun gender', async ({ page }) => {
 		.getByRole('button', { name: 'ist', exact: true })
 		.click();
 
-	await expect(page.getByTestId('feedback')).toHaveText('Wrong. Expected bist');
+	await expect(page.getByTestId('feedback')).toHaveText('Wrong. You chose ist. Expected bist');
 	await expect(page.getByTestId('gender-note')).toHaveText('Freund is masculine (der Freund)');
 });
 

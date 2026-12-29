@@ -97,14 +97,14 @@ test.describe('German quoted in feedback', () => {
 		await expect(quoted(page)).toHaveText(['bin']);
 	});
 
-	test('the expected word after a wrong choice', async ({ page }) => {
+	test('both words after a wrong choice', async ({ page }) => {
 		await page.goto('/grammar/e2e-sein/practice');
 		await typeAnswer(page, 'bin');
 		await page.getByRole('button', { name: 'Next' }).click();
 
 		await page.getByRole('button', { name: 'seid' }).click();
 
-		await expect(quoted(page)).toHaveText(['bist']);
+		await expect(quoted(page)).toHaveText(['seid', 'bist']);
 	});
 
 	test('both sentences after a wrong word order', async ({ page }) => {
@@ -128,7 +128,7 @@ test('the gender drill marks its noun and articles as German', async ({ page }) 
 
 	await page.getByRole('button', { name: 'der', exact: true }).click();
 
-	await expect(page.getByTestId('feedback').locator('[lang="de"]')).toHaveText(['die']);
+	await expect(page.getByTestId('feedback').locator('[lang="de"]')).toHaveText(['der', 'die']);
 	const note = page.getByRole('status').getByText('Nouns ending in').locator('[lang="de"]');
 	await expect(note).toHaveText(['-ung', 'die']);
 });

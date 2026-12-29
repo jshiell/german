@@ -30,7 +30,8 @@
 		Wrong. You built <span lang="de">{answer}</span>. Expected
 		<span lang="de">{result.expected}</span>
 	{:else if result.outcome === 'wrong'}
-		Wrong. Expected <span lang="de">{result.expected}</span>
+		Wrong. You chose <span lang="de">{answer}</span>. Expected
+		<span lang="de">{result.expected}</span>
 	{:else if result.outcome === 'accepted-with-note'}
 		Correct, written with {result.rules.map(ruleText).join(', ')}. Expected
 		<span lang="de">{result.expected}</span>

@@ -426,7 +426,7 @@ test('the gender drill marks the article and logs each first answer', async ({ p
 
 	await expect(page.getByTestId('lemma')).toHaveText('Milch');
 	await page.getByRole('button', { name: 'der', exact: true }).click();
-	await expect(page.getByTestId('feedback')).toHaveText('Wrong. Expected die');
+	await expect(page.getByTestId('feedback')).toHaveText('Wrong. You chose der. Expected die');
 	await expect.poll(() => reviewLogCount(page)).toBe(2);
 	expect(await lastReview(page)).toMatchObject({ key: 'gender:e2e-milch', grade: 'again' });
 
@@ -508,7 +508,7 @@ test('the gender drill points out the ending after each answer', async ({ page }
 
 	await page.getByRole('button', { name: 'der', exact: true }).click();
 	await expect(pattern).toBeVisible();
-	await expect(page.getByTestId('feedback')).toHaveText('Wrong. Expected die');
+	await expect(page.getByTestId('feedback')).toHaveText('Wrong. You chose der. Expected die');
 
 	await page.getByRole('button', { name: 'Next' }).click();
 	await expect(page.getByTestId('lemma')).toHaveText('Zeitung');
