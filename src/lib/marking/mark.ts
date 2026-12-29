@@ -18,6 +18,11 @@ const REPLACEMENTS: Record<string, { rule: MarkingRule; text: string }> = {
 	ß: { rule: 'ss-for-ß', text: 'ss' }
 };
 
+/** The text with its umlauts and ß written as ae, oe, ue and ss. */
+export function writtenOut(text: string): string {
+	return text.replace(/[äöüÄÖÜß]/g, (character) => REPLACEMENTS[character]!.text);
+}
+
 // Returns the rules used to read `answer` as `variant`, or null when it cannot be read as it.
 function matchWithRules(answer: string, variant: string): MarkingRule[] | null {
 	const used = new Set<MarkingRule>();

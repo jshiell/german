@@ -38,4 +38,18 @@ describe('isNearMiss', () => {
 	it('is near with a slip in the longer word of a phrase', () => {
 		expect(isNearMiss('zu Hasue', ['zu Hause'])).toBe(true);
 	});
+
+	it.each([
+		['the umlaut written out and a letter missing', 'Kaes', 'Käse'],
+		['ß typed for ss', 'daß', 'dass'],
+		['ss written for ß and a letter wrong', 'Gruesee', 'Grüße'],
+		['the umlaut kept and ß missing', 'Grüe', 'Grüße'],
+		['ae written in one word and a slip in another', 'schoene Reisse', 'schöne Reise']
+	])('is near with %s', (_, answer, form) => {
+		expect(isNearMiss(answer, [form])).toBe(true);
+	});
+
+	it('counts the letters of the expected word as it is spelt', () => {
+		expect(isNearMiss('Tuet', ['Tür'])).toBe(false);
+	});
 });
