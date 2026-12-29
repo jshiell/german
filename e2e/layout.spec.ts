@@ -5,6 +5,7 @@ import {
 	importMisses,
 	importRecords,
 	makeCardsDue,
+	reachEnglishCards,
 	scheduledBrot,
 	SEED_TIME,
 	useUpAllowance
@@ -548,6 +549,19 @@ test.describe('secondary buttons, feedback and the session summary', () => {
 		expect(await edge(page)).toBe(await tokenColour(page, '--error'));
 		expect(await tint(page)).toBe(await tokenColour(page, '--error-bg'));
 		expect(await tint(page)).not.toBe(right);
+	});
+
+	test('an answer accepted with a note is amber', async ({ page }) => {
+		await reachEnglishCards(page);
+		await page.getByRole('checkbox', { name: 'Typed' }).check();
+		await page.getByLabel('Answer').fill('brot');
+		await page.getByRole('button', { name: 'Check' }).click();
+
+		await expect(page.getByTestId('feedback')).toContainText('Correct, written with');
+		expect(await edge(page)).toBe(await tokenColour(page, '--warning'));
+		expect(await styleOf(page.getByTestId('feedback'), 'background-color')).toBe(
+			await tokenColour(page, '--warning-bg')
+		);
 	});
 
 	test('an explanation is a panel with generous line spacing', async ({ page }) => {

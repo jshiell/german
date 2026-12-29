@@ -9,6 +9,8 @@
 	--error: #b3261e;
 	--success: #1e6b34;
 	--success-bg: #e6f4ea;
+	--warning: #8a5a00;
+	--warning-bg: #fff3d6;
 	--error-bg: #fdeceb;
 	--space-1: 0.25rem;
 	--space-2: 0.5rem;
@@ -32,6 +34,8 @@
 		--error: #ff8a80;
 		--success: #7dd69b;
 		--success-bg: #17301f;
+		--warning: #f2c062;
+		--warning-bg: #33290f;
 		--error-bg: #3a1f1d;
 	}
 }
@@ -200,6 +204,11 @@ summary {
 .feedback.right {
 	border-left-color: var(--success);
 	background: var(--success-bg);
+}
+
+.feedback.close {
+	border-left-color: var(--warning);
+	background: var(--warning-bg);
 }
 
 .feedback.wrong {

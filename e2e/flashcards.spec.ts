@@ -5,6 +5,7 @@ import {
 	holdSettings,
 	importLimits,
 	lastReview,
+	reachEnglishCards,
 	releaseSettings,
 	repairStorage,
 	reviewLogCount,
@@ -209,16 +210,6 @@ test('a card graded again comes round again in the session', async ({ page }) =>
 
 	await expect(page.getByTestId('front')).toHaveText('das Brot');
 });
-
-async function reachEnglishCards(page: Page) {
-	await page.goto('/flashcards/a1-food/study');
-	await expect(page.getByRole('checkbox', { name: 'Typed' })).toHaveCount(0);
-	for (let i = 0; i < 3; i++) {
-		await page.getByRole('button', { name: 'Reveal' }).click();
-		await page.getByRole('button', { name: 'Easy' }).click();
-	}
-	await expect(page.getByTestId('front')).toHaveText('bread');
-}
 
 test('typing the German for an English card is marked correct', async ({ page }) => {
 	await reachEnglishCards(page);

@@ -289,3 +289,14 @@ export async function releaseSettings(page: Page) {
 		(window as unknown as { releaseSettings: () => void }).releaseSettings()
 	);
 }
+
+/** Gives the three A1 food cards an Easy grade, which leaves their English to German cards. */
+export async function reachEnglishCards(page: Page) {
+	await page.goto('/flashcards/a1-food/study');
+	await expect(page.getByRole('checkbox', { name: 'Typed' })).toHaveCount(0);
+	for (let i = 0; i < 3; i++) {
+		await page.getByRole('button', { name: 'Reveal' }).click();
+		await page.getByRole('button', { name: 'Easy' }).click();
+	}
+	await expect(page.getByTestId('front')).toHaveText('bread');
+}

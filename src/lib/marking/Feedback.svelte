@@ -19,9 +19,11 @@
 		/** Names the box answered, where a card has more than one. */
 		label?: string;
 	} = $props();
+
+	const LOOKS = { correct: 'right', 'accepted-with-note': 'close', wrong: 'wrong' } as const;
 </script>
 
-<p class={['feedback', result.outcome === 'wrong' ? 'wrong' : 'right']} data-testid="feedback">
+<p class={['feedback', LOOKS[result.outcome]]} data-testid="feedback">
 	{#if label}{label}:
 	{/if}
 	{#if result.outcome === 'wrong' && typed}

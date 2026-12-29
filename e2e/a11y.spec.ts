@@ -84,6 +84,17 @@ for (const colorScheme of ['light', 'dark'] as const) {
 				await expectNoViolations(page);
 			});
 
+			test('an answer accepted with a note on an English card', async ({ page }) => {
+				await page.goto('/flashcards/a1-food/study');
+				await reviewAllCardsEasy(page, 3);
+				await page.getByRole('checkbox', { name: 'Typed' }).check();
+				await page.getByLabel('Answer').fill('brot');
+				await page.getByRole('button', { name: 'Check' }).click();
+
+				await expect(page.getByTestId('feedback')).toContainText('Correct, written with');
+				await expectNoViolations(page);
+			});
+
 			test('a wrong typed answer on an English card', async ({ page }) => {
 				await page.goto('/flashcards/a1-food/study');
 				await reviewAllCardsEasy(page, 3);
