@@ -7,6 +7,8 @@ import type { SyncDocument } from '#lib/sync/document.ts';
 export interface ProgressStore {
 	getRecord(key: string): Promise<ProgressRecord | undefined>;
 	putRecord(record: ProgressRecord): Promise<void>;
+	/** Writes all of them in one transaction: if one fails, none is stored. */
+	putRecords(records: ProgressRecord[]): Promise<void>;
 	listRecords(): Promise<ProgressRecord[]>;
 	/** How many stored records fail the record schema and are left out of reads. */
 	countSkippedRecords(): Promise<number>;

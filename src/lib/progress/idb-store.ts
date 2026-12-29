@@ -195,6 +195,14 @@ export async function openProgressStore({
 			await (await connect()).put('records', valid);
 			onWrite();
 		},
+		async putRecords(records) {
+			const valid = records.map((record) => ProgressRecordSchema.parse(record));
+			if (valid.length === 0) return;
+			await writeAtomically(await connect(), ['records'], (tx, track) => {
+				for (const record of valid) track(tx.objectStore('records').put(record));
+			});
+			onWrite();
+		},
 		async listRecords() {
 			return validRecords(await (await connect()).getAll('records'));
 		},

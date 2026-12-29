@@ -241,6 +241,28 @@ describe('a review whose log write fails', () => {
 	});
 });
 
+describe('a write of several records whose second fails', () => {
+	it('stores none of them', async () => {
+		const store = await openProgressStore({ name: newName() });
+		const put = IDBObjectStore.prototype.put;
+		const spy = vi
+			.spyOn(IDBObjectStore.prototype, 'put')
+			.mockImplementationOnce(put)
+			.mockThrowOnce(new Error('put failed'));
+
+		try {
+			await expect(store.putRecords([cardRecord('brot'), cardRecord('milch')])).rejects.toThrow(
+				'put failed'
+			);
+		} finally {
+			spy.mockRestore();
+		}
+
+		expect(await store.listRecords()).toEqual([]);
+		store.close();
+	});
+});
+
 describe('a malformed stored allowance', () => {
 	it('reads as nothing granted', async () => {
 		const name = newName();
@@ -433,6 +455,7 @@ describe('onWrite', () => {
 
 	it.each<[string, (store: ProgressStore) => Promise<unknown>]>([
 		['putRecord', (store) => store.putRecord(record)],
+		['putRecords', (store) => store.putRecords([record])],
 		['saveReview', (store) => store.saveReview({ record, entry })],
 		['logReview', (store) => store.logReview(entry)],
 		[
@@ -452,6 +475,7 @@ describe('onWrite', () => {
 
 	it.each<[string, (store: ProgressStore) => Promise<unknown>]>([
 		['mergeDocument', async (store) => store.mergeDocument(await store.syncDocument(), null)],
+		['putRecords of nothing', (store) => store.putRecords([])],
 		['setAllowance', (store) => store.setAllowance({ day: '2026-01-01', cards: 1, points: 0 })],
 		['setLastExportAt', (store) => store.setLastExportAt(1)],
 		['setSyncCode', (store) => store.setSyncCode('0123456789ABCDEF')],

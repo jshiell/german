@@ -62,6 +62,31 @@ export function runProgressStoreContract(name: string, makeHandle: () => StoreHa
 			store.close();
 		});
 
+		it('writes several records at once, kept after reopen', async () => {
+			const handle = makeHandle();
+			const essen = cardRecord('essen');
+			const trinken = cardRecord('trinken');
+			const first = await handle.open();
+			await first.putRecords([essen, trinken]);
+			first.close();
+
+			const second = await handle.open();
+
+			expect(await second.getRecord(essen.key)).toEqual(essen);
+			expect(await second.getRecord(trinken.key)).toEqual(trinken);
+			second.close();
+		});
+
+		it('stores none of several records when one is bad', async () => {
+			const store = await makeHandle().open();
+			const bad = cardRecord('trinken', { schedule: { due: new Date() } as never });
+
+			await expect(store.putRecords([cardRecord('essen'), bad])).rejects.toThrow();
+
+			expect(await store.listRecords()).toEqual([]);
+			store.close();
+		});
+
 		it('saves a review: the record and one log entry, kept after reopen', async () => {
 			const handle = makeHandle();
 			const record = cardRecord('essen');
