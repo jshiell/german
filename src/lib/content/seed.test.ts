@@ -265,6 +265,32 @@ describe('seed content', () => {
 				'lachen',
 				'untersuchen'
 			]
+		],
+		[
+			'A2',
+			[
+				'offen',
+				'geschlossen',
+				'besetzt',
+				'günstig',
+				'kostenlos',
+				'hoch',
+				'stark',
+				'schwach',
+				'toll',
+				'bequem',
+				'böse',
+				'sympathisch',
+				'selten',
+				'meistens',
+				'sofort',
+				'früher',
+				'übermorgen',
+				'sonst',
+				'draußen',
+				'zurück',
+				'überall'
+			]
 		]
 	];
 

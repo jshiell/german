@@ -83,6 +83,57 @@
 			"alternatives": ["alleine"],
 			"example": { "de": "Sie wohnt allein.", "en": "She lives alone." },
 			"reviewed": true
+		},
+		{
+			"id": "selten",
+			"lemma": "selten",
+			"pos": "adverb",
+			"gloss": "rarely, seldom",
+			"example": { "de": "Ich gehe selten ins Kino.", "en": "I rarely go to the cinema." },
+			"reviewed": false
+		},
+		{
+			"id": "meistens",
+			"lemma": "meistens",
+			"pos": "adverb",
+			"gloss": "mostly, usually",
+			"example": {
+				"de": "Ich stehe meistens um sieben Uhr auf.",
+				"en": "I usually get up at seven o'clock."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "sofort",
+			"lemma": "sofort",
+			"pos": "adverb",
+			"gloss": "immediately",
+			"example": { "de": "Ich komme sofort.", "en": "I am coming immediately." },
+			"reviewed": false
+		},
+		{
+			"id": "frueher",
+			"lemma": "früher",
+			"pos": "adverb",
+			"gloss": "in the past; earlier",
+			"example": { "de": "Früher habe ich in Köln gewohnt.", "en": "I used to live in Cologne." },
+			"reviewed": false
+		},
+		{
+			"id": "uebermorgen",
+			"lemma": "übermorgen",
+			"pos": "adverb",
+			"gloss": "the day after tomorrow",
+			"example": { "de": "Übermorgen habe ich frei.", "en": "I have the day after tomorrow off." },
+			"reviewed": false
+		},
+		{
+			"id": "sonst",
+			"lemma": "sonst",
+			"pos": "adverb",
+			"gloss": "otherwise, else",
+			"example": { "de": "Möchten Sie sonst noch etwas?", "en": "Would you like anything else?" },
+			"reviewed": false
 		}
 	]
 }

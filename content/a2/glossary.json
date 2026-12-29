@@ -1914,6 +1914,12 @@
 			"base": "warm",
 			"meaning": "warm",
 			"reviewed": false
+		},
+		{
+			"form": "toller",
+			"base": "toll",
+			"meaning": "great",
+			"reviewed": false
 		}
 	]
 }

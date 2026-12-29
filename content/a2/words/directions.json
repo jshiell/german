@@ -95,6 +95,30 @@
 				"en": "Can you show me the way to the station?"
 			},
 			"reviewed": true
+		},
+		{
+			"id": "draussen",
+			"lemma": "draußen",
+			"pos": "adverb",
+			"gloss": "outside",
+			"example": { "de": "Die Kinder spielen draußen.", "en": "The children are playing outside." },
+			"reviewed": false
+		},
+		{
+			"id": "zurueck",
+			"lemma": "zurück",
+			"pos": "adverb",
+			"gloss": "back",
+			"example": { "de": "Wann kommst du zurück?", "en": "When are you coming back?" },
+			"reviewed": false
+		},
+		{
+			"id": "ueberall",
+			"lemma": "überall",
+			"pos": "adverb",
+			"gloss": "everywhere",
+			"example": { "de": "Ich habe überall gesucht.", "en": "I have looked everywhere." },
+			"reviewed": false
 		}
 	]
 }

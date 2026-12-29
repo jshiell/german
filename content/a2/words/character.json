@@ -86,6 +86,25 @@
 			"alternatives": ["schlau", "intelligent"],
 			"example": { "de": "Das Mädchen ist klug.", "en": "The girl is clever." },
 			"reviewed": true
+		},
+		{
+			"id": "boese",
+			"lemma": "böse",
+			"pos": "adjective",
+			"gloss": "angry; wicked",
+			"example": { "de": "Bist du mir böse?", "en": "Are you angry with me?" },
+			"reviewed": false
+		},
+		{
+			"id": "sympathisch",
+			"lemma": "sympathisch",
+			"pos": "adjective",
+			"gloss": "likeable, nice",
+			"example": {
+				"de": "Mein neuer Nachbar ist sehr sympathisch.",
+				"en": "My new neighbour is very likeable."
+			},
+			"reviewed": false
 		}
 	]
 }

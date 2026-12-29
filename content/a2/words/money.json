@@ -103,6 +103,22 @@
 			"gloss": "to change (money, job, place)",
 			"example": { "de": "Kann ich hier Geld wechseln?", "en": "Can I change money here?" },
 			"reviewed": false
+		},
+		{
+			"id": "guenstig",
+			"lemma": "günstig",
+			"pos": "adjective",
+			"gloss": "good value, inexpensive",
+			"example": { "de": "Das Angebot ist sehr günstig.", "en": "The offer is very good value." },
+			"reviewed": false
+		},
+		{
+			"id": "kostenlos",
+			"lemma": "kostenlos",
+			"pos": "adjective",
+			"gloss": "free of charge",
+			"example": { "de": "Der Eintritt ist kostenlos.", "en": "Admission is free of charge." },
+			"reviewed": false
 		}
 	]
 }

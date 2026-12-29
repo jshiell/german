@@ -133,6 +133,49 @@
 			"gloss": "dry",
 			"example": { "de": "Die Wäsche ist schon trocken.", "en": "The washing is already dry." },
 			"reviewed": true
+		},
+		{
+			"id": "hoch",
+			"lemma": "hoch",
+			"pos": "adjective",
+			"gloss": "high, tall",
+			"example": { "de": "Der Turm ist sehr hoch.", "en": "The tower is very high." },
+			"reviewed": false
+		},
+		{
+			"id": "stark",
+			"lemma": "stark",
+			"pos": "adjective",
+			"gloss": "strong",
+			"example": { "de": "Mein Bruder ist sehr stark.", "en": "My brother is very strong." },
+			"reviewed": false
+		},
+		{
+			"id": "schwach",
+			"lemma": "schwach",
+			"pos": "adjective",
+			"gloss": "weak",
+			"example": {
+				"de": "Nach der Grippe bin ich noch schwach.",
+				"en": "After the flu I am still weak."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "toll",
+			"lemma": "toll",
+			"pos": "adjective",
+			"gloss": "great, fantastic",
+			"example": { "de": "Das war ein toller Abend.", "en": "That was a great evening." },
+			"reviewed": false
+		},
+		{
+			"id": "bequem",
+			"lemma": "bequem",
+			"pos": "adjective",
+			"gloss": "comfortable",
+			"example": { "de": "Das Sofa ist sehr bequem.", "en": "The sofa is very comfortable." },
+			"reviewed": false
 		}
 	]
 }

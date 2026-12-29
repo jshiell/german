@@ -129,6 +129,33 @@
 			"gloss": "centre",
 			"example": { "de": "Das Hotel ist im Zentrum.", "en": "The hotel is in the centre." },
 			"reviewed": true
+		},
+		{
+			"id": "offen-geoeffnet",
+			"lemma": "offen",
+			"pos": "adjective",
+			"gloss": "open (not closed)",
+			"example": { "de": "Das Geschäft ist heute offen.", "en": "The shop is open today." },
+			"reviewed": false
+		},
+		{
+			"id": "geschlossen",
+			"lemma": "geschlossen",
+			"pos": "adjective",
+			"gloss": "closed",
+			"example": {
+				"de": "Am Sonntag ist die Bank geschlossen.",
+				"en": "The bank is closed on Sunday."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "besetzt",
+			"lemma": "besetzt",
+			"pos": "adjective",
+			"gloss": "occupied, taken; engaged",
+			"example": { "de": "Der Platz ist besetzt.", "en": "The seat is taken." },
+			"reviewed": false
 		}
 	]
 }
