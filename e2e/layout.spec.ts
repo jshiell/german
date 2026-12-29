@@ -511,7 +511,6 @@ test.describe('secondary buttons, feedback and the session summary', () => {
 	});
 
 	const edge = (page: Page) => styleOf(page.getByTestId('feedback'), 'border-left-color');
-
 	const tint = (page: Page) => styleOf(page.getByTestId('feedback'), 'background-color');
 
 	test('a gap’s feedback edge is green when right and red when wrong', async ({ page }) => {
@@ -559,13 +558,10 @@ test.describe('secondary buttons, feedback and the session summary', () => {
 
 		await expect(page.getByTestId('feedback')).toContainText('Correct, written with');
 		expect(await edge(page)).toBe(await tokenColour(page, '--warning'));
-		expect(await styleOf(page.getByTestId('feedback'), 'background-color')).toBe(
-			await tokenColour(page, '--warning-bg')
-		);
+		expect(await tint(page)).toBe(await tokenColour(page, '--warning-bg'));
 	});
 
 	test('a near miss is amber and another word is red', async ({ page }) => {
-		const tint = () => styleOf(page.getByTestId('feedback'), 'background-color');
 		await reachEnglishCards(page);
 		await page.getByRole('checkbox', { name: 'Typed' }).check();
 		await page.getByLabel('Answer').fill('Brod');
@@ -573,7 +569,7 @@ test.describe('secondary buttons, feedback and the session summary', () => {
 
 		await expect(page.getByTestId('feedback')).toContainText('Brod');
 		expect(await edge(page)).toBe(await tokenColour(page, '--warning'));
-		expect(await tint()).toBe(await tokenColour(page, '--warning-bg'));
+		expect(await tint(page)).toBe(await tokenColour(page, '--warning-bg'));
 
 		await page.getByRole('button', { name: 'Next' }).click();
 		await page.getByRole('checkbox', { name: 'Typed' }).check();
@@ -582,7 +578,7 @@ test.describe('secondary buttons, feedback and the session summary', () => {
 
 		await expect(page.getByTestId('feedback')).toContainText('Käse');
 		expect(await edge(page)).toBe(await tokenColour(page, '--error'));
-		expect(await tint()).toBe(await tokenColour(page, '--error-bg'));
+		expect(await tint(page)).toBe(await tokenColour(page, '--error-bg'));
 	});
 
 	test('an explanation is a panel with generous line spacing', async ({ page }) => {

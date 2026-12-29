@@ -15,7 +15,7 @@ function isOneSlip(typed: string[], expected: string[]): boolean {
 	);
 }
 
-// Shorter words are too often one letter from another, such as der and die.
+// Shorter words are too often one letter from another, such as der and den.
 const SHORTEST_WORD = 4;
 
 const words = (text: string) =>
@@ -24,12 +24,8 @@ const words = (text: string) =>
 /** Compares a word that marking rejects both as typed and written out. */
 function isSlippedWord(typed: string, expected: string): boolean {
 	const [typedOut, expectedOut] = [writtenOut(typed), writtenOut(expected)];
-	return (
-		// Alike only when written out: ß typed for ss.
-		typedOut === expectedOut ||
-		isOneSlip([...typed], [...expected]) ||
-		isOneSlip([...typedOut], [...expectedOut])
-	);
+	// Words alike once written out, such as ß typed for ss, pass the second test.
+	return isOneSlip([...typed], [...expected]) || isOneSlip([...typedOut], [...expectedOut]);
 }
 
 /** Whether one word is a slip and marking accepts every other. */

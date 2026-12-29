@@ -42,10 +42,10 @@ function matchWithRules(answer: string, variant: string): MarkingRule[] | null {
 		}
 		const replacement = REPLACEMENTS[character];
 		if (!replacement) return null;
-		const writtenOut = answer.slice(position, position + replacement.text.length);
-		if (writtenOut.toLowerCase() !== replacement.text.toLowerCase()) return null;
+		const spelt = answer.slice(position, position + replacement.text.length);
+		if (spelt.toLowerCase() !== replacement.text.toLowerCase()) return null;
 		used.add(replacement.rule);
-		if (writtenOut !== replacement.text) used.add('case');
+		if (spelt !== replacement.text) used.add('case');
 		position += replacement.text.length;
 	}
 	if (position !== answer.length) return null;
