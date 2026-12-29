@@ -1899,13 +1899,13 @@
 		},
 		{
 			"form": "wünsche",
-			"base": "wünschen",
-			"meaning": "wish",
+			"base": "die Wünsche, plural of Wunsch; also wünschen, ich form",
+			"meaning": "wishes; wish",
 			"reviewed": false
 		},
 		{
 			"form": "dusche",
-			"base": "duschen",
+			"base": "die Dusche; also duschen, ich form",
 			"meaning": "shower",
 			"reviewed": false
 		},

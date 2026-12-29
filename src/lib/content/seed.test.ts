@@ -392,6 +392,31 @@ describe('seed content', () => {
 		expect(lemmas.filter((lemma) => !found.includes(lemma))).toEqual([]);
 	});
 
+	// A click shows one definition, which has to fit the sentence it is clicked in.
+	it.each<[Level, string, string]>([
+		['A1', 'aussehen', 'siehst'],
+		['B1', 'einverstanden', 'damit'],
+		['B1', 'Thema', 'interessantes'],
+		['B2', 'Umweltschutz', 'geht']
+	])('keeps the %s %s example free of %s', (level, lemma, word) => {
+		const card = content.decks
+			.filter((deck) => deck.level === level)
+			.flatMap((deck) => deck.words)
+			.find((w) => w.lemma === lemma);
+
+		expect(card?.example.de).not.toContain(word);
+	});
+
+	// A glossary entry wins over the noun's own card, so it has to name the noun too.
+	it.each([
+		['dusche', 'die Dusche'],
+		['wünsche', 'Wunsch']
+	])('keeps the noun in the definition of %s', (form, noun) => {
+		const entry = content.glossary?.find((e) => e.form === form);
+
+		expect(entry?.base).toContain(noun);
+	});
+
 	it('asks for the waiter and the waitress on separate cards', () => {
 		expect(typedOutcome('A1', 'restaurant', 'kellner', 'die Kellnerin')).toBe('wrong');
 		expect(typedOutcome('A1', 'restaurant', 'kellnerin', 'die Kellnerin')).toBe('correct');

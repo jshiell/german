@@ -152,8 +152,8 @@
 			"plural": "Themen",
 			"gloss": "topic, subject",
 			"example": {
-				"de": "Das ist ein interessantes Thema.",
-				"en": "That is an interesting topic."
+				"de": "Das Thema ist wichtig.",
+				"en": "The topic is important."
 			},
 			"reviewed": false
 		},

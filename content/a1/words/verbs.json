@@ -326,7 +326,7 @@
 			"lemma": "aussehen",
 			"pos": "verb",
 			"gloss": "to look (like), to appear",
-			"example": { "de": "Du siehst müde aus.", "en": "You look tired." },
+			"example": { "de": "Wie soll das Haus aussehen?", "en": "What should the house look like?" },
 			"reviewed": false,
 			"forms": {
 				"present": ["sieht aus"],
