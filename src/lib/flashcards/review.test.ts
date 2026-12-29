@@ -4,13 +4,7 @@ import { beforeAll, describe, expect, it } from 'vitest';
 import type { Content, Deck, Word } from '#lib/content/schema.ts';
 import { cardsForDeck, type FlashCard } from '#lib/flashcards/cards.ts';
 import { buildQueue } from '#lib/flashcards/queue.ts';
-import {
-	listSuspended,
-	markKnown,
-	markWordKnown,
-	reviewCard,
-	setSuspended
-} from '#lib/flashcards/review.ts';
+import { listSuspended, markWordKnown, reviewCard, setSuspended } from '#lib/flashcards/review.ts';
 import { openProgressStore } from '#lib/progress/idb-store.ts';
 import type { ProgressStore } from '#lib/progress/store.ts';
 import { buildReviewQueue } from '#lib/review/queue.ts';
@@ -116,7 +110,7 @@ describe('suspending', () => {
 	});
 });
 
-describe('markKnown', () => {
+describe('markWordKnown on one card', () => {
 	let scheduler: Scheduler;
 
 	beforeAll(async () => {
@@ -128,7 +122,9 @@ describe('markKnown', () => {
 	it('schedules a new card as an Easy without logging a review', async () => {
 		const store = await openStore();
 
-		await expect(markKnown({ scheduler, store, card, now })).resolves.toBe(true);
+		await expect(markWordKnown({ scheduler, store, card, cards: [card], now })).resolves.toEqual([
+			card.key
+		]);
 
 		const record = await store.getRecord(card.key);
 		expect(record).toMatchObject({ itemId: 'brot', direction: 'de-en', suspended: false });
@@ -153,7 +149,7 @@ describe('markKnown', () => {
 	it('leaves the whole limit on the day of the first check', async () => {
 		const store = await openStore();
 		const later = now + 8 * 24 * 3_600_000;
-		await markKnown({ scheduler, store, card, now });
+		await markWordKnown({ scheduler, store, card, cards: [card], now });
 
 		await reviewCard({ scheduler, store, card, grade: 'good', now: later });
 
@@ -176,7 +172,9 @@ describe('markKnown', () => {
 		await reviewCard({ scheduler, store, card, grade: 'good', now });
 		const before = await store.getRecord(card.key);
 
-		await expect(markKnown({ scheduler, store, card, now: now + 5_000 })).resolves.toBe(false);
+		await expect(
+			markWordKnown({ scheduler, store, card, cards: [card], now: now + 5_000 })
+		).resolves.toEqual([]);
 
 		expect(await store.getRecord(card.key)).toEqual(before);
 		store.close();
@@ -187,7 +185,9 @@ describe('markKnown', () => {
 		await setSuspended({ store, card, suspended: true, now });
 		const before = await store.getRecord(card.key);
 
-		await expect(markKnown({ scheduler, store, card, now: now + 5_000 })).resolves.toBe(false);
+		await expect(
+			markWordKnown({ scheduler, store, card, cards: [card], now: now + 5_000 })
+		).resolves.toEqual([]);
 
 		expect(await store.getRecord(card.key)).toEqual(before);
 		store.close();
@@ -225,6 +225,18 @@ describe('markWordKnown', () => {
 		const keys = await markWordKnown({ scheduler, store, card, cards, now });
 
 		expect(keys).toEqual([card.key]);
+		store.close();
+	});
+
+	it('does not delay the only card it marks', async () => {
+		const store = await openStore();
+		await reviewCard({ scheduler, store, card, grade: 'good', now });
+
+		const keys = await markWordKnown({ scheduler, store, card: english, cards, now });
+
+		expect(keys).toEqual([english.key]);
+		const schedule = parseSchedule((await store.getRecord(english.key))?.schedule);
+		expect(schedule!.dueAt.getTime() - now).toBe(8 * 24 * 3_600_000);
 		store.close();
 	});
 
@@ -277,7 +289,7 @@ describe('markWordKnown', () => {
 
 	it('gets the same next due date however late the first one was', async () => {
 		const store = await openStore();
-		await markKnown({ scheduler, store, card, now });
+		await markWordKnown({ scheduler, store, card, cards: [card], now });
 		const stored = parseSchedule((await store.getRecord(card.key))!.schedule)!;
 		const delayed = { ...stored, dueAt: new Date(stored.dueAt.getTime() + 24 * 3_600_000) };
 		const at = now + 10 * 24 * 3_600_000;
