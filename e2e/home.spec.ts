@@ -105,6 +105,7 @@ test('the level buttons are disabled when storage cannot be read', async ({ page
 	for (const level of ['A1', 'A2', 'B1', 'B2']) {
 		await expect(levelButton(page, level)).toBeDisabled();
 	}
+	await expect(page.getByText('Pick your level above')).toHaveCount(0);
 	// It looks disabled too, not only is.
 	const greyed = await page.evaluate(() => {
 		const probe = document.body.appendChild(document.createElement('div'));
@@ -126,6 +127,12 @@ test('a failed level save on home is shown and the stored level stays pressed', 
 
 	await expect(page.getByRole('alert')).toHaveText('Level not saved: Quota exceeded');
 	await expectPressed(page, 'A2');
+
+	// Pressing the stored level saves nothing, but takes the message away.
+	await levelButton(page, 'A2').click();
+	await expect(page.getByRole('alert')).toHaveCount(0);
+	await levelButton(page, 'B1').click();
+	await expect(page.getByRole('alert')).toHaveText('Level not saved: Quota exceeded');
 
 	await repairStorage(page);
 	await levelButton(page, 'B1').click();
@@ -221,6 +228,11 @@ test('choosing a level on home asks to keep the data', async ({ page }) => {
 	await levelButton(page, 'A2').click();
 
 	await expect.poll(asked).toBe(1);
+
+	await breakStorage(page, 'put');
+	await levelButton(page, 'B1').click();
+	await expect(page.getByRole('alert')).toContainText('Level not saved');
+	expect(await asked()).toBe(1);
 });
 
 function levelButton(page: Page, level: string) {

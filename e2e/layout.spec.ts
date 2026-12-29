@@ -199,6 +199,9 @@ test('the stored level is bold and underlined in the home list', async ({ page }
 	await expect(other).toHaveCSS('font-weight', '400');
 	await expect(other).toHaveCSS('text-decoration-line', 'none');
 	await expect(other).toHaveCSS('border-top-width', '1px');
+	// Outlined, not filled: on home, filled means waiting to study.
+	await expect(current).toHaveCSS('background-color', 'rgba(0, 0, 0, 0)');
+	await expect(other).toHaveCSS('background-color', 'rgba(0, 0, 0, 0)');
 });
 
 test.describe('home links at 375px', () => {
