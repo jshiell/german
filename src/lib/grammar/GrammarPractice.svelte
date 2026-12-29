@@ -3,6 +3,7 @@
 	import { currentItem, summary } from '#lib/study/session.ts';
 	import GapExercise from '#lib/grammar/GapExercise.svelte';
 	import { storedReps, type PointEntry } from '#lib/grammar/points.ts';
+	import { plural } from '#lib/plural.ts';
 	import { reviewPoint } from '#lib/grammar/review.ts';
 	import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
 	import { createStudySession } from '#lib/study/study-session.svelte.ts';
@@ -59,6 +60,9 @@
 			: undefined}
 	/>
 {:else if entry}
+	<p class="muted" data-testid="progress">
+		{plural(study.session?.queue.length ?? 0, 'point')} left
+	</p>
 	<GapExercise
 		{entry}
 		reps={reps[entry.key] ?? 0}

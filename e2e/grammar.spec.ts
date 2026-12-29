@@ -584,3 +584,16 @@ test('a failed save is in view from the button that was pressed', async ({ page 
 	await expect(page.getByText('Du ___ mein Freund.')).toBeVisible();
 	await expect(page.getByRole('alert')).toHaveCount(0);
 });
+
+test('practice of one point counts it as left', async ({ page }) => {
+	await page.goto('/grammar/e2e-haben/practice');
+
+	await expect(page.getByTestId('progress')).toHaveText('1 point left');
+});
+
+test('mixed practice counts the points left', async ({ page }) => {
+	await chooseLevel(page, 'A1');
+	await page.goto('/grammar/practice');
+
+	await expect(page.getByTestId('progress')).toHaveText('2 points left');
+});
