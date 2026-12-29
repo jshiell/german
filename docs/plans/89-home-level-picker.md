@@ -74,3 +74,4 @@ What the code does now:
 
 - "Save nothing when the chosen level is pressed again": the planned test (no alert with `put` broken) passed before any change, as it did not wait for the save. The test instead records the levels written, presses A2 again and then B1, and expects only B1.
 - Added "Clear a failed level save when a later one works": the plan cleared the message only when a press starts, so a failure arriving after that press stayed on screen beside the level that was saved. Settings already clears it on success.
+- Added "Finish an overtaken reload only once the newer value is shown" (`src/lib/reloader.svelte.ts`): the audit found that a read starting before home's re-read ended let the press's save count as over while the old level still showed, so a press back to it was dropped. A reload that fails after being overtaken still ends at once.

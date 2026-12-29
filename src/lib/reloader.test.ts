@@ -71,4 +71,18 @@ describe('a loader that can run again', () => {
 
 		expect([reloader.value, reloader.error]).toEqual(['read', null]);
 	});
+
+	it('does not end an overtaken load before the newer value is there', async () => {
+		const { loads, reloader } = controlled();
+		let seen: string | null | undefined;
+		const first = reloader.load().then(() => (seen = reloader.value));
+		const second = reloader.load();
+
+		loads[0]!.give('earlier');
+		await new Promise((resolve) => setTimeout(resolve));
+		loads[1]!.give('later');
+		await Promise.all([first, second]);
+
+		expect(seen).toBe('later');
+	});
 });
