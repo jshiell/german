@@ -118,3 +118,17 @@ test.describe('German quoted in feedback', () => {
 		await expect(quoted(page)).toHaveText(['Heute ich lese ein Buch', 'Heute lese ich ein Buch.']);
 	});
 });
+
+test('the gender drill marks its noun and articles as German', async ({ page }) => {
+	await page.goto('/flashcards/b1-endings/gender');
+	await expect(page.getByTestId('lemma')).toHaveAttribute('lang', 'de');
+	const articles = page.getByRole('group', { name: 'Article' }).getByRole('button');
+	await expect(articles).toHaveCount(3);
+	for (const article of await articles.all()) await expect(article).toHaveAttribute('lang', 'de');
+
+	await page.getByRole('button', { name: 'der', exact: true }).click();
+
+	await expect(page.getByTestId('feedback').locator('[lang="de"]')).toHaveText(['die']);
+	const note = page.getByRole('status').getByText('Nouns ending in').locator('[lang="de"]');
+	await expect(note).toHaveText(['-ung', 'die']);
+});

@@ -83,16 +83,24 @@
 		text={prompt.lemma}
 		clickable={result !== null}
 		id="gender-lemma"
+		lang="de"
 		class="prompt"
 		data-testid="lemma"
 	/>
 	<div role="status">
 		{#if result}
 			<p class="feedback" data-testid="feedback">
-				{result.outcome === 'correct' ? 'Correct' : `Wrong. Expected ${result.expected}`}
+				{#if result.outcome === 'correct'}
+					Correct
+				{:else}
+					Wrong. Expected <span lang="de">{result.expected}</span>
+				{/if}
 			</p>
 			{#if pattern}
-				<p>Nouns ending in -{pattern.ending} are usually {pattern.article}</p>
+				<p>
+					Nouns ending in <span lang="de">-{pattern.ending}</span> are usually
+					<span lang="de">{pattern.article}</span>
+				</p>
 			{/if}
 		{/if}
 	</div>
@@ -101,7 +109,7 @@
 	{:else}
 		<div class="grades" role="group" aria-label="Article" aria-describedby="gender-lemma">
 			{#each ARTICLES as article (article)}
-				<button type="button" onclick={() => choose(article)}>
+				<button type="button" lang="de" onclick={() => choose(article)}>
 					{article}
 				</button>
 			{/each}
