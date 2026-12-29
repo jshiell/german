@@ -77,9 +77,7 @@
 	const weak = $derived(home.value?.weak ?? 0);
 	const forecast = $derived(home.value?.forecast ?? null);
 
-	const comingUp = $derived(
-		forecast !== null && (forecast.laterToday > 0 || forecast.days.some(({ count }) => count > 0))
-	);
+	const comingUp = $derived(forecast !== null && forecast.days.some(({ count }) => count > 0));
 	const unreadableText = $derived(
 		unreadable === 1
 			? '1 saved item could not be read and was treated as new.'
@@ -172,12 +170,6 @@
 			<table>
 				<caption>Coming up in the next 7 days</caption>
 				<tbody>
-					{#if forecast.laterToday > 0}
-						<tr>
-							<th scope="row">Later today</th>
-							<td>{forecast.laterToday}</td>
-						</tr>
-					{/if}
 					{#each forecast.days as { day, count } (day)}
 						<tr>
 							<th scope="row">{dayLabel(day)}</th>

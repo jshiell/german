@@ -407,17 +407,14 @@ test.describe('the forecast', () => {
 		).toHaveCount(1);
 	});
 
-	test('gives what falls due later today a row of its own', async ({ page }) => {
+	test('counts what falls due later today as due now, not in the table', async ({ page }) => {
 		await page.clock.setFixedTime(new Date(SEED_TIME));
 		await importRecords(page, [scheduledBrot(1, '2026-06-01T18:00:00.000Z')]);
 
 		await page.goto('/');
 
-		await expect(
-			table(page)
-				.getByRole('row', { name: /Later today/ })
-				.getByRole('cell')
-		).toHaveText('1');
+		await expect(page.getByRole('link', { name: 'Review 1 due' })).toBeVisible();
+		await expect(page.getByRole('table')).toHaveCount(0);
 	});
 
 	test('says so when nothing more is coming, beside what is due now', async ({ page }) => {

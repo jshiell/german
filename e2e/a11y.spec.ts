@@ -274,7 +274,7 @@ for (const colorScheme of ['light', 'dark'] as const) {
 
 			test('home with the forecast table', async ({ page }) => {
 				await page.clock.setFixedTime(new Date(SEED_TIME));
-				await importRecords(page, [scheduledBrot(1, '2026-06-01T18:00:00.000Z')]);
+				await importRecords(page, [scheduledBrot(1, '2026-06-02T18:00:00.000Z')]);
 
 				await page.goto('/');
 

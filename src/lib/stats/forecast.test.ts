@@ -82,7 +82,6 @@ describe('reviewForecast', () => {
 
 	it('names the seven days from tomorrow, each with nothing due', () => {
 		expect(forecast([])).toEqual({
-			laterToday: 0,
 			days: [
 				'2026-06-02',
 				'2026-06-03',
@@ -113,21 +112,15 @@ describe('reviewForecast', () => {
 		expect(counts(records)).toEqual([0, 0, 0, 0, 0, 0, 1]);
 	});
 
-	it('counts what falls due later today apart from the days', () => {
-		const records = [record('card:brot:de-en', '2026-06-01T18:00:00.000Z')];
-
-		expect(forecast(records).laterToday).toBe(1);
-		expect(counts(records)).toEqual(nothing);
-	});
-
 	it.each([
+		['due later today', '2026-06-01T18:00:00.000Z'],
 		['due this instant', '2026-06-01T12:00:00.000Z'],
 		['due earlier today', '2026-06-01T08:00:00.000Z'],
 		['overdue from last week', '2026-05-25T08:00:00.000Z']
 	])('leaves out what is %s', (_label, dueAt) => {
 		const records = [record('card:brot:de-en', dueAt)];
 
-		expect([forecast(records).laterToday, ...counts(records)]).toEqual([0, ...nothing]);
+		expect(counts(records)).toEqual(nothing);
 	});
 
 	it.each([
@@ -138,7 +131,7 @@ describe('reviewForecast', () => {
 		['a new schedule', record('card:brot:de-en', '2026-06-02T09:00:00.000Z', { state: 0 })],
 		['an item not in the content', record('card:gone:de-en', '2026-06-02T09:00:00.000Z')]
 	])('leaves out %s', (_label, left) => {
-		expect([forecast([left]).laterToday, ...counts([left])]).toEqual([0, ...nothing]);
+		expect(counts([left])).toEqual(nothing);
 	});
 
 	it.each([

@@ -448,7 +448,7 @@ test.describe('the forecast at 320px', () => {
 
 	test('the table fits', async ({ page }) => {
 		await page.clock.setFixedTime(new Date(SEED_TIME));
-		await importRecords(page, [scheduledBrot(1, '2026-06-01T18:00:00.000Z')]);
+		await importRecords(page, [scheduledBrot(1, '2026-06-02T18:00:00.000Z')]);
 		await page.goto('/');
 		const table = page.getByRole('table', { name: 'Coming up in the next 7 days' });
 		await expect(table).toBeVisible();
