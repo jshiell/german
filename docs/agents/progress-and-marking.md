@@ -14,8 +14,9 @@
 
 - `mark` applies its spelling and case rules to the accepted variant only, never to what the learner typed. Articles and punctuation are the caller's concern. A run of spaces counts as one, in the answer and in the accepted ones. Typed answers go through `markWritten`, which drops a final `.`, `!` or `?` from both sides.
 - “I was right” grades a wrong typed or word-order answer Good. Marking itself is unchanged, and the log does not record that it was used.
+- A near miss is a wrong answer one slip from `article lemma` or the bare lemma (`isNearMiss` in `near-miss.ts`): one word differs, by a letter missing, extra, replaced or swapped with its neighbour, or ß typed for ss, and the expected word has at least 4 letters. It stays `wrong`, so it grades Again, and carries `nearMiss`. Only vocabulary answers (`markTyped`, and so dictation) have it: in gaps and verb forms the ending is what is tested. Alternatives are not compared, and two real words one letter apart, such as Juni and Juli, count.
 - A case-only difference is accepted with a note for every word, because `mark` does not know word class: a lower-case noun passes, and so would the wrong one of `Sie`/`sie` in a grammar gap.
-- A wrong typed answer is diffed against the displayed first form only, so for a noun a bare miss also marks the article as missing, and a near-miss of an alternative shows extra red.
+- A wrong typed answer is diffed against the displayed first form only, so for a noun a bare miss also marks the article as missing, and a slip in an alternative shows extra red.
 - Unit tests pass an explicit time zone to the day functions, so results do not depend on the machine. Tests of the default zone count the lookups or mock it instead.
 - A calculation that reads many dates takes its zone as a `runtimeTimeZone` default and passes it down: the lookup is slow. Nothing keeps the zone between calls, because days follow the device when it travels.
 - `nextDayKey(dayKey(at))` can differ from `dayKey(startOfNextDay(at))` when a zone skips a whole date (for example `Pacific/Apia`, 2011-12-30).

@@ -136,11 +136,11 @@ Checks only a person can do. Never mark one verified without evidence.
 - **Steps:** with a screen reader on, and a German voice installed, study a card in each direction, answer a typed and a choice grammar gap, and play one round of the gender drill.
 - **Expected:** card faces, sentences, options, word tiles, typed letters and quoted answers sound German; the rest sounds English.
 
-### The right and wrong edge colours (plan 85)
+### The three result colours (plan 88)
 
-- **Check:** right and wrong feedback are easy to tell apart.
-- **Steps:** on a phone and a laptop, answer one question right and one wrong, in both light and dark schemes.
-- **Expected:** the green and red edges are clearly different at a glance.
+- **Check:** right, slightly wrong and wrong feedback are easy to tell apart.
+- **Steps:** on a phone and a laptop, on typed English to German cards, answer one right, one with a small typo (such as “Brod” for “Brot”) and one with another word, in both light and dark schemes.
+- **Expected:** the green, amber and red boxes are clearly different at a glance, and their text is comfortable to read.
 
 ### Core words (plan 86)
 

@@ -25,7 +25,7 @@
 
 ## Feedback
 
-- Right and wrong feedback differ by the edge colour (`.right`, `.wrong`), and always by the words “Correct” or “Wrong.” too.
+- Feedback has three looks, each a tinted background and an edge colour: right (`.right`), slightly wrong (`.close`: accepted with a note, or a near miss) and wrong (`.wrong`). The words always tell them apart too: “Correct”, “Correct, written with …”, “Wrong, but nearly.” or “Wrong.”. The gender drill has only right and wrong.
 - A grammar explanation is folded under “Explanation”: closed after a right answer, open after a wrong one.
 
 ## Speech
