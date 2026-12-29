@@ -29,3 +29,9 @@ test('a German card back is marked German, its English front is not', async ({ p
 
 	await expect(page.getByTestId('back')).toHaveAttribute('lang', 'de');
 });
+
+test('the answer box of a typed gap is marked German', async ({ page }) => {
+	await page.goto('/grammar/e2e-haben/practice');
+
+	await expect(page.getByLabel('Answer')).toHaveAttribute('lang', 'de');
+});

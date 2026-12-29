@@ -31,6 +31,7 @@
 			autocapitalize="off"
 			autocorrect="off"
 			spellcheck="false"
+			lang="de"
 			aria-describedby={describedby}
 			use:focusOnMount
 		/>
