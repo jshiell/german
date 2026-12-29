@@ -7,6 +7,7 @@
 	--accent: #2250c8;
 	--on-accent: #ffffff;
 	--error: #b3261e;
+	--success: #1e6b34;
 	--space-1: 0.25rem;
 	--space-2: 0.5rem;
 	--space-3: 1rem;
@@ -27,6 +28,7 @@
 		--accent: #8ab4ff;
 		--on-accent: #0b1220;
 		--error: #ff8a80;
+		--success: #7dd69b;
 	}
 }
 
@@ -189,6 +191,14 @@ summary {
 	border-radius: var(--radius);
 	background: var(--surface);
 	overflow-wrap: anywhere;
+}
+
+.feedback.right {
+	border-left-color: var(--success);
+}
+
+.feedback.wrong {
+	border-left-color: var(--error);
 }
 
 .typed {

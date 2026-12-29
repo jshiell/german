@@ -501,12 +501,43 @@ test.describe('secondary buttons, feedback and the session summary', () => {
 		expect(secondary).not.toBe(primary);
 	});
 
-	test('feedback has an accent edge', async ({ page }) => {
+	test('feedback has a coloured edge', async ({ page }) => {
 		await page.goto('/flashcards/a1-food/gender');
 		await page.getByRole('button', { name: 'das', exact: true }).click();
 
 		const width = await styleOf(page.getByTestId('feedback'), 'border-left-width');
 		expect(parseFloat(width)).toBeGreaterThanOrEqual(3);
+	});
+
+	const edge = (page: Page) => styleOf(page.getByTestId('feedback'), 'border-left-color');
+
+	test('a gap’s feedback edge is green when right and red when wrong', async ({ page }) => {
+		await page.goto('/grammar/e2e-sein/practice');
+		await page.getByLabel('Answer').fill('bin');
+		await page.getByRole('button', { name: 'Check' }).click();
+		await expect(page.getByTestId('feedback')).toHaveText('Correct');
+		expect(await edge(page)).toBe(await tokenColour(page, '--success'));
+
+		await page.getByRole('button', { name: 'Next' }).click();
+		await page.getByRole('button', { name: 'seid' }).click();
+
+		await expect(page.getByTestId('feedback')).toContainText('Wrong.');
+		expect(await edge(page)).toBe(await tokenColour(page, '--error'));
+	});
+
+	test('the gender drill’s feedback edge is green when right and red when wrong', async ({
+		page
+	}) => {
+		await page.goto('/flashcards/a1-food/gender');
+		await page.getByRole('button', { name: 'das', exact: true }).click();
+		await expect(page.getByTestId('feedback')).toHaveText('Correct');
+		expect(await edge(page)).toBe(await tokenColour(page, '--success'));
+
+		await page.getByRole('button', { name: 'Next' }).click();
+		await page.getByRole('button', { name: 'der', exact: true }).click();
+
+		await expect(page.getByTestId('feedback')).toContainText('Wrong.');
+		expect(await edge(page)).toBe(await tokenColour(page, '--error'));
 	});
 
 	test('an explanation is a panel with generous line spacing', async ({ page }) => {

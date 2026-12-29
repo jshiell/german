@@ -89,7 +89,10 @@
 	/>
 	<div role="status">
 		{#if result}
-			<p class="feedback" data-testid="feedback">
+			<p
+				class={['feedback', result.outcome === 'correct' ? 'right' : 'wrong']}
+				data-testid="feedback"
+			>
 				{#if result.outcome === 'correct'}
 					Correct
 				{:else}

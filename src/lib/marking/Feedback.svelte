@@ -21,7 +21,7 @@
 	} = $props();
 </script>
 
-<p class="feedback" data-testid="feedback">
+<p class={['feedback', result.outcome === 'wrong' ? 'wrong' : 'right']} data-testid="feedback">
 	{#if label}{label}:
 	{/if}
 	{#if result.outcome === 'wrong' && typed}
