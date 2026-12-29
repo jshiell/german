@@ -20,6 +20,12 @@ export function reviewItems(content: Content): ReviewItem[] {
 	return [...cards, ...points];
 }
 
+/** Every card and point with a schedule that Review would ever offer, however far ahead it is due. */
+export function scheduledReviews(content: Content, records: ProgressRecord[]): ReviewItem[] {
+	// With no upper bound on `now`, the queue holds everything.
+	return buildReviewQueue({ content, records, now: Number.POSITIVE_INFINITY });
+}
+
 /** Every due card and point of every level, earliest first. Nothing new. */
 export function buildReviewQueue({
 	content,

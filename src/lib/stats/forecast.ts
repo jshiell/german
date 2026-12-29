@@ -1,6 +1,6 @@
 import type { Content } from '#lib/content/schema.ts';
 import type { ProgressRecord } from '#lib/progress/schema.ts';
-import { buildReviewQueue } from '#lib/review/queue.ts';
+import { scheduledReviews } from '#lib/review/queue.ts';
 import { parseSchedule } from '#lib/scheduling/schedule.ts';
 import { dayKey, daysBetween, nextDayKey, runtimeTimeZone } from '#lib/time/day.ts';
 
@@ -37,9 +37,7 @@ export function reviewForecast({
 	let laterToday = 0;
 
 	const byKey = new Map(records.map((record) => [record.key, record]));
-	// With no upper bound on `now`, the queue holds everything Review would ever offer.
-	const scheduled = buildReviewQueue({ content, records, now: Number.POSITIVE_INFINITY });
-	for (const { key } of scheduled) {
+	for (const { key } of scheduledReviews(content, records)) {
 		const dueAt = parseSchedule(byKey.get(key)!.schedule)!.dueAt.getTime();
 		if (dueAt <= now) continue;
 		const ahead = daysBetween(today, dayKey(dueAt, timeZone));
