@@ -160,6 +160,55 @@
 				"en": "The dealer's offer was cheaper than all the others."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "lebensmittel",
+			"lemma": "Lebensmittel",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Lebensmittel",
+			"gloss": "food item; groceries",
+			"example": {
+				"de": "Lebensmittel sind teurer geworden.",
+				"en": "Food has become more expensive."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "produkt",
+			"lemma": "Produkt",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Produkte",
+			"gloss": "product",
+			"example": { "de": "Dieses Produkt ist neu.", "en": "This product is new." },
+			"reviewed": false
+		},
+		{
+			"id": "reklamation",
+			"lemma": "Reklamation",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Reklamationen",
+			"gloss": "complaint (about goods)",
+			"example": {
+				"de": "Ich habe eine Reklamation: Das Gerät ist kaputt.",
+				"en": "I have a complaint: the device is broken."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "ermaessigung",
+			"lemma": "Ermäßigung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Ermäßigungen",
+			"gloss": "reduced rate (for students, children)",
+			"example": {
+				"de": "Studenten bekommen eine Ermäßigung.",
+				"en": "Students get a reduced rate."
+			},
+			"reviewed": false
 		}
 	]
 }

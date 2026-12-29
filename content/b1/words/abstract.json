@@ -143,6 +143,65 @@
 				"en": "You are making good progress."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "thema",
+			"lemma": "Thema",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Themen",
+			"gloss": "topic, subject",
+			"example": {
+				"de": "Das ist ein interessantes Thema.",
+				"en": "That is an interesting topic."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "regel",
+			"lemma": "Regel",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Regeln",
+			"gloss": "rule",
+			"example": { "de": "Jedes Spiel hat Regeln.", "en": "Every game has rules." },
+			"reviewed": false
+		},
+		{
+			"id": "situation",
+			"lemma": "Situation",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Situationen",
+			"gloss": "situation",
+			"example": { "de": "Die Situation ist schwierig.", "en": "The situation is difficult." },
+			"reviewed": false
+		},
+		{
+			"id": "ereignis",
+			"lemma": "Ereignis",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Ereignisse",
+			"gloss": "event, occurrence",
+			"example": {
+				"de": "Die Hochzeit war ein schönes Ereignis.",
+				"en": "The wedding was a lovely event."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "schaden",
+			"lemma": "Schaden",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Schäden",
+			"gloss": "damage",
+			"example": {
+				"de": "Der Sturm hat großen Schaden verursacht.",
+				"en": "The storm caused great damage."
+			},
+			"reviewed": false
 		}
 	]
 }

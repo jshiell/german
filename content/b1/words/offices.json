@@ -141,6 +141,45 @@
 				"en": "Can you extend the rental agreement by another year?"
 			},
 			"reviewed": true
+		},
+		{
+			"id": "ueberweisung",
+			"lemma": "Überweisung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Überweisungen",
+			"gloss": "bank transfer",
+			"example": {
+				"de": "Ich bezahle die Miete per Überweisung.",
+				"en": "I pay the rent by bank transfer."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "bescheinigung",
+			"lemma": "Bescheinigung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Bescheinigungen",
+			"gloss": "certificate, written confirmation",
+			"example": {
+				"de": "Ich brauche eine Bescheinigung vom Arzt.",
+				"en": "I need a certificate from the doctor."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "beratung",
+			"lemma": "Beratung",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Beratungen",
+			"gloss": "advice, consultation",
+			"example": {
+				"de": "Die Beratung ist kostenlos.",
+				"en": "The consultation is free of charge."
+			},
+			"reviewed": false
 		}
 	]
 }

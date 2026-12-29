@@ -182,6 +182,71 @@
 				"en": "In the 18th century the king had a magnificent palace built by the river."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "geburt",
+			"lemma": "Geburt",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Geburten",
+			"gloss": "birth",
+			"example": {
+				"de": "Seit der Geburt ihres Sohnes arbeitet sie weniger.",
+				"en": "Since the birth of her son she has been working less."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "tod",
+			"lemma": "Tod",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Tode",
+			"gloss": "death",
+			"example": {
+				"de": "Nach dem Tod ihres Mannes ist sie umgezogen.",
+				"en": "After the death of her husband she moved."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "jugendliche",
+			"lemma": "Jugendliche",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Jugendlichen",
+			"gloss": "teenager, young person",
+			"alternatives": ["die Jugendliche"],
+			"example": {
+				"de": "Viele Jugendliche spielen gern Fußball.",
+				"en": "Many teenagers like playing football."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "erwachsene",
+			"lemma": "Erwachsene",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Erwachsenen",
+			"gloss": "adult",
+			"alternatives": ["die Erwachsene"],
+			"example": {
+				"de": "Der Eintritt für Erwachsene kostet zehn Euro.",
+				"en": "Admission for adults costs ten euros."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "rentner",
+			"lemma": "Rentner",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Rentner",
+			"gloss": "pensioner",
+			"alternatives": ["die Rentnerin"],
+			"example": { "de": "Mein Großvater ist Rentner.", "en": "My grandfather is a pensioner." },
+			"reviewed": false
 		}
 	]
 }

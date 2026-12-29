@@ -180,6 +180,32 @@
 				"en": "I still have some important official errands to run today."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "projekt",
+			"lemma": "Projekt",
+			"pos": "noun",
+			"article": "das",
+			"plural": "Projekte",
+			"gloss": "project",
+			"example": {
+				"de": "Wir arbeiten an einem neuen Projekt.",
+				"en": "We are working on a new project."
+			},
+			"reviewed": false
+		},
+		{
+			"id": "kontakt",
+			"lemma": "Kontakt",
+			"pos": "noun",
+			"article": "der",
+			"plural": "Kontakte",
+			"gloss": "contact",
+			"example": {
+				"de": "Ich habe noch Kontakt zu meinen Kollegen.",
+				"en": "I am still in contact with my colleagues."
+			},
+			"reviewed": false
 		}
 	]
 }

@@ -144,6 +144,19 @@
 				"en": "She dreams of a cruise."
 			},
 			"reviewed": true
+		},
+		{
+			"id": "panne",
+			"lemma": "Panne",
+			"pos": "noun",
+			"article": "die",
+			"plural": "Pannen",
+			"gloss": "breakdown (of a vehicle)",
+			"example": {
+				"de": "Wir hatten eine Panne auf der Autobahn.",
+				"en": "We had a breakdown on the motorway."
+			},
+			"reviewed": false
 		}
 	]
 }

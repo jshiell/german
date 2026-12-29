@@ -141,7 +141,10 @@ describe('seed content', () => {
 		['A1', 'verbs', 'kennenlernen', 'kennen lernen'],
 		['A2', 'holiday', 'pass', 'der Reisepass'],
 		['A2', 'everyday-verbs', 'planen', 'vorhaben'],
-		['A2', 'everyday-verbs', 'duschen', 'sich duschen']
+		['A2', 'everyday-verbs', 'duschen', 'sich duschen'],
+		['B1', 'society', 'jugendliche', 'die Jugendliche'],
+		['B1', 'society', 'erwachsene', 'die Erwachsene'],
+		['B1', 'society', 'rentner', 'die Rentnerin']
 	];
 
 	it.each(SYNONYMS)('accepts %s %s %s answered with %s', (level, topic, id, answer) => {
@@ -290,6 +293,31 @@ describe('seed content', () => {
 				'draußen',
 				'zurück',
 				'überall'
+			]
+		],
+		[
+			'B1',
+			[
+				'Thema',
+				'Regel',
+				'Situation',
+				'Ereignis',
+				'Schaden',
+				'Lebensmittel',
+				'Produkt',
+				'Reklamation',
+				'Ermäßigung',
+				'Projekt',
+				'Kontakt',
+				'Panne',
+				'Überweisung',
+				'Bescheinigung',
+				'Beratung',
+				'Geburt',
+				'Tod',
+				'Jugendliche',
+				'Erwachsene',
+				'Rentner'
 			]
 		]
 	];

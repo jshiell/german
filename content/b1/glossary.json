@@ -2807,6 +2807,18 @@
 			"base": "Kind, genitive",
 			"meaning": "of the child",
 			"reviewed": false
+		},
+		{
+			"form": "sohnes",
+			"base": "Sohn",
+			"meaning": "son's",
+			"reviewed": false
+		},
+		{
+			"form": "verursacht",
+			"base": "verursachen",
+			"meaning": "causes, caused",
+			"reviewed": false
 		}
 	]
 }
