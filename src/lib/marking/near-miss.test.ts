@@ -21,7 +21,7 @@ describe('isNearMiss', () => {
 
 	it.each([
 		['two slips', 'der Tosc'],
-		['a word too many', 'der Tisch x'],
+		['a word too many', 'der Tosch x'],
 		['a slip in each of two words', 'derr Tosch']
 	])('is not near with %s', (_, answer) => {
 		expect(isNearMiss(answer, tisch)).toBe(false);
@@ -33,6 +33,10 @@ describe('isNearMiss', () => {
 		['an empty answer', '', tisch]
 	])('is not near with %s', (_, answer, forms) => {
 		expect(isNearMiss(answer, forms)).toBe(false);
+	});
+
+	it('is not near with a slip in each of two longer words', () => {
+		expect(isNearMiss('gutem Morgan', ['guten Morgen'])).toBe(false);
 	});
 
 	it('is near with a slip in the longer word of a phrase', () => {

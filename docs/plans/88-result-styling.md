@@ -85,3 +85,5 @@ The only new words are “Wrong, but nearly.” in place of “Wrong.” for a n
 - The two edge-colour tests (`e2e/layout.spec.ts:514`, `:528`) use exact and wrong answers, so their colours do not change.
 
 ## Deviations
+
+- “Count umlaut and ß slips as near misses”: the mixed-spelling example “Gruße” for “Grüße” is already a single slip, so the tests use “Gruesee” (nearer written out) and “Grüe” (nearer as typed, a guard) instead.
