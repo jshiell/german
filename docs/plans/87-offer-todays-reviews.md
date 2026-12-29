@@ -146,4 +146,4 @@ Unchanged: "Nothing more due in the next 7 days" (`e2e/home.spec.ts:413`, `:420`
 
 ## Deviations
 
-- "Offer every card due today": in `e2e/home.spec.ts`, the second visit to the point's practice page takes one answer, not two as the plan said. That answer graduates the point, so the session ends with no repeat to press Next for.
+None.
