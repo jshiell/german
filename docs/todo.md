@@ -57,7 +57,6 @@ The layout is clean and readable on a phone and on a desktop, in light and dark 
 44. **Small points.** Weak spots repeats "missed 2 times" on every row and its words are not links. Search results show both a bullet and a triangle.
 54. **English hints are read as German.** A gap sentence is marked `lang="de"` as a whole, so a hint such as "(the)" gets the German voice. The data does not say which language a hint is in.
 55. **German still unmarked for screen readers.** German inside grammar explanations, definition lines, the grammar gender note and the deck page’s Suspended list has no `lang="de"`.
-60. **Make the "Coming up in the next 7 days" box easier to read.** For example, make the heading stand apart from the content.
 
 ## Feature suggestions
 

@@ -275,7 +275,7 @@
 				<caption>Coming up in the next 7 days</caption>
 				<tbody>
 					{#each forecast.days as { day, count } (day)}
-						<tr>
+						<tr class:muted={count === 0}>
 							<th scope="row">{dayLabel(day)}</th>
 							<td>{count}</td>
 						</tr>

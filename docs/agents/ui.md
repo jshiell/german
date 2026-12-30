@@ -9,7 +9,7 @@
 - The streak sits muted above the panel, which holds only the two progress lines and is absent with no level stored; the links sit outside it. The review link follows the panel, and the weak spots link, which counts every level, follows the review link; with no level stored both follow the streak.
 - Pending study is highlighted: a progress line with something to study takes `.pending`, and so do the study, practise and review links, which are then filled. The weak spots link stays plain, as that practice saves nothing.
 - With a level chosen and nothing to study, practise or review, home offers one "Study more" button after the links. It grants and names only the kinds that have more to give, and is outlined, not filled.
-- The forecast of coming reviews sits below the home links, in its own block, so that it does not push them down. Like the review link, it counts every level.
+- The forecast of coming reviews sits below the home links, in its own block, so that it does not push them down. Like the review link, it counts every level. Its heading is bold over a thicker line than the ones between rows, and a day with nothing due is muted.
 - The gender drill logs each noun’s first answer in a run under a `gender:` key, so a drill day counts towards the streak.
 - Days follow the device's current time zone, so travel can merge or split days. This is a documented limit, not a bug to fix.
 

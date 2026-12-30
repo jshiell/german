@@ -26,7 +26,7 @@ Checks only a person can do. Never mark one verified without evidence.
 
 - **Check:** the home page with the table of coming reviews reads well.
 - **Steps:** on a phone, study a few cards, then open the home page and scroll below the links. Look in both light and dark schemes.
-- **Expected:** each date sits clearly beside its count, and the table does not crowd the links above it.
+- **Expected:** each date sits clearly beside its count, and the table does not crowd the links above it. The heading stands apart from the rows, and the days with reviews stand out from the muted empty ones (plan 97).
 
 ### Choosing the same file again after a failed import (plan 56)
 

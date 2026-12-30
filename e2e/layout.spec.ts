@@ -733,6 +733,13 @@ test.describe('secondary buttons, feedback and the session summary', () => {
 				expect(parseFloat(await styleOf(cell, 'padding-top'))).toBeGreaterThanOrEqual(4);
 			}
 		});
+
+		test('a day with nothing due is muted', async ({ page }) => {
+			const muted = await tokenColour(page, '--muted');
+
+			await expect(page.getByRole('row', { name: /Wed 3 Jun/ })).toHaveCSS('color', muted);
+			await expect(page.getByRole('row', { name: /Tue 2 Jun/ })).not.toHaveCSS('color', muted);
+		});
 	});
 
 	test.describe('status messages', () => {
