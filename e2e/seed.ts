@@ -230,6 +230,30 @@ export function scheduledSein(reps: number) {
 	};
 }
 
+/** A suspended, never reviewed card, for `importRecords`. */
+export function suspendedCard(wordId: string, direction: 'de-en' | 'en-de') {
+	return {
+		key: `card:${wordId}:${direction}`,
+		kind: 'card',
+		itemId: wordId,
+		direction,
+		suspended: true,
+		schedule: {},
+		updatedAt: 1
+	};
+}
+
+/** Suspends every `a1-food` card but the last in study order, "to drink". */
+export async function suspendAllButOne(page: Page) {
+	await importRecords(page, [
+		suspendedCard('e2e-brot', 'de-en'),
+		suspendedCard('e2e-milch', 'de-en'),
+		suspendedCard('e2e-trinken', 'de-en'),
+		suspendedCard('e2e-brot', 'en-de'),
+		suspendedCard('e2e-milch', 'en-de')
+	]);
+}
+
 async function importExport(page: Page, data: object) {
 	await page.goto('/settings');
 	await page.getByLabel('Import progress').setInputFiles({

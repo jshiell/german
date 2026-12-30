@@ -25,7 +25,7 @@
 	});
 </script>
 
-{#if result.reviewed === 0}
+{#if result.reviewed === 0 && !result.dropped}
 	<p class="status">{emptyText}</p>
 	{#if more}
 		<button

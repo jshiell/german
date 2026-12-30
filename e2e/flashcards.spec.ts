@@ -9,6 +9,7 @@ import {
 	releaseSettings,
 	repairStorage,
 	reviewLogCount,
+	suspendAllButOne,
 	useUpAllowance
 } from './seed.ts';
 
@@ -389,6 +390,31 @@ test('a suspended card leaves the queue and can be unsuspended', async ({ page }
 
 	await page.getByRole('link', { name: 'Study' }).click();
 	await expect(page.getByTestId('front')).toHaveText('das Brot');
+});
+
+test('suspending the last card finishes the session', async ({ page }) => {
+	await suspendAllButOne(page);
+	await page.goto('/flashcards/a1-food/study');
+	await expect(page.getByTestId('front')).toHaveText('to drink');
+
+	await page.getByRole('button', { name: 'Suspend' }).click();
+
+	await expect(page.getByRole('heading', { name: 'Session complete' })).toBeVisible();
+	await expect(page.getByTestId('reviewed')).toHaveText('0 reviewed');
+	await expect(page.getByText('Nothing to study')).toHaveCount(0);
+});
+
+test('knowing every word finishes the session', async ({ page }) => {
+	await page.goto('/flashcards/a1-food/study');
+	const front = page.getByTestId('front');
+	for (const word of ['das Brot', 'die Milch', 'trinken']) {
+		await expect(front).toHaveText(word);
+		await page.getByRole('button', { name: 'Reveal' }).click();
+		await page.getByRole('button', { name: 'I know this' }).click();
+	}
+
+	await expect(page.getByRole('heading', { name: 'Session complete' })).toBeVisible();
+	await expect(page.getByTestId('reviewed')).toHaveText('0 reviewed');
 });
 
 test('a double click on Suspend suspends one card', async ({ page }) => {
