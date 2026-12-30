@@ -76,3 +76,11 @@ export function practiceReps(
 		keys.map((key) => [key, (stored[key] ?? 0) + Math.floor(random() * 1_000_000)])
 	);
 }
+
+/** The order practice takes: a draw for each item, sorted by it. */
+export function practiceOrder<T>(items: T[], random: () => number): T[] {
+	return items
+		.map((item) => ({ item, draw: random() }))
+		.sort((a, b) => a.draw - b.draw)
+		.map(({ item }) => item);
+}

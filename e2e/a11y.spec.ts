@@ -4,6 +4,7 @@ import { fakeSyncService } from './fake-sync.ts';
 import { pages } from './pages.ts';
 import {
 	breakStorage,
+	fixRandom,
 	makeCardsDue,
 	useUpAllowance,
 	importLimits,
@@ -268,6 +269,7 @@ for (const colorScheme of ['light', 'dark'] as const) {
 				test.use({ timezoneId: 'UTC' });
 
 				test('the list, a revealed card and gap feedback in practice', async ({ page }) => {
+					await fixRandom(page, 0);
 					const keys = ['card:e2e-brot:de-en', 'point:e2e-haben'];
 					await importMisses(page, [...keys, ...keys]);
 					await page.goto('/weak-spots');

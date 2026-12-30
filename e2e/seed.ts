@@ -177,11 +177,22 @@ export async function importMisses(
 	});
 }
 
-/** Makes every draw of `Math.random` give `value`, from the next `goto` on. */
-export async function fixRandom(page: Page, value: number) {
-	await page.addInitScript((drawn) => {
-		Math.random = () => drawn;
-	}, value);
+/**
+ * Makes `Math.random` give `value` and then, draw by draw, `factor` times the one before, from the
+ * next `goto` on.
+ */
+export async function fixRandom(page: Page, value: number, factor = 1) {
+	await page.addInitScript(
+		([first, step]) => {
+			let next = first!;
+			Math.random = () => {
+				const drawn = next;
+				next *= step!;
+				return drawn;
+			};
+		},
+		[value, factor]
+	);
 }
 
 /** Imports an export holding these records and no reviews, from the settings page. */

@@ -5,7 +5,7 @@ import type { Content, Deck, GrammarPoint, Word } from '#lib/content/schema.ts';
 import { openProgressStore } from '#lib/progress/idb-store.ts';
 import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
 import { cardRecord } from '#lib/progress/store.contract.ts';
-import { practiceReps, practiceReview, weakSpots } from '#lib/review/weak-spots.ts';
+import { practiceOrder, practiceReps, practiceReview, weakSpots } from '#lib/review/weak-spots.ts';
 import type { GradeName } from '#lib/scheduling/scheduler.ts';
 import { currentItem } from '#lib/study/session.ts';
 import { createStudySession } from '#lib/study/study-session.svelte.ts';
@@ -204,5 +204,17 @@ describe('practiceReps', () => {
 		const draws = [0.0000015, 0.0000025];
 
 		expect(practiceReps({ a: 2 }, ['a', 'b'], () => draws.shift()!)).toEqual({ a: 3, b: 2 });
+	});
+});
+
+describe('practiceOrder', () => {
+	it('sorts by a draw for each item', () => {
+		const draws = [0.9, 0.1, 0.5];
+
+		expect(practiceOrder(['a', 'b', 'c'], () => draws.shift()!)).toEqual(['b', 'c', 'a']);
+	});
+
+	it('keeps the given order when every draw is the same', () => {
+		expect(practiceOrder(['a', 'b', 'c'], () => 0)).toEqual(['a', 'b', 'c']);
 	});
 });

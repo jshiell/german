@@ -94,3 +94,19 @@ test('practice starts a point on a drawn sentence', async ({ page }) => {
 
 	await expect(page.getByTestId('sentence')).toHaveText('Du ___ mein Freund.');
 });
+
+test('practice takes a drawn order and the list keeps its own', async ({ page }) => {
+	// Each draw is half the one before, which turns the order round.
+	await fixRandom(page, 0.5, 0.5);
+	const english = 'card:e2e-brot:en-de';
+	await importMisses(page, [BROT, BROT, BROT, english, english]);
+	await page.goto('/weak-spots');
+	await expect(page.getByRole('listitem')).toHaveText([
+		'das Brot → bread, missed 3 times',
+		/^bread → /
+	]);
+
+	await page.getByRole('button', { name: 'Practise these' }).click();
+
+	await expect(page.getByTestId('front')).toHaveText('bread');
+});
