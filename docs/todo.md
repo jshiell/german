@@ -66,6 +66,7 @@ The layout is clean and readable on a phone and on a desktop, in light and dark 
 54. **English hints are read as German.** A gap sentence is marked `lang="de"` as a whole, so a hint such as "(the)" gets the German voice. The data does not say which language a hint is in.
 55. **German still unmarked for screen readers.** German inside grammar explanations, definition lines, the grammar gender note and the deck page’s Suspended list has no `lang="de"`.
 58. **Investigate weak spots practice repeating the same questions.** It appears to present the same questions every time. The source suggests why: practice saves nothing, so the list only changes through misses elsewhere, ageing out or suspension, in a fixed order (most misses first), and each grammar point starts on the same sentence with the same option order (`src/lib/review/weak-spots.ts`, `docs/agents/study.md`). That is intended today. Reproduce it, then decide whether to vary the sentence and order, or to let practice count. From reading the source.
+60. **Make the "Coming up in the next 7 days" box easier to read.** For example, make the heading stand apart from the content.
 
 ## Feature suggestions
 
