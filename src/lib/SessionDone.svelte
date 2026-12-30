@@ -2,7 +2,7 @@
 	import { tick } from 'svelte';
 	import type { Action } from 'svelte/action';
 	import { resolve } from '$app/paths';
-	import { focusOnMount } from '#lib/focus.ts';
+	import { focusOnMount, ignoreRepeatedEnter } from '#lib/focus.ts';
 	import type { SessionSummary } from '#lib/study/session.ts';
 
 	/** Offers the next day's-worth step; absent when there is nothing more to offer. */
@@ -24,6 +24,8 @@
 		}
 	});
 </script>
+
+<svelte:window onkeydown={ignoreRepeatedEnter} />
 
 {#if result.reviewed === 0 && !result.dropped}
 	<p class="status">{emptyText}</p>

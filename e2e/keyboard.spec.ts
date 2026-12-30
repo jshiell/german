@@ -202,6 +202,30 @@ test.describe('asking for more cards', () => {
 	});
 });
 
+test.describe('a held Enter on the finished screen', () => {
+	test.use({ timezoneId: 'UTC' });
+
+	test('does not ask for more cards', async ({ page }) => {
+		await useUpAllowance(page, { kind: 'card', count: 8 });
+		await page.goto('/flashcards/a1-food/study');
+		const reveal = page.getByRole('button', { name: 'Reveal' });
+		const good = page.getByRole('button', { name: 'Good' });
+		for (let grades = 0; grades < 4; grades++) {
+			await expect(reveal).toBeFocused();
+			await page.keyboard.press('Enter');
+			await expect(good).toBeFocused();
+			if (grades < 3) await page.keyboard.press('Enter');
+		}
+		const more = page.getByRole('button', { name: 'Study more (up to 10)' });
+
+		await page.keyboard.down('Enter');
+		await expect(more).toBeFocused();
+		await page.keyboard.down('Enter');
+
+		await expect(more).toBeEnabled();
+	});
+});
+
 test('a letter typed by keyboard returns to the answer box', async ({ page }) => {
 	await page.goto('/grammar/e2e-sein/practice');
 	const input = page.getByLabel('Answer');
