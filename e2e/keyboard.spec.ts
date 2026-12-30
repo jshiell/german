@@ -158,6 +158,22 @@ test('the gender drill can be answered with the keyboard alone', async ({ page }
 	await expect(page.getByTestId('lemma')).toHaveText('Milch');
 });
 
+test('the heading takes focus when the gender drill ends', async ({ page }) => {
+	await page.goto('/flashcards/a1-food/gender');
+	const articles = page.getByRole('group', { name: 'Article' });
+	const next = page.getByRole('button', { name: 'Next' });
+	for (const [noun, article] of [
+		['Brot', 'das'],
+		['Milch', 'die']
+	] as const) {
+		await expect(page.getByTestId('lemma')).toHaveText(noun);
+		await articles.getByRole('button', { name: article, exact: true }).click();
+		await next.click();
+	}
+
+	await expect(page.getByRole('heading', { name: 'Drill complete' })).toBeFocused();
+});
+
 test('the settings page starts with the link home, before the heading', async ({ page }) => {
 	await page.goto('/settings');
 	await expect(page.getByRole('heading', { level: 1, name: 'Settings' })).toBeVisible();

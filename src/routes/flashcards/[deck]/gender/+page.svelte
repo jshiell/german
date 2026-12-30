@@ -123,5 +123,5 @@
 		</div>
 	{/if}
 {:else if queue}
-	<h2>Drill complete</h2>
+	<h2 tabindex="-1" use:focusOnMount>Drill complete</h2>
 {/if}
