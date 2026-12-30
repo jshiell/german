@@ -4,6 +4,7 @@
 	import content from 'virtual:content';
 	import { deckSlug } from '#lib/flashcards/decks.ts';
 	import { plural } from '#lib/plural.ts';
+	import { refocusAfter } from '#lib/focus.ts';
 	import { buildReviewQueue } from '#lib/review/queue.ts';
 	import { weakSpots } from '#lib/review/weak-spots.ts';
 	import { errorMessage } from '#lib/error-message.ts';
@@ -12,6 +13,7 @@
 	import { requestPersistence } from '#lib/progress/persistence.ts';
 	import { createReloader } from '#lib/reloader.svelte.ts';
 	import { syncer } from '#lib/sync/browser.ts';
+	import SaveError from '#lib/study/SaveError.svelte';
 	import { extraToday, grantMore, type Extra } from '#lib/scheduling/allowance.ts';
 	import { unreadableScheduleCount } from '#lib/scheduling/schedule.ts';
 	import { moreLabel, moreToOffer, studyCounts, type StudyCounts } from '#lib/stats/due.ts';
@@ -82,6 +84,7 @@
 
 	async function choose(level: Level) {
 		saveError = null;
+		moreError = null;
 		// A re-save would be dated now, and could override a newer choice made on another device.
 		if (level === (saving?.level ?? storedLevel)) return;
 		const mine = (saving = { level });
@@ -100,10 +103,12 @@
 	}
 
 	let morePending = $state(false);
+	let moreError = $state<string | null>(null);
 
 	/** Adds the offered steps to today’s allowance, in one write. */
 	async function studyMore(offer: Extra) {
 		morePending = true;
+		moreError = null;
 		try {
 			const store = await getProgressStore();
 			const stored = await store.getAllowance();
@@ -111,6 +116,8 @@
 			const withCards = grantMore(stored, 'cards', offer.cards, now);
 			await store.setAllowance(grantMore(withCards, 'points', offer.points, now));
 			await home.load();
+		} catch (error) {
+			moreError = errorMessage(error);
 		} finally {
 			morePending = false;
 		}
@@ -226,11 +233,13 @@
 			<button
 				type="button"
 				class="secondary"
+				use:refocusAfter={morePending}
 				disabled={morePending}
 				onclick={() => studyMore(more)}
 			>
 				{moreLabel(more)}
 			</button>
+			<SaveError message={moreError} />
 		{/if}
 		{#if unreadable > 0}
 			<p class="status">{unreadableText}</p>

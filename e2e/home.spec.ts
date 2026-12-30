@@ -3,10 +3,12 @@ import {
 	breakStorage,
 	repairStorage,
 	gradeCards,
+	holdSettings,
 	importLimits,
 	importMisses,
 	importRecords,
 	makeCardsDue,
+	releaseSettings,
 	scheduledBrot,
 	SEED_TIME,
 	suspendedCard,
@@ -679,5 +681,58 @@ test.describe('studying more from home', () => {
 
 		await expect(page.getByText('Nothing to study')).toBeVisible();
 		await expect(moreButtons(page)).toHaveCount(0);
+	});
+
+	test.describe('when the grant cannot be saved', () => {
+		const failed = 'Not saved, try again: Quota exceeded';
+
+		async function failingButton(page: Page) {
+			await importLimits(page, { cards: 0, points: 0 });
+			await page.goto('/');
+			const more = page.getByRole('button', { name: /^Study more/ });
+			await expect(more).toBeVisible();
+			await breakStorage(page, 'put');
+			return more;
+		}
+
+		test('keeps the button, focused, to be pressed again', async ({ page }) => {
+			const more = await failingButton(page);
+
+			await more.focus();
+			await page.keyboard.press('Enter');
+
+			await expect(page.getByRole('alert')).toHaveText(failed);
+			await expect(more).toBeFocused();
+			await repairStorage(page);
+			await page.keyboard.press('Enter');
+
+			await expect(page.getByRole('link', { name: 'Practise 2 points' })).toBeVisible();
+			await expect(page.getByRole('alert')).toHaveCount(0);
+		});
+
+		test('gives the button focus again after a slow failure', async ({ page }) => {
+			const more = await failingButton(page);
+			await holdSettings(page);
+
+			await more.focus();
+			await page.keyboard.press('Enter');
+			// Only a button that was left disabled long enough to lose focus proves anything.
+			await expect(more).toBeDisabled();
+			await expect(more).not.toBeFocused();
+			await releaseSettings(page);
+
+			await expect(page.getByRole('alert')).toHaveText(failed);
+			await expect(more).toBeFocused();
+		});
+
+		test('drops the message when a level is pressed', async ({ page }) => {
+			const more = await failingButton(page);
+			await more.click();
+			await expect(page.getByRole('alert')).toHaveText(failed);
+
+			await levelButton(page, 'A1').click();
+
+			await expect(page.getByRole('alert')).toHaveCount(0);
+		});
 	});
 });

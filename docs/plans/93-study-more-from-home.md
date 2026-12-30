@@ -54,3 +54,5 @@ None needs changing.
 - `/more/` button matches in `e2e/flashcards.spec.ts` and `e2e/grammar.spec.ts` are on study pages, not home.
 
 ## Deviations
+
+- "Say why study more could not save": adds a third e2e test, that pressing a level clears the message (decision 12).

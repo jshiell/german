@@ -1,8 +1,6 @@
 <script lang="ts">
-	import { tick } from 'svelte';
-	import type { Action } from 'svelte/action';
 	import { resolve } from '$app/paths';
-	import { focusOnMount, ignoreRepeatedEnter } from '#lib/focus.ts';
+	import { focusOnMount, ignoreRepeatedEnter, refocusAfter } from '#lib/focus.ts';
 	import type { SessionSummary } from '#lib/study/session.ts';
 
 	/** Offers the next day's-worth step; absent when there is nothing more to offer. */
@@ -14,15 +12,6 @@
 
 	let { result, emptyText, more }: { result: SessionSummary; emptyText: string; more?: More } =
 		$props();
-
-	/** A button loses focus while disabled: give it back if the request leaves it on screen. */
-	const refocusAfter: Action<HTMLButtonElement, boolean> = (node) => ({
-		async update(pending) {
-			// The button is still disabled until the page is redrawn.
-			await tick();
-			if (!pending && document.activeElement === document.body) node.focus();
-		}
-	});
 </script>
 
 <svelte:window onkeydown={ignoreRepeatedEnter} />
