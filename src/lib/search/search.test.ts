@@ -121,6 +121,23 @@ describe('the other spellings of a word', () => {
 });
 
 describe('the order of words', () => {
+	const across = (query: string, a1: Word, a2: Word) =>
+		createSearch(content({ decks: [deck([a1], 'A1'), deck([a2], 'A2')] }))(query).words.items.map(
+			(hit) => hit.word.lemma
+		);
+	const man = [word('Mann', { gloss: 'man' }), word('man', { gloss: 'one' })] as const;
+
+	it('puts a German word before a meaning that matches as well', () => {
+		expect(across('man', ...man)).toEqual(['man', 'Mann']);
+	});
+
+	it('keeps an exact meaning above a German word that only starts with the query', () => {
+		expect(across('man', man[0], word('manchmal', { gloss: 'sometimes' }))).toEqual([
+			'Mann',
+			'manchmal'
+		]);
+	});
+
 	it('puts a whole term before a word prefix before any other part', () => {
 		const words = [word('Landhaus'), word('Haustür'), word('Haus'), word('im Haus bleiben')];
 

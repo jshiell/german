@@ -77,8 +77,8 @@ function meanings(gloss: string): string[] {
 		.filter((meaning) => meaning !== '');
 }
 
-/** What a word can be looked up by, none of it with an article. */
-function terms({ lemma, plural, forms, alternatives = [], gloss }: Word): string[] {
+/** The German a word can be looked up by, none of it with an article. */
+function germanTerms({ lemma, plural, forms, alternatives = [] }: Word): string[] {
 	const perfect = forms?.perfect ?? [];
 	return [
 		lemma,
@@ -89,8 +89,7 @@ function terms({ lemma, plural, forms, alternatives = [], gloss }: Word): string
 		...(forms ? [...forms.present, ...forms.past] : []),
 		...perfect,
 		...perfect.map((form) => form.replace(/^(hat|ist) /, '')),
-		...alternatives.map((alternative) => alternative.replace(ARTICLE_PREFIX, '')),
-		...meanings(gloss)
+		...alternatives.map((alternative) => alternative.replace(ARTICLE_PREFIX, ''))
 	];
 }
 
@@ -126,6 +125,9 @@ function score(term: Text, query: Text): number {
 	return Math.min(rank(term.typed, query.typed) * 2, folded * 2 + 1);
 }
 
+const bestScore = (terms: Text[], query: Text) =>
+	Math.min(...terms.map((term) => score(term, query)));
+
 const byLevel = (a: { level: Level }, b: { level: Level }) =>
 	LEVELS.indexOf(a.level) - LEVELS.indexOf(b.level);
 
@@ -139,7 +141,11 @@ function pointScore(title: Text, explanation: Text, query: Text): number {
 /** Looks words up across every level of the content given. */
 export function createSearch(content: Content): (query: string) => SearchResults {
 	const words = content.decks.flatMap(({ level, topic, words }) =>
-		words.map((word) => ({ hit: { word, level, topic }, terms: terms(word).map(text) }))
+		words.map((word) => ({
+			hit: { word, level, topic },
+			german: germanTerms(word).map(text),
+			english: meanings(word.gloss).map(text)
+		}))
 	);
 	const points = content.grammar.map((point) => ({
 		point,
@@ -156,12 +162,17 @@ export function createSearch(content: Content): (query: string) => SearchResults
 		}
 		const wanted = text(bare);
 		const found = words
-			.map(({ hit, terms }) => ({
-				hit,
-				score: Math.min(...terms.map((term) => score(term, wanted)))
-			}))
+			.map(({ hit, german, english }) => {
+				const inGerman = bestScore(german, wanted);
+				const best = Math.min(inGerman, bestScore(english, wanted));
+				return { hit, score: best, byMeaning: inGerman > best };
+			})
 			.filter((match) => match.score < Infinity)
-			.sort((a, b) => a.score - b.score || byLevel(a.hit, b.hit))
+			// At an equal score, a match on the German word comes before one on its meaning.
+			.sort(
+				(a, b) =>
+					a.score - b.score || Number(a.byMeaning) - Number(b.byMeaning) || byLevel(a.hit, b.hit)
+			)
 			.map((match) => match.hit);
 		const foundPoints = points
 			.map(({ point, title, explanation }) => ({
