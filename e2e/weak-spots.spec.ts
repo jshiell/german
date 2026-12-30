@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { importMisses, recordCount, reviewLogCount } from './seed.ts';
+import { fixRandom, importMisses, recordCount, reviewLogCount } from './seed.ts';
 
 test.use({ timezoneId: 'UTC' });
 
@@ -31,6 +31,7 @@ test('with nothing missed the page says so', async ({ page }) => {
 });
 
 test('practice shows a card that offers nothing that would save', async ({ page }) => {
+	await fixRandom(page, 0);
 	await importMisses(page, MISSES);
 	await page.goto('/weak-spots');
 
@@ -44,6 +45,7 @@ test('practice shows a card that offers nothing that would save', async ({ page 
 });
 
 test('a whole practice repeats a miss and saves nothing', async ({ page }) => {
+	await fixRandom(page, 0);
 	await importMisses(page, MISSES);
 	await page.goto('/weak-spots');
 	await page.getByRole('button', { name: 'Practise these' }).click();
@@ -69,6 +71,7 @@ test('a whole practice repeats a miss and saves nothing', async ({ page }) => {
 });
 
 test('a repeated point moves on to its next sentence', async ({ page }) => {
+	await fixRandom(page, 0);
 	await importMisses(page, ['point:e2e-sein', 'point:e2e-sein']);
 	await page.goto('/weak-spots');
 	await page.getByRole('button', { name: 'Practise these' }).click();
@@ -78,6 +81,16 @@ test('a repeated point moves on to its next sentence', async ({ page }) => {
 	await page.getByRole('button', { name: 'Check' }).click();
 	await expect(page.getByTestId('feedback')).toBeVisible();
 	await page.getByRole('button', { name: 'Next' }).click();
+
+	await expect(page.getByTestId('sentence')).toHaveText('Du ___ mein Freund.');
+});
+
+test('practice starts a point on a drawn sentence', async ({ page }) => {
+	await fixRandom(page, 0.0000015);
+	await importMisses(page, ['point:e2e-sein', 'point:e2e-sein']);
+	await page.goto('/weak-spots');
+
+	await page.getByRole('button', { name: 'Practise these' }).click();
 
 	await expect(page.getByTestId('sentence')).toHaveText('Du ___ mein Freund.');
 });

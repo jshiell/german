@@ -9,7 +9,7 @@ function hash(id: string): number {
 
 /**
  * The first accepted answer and the distractors, rotated left by `shift` (see `optionShift`) plus
- * the item's own starting place, so the right option moves without any randomness.
+ * the item's own starting place, so the right option moves without any randomness here.
  */
 export function choiceOptions(item: ChoiceItem, shift: number): string[] {
 	const options = [item.accepted[0]!, ...item.distractors];

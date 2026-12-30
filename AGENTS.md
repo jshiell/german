@@ -39,6 +39,7 @@ Read the file for an area before planning or changing it. More than one row can 
 - A finished study or practice screen has two "Back to home" links (layout, top; `SessionDone`, bottom), so tests find the bottom one relative to the screen (`getByTestId('reviewed')` then `xpath=following::a`), never by name alone or `.last()`.
 - Assert a positive "loaded" state before any zero or absence check.
 - Keyboard specs (`e2e/keyboard.spec.ts`) `await expect(target).toBeFocused()` before each key press: saves are async and a key sent early lands on the body.
+- Before weak spots practice, fix the draw with `fixRandom` (`e2e/seed.ts`).
 - Controls that render only in some state need that state set up first (a chosen level, the `e2e-sein` choice item, a suspended card, `useUpAllowance`).
 
 ## Layout

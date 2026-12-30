@@ -177,6 +177,13 @@ export async function importMisses(
 	});
 }
 
+/** Makes every draw of `Math.random` give `value`, from the next `goto` on. */
+export async function fixRandom(page: Page, value: number) {
+	await page.addInitScript((drawn) => {
+		Math.random = () => drawn;
+	}, value);
+}
+
 /** Imports an export holding these records and no reviews, from the settings page. */
 export async function importRecords(
 	page: Page,

@@ -62,3 +62,17 @@ export function practiceReview({
 }) {
 	return { dueAt: grade === 'again' ? now : Infinity, reps: reps + 1 };
 }
+
+/**
+ * The review count practice starts each key from: the stored one moved on by a draw, so that a
+ * point does not open on the same sentence every time.
+ */
+export function practiceReps(
+	stored: Record<string, number>,
+	keys: string[],
+	random: () => number
+): Record<string, number> {
+	return Object.fromEntries(
+		keys.map((key) => [key, (stored[key] ?? 0) + Math.floor(random() * 1_000_000)])
+	);
+}

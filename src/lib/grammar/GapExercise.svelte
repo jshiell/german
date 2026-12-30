@@ -23,7 +23,7 @@
 		advance
 	}: {
 		entry: PointEntry;
-		/** Reviews of this point so far, which picks the sentence and the option order. */
+		/** Picks the sentence and the option order: the point's review count, or the count practice drew. */
 		reps: number;
 		/** Takes a grade, saving it if the session saves; returns nothing if that failed. */
 		grade: (grade: GradeName) => Promise<{ reps: number } | undefined>;

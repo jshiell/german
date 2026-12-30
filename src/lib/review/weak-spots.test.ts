@@ -5,7 +5,7 @@ import type { Content, Deck, GrammarPoint, Word } from '#lib/content/schema.ts';
 import { openProgressStore } from '#lib/progress/idb-store.ts';
 import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
 import { cardRecord } from '#lib/progress/store.contract.ts';
-import { practiceReview, weakSpots } from '#lib/review/weak-spots.ts';
+import { practiceReps, practiceReview, weakSpots } from '#lib/review/weak-spots.ts';
 import type { GradeName } from '#lib/scheduling/scheduler.ts';
 import { currentItem } from '#lib/study/session.ts';
 import { createStudySession } from '#lib/study/study-session.svelte.ts';
@@ -192,5 +192,17 @@ describe('practiceReview', () => {
 		expect(saved?.reps).toBe(3);
 		expect(await store.listRecords()).toEqual(records);
 		expect(await store.listReviewLog()).toEqual(log);
+	});
+});
+
+describe('practiceReps', () => {
+	it("leaves each key's count when the draw is 0", () => {
+		expect(practiceReps({ a: 2 }, ['a', 'b'], () => 0)).toEqual({ a: 2, b: 0 });
+	});
+
+	it('moves each key on by its own draw', () => {
+		const draws = [0.0000015, 0.0000025];
+
+		expect(practiceReps({ a: 2 }, ['a', 'b'], () => draws.shift()!)).toEqual({ a: 3, b: 2 });
 	});
 });
