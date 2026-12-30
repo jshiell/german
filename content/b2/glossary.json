@@ -302,13 +302,13 @@
 		{
 			"form": "arztes",
 			"base": "der Arzt, of form",
-			"meaning": "doctor's, of a doctor",
+			"meaning": "doctor",
 			"reviewed": true
 		},
 		{
 			"form": "aufenthalts",
 			"base": "der Aufenthalt, of form",
-			"meaning": "of a stay, of a visit",
+			"meaning": "stay, visit",
 			"reviewed": true
 		},
 		{
@@ -1385,7 +1385,7 @@
 		{
 			"form": "energiekonzerns",
 			"base": "der Energiekonzern, of form",
-			"meaning": "of the energy company, energy group's",
+			"meaning": "energy company, energy group",
 			"reviewed": true
 		},
 		{
@@ -1795,7 +1795,7 @@
 		{
 			"form": "forschers",
 			"base": "der Forscher, of form",
-			"meaning": "of the researcher, researcher's",
+			"meaning": "researcher, scientist",
 			"reviewed": true
 		},
 		{
@@ -2027,7 +2027,7 @@
 		{
 			"form": "gesetzes",
 			"base": "das Gesetz, of form",
-			"meaning": "of the law, law's",
+			"meaning": "law",
 			"reviewed": true
 		},
 		{
@@ -2537,7 +2537,7 @@
 		{
 			"form": "jahres",
 			"base": "das Jahr, of form",
-			"meaning": "of the year, year's",
+			"meaning": "year",
 			"reviewed": true
 		},
 		{
@@ -2607,7 +2607,7 @@
 		{
 			"form": "kaisers",
 			"base": "der Kaiser, of form",
-			"meaning": "of the emperor, emperor's",
+			"meaning": "emperor",
 			"reviewed": true
 		},
 		{
@@ -2678,7 +2678,7 @@
 		{
 			"form": "kindes",
 			"base": "das Kind, of form",
-			"meaning": "of the child, child's",
+			"meaning": "child",
 			"reviewed": true
 		},
 		{
@@ -2957,7 +2957,7 @@
 		{
 			"form": "landes",
 			"base": "das Land, of form",
-			"meaning": "of the country, country's; of the land; of the state",
+			"meaning": "country; land; federal state",
 			"reviewed": true
 		},
 		{
@@ -3087,7 +3087,7 @@
 		{
 			"form": "liedes",
 			"base": "das Lied, of form",
-			"meaning": "of the song, song's",
+			"meaning": "song",
 			"reviewed": true
 		},
 		{
@@ -3148,7 +3148,7 @@
 		{
 			"form": "malers",
 			"base": "der Maler, of form",
-			"meaning": "of the painter, painter's",
+			"meaning": "painter",
 			"reviewed": true
 		},
 		{
@@ -3340,7 +3340,7 @@
 		{
 			"form": "motors",
 			"base": "der Motor, of form",
-			"meaning": "of the engine, engine's; of the motor",
+			"meaning": "engine; motor",
 			"reviewed": true
 		},
 		{
@@ -3510,7 +3510,7 @@
 		{
 			"form": "online-shops",
 			"base": "der Online-Shop, of form; also plural",
-			"meaning": "of the online shop; online shops",
+			"meaning": "online shop; online shops",
 			"reviewed": true
 		},
 		{
@@ -3878,7 +3878,7 @@
 		{
 			"form": "romans",
 			"base": "der Roman, of form",
-			"meaning": "of the novel, novel's",
+			"meaning": "novel",
 			"reviewed": true
 		},
 		{
@@ -4014,7 +4014,7 @@
 		{
 			"form": "schnees",
 			"base": "der Schnee, of form",
-			"meaning": "of the snow, snow's",
+			"meaning": "snow",
 			"reviewed": true
 		},
 		{
@@ -4176,7 +4176,7 @@
 		{
 			"form": "senders",
 			"base": "der Sender, of form",
-			"meaning": "of the station, station's, of the channel; of the sender",
+			"meaning": "station, channel; sender",
 			"reviewed": true
 		},
 		{

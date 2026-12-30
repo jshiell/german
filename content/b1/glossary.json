@@ -706,7 +706,7 @@
 		{
 			"form": "films",
 			"base": "der Film, of form",
-			"meaning": "of the film, film's",
+			"meaning": "film",
 			"reviewed": true
 		},
 		{
@@ -1041,7 +1041,7 @@
 		{
 			"form": "händlers",
 			"base": "der Händler, of form",
-			"meaning": "of the dealer, dealer's, trader's",
+			"meaning": "dealer, trader",
 			"reviewed": true
 		},
 		{
@@ -1060,7 +1060,7 @@
 		{
 			"form": "hauses",
 			"base": "das Haus, of form",
-			"meaning": "of the house, house's",
+			"meaning": "house",
 			"reviewed": true
 		},
 		{
@@ -1084,7 +1084,7 @@
 		{
 			"form": "hochhauses",
 			"base": "das Hochhaus, of form",
-			"meaning": "of a high-rise building, of a tower block",
+			"meaning": "high-rise building, tower block",
 			"reviewed": true
 		},
 		{
@@ -1215,7 +1215,7 @@
 		{
 			"form": "körpers",
 			"base": "der Körper, of form",
-			"meaning": "of the body, body's",
+			"meaning": "body",
 			"reviewed": true
 		},
 		{
@@ -1350,7 +1350,7 @@
 		{
 			"form": "mannes",
 			"base": "der Mann, of form",
-			"meaning": "of the man, man's; husband's",
+			"meaning": "man; husband",
 			"reviewed": true
 		},
 		{

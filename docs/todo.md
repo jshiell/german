@@ -30,10 +30,6 @@ The German is very good. No wrong article, plural or verb form was found, and no
 
 The 224 draft grammar items and 129 draft verb-form sets still need your own review (`docs/manual-checks.md`).
 
-### Corrections
-
-53. **Glossary meanings that start "of the".** `docs/agents/content.md` allows no article in a `meaning`. Nineteen reviewed genitive entries at B1 and B2 (from films to senders) start with an article. Most read "of the X, X's", where only the first half needs to go. online-shops has no "X's" form to keep, and landes, motors and senders have a second "of the" later in the meaning.
-
 ### Level
 
 30. **Simplify examples that are above their level.**

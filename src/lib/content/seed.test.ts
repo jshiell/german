@@ -424,6 +424,16 @@ describe('seed content', () => {
 		expect(entry?.base).toContain(noun);
 	});
 
+	// A meaning takes no article for its noun; only an article word can itself mean "of the".
+	it('starts a sense with "of the" or "of a" only for an article word', () => {
+		const forms = content.glossary
+			?.filter((entry) => /(^|[;,] )of (the|a|an)\b/.test(entry.meaning))
+			.map((entry) => entry.form)
+			.sort();
+
+		expect(forms).toEqual(['der', 'des', 'eines', 'vom']);
+	});
+
 	it('asks for the waiter and the waitress on separate cards', () => {
 		expect(typedOutcome('A1', 'restaurant', 'kellner', 'die Kellnerin')).toBe('wrong');
 		expect(typedOutcome('A1', 'restaurant', 'kellnerin', 'die Kellnerin')).toBe('correct');

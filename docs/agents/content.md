@@ -21,7 +21,7 @@
 - A noun's `lemma` and `plural` are stored bare: the app adds the article, and the validator rejects one written there.
 - Everything in `e2e/content` must be reviewed. It releases no level, so validation accepts an unreviewed fixture and the build silently drops it.
 - A glossary entry gives the meaning of one form that the word lists do not spell out, or spell with the wrong sense: it wins over them at every level, so its `meaning` lists every sense a learner is likely to meet, a noun sense included. A form appears in one glossary only.
-- A glossary `meaning` is English only, with no case, gender, number or person label and no article: it shows before a gap is answered. Notes go in `base`.
+- A glossary `meaning` is English only, with no case, gender, number or person label and no article for the German noun itself (one inside an English phrase or name, as in "the Baltic Sea", is fine): it shows before a gap is answered. A genitive noun form is given as the plain noun ("film", not "of the film"). Notes go in `base`.
 - A level listed in `glossed` in `content/levels.json` needs a definition for every clickable word; `npm run validate-content` names the missing ones.
 - Unreviewed glossary entries are allowed in a released level. The build drops them, so their words cannot be clicked in production until reviewed.
 - A level listed in `released` may contain no unreviewed grammar point. Unreviewed words and grammar items may wait in it, as long as each point keeps a reviewed item. Nothing fails if a word already live is marked unreviewed by mistake: it just drops out of the build. The dev server shows unreviewed content and the build drops it.
