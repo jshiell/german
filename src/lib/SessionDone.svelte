@@ -41,8 +41,8 @@
 	{/if}
 	<p class="actions"><a href={resolve('/')}>Back to home</a></p>
 {:else}
-	<h2 tabindex="-1" use:focusOnMount={!more}>Session complete</h2>
-	<div class="summary">
+	<h2 id="session-heading" tabindex="-1" use:focusOnMount={!more}>Session complete</h2>
+	<div class="summary" id="session-summary">
 		<p data-testid="reviewed">{result.reviewed} reviewed</p>
 		<p data-testid="grade-counts">
 			Again {result.counts.again}, Hard {result.counts.hard}, Good {result.counts.good}, Easy {result
@@ -52,6 +52,7 @@
 	{#if more}
 		<button
 			type="button"
+			aria-describedby="session-heading session-summary"
 			use:focusOnMount
 			use:refocusAfter={more.pending}
 			disabled={more.pending}

@@ -259,6 +259,27 @@ test('a page that opens with nothing to review takes no focus', async ({ page })
 	await expect(page.locator('body')).toBeFocused();
 });
 
+test.describe('the more button at the end of a session', () => {
+	test.use({ timezoneId: 'UTC' });
+
+	test('says that the session ended', async ({ page }) => {
+		await useUpAllowance(page, { kind: 'card', count: 8 });
+		await page.goto('/flashcards/a1-food/study');
+		const reveal = page.getByRole('button', { name: 'Reveal' });
+		const good = page.getByRole('button', { name: 'Good' });
+		for (let grades = 0; grades < 4; grades++) {
+			await expect(reveal).toBeFocused();
+			await page.keyboard.press('Enter');
+			await expect(good).toBeFocused();
+			await page.keyboard.press('Enter');
+		}
+		const more = page.getByRole('button', { name: 'Study more (up to 10)' });
+
+		await expect(more).toBeFocused();
+		await expect(more).toHaveAccessibleDescription(/Session complete.*4 reviewed/);
+	});
+});
+
 test('a letter typed by keyboard returns to the answer box', async ({ page }) => {
 	await page.goto('/grammar/e2e-sein/practice');
 	const input = page.getByLabel('Answer');
