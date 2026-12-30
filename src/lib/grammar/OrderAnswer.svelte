@@ -23,8 +23,14 @@
 	let bank: HTMLElement;
 	let check: HTMLButtonElement;
 
+	/** A word leaves its place when pressed, so the rest of a double click would hit its neighbour. */
+	function repeatsAPress(event: MouseEvent): boolean {
+		return event.detail > 1;
+	}
+
 	/** Focus goes to the word now in the added one's place, then to Check. */
-	async function add(index: number) {
+	async function add(event: MouseEvent, index: number) {
+		if (repeatsAPress(event)) return;
 		const place = left.indexOf(index);
 		picked.push(index);
 		await tick();
@@ -58,7 +64,7 @@
 	aria-describedby={describedby}
 >
 	{#each left as index (index)}
-		<button type="button" class="secondary" lang="de" onclick={() => add(index)}>
+		<button type="button" class="secondary" lang="de" onclick={(event) => add(event, index)}>
 			{tiles[index]}
 		</button>
 	{/each}

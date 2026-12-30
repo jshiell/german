@@ -81,3 +81,16 @@ test('a wrong order is not saved until moved on from, and can count as right', a
 
 	await expect(page.getByTestId('grade-counts')).toContainText('Again 0, Hard 0, Good 2, Easy 0');
 });
+
+// Near the left edge, so that the word that slides into its place is under the pointer too.
+const nearLeftEdge = { position: { x: 5, y: 5 } };
+
+test('a double click on a word adds only that word', async ({ page }) => {
+	await page.goto('/grammar/e2e-order/practice');
+	await expect(words(page).getByRole('button')).toHaveCount(4);
+
+	await words(page).getByRole('button', { name: 'ein Buch' }).dblclick(nearLeftEdge);
+
+	await expect(sentence(page).getByRole('button')).toHaveText(['Ein Buch']);
+	await expect(words(page).getByRole('button')).toHaveText(['ich', 'heute', 'lese']);
+});
