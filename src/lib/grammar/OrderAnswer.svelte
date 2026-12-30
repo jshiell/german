@@ -47,7 +47,8 @@
 		(words[Math.min(place, words.length - 1)] ?? check).focus();
 	}
 
-	async function takeBack(place: number) {
+	async function takeBack(event: MouseEvent, place: number) {
+		if (repeatsAPress(event)) return;
 		const [index] = picked.splice(place, 1);
 		await tick();
 		bank.querySelectorAll('button')[left.indexOf(index!)]!.focus();
@@ -60,7 +61,12 @@
 
 <div class="order-words order-sentence" role="group" aria-label="Your sentence">
 	{#each picked as index, place (index)}
-		<button id="order-tile-{index}" type="button" lang="de" onclick={() => takeBack(place)}>
+		<button
+			id="order-tile-{index}"
+			type="button"
+			lang="de"
+			onclick={(event) => takeBack(event, place)}
+		>
 			{shown[place]}
 		</button>
 	{/each}

@@ -162,6 +162,13 @@ Checks only a person can do. Never mark one verified without evidence.
 - **Expected:** “Session complete” is heard both times, with the count when the “more” button has focus; “Drill complete” is heard; each Unsuspend button is read with its card.
 - **Verified:** not yet.
 
+### Double taps on word-order words (plan 92)
+
+- **Check:** a double tap on a word moves only that word, and quick taps on different words all count.
+- **Steps:** on an Android phone and an iPhone, open a word-order item. Double tap a word in “Words”, then double tap a word in “Your sentence”. Then tap two neighbouring words as fast as you can.
+- **Expected:** each double tap moves one word; both quick taps move their words.
+- **Verified:** not yet.
+
 ## Verified
 
 ### Pending study on the home page (plan 79)

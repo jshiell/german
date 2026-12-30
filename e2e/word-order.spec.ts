@@ -112,3 +112,14 @@ test('a quick second press on another word adds it', async ({ page }) => {
 
 	await expect(sentence(page).getByRole('button')).toHaveText(['Ein Buch', 'lese']);
 });
+
+test('a double click in the sentence takes back only that word', async ({ page }) => {
+	await page.goto('/grammar/e2e-order/practice');
+	await build(page, 'heute', 'lese', 'ich');
+	await expect(sentence(page).getByRole('button')).toHaveText(['Heute', 'lese', 'ich']);
+
+	await sentence(page).getByRole('button', { name: 'Heute' }).dblclick(nearLeftEdge);
+
+	await expect(sentence(page).getByRole('button')).toHaveText(['Lese', 'ich']);
+	await expect(words(page).getByRole('button')).toHaveText(['ein Buch', 'heute']);
+});
