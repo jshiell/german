@@ -23,9 +23,18 @@
 	let bank: HTMLElement;
 	let check: HTMLButtonElement;
 
-	/** A word leaves its place when pressed, so the rest of a double click would hit its neighbour. */
-	function repeatsAPress(event: MouseEvent): boolean {
-		return event.detail > 1;
+	/** Where the last word was pressed. */
+	let lastPress = { x: -Infinity, y: -Infinity };
+
+	/**
+	 * A word leaves its place when pressed, so the rest of a double click would hit its neighbour.
+	 * The click count alone is not enough, as Android also counts quick taps on neighbouring words
+	 * as one series; so a repeat is also within the smallest width of a word, 44px.
+	 */
+	function repeatsAPress({ detail, clientX, clientY }: MouseEvent): boolean {
+		const near = Math.hypot(clientX - lastPress.x, clientY - lastPress.y) < 44;
+		lastPress = { x: clientX, y: clientY };
+		return detail > 1 && near;
 	}
 
 	/** Focus goes to the word now in the added one's place, then to Check. */

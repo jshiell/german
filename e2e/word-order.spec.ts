@@ -94,3 +94,21 @@ test('a double click on a word adds only that word', async ({ page }) => {
 	await expect(sentence(page).getByRole('button')).toHaveText(['Ein Buch']);
 	await expect(words(page).getByRole('button')).toHaveText(['ich', 'heute', 'lese']);
 });
+
+// Android counts two quick taps on neighbouring words as one series, so the count alone is not enough.
+test('a quick second press on another word adds it', async ({ page }) => {
+	await page.goto('/grammar/e2e-order/practice');
+	await expect(words(page).getByRole('button')).toHaveCount(4);
+	const first = (await words(page).getByRole('button', { name: 'ein Buch' }).boundingBox())!;
+	await words(page).getByRole('button', { name: 'ein Buch' }).click();
+	await expect(sentence(page).getByRole('button')).toHaveText(['Ein Buch']);
+
+	const other = (await words(page).getByRole('button', { name: 'lese' }).boundingBox())!;
+	const x = other.x + other.width / 2;
+	expect(x - (first.x + first.width / 2)).toBeGreaterThan(44);
+	await page.mouse.move(x, other.y + other.height / 2);
+	await page.mouse.down({ clickCount: 2 });
+	await page.mouse.up({ clickCount: 2 });
+
+	await expect(sentence(page).getByRole('button')).toHaveText(['Ein Buch', 'lese']);
+});
