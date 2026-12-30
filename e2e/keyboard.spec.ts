@@ -46,7 +46,7 @@ test('a grammar session can be completed with the keyboard alone', async ({ page
 	await page.keyboard.press('Enter');
 
 	const options = page.getByRole('group', { name: 'Options' }).getByRole('button');
-	await expect(options).toHaveText(['bin', 'ist', 'seid', 'bist']);
+	await expect(options).toHaveText(['seid', 'bist', 'bin', 'ist']);
 	await expect(page.getByRole('group', { name: 'Options' })).toHaveAccessibleDescription(
 		'Du ___ mein Freund.'
 	);
@@ -60,6 +60,11 @@ test('a grammar session can be completed with the keyboard alone', async ({ page
 	await expect(options.nth(0)).toBeFocused();
 	for (const index of [1, 2, 3]) {
 		await page.keyboard.press('Tab');
+		await expect(options.nth(index)).toBeFocused();
+	}
+	// Back to the right answer, the second option.
+	for (const index of [2, 1]) {
+		await page.keyboard.press('Shift+Tab');
 		await expect(options.nth(index)).toBeFocused();
 	}
 	await page.keyboard.press('Enter');

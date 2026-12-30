@@ -21,8 +21,9 @@ export function itemFor(point: GrammarPoint, reps: number): GrammarItem {
 }
 
 /**
- * How far to rotate the options of the sentence `itemFor` gives: one further each time that
- * sentence comes round, so its right answer takes every position in turn.
+ * How far reviews have moved the options of the sentence `itemFor` gives: one further each time
+ * that sentence comes round, so its right answer takes every position in turn. `choiceOptions` adds
+ * the item's own starting place.
  */
 export function optionShift(point: GrammarPoint, reps: number): number {
 	const count = point.items.length;

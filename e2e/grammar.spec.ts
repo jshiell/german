@@ -138,7 +138,7 @@ test('a choice gap offers rotated options and explains a wrong pick', async ({ p
 	await page.getByRole('button', { name: 'Next' }).click();
 
 	const options = page.getByRole('group', { name: 'Options' }).getByRole('button');
-	await expect(options).toHaveText(['bin', 'ist', 'seid', 'bist']);
+	await expect(options).toHaveText(['seid', 'bist', 'bin', 'ist']);
 	await options.filter({ hasText: 'bin' }).click();
 
 	await expect(page.getByTestId('feedback')).toHaveText('Wrong. You chose bin. Expected bist');
@@ -149,15 +149,15 @@ test('a choice gap offers rotated options and explains a wrong pick', async ({ p
 test('a choice gap moves the right option on when its sentence comes round again', async ({
 	page
 }) => {
-	await importRecords(page, [scheduledSein(3)]);
+	await importRecords(page, [scheduledSein(5)]);
 	await page.goto('/grammar/e2e-sein/practice');
 
 	await expect(page.getByTestId('sentence')).toHaveText('Du ___ mein Freund.');
 	await expect(page.getByRole('group', { name: 'Options' }).getByRole('button')).toHaveText([
+		'bin',
 		'ist',
 		'seid',
-		'bist',
-		'bin'
+		'bist'
 	]);
 });
 

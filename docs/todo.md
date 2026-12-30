@@ -6,10 +6,6 @@ Proposals from a technical, language, UX and feature review at `021fedb` on 2026
 
 ## Technical review
 
-### Bugs
-
-51. **The first showing of a choice question is predictable.** A point that opens with a choice question offers the right answer first on its first showing; 41 of the 88 points do. A new point's second sentence has it last if it is a choice. An offset made from the item's id would vary it, but would change the order that two e2e specs pin.
-
 ### Architecture
 
 Sound; no restructuring is needed. Merging, sync, day arithmetic across clock changes, the service worker and scheduling were all checked and held up.

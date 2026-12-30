@@ -5,7 +5,8 @@ import { choiceOptions } from '#lib/grammar/options.ts';
 type ChoiceItem = Extract<GrammarItem, { type: 'choice' }>;
 
 const item: ChoiceItem = {
-	id: 'du',
+	// An id that adds nothing to four options, so the shift alone sets the order below.
+	id: 'd',
 	type: 'choice',
 	sentence: 'Du ___ mein Freund.',
 	translation: 'You are my friend.',
@@ -27,5 +28,19 @@ describe('choiceOptions', () => {
 		[4, ['bist', 'bin', 'ist', 'seid']]
 	])('rotates left by reps: reps %i', (reps, expected) => {
 		expect(choiceOptions(item, reps)).toEqual(expected);
+	});
+});
+
+describe('choiceOptions, where each item starts', () => {
+	// `ab` and `ba` tell the hash of the id from a sum of its characters, which puts both at 1.
+	it.each([
+		['a', 3],
+		['b', 2],
+		['c', 1],
+		['d', 0],
+		['ab', 3],
+		['ba', 1]
+	])('puts the right answer of item %s at position %i on its first showing', (id, position) => {
+		expect(choiceOptions({ ...item, id }, 0).indexOf('bist')).toBe(position);
 	});
 });

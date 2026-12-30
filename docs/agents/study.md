@@ -21,5 +21,5 @@
 - The word details sit outside `#card-back` and the `role="status"` div: the grade buttons describe only the card back, and `flashcards.spec.ts` pins the status text.
 - Study and practice screens save only through the study session’s `grade()`, `suspend()` and `markKnown()`, which ignore repeats until `advance()`. The deck page still unsuspends directly.
 - A save that fails sets the session’s `saveError`, which `SaveError.svelte` shows above the exercise, and the item stays to be tried again. A load that fails sets `storeError`, which replaces the screen.
-- The options of a choice gap are rotated by `optionShift` (`grammar/points.ts`), so across saved reviews the right one has moved each time a sentence comes round.
+- The options of a choice gap are rotated by `optionShift` (`grammar/points.ts`), so across saved reviews the right one has moved each time a sentence comes round. `choiceOptions` (`grammar/options.ts`) adds a number made from the item's id, so first showings do not all put it first.
 - A deck slug is passed raw: Kit encodes and decodes it. The deck routes do not consult the `released` list.
