@@ -39,6 +39,7 @@
 		const now = systemClock.now();
 		let summary: Summary | null = null;
 		let more: Extra | null = null;
+		const reviewDue = buildReviewQueue({ content, records, now }).length;
 		if (level !== null) {
 			const input = {
 				content,
@@ -53,7 +54,8 @@
 				progress: levelProgress({ content, level, records }),
 				counts: studyCounts(input)
 			};
-			if (summary.counts.cards === 0 && summary.counts.points === 0) more = moreToOffer(input);
+			const { cards, points } = summary.counts;
+			if (cards === 0 && points === 0 && reviewDue === 0) more = moreToOffer(input);
 		}
 		return {
 			storedLevel: level,
@@ -61,7 +63,7 @@
 			more,
 			unreadable: skipped + unreadableScheduleCount(records),
 			streak: currentStreak(log, now),
-			reviewDue: buildReviewQueue({ content, records, now }).length,
+			reviewDue,
 			weak: weakSpots({ content, records, log, now }).length,
 			forecast: reviewForecast({ content, records, now })
 		};

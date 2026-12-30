@@ -630,4 +630,17 @@ test.describe('studying more from home', () => {
 		await expect(study).toBeVisible();
 		await expect(practise).toBeVisible();
 	});
+
+	test('is not offered while a review is due', async ({ page }) => {
+		const tisch = {
+			...scheduledBrot(1, SEED_TIME),
+			key: 'card:e2e-tisch:de-en',
+			itemId: 'e2e-tisch'
+		};
+		await importRecords(page, [tisch], { level: 'A1', limits: { cards: 0, points: 0 } });
+		await page.goto('/');
+
+		await expect(page.getByRole('link', { name: 'Review 1 due' })).toBeVisible();
+		await expect(moreButtons(page)).toHaveCount(0);
+	});
 });

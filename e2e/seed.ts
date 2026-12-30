@@ -181,12 +181,15 @@ export async function importMisses(
 export async function importRecords(
 	page: Page,
 	records: object[],
-	{ level = null }: { level?: 'A1' | null } = {}
+	{
+		level = null,
+		limits = { cards: 10, points: 5 }
+	}: { level?: 'A1' | null; limits?: { cards: number; points: number } } = {}
 ) {
 	await importExport(page, {
 		schemaVersion: 3,
 		exportedAt: SEED_TIME,
-		settings: { level, newPerDay: { cards: 10, points: 5 } },
+		settings: { level, newPerDay: limits },
 		records,
 		reviewLog: []
 	});
