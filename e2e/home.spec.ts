@@ -605,3 +605,29 @@ test.describe('the forecast', () => {
 		await expect(page.getByRole('table')).toHaveCount(0);
 	});
 });
+
+test.describe('studying more from home', () => {
+	test.use({ timezoneId: 'UTC' });
+
+	const moreButtons = (page: Page) => page.getByRole('button', { name: /more/ });
+
+	test.beforeEach(async ({ page }) => {
+		await page.clock.setFixedTime(new Date(SEED_TIME));
+	});
+
+	test('grants both kinds, and offers them as links that last a reload', async ({ page }) => {
+		await importLimits(page, { cards: 0, points: 0 });
+		await page.goto('/');
+
+		await page.getByRole('button', { name: 'Study more (up to 10 cards and 5 points)' }).click();
+
+		const study = page.getByRole('link', { name: 'Study 6 cards in food' });
+		const practise = page.getByRole('link', { name: 'Practise 2 points' });
+		await expect(study).toBeVisible();
+		await expect(practise).toBeVisible();
+		await expect(moreButtons(page)).toHaveCount(0);
+		await page.reload();
+		await expect(study).toBeVisible();
+		await expect(practise).toBeVisible();
+	});
+});

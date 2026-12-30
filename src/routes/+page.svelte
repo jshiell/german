@@ -12,9 +12,9 @@
 	import { requestPersistence } from '#lib/progress/persistence.ts';
 	import { createReloader } from '#lib/reloader.svelte.ts';
 	import { syncer } from '#lib/sync/browser.ts';
-	import { extraToday } from '#lib/scheduling/allowance.ts';
+	import { extraToday, grantMore, type Extra } from '#lib/scheduling/allowance.ts';
 	import { unreadableScheduleCount } from '#lib/scheduling/schedule.ts';
-	import { studyCounts, type StudyCounts } from '#lib/stats/due.ts';
+	import { moreToOffer, studyCounts, type StudyCounts } from '#lib/stats/due.ts';
 	import { reviewForecast } from '#lib/stats/forecast.ts';
 	import { levelProgress, type LevelProgress } from '#lib/stats/progress.ts';
 	import { currentStreak } from '#lib/stats/streak.ts';
@@ -37,24 +37,28 @@
 			store.countSkippedRecords()
 		]);
 		const now = systemClock.now();
-		const summary: Summary | null =
-			level === null
-				? null
-				: {
-						progress: levelProgress({ content, level, records }),
-						counts: studyCounts({
-							content,
-							level,
-							records,
-							log,
-							now,
-							limits,
-							extra: extraToday(allowance, now)
-						})
-					};
+		let summary: Summary | null = null;
+		let more: Extra | null = null;
+		if (level !== null) {
+			const input = {
+				content,
+				level,
+				records,
+				log,
+				now,
+				limits,
+				extra: extraToday(allowance, now)
+			};
+			summary = {
+				progress: levelProgress({ content, level, records }),
+				counts: studyCounts(input)
+			};
+			if (summary.counts.cards === 0 && summary.counts.points === 0) more = moreToOffer(input);
+		}
 		return {
 			storedLevel: level,
 			summary,
+			more,
 			unreadable: skipped + unreadableScheduleCount(records),
 			streak: currentStreak(log, now),
 			reviewDue: buildReviewQueue({ content, records, now }).length,
@@ -93,10 +97,28 @@
 		}
 	}
 
+	let morePending = $state(false);
+
+	/** Adds the offered steps to today’s allowance, in one write. */
+	async function studyMore(offer: Extra) {
+		morePending = true;
+		try {
+			const store = await getProgressStore();
+			const stored = await store.getAllowance();
+			const now = systemClock.now();
+			const withCards = grantMore(stored, 'cards', offer.cards, now);
+			await store.setAllowance(grantMore(withCards, 'points', offer.points, now));
+			await home.load();
+		} finally {
+			morePending = false;
+		}
+	}
+
 	const loaded = $derived(home.value !== null || home.error !== null);
 	const storeError = $derived(home.error);
 	const storedLevel = $derived(home.value?.storedLevel ?? null);
 	const summary = $derived(home.value?.summary ?? null);
+	const more = $derived(home.value?.more ?? null);
 	const unreadable = $derived(home.value?.unreadable ?? 0);
 	const streak = $derived(home.value?.streak ?? 0);
 	const reviewDue = $derived(home.value?.reviewDue ?? 0);
@@ -197,6 +219,16 @@
 			{:else}
 				<p class="status">Nothing to practise</p>
 			{/if}
+		{/if}
+		{#if more && (more.cards > 0 || more.points > 0)}
+			<button
+				type="button"
+				class="secondary"
+				disabled={morePending}
+				onclick={() => studyMore(more)}
+			>
+				Study more (up to 10 cards and 5 points)
+			</button>
 		{/if}
 		{#if unreadable > 0}
 			<p class="status">{unreadableText}</p>
