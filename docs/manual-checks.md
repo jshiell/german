@@ -155,6 +155,13 @@ Checks only a person can do. Never mark one verified without evidence.
 - **Expected:** the chosen level is easy to tell from the others; the line on how to start goes once a level is chosen; a press shows without a noticeable wait; scrolling chooses nothing; no storage prompt gets in the way.
 - **Verified:** not yet.
 
+### Focus at the end of a session (plan 91)
+
+- **Check:** a screen reader says that a session has ended and where focus is, and the outline round the finished heading does not look like a fault.
+- **Steps:** with a screen reader and a keyboard, finish a session that offers more cards and one that does not, and finish the gender drill. Then suspend two cards of a deck and unsuspend them from the deck page.
+- **Expected:** “Session complete” is heard both times, with the count when the “more” button has focus; “Drill complete” is heard; each Unsuspend button is read with its card.
+- **Verified:** not yet.
+
 ## Verified
 
 ### Pending study on the home page (plan 79)

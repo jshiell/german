@@ -8,7 +8,6 @@ Proposals from a technical, language, UX and feature review at `021fedb` on 2026
 
 ### Bugs
 
-21. **Focus and wording at the end of a session.** Unsuspend drops focus to the page body. The finished screen focuses nothing when there is no "more" button or nothing was reviewed. After suspending every card it says "Nothing to study", as if there had been no session.
 22. **Smaller fixes.**
     - Importing a file that is not JSON shows a double full stop. Importing a newer backup shows "schemaVersion: Invalid input: expected 3"; sync already has a clear message for this.
     - The export file name uses the UTC date, so it can be a day out. Use `dayKey`.

@@ -5,6 +5,7 @@
 	import { deckSlug } from '#lib/flashcards/decks.ts';
 	import { listSuspended, setSuspended } from '#lib/flashcards/review.ts';
 	import { errorMessage } from '#lib/error-message.ts';
+	import { ignoreRepeatedEnter } from '#lib/focus.ts';
 	import { getProgressStore } from '#lib/progress/browser.ts';
 	import type { ProgressStore } from '#lib/progress/store.ts';
 	import { systemClock } from '#lib/time/clock.ts';
@@ -52,6 +53,8 @@
 		}
 	}
 </script>
+
+<svelte:window onkeydown={ignoreRepeatedEnter} />
 
 <svelte:head>
 	<title>{data.deck.topic} – German Review</title>

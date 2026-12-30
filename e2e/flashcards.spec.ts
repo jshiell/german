@@ -441,6 +441,28 @@ test('Unsuspend moves focus to a neighbouring card, then to Study', async ({ pag
 	await expect(page.getByRole('link', { name: 'Study' })).toBeFocused();
 });
 
+test('a held Enter unsuspends one card', async ({ page }) => {
+	await importRecords(page, [
+		suspendedCard('e2e-brot', 'de-en'),
+		suspendedCard('e2e-milch', 'de-en')
+	]);
+	await page.goto('/flashcards/a1-food');
+	const buttons = page.getByRole('button', { name: 'Unsuspend' });
+	await expect(buttons).toHaveCount(2);
+	await page.evaluate(() => {
+		Object.assign(window, { clicks: 0 });
+		document.addEventListener('click', () => (window as unknown as { clicks: number }).clicks++);
+	});
+
+	await buttons.first().focus();
+	await page.keyboard.down('Enter');
+	await expect(buttons).toHaveCount(1);
+	await expect(buttons).toBeFocused();
+	await page.keyboard.down('Enter');
+
+	expect(await page.evaluate(() => (window as unknown as { clicks: number }).clicks)).toBe(1);
+});
+
 test('a double click on Suspend suspends one card', async ({ page }) => {
 	await page.clock.install({ time: new Date('2026-03-01T09:00:00Z') });
 	await page.goto('/flashcards/a1-food/study');
