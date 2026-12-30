@@ -48,6 +48,7 @@ Deploy from a clone kept only for this. The script checks out what it deploys, w
 - **First deploy and updates:** `./deploy/update.sh` deploys `origin/main`. It prints the commit that was running and the one now deployed. A failed build leaves the running site as it is.
 - **Rollback:** `./deploy/update.sh <branch, tag or commit>` rebuilds that commit. It reaches back to the commit that added `deploy/update.sh`, and runs it with that commit's `compose.yaml`. A run that changes `update.sh`, forwards or back, still uses the old script; the new one applies from the next run.
 - **Restore:** if a new container does not become healthy, the script prints a command that checks out the previous commit and starts the image already built from it. Run it from the root of the clone. A first deploy has nothing to restore. On the run that first adds the `sync` service the script printing it is the older one, so add `--remove-orphans` to the command, or the new container keeps running.
+- **The database version:** rolling back or restoring past an increase of the IndexedDB version (the number passed to `openDB` in `src/lib/progress/idb-store.ts`) makes progress unavailable on devices that have opened the newer one, until that version is deployed again. The data is kept. `update.sh` cannot roll back past any of today's increases, as they are older than the script.
 
 ## Syncing
 
