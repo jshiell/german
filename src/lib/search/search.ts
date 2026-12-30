@@ -144,7 +144,7 @@ export function createSearch(content: Content): (query: string) => SearchResults
 		words.map((word) => ({
 			hit: { word, level, topic },
 			german: germanTerms(word).map(text),
-			english: meanings(word.gloss).map(text)
+			meaning: meanings(word.gloss).map(text)
 		}))
 	);
 	const points = content.grammar.map((point) => ({
@@ -161,11 +161,13 @@ export function createSearch(content: Content): (query: string) => SearchResults
 			return { short: true, words: matches([], 0), points: matches([], 0) };
 		}
 		const wanted = text(bare);
+		// A query that starts with "the" or "to" is English, so it has no German word to prefer.
+		const english = /^(the|to)\s/i.test(query.trim());
 		const found = words
-			.map(({ hit, german, english }) => {
+			.map(({ hit, german, meaning }) => {
 				const inGerman = bestScore(german, wanted);
-				const best = Math.min(inGerman, bestScore(english, wanted));
-				return { hit, score: best, byMeaning: inGerman > best };
+				const best = Math.min(inGerman, bestScore(meaning, wanted));
+				return { hit, score: best, byMeaning: !english && inGerman > best };
 			})
 			.filter((match) => match.score < Infinity)
 			// At an equal score, a match on the German word comes before one on its meaning.

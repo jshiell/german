@@ -131,6 +131,14 @@ describe('the order of words', () => {
 		expect(across('man', ...man)).toEqual(['man', 'Mann']);
 	});
 
+	it.each([
+		['the man', ...man],
+		[' The  man', ...man],
+		['to tour', word('reisen', { gloss: 'to tour' }), word('tour')]
+	])('keeps the level order for "%s", which is English', (query, a1, a2) => {
+		expect(across(query, a1, a2)).toEqual([a1.lemma, a2.lemma]);
+	});
+
 	it('keeps an exact meaning above a German word that only starts with the query', () => {
 		expect(across('man', man[0], word('manchmal', { gloss: 'sometimes' }))).toEqual([
 			'Mann',
