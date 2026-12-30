@@ -4,12 +4,14 @@ import {
 	clickTwice,
 	holdSettings,
 	importLimits,
+	importRecords,
 	lastReview,
 	reachEnglishCards,
 	releaseSettings,
 	repairStorage,
 	reviewLogCount,
 	suspendAllButOne,
+	suspendedCard,
 	useUpAllowance
 } from './seed.ts';
 
@@ -415,6 +417,28 @@ test('knowing every word finishes the session', async ({ page }) => {
 
 	await expect(page.getByRole('heading', { name: 'Session complete' })).toBeVisible();
 	await expect(page.getByTestId('reviewed')).toHaveText('0 reviewed');
+});
+
+test('Unsuspend moves focus to a neighbouring card, then to Study', async ({ page }) => {
+	await importRecords(page, [
+		suspendedCard('e2e-brot', 'de-en'),
+		suspendedCard('e2e-milch', 'de-en'),
+		suspendedCard('e2e-trinken', 'de-en')
+	]);
+	await page.goto('/flashcards/a1-food');
+	const unsuspendOf = (word: string) =>
+		page.getByRole('listitem').filter({ hasText: word }).getByRole('button');
+
+	await unsuspendOf('Milch').focus();
+	await page.keyboard.press('Enter');
+	await expect(unsuspendOf('trinken')).toBeFocused();
+	await expect(unsuspendOf('trinken')).toHaveAccessibleDescription('trinken');
+
+	await page.keyboard.press('Enter');
+	await expect(unsuspendOf('Brot')).toBeFocused();
+
+	await page.keyboard.press('Enter');
+	await expect(page.getByRole('link', { name: 'Study' })).toBeFocused();
 });
 
 test('a double click on Suspend suspends one card', async ({ page }) => {

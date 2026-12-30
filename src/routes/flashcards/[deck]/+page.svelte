@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { onMount } from 'svelte';
+	import { onMount, tick } from 'svelte';
 	import { resolve } from '$app/paths';
 	import { cardsForDeck, type FlashCard } from '#lib/flashcards/cards.ts';
 	import { deckSlug } from '#lib/flashcards/decks.ts';
@@ -15,6 +15,8 @@
 	let store: ProgressStore | undefined;
 	let suspended = $state<FlashCard[]>([]);
 	let storeError = $state<string | null>(null);
+	let list = $state<HTMLUListElement>();
+	let studyLink = $state<HTMLAnchorElement>();
 
 	async function refresh() {
 		if (!store) return;
@@ -30,11 +32,21 @@
 		}
 	});
 
+	/** Unsuspending removes the pressed button: focus the one now in its place, or the last. */
+	async function keepFocusInList(index: number) {
+		await tick();
+		if (document.activeElement !== document.body) return;
+		const buttons = list?.querySelectorAll('button') ?? [];
+		(buttons[Math.min(index, buttons.length - 1)] ?? studyLink)?.focus();
+	}
+
 	async function unsuspend(card: FlashCard) {
 		if (!store) return;
+		const index = suspended.findIndex(({ key }) => key === card.key);
 		try {
 			await setSuspended({ store, card, suspended: false, now: systemClock.now() });
 			await refresh();
+			await keepFocusInList(index);
 		} catch (error) {
 			storeError = errorMessage(error);
 		}
@@ -48,7 +60,9 @@
 <h1>{data.deck.topic}</h1>
 <p>Level {data.deck.level}</p>
 
-<p class="actions"><a href={resolve('/flashcards/[deck]/study', { deck: slug })}>Study</a></p>
+<p class="actions">
+	<a bind:this={studyLink} href={resolve('/flashcards/[deck]/study', { deck: slug })}>Study</a>
+</p>
 <p class="actions">
 	<a href={resolve('/flashcards/[deck]/gender', { deck: slug })}>Gender drill</a>
 </p>
@@ -59,11 +73,20 @@
 
 {#if suspended.length > 0}
 	<h2>Suspended</h2>
-	<ul>
+	<ul bind:this={list}>
 		{#each suspended as card (card.key)}
 			<li>
-				{card.direction === 'forms' ? `${card.front} (verb forms)` : card.front}
-				<button type="button" class="secondary" onclick={() => unsuspend(card)}>Unsuspend</button>
+				<span id="suspended-{card.key}">
+					{card.direction === 'forms' ? `${card.front} (verb forms)` : card.front}
+				</span>
+				<button
+					type="button"
+					class="secondary"
+					aria-describedby="suspended-{card.key}"
+					onclick={() => unsuspend(card)}
+				>
+					Unsuspend
+				</button>
 			</li>
 		{/each}
 	</ul>
