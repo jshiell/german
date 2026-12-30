@@ -60,6 +60,16 @@ describe('parseExport migrations', () => {
 });
 
 describe('parseExport', () => {
+	it('says that a newer backup needs a newer app', () => {
+		const newer = { ...valid, schemaVersion: CURRENT_SCHEMA_VERSION + 1, more: true };
+
+		expect(parseExport(JSON.stringify(newer))).toEqual({
+			ok: false,
+			error:
+				'The file was made by a newer version of the app. Close every window of this app, open it again and import the file again.'
+		});
+	});
+
 	it('accepts a valid export', () => {
 		expect(parseExport(JSON.stringify(valid))).toEqual({ ok: true, data: valid });
 	});
@@ -91,6 +101,7 @@ describe('parseExport', () => {
 
 	it.each([
 		['text that is not JSON', 'not json'],
+		['a file holding null', 'null'],
 		['an unknown key', JSON.stringify({ ...valid, extra: 1 })],
 		[
 			'duplicate record keys',

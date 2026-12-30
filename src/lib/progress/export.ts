@@ -36,8 +36,18 @@ function migrate(json: unknown, migrations: Migrations): unknown {
 	return data;
 }
 
+const NEWER =
+	'The file was made by a newer version of the app. Close every window of this app, open it again and import the file again.';
+
+function isNewer(json: unknown): boolean {
+	if (typeof json !== 'object' || json === null) return false;
+	const { schemaVersion } = json as { schemaVersion?: unknown };
+	return Number.isInteger(schemaVersion) && (schemaVersion as number) > CURRENT_SCHEMA_VERSION;
+}
+
 /** Migrates and checks an export already parsed from its JSON. */
 export function readExport(json: unknown, migrations: Migrations = MIGRATIONS): ParseResult {
+	if (isNewer(json)) return { ok: false, error: NEWER };
 	const parsed = ProgressExportSchema.safeParse(migrate(json, migrations));
 	if (!parsed.success) {
 		const [issue] = parsed.error.issues;
