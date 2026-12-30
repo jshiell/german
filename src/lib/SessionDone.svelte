@@ -41,7 +41,7 @@
 	{/if}
 	<p class="actions"><a href={resolve('/')}>Back to home</a></p>
 {:else}
-	<h2>Session complete</h2>
+	<h2 tabindex="-1" use:focusOnMount={!more}>Session complete</h2>
 	<div class="summary">
 		<p data-testid="reviewed">{result.reviewed} reviewed</p>
 		<p data-testid="grade-counts">

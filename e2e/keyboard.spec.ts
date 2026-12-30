@@ -1,5 +1,5 @@
 import { expect, test, type Locator } from '@playwright/test';
-import { reviewLogCount, useUpAllowance } from './seed.ts';
+import { reviewLogCount, suspendAllButOne, useUpAllowance } from './seed.ts';
 
 // Every key press follows an `await expect(...).toBeFocused()`: saves are async, and a key sent
 // before the controls swap lands on the body.
@@ -224,6 +224,39 @@ test.describe('a held Enter on the finished screen', () => {
 
 		await expect(more).toBeEnabled();
 	});
+});
+
+test('the heading takes focus when a session ends with nothing more to offer', async ({ page }) => {
+	await page.goto('/flashcards/a1-food/study');
+	const reveal = page.getByRole('button', { name: 'Reveal' });
+	const good = page.getByRole('button', { name: 'Good' });
+	for (let grades = 0; grades < 6; grades++) {
+		await expect(reveal).toBeFocused();
+		await page.keyboard.press('Enter');
+		await expect(good).toBeFocused();
+		await page.getByRole('button', { name: 'Easy' }).focus();
+		await page.keyboard.press('Enter');
+	}
+
+	await expect(page.getByRole('heading', { name: 'Session complete' })).toBeFocused();
+});
+
+test('the heading takes focus when the last card is suspended', async ({ page }) => {
+	await suspendAllButOne(page);
+	await page.goto('/flashcards/a1-food/study');
+	await expect(page.getByRole('button', { name: 'Reveal' })).toBeFocused();
+	await page.keyboard.press('Tab');
+	await expect(page.getByRole('button', { name: 'Suspend' })).toBeFocused();
+	await page.keyboard.press('Enter');
+
+	await expect(page.getByRole('heading', { name: 'Session complete' })).toBeFocused();
+});
+
+test('a page that opens with nothing to review takes no focus', async ({ page }) => {
+	await page.goto('/review');
+	await expect(page.getByText('Nothing to review')).toBeVisible();
+
+	await expect(page.locator('body')).toBeFocused();
 });
 
 test('a letter typed by keyboard returns to the answer box', async ({ page }) => {
