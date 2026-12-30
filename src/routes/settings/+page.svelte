@@ -229,7 +229,9 @@
 {/if}
 
 {#if importError}
-	<p role="alert">Import failed: {importError}. Your existing progress is unchanged.</p>
+	<p role="alert">
+		Import failed: {importError.replace(/\.$/, '')}. Your existing progress is unchanged.
+	</p>
 {/if}
 
 {#if imported}

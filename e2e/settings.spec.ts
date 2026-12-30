@@ -340,6 +340,20 @@ test('a file that failed to import can be chosen again', async ({ page }) => {
 	await expect(input).toHaveValue('');
 });
 
+test('a file that is not JSON is reported with one full stop', async ({ page }) => {
+	await page.goto('/settings');
+
+	await page.getByLabel('Import progress').setInputFiles({
+		name: 'notes.json',
+		mimeType: 'application/json',
+		buffer: Buffer.from('nope')
+	});
+
+	await expect(page.getByRole('alert')).toHaveText(
+		'Import failed: The file is not valid JSON. Your existing progress is unchanged.'
+	);
+});
+
 test('a reminder that cannot be read does not fail the import', async ({ page }) => {
 	await page.goto('/settings');
 	await expect(page.getByTestId('persistence-status')).not.toBeEmpty();
