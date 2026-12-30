@@ -83,10 +83,6 @@ Added on 2026-12-28, most useful first:
 49. **Listening practice with sentences.** Hear an example and type it. The sentences and speech exist; it needs a German voice and a marking rule for whole sentences.
 50. **Mark a whole deck as known.** Someone starting at B1 would not have to dismiss easy words one by one. Worth less than the others, and it needs item 46 or a confirmation step.
 
-Added on 2026-12-30:
-
-59. **A "study more" button on home.** Show it when there are no pending study items. It offers both more cards and more grammar points.
-
 ### Not suggested for now
 
 - Leagues, social features and accounts: a lot of work for little learning benefit.

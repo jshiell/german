@@ -2,6 +2,7 @@ import { expect, test, type Locator, type Page } from '@playwright/test';
 import { fakeSyncService } from './fake-sync.ts';
 import { pages } from './pages.ts';
 import {
+	importLimits,
 	importMisses,
 	importRecords,
 	makeCardsDue,
@@ -417,6 +418,25 @@ test.describe('weak spots at 320px', () => {
 		await expectTapTarget(page.getByRole('link', { name: 'haben in the present tense' }));
 		await expectTapTarget(page.getByRole('button', { name: 'Practise these' }));
 		await expectInsideViewport(page, page.locator('main a, main button, main li'));
+		const overflow = await page.evaluate(
+			() => document.documentElement.scrollWidth - document.documentElement.clientWidth
+		);
+		expect(overflow).toBeLessThanOrEqual(0);
+	});
+});
+
+test.describe('study more on home at 320px', () => {
+	test.use({ viewport: { width: 320, height: 800 } });
+
+	test('is a tap target, not filled, inside the viewport', async ({ page }) => {
+		await importLimits(page, { cards: 0, points: 0 });
+		await page.goto('/');
+		const more = page.getByRole('button', { name: /^Study more/ });
+
+		await expectTapTarget(more);
+		// Outlined, not filled: on home, filled means waiting to study.
+		await expect(more).toHaveCSS('background-color', 'rgba(0, 0, 0, 0)');
+		await expectInsideViewport(page, more);
 		const overflow = await page.evaluate(
 			() => document.documentElement.scrollWidth - document.documentElement.clientWidth
 		);

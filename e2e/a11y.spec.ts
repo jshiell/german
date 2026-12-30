@@ -6,6 +6,7 @@ import {
 	breakStorage,
 	makeCardsDue,
 	useUpAllowance,
+	importLimits,
 	importMisses,
 	importRecords,
 	scheduledBrot,
@@ -194,6 +195,13 @@ for (const colorScheme of ['light', 'dark'] as const) {
 				await page.getByLabel('Answer').fill('bin');
 				await page.getByRole('button', { name: 'Check' }).click();
 				await expect(page.getByRole('button', { name: 'Hear sentence' })).toBeVisible();
+				await expectNoViolations(page);
+			});
+
+			test('home with the study more button', async ({ page }) => {
+				await importLimits(page, { cards: 0, points: 0 });
+				await page.goto('/');
+				await expect(page.getByRole('button', { name: /^Study more/ })).toBeVisible();
 				await expectNoViolations(page);
 			});
 
