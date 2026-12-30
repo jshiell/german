@@ -8,12 +8,15 @@ export type GradeCounts = Record<GradeName, number>;
 export interface Session<T extends { key: string }> {
 	queue: readonly T[];
 	counts: GradeCounts;
+	/** Set once an item has left the queue without a grade: suspended or marked known. */
+	dropped?: true;
 }
 
 export interface SessionSummary {
 	reviewed: number;
 	counts: GradeCounts;
 	done: boolean;
+	dropped?: true;
 }
 
 export function startSession<T extends { key: string }>(items: T[]): Session<T> {
@@ -35,6 +38,7 @@ export function answer<T extends { key: string }>(
 	if (!head) return session;
 	const repeat = nextDueAt - now <= SESSION_REPEAT_WINDOW_MS;
 	return {
+		...session,
 		queue: repeat ? [...rest, head] : rest,
 		counts: { ...session.counts, [grade]: session.counts[grade] + 1 }
 	};
@@ -42,15 +46,16 @@ export function answer<T extends { key: string }>(
 
 /** Drops the current item without grading it, for one that was suspended. */
 export function removeCurrent<T extends { key: string }>(session: Session<T>): Session<T> {
-	return { ...session, queue: session.queue.slice(1) };
+	return { ...session, queue: session.queue.slice(1), dropped: true };
 }
 
 export function summary<T extends { key: string }>(session: Session<T>): SessionSummary {
-	const { counts } = session;
+	const { counts, dropped } = session;
 	return {
 		reviewed: counts.again + counts.hard + counts.good + counts.easy,
 		counts,
-		done: session.queue.length === 0
+		done: session.queue.length === 0,
+		dropped
 	};
 }
 
@@ -64,5 +69,9 @@ export function replaceItems<T extends { key: string }>(
 	const kept = session.queue.filter(({ key }) => !gone.has(key));
 	const queued = new Set(kept.map(({ key }) => key));
 	const added = additions.filter(({ key }) => !gone.has(key) && !queued.has(key));
-	return { ...session, queue: [...kept, ...added] };
+	return {
+		...session,
+		queue: [...kept, ...added],
+		dropped: dropped.length > 0 || session.dropped
+	};
 }

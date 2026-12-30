@@ -76,6 +76,22 @@ describe('session', () => {
 	});
 });
 
+describe('dropped items', () => {
+	const session = () => startSession([item('a'), item('b'), item('c')]);
+
+	it('are reported after a removal, also once another item is graded', () => {
+		const removed = removeCurrent(session());
+
+		expect(summary(removed).dropped).toBe(true);
+		expect(summary(answer(removed, 'good', now + MINUTE, now)).dropped).toBe(true);
+	});
+
+	it('are reported after a replacement that drops a key, and not after one that drops none', () => {
+		expect(summary(replaceItems(session(), [item('a').key], [])).dropped).toBe(true);
+		expect(summary(replaceItems(session(), [], [item('d')])).dropped).toBeUndefined();
+	});
+});
+
 describe('replaceItems', () => {
 	it('drops the keys, appends only what is neither queued nor dropped, and keeps the counts', () => {
 		const graded = answer(
