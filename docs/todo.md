@@ -84,7 +84,7 @@ Added on 2026-12-28, most useful first:
 
 Added on 2026-12-30:
 
-59. **A "study more" button on home.** Show it when there are no pending study items.
+59. **A "study more" button on home.** Show it when there are no pending study items. It offers both more cards and more grammar points.
 
 ### Not suggested for now
 
