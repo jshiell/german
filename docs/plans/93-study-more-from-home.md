@@ -56,3 +56,4 @@ None needs changing.
 ## Deviations
 
 - "Say why study more could not save": adds a third e2e test, that pressing a level clears the message (decision 12).
+- "Focus the new study link after study more": the held-Enter test is on the button after a failed save, not on the new link. Chromium does not click a link again for a repeated Enter (checked in 160: one click on a link, three on a button), so a test on the link passes with or without `ignoreRepeatedEnter`. The guard is as planned.

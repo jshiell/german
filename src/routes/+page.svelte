@@ -1,10 +1,10 @@
 <script lang="ts">
-	import { onMount } from 'svelte';
+	import { onMount, tick } from 'svelte';
 	import { resolve } from '$app/paths';
 	import content from 'virtual:content';
 	import { deckSlug } from '#lib/flashcards/decks.ts';
 	import { plural } from '#lib/plural.ts';
-	import { refocusAfter } from '#lib/focus.ts';
+	import { ignoreRepeatedEnter, refocusAfter } from '#lib/focus.ts';
 	import { buildReviewQueue } from '#lib/review/queue.ts';
 	import { weakSpots } from '#lib/review/weak-spots.ts';
 	import { errorMessage } from '#lib/error-message.ts';
@@ -104,6 +104,14 @@
 
 	let morePending = $state(false);
 	let moreError = $state<string | null>(null);
+	let studyLink = $state<HTMLAnchorElement>();
+	let practiseLink = $state<HTMLAnchorElement>();
+
+	/** The button goes once its items are pending: focus the first link to them. */
+	async function focusStudyLink() {
+		await tick();
+		if (document.activeElement === document.body) (studyLink ?? practiseLink)?.focus();
+	}
 
 	/** Adds the offered steps to today’s allowance, in one write. */
 	async function studyMore(offer: Extra) {
@@ -116,6 +124,7 @@
 			const withCards = grantMore(stored, 'cards', offer.cards, now);
 			await store.setAllowance(grantMore(withCards, 'points', offer.points, now));
 			await home.load();
+			await focusStudyLink();
 		} catch (error) {
 			moreError = errorMessage(error);
 		} finally {
@@ -142,6 +151,8 @@
 	);
 	const streakText = $derived(`Streak: ${streak} ${streak === 1 ? 'day' : 'days'}`);
 </script>
+
+<svelte:window onkeydown={ignoreRepeatedEnter} />
 
 <!-- A page left open would otherwise keep yesterday's counts and streak. -->
 <svelte:document onvisibilitychange={() => void home.load()} />
@@ -214,7 +225,10 @@
 			{@const { counts } = summary}
 			{#if counts.firstDeck}
 				<p class="actions pending">
-					<a href={resolve('/flashcards/[deck]/study', { deck: deckSlug(counts.firstDeck.deck) })}>
+					<a
+						bind:this={studyLink}
+						href={resolve('/flashcards/[deck]/study', { deck: deckSlug(counts.firstDeck.deck) })}
+					>
 						Study {plural(counts.firstDeck.cards, 'card')} in {counts.firstDeck.deck.topic}
 					</a>
 				</p>
@@ -223,7 +237,9 @@
 			{/if}
 			{#if counts.points > 0}
 				<p class="actions pending">
-					<a href={resolve('/grammar/practice')}>Practise {plural(counts.points, 'point')}</a>
+					<a bind:this={practiseLink} href={resolve('/grammar/practice')}>
+						Practise {plural(counts.points, 'point')}
+					</a>
 				</p>
 			{:else}
 				<p class="status">Nothing to practise</p>

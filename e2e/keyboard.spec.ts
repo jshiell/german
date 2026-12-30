@@ -1,5 +1,12 @@
 import { expect, test, type Locator } from '@playwright/test';
-import { reviewLogCount, suspendAllButOne, useUpAllowance } from './seed.ts';
+import {
+	breakStorage,
+	importLimits,
+	reviewLogCount,
+	SEED_TIME,
+	suspendAllButOne,
+	useUpAllowance
+} from './seed.ts';
 
 // Every key press follows an `await expect(...).toBeFocused()`: saves are async, and a key sent
 // before the controls swap lands on the body.
@@ -487,4 +494,43 @@ test('a level can be chosen on home with the keyboard alone', async ({ page }) =
 
 	await expect(a2).toHaveAttribute('aria-pressed', 'true');
 	await expect(a2).toBeFocused();
+});
+
+test.describe('studying more from home', () => {
+	test.use({ timezoneId: 'UTC' });
+
+	test.beforeEach(async ({ page }) => {
+		await page.clock.setFixedTime(new Date(SEED_TIME));
+		await importLimits(page, { cards: 0, points: 0 });
+		await page.goto('/');
+	});
+
+	test('moves focus to the new link', async ({ page }) => {
+		const more = page.getByRole('button', { name: /^Study more/ });
+		await expect(more).toBeVisible();
+
+		await more.focus();
+		await page.keyboard.press('Enter');
+
+		await expect(page.getByRole('link', { name: 'Study 6 cards in food' })).toBeFocused();
+	});
+
+	// The button keeps focus after a failed save, and a button, unlike a link, repeats its click.
+	test('does not press the button again while Enter is held', async ({ page }) => {
+		const more = page.getByRole('button', { name: /^Study more/ });
+		await expect(more).toBeVisible();
+		await breakStorage(page, 'put');
+
+		await more.focus();
+		await page.keyboard.down('Enter');
+		await expect(page.getByRole('alert')).toBeVisible();
+		await expect(more).toBeFocused();
+		await more.evaluate((button) => {
+			button.addEventListener('click', () => (button.dataset.clicked = 'yes'));
+		});
+		await page.keyboard.down('Enter');
+		await page.keyboard.up('Enter');
+
+		await expect(more).not.toHaveAttribute('data-clicked');
+	});
 });
