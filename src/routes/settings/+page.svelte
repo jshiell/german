@@ -9,6 +9,7 @@
 	import { CARD_LIMITS, POINT_LIMITS, type Limits } from '#lib/scheduling/limits.ts';
 	import { requestPersistence, type PersistenceStatus } from '#lib/progress/persistence.ts';
 	import { systemClock } from '#lib/time/clock.ts';
+	import { dayKey } from '#lib/time/day.ts';
 	import { syncer } from '#lib/sync/browser.ts';
 	import { createSavedChoice } from './saved-choice.svelte.ts';
 	import Sync from './Sync.svelte';
@@ -106,7 +107,7 @@
 			);
 			const link = document.createElement('a');
 			link.href = url;
-			link.download = `german-progress-${now.toISOString().slice(0, 10)}.json`;
+			link.download = `german-progress-${dayKey(now.getTime())}.json`;
 			link.click();
 			setTimeout(() => URL.revokeObjectURL(url), 0);
 			try {

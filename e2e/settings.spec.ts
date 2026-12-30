@@ -93,6 +93,22 @@ test('exporting downloads the progress and clears the reminder', async ({ page }
 	await expect(page.getByTestId('export-reminder')).toHaveCount(0);
 });
 
+test.describe('east of UTC', () => {
+	test.use({ timezoneId: 'Pacific/Auckland' });
+
+	test('the backup is named with the local date', async ({ page }) => {
+		// 01:00 on 10 June in Auckland.
+		await page.clock.install({ time: new Date('2026-06-09T13:00:00Z') });
+		await page.goto('/settings');
+		await expect(page.getByTestId('persistence-status')).not.toBeEmpty();
+
+		const downloadPromise = page.waitForEvent('download');
+		await page.getByRole('button', { name: 'Export progress' }).click();
+
+		expect((await downloadPromise).suggestedFilename()).toBe('german-progress-2026-06-10.json');
+	});
+});
+
 test('the export reminder returns once the last export is more than 14 days old', async ({
 	page
 }) => {
