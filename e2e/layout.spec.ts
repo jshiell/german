@@ -724,6 +724,15 @@ test.describe('secondary buttons, feedback and the session summary', () => {
 			expect(Number(await styleOf(caption, 'font-weight'))).toBeGreaterThanOrEqual(600);
 			expect(parseFloat(await styleOf(caption, 'border-bottom-width'))).toBeGreaterThanOrEqual(2);
 		});
+
+		test('a line and some space keep the rows apart', async ({ page }) => {
+			const row = page.getByRole('row').nth(1);
+
+			await expect(row).toHaveCSS('border-top-width', '1px');
+			for (const cell of [row.getByRole('rowheader'), row.getByRole('cell')]) {
+				expect(parseFloat(await styleOf(cell, 'padding-top'))).toBeGreaterThanOrEqual(4);
+			}
+		});
 	});
 
 	test.describe('status messages', () => {
