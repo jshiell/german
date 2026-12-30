@@ -659,7 +659,7 @@ test.describe('studying more from home', () => {
 
 		await page.getByRole('button', { name: 'Study more (up to 5 points)', exact: true }).click();
 
-		await expect(page.getByRole('link', { name: 'Practise 2 points' })).toBeVisible();
+		await expect(page.getByRole('link', { name: 'Practise 2 points' })).toBeFocused();
 		// A card grant made with it would show at a level that has new cards.
 		await levelButton(page, 'A2').click();
 		await expect(page.getByTestId('flashcards-progress')).toHaveText(

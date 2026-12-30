@@ -171,9 +171,9 @@ Checks only a person can do. Never mark one verified without evidence.
 
 ### Double taps on home's “Study more” (plan 93)
 
-- **Check:** a double tap or double click on the button does not open whatever takes its place.
+- **Check:** where the second tap of a double tap or double click on the button lands. Landing on a new link and opening it is accepted (decision 10).
 - **Steps:** with a level chosen and nothing to study, practise or review, double tap “Study more” on a phone. Do the same with a mouse on a computer.
-- **Expected:** the study and practise links appear and home stays open. If a link opens, note which one.
+- **Expected:** the study and practise links appear. Note whether home stays open or a link opens, and which one.
 - **Verified:** not yet.
 
 ## Verified
