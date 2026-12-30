@@ -707,6 +707,25 @@ test.describe('secondary buttons, feedback and the session summary', () => {
 		await expect(panel.getByRole('link')).toHaveCount(0);
 	});
 
+	test.describe('the forecast table', () => {
+		test.use({ timezoneId: 'UTC' });
+
+		// One day with a review, Tue 2 Jun, and six with none.
+		test.beforeEach(async ({ page }) => {
+			await page.clock.setFixedTime(new Date(SEED_TIME));
+			await importRecords(page, [scheduledBrot(1, '2026-06-02T18:00:00.000Z')]);
+			await page.goto('/');
+			await expect(page.getByRole('table')).toBeVisible();
+		});
+
+		test('the heading stands apart from the rows', async ({ page }) => {
+			const caption = page.locator('.forecast caption');
+
+			expect(Number(await styleOf(caption, 'font-weight'))).toBeGreaterThanOrEqual(600);
+			expect(parseFloat(await styleOf(caption, 'border-bottom-width'))).toBeGreaterThanOrEqual(2);
+		});
+	});
+
 	test.describe('status messages', () => {
 		test.use({ timezoneId: 'UTC' });
 
