@@ -5,7 +5,7 @@ import { buildQueue } from '#lib/flashcards/queue.ts';
 import { buildPointQueue } from '#lib/grammar/queue.ts';
 import { pointsForLevel } from '#lib/grammar/points.ts';
 import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
-import { studyCounts } from '#lib/stats/due.ts';
+import { moreToOffer, studyCounts } from '#lib/stats/due.ts';
 
 const now = Date.parse('2026-06-01T12:00:00Z');
 const timeZone = 'UTC';
@@ -335,5 +335,45 @@ describe('the runtime time zone in studyCounts', () => {
 		studyCounts({ content, level: 'A1', records: [], log, now });
 
 		expect(lookups).toHaveBeenCalledTimes(1);
+	});
+});
+
+describe('moreToOffer', () => {
+	const none = { cards: 0, points: 0 };
+	const nothingToStudy = (content: Content, log: ReviewLogEntry[] = []) => ({
+		...input(content, [], log),
+		limits: none
+	});
+
+	it('offers a step of each kind that has something unstarted', () => {
+		const content = contentOf([deck('food', 1)], [point('p0')]);
+
+		expect(moreToOffer(nothingToStudy(content))).toEqual({ cards: 10, points: 5 });
+	});
+
+	it('offers nothing of a kind with nothing unstarted', () => {
+		expect(moreToOffer(nothingToStudy(contentOf([], [point('p0')])))).toEqual({
+			cards: 0,
+			points: 5
+		});
+		expect(moreToOffer(nothingToStudy(contentOf([deck('food', 1)])))).toEqual({
+			cards: 10,
+			points: 0
+		});
+	});
+
+	it('offers both again once an earlier grant is used', () => {
+		const content = contentOf([deck('food', 1)], [point('p0')]);
+		const used = [
+			...Array.from({ length: 10 }, (_, i) => `card:o${i}:de-en`),
+			...Array.from({ length: 5 }, (_, i) => `point:o${i}`)
+		].map((key) => ({ key, at: now - HOUR, grade: 'good' as const }));
+
+		const more = moreToOffer({
+			...nothingToStudy(content, used),
+			extra: { cards: 10, points: 5 }
+		});
+
+		expect(more).toEqual({ cards: 10, points: 5 });
 	});
 });

@@ -5,7 +5,7 @@ import { newCardAllowance } from '#lib/flashcards/queue.ts';
 import { pointsForLevel } from '#lib/grammar/points.ts';
 import { buildPointQueue } from '#lib/grammar/queue.ts';
 import type { Level } from '#lib/levels.ts';
-import type { Extra } from '#lib/scheduling/allowance.ts';
+import { CARDS_STEP, type Extra, POINTS_STEP } from '#lib/scheduling/allowance.ts';
 import type { Limits } from '#lib/scheduling/limits.ts';
 import { queueWithin } from '#lib/scheduling/queue.ts';
 import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
@@ -75,5 +75,21 @@ export function studyCounts({
 			newPerDay: limits?.points
 		}).length,
 		firstDeck
+	};
+}
+
+/**
+ * For a level with nothing to study: the step of each kind that would put something new in its
+ * queue, 0 where a step would not.
+ */
+export function moreToOffer(input: StudyCountsInput): Extra {
+	const { cards = 0, points = 0 } = input.extra ?? {};
+	const counts = studyCounts({
+		...input,
+		extra: { cards: cards + CARDS_STEP, points: points + POINTS_STEP }
+	});
+	return {
+		cards: counts.cards > 0 ? CARDS_STEP : 0,
+		points: counts.points > 0 ? POINTS_STEP : 0
 	};
 }
