@@ -5,7 +5,7 @@ import { buildQueue } from '#lib/flashcards/queue.ts';
 import { buildPointQueue } from '#lib/grammar/queue.ts';
 import { pointsForLevel } from '#lib/grammar/points.ts';
 import type { ProgressRecord, ReviewLogEntry } from '#lib/progress/schema.ts';
-import { moreToOffer, studyCounts } from '#lib/stats/due.ts';
+import { moreLabel, moreToOffer, studyCounts } from '#lib/stats/due.ts';
 
 const now = Date.parse('2026-06-01T12:00:00Z');
 const timeZone = 'UTC';
@@ -375,5 +375,13 @@ describe('moreToOffer', () => {
 		});
 
 		expect(more).toEqual({ cards: 10, points: 5 });
+	});
+});
+
+describe('moreLabel', () => {
+	it('names the kinds that would be added', () => {
+		expect(moreLabel({ cards: 10, points: 5 })).toBe('Study more (up to 10 cards and 5 points)');
+		expect(moreLabel({ cards: 10, points: 0 })).toBe('Study more (up to 10 cards)');
+		expect(moreLabel({ cards: 0, points: 5 })).toBe('Study more (up to 5 points)');
 	});
 });

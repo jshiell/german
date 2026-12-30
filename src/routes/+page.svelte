@@ -14,7 +14,7 @@
 	import { syncer } from '#lib/sync/browser.ts';
 	import { extraToday, grantMore, type Extra } from '#lib/scheduling/allowance.ts';
 	import { unreadableScheduleCount } from '#lib/scheduling/schedule.ts';
-	import { moreToOffer, studyCounts, type StudyCounts } from '#lib/stats/due.ts';
+	import { moreLabel, moreToOffer, studyCounts, type StudyCounts } from '#lib/stats/due.ts';
 	import { reviewForecast } from '#lib/stats/forecast.ts';
 	import { levelProgress, type LevelProgress } from '#lib/stats/progress.ts';
 	import { currentStreak } from '#lib/stats/streak.ts';
@@ -229,7 +229,7 @@
 				disabled={morePending}
 				onclick={() => studyMore(more)}
 			>
-				Study more (up to 10 cards and 5 points)
+				{moreLabel(more)}
 			</button>
 		{/if}
 		{#if unreadable > 0}

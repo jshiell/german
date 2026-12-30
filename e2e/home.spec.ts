@@ -9,6 +9,7 @@ import {
 	makeCardsDue,
 	scheduledBrot,
 	SEED_TIME,
+	suspendedCard,
 	useUpAllowance,
 	reviewLogCount
 } from './seed.ts';
@@ -641,6 +642,42 @@ test.describe('studying more from home', () => {
 		await page.goto('/');
 
 		await expect(page.getByRole('link', { name: 'Review 1 due' })).toBeVisible();
+		await expect(moreButtons(page)).toHaveCount(0);
+	});
+
+	const suspendedFood = ['e2e-brot', 'e2e-milch', 'e2e-trinken'].flatMap((id) => [
+		suspendedCard(id, 'de-en'),
+		suspendedCard(id, 'en-de')
+	]);
+	const noneAllowed = { level: 'A1' as const, limits: { cards: 0, points: 0 } };
+
+	test('names and grants only the kind that has more', async ({ page }) => {
+		await importRecords(page, suspendedFood, noneAllowed);
+		await page.goto('/');
+
+		await page.getByRole('button', { name: 'Study more (up to 5 points)', exact: true }).click();
+
+		await expect(page.getByRole('link', { name: 'Practise 2 points' })).toBeVisible();
+		// A card grant made with it would show at a level that has new cards.
+		await levelButton(page, 'A2').click();
+		await expect(page.getByTestId('flashcards-progress')).toHaveText(
+			'Flashcards: 0 of 4 cards started, 0 learned, 0 to study'
+		);
+	});
+
+	test('is not offered when there is nothing more of either kind', async ({ page }) => {
+		const points = ['e2e-haben', 'e2e-sein'].map((id) => ({
+			key: `point:${id}`,
+			kind: 'point',
+			itemId: id,
+			suspended: true,
+			schedule: {},
+			updatedAt: 1
+		}));
+		await importRecords(page, [...suspendedFood, ...points], noneAllowed);
+		await page.goto('/');
+
+		await expect(page.getByText('Nothing to study')).toBeVisible();
 		await expect(moreButtons(page)).toHaveCount(0);
 	});
 });

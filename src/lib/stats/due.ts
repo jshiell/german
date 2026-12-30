@@ -93,3 +93,9 @@ export function moreToOffer(input: StudyCountsInput): Extra {
 		points: counts.points > 0 ? POINTS_STEP : 0
 	};
 }
+
+/** The label of the button that adds these steps; a kind with nothing to add is left out. */
+export function moreLabel({ cards, points }: Extra): string {
+	const kinds = [cards > 0 && `${cards} cards`, points > 0 && `${points} points`];
+	return `Study more (up to ${kinds.filter(Boolean).join(' and ')})`;
+}
