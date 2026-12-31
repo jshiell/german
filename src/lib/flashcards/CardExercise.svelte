@@ -66,11 +66,11 @@
 
 	type Line = { result: MarkResult; answer: string; label?: string | undefined };
 
-	const GRADES: { grade: GradeName; label: string }[] = [
-		{ grade: 'again', label: 'Again' },
-		{ grade: 'hard', label: 'Hard' },
-		{ grade: 'good', label: 'Good' },
-		{ grade: 'easy', label: 'Easy' }
+	const GRADES: { grade: GradeName; label: string; hint: string }[] = [
+		{ grade: 'again', label: 'Again', hint: 'Forgot' },
+		{ grade: 'hard', label: 'Hard', hint: 'Struggled' },
+		{ grade: 'good', label: 'Good', hint: 'Knew it' },
+		{ grade: 'easy', label: 'Easy', hint: 'No effort' }
 	];
 
 	// A repeated card does not remount this component, so it starts over here.
@@ -194,14 +194,14 @@
 		{/if}
 		{@render details(card)}
 		<div class="grades grade-choices" role="group" aria-label="Grade">
-			{#each GRADES as { grade: name, label } (name)}
+			{#each GRADES as { grade: name, label, hint } (name)}
 				<button
 					type="button"
 					aria-describedby="card-back"
 					use:focusOnMount={name === 'good'}
 					onclick={() => finish(name)}
 				>
-					{label}
+					{label} <span class="grade-hint">{hint}</span>
 				</button>
 			{/each}
 		</div>

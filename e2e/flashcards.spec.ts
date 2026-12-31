@@ -177,7 +177,7 @@ test('the study page counts the cards left, and a repeated card does not lower i
 	const progress = page.getByTestId('progress');
 	const gradeAs = async (name: string) => {
 		await page.getByRole('button', { name: 'Reveal' }).click();
-		await page.getByRole('button', { name: name, exact: true }).click();
+		await page.getByRole('button', { name: name }).click();
 	};
 	await expect(progress).toHaveText('6 cards left');
 
@@ -453,6 +453,18 @@ test('Suspend sits below the other controls and says what it does', async ({ pag
 	await expect(page.getByTestId('front')).toHaveText('bread');
 	const typed = page.getByRole('checkbox', { name: 'Typed' });
 	expect((await suspend.boundingBox())!.y).toBeGreaterThanOrEqual(await bottom(typed));
+});
+
+test('each grade says what it means', async ({ page }) => {
+	await page.goto('/flashcards/a1-food/study');
+	await page.getByRole('button', { name: 'Reveal' }).click();
+	const grades = page.getByRole('group', { name: 'Grade' }).getByRole('button');
+
+	await expect(grades).toHaveCount(4);
+	const names = ['Again Forgot', 'Hard Struggled', 'Good Knew it', 'Easy No effort'];
+	for (const [i, name] of names.entries()) {
+		await expect(grades.nth(i)).toHaveAccessibleName(name);
+	}
 });
 
 test('suspending the last card finishes the session', async ({ page }) => {

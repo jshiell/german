@@ -91,7 +91,7 @@ test.describe('controls at 375px', () => {
 
 		await page.getByRole('button', { name: 'Reveal' }).click();
 		for (const name of ['Again', 'Hard', 'Good', 'Easy']) {
-			await expectTapTarget(page.getByRole('button', { name, exact: true }));
+			await expectTapTarget(page.getByRole('button', { name }));
 		}
 		await expectTapTarget(page.getByRole('button', { name: 'I know this' }));
 		for (let i = 0; i < 2; i++) {
@@ -376,6 +376,22 @@ test.describe('prompts and button groups', () => {
 		expect(tops).toEqual([tops[0], tops[0], tops[2], tops[2]]);
 		expect(tops[2]).toBeGreaterThan(tops[0]!);
 	});
+
+	// The narrowest width of each grid. A button box stays put when its text spills out of it.
+	for (const width of [320, 480]) {
+		test(`at ${width}px the grade text stays inside its button`, async ({ page }) => {
+			await page.setViewportSize({ width, height: 800 });
+			await page.goto('/flashcards/a1-food/study');
+			await page.getByRole('button', { name: 'Reveal' }).click();
+			const grades = page.getByRole('group', { name: 'Grade' }).getByRole('button');
+			await expect(grades).toHaveCount(4);
+			const spills = await grades.evaluateAll((buttons) =>
+				buttons.map((button) => button.scrollWidth - button.clientWidth)
+			);
+
+			expect(Math.max(...spills)).toBeLessThanOrEqual(0);
+		});
+	}
 
 	test('at 1280px the four grade buttons share one row', async ({ page }) => {
 		await page.setViewportSize({ width: 1280, height: 800 });
