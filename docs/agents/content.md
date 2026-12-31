@@ -3,6 +3,7 @@
 - Content is `content/levels.json` plus one file per deck and per grammar point under `content/<level>/`, and an optional `content/<level>/glossary.json`. The rules are in `src/lib/content/schema.ts` and `validate.ts`; `npm run validate-content` adds the ones in `lint.ts`. The dev server, the build and `content-report` skip the lint tier, so unfinished content still builds.
 - Every one-line string that is shown or marked is tidy: trimmed, single ordinary spaces, NFC and no invisible format characters (soft hyphen, zero-width space). A grammar `explanation` only has to be trimmed and NFC, with none of those characters.
 - Choice distractors may not repeat, because equal options crash the keyed each. Glosses are unique within a deck, because an en-de card shows the gloss and accepts one lemma.
+- A new deck needs a `title`: the English name the learner sees, in sentence case, with no level, and no other deck of its level has it. `topic` stays the file name and part of the URL.
 - The order in `content/levels.json` decides the home study link, the new-card and new-point order, and the lists. List each new file in the commit that adds it.
 - A word's `alternatives` are content only, so no version bump.
 - An alternative repeats neither the lemma nor another alternative, comparing without the article. The one exception is a noun for a man and for a woman, which differ only as der and die (der and die Vorgesetzte); the validator cannot tell that the noun is of that kind. Dictation marks only the article that was said.

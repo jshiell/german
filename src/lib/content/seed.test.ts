@@ -14,6 +14,14 @@ describe('seed content', () => {
 		expect(errors).toEqual([]);
 	});
 
+	it.each(['A1'])('gives every %s deck its own title', (level) => {
+		const decks = content.decks.filter((d) => d.level === level);
+		const titles = decks.map((d) => d.title);
+
+		expect(decks.filter((d) => d.title === undefined).map((d) => d.topic)).toEqual([]);
+		expect(new Set(titles).size).toBe(titles.length);
+	});
+
 	it.each(['B1', 'B2'])(
 		'does not let a typed %s answer repeat the first word of its bracketed cue',
 		(level) => {
