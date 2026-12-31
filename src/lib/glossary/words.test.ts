@@ -47,6 +47,11 @@ describe('splitWords', () => {
 		expect(joined(text, { gap: true })).toBe(text);
 	});
 
+	it('takes "in" next to "+" as German', () => {
+		expect(englishOf('Er wohnt ___. (in + dem)', { gap: true })).toEqual([]);
+		expect(englishOf('___ Park. (in the)', { gap: true })).toEqual(['in the']);
+	});
+
 	it('marks no English outside a gap sentence', () => {
 		expect(englishOf('Er kommt (in the).')).toEqual([]);
 	});

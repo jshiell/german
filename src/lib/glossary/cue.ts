@@ -14,6 +14,17 @@ const ENGLISH = new Set(
 	without woman word workers`.split(/\s+/)
 );
 
+/** Listed English words that hints use as German too. */
+const ALSO_GERMAN = new Set(['in']);
+
+/** A word that is both is German where its comma-separated part of the hint has a "+". */
+function isEnglish(cue: string, word: string, at: number): boolean {
+	if (!ENGLISH.has(word)) return false;
+	if (!ALSO_GERMAN.has(word)) return true;
+	const part = cue.slice(cue.lastIndexOf(',', at) + 1).split(',')[0]!;
+	return !part.includes('+');
+}
+
 /**
  * Where the English of a hint is, as `[from, to]` offsets in `cue`. English words make one run,
  * punctuation between them included, until a German word or a "+".
@@ -22,7 +33,7 @@ export function englishRuns(cue: string): [number, number][] {
 	const runs: [number, number][] = [];
 	let open = false;
 	for (const match of cue.matchAll(WORD)) {
-		if (!ENGLISH.has(match[0])) {
+		if (!isEnglish(cue, match[0], match.index)) {
 			open = false;
 			continue;
 		}
