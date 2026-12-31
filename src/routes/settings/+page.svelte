@@ -227,6 +227,14 @@
 		<p role="alert">{exportError}</p>
 	{/if}
 
+	<p data-testid="persistence-status">{persistence ? persistenceText[persistence] : ''}</p>
+
+	{#if reminderDue}
+		<p data-testid="export-reminder">
+			Your progress has not been exported in the last 14 days. Export a backup.
+		</p>
+	{/if}
+
 	<label>
 		Import progress
 		<input type="file" accept="application/json,.json" onchange={importProgress} />
@@ -234,12 +242,6 @@
 
 	{#if syncer.code !== null}
 		<p class="status">Syncing is on, so progress from your other devices will be added back.</p>
-	{/if}
-
-	{#if reminderDue}
-		<p data-testid="export-reminder">
-			Your progress has not been exported in the last 14 days. Export a backup.
-		</p>
 	{/if}
 
 	{#if importError}
@@ -254,5 +256,3 @@
 </section>
 
 <Sync />
-
-<p data-testid="persistence-status">{persistence ? persistenceText[persistence] : ''}</p>

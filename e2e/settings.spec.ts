@@ -79,6 +79,21 @@ test('reminds the user to export once progress exists and was never exported', a
 	await expect(page.getByTestId('export-reminder')).toBeVisible();
 });
 
+test('shows the storage status and the reminder right after the Export button', async ({
+	page
+}) => {
+	await page.goto('/settings');
+	await page.getByLabel('Import progress').setInputFiles(exportFile(validExport));
+
+	await expect(
+		page
+			.getByRole('region', { name: 'Backup' })
+			.locator(
+				'button + [data-testid="persistence-status"] + [data-testid="export-reminder"] + label'
+			)
+	).toHaveCount(1);
+});
+
 function limitRadio(page: Page, legend: string, value: string) {
 	return page.getByRole('group', { name: legend }).getByRole('radio', { name: value, exact: true });
 }
