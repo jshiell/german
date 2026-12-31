@@ -13,6 +13,19 @@ test('the settings page links back to the home page', async ({ page }) => {
 	await expect(page.getByTestId('dashboard')).toBeVisible();
 });
 
+test('groups the settings under the headings Study, Backup and Sync', async ({ page }) => {
+	await page.goto('/settings');
+	const region = (name: string) => page.getByRole('region', { name, exact: true });
+
+	await expect(page.getByRole('heading', { level: 2 })).toHaveText(['Study', 'Backup', 'Sync']);
+	for (const name of ['Level', 'New cards a day', 'New grammar points a day']) {
+		await expect(region('Study').getByRole('group', { name })).toBeVisible();
+	}
+	await expect(region('Backup').getByRole('button', { name: 'Export progress' })).toBeVisible();
+	await expect(region('Backup').getByLabel('Import progress')).toBeVisible();
+	await expect(region('Sync').getByRole('button', { name: 'Start syncing' })).toBeVisible();
+});
+
 test('choosing a level saves it and keeps it after a reload', async ({ page }) => {
 	await page.goto('/settings');
 	const group = page.getByRole('group', { name: 'Level' });

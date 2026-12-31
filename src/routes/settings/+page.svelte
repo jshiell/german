@@ -149,95 +149,109 @@
 	<p role="alert">Progress storage is unavailable: {storeError}</p>
 {/if}
 
-<fieldset>
-	<legend>Level</legend>
-	{#each LEVELS as option (option)}
-		<label>
-			<input
-				type="radio"
-				name="level"
-				value={option}
-				checked={level.value === option}
-				onchange={() => level.choose(option)}
-			/>
-			{option}
-		</label>
-	{/each}
-</fieldset>
+<section aria-labelledby="study-heading">
+	<h2 id="study-heading">Study</h2>
 
-{#if level.error}
-	<p role="alert">Level not saved: {level.error}</p>
-{/if}
-
-{#if level.saved}
-	<p class="status">Level saved</p>
-{/if}
-
-{#snippet limitGroup(
-	legend: string,
-	name: string,
-	options: readonly number[],
-	choice: ReturnType<typeof limitChoice>,
-	noun: string
-)}
 	<fieldset>
-		<legend>{legend}</legend>
-		{#each options as option (option)}
+		<legend>Level</legend>
+		{#each LEVELS as option (option)}
 			<label>
 				<input
 					type="radio"
-					{name}
+					name="level"
 					value={option}
-					checked={choice.value === option}
-					onchange={() => choice.choose(option)}
+					checked={level.value === option}
+					onchange={() => level.choose(option)}
 				/>
 				{option}
 			</label>
 		{/each}
 	</fieldset>
 
-	{#if choice.error}
-		<p role="alert">{noun} limit not saved: {choice.error}</p>
+	{#if level.error}
+		<p role="alert">Level not saved: {level.error}</p>
 	{/if}
 
-	{#if choice.saved}
-		<p class="status">{noun} limit saved</p>
+	{#if level.saved}
+		<p class="status">Level saved</p>
 	{/if}
-{/snippet}
 
-{@render limitGroup('New cards a day', 'card-limit', CARD_LIMITS, cardLimit, 'Card')}
-{@render limitGroup('New grammar points a day', 'point-limit', POINT_LIMITS, pointLimit, 'Grammar')}
+	{#snippet limitGroup(
+		legend: string,
+		name: string,
+		options: readonly number[],
+		choice: ReturnType<typeof limitChoice>,
+		noun: string
+	)}
+		<fieldset>
+			<legend>{legend}</legend>
+			{#each options as option (option)}
+				<label>
+					<input
+						type="radio"
+						{name}
+						value={option}
+						checked={choice.value === option}
+						onchange={() => choice.choose(option)}
+					/>
+					{option}
+				</label>
+			{/each}
+		</fieldset>
 
-<button type="button" onclick={exportProgress}>Export progress</button>
+		{#if choice.error}
+			<p role="alert">{noun} limit not saved: {choice.error}</p>
+		{/if}
 
-{#if exportError}
-	<p role="alert">{exportError}</p>
-{/if}
+		{#if choice.saved}
+			<p class="status">{noun} limit saved</p>
+		{/if}
+	{/snippet}
 
-<label>
-	Import progress
-	<input type="file" accept="application/json,.json" onchange={importProgress} />
-</label>
+	{@render limitGroup('New cards a day', 'card-limit', CARD_LIMITS, cardLimit, 'Card')}
+	{@render limitGroup(
+		'New grammar points a day',
+		'point-limit',
+		POINT_LIMITS,
+		pointLimit,
+		'Grammar'
+	)}
+</section>
 
-{#if syncer.code !== null}
-	<p class="status">Syncing is on, so progress from your other devices will be added back.</p>
-{/if}
+<section aria-labelledby="backup-heading">
+	<h2 id="backup-heading">Backup</h2>
 
-{#if reminderDue}
-	<p data-testid="export-reminder">
-		Your progress has not been exported in the last 14 days. Export a backup.
-	</p>
-{/if}
+	<button type="button" onclick={exportProgress}>Export progress</button>
 
-{#if importError}
-	<p role="alert">
-		Import failed: {importError.replace(/\.$/, '')}. Your existing progress is unchanged.
-	</p>
-{/if}
+	{#if exportError}
+		<p role="alert">{exportError}</p>
+	{/if}
 
-{#if imported}
-	<p class="status">Progress imported</p>
-{/if}
+	<label>
+		Import progress
+		<input type="file" accept="application/json,.json" onchange={importProgress} />
+	</label>
+
+	{#if syncer.code !== null}
+		<p class="status">Syncing is on, so progress from your other devices will be added back.</p>
+	{/if}
+
+	{#if reminderDue}
+		<p data-testid="export-reminder">
+			Your progress has not been exported in the last 14 days. Export a backup.
+		</p>
+	{/if}
+
+	{#if importError}
+		<p role="alert">
+			Import failed: {importError.replace(/\.$/, '')}. Your existing progress is unchanged.
+		</p>
+	{/if}
+
+	{#if imported}
+		<p class="status">Progress imported</p>
+	{/if}
+</section>
 
 <Sync />
 

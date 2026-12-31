@@ -33,40 +33,42 @@
 	});
 </script>
 
-<h2>Sync</h2>
+<section aria-labelledby="sync-heading">
+	<h2 id="sync-heading">Sync</h2>
 
-{#if loaded}
-	{#if syncer.code === null}
-		<button type="button" onclick={() => syncer.begin()}>Start syncing</button>
-		<form onsubmit={join}>
-			<label>
-				Sync code from another device
-				<input
-					bind:value={typed}
-					autocomplete="off"
-					autocapitalize="characters"
-					spellcheck="false"
-				/>
-			</label>
-			<button type="submit" class="secondary">Join</button>
-		</form>
-	{:else}
-		<p data-testid="sync-code">{formatCode(syncer.code)}</p>
-		<p>
-			Enter this code in Settings on your other devices. Anyone who has it can read and change your
-			progress.
-		</p>
-		{#if syncer.lastSyncAt !== null}
-			<p class="status">Last synced: {new Date(syncer.lastSyncAt).toLocaleString()}</p>
+	{#if loaded}
+		{#if syncer.code === null}
+			<button type="button" onclick={() => syncer.begin()}>Start syncing</button>
+			<form onsubmit={join}>
+				<label>
+					Sync code from another device
+					<input
+						bind:value={typed}
+						autocomplete="off"
+						autocapitalize="characters"
+						spellcheck="false"
+					/>
+				</label>
+				<button type="submit" class="secondary">Join</button>
+			</form>
+		{:else}
+			<p data-testid="sync-code">{formatCode(syncer.code)}</p>
+			<p>
+				Enter this code in Settings on your other devices. Anyone who has it can read and change
+				your progress.
+			</p>
+			{#if syncer.lastSyncAt !== null}
+				<p class="status">Last synced: {new Date(syncer.lastSyncAt).toLocaleString()}</p>
+			{/if}
+			<button type="button" onclick={() => syncer.now()}>Sync now</button>
+			<button type="button" class="secondary" onclick={stop}>Stop syncing</button>
 		{/if}
-		<button type="button" onclick={() => syncer.now()}>Sync now</button>
-		<button type="button" class="secondary" onclick={stop}>Stop syncing</button>
-	{/if}
 
-	{#if syncer.error}
-		<p role="alert">Not synced: {syncer.error}</p>
+		{#if syncer.error}
+			<p role="alert">Not synced: {syncer.error}</p>
+		{/if}
+		{#if stopError}
+			<p role="alert">Syncing not stopped: {stopError}</p>
+		{/if}
 	{/if}
-	{#if stopError}
-		<p role="alert">Syncing not stopped: {stopError}</p>
-	{/if}
-{/if}
+</section>
