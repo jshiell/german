@@ -28,6 +28,12 @@ Checks only a person can do. Never mark one verified without evidence.
 - **Steps:** on a phone, study a few cards, then open the home page and scroll below the links. Look in both light and dark schemes.
 - **Expected:** each date sits clearly beside its count, and the table does not crowd the links above it. The heading stands apart from the rows, and the days with reviews stand out from the muted empty ones (plan 97).
 
+### Weak spots and search results on a phone (plan 98)
+
+- **Check:** the weak spot word tiles read well, and a search result shows its triangle and no bullet. Tests run only in desktop Chromium.
+- **Steps:** on a phone, miss a word twice and another three times, open the weak spots page, tap a word, then tap the result. Look in both light and dark schemes.
+- **Expected:** each tile keeps the spaces around its arrow and wraps cleanly; only the word missed three times shows a count; the tap opens search with that word listed, marked by a triangle alone.
+
 ### Choosing the same file again after a failed import (plan 56)
 
 - **Check:** a real file dialog imports the same file a second time. Tests can only check that the file box is emptied.
