@@ -1,9 +1,10 @@
 <script lang="ts">
 	import { focusOnMount, ignoreRepeatedEnter } from '#lib/focus.ts';
 	import GermanText from '#lib/glossary/GermanText.svelte';
+	import Runs from '#lib/glossary/Runs.svelte';
 	import type { GrammarItem } from '#lib/content/schema.ts';
 	import Explanation from '#lib/grammar/Explanation.svelte';
-	import { genderNote } from '#lib/grammar/gender-note.ts';
+	import { genderNoteRuns } from '#lib/grammar/gender-note.ts';
 	import { fillGap, gapGrade, markGap, spokenText } from '#lib/grammar/gap.ts';
 	import { choiceOptions } from '#lib/grammar/options.ts';
 	import OrderAnswer from '#lib/grammar/OrderAnswer.svelte';
@@ -88,8 +89,9 @@
 			typed={feedback.item.type === 'typed'}
 			built={feedback.item.type === 'order'}
 		/>
-		{#if feedback.result.outcome === 'wrong' && genderNote(feedback.item)}
-			<p data-testid="gender-note">{genderNote(feedback.item)}</p>
+		{@const note = genderNoteRuns(feedback.item)}
+		{#if feedback.result.outcome === 'wrong' && note.length > 0}
+			<p data-testid="gender-note"><Runs runs={note} /></p>
 		{/if}
 	{/if}
 </div>

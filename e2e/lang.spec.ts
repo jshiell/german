@@ -143,3 +143,17 @@ test('the English of a gap hint is marked English', async ({ page }) => {
 	await page.getByRole('button', { name: 'Check' }).click();
 	await expect(page.getByTestId('filled').locator('[lang="en"]')).toHaveText(['present']);
 });
+
+test('the gender note marks its noun and article as German', async ({ page }) => {
+	await page.goto('/grammar/e2e-haben/practice');
+	await page.getByLabel('Answer').fill('wrong');
+	await page.getByRole('button', { name: 'Check' }).click();
+
+	await expect(page.getByTestId('gender-note').locator('[lang="de"]')).toHaveText([
+		'Hunger',
+		'der Hunger'
+	]);
+	expect(await page.getByTestId('gender-note').textContent()).toBe(
+		'Hunger is masculine (der Hunger)'
+	);
+});

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { GrammarItem } from '#lib/content/schema.ts';
-import { genderNote } from '#lib/grammar/gender-note.ts';
+import { genderNote, genderNoteRuns } from '#lib/grammar/gender-note.ts';
 
 const base: GrammarItem = {
 	id: 'x-1',
@@ -23,5 +23,18 @@ describe('genderNote', () => {
 
 	it('is null for an item without a noun', () => {
 		expect(genderNote(base)).toBeNull();
+	});
+});
+
+describe('genderNoteRuns', () => {
+	it('marks the noun and its article as German', () => {
+		const item = { ...base, noun: { word: 'Bus', gender: 'masculine' as const } };
+
+		expect(genderNoteRuns(item)).toEqual([
+			{ text: 'Bus', lang: 'de' },
+			{ text: ' is masculine (' },
+			{ text: 'der Bus', lang: 'de' },
+			{ text: ')' }
+		]);
 	});
 });
