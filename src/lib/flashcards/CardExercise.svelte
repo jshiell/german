@@ -197,6 +197,7 @@
 			{#each GRADES as { grade: name, label, hint } (name)}
 				<button
 					type="button"
+					class="grade-{name}"
 					aria-describedby="card-back"
 					use:focusOnMount={name === 'good'}
 					onclick={() => finish(name)}

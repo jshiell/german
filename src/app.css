@@ -199,6 +199,22 @@ summary {
 	padding-block: var(--space-1);
 }
 
+/* Good keeps the accent. */
+.grade-again {
+	border-color: var(--error);
+	background: var(--error);
+}
+
+.grade-hard {
+	border-color: var(--warning);
+	background: var(--warning);
+}
+
+.grade-easy {
+	border-color: var(--success);
+	background: var(--success);
+}
+
 .grade-hint {
 	display: block;
 	font-size: 0.8rem;

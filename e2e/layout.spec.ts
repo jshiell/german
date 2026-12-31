@@ -567,6 +567,20 @@ test.describe('secondary buttons, feedback and the session summary', () => {
 			return colour;
 		}, token);
 
+	test('each grade has its own colour', async ({ page }) => {
+		await page.goto('/flashcards/a1-food/study');
+		await page.getByRole('button', { name: 'Reveal' }).click();
+		for (const [name, token] of [
+			['Again', '--error'],
+			['Hard', '--warning'],
+			['Good', '--accent'],
+			['Easy', '--success']
+		] as const) {
+			const background = await styleOf(page.getByRole('button', { name }), 'background-color');
+			expect(background, name).toBe(await tokenColour(page, token));
+		}
+	});
+
 	test('Suspend is styled apart from the primary buttons', async ({ page }) => {
 		await page.goto('/flashcards/a1-food/study');
 		const primary = await styleOf(page.getByRole('button', { name: 'Reveal' }), 'background-color');

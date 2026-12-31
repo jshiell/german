@@ -10,6 +10,12 @@ Checks only a person can do. Never mark one verified without evidence.
 - **Steps:** on a phone, at a level with some decks and points started, due and learned, open Flashcards and Grammar. Read down both lists, in light and dark schemes. Look through the titles of each level.
 - **Expected:** started, due and finished tiles are quick to pick out; no title is wrong or misleading; the filled “Practise due and new points” link reads as the main action.
 
+### The grade buttons on a phone (plan 100)
+
+- **Check:** the colours and hints read well, and a screen reader says each grade clearly. Tests check the colour values, contrast and names, not how they look or sound.
+- **Steps:** on a phone, reveal a card in light and dark schemes and look over the four grades. With VoiceOver or TalkBack on, move across them.
+- **Expected:** Again, Hard, Good and Easy are easy to tell apart, and each is read as its label, its hint and the card back.
+
 ### A double tap on Suspend on a phone (plan 80)
 
 - **Check:** a double tap suspends one card. Tests can only check a double click in desktop Chromium.
