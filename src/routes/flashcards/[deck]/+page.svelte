@@ -80,7 +80,8 @@
 		{#each suspended as card (card.key)}
 			<li>
 				<span id="suspended-{card.key}">
-					{card.direction === 'forms' ? `${card.front} (verb forms)` : card.front}
+					<span lang={card.direction === 'en-de' ? undefined : 'de'}>{card.front}</span>
+					{#if card.direction === 'forms'}(verb forms){/if}
 				</span>
 				<button
 					type="button"

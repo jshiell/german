@@ -252,7 +252,7 @@ export function scheduledSein(reps: number) {
 }
 
 /** A suspended, never reviewed card, for `importRecords`. */
-export function suspendedCard(wordId: string, direction: 'de-en' | 'en-de') {
+export function suspendedCard(wordId: string, direction: 'de-en' | 'en-de' | 'forms') {
 	return {
 		key: `card:${wordId}:${direction}`,
 		kind: 'card',

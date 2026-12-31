@@ -1,5 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
-import { gradeCards } from './seed.ts';
+import { gradeCards, importRecords, suspendedCard } from './seed.ts';
 
 // The page is English, so German needs its own `lang` for a screen reader to read it as German.
 
@@ -156,4 +156,22 @@ test('the gender note marks its noun and article as German', async ({ page }) =>
 	expect(await page.getByTestId('gender-note').textContent()).toBe(
 		'Hunger is masculine (der Hunger)'
 	);
+});
+
+test('a suspended card marks a German front, and not an English one or a note', async ({
+	page
+}) => {
+	await importRecords(page, [
+		suspendedCard('e2e-gehen', 'de-en'),
+		suspendedCard('e2e-gehen', 'en-de'),
+		suspendedCard('e2e-gehen', 'forms')
+	]);
+	await page.goto('/flashcards/b1-verbs');
+	const fronts = page.getByRole('listitem').locator('span[id]');
+	await expect(fronts).toHaveText(['gehen', 'to go', 'gehen (verb forms)']);
+
+	await expect(fronts.nth(0).locator('[lang="de"]')).toHaveText(['gehen']);
+	await expect(fronts.nth(1).locator('[lang="de"]')).toHaveCount(0);
+	await expect(fronts.nth(2).locator('[lang="de"]')).toHaveText(['gehen']);
+	expect((await fronts.nth(2).textContent())?.trim()).toBe('gehen (verb forms)');
 });
