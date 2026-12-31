@@ -11,6 +11,11 @@ const joined = (text: string, options?: { gap?: boolean }) =>
 		.map((segment) => segment.text)
 		.join('');
 
+const englishOf = (text: string, options?: { gap?: boolean }) =>
+	splitWords(text, options)
+		.filter((segment) => segment.lang === 'en')
+		.map((segment) => segment.text);
+
 describe('splitWords', () => {
 	it('marks words, hyphenated ones included, and keeps everything else', () => {
 		expect(wordsOf('Die E-Mail ist da.')).toEqual(['Die', 'E-Mail', 'ist', 'da']);
@@ -27,5 +32,22 @@ describe('splitWords', () => {
 
 	it('keeps bracketed words outside a gap sentence', () => {
 		expect(wordsOf('Er kommt (heute).')).toEqual(['Er', 'kommt', 'heute']);
+	});
+
+	it.each([
+		['Er ___. (kommen, past)', ['past']],
+		['___ Park. (in the)', ['in the']],
+		['___ 2020. (since / for)', ['since / for']],
+		['Ich warte ___. (da + preposition)', ['preposition']],
+		['___ Frau. (a form of der, die or das)', ['a form of', 'or']],
+		['___ kommt. (der Film)', []],
+		['___ ist gut. (the film)', ['the film']]
+	])('marks the English words of a gap hint: %s', (text, expected) => {
+		expect(englishOf(text, { gap: true })).toEqual(expected);
+		expect(joined(text, { gap: true })).toBe(text);
+	});
+
+	it('marks no English outside a gap sentence', () => {
+		expect(englishOf('Er kommt (in the).')).toEqual([]);
 	});
 });

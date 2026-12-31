@@ -1,6 +1,6 @@
 import { autoGrade } from '#lib/marking/grade.ts';
 import { GAP_MARKER, type GrammarItem } from '#lib/content/schema.ts';
-import { CUE } from '#lib/glossary/words.ts';
+import { CUE } from '#lib/glossary/cue.ts';
 import { normaliseOrder } from '#lib/grammar/order.ts';
 import { markChoice, markWritten, type MarkResult } from '#lib/marking/mark.ts';
 
