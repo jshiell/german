@@ -3,7 +3,6 @@ import { describe, expect, it } from 'vitest';
 import { loadContentDir } from '#lib/content/load.ts';
 import type { Level } from '#lib/levels.ts';
 import { cardsForDeck } from '#lib/flashcards/cards.ts';
-import { unmarkedGerman } from '#lib/grammar/explanation.ts';
 import { markTyped } from '#lib/flashcards/typed.ts';
 
 const seedDir = path.join(import.meta.dirname, '..', '..', '..', 'content');
@@ -21,14 +20,6 @@ describe('seed content', () => {
 
 		expect(decks.filter((d) => d.title === undefined).map((d) => d.topic)).toEqual([]);
 		expect(new Set(titles).size).toBe(titles.length);
-	});
-
-	it.each(['A1', 'A2', 'B1', 'B2'])('marks the German of every %s explanation', (level) => {
-		const unmarked = content.grammar
-			.filter((p) => p.level === level)
-			.flatMap((p) => unmarkedGerman(p.explanation).map((word) => `${p.id}: ${word}`));
-
-		expect(unmarked).toEqual([]);
 	});
 
 	it.each(['B1', 'B2'])(

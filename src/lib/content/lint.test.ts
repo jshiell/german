@@ -68,6 +68,18 @@ describe('explanation paragraphs', () => {
 		}
 	);
 
+	it('flags German that is not marked, once for each word', () => {
+		const text = 'Say der Tisch, not der Stuhl.';
+
+		expect(lintContent(withExplanation(text), order)).toEqual([
+			{
+				file: 'a1/grammar/sein-present.json',
+				path: 'explanation',
+				message: '“der” is German and is not marked, as *der Tisch*'
+			}
+		]);
+	});
+
 	it('counts each paragraph on its own', () => {
 		const text = `${'x'.repeat(200)}\n\n${'y'.repeat(200)}`;
 

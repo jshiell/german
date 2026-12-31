@@ -51,7 +51,7 @@ The 224 draft grammar items and 129 draft verb-form sets still need your own rev
 
 The layout is clean and readable on a phone and on a desktop, in light and dark mode. The main problems are missing guidance and weak feedback.
 
-55. **German still unmarked for screen readers.** German inside grammar explanations, definition lines, the grammar gender note and the deck page’s Suspended list has no `lang="de"`.
+61. **German inside meanings and glosses has no `lang="de"`.** For example “to be interested (in: für)”. A screen reader reads the German there in an English voice.
 
 ## Feature suggestions
 

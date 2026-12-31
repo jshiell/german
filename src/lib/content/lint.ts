@@ -1,7 +1,7 @@
 import { unlistedHintWords } from '#lib/glossary/cue.ts';
 import { createDictionary } from '#lib/glossary/dictionary.ts';
 import { splitWords } from '#lib/glossary/words.ts';
-import { explanationParagraphs, stripMarks } from '#lib/grammar/explanation.ts';
+import { explanationParagraphs, stripMarks, unmarkedGerman } from '#lib/grammar/explanation.ts';
 import { fillGap } from '#lib/grammar/gap.ts';
 import { GAP_MARKER } from '#lib/content/schema.ts';
 import type {
@@ -28,6 +28,7 @@ export function lintContent(
 		...(order === undefined ? [] : unlistedErrors(content, order)),
 		...content.grammar.flatMap(longParagraphErrors),
 		...content.grammar.flatMap(unpairedStarErrors),
+		...content.grammar.flatMap(unmarkedGermanErrors),
 		...content.grammar.flatMap(lowerCaseGapErrors),
 		...content.grammar.flatMap(unlistedHintWordErrors)
 	];
@@ -102,6 +103,15 @@ function unpairedStarErrors(point: GrammarPoint): ContentError[] {
 			path: 'explanation',
 			message: 'German is marked in pairs, as *der Tisch*, within one paragraph'
 		}));
+}
+
+/** A screen reader reads German left unmarked in an English voice. */
+function unmarkedGermanErrors(point: GrammarPoint): ContentError[] {
+	return [...new Set(unmarkedGerman(point.explanation))].map((word) => ({
+		file: grammarFile(point),
+		path: 'explanation',
+		message: `“${word}” is German and is not marked, as *der Tisch*`
+	}));
 }
 
 function lowerCaseGapErrors(point: GrammarPoint): ContentError[] {

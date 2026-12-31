@@ -238,3 +238,10 @@ Checks only a person can do. Never mark one verified without evidence.
 - **Steps:** on a phone with a screen reader, open a grammar gap whose hint mixes the languages, such as “(kommen, past)”. Read the sentence, answer, and read the filled sentence. Also note how the hint sounds when the answer box or options are announced.
 - **Expected:** on the sentence and the filled sentence, German words are read in a German voice and English words in an English one. The announcement of the answer box or options is only noted: it may keep one voice.
 - **Verified:** not yet.
+
+### German marked (plan 103)
+
+- **Check:** German is marked, and read with a German voice.
+- **Steps:** read the marked explanations; with a phone screen reader, listen to an explanation, a clicked word’s definition, a gender note and the Suspended list.
+- **Expected:** no German left unmarked and no English marked; each is read in its own language. The Start and Unsuspend button descriptions are flat text and do not count.
+- **Verified:** not yet.
