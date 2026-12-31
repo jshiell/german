@@ -1,7 +1,7 @@
 import { unlistedHintWords } from '#lib/glossary/cue.ts';
 import { createDictionary } from '#lib/glossary/dictionary.ts';
 import { splitWords } from '#lib/glossary/words.ts';
-import { explanationParagraphs } from '#lib/grammar/explanation.ts';
+import { explanationParagraphs, stripMarks } from '#lib/grammar/explanation.ts';
 import { fillGap } from '#lib/grammar/gap.ts';
 import { GAP_MARKER } from '#lib/content/schema.ts';
 import type {
@@ -27,6 +27,7 @@ export function lintContent(
 		...glossed.flatMap((level) => undefinedWordErrors(content, level)),
 		...(order === undefined ? [] : unlistedErrors(content, order)),
 		...content.grammar.flatMap(longParagraphErrors),
+		...content.grammar.flatMap(unpairedStarErrors),
 		...content.grammar.flatMap(lowerCaseGapErrors),
 		...content.grammar.flatMap(unlistedHintWordErrors)
 	];
@@ -83,11 +84,23 @@ const MAX_PARAGRAPH = 300;
 
 function longParagraphErrors(point: GrammarPoint): ContentError[] {
 	return explanationParagraphs(point.explanation)
-		.filter((text) => text.length > MAX_PARAGRAPH)
-		.map((text) => ({
+		.map((text) => stripMarks(text).length)
+		.filter((length) => length > MAX_PARAGRAPH)
+		.map((length) => ({
 			file: grammarFile(point),
 			path: 'explanation',
-			message: `an explanation paragraph is ${text.length} characters; the limit is ${MAX_PARAGRAPH}`
+			message: `an explanation paragraph is ${length} characters; the limit is ${MAX_PARAGRAPH}`
+		}));
+}
+
+/** A star left over once the marks are taken out, or two together, would show on the page. */
+function unpairedStarErrors(point: GrammarPoint): ContentError[] {
+	return explanationParagraphs(point.explanation)
+		.filter((text) => text.includes('**') || stripMarks(text).includes('*'))
+		.map(() => ({
+			file: grammarFile(point),
+			path: 'explanation',
+			message: 'German is marked in pairs, as *der Tisch*, within one paragraph'
 		}));
 }
 

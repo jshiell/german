@@ -53,6 +53,21 @@ describe('explanation paragraphs', () => {
 		expect(lintContent(withExplanation('x'.repeat(300)), order)).toEqual([]);
 	});
 
+	it('does not count the stars that mark German', () => {
+		expect(lintContent(withExplanation(`*${'x'.repeat(300)}*`), order)).toEqual([]);
+	});
+
+	it.each(['a *b', 'a ** b', 'a*b**c*', 'a * b* c', 'a *b\n\nc* d'])(
+		'flags a star that does not mark German in a pair: %j',
+		(explanation) => {
+			expect(lintContent(withExplanation(explanation), order)).toContainEqual({
+				file: 'a1/grammar/sein-present.json',
+				path: 'explanation',
+				message: 'German is marked in pairs, as *der Tisch*, within one paragraph'
+			});
+		}
+	);
+
 	it('counts each paragraph on its own', () => {
 		const text = `${'x'.repeat(200)}\n\n${'y'.repeat(200)}`;
 

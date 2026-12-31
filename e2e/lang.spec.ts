@@ -191,3 +191,14 @@ test('the line under a clicked word marks its German and stays one line', async 
 	const last = await line.locator('[lang="de"]').last().boundingBox();
 	expect(last!.y).toBe(word!.y);
 });
+
+test('an explanation marks its German and shows no stars', async ({ page }) => {
+	await page.goto('/grammar/e2e-haben');
+	const explanation = page.getByTestId('explanation');
+
+	await expect(explanation.locator('[lang="de"]')).toHaveText(['haben: ich habe, du hast.']);
+	await expect(explanation).not.toContainText('*');
+	expect((await explanation.locator('p').first().textContent())?.trim()).toBe(
+		'haben: ich habe, du hast.'
+	);
+});

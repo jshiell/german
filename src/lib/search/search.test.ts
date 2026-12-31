@@ -220,6 +220,12 @@ describe('grammar points', () => {
 		expect(titles('econd', order)).toEqual([]);
 	});
 
+	it('reads an explanation without its marks of German', () => {
+		const cases = point('Cases', 'It takes *den*.');
+
+		expect(titles('takes den', cases)).toEqual(['Cases']);
+	});
+
 	it('puts title matches first, a word start before the middle of one, then by level', () => {
 		const grammar = [
 			point('Cases', 'When the order matters.'),

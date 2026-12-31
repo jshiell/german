@@ -1,6 +1,7 @@
 import { deckTitle } from '#lib/flashcards/decks.ts';
 import { ARTICLE_PREFIX } from '#lib/content/bare-form.ts';
 import type { Content, GlossaryEntry, GrammarPoint, Word } from '#lib/content/schema.ts';
+import { stripMarks } from '#lib/grammar/explanation.ts';
 import { LEVELS, type Level } from '#lib/levels.ts';
 import { plural } from '#lib/plural.ts';
 
@@ -151,7 +152,7 @@ export function createSearch(content: Content): (query: string) => SearchResults
 	const points = content.grammar.map((point) => ({
 		point,
 		title: text(point.title),
-		explanation: text(point.explanation)
+		explanation: text(stripMarks(point.explanation))
 	}));
 
 	const glossary = new Map(content.glossary?.map((entry) => [lower(entry.form), entry]));
