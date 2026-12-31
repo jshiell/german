@@ -475,6 +475,14 @@ test.describe('search results at 320px', () => {
 		await expectTapTarget(box);
 		expect(await overflow(page)).toBeLessThanOrEqual(0);
 	});
+
+	test('a closed result is marked by its triangle alone', async ({ page }) => {
+		await page.goto('/search');
+		await page.getByRole('searchbox', { name: 'Search' }).fill('brot');
+
+		await expect(page.locator('summary')).toHaveCSS('list-style-type', 'disclosure-closed');
+		await expect(page.getByRole('listitem')).toHaveCSS('list-style-type', 'none');
+	});
 });
 
 test.describe('the forecast at 320px', () => {

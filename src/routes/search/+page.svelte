@@ -57,7 +57,7 @@
 
 {#if results.words.total > 0}
 	<h2>Words</h2>
-	<ul role="list">
+	<ul class="tiles" role="list">
 		{#each results.words.items as { word, level, topic } (word.id)}
 			{@const { example, pluralForm } = cardDetails(word)}
 			{@const headword = `headword-${word.id}`}
