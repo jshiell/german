@@ -15,6 +15,7 @@ Checks only a person can do. Never mark one verified without evidence.
 - **Check:** a double tap suspends one card. Tests can only check a double click in desktop Chromium.
 - **Steps:** on a phone, start a study session and double-tap Suspend quickly. Open the deck page.
 - **Expected:** one card is listed as suspended.
+- **Also (plan 100):** in Review, double-tap Suspend on a card that is followed by a choice gap, and note whether a choice is answered, which is an accepted risk (plan 100, decision 8).
 
 ### The hosted site on real devices (plan 76)
 
@@ -60,7 +61,7 @@ Checks only a person can do. Never mark one verified without evidence.
 
 ### “I know this” on a phone (plan 66)
 
-- **Check:** the button, below the grade buttons and next to Suspend, is not pressed by accident. There is no undo. Its tap-target size is already tested; its placement is judged only by hand.
+- **Check:** the button, below the grade buttons, is not pressed by accident. There is no undo. Its tap-target size is already tested; its placement is judged only by hand.
 - **Steps:** on a phone, study a deck with new cards. Reveal and grade several one-handed, and use "I know this" on a few.
 - **Expected:** no press lands on "I know this" or Suspend when a grade was meant.
 

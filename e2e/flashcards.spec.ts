@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test';
+import { expect, test, type Locator, type Page } from '@playwright/test';
 import {
 	breakStorage,
 	clickTwice,
@@ -429,6 +429,30 @@ test('a suspended card leaves the queue and can be unsuspended', async ({ page }
 
 	await page.getByRole('link', { name: 'Study' }).click();
 	await expect(page.getByTestId('front')).toHaveText('das Brot');
+});
+
+test('Suspend sits below the other controls and says what it does', async ({ page }) => {
+	await page.goto('/flashcards/a1-food/study');
+	const suspend = page.getByRole('button', { name: 'Suspend' });
+	const reveal = page.getByRole('button', { name: 'Reveal' });
+	const note =
+		"Takes only this card out of study and review, not the word's other cards. Unsuspend it on its deck page.";
+
+	await expect(suspend).toHaveAccessibleDescription(note);
+	await expect(page.getByText(note)).toBeVisible();
+	const bottom = async (target: Locator) => {
+		const box = (await target.boundingBox())!;
+		return box.y + box.height;
+	};
+	expect((await suspend.boundingBox())!.y).toBeGreaterThanOrEqual(await bottom(reveal));
+
+	for (let card = 0; card < 3; card++) {
+		await reveal.click();
+		await page.getByRole('button', { name: 'Easy' }).click();
+	}
+	await expect(page.getByTestId('front')).toHaveText('bread');
+	const typed = page.getByRole('checkbox', { name: 'Typed' });
+	expect((await suspend.boundingBox())!.y).toBeGreaterThanOrEqual(await bottom(typed));
 });
 
 test('suspending the last card finishes the session', async ({ page }) => {

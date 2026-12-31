@@ -90,8 +90,6 @@ test('typed answers to English cards can be given with the keyboard alone', asyn
 
 	await expect(reveal).toBeFocused();
 	await page.keyboard.press('Tab');
-	await expect(page.getByRole('button', { name: 'Suspend' })).toBeFocused();
-	await page.keyboard.press('Tab');
 	await expect(page.getByRole('checkbox', { name: 'Typed' })).toBeFocused();
 	await page.keyboard.press('Space');
 
@@ -273,6 +271,8 @@ test('the heading takes focus when the last card is suspended', async ({ page })
 	await suspendAllButOne(page);
 	await page.goto('/flashcards/a1-food/study');
 	await expect(page.getByRole('button', { name: 'Reveal' })).toBeFocused();
+	await page.keyboard.press('Tab');
+	await expect(page.getByRole('checkbox', { name: 'Typed' })).toBeFocused();
 	await page.keyboard.press('Tab');
 	await expect(page.getByRole('button', { name: 'Suspend' })).toBeFocused();
 	await page.keyboard.press('Enter');

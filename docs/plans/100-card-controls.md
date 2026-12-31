@@ -56,3 +56,5 @@ All card controls are in `src/lib/flashcards/CardExercise.svelte`, used by deck 
 - Unchanged: the grade descriptions (`e2e/keyboard.spec.ts:27-29`); Suspend's background differs from Reveal's (`e2e/layout.spec.ts:540-549`).
 
 ## Deviations
+
+- "Suspend moves to the bottom and says what it does": the last-card keyboard test (`e2e/keyboard.spec.ts`, "the heading takes focus when the last card is suspended") changed too, as its card is an English one, so Tab reaches "Typed" before Suspend.

@@ -188,6 +188,13 @@ summary {
 	margin: 0;
 }
 
+/* Apart from the answer controls, so it is not taken for one of them. */
+.card-tools {
+	margin-top: var(--space-5);
+	padding-top: var(--space-3);
+	border-top: 1px solid var(--border);
+}
+
 /* Stays in view: the button that failed can be far below the top of a phone screen. */
 .save-error {
 	position: sticky;

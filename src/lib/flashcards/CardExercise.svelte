@@ -92,7 +92,7 @@
 	/** When the last Suspend press that counted was made. */
 	let suspendedAt = -Infinity;
 
-	/** The button stays put for the next card, so the rest of a double press is ignored. */
+	/** The button is not rebuilt for the next card, so the rest of a double press is ignored. */
 	async function suspend(event: MouseEvent) {
 		if (event.timeStamp - suspendedAt < 500) return;
 		suspendedAt = event.timeStamp;
@@ -221,12 +221,20 @@
 		</button>
 	{/if}
 {/key}
-{#if saveSuspended && !feedback}
-	<button type="button" class="secondary" onclick={suspend}>Suspend</button>
-{/if}
 {#if typedAvailable(card) && !feedback && !revealed}
 	<label><input type="checkbox" bind:checked={typed} /> Typed</label>
 {/if}
 {#if listenAvailable(card) && speech.available && !feedback && !revealed}
 	<label><input type="checkbox" bind:checked={listen} /> Listen</label>
+{/if}
+{#if saveSuspended && !feedback}
+	<div class="card-tools">
+		<button type="button" class="secondary" aria-describedby="suspend-note" onclick={suspend}>
+			Suspend
+		</button>
+		<p id="suspend-note" class="muted">
+			Takes only this card out of study and review, not the word's other cards. Unsuspend it on its
+			deck page.
+		</p>
+	</div>
 {/if}
