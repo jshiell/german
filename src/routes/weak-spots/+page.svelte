@@ -79,15 +79,19 @@
 	<button type="button" onclick={() => (practising = true)}>Practise these</button>
 	{#if words.length > 0}
 		<h2>Words</h2>
-		<ul role="list">
+		<ul class="tiles" role="list">
 			{#each words as { key, card, misses } (key)}
 				<li>
-					<span lang={card.direction === 'en-de' ? undefined : 'de'}>{card.front}</span>
-					→
-					<span lang={card.direction === 'de-en' ? undefined : 'de'}>{card.back}</span>, missed {plural(
-						misses,
-						'time'
-					)}
+					<a href={resolve(`/search?q=${encodeURIComponent(card.word.lemma)}`)}>
+						<span>
+							<span lang={card.direction === 'en-de' ? undefined : 'de'}>{card.front}</span>
+							→
+							<span lang={card.direction === 'de-en' ? undefined : 'de'}>{card.back}</span>, missed {plural(
+								misses,
+								'time'
+							)}
+						</span>
+					</a>
 				</li>
 			{/each}
 		</ul>

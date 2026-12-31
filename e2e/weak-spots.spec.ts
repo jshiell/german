@@ -17,6 +17,9 @@ test('the words and grammar points missed often are listed', async ({ page }) =>
 		'das Brot → bread, missed 3 times',
 		'haben in the present tense, missed 2 times'
 	]);
+	await expect(
+		page.getByRole('link', { name: 'das Brot → bread, missed 3 times' })
+	).toHaveAttribute('href', '/search?q=Brot');
 	await expect(page.getByRole('link', { name: 'haben in the present tense' })).toHaveAttribute(
 		'href',
 		'/grammar/e2e-haben'

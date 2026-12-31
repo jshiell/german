@@ -416,6 +416,10 @@ test.describe('weak spots at 320px', () => {
 		await home.click();
 
 		await expectTapTarget(page.getByRole('link', { name: 'haben in the present tense' }));
+		const word = page.getByRole('link', { name: 'das Brot → bread' });
+		await expectTapTarget(word);
+		// A flex box would drop the spaces between the two words and the arrow.
+		await expect(word.locator('span[lang]').first().locator('..')).not.toHaveCSS('display', 'flex');
 		await expectTapTarget(page.getByRole('button', { name: 'Practise these' }));
 		await expectInsideViewport(page, page.locator('main a, main button, main li'));
 		const overflow = await page.evaluate(
