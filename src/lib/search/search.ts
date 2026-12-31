@@ -1,3 +1,4 @@
+import { deckTitle } from '#lib/flashcards/decks.ts';
 import { ARTICLE_PREFIX } from '#lib/content/bare-form.ts';
 import type { Content, GlossaryEntry, GrammarPoint, Word } from '#lib/content/schema.ts';
 import { LEVELS, type Level } from '#lib/levels.ts';
@@ -140,9 +141,9 @@ function pointScore(title: Text, explanation: Text, query: Text): number {
 
 /** Looks words up across every level of the content given. */
 export function createSearch(content: Content): (query: string) => SearchResults {
-	const words = content.decks.flatMap(({ level, topic, words }) =>
-		words.map((word) => ({
-			hit: { word, level, topic },
+	const words = content.decks.flatMap((deck) =>
+		deck.words.map((word) => ({
+			hit: { word, level: deck.level, topic: deckTitle(deck) },
 			german: germanTerms(word).map(text),
 			meaning: meanings(word.gloss).map(text)
 		}))

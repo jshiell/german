@@ -51,7 +51,7 @@ test('a word opens to its plural, topic and example', async ({ page }) => {
 	await summary.click();
 
 	await expect(brot.getByTestId('plural')).toHaveText('Plural: die Brote');
-	await expect(brot.getByTestId('topic')).toHaveText('Topic: food');
+	await expect(brot.getByTestId('topic')).toHaveText('Topic: Food');
 	await expect(brot.getByTestId('example-de')).toHaveText('Ich esse Brot.');
 	await expect(brot.getByTestId('example-en')).toHaveText('I eat bread.');
 });

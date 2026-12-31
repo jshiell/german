@@ -2,7 +2,7 @@
 	import { onMount, tick } from 'svelte';
 	import { resolve } from '$app/paths';
 	import content from 'virtual:content';
-	import { deckSlug } from '#lib/flashcards/decks.ts';
+	import { deckSlug, deckTitle } from '#lib/flashcards/decks.ts';
 	import { plural } from '#lib/plural.ts';
 	import { ignoreRepeatedEnter, refocusAfter } from '#lib/focus.ts';
 	import { buildReviewQueue } from '#lib/review/queue.ts';
@@ -229,7 +229,7 @@
 						bind:this={studyLink}
 						href={resolve('/flashcards/[deck]/study', { deck: deckSlug(counts.firstDeck.deck) })}
 					>
-						Study {plural(counts.firstDeck.cards, 'card')} in {counts.firstDeck.deck.topic}
+						Study {plural(counts.firstDeck.cards, 'card')} in {deckTitle(counts.firstDeck.deck)}
 					</a>
 				</p>
 			{:else}
