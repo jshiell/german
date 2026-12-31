@@ -7,7 +7,8 @@ import {
 	importLimits,
 	importRecords,
 	scheduledSein,
-	repairStorage
+	repairStorage,
+	SEED_TIME
 } from './seed.ts';
 
 async function chooseLevel(page: Page, level: string) {
@@ -51,6 +52,16 @@ test('the grammar browser offers practice of what is due', async ({ page }) => {
 	await expect(practise).toHaveText('Practise due and new points');
 	await expect(practise).toHaveAttribute('href', '/grammar/practice');
 	await expect(practise.locator('..')).toHaveClass(/\bpending\b/);
+});
+
+test('the grammar browser notes a due point, and no other', async ({ page }) => {
+	await page.clock.install({ time: new Date(SEED_TIME) });
+	await importRecords(page, [scheduledSein(1)], { level: 'A1' });
+	await page.goto('/grammar');
+
+	await expect(page.getByRole('link', { name: 'sein in the present tense' })).toContainText('Due');
+	const haben = page.getByRole('link', { name: 'haben in the present tense' });
+	await expect(haben).toHaveText('haben in the present tense');
 });
 
 test('practice of what is due is filled only when something is queued', async ({ page }) => {

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import type { Deck, Word } from '#lib/content/schema.ts';
+import type { Deck, GrammarPoint, Word } from '#lib/content/schema.ts';
 import type { ProgressRecord } from '#lib/progress/schema.ts';
-import { deckNote } from '#lib/stats/notes.ts';
+import { deckNote, pointNote } from '#lib/stats/notes.ts';
 
 const word = (id: string): Word => ({
 	id,
@@ -85,5 +85,47 @@ describe('deckNote', () => {
 		expect(note([record(KEYS[0]!, { scheduledDays: 20 }), ...learned.slice(1)])).toBe(
 			'4 of 4 cards started'
 		);
+	});
+});
+
+describe('pointNote', () => {
+	const point: GrammarPoint = {
+		id: 'sein',
+		level: 'A1',
+		title: 'sein',
+		explanation: 'x',
+		reviewed: true,
+		items: []
+	};
+	const pointRecord = (options: Parameters<typeof record>[1] = {}): ProgressRecord => ({
+		...record('card:x:de-en', options),
+		key: 'point:sein',
+		kind: 'point',
+		itemId: 'sein',
+		direction: undefined
+	});
+	const note = (records: ProgressRecord[]) =>
+		pointNote({ point, records, now: NOW, timeZone: 'UTC' });
+
+	it('says nothing of an untouched point', () => {
+		expect(note([])).toBeNull();
+		expect(note([pointRecord({ state: 0, dueAt: TODAY })])).toBeNull();
+		expect(note([{ ...pointRecord(), schedule: { nonsense: true } }])).toBeNull();
+	});
+
+	it('says a point is started', () => {
+		expect(note([pointRecord({ scheduledDays: 20 })])).toBe('Started');
+	});
+
+	it('says a point is learned', () => {
+		expect(note([pointRecord({ scheduledDays: 21 })])).toBe('Learned');
+	});
+
+	it('says a point is due today before anything else', () => {
+		expect(note([pointRecord({ scheduledDays: 21, dueAt: TODAY })])).toBe('Due');
+	});
+
+	it('says nothing of a suspended point', () => {
+		expect(note([pointRecord({ suspended: true, dueAt: TODAY })])).toBeNull();
 	});
 });

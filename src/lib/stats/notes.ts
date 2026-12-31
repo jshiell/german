@@ -1,5 +1,6 @@
-import type { Deck } from '#lib/content/schema.ts';
+import type { Deck, GrammarPoint } from '#lib/content/schema.ts';
 import { cardsForDeck } from '#lib/flashcards/cards.ts';
+import { pointEntry } from '#lib/grammar/points.ts';
 import { plural } from '#lib/plural.ts';
 import type { ProgressRecord } from '#lib/progress/schema.ts';
 import { isNewSchedule, queueWithin } from '#lib/scheduling/queue.ts';
@@ -38,4 +39,25 @@ export function deckNote({
 		allowance: 0
 	}).length;
 	return due === 0 ? state : `${state} · ${due} due`;
+}
+
+/** What the grammar list says under a point's title: null if it is untouched or suspended. */
+export function pointNote({
+	point,
+	records,
+	now,
+	timeZone = runtimeTimeZone()
+}: {
+	point: GrammarPoint;
+	records: ProgressRecord[];
+	now: number;
+	timeZone?: string;
+}): 'Due' | 'Learned' | 'Started' | null {
+	const entry = pointEntry(point);
+	const record = records.find(({ key }) => key === entry.key);
+	if (!record || record.suspended || isNewSchedule(record.schedule)) return null;
+	const dueBefore = startOfNextDay(now, timeZone);
+	const due = queueWithin({ entries: [entry], records: [record], dueBefore, allowance: 0 });
+	if (due.length > 0) return 'Due';
+	return isLearned(record) ? 'Learned' : 'Started';
 }

@@ -5,6 +5,7 @@
 	import type { Level } from '#lib/levels.ts';
 	import { extraToday } from '#lib/scheduling/allowance.ts';
 	import { studyCounts } from '#lib/stats/due.ts';
+	import { pointNote } from '#lib/stats/notes.ts';
 	import WithProgress, { type Progress } from '#lib/WithProgress.svelte';
 	import WithLevel from '#lib/WithLevel.svelte';
 
@@ -34,8 +35,14 @@
 					</p>
 					<ul class="tiles" role="list">
 						{#each points as point (point.id)}
+							{@const note = progress && pointNote({ point, ...progress })}
 							<li>
-								<a href={resolve('/grammar/[point]', { point: point.id })}>{point.title}</a>
+								<a href={resolve('/grammar/[point]', { point: point.id })}>
+									<span>
+										{point.title}
+										{#if note}<span class="note">{note}</span>{/if}
+									</span>
+								</a>
 							</li>
 						{/each}
 					</ul>

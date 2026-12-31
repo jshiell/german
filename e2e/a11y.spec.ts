@@ -11,6 +11,7 @@ import {
 	importMisses,
 	importRecords,
 	scheduledBrot,
+	scheduledSein,
 	SEED_TIME
 } from './seed.ts';
 import { stubSpeech } from './speech.ts';
@@ -45,6 +46,13 @@ for (const colorScheme of ['light', 'dark'] as const) {
 		}
 
 		test.describe('interactive states have no axe violations', () => {
+			test('the grammar list with a note and practice waiting', async ({ page }) => {
+				await importRecords(page, [scheduledSein(1)], { level: 'A1' });
+				await page.goto('/grammar');
+				await expect(page.getByText('Due', { exact: true })).toBeVisible();
+				await expectNoViolations(page);
+			});
+
 			test('the deck list with a note', async ({ page }) => {
 				await importRecords(page, [scheduledBrot(1, SEED_TIME)], { level: 'A1' });
 				await page.goto('/flashcards');

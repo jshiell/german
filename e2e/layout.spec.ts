@@ -8,6 +8,7 @@ import {
 	makeCardsDue,
 	reachEnglishCards,
 	scheduledBrot,
+	scheduledSein,
 	SEED_TIME,
 	useUpAllowance
 } from './seed.ts';
@@ -1075,5 +1076,17 @@ test.describe('the deck list at 320px', () => {
 		await expect(page.getByText('1 of 6 cards started')).toBeVisible();
 
 		await expectInsideViewport(page, page.getByRole('link', { name: 'Food' }));
+	});
+});
+
+test.describe('the grammar list at 320px', () => {
+	test.use({ viewport: { width: 320, height: 800 } });
+
+	test('keeps a tile with a note inside the viewport', async ({ page }) => {
+		await importRecords(page, [scheduledSein(1)], { level: 'A1' });
+		await page.goto('/grammar');
+		await expect(page.getByText('Due', { exact: true })).toBeVisible();
+
+		await expectInsideViewport(page, page.getByRole('link', { name: 'sein in the present tense' }));
 	});
 });
