@@ -115,6 +115,11 @@ a {
 	margin-bottom: var(--space-2);
 }
 
+.note {
+	display: block;
+	color: var(--muted);
+}
+
 /* Not flex, which would drop the disclosure triangle. */
 summary {
 	min-height: 2.75rem;

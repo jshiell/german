@@ -10,6 +10,8 @@ import {
 	releaseSettings,
 	repairStorage,
 	reviewLogCount,
+	scheduledBrot,
+	SEED_TIME,
 	suspendAllButOne,
 	suspendedCard,
 	useUpAllowance
@@ -30,6 +32,39 @@ test('the deck browser lists the decks of the chosen level', async ({ page }) =>
 	await food.click();
 
 	await expect(page).toHaveURL('/flashcards/a1-food');
+});
+
+test('the deck browser notes a started deck', async ({ page }) => {
+	await page.clock.install({ time: new Date(SEED_TIME) });
+	await importRecords(page, [scheduledBrot(1, SEED_TIME)], { level: 'A1' });
+	await page.goto('/flashcards');
+
+	await expect(page.getByRole('link', { name: 'Food' })).toContainText(
+		'1 of 6 cards started · 1 due'
+	);
+});
+
+test('the deck browser notes nothing on an untouched deck', async ({ page }) => {
+	await chooseLevel(page, 'A1');
+	await page.goto('/flashcards');
+
+	const food = page.getByRole('link', { name: 'Food' });
+	await expect(food).toBeVisible();
+	await expect(food).not.toContainText('started');
+});
+
+test('the deck browser says when progress cannot be read, and still lists', async ({ page }) => {
+	await chooseLevel(page, 'A1');
+	await page.addInitScript(() => {
+		IDBObjectStore.prototype.getAll = () => {
+			throw new DOMException('Quota exceeded', 'QuotaExceededError');
+		};
+	});
+
+	await page.goto('/flashcards');
+
+	await expect(page.getByRole('alert')).toContainText('Progress storage is unavailable');
+	await expect(page.getByRole('link', { name: 'Food' })).toBeVisible();
 });
 
 test('a deck overview offers study and the gender drill', async ({ page }) => {

@@ -15,6 +15,7 @@
 
 - `src/lib/WithProgress.svelte` reads saved progress for a list page, and reads it again on a sync merge and on `visibilitychange`. What depends on it is drawn once the first read ended; if that failed, it says why and is drawn without progress.
 - The grammar list’s practise link is filled when mixed practice has a point queued.
+- A deck tile has a muted second line (`deckNote`) once one of its cards is started. The link wraps title and note in one `span`, as `.tiles a` is a flex box.
 - The gender drill logs each noun’s first answer in a run under a `gender:` key, so a drill day counts towards the streak.
 - Days follow the device's current time zone, so travel can merge or split days. This is a documented limit, not a bug to fix.
 

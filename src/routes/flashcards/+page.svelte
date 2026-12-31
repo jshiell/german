@@ -2,6 +2,8 @@
 	import { resolve } from '$app/paths';
 	import content from 'virtual:content';
 	import { decksForLevel, deckSlug, deckTitle } from '#lib/flashcards/decks.ts';
+	import { deckNote } from '#lib/stats/notes.ts';
+	import WithProgress from '#lib/WithProgress.svelte';
 	import WithLevel from '#lib/WithLevel.svelte';
 </script>
 
@@ -18,13 +20,23 @@
 		{#if decks.length === 0}
 			<p class="status">No decks at this level yet.</p>
 		{:else}
-			<ul class="tiles" role="list">
-				{#each decks as deck (deckSlug(deck))}
-					<li>
-						<a href={resolve('/flashcards/[deck]', { deck: deckSlug(deck) })}>{deckTitle(deck)}</a>
-					</li>
-				{/each}
-			</ul>
+			<WithProgress>
+				{#snippet children(progress)}
+					<ul class="tiles" role="list">
+						{#each decks as deck (deckSlug(deck))}
+							{@const note = progress && deckNote({ deck, ...progress })}
+							<li>
+								<a href={resolve('/flashcards/[deck]', { deck: deckSlug(deck) })}>
+									<span>
+										{deckTitle(deck)}
+										{#if note}<span class="note">{note}</span>{/if}
+									</span>
+								</a>
+							</li>
+						{/each}
+					</ul>
+				{/snippet}
+			</WithProgress>
 		{/if}
 	{/snippet}
 </WithLevel>

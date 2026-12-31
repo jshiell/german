@@ -45,6 +45,13 @@ for (const colorScheme of ['light', 'dark'] as const) {
 		}
 
 		test.describe('interactive states have no axe violations', () => {
+			test('the deck list with a note', async ({ page }) => {
+				await importRecords(page, [scheduledBrot(1, SEED_TIME)], { level: 'A1' });
+				await page.goto('/flashcards');
+				await expect(page.getByText('1 of 6 cards started')).toBeVisible();
+				await expectNoViolations(page);
+			});
+
 			test('search results, a word open and a definition', async ({ page }) => {
 				await stubSpeech(page);
 				await page.goto('/search');

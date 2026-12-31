@@ -20,7 +20,7 @@ export interface LevelProgress {
 
 const LEARNED_INTERVAL_DAYS = 21;
 
-function isLearned(record: ProgressRecord): boolean {
+export function isLearned(record: ProgressRecord): boolean {
 	const schedule = parseSchedule(record.schedule);
 	return schedule !== null && schedule.scheduledDays >= LEARNED_INTERVAL_DAYS;
 }

@@ -1065,3 +1065,15 @@ test.describe('speech controls at 320px', () => {
 		await expectUsable(page, [page.getByRole('button', { name: 'Hear sentence' })]);
 	});
 });
+
+test.describe('the deck list at 320px', () => {
+	test.use({ viewport: { width: 320, height: 800 } });
+
+	test('keeps a tile with a note inside the viewport', async ({ page }) => {
+		await importRecords(page, [scheduledBrot(1, SEED_TIME)], { level: 'A1' });
+		await page.goto('/flashcards');
+		await expect(page.getByText('1 of 6 cards started')).toBeVisible();
+
+		await expectInsideViewport(page, page.getByRole('link', { name: 'Food' }));
+	});
+});
