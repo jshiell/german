@@ -2,7 +2,7 @@
 	import { onMount, tick } from 'svelte';
 	import { resolve } from '$app/paths';
 	import { cardsForDeck, type FlashCard } from '#lib/flashcards/cards.ts';
-	import { deckSlug } from '#lib/flashcards/decks.ts';
+	import { deckTitle, deckSlug } from '#lib/flashcards/decks.ts';
 	import { listSuspended, setSuspended } from '#lib/flashcards/review.ts';
 	import { errorMessage } from '#lib/error-message.ts';
 	import { ignoreRepeatedEnter } from '#lib/focus.ts';
@@ -57,10 +57,10 @@
 <svelte:window onkeydown={ignoreRepeatedEnter} />
 
 <svelte:head>
-	<title>{data.deck.topic} – German Review</title>
+	<title>{deckTitle(data.deck)} – German Review</title>
 </svelte:head>
 
-<h1>{data.deck.topic}</h1>
+<h1>{deckTitle(data.deck)}</h1>
 <p>Level {data.deck.level}</p>
 
 <p class="actions">

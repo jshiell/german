@@ -15,13 +15,13 @@ export const pages: [path: string, title: string, loaded: (page: Page) => Locato
 	],
 	[
 		'/flashcards/a1-food',
-		'food – German Review',
+		'Food – German Review',
 		(page) => page.getByRole('heading', { level: 1 })
 	],
-	['/flashcards/a1-food/study', 'Study food – German Review', (page) => page.getByTestId('front')],
+	['/flashcards/a1-food/study', 'Study Food – German Review', (page) => page.getByTestId('front')],
 	[
 		'/flashcards/a1-food/gender',
-		'Gender drill food – German Review',
+		'Gender drill Food – German Review',
 		(page) => page.getByTestId('lemma')
 	],
 	[

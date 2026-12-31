@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { deckTitle } from '#lib/flashcards/decks.ts';
 	import { onMount } from 'svelte';
 	import SessionDone from '#lib/SessionDone.svelte';
 	import CardExercise from '#lib/flashcards/CardExercise.svelte';
@@ -32,10 +33,10 @@
 </script>
 
 <svelte:head>
-	<title>Study {data.deck.topic} – German Review</title>
+	<title>Study {deckTitle(data.deck)} – German Review</title>
 </svelte:head>
 
-<h1>Study {data.deck.topic}</h1>
+<h1>Study {deckTitle(data.deck)}</h1>
 
 <SaveError message={study.saveError} />
 

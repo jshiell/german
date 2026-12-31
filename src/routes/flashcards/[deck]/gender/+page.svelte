@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { deckTitle } from '#lib/flashcards/decks.ts';
 	import { onMount } from 'svelte';
 	import { focusOnMount } from '#lib/focus.ts';
 	import GermanText from '#lib/glossary/GermanText.svelte';
@@ -70,10 +71,10 @@
 </script>
 
 <svelte:head>
-	<title>Gender drill {data.deck.topic} – German Review</title>
+	<title>Gender drill {deckTitle(data.deck)} – German Review</title>
 </svelte:head>
 
-<h1>Gender drill {data.deck.topic}</h1>
+<h1>Gender drill {deckTitle(data.deck)}</h1>
 
 {#if storeError}
 	<p role="alert">Progress storage is unavailable: {storeError}</p>
