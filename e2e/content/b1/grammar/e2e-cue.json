@@ -8,7 +8,7 @@
 		{
 			"id": "e2e-cue-lesen",
 			"type": "typed",
-			"sentence": "Ich ___ ein Buch. (lesen)",
+			"sentence": "Ich ___ ein Buch. (lesen, present)",
 			"translation": "I am reading a book.",
 			"accepted": ["lese"],
 			"reviewed": true

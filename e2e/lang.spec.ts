@@ -132,3 +132,14 @@ test('the gender drill marks its noun and articles as German', async ({ page }) 
 	const note = page.getByRole('status').getByText('Nouns ending in').locator('[lang="de"]');
 	await expect(note).toHaveText(['-ung', 'die']);
 });
+
+test('the English of a gap hint is marked English', async ({ page }) => {
+	await page.goto('/grammar/e2e-cue/practice');
+	const sentence = page.getByTestId('sentence');
+	await expect(sentence.locator('[lang="en"]')).toHaveText(['present']);
+	expect((await sentence.textContent())?.trim()).toBe('Ich ___ ein Buch. (lesen, present)');
+
+	await page.getByLabel('Answer').fill('lese');
+	await page.getByRole('button', { name: 'Check' }).click();
+	await expect(page.getByTestId('filled').locator('[lang="en"]')).toHaveText(['present']);
+});

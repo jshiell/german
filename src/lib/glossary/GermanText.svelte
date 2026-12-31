@@ -22,7 +22,7 @@
 		text: string;
 		/** Plain text before it. */
 		label?: string;
-		/** A gap sentence, whose bracketed cue is left plain. */
+		/** A gap sentence, whose bracketed cue is not clickable. */
 		gap?: boolean;
 		/** Whether the answer is out, so a definition may give article and base form. */
 		answered?: boolean;
@@ -54,7 +54,9 @@
 				onclick={() => (open = open === index ? null : index)}
 			>
 				{segment.text}
-			</button>{:else}{segment.text}{/if}{/each}
+			</button>{:else if segment.lang}<span lang={segment.lang}>
+				{segment.text}
+			</span>{:else}{segment.text}{/if}{/each}
 </p>
 <p class="definition" data-testid="definition" aria-live="polite">
 	{#if shown}{#each definitionLines(shown.text, shown.found, answered) as line (line)}<span>
