@@ -47,10 +47,42 @@ test('the grammar browser offers practice of what is due', async ({ page }) => {
 	await chooseLevel(page, 'A1');
 	await page.goto('/grammar');
 
-	await expect(page.getByRole('link', { name: 'Practise due' })).toHaveAttribute(
-		'href',
-		'/grammar/practice'
-	);
+	const practise = page.getByRole('link', { name: 'Practise due' });
+	await expect(practise).toHaveText('Practise due and new points');
+	await expect(practise).toHaveAttribute('href', '/grammar/practice');
+	await expect(practise.locator('..')).toHaveClass(/\bpending\b/);
+});
+
+test('practice of what is due is filled only when something is queued', async ({ page }) => {
+	await page.clock.install({ time: new Date('2026-06-01T10:00:00Z') });
+	const sein = scheduledSein(1);
+	const dueTomorrow = { ...sein, schedule: { ...sein.schedule, dueAt: '2026-06-02T08:00:00Z' } };
+	await importRecords(page, [dueTomorrow], { level: 'A1', limits: { cards: 10, points: 0 } });
+	await page.goto('/grammar');
+
+	const practise = page.getByRole('link', { name: 'Practise due and new points' });
+	await expect(practise).toBeVisible();
+	await expect(practise.locator('..')).not.toHaveClass(/\bpending\b/);
+
+	await page.clock.setSystemTime(new Date('2026-06-02T10:00:00Z'));
+	await page.evaluate(() => document.dispatchEvent(new Event('visibilitychange')));
+
+	await expect(practise.locator('..')).toHaveClass(/\bpending\b/);
+});
+
+test('the grammar browser says when progress cannot be read, and still lists', async ({ page }) => {
+	await chooseLevel(page, 'A1');
+	await page.addInitScript(() => {
+		IDBObjectStore.prototype.getAll = () => {
+			throw new DOMException('Quota exceeded', 'QuotaExceededError');
+		};
+	});
+
+	await page.goto('/grammar');
+
+	await expect(page.getByRole('alert')).toContainText('Progress storage is unavailable');
+	await expect(page.getByRole('link', { name: 'Practise due and new points' })).toBeVisible();
+	await expect(page.getByRole('link', { name: 'sein in the present tense' })).toBeVisible();
 });
 
 test('the grammar browser asks for a level when none is chosen', async ({ page }) => {

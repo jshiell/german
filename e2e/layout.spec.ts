@@ -244,7 +244,7 @@ test.describe('home links at 375px', () => {
 		await expectTapTarget(page.getByRole('link', { name: 'food' }));
 
 		await page.goto('/grammar');
-		await expectTapTarget(page.getByRole('link', { name: 'Practise due' }));
+		await expectTapTarget(page.getByRole('link', { name: 'Practise due and new points' }));
 		const points = page.getByRole('listitem').getByRole('link');
 		await expect(points).toHaveCount(2);
 		for (let i = 0; i < 2; i++) await expectTapTarget(points.nth(i));
