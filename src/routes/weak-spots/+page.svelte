@@ -8,10 +8,12 @@
 	import { storedReps } from '#lib/grammar/points.ts';
 	import { plural } from '#lib/plural.ts';
 	import {
+		MIN_MISSES,
 		practiceOrder,
 		practiceReps,
 		practiceReview,
-		weakSpots
+		weakSpots,
+		WINDOW_DAYS
 	} from '#lib/review/weak-spots.ts';
 	import { currentItem, summary } from '#lib/study/session.ts';
 	import { createStudySession } from '#lib/study/study-session.svelte.ts';
@@ -39,6 +41,10 @@
 	const words = $derived(spots.filter((spot) => spot.kind === 'card'));
 	const points = $derived(spots.filter((spot) => spot.kind === 'point'));
 	const item = $derived(study.session ? currentItem(study.session) : undefined);
+
+	/** A row says how often only above the least that lists it, which the page says once. */
+	const missedText = (misses: number) =>
+		misses > MIN_MISSES ? `, missed ${plural(misses, 'time')}` : '';
 
 	onMount(() => study.start());
 </script>
@@ -77,6 +83,9 @@
 	<p class="status">No weak spots</p>
 {:else if study.session}
 	<button type="button" onclick={() => (practising = true)}>Practise these</button>
+	<p class="muted">
+		Missed {MIN_MISSES} or more times in the last {WINDOW_DAYS} days, most missed first.
+	</p>
 	{#if words.length > 0}
 		<h2>Words</h2>
 		<ul class="tiles" role="list">
@@ -86,10 +95,9 @@
 						<span>
 							<span lang={card.direction === 'en-de' ? undefined : 'de'}>{card.front}</span>
 							→
-							<span lang={card.direction === 'de-en' ? undefined : 'de'}>{card.back}</span>, missed {plural(
-								misses,
-								'time'
-							)}
+							<span lang={card.direction === 'de-en' ? undefined : 'de'}>
+								{card.back}
+							</span>{missedText(misses)}
 						</span>
 					</a>
 				</li>
@@ -102,7 +110,7 @@
 			{#each points as { key, point, misses } (key)}
 				<li>
 					<a href={resolve('/grammar/[point]', { point: point.id })}>
-						{point.title}, missed {plural(misses, 'time')}
+						{point.title}{missedText(misses)}
 					</a>
 				</li>
 			{/each}

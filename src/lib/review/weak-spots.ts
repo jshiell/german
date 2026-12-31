@@ -5,9 +5,9 @@ import type { GradeName } from '#lib/scheduling/scheduler.ts';
 import { dayKey, daysBetween, runtimeTimeZone } from '#lib/time/day.ts';
 
 /** Days whose misses count: today and the 29 before it. */
-const WINDOW_DAYS = 30;
+export const WINDOW_DAYS = 30;
 /** Misses within the window that make an item a weak spot. */
-const MIN_MISSES = 2;
+export const MIN_MISSES = 2;
 
 /**
  * Every card and point graded Again often enough lately, suspended ones left out: most misses
