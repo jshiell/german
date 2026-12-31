@@ -363,6 +363,20 @@ test.describe('prompts and button groups', () => {
 		});
 	});
 
+	test('at 375px the grade buttons form two rows of two', async ({ page }) => {
+		await page.setViewportSize({ width: 375, height: 800 });
+		await page.goto('/flashcards/a1-food/study');
+		await page.getByRole('button', { name: 'Reveal' }).click();
+		const grades = page.getByRole('group', { name: 'Grade' }).getByRole('button');
+		await expect(grades).toHaveCount(4);
+		const tops = await grades.evaluateAll((buttons) =>
+			buttons.map((button) => Math.round(button.getBoundingClientRect().top))
+		);
+
+		expect(tops).toEqual([tops[0], tops[0], tops[2], tops[2]]);
+		expect(tops[2]).toBeGreaterThan(tops[0]!);
+	});
+
 	test('at 1280px the four grade buttons share one row', async ({ page }) => {
 		await page.setViewportSize({ width: 1280, height: 800 });
 		await page.goto('/flashcards/a1-food/study');

@@ -188,6 +188,18 @@ summary {
 	margin: 0;
 }
 
+/* A grid, so no grade is ever left wider than the rest on a row of its own. */
+.grades.grade-choices {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (min-width: 30rem) {
+	.grades.grade-choices {
+		grid-template-columns: repeat(4, minmax(0, 1fr));
+	}
+}
+
 /* Apart from the answer controls, so it is not taken for one of them. */
 .card-tools {
 	margin-top: var(--space-5);

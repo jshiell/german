@@ -193,7 +193,7 @@
 			</p>
 		{/if}
 		{@render details(card)}
-		<div class="grades" role="group" aria-label="Grade">
+		<div class="grades grade-choices" role="group" aria-label="Grade">
 			{#each GRADES as { grade: name, label } (name)}
 				<button
 					type="button"
