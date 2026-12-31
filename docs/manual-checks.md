@@ -231,3 +231,10 @@ Checks only a person can do. Never mark one verified without evidence.
 - **Steps:** on a phone, in the light and dark schemes, open Settings. With a screen reader, move to “Start syncing”. In Firefox, open Settings and answer the storage prompt, and note what moves when the storage status appears.
 - **Expected:** “Study”, “Backup” and “Sync” are easy to find; the description of “Start syncing” is not tiresomely long; Export stays where it was.
 - **Verified:** not yet.
+
+### Gap hints (plan 102)
+
+- **Check:** a screen reader reads the English of a gap hint with an English voice.
+- **Steps:** on a phone with a screen reader, open a grammar gap whose hint mixes the languages, such as “(kommen, past)”. Read the sentence, answer, and read the filled sentence. Also note how the hint sounds when the answer box or options are announced.
+- **Expected:** on the sentence and the filled sentence, German words are read in a German voice and English words in an English one. The announcement of the answer box or options is only noted: it may keep one voice.
+- **Verified:** not yet.

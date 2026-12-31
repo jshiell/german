@@ -15,6 +15,7 @@
 - One defensible answer: the cue excludes other right answers, a typed item lists every valid variant in `accepted`, and a distractor is never also correct (for Konjunktiv I, neither Konjunktiv II nor the indicative is a safe distractor).
 - On B1 and B2 a typed answer is not the first word of its bracketed cue; where it would be, use a choice item.
 - A gap that starts a sentence has capitalised options.
+- A new word in a gap hint goes into `ENGLISH` or `GERMAN` in `src/lib/glossary/cue.ts`, written as the hint writes it; the lint rejects a word in neither. A lower-case German word already listed as English ("so", "man", "formal") passes unnoticed and is read as English.
 - A new sentence uses words in senses their definitions already cover. A new glossary entry overrides the word lists at every level, so widening a reviewed entry is its own visible change.
 - Item ids are `<point-id>-<word>`, ASCII, unique across the tree.
 - An `order` item is a sentence built from `tiles`: `translation` is the prompt, `accepted` lists every natural word order as a written sentence, and it has no `sentence` or `noun`. Tiles hold no punctuation, are authored already scrambled, and are lower-case unless German always capitalises them (the first word built is capitalised on screen). Words that only move together may share a tile. The validator rejects an accepted sentence the tiles cannot build, and tiles listed in an accepted order.

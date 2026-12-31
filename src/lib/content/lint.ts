@@ -1,3 +1,4 @@
+import { unlistedHintWords } from '#lib/glossary/cue.ts';
 import { createDictionary } from '#lib/glossary/dictionary.ts';
 import { splitWords } from '#lib/glossary/words.ts';
 import { explanationParagraphs } from '#lib/grammar/explanation.ts';
@@ -26,7 +27,8 @@ export function lintContent(
 		...glossed.flatMap((level) => undefinedWordErrors(content, level)),
 		...(order === undefined ? [] : unlistedErrors(content, order)),
 		...content.grammar.flatMap(longParagraphErrors),
-		...content.grammar.flatMap(lowerCaseGapErrors)
+		...content.grammar.flatMap(lowerCaseGapErrors),
+		...content.grammar.flatMap(unlistedHintWordErrors)
 	];
 }
 
@@ -104,6 +106,18 @@ function lowerCaseGapErrors(point: GrammarPoint): ContentError[] {
 				]
 			: [];
 	});
+}
+
+function unlistedHintWordErrors(point: GrammarPoint): ContentError[] {
+	return point.items.flatMap((item, i) =>
+		item.type === 'order'
+			? []
+			: unlistedHintWords(item.sentence).map((word) => ({
+					file: grammarFile(point),
+					path: `items.${i}`,
+					message: `hint word "${word}" is in neither list in src/lib/glossary/cue.ts`
+				}))
+	);
 }
 
 function grammarFile(point: GrammarPoint): string {

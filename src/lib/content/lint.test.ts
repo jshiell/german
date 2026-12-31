@@ -235,3 +235,29 @@ describe('definition coverage of order items', () => {
 		]);
 	});
 });
+
+describe('gap hint words', () => {
+	const item = {
+		id: 'sein-present-ich',
+		type: 'typed' as const,
+		sentence: 'Ich ___ müde. (sein, blorp)',
+		translation: 'I am tired.',
+		accepted: ['bin'],
+		reviewed: true
+	};
+	const messages = (sentence: string) =>
+		lintContent(
+			contentWith({ grammar: [{ ...point, items: [{ ...item, sentence }] }] }),
+			undefined
+		).map((e) => `${e.file} ${e.path}: ${e.message}`);
+
+	it('names a hint word that is in neither list', () => {
+		expect(messages(item.sentence)).toEqual([
+			'a1/grammar/sein-present.json items.0: hint word "blorp" is in neither list in src/lib/glossary/cue.ts'
+		]);
+	});
+
+	it('passes listed words', () => {
+		expect(messages('Ich ___ müde. (sein)')).toEqual([]);
+	});
+});
