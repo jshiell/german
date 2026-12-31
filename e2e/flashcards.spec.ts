@@ -25,7 +25,9 @@ test('the deck browser lists the decks of the chosen level', async ({ page }) =>
 	await chooseLevel(page, 'A1');
 	await page.goto('/flashcards');
 
-	await page.getByRole('link', { name: 'food' }).click();
+	const food = page.getByRole('link', { name: 'food' });
+	await expect(food).toHaveText('Food');
+	await food.click();
 
 	await expect(page).toHaveURL('/flashcards/a1-food');
 });

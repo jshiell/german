@@ -104,6 +104,7 @@ export const WordFileSchema = z
 	.strictObject({
 		level: LevelSchema,
 		topic: z.string().min(1),
+		title: line.optional(),
 		words: z.array(WordSchema).min(1)
 	})
 	.superRefine((deck, ctx) => {
@@ -273,7 +274,7 @@ export type GrammarPoint = z.infer<typeof GrammarPointSchema>;
 
 export type GlossaryEntry = z.infer<typeof GlossaryEntrySchema>;
 
-export type Deck = { level: Level; topic: string; words: Word[] };
+export type Deck = { level: Level; topic: string; title?: string; words: Word[] };
 
 export type Content = {
 	decks: Deck[];

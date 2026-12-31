@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
 	import content from 'virtual:content';
-	import { decksForLevel, deckSlug } from '#lib/flashcards/decks.ts';
+	import { decksForLevel, deckSlug, deckTitle } from '#lib/flashcards/decks.ts';
 	import WithLevel from '#lib/WithLevel.svelte';
 </script>
 
@@ -21,7 +21,7 @@
 			<ul class="tiles" role="list">
 				{#each decks as deck (deckSlug(deck))}
 					<li>
-						<a href={resolve('/flashcards/[deck]', { deck: deckSlug(deck) })}>{deck.topic}</a>
+						<a href={resolve('/flashcards/[deck]', { deck: deckSlug(deck) })}>{deckTitle(deck)}</a>
 					</li>
 				{/each}
 			</ul>

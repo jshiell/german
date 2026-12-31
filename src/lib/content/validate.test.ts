@@ -470,6 +470,15 @@ describe('word files', () => {
 		expect(content.decks[0]?.words).toHaveLength(1);
 	});
 
+	it('rejects an empty title', () => {
+		const { errors } = validateContent([
+			{ path: 'a1/words/food.json', data: { ...food, title: '' } }
+		]);
+
+		expect(errors).toHaveLength(1);
+		expect(errors[0]).toMatchObject({ file: 'a1/words/food.json', path: 'title' });
+	});
+
 	it('rejects a word file with no level', () => {
 		const noLevel = { topic: food.topic, words: food.words };
 
