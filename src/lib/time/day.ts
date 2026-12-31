@@ -46,6 +46,31 @@ export function dayLabel(key: string): string {
 	return `${part('weekday')} ${part('day')} ${part('month')}`;
 }
 
+const timeFormatters = new Map<string, Intl.DateTimeFormat>();
+
+function timeFormatterFor(timeZone: string): Intl.DateTimeFormat {
+	let formatter = timeFormatters.get(timeZone);
+	if (!formatter) {
+		formatter = new Intl.DateTimeFormat('en-US', {
+			timeZone,
+			numberingSystem: 'latn',
+			hour: '2-digit',
+			minute: '2-digit',
+			hourCycle: 'h23'
+		});
+		timeFormatters.set(timeZone, formatter);
+	}
+	return formatter;
+}
+
+// The local day and 24-hour time of an instant, as 'Tue 9 Jun, 14:05'.
+export function dayTimeLabel(at: number, timeZone: string = runtimeTimeZone()): string {
+	const parts = timeFormatterFor(timeZone).formatToParts(at);
+	const part = (type: Intl.DateTimeFormatPartTypes) =>
+		parts.find((candidate) => candidate.type === type)?.value ?? '';
+	return `${dayLabel(dayKey(at, timeZone))}, ${part('hour')}:${part('minute')}`;
+}
+
 // Whole calendar days from `from` to `to`; negative when `to` is earlier.
 export function daysBetween(from: string, to: string): number {
 	return Math.round((utcMidnight(to) - utcMidnight(from)) / MS_PER_DAY);

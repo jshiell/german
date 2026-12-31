@@ -1,5 +1,21 @@
 import { describe, expect, it } from 'vitest';
-import { daysBetween, dayKey, dayLabel, nextDayKey, startOfNextDay } from '#lib/time/day.ts';
+import {
+	daysBetween,
+	dayKey,
+	dayLabel,
+	dayTimeLabel,
+	nextDayKey,
+	startOfNextDay
+} from '#lib/time/day.ts';
+
+describe('dayTimeLabel', () => {
+	it.each([
+		['2026-06-09T12:05:00Z', 'Tue 9 Jun, 14:05'],
+		['2026-06-09T22:00:00Z', 'Wed 10 Jun, 00:00']
+	])('labels %s with its local day and 24-hour time', (at, expected) => {
+		expect(dayTimeLabel(Date.parse(at), 'Europe/Berlin')).toBe(expected);
+	});
+});
 
 describe('dayLabel', () => {
 	it.each([

@@ -3,6 +3,7 @@
 	import { errorMessage } from '#lib/error-message.ts';
 	import { syncer } from '#lib/sync/browser.ts';
 	import { formatCode } from '#lib/sync/code.ts';
+	import { dayTimeLabel } from '#lib/time/day.ts';
 
 	let loaded = $state(false);
 	let typed = $state('');
@@ -65,7 +66,7 @@
 				your progress.
 			</p>
 			{#if syncer.lastSyncAt !== null}
-				<p class="status">Last synced: {new Date(syncer.lastSyncAt).toLocaleString()}</p>
+				<p class="status">Last synced: {dayTimeLabel(syncer.lastSyncAt)}</p>
 			{/if}
 			<button type="button" onclick={() => syncer.now()}>Sync now</button>
 			<button type="button" class="secondary" onclick={stop}>Stop syncing</button>

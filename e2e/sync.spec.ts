@@ -39,6 +39,18 @@ test('starting to sync shows a code and when it synced, also after a reload', as
 	await expect(page.getByText(/^Last synced: /)).toBeVisible();
 });
 
+test.describe('the last sync time', () => {
+	test.use({ timezoneId: 'UTC', locale: 'de-DE' });
+
+	test('reads like the site’s other dates, whatever the browser’s locale', async ({ page }) => {
+		await page.clock.setFixedTime('2026-06-09T14:05:00Z');
+		await page.goto(`${server.url}/settings`);
+		await startSyncing(page);
+
+		await expect(page.getByText('Last synced: Tue 9 Jun, 14:05')).toBeVisible();
+	});
+});
+
 test('a site with no sync service says so', async ({ page }) => {
 	await page.goto('/settings');
 	await startSyncing(page);

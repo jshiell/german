@@ -51,7 +51,6 @@ The 224 draft grammar items and 129 draft verb-form sets still need your own rev
 
 The layout is clean and readable on a phone and on a desktop, in light and dark mode. The main problems are missing guidance and weak feedback.
 
-43. **Split up Settings.** Study options, sync, backup and import share one long page. Group them under headings, put the storage warning beside Export instead of under Sync, and explain what "Start syncing" does before it is pressed. The last-sync time uses the browser's date format, unlike the rest of the site.
 54. **English hints are read as German.** A gap sentence is marked `lang="de"` as a whole, so a hint such as "(the)" gets the German voice. The data does not say which language a hint is in.
 55. **German still unmarked for screen readers.** German inside grammar explanations, definition lines, the grammar gender note and the deck page’s Suspended list has no `lang="de"`.
 

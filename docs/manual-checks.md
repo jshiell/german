@@ -224,3 +224,10 @@ Checks only a person can do. Never mark one verified without evidence.
 - **Steps:** after pushing `main`, clone into a directory used only for deployment and check port 8060 is free. Run `./deploy/update.sh` twice, then plan 76's step 4 table against `http://172.17.0.1:8060`. After the next pushed commit, run it again and check that `docker images german-web` lists `latest` and `previous`. Then make plan 76's proxy change and repeat the table over HTTPS.
 - **Expected:** every run prints the deployed commit and the container stays healthy; the responses match the table over both addresses.
 - **Verified:** 2026-12-28, reported by the user after deploying.
+
+### Settings (plan 101)
+
+- **Check:** the regrouped Settings page reads well, and the late storage status does not get in the way.
+- **Steps:** on a phone, in the light and dark schemes, open Settings. With a screen reader, move to “Start syncing”. In Firefox, open Settings and answer the storage prompt, and note what moves when the storage status appears.
+- **Expected:** “Study”, “Backup” and “Sync” are easy to find; the description of “Start syncing” is not tiresomely long; Export stays where it was.
+- **Verified:** not yet.
