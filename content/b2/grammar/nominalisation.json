@@ -2,7 +2,7 @@
 	"id": "nominalisation",
 	"level": "B2",
 	"title": "Nominalisation: clause to noun phrase",
-	"explanation": "Formal writing often turns a clause into a noun phrase: Weil es stark regnete becomes wegen des starken Regens. The verb becomes a noun and the conjunction becomes a preposition: wegen and trotz take the genitive, nach and bei the dative.\n\nThe subject often becomes a genitive or a possessive: Nachdem der Zug angekommen war becomes nach der Ankunft des Zuges.",
+	"explanation": "Formal writing often turns a clause into a noun phrase: *Weil es stark regnete* becomes *wegen des starken Regens*. The verb becomes a noun and the conjunction becomes a preposition: *wegen* and *trotz* take the genitive, *nach* and *bei* the dative.\n\nThe subject often becomes a genitive or a possessive: *Nachdem der Zug angekommen war* becomes *nach der Ankunft des Zuges*.",
 	"reviewed": true,
 	"items": [
 		{
