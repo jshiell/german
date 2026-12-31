@@ -38,7 +38,14 @@
 
 	{#if loaded}
 		{#if syncer.code === null}
-			<button type="button" onclick={() => syncer.begin()}>Start syncing</button>
+			<p id="sync-note" class="muted">
+				Start syncing copies your progress to this site’s server and shows a code. Enter it on your
+				other devices to share your progress, level and daily limits. Anyone who has the code can
+				read and change them, and the server’s copy is not a backup.
+			</p>
+			<button type="button" aria-describedby="sync-note" onclick={() => syncer.begin()}>
+				Start syncing
+			</button>
 			<form onsubmit={join}>
 				<label>
 					Sync code from another device

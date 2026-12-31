@@ -157,6 +157,22 @@ test('a failed “Stop syncing” says so, and can be pressed again', async ({ p
 	await expect(page.getByRole('alert')).toHaveCount(0);
 });
 
+test('says what starting to sync does, only while syncing is off', async ({ page }) => {
+	const text =
+		'Start syncing copies your progress to this site’s server and shows a code. Enter it on your other devices to share your progress, level and daily limits. Anyone who has the code can read and change them, and the server’s copy is not a backup.';
+	const note = page.getByText(text);
+	const start = page.getByRole('button', { name: 'Start syncing' });
+	await page.goto(`${server.url}/settings`);
+	await expect(note).toBeVisible();
+	await expect(start).toHaveAccessibleDescription(text);
+
+	await codeFrom(page);
+	await expect(note).toHaveCount(0);
+
+	await page.getByRole('button', { name: 'Stop syncing' }).click();
+	await expect(note).toBeVisible();
+});
+
 test('the warning about importing shows only while syncing', async ({ page }) => {
 	const warning = page.getByText(
 		'Syncing is on, so progress from your other devices will be added back.'
