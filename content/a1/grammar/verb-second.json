@@ -2,7 +2,7 @@
 	"id": "verb-second",
 	"level": "A1",
 	"title": "Verb in second position",
-	"explanation": "In a statement the verb is the second element. The first element can be the subject or something else, such as a time: Ich gehe heute ins Kino. Heute gehe ich ins Kino.\n\nWhen something other than the subject comes first, the subject follows the verb: Am Samstag bleibt sie zu Hause.",
+	"explanation": "In a statement the verb is the second element. The first element can be the subject or something else, such as a time: *Ich gehe heute ins Kino. Heute gehe ich ins Kino.*\n\nWhen something other than the subject comes first, the subject follows the verb: *Am Samstag bleibt sie zu Hause.*",
 	"reviewed": true,
 	"items": [
 		{

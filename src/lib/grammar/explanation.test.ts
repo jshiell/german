@@ -1,5 +1,10 @@
 import { describe, expect, it } from 'vitest';
-import { explanationParagraphs, markedRuns, stripMarks } from '#lib/grammar/explanation.ts';
+import {
+	explanationParagraphs,
+	markedRuns,
+	stripMarks,
+	unmarkedGerman
+} from '#lib/grammar/explanation.ts';
 
 describe('explanationParagraphs', () => {
 	it('keeps text without a blank line as one paragraph', () => {
@@ -44,4 +49,23 @@ describe('markedRuns', () => {
 	it('is stripped to the plain text', () => {
 		expect(stripMarks('takes *den*.\n\n*Ja*')).toBe('takes den.\n\nJa');
 	});
+});
+
+describe('unmarkedGerman', () => {
+	it.each([
+		['Ich comes first.', ['Ich']],
+		['Use für here.', ['für']],
+		['These are ein-words.', ['ein']],
+		['Konjunktiv is formed so.', ['Konjunktiv']],
+		['Weißt, fährt.', ['Weißt', 'fährt']]
+	])('finds German left unmarked: %s', (text, words) => {
+		expect(unmarkedGerman(text)).toEqual(words);
+	});
+
+	it.each(['*Ich* comes first.', 'These are *ein*-words.', 'They die in the war, so it is sad.'])(
+		'passes marked German and English: %s',
+		(text) => {
+			expect(unmarkedGerman(text)).toEqual([]);
+		}
+	);
 });

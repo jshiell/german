@@ -21,3 +21,22 @@ export function markedRuns(text: string): Run[] {
 }
 
 export const stripMarks = (text: string): string => joinRuns(markedRuns(text));
+
+/** Words that are German wherever they stand in an explanation; ones English also spells are left out. */
+const ALWAYS_GERMAN = new Set(
+	`der das den dem ein eine einen einem ich du er wir ihr nicht kein ist und wenn mit sie haben
+	sich zu von auf aus dass weil ob wer wie wo wann würde werden konjunktiv partizip perfekt`.split(
+		/\s+/
+	)
+);
+
+/**
+ * The words outside the marks that are plainly German. It cannot know every German word, so it
+ * finds a missed mark and does not prove that there is none.
+ */
+export function unmarkedGerman(explanation: string): string[] {
+	return markedRuns(explanation)
+		.filter((run) => !run.lang)
+		.flatMap((run) => run.text.match(/\p{L}+/gu) ?? [])
+		.filter((word) => /[äöüß]/i.test(word) || ALWAYS_GERMAN.has(word.toLowerCase()));
+}
