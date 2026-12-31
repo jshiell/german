@@ -7,7 +7,9 @@
 
 <script lang="ts">
 	import type { HTMLAttributes } from 'svelte/elements';
-	import { definitionLines } from '#lib/glossary/dictionary.ts';
+	import { definitionRuns } from '#lib/glossary/dictionary.ts';
+	import Runs from '#lib/glossary/Runs.svelte';
+	import { joinRuns } from '#lib/glossary/runs.ts';
 	import { splitWords } from '#lib/glossary/words.ts';
 
 	let {
@@ -59,7 +61,7 @@
 			</span>{:else}{segment.text}{/if}{/each}
 </p>
 <p class="definition" data-testid="definition" aria-live="polite">
-	{#if shown}{#each definitionLines(shown.text, shown.found, answered) as line (line)}<span>
-				{line}
+	{#if shown}{#each definitionRuns(shown.text, shown.found, answered) as line (joinRuns(line))}<span>
+				<Runs runs={line} />
 			</span>{/each}{/if}
 </p>

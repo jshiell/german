@@ -11,8 +11,9 @@
 	import { page } from '$app/state';
 	import { cardDetails, german, joinedForms, spokenWord } from '#lib/flashcards/cards.ts';
 	import { focusOnMount } from '#lib/focus.ts';
-	import { definitionLines } from '#lib/glossary/dictionary.ts';
+	import { definitionRuns } from '#lib/glossary/dictionary.ts';
 	import GermanText from '#lib/glossary/GermanText.svelte';
+	import Runs from '#lib/glossary/Runs.svelte';
 	import { statusText } from '#lib/search/search.ts';
 	import { germanSpeech } from '#lib/speech/german-voice.svelte.ts';
 	import SpeakButton from '#lib/speech/SpeakButton.svelte';
@@ -85,7 +86,9 @@
 {/if}
 {#if results.definition}
 	{@const entry = results.definition}
-	<p data-testid="glossary-match">{definitionLines(entry.form, [entry], true)[0]}</p>
+	<p data-testid="glossary-match">
+		<Runs runs={definitionRuns(entry.form, [entry], true)[0]!} />
+	</p>
 {/if}
 {#if results.points.total > 0}
 	<h2>Grammar points</h2>

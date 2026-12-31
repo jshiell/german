@@ -1,6 +1,11 @@
 import { describe, expect, it } from 'vitest';
 import type { Content, Word } from '#lib/content/schema.ts';
-import { createDictionary, definitionLines } from '#lib/glossary/dictionary.ts';
+import {
+	createDictionary,
+	definitionLines,
+	definitionRuns,
+	type Definition
+} from '#lib/glossary/dictionary.ts';
 
 function word(lemma: string, extra: Partial<Word> = {}): Word {
 	return {
@@ -107,6 +112,49 @@ describe('definition lines', () => {
 		expect(definitionLines('Apfel', [apple, { ...apple, article: 'die' }], false)).toEqual([
 			'Apfel: apple'
 		]);
+	});
+});
+
+describe('definition runs', () => {
+	const german = (word: string, definition: Definition, answered = true) =>
+		definitionRuns(word, [definition], answered).map((line) =>
+			line.filter((run) => run.lang === 'de').map((run) => run.text)
+		);
+
+	it('mark the article and a one-word base, not the meaning or "(plural)"', () => {
+		const apple = { base: 'Apfel', article: 'der', meaning: 'apple', plural: true as const };
+
+		expect(german('Äpfel', apple)).toEqual([['der Apfel']]);
+	});
+
+	it('mark the word itself, before the answer and without a base', () => {
+		expect(german('Äpfel', { base: 'Apfel', meaning: 'apple' }, false)).toEqual([['Äpfel']]);
+		expect(german('Esse', { meaning: 'chimney' })).toEqual([['Esse']]);
+		expect(german('Rot', { base: 'rot', meaning: 'red' })).toEqual([['rot']]);
+	});
+
+	it('keep a one-word base German though English spells it too', () => {
+		expect(german('Also', { base: 'also', meaning: 'so' })).toEqual([['also']]);
+	});
+
+	it.each([
+		['sein, ich form', ['sein', 'ich']],
+		['bekannt, with an ending', ['bekannt']],
+		['an + dem', ['an', 'dem']],
+		['definite article; also a pronoun', []],
+		['+ acc. or dat.', []],
+		['er and es, to him form', ['er', 'es']],
+		['sein (his), form with an ending', ['sein']],
+		['also das Los; also part of verbs such as losfahren', ['das Los', 'losfahren']],
+		['an adjective ending', []]
+	])('sort the words of a longer base by language: %s', (base, words) => {
+		expect(german('x', { base, meaning: 'm' })).toEqual([['x', ...words]]);
+	});
+
+	it('give the same line only once', () => {
+		const apple = { base: 'Apfel', article: 'der', meaning: 'apple' };
+
+		expect(definitionRuns('Apfel', [apple, { ...apple, article: 'die' }], false)).toHaveLength(1);
 	});
 });
 

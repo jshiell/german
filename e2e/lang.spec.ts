@@ -175,3 +175,19 @@ test('a suspended card marks a German front, and not an English one or a note', 
 	await expect(fronts.nth(2).locator('[lang="de"]')).toHaveText(['gehen']);
 	expect((await fronts.nth(2).textContent())?.trim()).toBe('gehen (verb forms)');
 });
+
+test('the line under a clicked word marks its German and stays one line', async ({ page }) => {
+	await page.goto('/grammar/e2e-sein/practice');
+	await page.getByLabel('Answer').fill('bin');
+	await page.getByRole('button', { name: 'Check' }).click();
+	const filled = page.getByTestId('filled');
+	await filled.getByRole('button', { name: 'bin' }).click();
+
+	const line = page.locator('[data-testid="filled"] + [data-testid="definition"] > span');
+	await expect(line).toHaveText('bin (sein, ich form): am');
+	await expect(line.locator('[lang="de"]')).toHaveText(['bin', 'sein', 'ich']);
+	expect((await line.textContent())?.trim()).toBe('bin (sein, ich form): am');
+	const word = await line.locator('[lang="de"]').first().boundingBox();
+	const last = await line.locator('[lang="de"]').last().boundingBox();
+	expect(last!.y).toBe(word!.y);
+});
