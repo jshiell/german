@@ -23,7 +23,7 @@ describe('seed content', () => {
 		expect(new Set(titles).size).toBe(titles.length);
 	});
 
-	it.each(['A1', 'A2'])('marks the German of every %s explanation', (level) => {
+	it.each(['A1', 'A2', 'B1'])('marks the German of every %s explanation', (level) => {
 		const unmarked = content.grammar
 			.filter((p) => p.level === level)
 			.flatMap((p) => unmarkedGerman(p.explanation).map((word) => `${p.id}: ${word}`));
