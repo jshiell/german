@@ -14,7 +14,7 @@ describe('seed content', () => {
 		expect(errors).toEqual([]);
 	});
 
-	it.each(['A1', 'A2'])('gives every %s deck its own title', (level) => {
+	it.each(['A1', 'A2', 'B1'])('gives every %s deck its own title', (level) => {
 		const decks = content.decks.filter((d) => d.level === level);
 		const titles = decks.map((d) => d.title);
 
